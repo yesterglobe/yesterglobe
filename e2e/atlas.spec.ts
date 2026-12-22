@@ -219,6 +219,8 @@ test('a voice of the device steps in where nothing has been recorded', async ({ 
     .toContain(
       'Test: Am siebten März neunzehnhundertsechsunddreißig marschieren deutsche Truppen ins Rheinland ein.',
     );
+  // The story goes on loading. A request that outlives the test would count as a failure.
+  await page.unrouteAll({ behavior: 'ignoreErrors' });
 });
 
 test('language and projection can be changed', async ({ page }) => {
