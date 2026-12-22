@@ -214,6 +214,17 @@ describe('fronts', () => {
     expect(meta.bounds[2]).toBeGreaterThan(right);
   });
 
+  it('knows an advance that wins a country back, and whose hands its places were in', () => {
+    const own = { actor: 'state:land', against: ['state:enemy'] };
+    const back = reader(buildFront(campaign(own), [square], '#fff', () => '#111111', '#222222'));
+    expect(back.meta.regains).toBe(true);
+    expect(back.meta.places.map((p) => p.before)).toEqual(['#222222', '#222222', '#222222']);
+
+    const attack = reader(buildFront(campaign({}), [square], '#fff', () => '#111111', '#222222'));
+    expect(attack.meta.regains).toBe(false);
+    expect(attack.meta.places[0]?.before).toBe('#111111');
+  });
+
   it('leaves no island ahead of the line', () => {
     // From the left, one day per cell; the dip in the middle row would fall on day 1.
     const days = Float64Array.from([0, 1, 2, 3, 4, 0, 1, 2, 1, 4, 0, 1, 2, 3, 4]);

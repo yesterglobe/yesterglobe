@@ -85,6 +85,10 @@ this example the Somme in 1940. A town on such a line belongs to one bank, and i
 which. `limit` is a line the advance never crossed. A `theatre` may cover several
 countries; a `bbox` leaves out their overseas territories.
 
+A counterattack is a second record with the same `theatre`. If the `actor` is the state whose country it is, the
+front wins back only what was lost before. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
+[ADR 11](adr/0011-land-that-is-won-back.md).
+
 ### A story
 
 Each step has a `time` that plays while it is on screen, a `view`, the `layers` to show, a `heading`

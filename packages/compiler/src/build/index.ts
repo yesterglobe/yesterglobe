@@ -103,13 +103,14 @@ export async function build(): Promise<boolean> {
   const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
   for (const { record } of atlas.records) {
     if (!record.components.advance) continue;
-    const actor = record.components.advance.actor;
-    const color = atlas.presentation.actors[actor.replace('state:', '')] ?? '#c0392b';
+    const { actor, against } = record.components.advance;
+    const colorOf = (id = '') => atlas.presentation.actors[id.replace('state:', '')] ?? '#c0392b';
     const pack = buildFront(
       record,
       territories.rows,
-      color,
+      colorOf(actor),
       (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff',
+      colorOf(against[0]),
     );
     const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
     jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));

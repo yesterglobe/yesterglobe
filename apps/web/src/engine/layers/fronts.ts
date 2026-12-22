@@ -8,6 +8,7 @@ import { bindPartVertices, type TerritoryLayer } from './territories.ts';
 
 type Gl = WebGL2RenderingContext;
 const MOST = 4;
+const NEVER = 1e6;
 
 const VERTEX = `
   layout(location = 0) in vec2 a_position;
@@ -51,20 +52,34 @@ const FIELD = `
     return sum + u_offset[layer];
   }`;
 
-const PAINT = `${FIELD}
+/** The same as `settle` below, for the graphics card. Land not lost yet shows no line either. */
+const SETTLE = `
+  uniform float u_regains[${MOST}];
+  void settle(inout float times[${MOST}]) {
+    float lost = 1e6;
+    for (int i = 0; i < u_count; i++) if (u_regains[i] < 0.5) lost = min(lost, times[i]);
+    for (int i = 0; i < u_count; i++) {
+      if (u_regains[i] > 0.5 && lost > min(times[i], u_now)) times[i] = 1e6;
+    }
+  }`;
+
+const PAINT = `${FIELD}${SETTLE}
   void main() {
     if (outside()) discard;
+    float times[${MOST}];
+    for (int i = 0; i < u_count; i++) times[i] = arrival(i);
+    settle(times);
     float latest = -1e6;
     vec3 color = vec3(0.0);
     for (int i = 0; i < u_count; i++) {
-      float t = arrival(i);
+      float t = times[i];
       if (u_now >= u_offset[i] && t <= u_now && t > latest) { latest = t; color = u_color[i]; }
     }
     if (latest < -1e5) discard;
     o_color = vec4(color, 1.0) * u_fade;
   }`;
 
-const EFFECTS = `${FIELD}
+const EFFECTS = `${FIELD}${SETTLE}
   uniform float u_ratio;
   uniform float u_zoom;
   uniform float u_wall;
@@ -83,6 +98,9 @@ const EFFECTS = `${FIELD}
     for (int i = 0; i < u_count; i++) {
       times[i] = arrival(i);
       slopes[i] = max(length(vec2(dFdx(times[i]), dFdy(times[i]))), 1e-5);
+    }
+    settle(times);
+    for (int i = 0; i < u_count; i++) {
       if (u_now >= u_offset[i] && times[i] <= u_now && times[i] > latest) { latest = times[i]; owner = i; }
     }
     vec4 sum = vec4(0.0);
@@ -113,6 +131,12 @@ const EFFECTS = `${FIELD}
     }
     o_color = sum * u_fade;
   }`;
+
+/** Which arrivals count at one place: land is won back only where an opponent had come before. */
+export function settle(times: number[], fronts: Pick<FrontMeta, 'regains'>[]): number[] {
+  const lost = Math.min(...times.filter((_, i) => !fronts[i]?.regains));
+  return times.map((t, i) => (fronts[i]?.regains && lost > t ? NEVER : t));
+}
 
 interface Theatre {
   fronts: FrontMeta[];
@@ -145,7 +169,7 @@ export class FrontLayer implements Layer {
     territories.overpaint = (gl, args) => this.#drawAll(gl, args, this.#paint);
   }
 
-  /** Fronts in the same theatre are drawn together: later control overrides earlier. */
+  /** Fronts in the same theatre are drawn together: later control overrides earlier, see `settle`. */
   setFronts(packs: Pack<FrontMeta>[]): void {
     const groups = Map.groupBy(packs, ({ meta: { theatre, bounds } }) =>
       JSON.stringify([theatre, bounds]),
@@ -188,13 +212,15 @@ export class FrontLayer implements Layer {
     let latest = Number.NEGATIVE_INFINITY;
     for (const { fronts, data, end } of this.#theatres) {
       if (now > end) continue;
-      fronts.forEach((front, layer) => {
+      const reached = fronts.map((front, layer) => {
         const [west, north, east, south] = front.bounds;
         const i = Math.floor(((x - west) / (east - west)) * front.width);
         const j = Math.floor(((y - north) / (south - north)) * front.height);
-        if (i < 0 || j < 0 || i >= front.width || j >= front.height) return;
-        const t = front.start + (data[(layer * front.height + j) * front.width + i] ?? 1e6);
-        if (t <= now && t > latest) [latest, owner] = [t, front];
+        if (i < 0 || j < 0 || i >= front.width || j >= front.height) return NEVER;
+        return front.start + (data[(layer * front.height + j) * front.width + i] ?? NEVER);
+      });
+      settle(reached, fronts).forEach((t, layer) => {
+        if (t <= now && t > latest) [latest, owner] = [t, fronts[layer] ?? null];
       });
     }
     return owner;
@@ -272,6 +298,10 @@ export class FrontLayer implements Layer {
       gl.uniform1fv(
         program.at('u_offset'),
         theatre.fronts.map((f) => f.start - theatre.start),
+      );
+      gl.uniform1fv(
+        program.at('u_regains'),
+        theatre.fronts.map((f) => (f.regains ? 1 : 0)),
       );
       gl.uniform3fv(
         program.at('u_color'),
