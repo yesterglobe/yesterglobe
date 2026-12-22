@@ -1,0 +1,310 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { type Browser, chromium, type Page } from '@playwright/test';
+import { YEARS } from '../apps/site/src/pages/year.ts';
+import { yearToSlug } from '../apps/site/src/time.ts';
+import { formatYear, fromCivil, type Locale } from '../packages/chronology/src/index.ts';
+
+/**
+ * Takes the pictures of the site from the atlas itself: the globe on the start page, one scene for
+ * each story, and what messengers and networks show when someone shares a link.
+ *
+ *   npm run build && npm start             # in one terminal
+ *   npm run pictures                       # in another, all of them
+ *   npm run pictures -- year-117 home      # only those whose names begin like this
+ */
+const BASE = process.env.ATLAS_URL ?? 'http://localhost:4180';
+const PUBLIC = path.join(import.meta.dirname, '../apps/site/public');
+const wanted = process.argv.slice(2);
+const isWanted = (name: string) => wanted.length === 0 || wanted.some((w) => name.startsWith(w));
+
+interface Scene {
+  t: number;
+  /** Days on the timeline. Fronts and weather only appear when it is short. */
+  span?: number;
+  center: [number, number];
+  zoom: number;
+  pitch?: number;
+  names?: boolean;
+}
+
+interface Handle {
+  ready: { get(): boolean };
+  clock: { pause(): void; seek(t: number): void };
+  setWindow(w: { start: number; end: number }): void;
+  setLayer(name: string, on: boolean): void;
+  showcase(on: boolean): void;
+  setInset(side: null): void;
+  map: {
+    jumpTo(view: object): void;
+    setLayoutProperty(layer: string, name: string, value: string): void;
+    areTilesLoaded(): boolean;
+  };
+}
+
+const ROME: Scene = { t: fromCivil(117, 7, 1), center: [18, 34], zoom: 3.1 };
+const POLAND: Scene = {
+  t: fromCivil(1939, 9, 14),
+  span: 40,
+  center: [20.5, 51.6],
+  zoom: 5.1,
+  pitch: 30,
+};
+const FRANCE: Scene = {
+  t: fromCivil(1940, 5, 21),
+  span: 60,
+  center: [3.6, 49.3],
+  zoom: 5.5,
+  pitch: 35,
+};
+const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
+
+const STORIES = {
+  'rome-rise-and-fall': {
+    scene: ROME,
+    de: ['Rom, vom Dorf zum Weltreich', '753 v. Chr. bis 476'],
+    en: ['Rome, from village to empire', '753 BCE to 476'],
+  },
+  'ww2-how-the-war-began': {
+    scene: POLAND,
+    de: ['Wie der Krieg begann', '1936–1939'],
+    en: ['How the war began', '1936–1939'],
+  },
+  'ww2-how-france-fell': {
+    scene: FRANCE,
+    de: ['Wie Frankreich fiel', '1940'],
+    en: ['How France fell', '1940'],
+  },
+} as const;
+
+interface Card {
+  scene: Scene;
+  /** The large words. Two short lines at most. */
+  title: string;
+  line: string;
+  huge?: boolean;
+}
+
+function cards(): Map<string, Card> {
+  const all = new Map<string, Card>();
+  const both = (name: string, card: (locale: Locale) => Card) => {
+    for (const locale of ['de', 'en'] as const) all.set(`${name}.${locale}`, card(locale));
+  };
+  both('home', (l) => ({
+    scene: WORLD,
+    title: 'Yesterglobe',
+    line:
+      l === 'de'
+        ? 'Die Geschichte der Welt auf einem Globus'
+        : 'The history of the world on a globe',
+  }));
+  for (const [name, story] of Object.entries(STORIES))
+    both(`story-${name}`, (l) => ({ scene: story.scene, title: story[l][0], line: story[l][1] }));
+  both('stories', (l) => ({
+    scene: ROME,
+    title: l === 'de' ? 'Erzählte Geschichte' : 'History told on a map',
+    line: l === 'de' ? 'Zum Ansehen, Anhören und Lesen' : 'To watch, hear and read',
+  }));
+  both('topic-rome', (l) => ({
+    scene: ROME,
+    title: l === 'de' ? 'Das alte Rom' : 'Ancient Rome',
+    line: l === 'de' ? '753 v. Chr. bis 476' : '753 BCE to 476',
+  }));
+  both('topic-milestones', (l) => ({
+    scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },
+    title: l === 'de' ? 'Meilensteine' : 'Milestones',
+    line:
+      l === 'de' ? 'Erfindungen, Erkenntnisse und Reisen' : 'Inventions, discoveries and voyages',
+  }));
+  both('topic-ww2-1939', (l) => ({
+    scene: POLAND,
+    title: l === 'de' ? 'Der Überfall auf Polen' : 'The invasion of Poland',
+    line: '1936–1939',
+  }));
+  both('topic-ww2-1940', (l) => ({
+    scene: FRANCE,
+    title: l === 'de' ? 'Der Krieg im Westen' : 'The war in the west',
+    line: '1940',
+  }));
+  both('years', (l) => ({
+    scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },
+    title: l === 'de' ? 'Die Welt in jedem Jahr' : 'The world in every year',
+    line: l === 'de' ? '3400 v. Chr. bis heute' : '3400 BCE until today',
+  }));
+  both('docs', (l) => ({
+    scene: { t: fromCivil(1500, 7, 1), center: [20, 30], zoom: 2.4 },
+    title: l === 'de' ? 'Mach mit' : 'Take part',
+    line: l === 'de' ? 'Ein offener Atlas der Weltgeschichte' : 'An open atlas of world history',
+  }));
+  for (const year of YEARS)
+    both(`year-${yearToSlug(year)}`, (l) => ({
+      scene: { t: fromCivil(year, 7, 1), center: year < 1500 ? [58, 32] : [18, 34], zoom: 2.4 },
+      title: formatYear(year, l),
+      line: l === 'de' ? 'Die Welt in diesem Jahr' : 'The world in this year',
+      huge: true,
+    }));
+  all.set('atlas', {
+    scene: WORLD,
+    title: 'Yesterglobe',
+    line: 'Atlas der Weltgeschichte<br>Atlas of world history',
+  });
+  return all;
+}
+
+/** The bare globe, without words and controls. */
+async function globe(browser: Browser, width: number, height: number): Promise<Page> {
+  const page = await browser.newPage({
+    viewport: { width, height },
+    reducedMotion: 'reduce',
+    locale: 'de-DE',
+  });
+  await page.goto(`${BASE}/atlas#t=0117&s=36500&at=30,20,2`);
+  await page.waitForFunction(() => (window as unknown as { atlas?: Handle }).atlas?.ready.get());
+  await page.addStyleTag({ content: '.interface { display: none !important; }' });
+  return page;
+}
+
+async function take(page: Page, scene: Scene, layers: string[] = ['territories', 'fronts']) {
+  await page.evaluate(
+    ({ scene: s, layers: on }) => {
+      const { atlas } = window as unknown as { atlas: Handle };
+      atlas.setInset(null);
+      for (const name of ['territories', 'fronts', 'marks', 'movements', 'weather'])
+        atlas.setLayer(name, on.includes(name));
+      atlas.map.setLayoutProperty('label-sea', 'visibility', 'none');
+      for (const id of ['label-state', 'town'])
+        atlas.map.setLayoutProperty(id, 'visibility', s.names ? 'visible' : 'none');
+      const span = s.span ?? 36500;
+      atlas.setWindow({ start: s.t - span / 2, end: s.t + span / 2 });
+      atlas.clock.pause();
+      atlas.clock.seek(s.t);
+      const padding = { top: 0, bottom: 0, left: 0, right: 0 };
+      atlas.map.jumpTo({
+        center: s.center,
+        zoom: s.zoom,
+        pitch: s.pitch ?? 0,
+        bearing: 0,
+        padding,
+      });
+    },
+    { scene, layers },
+  );
+  // The shapes are cut in the background, and the relief comes from far away.
+  await page.waitForTimeout(1500);
+  await page
+    .waitForFunction(
+      () => (window as unknown as { atlas: Handle }).atlas.map.areTilesLoaded(),
+      null,
+      { timeout: 15_000 },
+    )
+    .catch(() => console.warn('  not everything was loaded in time'));
+  await page.waitForTimeout(1200);
+  return page.screenshot({ type: 'png' });
+}
+
+/**
+ * 1200 by 630 is what all services take. Some cut a square from the middle, so everything that has
+ * to be read stands within the middle 600 pixels. WhatsApp wants less than 300 KB.
+ */
+function cardHtml({ title, line, huge }: Card, picture: Buffer): string {
+  // "44 v. Chr." needs a second line.
+  const size = huge
+    ? /\d$/.test(title)
+      ? 190
+      : 150
+    : title.length > 16
+      ? 66
+      : title.length > 11
+        ? 78
+        : 84;
+  return `<!doctype html><style>
+@font-face { font-family: A; src: url(/site/archivo.woff2); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: A; src: url(/site/archivo-ext.woff2); font-weight: 100 900; font-stretch: 62% 125%; unicode-range: U+0100-02BA; }
+* { margin: 0; box-sizing: border-box; }
+body { width: 1200px; height: 630px; overflow: hidden; background: #070b10; color: #f6f3ea; font-family: A; }
+.globe { position: absolute; inset: 0; background: url(data:image/png;base64,${picture.toString('base64')}) center; }
+.shade { position: absolute; inset: 0; background: radial-gradient(ellipse 420px 250px at 50% 56%, rgb(7 11 16 / .74), transparent), linear-gradient(rgb(7 11 16 / .5), transparent 30%, transparent 55%, rgb(7 11 16 / .8)); }
+.words { position: absolute; inset: 0 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.mark { width: ${title === 'Yesterglobe' ? 104 : 64}px; margin-bottom: ${title === 'Yesterglobe' ? 24 : 20}px; }
+h1 { font-size: ${size}px; line-height: 1.02; font-weight: 760; font-stretch: ${title.length > 11 && !huge ? 112 : 122}%; letter-spacing: -.03em; text-wrap: balance; text-shadow: 0 2px 30px rgb(7 11 16 / .8); }
+small { display: block; margin-top: -4px; font-size: .4em; line-height: 1.1; letter-spacing: -.01em; }
+p { margin-top: 20px; font-size: 31px; line-height: 1.25; font-weight: 560; font-stretch: 104%; text-wrap: balance; text-shadow: 0 1px 14px rgb(7 11 16 / .95); }
+.name { position: absolute; bottom: 34px; margin: 0; font-size: 27px; font-weight: 700; font-stretch: 122%; }
+</style><div class="globe"></div><div class="shade"></div>
+<div class="words"><img class="mark" src="/icon.svg" alt=""><h1>${title.replace(/\u00a0?\s?(v\. Chr\.|BCE)$/, '<small>$1</small>')}</h1><p>${line}</p>${title === 'Yesterglobe' ? '' : '<p class="name">Yesterglobe</p>'}</div>`;
+}
+
+const browser = await chromium.launch({
+  args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'],
+  ...(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}),
+});
+await mkdir(path.join(PUBLIC, 'share'), { recursive: true });
+
+const save = async (name: string, bytes: Uint8Array) => {
+  await writeFile(path.join(PUBLIC, name), bytes);
+  console.log(`${name.padEnd(44)} ${(bytes.length / 1024).toFixed(0).padStart(5)} KB`);
+};
+/** The browser is the only tool here that can write this format. */
+async function toWebp(page: Page, png: Buffer, quality: number): Promise<Buffer> {
+  const url = await page.evaluate(
+    async ([source, q]) => {
+      const image = new Image();
+      image.src = source as string;
+      await image.decode();
+      const canvas = document.createElement('canvas');
+      [canvas.width, canvas.height] = [image.width, image.height];
+      canvas.getContext('2d')?.drawImage(image, 0, 0);
+      return canvas.toDataURL('image/webp', q as number);
+    },
+    [`data:image/png;base64,${png.toString('base64')}`, quality],
+  );
+  return Buffer.from(url.slice(url.indexOf(',') + 1), 'base64');
+}
+
+const paper = await browser.newPage({ viewport: { width: 1200, height: 630 } });
+await paper.goto(`${BASE}/robots.txt`);
+
+const list = [...cards()].filter(([name]) => isWanted(name));
+if (list.length > 0) {
+  const stage = await globe(browser, 1200, 630);
+  const taken = new Map<string, Buffer>();
+  for (const [name, card] of list) {
+    const key = JSON.stringify(card.scene);
+    const picture = taken.get(key) ?? (await take(stage, card.scene));
+    taken.set(key, picture);
+    await paper.setContent(cardHtml(card, picture));
+    await paper.evaluate(() => document.fonts.ready);
+    let bytes = await paper.screenshot({ type: 'jpeg', quality: 86 });
+    if (bytes.length > 280_000) bytes = await paper.screenshot({ type: 'jpeg', quality: 72 });
+    await save(`share/${name}.jpg`, bytes);
+  }
+  await stage.close();
+}
+if (Object.keys(STORIES).some((name) => isWanted(`scene-${name}`))) {
+  const stage = await globe(browser, 960, 600);
+  for (const [name, { scene }] of Object.entries(STORIES)) {
+    if (!isWanted(`scene-${name}`)) continue;
+    await take(stage, { ...scene, zoom: scene.zoom - 0.2 });
+    await save(`scene-${name}.jpg`, await stage.screenshot({ type: 'jpeg', quality: 80 }));
+  }
+  await stage.close();
+}
+if (isWanted('front')) {
+  const stage = await globe(browser, 1280, 800);
+  await take(stage, { ...FRANCE, center: [3.1, 49.9], zoom: 6.3, names: true }, [
+    'territories',
+    'fronts',
+    'marks',
+    'movements',
+  ]);
+  await save('front.jpg', await stage.screenshot({ type: 'jpeg', quality: 80 }));
+  await stage.close();
+}
+if (isWanted('globe')) {
+  const stage = await globe(browser, 1400, 1400);
+  const png = await take(stage, { ...WORLD, center: [30, 26], zoom: 3.15 });
+  await paper.goto(`${BASE}/robots.txt`);
+  await save('globe.webp', await toWebp(paper, png, 0.8));
+  await stage.close();
+}
+await browser.close();

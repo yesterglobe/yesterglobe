@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { type Article, api } from '../engine/data/api.ts';
 import { useAtlas, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
+import { articleOf, correctionForm } from './links.ts';
 import { when } from './time.ts';
 
 export function Detail() {
@@ -73,6 +74,7 @@ function Body({ detail }: { detail: RecordDetail }) {
     ['part-of', 'caused-by', 'follows', 'about'].includes(r.type),
   );
   const text = narrative ? tr(narrative.body) : tr(record.summary);
+  const page = articleOf(detail, locale);
 
   return (
     <>
@@ -214,6 +216,12 @@ function Body({ detail }: { detail: RecordDetail }) {
           {dataset.origin === 'curated' ? t.curated : t.imported}
           <br />
           {t.file}: {tr(dataset.title)} <code>{record.id}</code>
+        </p>
+        <p className="ways">
+          <a href={correctionForm(record.id)} target="_blank" rel="noreferrer">
+            {t.report}
+          </a>
+          {page && <a href={page}>{t.article}</a>}
         </p>
       </footer>
     </>

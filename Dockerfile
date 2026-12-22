@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# The whole atlas in one image: data, API and web app. See docs/hosting.md.
+# The whole atlas in one image: data, API, pages and web app. See docs/hosting.md.
 
 # Everything is built on the machine at hand. The results run on every processor.
 FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS tools
@@ -32,6 +32,10 @@ ENV NODE_ENV=production HOST=0.0.0.0 PORT=4180 ATLAS_CACHE=/cache
 COPY --from=runtime /app ./
 COPY packages packages
 COPY apps/api apps/api
+COPY apps/site apps/site
+# The guides are pages of the site.
+COPY docs docs
+COPY GOVERNANCE.md ./
 COPY --from=web /app/apps/web/dist apps/web/dist
 COPY --from=data /app/build/atlas build/atlas
 COPY --from=runtime --chown=node:node /cache /cache

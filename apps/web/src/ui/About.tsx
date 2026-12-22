@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useRef } from 'react';
 import { useAtlas, useLocale } from './context.ts';
 import { Icon } from './icons.tsx';
+import { REPOSITORY } from './links.ts';
 
 export function About({ onClose }: { onClose: () => void }) {
   const atlas = useAtlas();
@@ -73,6 +74,12 @@ export function About({ onClose }: { onClose: () => void }) {
           </small>
         </li>
       </ul>
+      <h2>{t.joinIn}</h2>
+      <p>{t.joinInText}</p>
+      <p className="ways">
+        <a href={`/${locale}/docs`}>{t.joinInLink}</a>
+        <a href={REPOSITORY}>{t.github}</a>
+      </p>
       <h2>{t.shortcuts}</h2>
       <dl className="keys">
         {t.keys.map(([key, what]) => (

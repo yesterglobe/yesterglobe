@@ -664,14 +664,21 @@ a:hover {
   font-weight: 500;
   opacity: 0.72;
 }
-.legal {
-  display: block;
-  width: fit-content;
+.legal,
+.ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
   margin-top: 4px;
   color: var(--ink-3);
   font-size: 13px;
 }
-.legal:hover {
+.ways {
+  margin-top: 10px;
+  color: var(--ink-2);
+}
+.legal a:hover,
+.ways a:hover {
   color: var(--ink);
 }
 [data-mode="intro"] .masthead,
@@ -873,6 +880,9 @@ dialog::backdrop {
 .about .close {
   float: right;
   margin: -8px -12px 0 0;
+}
+.about .ways + h2 {
+  margin-top: 40px;
 }
 .about h2 {
   margin-bottom: 8px;

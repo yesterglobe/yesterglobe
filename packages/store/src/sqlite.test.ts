@@ -31,6 +31,8 @@ const events = [
   { id: 'e:war', title: 'World war', time: ['1939-09-01', '1945-09-02'], at: null, salience: 5 },
 ] as const;
 
+const KINDS: Record<string, string> = { 'e:war': 'event.war', 'e:tokyo': 'actor.state' };
+
 let folder: string;
 let store: SqliteStore;
 
@@ -62,15 +64,16 @@ beforeAll(() => {
       sources: [{ source: 'book' }],
     };
     const span = { start: parseDate(start).earliest, end: parseDate(end).latest };
-    db.prepare('INSERT INTO record VALUES (?, ?, ?, ?, ?, ?, ?, ?)').run(
+    db.prepare('INSERT INTO record VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').run(
       i + 1,
       id,
       'd',
       span.start,
       span.end,
       salience,
-      JSON.stringify({ id, at, salience }),
+      JSON.stringify({ id, at, salience, kind: KINDS[id] ?? 'event.battle' }),
       JSON.stringify(record),
+      `data/${id}.json`,
     );
     if (at) {
       db.prepare('INSERT INTO moment VALUES (?, ?, ?, ?, ?, ?, ?)').run(
@@ -118,6 +121,11 @@ describe('sqlite store', () => {
   it('narrows by salience', () => {
     expect(ids(store.window({ from, to, minSalience: 4 }))).toEqual(['e:war', 'e:warsaw']);
   });
+  it('narrows by kind, including the kinds below it', () => {
+    expect(ids(store.window({ from, to, kind: 'event' }))).toEqual(['e:lodz', 'e:war', 'e:warsaw']);
+    expect(ids(store.window({ from, to, kind: 'event.battle' }))).toEqual(['e:lodz', 'e:warsaw']);
+    expect(store.window({ from, to, kind: 'eve' })).toEqual([]);
+  });
   it('returns a record with its sources and relations in both directions', () => {
     expect(store.record('e:warsaw')).toMatchObject({
       sources: { book: { title: 'A book' } },
@@ -125,6 +133,16 @@ describe('sqlite store', () => {
     });
     expect(store.record('e:war')?.related).toMatchObject([{ direction: 'in' }]);
     expect(store.record('nobody')).toBeNull();
+  });
+  it('knows in which file a record is written, and hands out a dataset as a whole', () => {
+    expect(store.record('e:war')?.file).toBe('data/e:war.json');
+    expect(store.documents('d').map((r) => r.id)).toEqual([
+      'e:war',
+      'e:lodz',
+      'e:warsaw',
+      'e:tokyo',
+    ]);
+    expect(store.documents('nothing')).toEqual([]);
   });
   it('knows which recordings belong to a story', () => {
     expect(store.record('e:war')?.voice?.de).toEqual([['/v1/assets/voice-de-1.mp3']]);
@@ -138,5 +156,6 @@ describe('sqlite store', () => {
     expect(ids(store.search('war sieg'))).toEqual(['e:warsaw']);
     expect(store.search('"); DROP TABLE record; --')).toEqual([]);
     expect(store.search('  ')).toEqual([]);
+    expect(ids(store.search('war '.repeat(50_000)))).toEqual(ids(store.search('war')));
   });
 });

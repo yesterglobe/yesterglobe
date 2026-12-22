@@ -5,31 +5,40 @@
 The product is the data, the app is one reader of it. So the data has to stay readable, correctable
 and free of assumptions about how it is shown. Everything else follows from that.
 
-```mermaid
-flowchart LR
-  subgraph repo [Git]
-    data["data/<br/>records, borders, weather"]
-  end
-  data --> compiler["compiler<br/>validate, derive, pack"]
-  ext["Wikidata, OpenHistoricalMap,<br/>Cliopatria, NOAA"] -. import .-> data
-  compiler --> build["build/atlas<br/>atlas.db + assets"]
-  build --> store["store<br/>AtlasStore"]
-  store --> api["api<br/>read-only HTTP"]
-  up["Wikipedia, Commons,<br/>terrain tiles"] -. cached .-> api
-  api --> engine["web/engine<br/>WebGL layers"]
-  engine --> ui["web/ui<br/>React"]
+```
+data/             records, borders, weather        ◄┄ imports from Wikidata,
+  │                                                   OpenHistoricalMap, …
+  ▼
+compiler          validates, derives, packs
+  │
+  ▼
+build/atlas       atlas.db and packed files
+  │
+  ▼
+store             answers questions
+  │
+  ├──► site       pages to read
+  │
+  └──► api        HTTP, serves the pages too       ◄┄ Wikipedia, Commons and
+        │                                             terrain tiles, cached
+        ▼
+       web/engine   WebGL layers
+        │
+        ▼
+       web/ui       React
 ```
 
-| Part                  | Knows                                            | Does not know            |
-| --------------------- | ------------------------------------------------ | ------------------------ |
-| `packages/chronology` | Calendars, precision, BCE                        | Anything about the atlas |
-| `packages/format`     | The shape of data and of what goes over the wire | Files, databases, HTTP   |
-| `packages/speech`     | How written text is said: sentences, numbers     | Voices, browsers, sound  |
-| `packages/compiler`   | How to check, derive and pack data               | Who reads the result     |
-| `packages/store`      | How to answer "what happened here, then"         | HTTP                     |
-| `apps/api`            | HTTP, caching, upstream services                 | SQL                      |
-| `apps/web/src/engine` | Time, camera, WebGL                              | React                    |
-| `apps/web/src/ui`     | Text, controls, layout                           | WebGL                    |
+| Part                  | Knows                                              | Does not know            |
+| --------------------- | -------------------------------------------------- | ------------------------ |
+| `packages/chronology` | Calendars, precision, BCE                          | Anything about the atlas |
+| `packages/format`     | The shape of data and of what goes over the wire   | Files, databases, HTTP   |
+| `packages/speech`     | How written text is said: sentences, numbers       | Voices, browsers, sound  |
+| `packages/compiler`   | How to check, derive and pack data                 | Who reads the result     |
+| `packages/store`      | How to answer "what happened here, then"           | HTTP                     |
+| `apps/site`           | Pages, titles, what search engines and models read | WebGL, SQL               |
+| `apps/api`            | HTTP, caching, upstream services                   | SQL                      |
+| `apps/web/src/engine` | Time, camera, WebGL                                | React                    |
+| `apps/web/src/ui`     | Text, controls, layout                             | WebGL                    |
 
 Dependencies only point upwards in this table.
 
@@ -68,8 +77,25 @@ Three things are derived rather than stored:
 
 The API is read-only. It answers four questions (manifest, window, record, search) and serves
 assets. It also fetches terrain, pictures and article summaries from other services and caches them,
-so a visitor's browser never contacts a third party. In production the same process serves the web app,
+so a visitor's browser never contacts a third party. In production the same process serves everything,
 see [Hosting](hosting.md).
+
+| Address                               | Answers     | What                                                     |
+| ------------------------------------- | ----------- | -------------------------------------------------------- |
+| `/`, `/de/…`, `/en/…`                 | `apps/site` | Start page, stories, events, years, topics, data, guides |
+| `/robots.txt`, `/sitemap.xml`         | `apps/site` | For search engines                                       |
+| `/llms.txt`, `/llms-full.txt`, `….md` | `apps/site` | The same pages as plain text, for models and agents      |
+| `/mcp`                                | `apps/site` | The same knowledge as tools for assistants               |
+| `/atlas`                              | `apps/web`  | The globe. The part behind `#` is a moment, see below    |
+| `/v1/…`, `/openapi.json`              | `apps/api`  | Data, open to everyone                                   |
+
+The site writes its pages from the same records as the globe when someone asks for them, without React and
+without a script in the browser. Only the start page loads the engine, once everything else is there. Its
+pictures for messengers and networks are taken from the atlas with `npm run pictures`. See
+[ADR 10](adr/0010-pages-from-the-same-records.md).
+
+The address of the atlas describes what is on screen: `t` is the time, `s` the days on the timeline, `at`
+latitude, longitude and zoom, `r` the open record, `story` a story to play, `lang` the language.
 
 The engine keeps one clock. Every frame it asks each layer to `update`, and layers that changed are
 drawn. A layer reads components and draws them; it does not know other layers or the interface. The

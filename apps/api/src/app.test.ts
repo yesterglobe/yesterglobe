@@ -1,6 +1,7 @@
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { fromCivil } from '@atlas/chronology';
 import type { AtlasStore } from '@atlas/store';
 import { afterAll, describe, expect, it, vi } from 'vitest';
 import { createApp } from './app.ts';
@@ -12,9 +13,26 @@ writeFileSync(file, 'plain');
 writeFileSync(`${file}.br`, 'small');
 afterAll(() => rmSync(folder, { recursive: true }));
 
+const event = {
+  id: 'a:b',
+  kind: 'event.battle',
+  title: { de: 'Schlacht, die', en: 'The "battle"' },
+  time: '-0043-03-15',
+  salience: 3,
+  confidence: 'documented',
+  components: { place: { at: [12.5, 41.9] } },
+};
+const manifest = {
+  revision: 'r1',
+  datasets: [
+    { id: 'small', license: 'CC-BY-4.0', attribution: 'Ada', title: { de: 'Klein', en: 'Small' } },
+    { id: 'shapes', license: 'CC0-1.0', attribution: 'Bob', title: { de: 'Form', en: 'Shape' } },
+  ],
+};
 const store = {
-  manifest: () => ({ revision: 'r1' }),
+  manifest: () => manifest,
   window: vi.fn(() => []),
+  documents: (id: string) => (id === 'small' ? [event] : []),
   record: (id: string) =>
     id === 'a:b' ? { record: { links: { wikipedia: { en: 'Thing' } } } } : null,
   search: () => [],
@@ -41,6 +59,10 @@ describe('api', () => {
     '/v1/records?from=5&to=1',
     '/v1/records?from=a&to=b',
     '/v1/records?from=0&to=1&bbox=1,2,3',
+    '/v1/records?during=yesterday',
+    '/v1/records?during=1939&kind=1;2',
+    '/v1/borders',
+    '/v1/borders?at=soon',
   ])('rejects %s', async (url) => expect((await get(url)).status).toBe(400));
 
   it('passes a valid window on, within bounds', async () => {
@@ -57,7 +79,7 @@ describe('api', () => {
 
   it('has a legal page only if it knows who runs it', async () => {
     expect((await get('/legal')).status).toBe(404);
-    expect(await (await get('/v1/manifest')).json()).toEqual({ revision: 'r1' });
+    expect(await (await get('/v1/manifest')).json()).toEqual(manifest);
     const operator = { name: 'Ada', address: ['Town'], email: 'a@b.org' };
     const known = createApp(
       store as unknown as AtlasStore,
@@ -99,5 +121,46 @@ describe('api', () => {
     expect((await get('/v1/records/a:b/article?lang=en')).status).toBe(200);
     expect((await get('/v1/records/a:b/article?lang=de')).status).toBe(404);
     expect((await get('/v1/records/nobody')).status).toBe(404);
+  });
+
+  it('understands dates as people write them, also before our era', async () => {
+    expect((await get('/v1/records?during=-0043-03-15&kind=event')).status).toBe(200);
+    expect(store.window).toHaveBeenLastCalledWith(
+      expect.objectContaining({
+        from: fromCivil(-43, 3, 15),
+        to: fromCivil(-43, 3, 16),
+        kind: 'event',
+      }),
+    );
+    await get('/v1/records?during=1939-09-01/1939-09-30');
+    expect(store.window).toHaveBeenLastCalledWith(
+      expect.objectContaining({ from: fromCivil(1939, 9, 1), to: fromCivil(1939, 10, 1) }),
+    );
+  });
+
+  it('gives whole datasets away in three forms, always with their licence', async () => {
+    const list = await (await get('/v1/datasets')).json();
+    expect(list.datasets[0].downloads).toContain('/v1/datasets/small.csv');
+    expect(list.datasets[1].downloads).toBeUndefined();
+    const map = await (await get('/v1/datasets/small.geojson')).json();
+    expect(map).toMatchObject({
+      license: 'https://creativecommons.org/licenses/by/4.0/',
+      attribution: 'Ada',
+      features: [{ id: 'a:b', geometry: { type: 'Point', coordinates: [12.5, 41.9] } }],
+    });
+    const table = await (await get('/v1/datasets/small.csv')).text();
+    expect(table).toContain('"The ""battle"""');
+    expect(table).toContain('"Schlacht, die"');
+    expect(table).toContain('-0043-03-15');
+    for (const unknown of ['small.xml', 'shapes.csv', 'nothing.json'])
+      expect((await get(`/v1/datasets/${unknown}`)).status).toBe(404);
+  });
+
+  it('lets other websites read the data, and describes itself', async () => {
+    const answer = await get('/v1/datasets', { Origin: 'https://school.example' });
+    expect(answer.headers.get('Access-Control-Allow-Origin')).toBe('*');
+    const api = await (await get('/openapi.json')).json();
+    expect(api.openapi).toMatch(/^3\.1/);
+    expect(Object.keys(api.paths)).toContain('/v1/borders');
   });
 });

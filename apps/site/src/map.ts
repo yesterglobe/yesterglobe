@@ -1,0 +1,460 @@
+import type { Instant, Locale } from '@atlas/chronology';
+import type { LonLat } from '@atlas/format';
+import type { Borders, Holding } from '@atlas/store';
+import { escapeHtml, slug } from './markdown.ts';
+
+/**
+ * Printed maps for pages: the borders of one day as SVG, without a script and without WebGL.
+ * They are drawn in tenths of a pixel, so that all numbers are short and whole.
+ */
+const UNIT = 10;
+const EARTH_KM = 6371;
+const RAD = Math.PI / 180;
+
+export type Point = [x: number, y: number];
+type Project = (lon: number, lat: number) => Point;
+
+export interface MapExtras {
+  /** What the map is about. */
+  at?: LonLat | undefined;
+  /** Ways of armies, ships and travellers. */
+  tracks?: LonLat[][];
+  /** Dated places of a front. */
+  places?: LonLat[];
+}
+
+interface Sheet {
+  width: number;
+  height: number;
+  project: Project;
+  /** The point that this projection sends to infinity. */
+  pole: LonLat | null;
+  far: (lon: number, lat: number) => boolean;
+  labels: { size: number; large: number; most: number };
+}
+
+/** Colours come from the page if it has any, and otherwise from here. */
+export const MAP_STYLE = `
+.map { display: block; width: 100%; height: auto; background: var(--map-sea, #cfdde6); }
+.map.world { background: none; }
+.map .land { fill: var(--map-land, #f4f3ee); }
+.map .states { opacity: var(--map-tint, 0.5); }
+.shapes path { fill: var(--only-lines, var(--own)); stroke: var(--line, var(--own)); stroke-width: var(--line-width, 5); stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.map .lines { --only-lines: none; --line: var(--map-border, #3c4c5790); --line-width: 0.8; }
+.map .sea { fill: var(--map-sea, #cfdde6); fill-rule: evenodd; stroke: var(--map-coast, #6f8796); stroke-width: 0.7; vector-effect: non-scaling-stroke; }
+.map text { font: 600 115px var(--sans, system-ui, sans-serif); fill: var(--map-ink, #14212b); text-anchor: middle; dominant-baseline: central; paint-order: stroke; stroke: var(--map-halo, #ffffffb0); stroke-width: 26px; stroke-linejoin: round; }
+.map .way { fill: none; stroke: var(--map-mark, #d43a1c); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.map .dot { fill: var(--map-mark, #d43a1c); }
+.map .ring { fill: none; stroke: var(--map-mark, #d43a1c); stroke-width: 2; vector-effect: non-scaling-stroke; }
+`;
+
+export class Cartographer {
+  readonly #borders: Borders;
+  readonly #sea: LonLat[][];
+  readonly #lakes: LonLat[][];
+
+  constructor(borders: Borders, sea: LonLat[][], lakes: LonLat[][] = []) {
+    this.#borders = borders;
+    this.#sea = sea.map(refine);
+    this.#lakes = lakes;
+  }
+
+  world(t: Instant, locale: Locale, label: string): string {
+    const width = 1200;
+    const scale = width / 2 / equalEarth(180, 0)[0];
+    const top = equalEarth(0, 83.6)[1] * scale;
+    const bottom = equalEarth(0, -56.5)[1] * scale;
+    const sheet: Sheet = {
+      width,
+      height: Math.round(top - bottom),
+      project: (lon, lat) => {
+        const [x, y] = equalEarth(lon, lat);
+        return [width / 2 + x * scale, top - y * scale];
+      },
+      pole: null,
+      far: () => false,
+      labels: { size: 11.5, large: 26, most: 70 },
+    };
+    return this.#draw(sheet, t, locale, label, {});
+  }
+
+  /** The surroundings of a place, `reach` kilometres to either side. */
+  around(
+    centre: LonLat,
+    reach: number,
+    t: Instant,
+    locale: Locale,
+    label: string,
+    extras: MapExtras = {},
+  ): string {
+    const [width, height] = [960, 540];
+    const scale = width / 2 / reach;
+    const project = stereographic(centre);
+    const sheet: Sheet = {
+      width,
+      height,
+      project: (lon, lat) => {
+        const [x, y] = project(lon, lat);
+        return [width / 2 + x * scale, height / 2 - y * scale];
+      },
+      pole: [centre[0] > 0 ? centre[0] - 180 : centre[0] + 180, -centre[1]],
+      // Behind the horizon everything turns inside out.
+      far: (lon, lat) => cosDistance(centre, [lon, lat]) < 0,
+      labels: { size: 14, large: 27, most: 24 },
+    };
+    return this.#draw(sheet, t, locale, label, extras);
+  }
+
+  #draw(sheet: Sheet, t: Instant, locale: Locale, label: string, extras: MapExtras): string {
+    const { width, height, project } = sheet;
+    const id = `states-${slug(label)}-${Math.round(t)}`;
+    const arcs = new Map<number, Point[]>();
+    const line = (ref: number): Point[] => {
+      const id = ref < 0 ? ~ref : ref;
+      let points = arcs.get(id);
+      if (!points) {
+        const raw = this.#borders.arc(id);
+        points = [];
+        for (let i = 0; i < raw.length; i += 2) points.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
+        points = simplify(points, 0.45);
+        arcs.set(id, points);
+      }
+      return ref < 0 ? points.toReversed() : points;
+    };
+    const visible = (points: readonly LonLat[]) => points.some(([x, y]) => !sheet.far(x, y));
+
+    const held = this.#borders.at(t);
+    const states: string[] = [];
+    // Precise datasets lie on top of coarse ones.
+    for (const state of held.toSorted((a, b) => a.entity.priority - b.entity.priority)) {
+      const shape = state.parts
+        .filter((part) => visible([this.#borders.pole(part)]))
+        .flatMap((part) => this.#borders.rings(part))
+        .map((refs) => path(clip([...refs].flatMap(line), width, height)))
+        .join('');
+      if (!shape) continue;
+      const name = escapeHtml(state.entity.name[locale] ?? state.entity.name.en);
+      states.push(
+        `<path style="--own:${state.entity.color}" d="${shape}"><title>${name}</title></path>`,
+      );
+    }
+
+    const outline = (ring: LonLat[], fineness: number) =>
+      path(
+        clip(
+          simplify(
+            ring.map(([lon, lat]) => project(lon, lat)),
+            fineness,
+          ),
+          width,
+          height,
+        ),
+      );
+    const coasts = this.#sea.filter(visible);
+    const seas = coasts.map((ring) => outline(ring, 0.35)).join('');
+    const lakes = this.#lakes
+      .filter(visible)
+      .map((ring) => outline(ring, 0.35))
+      .join('');
+    // On the map of the world these outlines enclose the sea. Seen from the middle of a region the
+    // edge of the world disappears, and they enclose the land. The sheet as one more outline swaps
+    // the two, unless the far pole lies behind a coast, which turns that one inside out.
+    const { pole } = sheet;
+    const swaps = pole ? coasts.filter((ring) => contains(ring, pole)).length : 0;
+    const frame = `M${-UNIT} ${-UNIT}H${(width + 1) * UNIT}V${(height + 1) * UNIT}H${-UNIT}z`;
+    const sea = `${swaps % 2 === 1 ? frame : ''}${seas}`;
+
+    return [
+      `<svg class="map${pole ? '' : ' world'}" viewBox="0 0 ${width * UNIT} ${height * UNIT}" width="${width}" height="${height}" role="img" aria-label="${escapeHtml(label)}">`,
+      pole
+        ? `<rect class="land" width="${width * UNIT}" height="${height * UNIT}"/>`
+        : `<path class="land" d="${this.#edge(sheet)}"/>`,
+      // Old borders end near a coast, seldom on it. So every state first spreads a little, the sea
+      // cuts it off, and the lines are drawn again from the same shapes.
+      `<g class="states"><g id="${id}" class="shapes">${states.join('')}</g></g>`,
+      `<use href="#${id}" class="lines"/>`,
+      `<path class="sea" d="${sea}"/>`,
+      lakes ? `<path class="sea" d="${lakes}"/>` : '',
+      this.#marks(sheet, extras),
+      `<g class="names" aria-hidden="true">${this.#names(sheet, held, locale, extras)}</g>`,
+      '</svg>',
+    ].join('');
+  }
+
+  /** The outline of the whole world. Outside of it is nothing, not even sea. */
+  #edge({ width, height, project }: Sheet): string {
+    const side = (lon: number) => Array.from({ length: 91 }, (_, i) => project(lon, i * 2 - 90));
+    return path(clip([...side(-180), ...side(180).reverse()], width, height));
+  }
+
+  #marks({ project }: Sheet, { at, tracks = [], places = [] }: MapExtras): string {
+    const place = (p: LonLat) => project(...p).map((n) => Math.round(n * UNIT)) as Point;
+    const ways = tracks.map((track) => {
+      const points = track.map(place);
+      const tip = arrow(points);
+      return `<path class="way" d="${path(points, false)}"/>${tip ? `<path class="dot" d="${tip}"/>` : ''}`;
+    });
+    const dots = places.map((p) => {
+      const [x, y] = place(p);
+      return `<circle class="dot" cx="${x}" cy="${y}" r="24"/>`;
+    });
+    const centre = at && place(at);
+    const mark = centre
+      ? `<circle class="ring" cx="${centre[0]}" cy="${centre[1]}" r="130"/><circle class="dot" cx="${centre[0]}" cy="${centre[1]}" r="48"/>`
+      : '';
+    return [...ways, ...dots, mark].join('');
+  }
+
+  /**
+   * Names where they fit, the largest states first. On a phone the map shrinks and the names
+   * have to grow, so only those are kept there that still fit then.
+   */
+  #names(sheet: Sheet, held: Holding[], locale: Locale, { at }: MapExtras): string {
+    const { width, height, project, far, labels } = sheet;
+    const taken: Box[] = [];
+    const takenLarge: Box[] = [];
+    if (at) {
+      const [x, y] = project(...at);
+      taken.push([x - 16, y - 16, x + 16, y + 16]);
+      takenLarge.push([x - 30, y - 30, x + 30, y + 30]);
+    }
+    const used = new Set<string>();
+    const out: string[] = [];
+    for (const state of held) {
+      if (out.length >= labels.most) break;
+      const name = state.entity.name[locale] ?? state.entity.name.en;
+      if (used.has(name)) continue;
+      const seats = state.parts
+        .filter((part) => !far(...this.#borders.pole(part)))
+        .toSorted((a, b) => this.#borders.area(b) - this.#borders.area(a));
+      const seen = ([x, y]: Point) => x > 0 && y > 0 && x < width && y < height;
+      const poles = seats.map((part) => project(...this.#borders.pole(part)));
+      const best = poles.findIndex(seen);
+      const part = seats[Math.max(0, best)];
+      if (part === undefined) continue;
+      // The middle of a large state may lie outside of the sheet while half of it is on it.
+      const seat = poles[best] ?? this.#middle(part, sheet);
+      if (!seat) continue;
+      const [x, y] = seat;
+      const room = this.#room(part, sheet);
+      const box = (size: number): Box => {
+        const [w, h] = [name.length * size * 0.56, size * 1.25];
+        return [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
+      };
+      const fits = (b: Box, others: Box[]) =>
+        b[0] > 4 &&
+        b[2] < width - 4 &&
+        b[1] > 4 &&
+        b[3] < height - 4 &&
+        b[2] - b[0] < room * 1.5 &&
+        !others.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+      const small = box(labels.size);
+      if (!fits(small, taken)) continue;
+      taken.push(small);
+      used.add(name);
+      const large = box(labels.large);
+      const stays = fits(large, takenLarge);
+      if (stays) takenLarge.push(large);
+      out.push(
+        `<text x="${Math.round(x * UNIT)}" y="${Math.round(y * UNIT)}"${stays ? '' : ' class="minor"'}>${escapeHtml(name)}</text>`,
+      );
+    }
+    return out.join('');
+  }
+
+  /** The spot farthest from the borders and from the edges, among those on the sheet. */
+  #middle(part: number, { width, height, project }: Sheet): Point | null {
+    const outline = (this.#borders.rings(part)[0] ?? new Int32Array()).reduce<Point[]>(
+      (points, ref) => {
+        const raw = this.#borders.arc(ref);
+        const line: Point[] = [];
+        for (let i = 0; i < raw.length; i += 2) line.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
+        return points.concat(simplify(ref < 0 ? line.reverse() : line, 3));
+      },
+      [],
+    );
+    const ring = clip(outline, width, height, 0);
+    let [best, room]: [Point | null, number] = [null, 18];
+    for (let x = 20; x < width; x += 20) {
+      for (let y = 20; y < height; y += 20) {
+        const space = Math.min(distanceInside(ring, x, y), x / 3, (width - x) / 3);
+        if (space > room) [best, room] = [[x, y], space];
+      }
+    }
+    return best;
+  }
+
+  /** How wide a part is on the sheet, as far as it can be seen. */
+  #room(part: number, { width, height, project }: Sheet): number {
+    let [low, high] = [Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY];
+    for (const ref of this.#borders.rings(part)[0] ?? []) {
+      const points = this.#borders.arc(ref);
+      const step = Math.max(2, 2 * Math.floor(points.length / 80));
+      for (let i = 0; i < points.length; i += step) {
+        const [x, y] = project(points[i] ?? 0, points[i + 1] ?? 0);
+        if (y < -height / 2 || y > height * 1.5) continue;
+        low = Math.min(low, Math.max(0, x));
+        high = Math.max(high, Math.min(width, x));
+      }
+    }
+    return Math.max(0, high - low);
+  }
+}
+
+type Box = [left: number, top: number, right: number, bottom: number];
+
+/** A map as a file of its own brings its colours along. */
+export function standalone(svg: string): string {
+  return svg
+    .replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
+    .replace('">', `"><style>${MAP_STYLE}</style>`);
+}
+
+/** Equal Earth: true to area, so that no country looks larger than it is. */
+export function equalEarth(lon: number, lat: number): Point {
+  const [a1, a2, a3, a4] = [1.340264, -0.081106, 0.000893, 0.003796];
+  const m = Math.sqrt(3) / 2;
+  const t = Math.asin(m * Math.sin(lat * RAD));
+  const t2 = t * t;
+  const t6 = t2 * t2 * t2;
+  return [
+    (lon * RAD * Math.cos(t)) / (m * (a1 + 3 * a2 * t2 + t6 * (7 * a3 + 9 * a4 * t2))),
+    t * (a1 + a2 * t2 + t6 * (a3 + a4 * t2)),
+  ];
+}
+
+/** True to angles, in kilometres from the centre. Good for a region, wherever it is. */
+export function stereographic([lon0, lat0]: LonLat): Project {
+  const [sin0, cos0] = [Math.sin(lat0 * RAD), Math.cos(lat0 * RAD)];
+  return (lon, lat) => {
+    const [sin, cos] = [Math.sin(lat * RAD), Math.cos(lat * RAD)];
+    const turn = (lon - lon0) * RAD;
+    const c = sin0 * sin + cos0 * cos * Math.cos(turn);
+    const k = (2 * EARTH_KM) / Math.max(1 + c, 1e-3);
+    return [k * cos * Math.sin(turn), k * (cos0 * sin - sin0 * cos * Math.cos(turn))];
+  };
+}
+
+function cosDistance([lon0, lat0]: LonLat, [lon, lat]: LonLat): number {
+  return (
+    Math.sin(lat0 * RAD) * Math.sin(lat * RAD) +
+    Math.cos(lat0 * RAD) * Math.cos(lat * RAD) * Math.cos((lon - lon0) * RAD)
+  );
+}
+
+/** The edge of the world map is drawn with four corners, but it is round on most sheets. */
+function refine(ring: LonLat[]): LonLat[] {
+  return ring.flatMap((p, i) => {
+    const next = ring[i + 1];
+    if (!next) return [p];
+    const steps = Math.ceil(Math.max(Math.abs(next[0] - p[0]), Math.abs(next[1] - p[1])) / 2);
+    return Array.from({ length: Math.max(1, steps) }, (_, k): LonLat => {
+      const f = k / Math.max(1, steps);
+      return [p[0] + (next[0] - p[0]) * f, p[1] + (next[1] - p[1]) * f];
+    });
+  });
+}
+
+/** Douglas and Peucker: leaves out what nobody would see. First and last point always stay. */
+export function simplify(points: Point[], tolerance: number): Point[] {
+  if (points.length < 3) return points;
+  const keep = new Uint8Array(points.length);
+  keep[0] = keep[points.length - 1] = 1;
+  const open: [number, number][] = [[0, points.length - 1]];
+  for (let range = open.pop(); range; range = open.pop()) {
+    const [from, to] = range;
+    const [a, b] = [points[from] as Point, points[to] as Point];
+    const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+    const length = Math.hypot(dx, dy);
+    let [worst, at] = [tolerance, 0];
+    for (let i = from + 1; i < to; i++) {
+      const p = points[i] as Point;
+      // A closed line begins where it ends, and there only the distance counts.
+      const d =
+        length < 1e-9
+          ? Math.hypot(p[0] - a[0], p[1] - a[1])
+          : Math.abs((p[0] - a[0]) * dy - (p[1] - a[1]) * dx) / length;
+      if (d > worst) [worst, at] = [d, i];
+    }
+    if (at === 0) continue;
+    keep[at] = 1;
+    open.push([from, at], [at, to]);
+  }
+  return points.filter((_, i) => keep[i]);
+}
+
+/** Sutherland and Hodgman: cuts a ring at a frame that lies a little outside of the sheet. */
+export function clip(ring: Point[], width: number, height: number, margin = 6): Point[] {
+  const sides: [axis: 0 | 1, limit: number, sign: 1 | -1][] = [
+    [0, -margin, 1],
+    [0, width + margin, -1],
+    [1, -margin, 1],
+    [1, height + margin, -1],
+  ];
+  let points = ring;
+  for (const [axis, limit, sign] of sides) {
+    const inside = (p: Point) => (p[axis] - limit) * sign >= 0;
+    const out: Point[] = [];
+    points.forEach((p, i) => {
+      const before = points[(i + points.length - 1) % points.length] as Point;
+      if (inside(p) !== inside(before)) {
+        const f = (limit - before[axis]) / (p[axis] - before[axis]);
+        out.push([before[0] + (p[0] - before[0]) * f, before[1] + (p[1] - before[1]) * f]);
+      }
+      if (inside(p)) out.push(p);
+    });
+    points = out;
+  }
+  return points;
+}
+
+/** Whether a point lies inside of a ring, on a map where west and east are the edges. */
+function contains(ring: LonLat[], [x, y]: LonLat): boolean {
+  let inside = false;
+  ring.forEach(([bx, by], i) => {
+    const [ax, ay] = ring[(i + ring.length - 1) % ring.length] as LonLat;
+    if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+  });
+  return inside;
+}
+
+/** How far a point is from the nearest line of a ring, or 0 outside of it. */
+function distanceInside(ring: Point[], x: number, y: number): number {
+  let inside = false;
+  let nearest = Number.POSITIVE_INFINITY;
+  ring.forEach(([bx, by], i) => {
+    const [ax, ay] = ring[(i + ring.length - 1) % ring.length] as Point;
+    if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+    const [dx, dy] = [bx - ax, by - ay];
+    const f = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
+    nearest = Math.min(nearest, Math.hypot(x - ax - f * dx, y - ay - f * dy));
+  });
+  return inside ? nearest : 0;
+}
+
+/** Steps instead of positions: most of them have one or two digits. */
+function path(points: Point[], closed = true): string {
+  const factor = closed ? UNIT : 1;
+  let [x, y] = [0, 0];
+  let text = '';
+  let count = 0;
+  points.forEach((p, i) => {
+    const [px, py] = [Math.round(p[0] * factor), Math.round(p[1] * factor)];
+    if (i > 0 && px === x && py === y) return;
+    const [dx, dy] = [px - x, py - y];
+    text += i === 0 ? `M${px} ${py}l` : `${gap(dx, count === 1)}${gap(dy)}`;
+    count++;
+    [x, y] = [px, py];
+  });
+  return count < (closed ? 3 : 2) ? '' : `${text}${closed ? 'z' : ''}`;
+}
+const gap = (n: number, first = false) => (n < 0 || first ? String(n) : ` ${n}`);
+
+function arrow(points: Point[]): string | null {
+  const [a, b] = [points.at(-2), points.at(-1)];
+  if (!a || !b) return null;
+  const angle = Math.atan2(b[1] - a[1], b[0] - a[0]);
+  const corner = (turn: number, length: number) =>
+    `${Math.round(b[0] + Math.cos(angle + turn) * length)} ${Math.round(b[1] + Math.sin(angle + turn) * length)}`;
+  return `M${corner(0, 90)}L${corner(2.5, 100)}L${corner(-2.5, 100)}z`;
+}

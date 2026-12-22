@@ -51,7 +51,10 @@ jobs:
           done
           docker logs try
           curl --fail --silent localhost:4180/v1/manifest | jq --exit-status '.counts.records > 1000'
-          curl --fail --silent localhost:4180/ | grep '<div id="root">'
+          curl --fail --silent localhost:4180/atlas | grep '<div id="root">'
+          curl --fail --silent localhost:4180/en/ | grep '<link rel="globe"'
+          curl --fail --silent localhost:4180/en/docs/develop | grep '<h1>'
+          curl --fail --silent localhost:4180/site/share/home.en.jpg --output /dev/null
       - name: Publish it
         if: github.ref == 'refs/heads/main'
         env:

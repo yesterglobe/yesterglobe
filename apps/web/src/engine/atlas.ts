@@ -221,6 +221,15 @@ export class Atlas {
     return () => this.#frameListeners.delete(listener);
   }
 
+  /** Out of sight nothing has to be drawn. */
+  rest(on: boolean): void {
+    if (on === !this.#running) return;
+    this.#running = !on;
+    if (on) return;
+    this.#last = performance.now();
+    requestAnimationFrame(this.#tick);
+  }
+
   dispose(): void {
     this.#running = false;
     this.map.remove();
@@ -720,7 +729,15 @@ export class Atlas {
 
 /** Reads and writes the address bar, so that every view can be shared. */
 export const permalink = {
-  read(): { time?: Instant; span?: number; view?: View; record?: string; flat?: boolean } {
+  read(): {
+    time?: Instant;
+    span?: number;
+    view?: View;
+    record?: string;
+    flat?: boolean;
+    story?: string;
+    locale?: Locale;
+  } {
     const p = new URLSearchParams(location.hash.slice(1));
     const [lat, lon, zoom] = (p.get('at') ?? '').split(',').map(Number);
     let time: Instant | undefined;
@@ -737,6 +754,10 @@ export const permalink = {
       ...(ok ? { view: { center: [lon as number, lat as number], zoom: zoom as number } } : {}),
       ...(p.get('r') ? { record: p.get('r') as string } : {}),
       ...(p.get('map') === 'flat' ? { flat: true } : {}),
+      ...(p.get('story') ? { story: p.get('story') as string } : {}),
+      ...(p.get('lang') === 'de' || p.get('lang') === 'en'
+        ? { locale: p.get('lang') as Locale }
+        : {}),
     };
   },
   write(atlas: Atlas, iso: string, span: number): void {
@@ -747,6 +768,8 @@ export const permalink = {
       `at=${lat.toFixed(2)},${lng.toFixed(2)},${atlas.map.getZoom().toFixed(2)}`,
     ];
     if (atlas.flat.get()) parts.push('map=flat');
+    const browser = navigator.language.toLowerCase().startsWith('de') ? 'de' : 'en';
+    if (atlas.locale.get() !== browser) parts.push(`lang=${atlas.locale.get()}`);
     const id = atlas.selection.get();
     if (id) parts.push(`r=${id}`);
     history.replaceState(null, '', `#${parts.join('&')}`);

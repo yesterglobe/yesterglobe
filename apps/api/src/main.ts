@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { createSite, originOf } from '@atlas/site';
 import { SqliteStore } from '@atlas/store';
 import { serve } from '@hono/node-server';
 import { Hono } from 'hono';
@@ -38,18 +39,16 @@ app.use(
       frameAncestors: ["'self'"],
     },
     referrerPolicy: 'strict-origin-when-cross-origin',
+    // Everything here is public, and a picture may also be shown elsewhere, as in a preview.
+    crossOriginResourcePolicy: 'cross-origin',
     // Only a server that knows it is behind TLS may promise TLS.
     strictTransportSecurity: false,
   }),
 );
-app.route(
-  '/',
-  createApp(
-    new SqliteStore(DATA),
-    new Upstream(CACHE, CACHE_LIMIT),
-    readOperator(process.env.ATLAS_OPERATOR),
-  ),
-);
+const store = new SqliteStore(DATA);
+const operator = readOperator(process.env.ATLAS_OPERATOR);
+const upstream = new Upstream(CACHE, CACHE_LIMIT);
+const api = createApp(store, upstream, operator);
 
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -62,21 +61,38 @@ const MIME: Record<string, string> = {
   '.webmanifest': 'application/manifest+json',
 };
 
-/** In production the same process serves the web app; every unknown path is the app itself. */
-app.get('*', async (c) => {
+/** In production the same process serves the web app. Its files have an ending, the app has not. */
+app.get('*', async (c, next) => {
   const file = path.normalize(path.join(WEB, decodeURIComponent(c.req.path)));
   const mime = MIME[path.extname(file)];
-  if (mime && file.startsWith(WEB + path.sep) && existsSync(file)) {
-    const immutable = file.includes(`${path.sep}assets${path.sep}`);
-    return sendFile(c, file, mime, {
-      'Cache-Control': immutable ? 'public, max-age=31536000, immutable' : 'no-cache',
-    });
-  }
-  const index = path.join(WEB, 'index.html');
-  if (c.req.path.startsWith('/v1/') || !existsSync(index))
-    return c.json({ error: 'not found' }, 404);
-  return c.html(await readFile(index, 'utf8'), 200, { 'Cache-Control': 'no-cache' });
+  if (
+    !mime ||
+    mime.startsWith('text/html') ||
+    !file.startsWith(WEB + path.sep) ||
+    !existsSync(file)
+  )
+    return next();
+  const immutable = file.includes(`${path.sep}assets${path.sep}`);
+  return sendFile(c, file, mime, {
+    'Cache-Control': immutable ? 'public, max-age=31536000, immutable' : 'public, max-age=86400',
+  });
 });
+app.get('/atlas', async (c) => {
+  const index = path.join(WEB, 'index.html');
+  if (!existsSync(index)) return c.text('The web app has not been built. Run: npm run build', 503);
+  const html = (await readFile(index, 'utf8')).replaceAll('https://yesterglobe.org', originOf(c));
+  return c.html(html, 200, { 'Cache-Control': 'no-cache' });
+});
+app.all('/v1/*', (c) => api.fetch(c.req.raw));
+for (const page of ['/legal', '/openapi.json']) app.get(page, (c) => api.fetch(c.req.raw));
+/** Everything else is a page to read, or a page that says that there is none. */
+const site = createSite(store, {
+  root: ROOT,
+  web: WEB,
+  legal: operator !== null,
+  pictures: (name, width) => upstream.picture(name, width),
+});
+app.all('*', (c) => site.fetch(c.req.raw));
 
 serve({ fetch: app.fetch, port: PORT, hostname: process.env.HOST ?? '127.0.0.1' }, ({ port }) => {
   console.log(`Yesterglobe on http://localhost:${port}`);
