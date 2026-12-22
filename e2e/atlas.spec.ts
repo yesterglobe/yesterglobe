@@ -88,7 +88,8 @@ test('a record leads to its page and to the form for corrections', async ({ page
 test('names on the map give way to the list of events', async ({ page }) => {
   await open(page, '#t=1648-05-01&s=9000&at=48,30,3.1');
   const list = page.getByRole('region', { name: 'Zu dieser Zeit' }).getByRole('list');
-  await expect(list.getByRole('listitem')).not.toHaveCount(0);
+  // It takes a few frames, and without a graphics card each can last more than a second.
+  await expect(list.getByRole('listitem')).not.toHaveCount(0, { timeout: 40_000 });
   const names = () =>
     list.evaluate((element) => {
       const { left, top, right, bottom } = element.getBoundingClientRect();
