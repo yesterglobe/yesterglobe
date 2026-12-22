@@ -109,6 +109,18 @@ test('the story runs and can be left', async ({ page }) => {
   await expect(page.locator('.story')).toHaveCount(0);
 });
 
+test('one story leads to the next', async ({ page }) => {
+  await open(page);
+  await page.getByRole('button', { name: /Wie der Zweite Weltkrieg begann/ }).click();
+  await page.locator('.progress button').last().click();
+  await expect(page.getByRole('heading', { name: 'Ein Land wird ausgelöscht' })).toBeVisible();
+  await page.getByRole('button', { name: 'Wie es weiterging' }).click();
+  await expect(page.getByRole('heading', { name: 'Acht Monate Warten' })).toBeVisible();
+  await page.locator('.progress button').nth(8).click();
+  await expect(page.getByRole('heading', { name: 'Dünkirchen' })).toBeVisible();
+  await expect.poll(() => now(page)).toBeGreaterThan(day(1940, 5, 26));
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();

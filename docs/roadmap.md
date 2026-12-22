@@ -2,11 +2,6 @@
 
 What could come next, roughly in order. Bigger ideas have their own plan. Take something, or add to it.
 
-## In progress
-
-- [ ] **The campaign in the west, 1940**: front from dated places, about 50 events, movements, the divided
-      France, and the story "How France fell"
-
 ## Next
 
 - [ ] **The stories speak**: voice and captions for the existing stories, without any language model.
@@ -17,6 +12,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       Berlin Wall
 - [ ] **Look at the imported events**: 1,421 titles from Wikidata, some politically contested, none reviewed one
       by one
+- [ ] **Better sources for 1940**: 63 of the 220 places on the front rest on one source, ten of them on a private
+      chronicle. Seven events have no picture
 - [ ] **Second sources**: about half of the curated records on 1939 and all milestones rest on Wikipedia alone
 
 ## Later
@@ -25,7 +22,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **[Connections, graphs and discovery](plans/connections.md)**: could a graph database or another kind of
       storage link events better, help people search and even support research with AI? Needs deep research
       first: what exists, what historians need, what it would bring to everyone else
-- [ ] **The rest of the Second World War**, campaign by campaign
+- [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, the west 1940. Missing for
+      1940: Norway as a front, the air war over Britain, Italy in Africa and Greece
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in

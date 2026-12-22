@@ -31,7 +31,8 @@ For production, `npm run build` and then `npm start` serve everything from one p
 | `weather-1939-09`     | Clouds, rain and wind, September 1939                         | NOAA 20CRv3       | CC BY 4.0 |
 | `weather-1940-05`     | The same for May and June 1940                                | NOAA 20CRv3       | CC BY 4.0 |
 
-September 1939 is the showcase. It shows how detailed the atlas can become for any other time.
+September 1939 and the summer of 1940 are the showcase. They show how detailed the atlas can become for
+any other time.
 
 ## How it fits together
 
