@@ -57,6 +57,13 @@ const FRANCE: Scene = {
   zoom: 5.5,
   pitch: 35,
 };
+const NORWAY: Scene = {
+  t: fromCivil(1940, 4, 26),
+  span: 40,
+  center: [12.5, 63.2],
+  zoom: 4.6,
+  pitch: 25,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -69,6 +76,11 @@ const STORIES = {
     scene: POLAND,
     de: ['Wie der Krieg begann', '1936–1939'],
     en: ['How the war began', '1936–1939'],
+  },
+  'ww2-norway-says-no': {
+    scene: NORWAY,
+    de: ['Norwegen sagt Nein', '1940'],
+    en: ['Norway says no', '1940'],
   },
   'ww2-how-france-fell': {
     scene: FRANCE,
