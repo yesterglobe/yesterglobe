@@ -109,6 +109,9 @@ export function Search({ onClose }: { onClose: () => void }) {
         <Icon name="search" size={22} />
         <input
           type="text"
+          role="combobox"
+          aria-expanded={choices.length > 0}
+          aria-autocomplete="list"
           value={text}
           placeholder={t.searchHint}
           aria-label={t.searchHint}

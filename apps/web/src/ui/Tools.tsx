@@ -30,7 +30,7 @@ export function Tools({ onAbout }: { onAbout: () => void }) {
               type="button"
               className="icon"
               aria-pressed={layers[name] && !off}
-              aria-disabled={off}
+              data-off={off || undefined}
               data-tip={off ? t.weatherOff : t[name]}
               aria-label={off ? t.weatherOff : t[name]}
               onClick={() => {

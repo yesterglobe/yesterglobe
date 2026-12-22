@@ -1,21 +1,38 @@
-import { parseSpan } from '@atlas/chronology';
-import type { RecordDetail } from '@atlas/format';
+import { type Instant, type Locale, parseSpan } from '@atlas/chronology';
+import type { ComponentData, RecordDetail } from '@atlas/format';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { LayerName } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
 import { useAtlas, useLocale } from './context.ts';
 import { Icon } from './icons.tsx';
 
+type Step = NonNullable<ComponentData['story']>['steps'][number];
+
+/** Seconds before time starts to run, while the camera is on its way. */
+const ARRIVE = 1.5;
+/** Words that people read in a second, on the slow side. */
+const READING = 2.9;
+
+function bounds(step: Step): { start: Instant; end: Instant } {
+  const span = parseSpan(step.time);
+  const start = span.start.earliest;
+  return { start, end: span.end?.latest ?? start + 1 };
+}
+
+/** How long a page stays after its stretch of time has passed: long enough to finish reading. */
+function rest(step: Step, locale: Locale): number {
+  const words = (step.text[locale] ?? step.text.en ?? '').split(/\s+/).length;
+  return Math.max(3, words / READING - step.seconds - ARRIVE);
+}
+
 /** A guided story: each step moves the camera, then lets a stretch of time run. */
 export function Story({ id, onExit }: { id: string; onExit: () => void }) {
   const atlas = useAtlas();
-  const { t, tr } = useLocale();
+  const { t, tr, locale } = useLocale();
   const [detail, setDetail] = useState<RecordDetail | null>(null);
   const [index, setIndex] = useState(0);
   const [running, setRunning] = useState(true);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
-  const wants = useRef(running);
-  wants.current = running;
 
   useEffect(() => {
     api.record(id).then(setDetail, onExit);
@@ -30,11 +47,27 @@ export function Story({ id, onExit }: { id: string; onExit: () => void }) {
     setIndex(Math.max(0, i));
   }, []);
 
+  const turn = useCallback(() => {
+    if (last) setRunning(false);
+    else setIndex((i) => i + 1);
+  }, [last]);
+
+  /** Lets time run from here to the end of the step, waits for the reader, then turns the page. */
+  const run = useCallback(
+    (from: Instant) => {
+      if (!step) return;
+      const { start, end } = bounds(step);
+      const seconds = (step.seconds * (end - from)) / (end - start);
+      atlas.clock.glide(from, end, seconds, () => {
+        timer.current = setTimeout(turn, rest(step, locale) * 1000);
+      });
+    },
+    [atlas, step, turn, locale],
+  );
+
   useEffect(() => {
     if (!step) return;
-    const span = parseSpan(step.time);
-    const start = span.start.earliest;
-    const end = span.end?.latest ?? start + 1;
+    const { start, end } = bounds(step);
     atlas.select(null);
     atlas.marks.highlight = step.focus ?? null;
     if (step.layers) {
@@ -53,16 +86,22 @@ export function Story({ id, onExit }: { id: string; onExit: () => void }) {
       },
       3.2,
     );
-    timer.current = setTimeout(() => {
-      atlas.clock.glide(start, end, step.seconds, () => {
-        timer.current = setTimeout(() => {
-          if (wants.current && !last) setIndex((i) => i + 1);
-          else setRunning(false);
-        }, 3200);
-      });
-    }, 1500);
-    return () => clearTimeout(timer.current);
-  }, [atlas, step, last]);
+    setRunning(true);
+  }, [atlas, step]);
+
+  useEffect(() => {
+    if (!running || !step) return;
+    const { start, end } = bounds(step);
+    const now = atlas.clock.now;
+    // The camera gets a head start when the step begins, but not when it resumes.
+    if (now >= end - 1e-6) timer.current = setTimeout(turn, 600);
+    else if (now > start + 1e-6) run(now);
+    else timer.current = setTimeout(() => run(start), ARRIVE * 1000);
+    return () => {
+      clearTimeout(timer.current);
+      atlas.clock.pause();
+    };
+  }, [atlas, step, running, run, turn]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -88,7 +127,12 @@ export function Story({ id, onExit }: { id: string; onExit: () => void }) {
             aria-label={`${t.chapter} ${i + 1}: ${tr(s.heading)}`}
             aria-current={i === index ? 'step' : undefined}
             data-state={i < index ? 'done' : i === index ? 'now' : 'next'}
-            style={{ '--seconds': `${step.seconds + 1.5}s` } as React.CSSProperties}
+            style={
+              {
+                '--seconds': `${ARRIVE + step.seconds + rest(step, locale)}s`,
+                '--run': running ? 'running' : 'paused',
+              } as React.CSSProperties
+            }
             onClick={() => go(i)}
           />
         ))}
@@ -118,11 +162,7 @@ export function Story({ id, onExit }: { id: string; onExit: () => void }) {
           className="icon"
           aria-label={running ? t.pause : t.play}
           title={running ? t.pause : t.play}
-          onClick={() => {
-            setRunning(!running);
-            if (running) atlas.clock.pause();
-            else if (!last) go(index + 1);
-          }}
+          onClick={() => setRunning(!running)}
         >
           <Icon name={running ? 'pause' : 'play'} />
         </button>

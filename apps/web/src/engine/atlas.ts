@@ -22,6 +22,7 @@ import { MarkLayer } from './layers/marks.ts';
 import { MovementLayer } from './layers/movements.ts';
 import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
+import { Quality } from './quality.ts';
 import { createStyle, paintEra } from './style.ts';
 
 setWorkerUrl(workerUrl);
@@ -95,6 +96,7 @@ export class Atlas {
   #frame: Frame;
   #last = performance.now();
   #labelsDue = 0;
+  #quality = new Quality(window.devicePixelRatio);
   #stale = { states: true, marks: true };
   #loaded = new Set<string>();
   #fronts: { pack: Awaited<ReturnType<typeof api.pack<FrontMeta>>>; meta: FrontMeta }[] = [];
@@ -171,6 +173,7 @@ export class Atlas {
       minZoom: 0.6,
       maxZoom: 10.5,
       maxPitch: 70,
+      pixelRatio: this.#quality.best,
       attributionControl: false,
       renderWorldCopies: false,
       fadeDuration: 250,
@@ -408,7 +411,8 @@ export class Atlas {
   #tick = (at: number): void => {
     if (!this.#running) return;
     requestAnimationFrame(this.#tick);
-    const dt = Math.min(0.1, Math.max(0, (at - this.#last) / 1000));
+    const elapsed = Math.max(0, (at - this.#last) / 1000);
+    const dt = Math.min(0.1, elapsed);
     this.#last = at;
     const { start, end } = this.window.get();
     if (this.autoRate.get() && !this.#showcase) {
@@ -442,7 +446,10 @@ export class Atlas {
       this.#applyEra(false);
       this.#updateLabels();
     }
-    if (animating) this.map.triggerRepaint();
+    if (!animating) return;
+    const ratio = this.#quality.measure(elapsed);
+    if (ratio !== null) this.map.setPixelRatio(ratio);
+    this.map.triggerRepaint();
   };
 
   #turn(dt: number): void {

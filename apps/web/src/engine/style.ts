@@ -180,7 +180,8 @@ function layers(c: Colors): LayerSpecification[] {
       id: 'label-state',
       type: 'symbol',
       source: 'states',
-      filter: ['<=', ['get', 'min'], ['zoom']],
+      // Filters only see whole zoom levels, so this lets in what may appear before the next one.
+      filter: ['<=', ['get', 'min'], ['+', ['zoom'], 1]],
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [`${SANS} SemiBold`, SANS],
@@ -194,7 +195,7 @@ function layers(c: Colors): LayerSpecification[] {
       },
       paint: {
         'text-color': c.ink,
-        'text-opacity': 0.88,
+        'text-opacity': stateOpacity(),
         'text-halo-color': 'rgba(8, 11, 15, 0.55)',
         'text-halo-width': 1.4,
         'text-halo-blur': 1.2,
@@ -295,6 +296,20 @@ function stateSize(): ExpressionSpecification {
   return [
     'interpolate',
     ['exponential', 2],
+    ['zoom'],
+    ...stops.flat(),
+  ] as unknown as ExpressionSpecification;
+}
+
+/** Fades a name in once the territory is large enough on screen to carry it. */
+function stateOpacity(): ExpressionSpecification {
+  const stops = Array.from({ length: 45 }, (_, i) => i / 4).map((z) => [
+    z,
+    ['case', ['<=', ['get', 'min'], z], 0.88, 0],
+  ]);
+  return [
+    'interpolate',
+    ['linear'],
     ['zoom'],
     ...stops.flat(),
   ] as unknown as ExpressionSpecification;

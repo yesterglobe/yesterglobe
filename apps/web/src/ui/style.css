@@ -250,7 +250,7 @@ a:hover {
   height: 2px;
   background: var(--red);
 }
-.tools .icon[aria-disabled="true"] {
+.tools .icon[data-off] {
   opacity: 0.6;
 }
 .lang {
@@ -679,6 +679,7 @@ a:hover {
 }
 .progress button[data-state="now"]::after {
   animation: fill var(--seconds) linear forwards;
+  animation-play-state: var(--run);
 }
 @keyframes fill {
   to {
