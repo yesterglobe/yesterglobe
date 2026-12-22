@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:varus-battle",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Varusschlacht",
+    "en": "The Battle of the Teutoburg Forest"
+  },
+  "summary": {
+    "de": "Germanische Krieger unter Arminius locken drei Legionen in einen Hinterhalt und vernichten sie. Rom gibt das Land östlich des Rheins bald auf.",
+    "en": "Germanic warriors under Arminius lure three legions into an ambush and destroy them. Rome soon gives up the land east of the Rhine."
+  },
+  "time": "0009-09~",
+  "salience": 5,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q87779",
+    "wikipedia": {
+      "de": "Varusschlacht",
+      "en": "Battle of the Teutoburg Forest"
+    }
+  },
+  "sources": [
+    {
+      "title": "Suetonius, Lives of the Twelve Caesars (ToposText)",
+      "url": "https://topostext.org/work/202#Aug.23",
+      "locator": "Augustus 23"
+    },
+    {
+      "title": "Tacitus, Annals (ToposText)",
+      "url": "https://topostext.org/work/200#1.61",
+      "locator": "1.60–62"
+    },
+    {
+      "title": "Wikipedia (de): Varusschlacht",
+      "url": "https://de.wikipedia.org/wiki/Varusschlacht"
+    },
+    {
+      "title": "Wikipedia (en): Battle of the Teutoburg Forest",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.129, 52.408],
+      "name": {
+        "de": "Kalkriese",
+        "en": "Kalkriese"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Arminius war Cherusker, hatte im römischen Heer gedient und besaß das Bürgerrecht. Der Statthalter Varus vertraute ihm. Auf dem Marsch durch enges, sumpfiges Gelände fielen Arminius und seine Verbündeten über die lange Kolonne her. Nach mehreren Tagen lebte kaum noch jemand. Varus stürzte sich in sein Schwert.\n\nSueton erzählt, Augustus habe den Kopf gegen die Tür geschlagen und gerufen: „Quinctilius Varus, gib mir meine Legionen zurück!“ Spätere Feldzüge brachten Rom über den Rhein, aber es blieb nicht dort.",
+        "en": "Arminius was a Cheruscan, had served in the Roman army and held citizenship. The governor Varus trusted him. On the march through narrow, marshy ground Arminius and his allies fell upon the long column. After several days hardly anyone was alive. Varus threw himself on his sword.\n\nSuetonius says that Augustus beat his head against the door and cried: “Quinctilius Varus, give me back my legions!” Later campaigns took Rome across the Rhine again, but it did not stay."
+      },
+      "note": {
+        "de": "Die Funde von Kalkriese bei Osnabrück passen gut zur Schlacht, ein endgültiger Beweis fehlt. Im 19. Jahrhundert machten Nationalisten aus Arminius „Hermann“, den Befreier eines Deutschlands, das es damals nicht gab.",
+        "en": "The finds at Kalkriese near Osnabrück fit the battle well, final proof is missing. In the 19th century nationalists turned Arminius into “Hermann”, the liberator of a Germany that did not exist at the time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Epitaph des Marcus Caelius.JPG",
+        "caption": {
+          "de": "Grabstein des Marcus Caelius, der im Krieg des Varus fiel. Neben ihm stehen zwei seiner Freigelassenen.",
+          "en": "Tombstone of Marcus Caelius, who fell in the war of Varus. Beside him are two of his freedmen."
+        },
+        "credit": "Agnete",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:roman-empire",
+        "low": 15000,
+        "high": 20000
+      }
+    ]
+  }
+}

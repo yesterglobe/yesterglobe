@@ -1,5 +1,5 @@
 import { type Instant, type Locale, parseSpan } from '@atlas/chronology';
-import type { ComponentData, RecordDetail, RecordSummary } from '@atlas/format';
+import type { ComponentData, RecordDetail } from '@atlas/format';
 import { page, type Script, type Sentence } from '@atlas/speech';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { LayerName } from '../engine/atlas.ts';
@@ -32,12 +32,10 @@ function rest(step: Step, locale: Locale): number {
 /** A guided story: each step moves the camera, then lets a stretch of time run. */
 export function Story({
   id,
-  next,
   onOpen,
   onExit,
 }: {
   id: string;
-  next: RecordSummary | undefined;
   onOpen: (id: string) => void;
   onExit: () => void;
 }) {
@@ -55,6 +53,10 @@ export function Story({
   const steps = detail?.record.components.story?.steps ?? [];
   const step = steps[index];
   const last = index >= steps.length - 1;
+  const next = detail?.related.find(
+    ({ type, direction, record }) =>
+      type === 'follows' && direction === 'in' && record.has.includes('story'),
+  )?.record;
 
   const parts = useMemo(
     () => (step ? page(tr(step.heading), tr(step.text), locale) : []),

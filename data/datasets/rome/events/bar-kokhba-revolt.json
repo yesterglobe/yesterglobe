@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:bar-kokhba-revolt",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Bar-Kochba-Aufstand",
+    "en": "The Bar Kokhba revolt"
+  },
+  "summary": {
+    "de": "Judäa erhebt sich ein letztes Mal gegen Rom. Der Krieg entvölkert das Land, und die Römer nennen es fortan Syria Palaestina.",
+    "en": "Judaea rises against Rome one last time. The war empties the land, and the Romans rename it Syria Palaestina."
+  },
+  "time": {
+    "start": "0132",
+    "end": "0136~"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q334502",
+    "wikipedia": {
+      "de": "Bar-Kochba-Aufstand",
+      "en": "Bar Kokhba Revolt"
+    }
+  },
+  "sources": [
+    {
+      "title": "Historia Augusta, Hadrian (ToposText)",
+      "url": "https://topostext.org/work/232#14",
+      "locator": "14"
+    },
+    {
+      "title": "Wikipedia (de): Bar-Kochba-Aufstand",
+      "url": "https://de.wikipedia.org/wiki/Bar-Kochba-Aufstand"
+    },
+    {
+      "title": "Wikipedia (en): Bar Kokhba Revolt",
+      "url": "https://en.wikipedia.org/wiki/Bar_Kokhba_Revolt"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.089, 31.736],
+      "name": {
+        "de": "Judäa",
+        "en": "Judaea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hadrian wollte auf den Trümmern Jerusalems eine römische Stadt bauen, mit einem Tempel für Jupiter. Unter Simon bar Kochba kämpften die Aufständischen aus Höhlen und Gängen heraus und hielten für gut drei Jahre einen eigenen Staat. Sie prägten Münzen mit dem Bild des zerstörten Tempels.\n\nRom schickte ein riesiges Heer. Cassius Dio schreibt, 985 Dörfer seien zerstört und 580.000 Männer in Kämpfen getötet worden, dazu unzählige durch Hunger und Krankheit. In Höhlen am Toten Meer fand man Briefe Bar Kochbas und die Papiere einer Frau namens Babatha, die dort Zuflucht gesucht hatte.",
+        "en": "Hadrian wanted to build a Roman city on the ruins of Jerusalem, with a temple to Jupiter. Under Simon bar Kokhba the rebels fought from caves and tunnels and held a state of their own for a good three years. They struck coins showing the destroyed Temple.\n\nRome sent a huge army. Cassius Dio writes that 985 villages were destroyed and 580,000 men killed in the fighting, with countless more dead of hunger and disease. In caves by the Dead Sea letters of Bar Kokhba were found, and the papers of a woman named Babatha who had sought refuge there."
+      },
+      "note": {
+        "de": "Dios Zahlen gelten als hoch, doch Grabungen bestätigen, dass sehr viele Orte untergingen. Als Auslöser nennt eine andere Quelle ein Verbot der Beschneidung.",
+        "en": "Dio’s figures are considered high, but excavations confirm that a great many places were wiped out. Another source names a ban on circumcision as the trigger."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Barkokhba-silver-tetradrachm.jpg",
+        "caption": {
+          "de": "Münze der Aufständischen. Sie zeigt den Tempel, den Rom sechzig Jahre zuvor zerstört hatte.",
+          "en": "Coin of the rebels. It shows the Temple that Rome had destroyed sixty years before."
+        },
+        "credit": "Classical Numismatic Group",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 580000,
+        "note": {
+          "de": "Angabe des Cassius Dio, von der Forschung angezweifelt.",
+          "en": "Figure given by Cassius Dio, doubted by scholars."
+        }
+      }
+    ]
+  }
+}

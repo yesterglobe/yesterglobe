@@ -37,11 +37,16 @@ export function when(
   return format(start, use, locale);
 }
 
-/** "1936–1939", or a single year. */
-export function years({ start, end }: Pick<RecordSummary, 'start' | 'end'>): string {
+/** "1936–1939", "753 BCE – 476", or a single year. */
+export function years(
+  { start, end }: Pick<RecordSummary, 'start' | 'end'>,
+  locale: Locale,
+): string {
   // The end is exclusive: a story that ends with the year must not reach into the next.
   const [first, last] = [toCivil(start).year, toCivil(end - 0.01).year];
-  return first === last ? String(first) : `${first}–${last}`;
+  const [from, to] = [formatYear(first, locale), formatYear(last, locale)];
+  if (first === last) return from;
+  return first > 0 ? `${from}–${to}` : `${from} – ${to}`;
 }
 
 export function toIso(t: Instant): string {
@@ -60,6 +65,12 @@ const YEAR_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
 const MONTH_STEPS = [1, 3, 6];
 const DAY_STEPS = [1, 2, 5, 10];
 
+/** Year and month of a count of months, which is negative before our era. */
+function monthOf(count: number): [year: number, month: number] {
+  const year = Math.floor(count / 12);
+  return [year, count - year * 12 + 1];
+}
+
 /** Round dates for a scale, at least `gap` pixels apart. */
 export function ticks(
   start: Instant,
@@ -77,9 +88,9 @@ export function ticks(
   if (days !== undefined) {
     const small = pixels >= 9 ? 1 : days;
     for (let m = first.year * 12 + first.month - 1; m <= last.year * 12 + last.month - 1; m++) {
-      const [year, month] = [Math.floor(m / 12), (m % 12) + 1];
+      const [year, month] = monthOf(m);
       const base = fromCivil(year, month);
-      const next = fromCivil(Math.floor((m + 1) / 12), ((m + 1) % 12) + 1);
+      const next = fromCivil(...monthOf(m + 1));
       for (let d = 0; base + d < next; d += small) {
         const t = base + d;
         if (t < start - 1 || t > end) continue;
@@ -87,7 +98,11 @@ export function ticks(
         const major = d % days === 0 && (d === 0 || next - t >= days * 0.7);
         const name = monthName(month, locale, true);
         const label =
-          d === 0 ? `${name} ${year}` : locale === 'de' ? `${d + 1}. ${name}` : `${d + 1} ${name}`;
+          d === 0
+            ? `${name} ${formatYear(year, locale)}`
+            : locale === 'de'
+              ? `${d + 1}. ${name}`
+              : `${d + 1} ${name}`;
         out.push({ t, label: major ? label : '', major });
       }
     }
@@ -96,7 +111,7 @@ export function ticks(
   const months = MONTH_STEPS.find((n) => n * 30.4 * pixels >= gap);
   if (months !== undefined) {
     for (let m = first.year * 12; m <= last.year * 12 + 11; m++) {
-      const [year, month] = [Math.floor(m / 12), (m % 12) + 1];
+      const [year, month] = monthOf(m);
       const t = fromCivil(year, month);
       const major = (month - 1) % months === 0;
       if (t >= start && t <= end && (major || 30.4 * pixels > 7)) {

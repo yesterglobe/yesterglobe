@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:eruption-of-vesuvius",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Ausbruch des Vesuvs",
+    "en": "Eruption of Vesuvius"
+  },
+  "summary": {
+    "de": "Asche und Glutlawinen begraben Pompeji und Herculaneum. Unter der Decke bleibt eine römische Stadt erhalten.",
+    "en": "Ash and glowing avalanches bury Pompeii and Herculaneum. Beneath the cover a Roman town is preserved."
+  },
+  "time": "0079",
+  "salience": 5,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q2411998",
+    "wikipedia": {
+      "de": "Vesuvausbruch 79 n. Chr.",
+      "en": "Eruption of Mount Vesuvius in 79 AD"
+    }
+  },
+  "sources": [
+    {
+      "title": "Pliny the Younger, Letters (ToposText)",
+      "url": "https://topostext.org/work/198#6.16",
+      "locator": "6.16, 6.20"
+    },
+    {
+      "title": "Wikipedia (de): Vesuvausbruch 79 n. Chr.",
+      "url": "https://de.wikipedia.org/wiki/Vesuvausbruch_79_n._Chr."
+    },
+    {
+      "title": "Wikipedia (en): Eruption of Mount Vesuvius in 79 AD",
+      "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.426, 40.821],
+      "name": {
+        "de": "Vesuv",
+        "en": "Vesuvius"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Gegen Mittag stieg über dem Berg eine Wolke auf, geformt wie eine Pinie. So beschrieb es Plinius der Jüngere, der als 17-Jähriger von der anderen Seite der Bucht zusah. Stundenlang fielen Bimssteine auf Pompeji, Dächer brachen ein. Am nächsten Morgen rasten heiße Gas- und Aschewolken durch die Straßen und töteten alle, die geblieben waren.\n\nPlinius’ Onkel, Befehlshaber der Flotte, fuhr mit Schiffen hinüber, um Menschen zu retten, und starb am Strand. In Pompeji und Herculaneum fand man bisher mehr als 1.500 Tote.",
+        "en": "Around midday a cloud rose over the mountain, shaped like an umbrella pine. That is how Pliny the Younger described it, who watched at the age of 17 from the other side of the bay. For hours pumice fell on Pompeii, roofs caved in. The next morning hot clouds of gas and ash raced through the streets and killed everyone who had stayed.\n\nPliny’s uncle, commander of the fleet, crossed over with ships to rescue people and died on the beach. So far more than 1,500 dead have been found in Pompeii and Herculaneum."
+      },
+      "note": {
+        "de": "In vielen Handschriften steht der 24. August. Eine Kohleinschrift, Herbstfrüchte und warme Kleidung sprechen für Ende Oktober.",
+        "en": "Many manuscripts give 24 August. A charcoal inscription, autumn fruit and warm clothing point to late October."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aerial image of Pompeii and Mount Vesuvius (view from the southeast).jpg",
+        "caption": {
+          "de": "Pompeji und der Vesuv heute.",
+          "en": "Pompeii and Vesuvius today."
+        },
+        "credit": "Carsten Steger",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 1500,
+        "note": {
+          "de": "Bisher gefundene Tote in Pompeji und Herculaneum.",
+          "en": "Dead found so far in Pompeii and Herculaneum."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "rome:a-day-in-pompeii"
+      }
+    ]
+  }
+}

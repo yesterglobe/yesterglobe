@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:battle-of-cannae",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht bei Cannae",
+    "en": "Battle of Cannae"
+  },
+  "summary": {
+    "de": "Hannibals kleineres Heer umfasst das größte, das Rom bis dahin aufgestellt hat, und vernichtet es an einem Tag.",
+    "en": "Hannibal’s smaller army surrounds the largest that Rome has raised so far and destroys it in a single day."
+  },
+  "time": "-0215-08-02",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q179591",
+    "wikipedia": {
+      "de": "Schlacht von Cannae",
+      "en": "Battle of Cannae"
+    }
+  },
+  "sources": [
+    {
+      "title": "Polybius, Histories (ToposText)",
+      "url": "https://topostext.org/work/129#3.113.1",
+      "locator": "3.107–117"
+    },
+    {
+      "title": "Livy, History of Rome (ToposText)",
+      "url": "https://topostext.org/work/142#22.49",
+      "locator": "22.44–49"
+    },
+    {
+      "title": "Wikipedia (de): Schlacht von Cannae",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Cannae"
+    },
+    {
+      "title": "Wikipedia (en): Battle of Cannae",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cannae"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.1328, 41.3064],
+      "name": {
+        "de": "Cannae",
+        "en": "Cannae"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:carthage",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Römer rückten dicht gedrängt gegen die Mitte der Karthager vor, und diese gab langsam nach. An den Seiten blieben Hannibals afrikanische Fußsoldaten stehen und schwenkten ein. Seine Reiter schlugen die römische Reiterei und griffen dann von hinten an. Die Eingeschlossenen konnten kaum noch die Waffen heben.\n\nZehntausende starben, darunter ein Konsul und viele Senatoren. Mehrere Städte im Süden liefen zu Hannibal über. Rom verhandelte trotzdem nicht. Es stellte neue Legionen auf und wich offenen Schlachten jahrelang aus.",
+        "en": "The Romans advanced in a dense mass against the Carthaginian centre, which slowly gave way. On the sides Hannibal’s African infantry stood firm and turned inwards. His cavalry beat the Roman horsemen and then attacked from behind. The men trapped inside could hardly raise their weapons.\n\nTens of thousands died, among them a consul and many senators. Several cities in the south went over to Hannibal. Rome still refused to negotiate. It raised new legions and avoided open battle for years."
+      },
+      "note": {
+        "de": "Polybios nennt rund 70.000 tote Römer und Verbündete, Livius etwa 48.000.",
+        "en": "Polybius gives about 70,000 Roman and allied dead, Livy about 48,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Death of Paulus Aemilius at the Battle of Cannae (Yale University Art Gallery scan).jpg",
+        "caption": {
+          "de": "Der Tod des Konsuls Aemilius Paullus bei Cannae. Gemälde von John Trumbull, 1773.",
+          "en": "The death of the consul Aemilius Paullus at Cannae. Painting by John Trumbull, 1773."
+        },
+        "credit": "John Trumbull",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:roman-republic",
+        "low": 48000,
+        "high": 70000
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "rome:hannibals-march"
+      }
+    ]
+  }
+}

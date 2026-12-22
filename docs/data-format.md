@@ -62,6 +62,8 @@ Positions are `[longitude, latitude]`.
 | `story`     | A guided tour through time and space               |
 | `x-…`       | Your experiment                                    |
 
+A story that `follows` another one is offered when that one ends.
+
 ### A front
 
 ```json

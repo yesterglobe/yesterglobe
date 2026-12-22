@@ -133,7 +133,9 @@ function sayEnglish(token: string, before: string, after: string): string {
       (_, a: string, b: string) => `${english.cardinal(Number(a))} point ${digits(b, english)}`,
     )
     .replace(/\d+/g, (n) =>
-      n.length === 4 ? english.year(Number(n)) : english.cardinal(Number(n)),
+      n.length === 4 || /^BCE?\b/.test(after)
+        ? english.year(Number(n))
+        : english.cardinal(Number(n)),
     );
 }
 

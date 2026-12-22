@@ -31,6 +31,7 @@ describe('scale', () => {
     ['a century', fromCivil(1900), fromCivil(2000)],
     ['a month', fromCivil(1939, 9), fromCivil(1939, 10)],
     ['a few days', fromCivil(1939, 9, 1), fromCivil(1939, 9, 4)],
+    ['a month before our era', fromCivil(-217, 6), fromCivil(-217, 7)],
   ])('labels %s without crowding', (_, start, end) => {
     const labels = ticks(start, end, 1200, 90, 'en').filter((t) => t.label);
     expect(labels.length).toBeGreaterThan(1);
@@ -49,9 +50,15 @@ describe('dates of records', () => {
 });
 
 describe('the period of a story', () => {
+  it('counts years before our era backwards', () => {
+    const [start, end] = [parseDate('-0752').earliest, parseDate('0476').latest];
+    expect(years({ start, end }, 'de')).toBe('753\u00a0v. Chr. – 476');
+    expect(years({ start, end }, 'en')).toBe('753\u00a0BCE – 476');
+  });
+
   it('names one year or two', () => {
     const start = parseDate('1936-01-20').earliest;
-    expect(years({ start, end: parseDate('1939-10-30').latest })).toBe('1936–1939');
-    expect(years({ start, end: parseDate('1936-12-31').latest })).toBe('1936');
+    expect(years({ start, end: parseDate('1939-10-30').latest }, 'de')).toBe('1936–1939');
+    expect(years({ start, end: parseDate('1936-12-31').latest }, 'de')).toBe('1936');
   });
 });

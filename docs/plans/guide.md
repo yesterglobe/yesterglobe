@@ -25,8 +25,8 @@ whole atlas 42 of about 1,550 events have a text we wrote.
 A guide on top of that has two choices: recite battles, or fill the gaps from the model's memory. The first
 is dull, the second gives up what the atlas stands for.
 
-→ Content comes first. A topic is offered only when the data can carry a tour. The first one needs about 60
-curated records on Rome.
+→ Content comes first. A topic is offered only when the data can carry a tour. Rome is the first one: since
+December 2026 it has 75 curated records with sources and a tour of its own (`data/datasets/rome`).
 
 ### 2. A model invents history, fluently
 
@@ -247,15 +247,15 @@ offered.
 
 Every phase is useful by itself, and the project can stop after any of them.
 
-|     | Phase                        | Contains                                                                                                            | Done when                                                      |
-| --- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| 0   | **The stories speak**        | Audio at build time, captions, big start button. No model, no key                                                   | Someone starts and follows a story with the text hidden        |
-| 1   | **Rome**                     | About 60 curated records, `simple` texts, one hand-written tour, `narration`, `cites` and `ask` in the format       | The tour is good enough to be the yardstick for generated ones |
-| 2   | **Tours on request**         | `packages/guide`, Anthropic and OpenAI-compatible adapters, checks, budget, test suite. Typed or tapped, for adults | The quality goals above are met                                |
-| 3   | **Questions in between**     | Interrupt, answer, carry on                                                                                         | Answers cite records and return to the tour                    |
-| 4   | **Listening**                | Whisper in the browser, vocabulary from the atlas, commands by voice                                                | Usable with children's voices, tested with children            |
-| 5   | **For children, officially** | Legal review, parents' information, provider contracts, safeguards required by the providers                        | A lawyer has seen it                                           |
-| 6   | **Free conversation**        | A realtime voice model, if 3 and 4 leave something to be desired                                                    | Only if tests show that it helps                               |
+|     | Phase                            | Contains                                                                                                            | Done when                                                      |
+| --- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| 0   | **The stories speak**            | Audio at build time, captions, big start button. No model, no key                                                   | Someone starts and follows a story with the text hidden        |
+| 1   | **Rome** (records and tour done) | About 60 curated records, `simple` texts, one hand-written tour, `narration`, `cites` and `ask` in the format       | The tour is good enough to be the yardstick for generated ones |
+| 2   | **Tours on request**             | `packages/guide`, Anthropic and OpenAI-compatible adapters, checks, budget, test suite. Typed or tapped, for adults | The quality goals above are met                                |
+| 3   | **Questions in between**         | Interrupt, answer, carry on                                                                                         | Answers cite records and return to the tour                    |
+| 4   | **Listening**                    | Whisper in the browser, vocabulary from the atlas, commands by voice                                                | Usable with children's voices, tested with children            |
+| 5   | **For children, officially**     | Legal review, parents' information, provider contracts, safeguards required by the providers                        | A lawyer has seen it                                           |
+| 6   | **Free conversation**            | A realtime voice model, if 3 and 4 leave something to be desired                                                    | Only if tests show that it helps                               |
 
 Phase 0 needs no decision about providers, helps people who cannot read right away, and shows whether listening
 to the atlas is any good at all.

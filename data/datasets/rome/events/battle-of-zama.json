@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:battle-of-zama",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht bei Zama",
+    "en": "Battle of Zama"
+  },
+  "summary": {
+    "de": "Scipio besiegt Hannibal in Nordafrika. Karthago verliert Flotte, Reich und das Recht, selbst Krieg zu führen.",
+    "en": "Scipio defeats Hannibal in North Africa. Carthage loses its fleet, its empire and the right to wage war on its own."
+  },
+  "time": "-0201-10~",
+  "salience": 4,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q200056",
+    "wikipedia": {
+      "de": "Schlacht von Zama",
+      "en": "Battle of Zama"
+    }
+  },
+  "sources": [
+    {
+      "title": "Polybius, Histories (ToposText)",
+      "url": "https://topostext.org/work/129#15.9.1",
+      "locator": "15.9–18"
+    },
+    {
+      "title": "Livy, History of Rome (ToposText)",
+      "url": "https://topostext.org/work/142#30.33",
+      "locator": "30.32–37"
+    },
+    {
+      "title": "Wikipedia (de): Schlacht von Zama",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Zama"
+    },
+    {
+      "title": "Wikipedia (en): Battle of Zama",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Zama"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.4492, 36.2989],
+      "name": {
+        "de": "Zama",
+        "en": "Zama"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-republic",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:carthage",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Statt Hannibal weiter durch Italien zu verfolgen, setzte Publius Cornelius Scipio nach Afrika über. Karthago rief Hannibal nach 15 Jahren zurück. Die Römer öffneten Gassen in ihren Reihen und ließen die Elefanten hindurchlaufen. Den Ausschlag gab die Reiterei des numidischen Königs Massinissa, die nun auf Roms Seite kämpfte.\n\nKarthago durfte keine Elefanten und nur noch zehn Kriegsschiffe besitzen und zahlte 50 Jahre lang, zusammen 10.000 Talente Silber. Rom war die stärkste Macht im westlichen Mittelmeer.",
+        "en": "Instead of chasing Hannibal further through Italy, Publius Cornelius Scipio crossed over to Africa. Carthage called Hannibal back after 15 years. The Romans opened lanes in their ranks and let the elephants run through. The cavalry of the Numidian king Masinissa, now fighting on Rome’s side, tipped the balance.\n\nCarthage was allowed no elephants and only ten warships, and paid for 50 years, 10,000 talents of silver in all. Rome was the strongest power in the western Mediterranean."
+      },
+      "note": {
+        "de": "Der genaue Ort des Schlachtfelds und der Tag sind nicht bekannt.",
+        "en": "The exact site of the battlefield and the day are not known."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Anghiari Master - The Battle of Zama - 65.2.1 - Minneapolis Institute of Arts.jpg",
+        "caption": {
+          "de": "Die Schlacht auf einer italienischen Truhe des 15. Jahrhunderts, mit Rittern statt Legionären.",
+          "en": "The battle on an Italian chest of the 15th century, with knights instead of legionaries."
+        },
+        "credit": "Master of the Battle of Anghiari",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "rome:battle-of-cannae"
+      }
+    ]
+  }
+}

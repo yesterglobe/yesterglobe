@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:colosseum",
+  "kind": "event.culture.building",
+  "title": {
+    "de": "Das Kolosseum",
+    "en": "The Colosseum"
+  },
+  "summary": {
+    "de": "Kaiser Titus eröffnet das größte Amphitheater der Welt mit Spielen von 100 Tagen. Gebaut wurde es mit der Beute aus Jerusalem.",
+    "en": "Emperor Titus opens the largest amphitheatre in the world with games lasting 100 days. It was built with the spoils of Jerusalem."
+  },
+  "time": "0080",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q10285",
+    "wikipedia": {
+      "de": "Kolosseum",
+      "en": "Colosseum"
+    }
+  },
+  "sources": [
+    {
+      "title": "Suetonius, Lives of the Twelve Caesars (ToposText)",
+      "url": "https://topostext.org/work/202#Tit.7",
+      "locator": "Titus 7"
+    },
+    {
+      "title": "Parco archeologico del Colosseo: The Colosseum",
+      "url": "https://colosseo.it/en/area/the-colosseum/"
+    },
+    {
+      "title": "Wikipedia (de): Kolosseum",
+      "url": "https://de.wikipedia.org/wiki/Kolosseum"
+    },
+    {
+      "title": "Wikipedia (en): Colosseum",
+      "url": "https://en.wikipedia.org/wiki/Colosseum"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4922, 41.8902],
+      "name": {
+        "de": "Rom",
+        "en": "Rome"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Vespasian ließ die Arena dort errichten, wo Nero seinen privaten See angelegt hatte. Das war eine Botschaft: Der Platz gehört wieder dem Volk. 50.000 und mehr Menschen fanden Platz, streng nach Rang, die Frauen und Armen ganz oben. Durch 80 Eingänge füllte und leerte sich der Bau in kurzer Zeit.\n\nMorgens hetzte man Tiere, mittags wurden Verurteilte hingerichtet, nachmittags kämpften Gladiatoren. Zur Eröffnung sollen 9.000 Tiere getötet worden sein. Der Eintritt war frei. Das Töten war Unterhaltung und zugleich eine Vorführung kaiserlicher Macht.",
+        "en": "Vespasian had the arena built where Nero had laid out his private lake. That was a message: the place belongs to the people again. 50,000 people and more found a seat, strictly by rank, with women and the poor at the very top. Through 80 entrances the building filled and emptied in a short time.\n\nIn the morning animals were hunted, at noon convicts were executed, in the afternoon gladiators fought. At the opening 9,000 animals are said to have been killed. Entry was free. The killing was entertainment and at the same time a display of imperial power."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Colosseo 2020.jpg",
+        "caption": {
+          "de": "Das Kolosseum. Ein großer Teil der Außenmauer fehlt, ihre Steine wurden in anderen Häusern verbaut.",
+          "en": "The Colosseum. A large part of the outer wall is missing, its stones were used in other buildings."
+        },
+        "credit": "FeaturedPics",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "caused-by",
+        "to": "rome:destruction-of-jerusalem"
+      }
+    ]
+  }
+}

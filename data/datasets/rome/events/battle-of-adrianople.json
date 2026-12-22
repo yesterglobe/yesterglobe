@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:battle-of-adrianople",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht von Adrianopel",
+    "en": "Battle of Adrianople"
+  },
+  "summary": {
+    "de": "Die aufständischen Goten vernichten das Heer des Ostens. Kaiser Valens fällt, seine Leiche wird nie gefunden.",
+    "en": "The rebel Goths destroy the army of the east. Emperor Valens falls, his body is never found."
+  },
+  "time": "0378-08-09",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q192473",
+    "wikipedia": {
+      "de": "Schlacht von Adrianopel (378)",
+      "en": "Battle of Adrianople"
+    }
+  },
+  "sources": [
+    {
+      "title": "Ammianus Marcellinus, History (ToposText)",
+      "url": "https://topostext.org/work/493#31.13.1",
+      "locator": "31.12–13"
+    },
+    {
+      "title": "Zosimus, New History (ToposText)",
+      "url": "https://topostext.org/work/740#4.24",
+      "locator": "4.22–24"
+    },
+    {
+      "title": "Wikipedia (de): Schlacht von Adrianopel (378)",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Adrianopel_(378)"
+    },
+    {
+      "title": "Wikipedia (en): Battle of Adrianople",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.555, 41.81],
+      "name": {
+        "de": "Adrianopel",
+        "en": "Adrianople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Valens wollte den Sieg nicht mit seinem Neffen Gratian teilen, der mit Verstärkung unterwegs war. Er griff an einem heißen Augusttag nach langem Marsch die Wagenburg der Goten an. Da kehrte ihre Reiterei zurück und fiel den Römern in die Seite. Eingeklemmt und erschöpft starben etwa zwei Drittel des Heeres.\n\nAmmianus verglich die Niederlage mit Cannae. 382 schloss Kaiser Theodosius Frieden. Die Goten durften im Reich bleiben, unter eigenen Anführern, und dienten im Heer.",
+        "en": "Valens did not want to share the victory with his nephew Gratian, who was on his way with reinforcements. On a hot August day, after a long march, he attacked the Goths’ ring of wagons. Then their cavalry returned and struck the Romans in the flank. Wedged together and exhausted, about two thirds of the army died.\n\nAmmianus compared the defeat to Cannae. In 382 Emperor Theodosius made peace. The Goths were allowed to stay in the empire under their own leaders and served in the army."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "INC-3015-a Солид. Валент II. Ок. 364 г. (аверс).png",
+        "caption": {
+          "de": "Kaiser Valens auf einer Goldmünze.",
+          "en": "Emperor Valens on a gold coin."
+        },
+        "credit": "International Numismatic Club",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "caused-by",
+        "to": "rome:goths-cross-the-danube"
+      }
+    ]
+  }
+}

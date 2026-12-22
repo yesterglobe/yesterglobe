@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:emperor-valerian-captured",
+  "kind": "event.battle",
+  "title": {
+    "de": "Ein Kaiser in Gefangenschaft",
+    "en": "An emperor in captivity"
+  },
+  "summary": {
+    "de": "Der Perserkönig Schapur I. besiegt bei Edessa ein römisches Heer und nimmt Kaiser Valerian gefangen. Das hat es noch nie gegeben.",
+    "en": "The Persian king Shapur I defeats a Roman army near Edessa and captures Emperor Valerian. This has never happened before."
+  },
+  "time": "0260",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1165502",
+    "wikipedia": {
+      "de": "Schlacht von Edessa",
+      "en": "Battle of Edessa"
+    }
+  },
+  "sources": [
+    {
+      "title": "Inscription of Shapur I (ToposText)",
+      "url": "https://topostext.org/work/561#20",
+      "locator": "18–22"
+    },
+    {
+      "title": "Wikipedia (de): Schlacht von Edessa",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Edessa"
+    },
+    {
+      "title": "Wikipedia (en): Battle of Edessa",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edessa"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [38.792, 37.158],
+      "name": {
+        "de": "Edessa",
+        "en": "Edessa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sasanian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Osten war mit den Sassaniden ein starker Gegner entstanden. Schapur ließ seinen Sieg in Stein hauen: Auf Felsreliefs im Iran steht der gefangene Kaiser vor seinem Pferd. In einer Inschrift rühmte er sich, 70.000 Mann geschlagen zu haben. Valerian kam nie zurück.\n\nDas Reich zerbrach beinahe. In Gallien rief sich ein Feldherr zum eigenen Kaiser aus, im Osten übernahm die Handelsstadt Palmyra die Verteidigung. Rom selbst baute sich nach Jahrhunderten wieder eine Stadtmauer.",
+        "en": "In the east a strong opponent had arisen, the Sasanians. Shapur had his victory carved in stone: on rock reliefs in Iran the captive emperor stands before his horse. In an inscription he boasted of having beaten 70,000 men. Valerian never returned.\n\nThe empire almost broke apart. In Gaul a general made himself emperor of his own realm, in the east the trading city of Palmyra took over the defence. Rome itself built a city wall again after centuries."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Naghsh-e rostam, Irán, 2016-09-24, DD 12.jpg",
+        "caption": {
+          "de": "Der Sieger lässt es in den Fels hauen: Schapur zu Pferd, vor ihm die besiegten Römer. Naqsch-e Rostam im heutigen Iran.",
+          "en": "The victor has it carved into the rock: Shapur on horseback, before him the defeated Romans. Naqsh-e Rostam in today’s Iran."
+        },
+        "credit": "Diego Delso",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

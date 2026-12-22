@@ -30,6 +30,11 @@ describe('English', () => {
     ['Almost 1.5 million soldiers.', 'Almost one point five million soldiers.'],
     ['At least 10,000 dead.', 'At least ten thousand dead.'],
     ['In 1905 and 2001.', 'In nineteen oh five and two thousand and one.'],
+    [
+      'In 753 BCE, 202 BCE and 44 BCE.',
+      'In seven fifty-three BCE, two oh two BCE and forty-four BCE.',
+    ],
+    ['All 276 people live.', 'All two hundred and seventy-six people live.'],
   ])('%s', (written, spoken) => expect(say(written, 'en')).toEqual([spoken]));
 });
 
