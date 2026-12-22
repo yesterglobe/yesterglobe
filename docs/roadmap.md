@@ -22,7 +22,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, for 1940 Norway, the
       west, the air war over Britain and Italy in Africa and Greece, and for 1941 the Balkans, Crete and Africa
       until June. Next: the invasion of the Soviet Union, with borders by day after 21 June 1941. The yearly
-      ones show Northern Transylvania as Romanian although it was Hungarian until 1944
+      ones show Northern Transylvania as Romanian although it was Hungarian until 1944, and from May 1941 the
+      coast of Libya as German, Tobruk included
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in
