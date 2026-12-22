@@ -1,0 +1,39 @@
+# Contributing
+
+You do not need to program to improve the atlas. History lives in `data/datasets`, one JSON file per
+event.
+
+## Correct something
+
+1. Find the file. The web app shows the id of every record in its address, for example
+   `r=ww2:battle-of-wizna`, and the file has the same name.
+2. Change the value and add or replace the source that supports it.
+3. Run `npm run data:validate`. It names the file and the field if something is wrong.
+4. Open a pull request.
+
+Imported events (`world-events`) are overwritten by the next import. Put corrections for them into
+`corrections.json` in the same folder, with a reason.
+
+## Add something
+
+Copy a similar file and change it. Editors that know JSON Schema complete the fields if the file
+starts with `"$schema": "../../../schema/record.schema.json"`. The [data format](docs/data-format.md)
+explains every part.
+
+## Rules for content
+
+- **Every curated record needs a source** that a reader can open. Prefer research literature and
+  archives; Wikipedia is a start, not the goal.
+- **Write your own words.** Do not copy sentences from sources.
+- **Say what is uncertain.** Use `confidence` and `note`, give ranges for numbers, and write `1450~`
+  if the year is approximate.
+- **German and English are required**, other languages are welcome.
+- **Name victims as people and crimes as crimes.** No glorification, no euphemisms from the time
+  without marking them.
+- **No looks in the data.** Colours, icons and animations belong to `data/presentation`.
+- Pictures must be on Wikimedia Commons under a free licence that also allows commercial use.
+
+## Change the code
+
+`npm run check` runs lint, types, tests and data validation. `npm run test:e2e` drives the app in a
+browser. Decisions that shape more than one package get a short record in `docs/adr`.

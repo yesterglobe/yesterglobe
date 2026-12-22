@@ -1,0 +1,114 @@
+# Architecture
+
+## The idea
+
+The product is the data, the app is one reader of it. So the data has to stay readable, correctable
+and free of assumptions about how it is shown. Everything else follows from that.
+
+```mermaid
+flowchart LR
+  subgraph repo [Git]
+    data["data/<br/>records, borders, weather"]
+  end
+  data --> compiler["compiler<br/>validate, derive, pack"]
+  ext["Wikidata, OpenHistoricalMap,<br/>Cliopatria, NOAA"] -. import .-> data
+  compiler --> build["build/atlas<br/>atlas.db + assets"]
+  build --> store["store<br/>AtlasStore"]
+  store --> api["api<br/>read-only HTTP"]
+  up["Wikipedia, Commons,<br/>terrain tiles"] -. cached .-> api
+  api --> engine["web/engine<br/>WebGL layers"]
+  engine --> ui["web/ui<br/>React"]
+```
+
+| Part                  | Knows                                            | Does not know            |
+| --------------------- | ------------------------------------------------ | ------------------------ |
+| `packages/chronology` | Calendars, precision, BCE                        | Anything about the atlas |
+| `packages/format`     | The shape of data and of what goes over the wire | Files, databases, HTTP   |
+| `packages/compiler`   | How to check, derive and pack data               | Who reads the result     |
+| `packages/store`      | How to answer "what happened here, then"         | HTTP                     |
+| `apps/api`            | HTTP, caching, upstream services                 | SQL                      |
+| `apps/web/src/engine` | Time, camera, WebGL                              | React                    |
+| `apps/web/src/ui`     | Text, controls, layout                           | WebGL                    |
+
+Dependencies only point upwards in this table.
+
+## Data: records and components
+
+A record is an identity: id, kind, title, time. What is known about it is said in **components** such as
+`place`, `track`, `advance`, `narrative` or `metrics`. An event with a place and a front is one record
+with two components, not a subclass of something.
+
+This is what makes the format grow. A new dimension is a new component. Old records stay valid,
+old readers skip what they do not know, and experiments can start under an `x-` name without
+asking anyone.
+
+Every claim can carry a `confidence`, its own `sources` and a `note`. Data says what happened and
+never how it looks. `data/presentation` maps kinds to colours, icons and effects.
+
+## Compile step
+
+`npm run data:build` turns `data/` into a folder that is never edited and can be thrown away:
+
+- **atlas.db**: SQLite with an R\*Tree over space and time and a full-text index.
+- **assets**: binary packs with a hash in their name, compressed once, cached forever.
+
+Three things are derived rather than stored:
+
+- **Borders.** All states of all times share one topology. A line between two states is stored once,
+  however many centuries it lasts. 5,400 years of borders fit into 1.3 MB, so the browser holds all
+  of them and never waits when time moves. See [ADR 3](adr/0003-one-topology-for-all-of-time.md).
+- **Fronts.** Nobody draws front lines. The data lists which place changed hands when, and the
+  compiler interpolates a surface of arrival times. The front is the line where arrival equals now.
+  See [ADR 2](adr/0002-fronts-from-dated-places.md).
+- **Precedence.** Where a precise dataset covers a state for a while, the coarser one steps back.
+  Datasets declare this with `priority`.
+
+## Runtime
+
+The API is read-only. It answers four questions (manifest, window, record, search) and serves
+assets. It also fetches terrain, pictures and article summaries from other services and caches them,
+so a visitor's browser never contacts a third party.
+
+The engine keeps one clock. Every frame it asks each layer to `update`, and layers that changed are
+drawn. A layer reads components and draws them; it does not know other layers or the interface. The
+interface subscribes to small observable values (`clock`, `selection`, `layers`) and sends commands
+(`visit`, `fly`, `select`).
+
+MapLibre provides the camera, the globe and the base map. All history is drawn by our own WebGL2
+layers inside its render loop:
+
+| Layer         | Reads            | Draws                                            |
+| ------------- | ---------------- | ------------------------------------------------ |
+| `territories` | territories pack | States in one pass, then borders in screen space |
+| `fronts`      | `advance`        | The front, its glow, earlier positions           |
+| `movements`   | `track`          | Growing ribbons with an arrow head               |
+| `marks`       | `place`          | Events as pulses, impacts, clashes               |
+| `weather`     | weather pack     | Clouds, rain and wind                            |
+| `atmosphere`  | nothing          | The rim of the globe and the stars               |
+
+## How to extend it
+
+**A new dimension, for example people walking through a city**
+
+1. Add a component to `packages/format/src/components`, with descriptions.
+2. Add records that use it.
+3. Write a layer in `apps/web/src/engine/layers` and list it in `atlas.ts`.
+
+The store, the API and the search need no change, because they pass components through.
+
+**A new kind of event**: one entry in `data/ontology/kinds.json` and one in
+`data/presentation/presentation.json`.
+
+**A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler.
+
+**Another database**: implement `AtlasStore` (seven methods).
+
+**Another client**, such as a museum screen or a school book: read the same API or `build/atlas`.
+
+## Limits known today
+
+- Borders before about 1800 are rough by nature, and `borders-world` simplifies them further.
+- `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
+- Front lines are interpolated. Between two documented places they are an estimate.
+- Everything is loaded for one planet at once. Very dense curated data for many regions will need
+  packs per region; the asset list in the manifest is made for that.

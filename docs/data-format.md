@@ -1,0 +1,95 @@
+# Data format
+
+A dataset is a folder in `data/datasets` with a `dataset.json` and the files it lists. The schemas in
+`data/schema` are generated from `packages/format`, which is the only definition.
+
+## A record
+
+```json
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-wizna",
+  "kind": "event.battle",
+  "title": { "de": "Schlacht bei Wizna", "en": "Battle of Wizna" },
+  "time": { "start": "1939-09-07", "end": "1939-09-10" },
+  "salience": 3,
+  "sources": [{ "title": "…", "url": "https://…", "locator": "p. 85" }],
+  "components": {
+    "place": { "at": [22.38, 53.19] }
+  }
+}
+```
+
+| Field        | Meaning                                                                                 |
+| ------------ | --------------------------------------------------------------------------------------- |
+| `id`         | Never changes. Other records refer to it.                                               |
+| `kind`       | A path from `data/ontology/kinds.json`. `event.battle.siege` is also an `event.battle`. |
+| `time`       | A date, or `start` and `end`.                                                           |
+| `salience`   | 5 changed the world and shows from far away, 1 matters locally.                         |
+| `confidence` | `documented`, `approximate`, `disputed`, `legendary` or `derived`.                      |
+| `links`      | Wikidata id and Wikipedia titles by language.                                           |
+| `sources`    | Where a reader can check it. Required for curated data.                                 |
+
+## Dates
+
+Dates follow EDTF, the extended form of ISO 8601.
+
+| Written                         | Means                                                        |
+| ------------------------------- | ------------------------------------------------------------ |
+| `1939`, `1939-09`, `1939-09-01` | Year, month, day. The atlas never shows more than you wrote. |
+| `1939-09-01T04:47+01:00`        | A minute, with the offset in force there.                    |
+| `-0043-03-15`                   | 15 March 44 BCE. There is a year 0, so 44 BCE is `-0043`.    |
+| `193X`, `19XX`                  | A decade, a century.                                         |
+| `0820~`, `0820?`                | Approximate, uncertain.                                      |
+
+Before 15 October 1582 dates are Julian, as in every history book. If a source gives an old-style date
+after that, add `"calendar": "julian"` to `time`.
+
+Positions are `[longitude, latitude]`.
+
+## Components
+
+| Component   | Says                                               |
+| ----------- | -------------------------------------------------- |
+| `place`     | Where it is, if it does not move                   |
+| `track`     | Where someone was when: armies, ships, travellers  |
+| `advance`   | Which places changed hands when; becomes a front   |
+| `parties`   | Who took part, and in which role                   |
+| `narrative` | What happened, in our own words                    |
+| `metrics`   | Numbers as ranges: `low`, `best`, `high`           |
+| `media`     | Files on Wikimedia Commons with credit and licence |
+| `relations` | `part-of`, `caused-by`, `follows`, `about`         |
+| `story`     | A guided tour through time and space               |
+| `x-…`       | Your experiment                                    |
+
+### A front
+
+```json
+"advance": {
+  "actor": "state:german-reich",
+  "against": "state:poland",
+  "theatre": { "dataset": "borders-europe-1936", "entity": "poland", "at": "1939-09-01" },
+  "origin": [{ "t": "1939-09-01T04:45+01:00", "line": [[18.6, 54.7], [17.9, 54.8]] }],
+  "anchors": [{ "place": "Kraków", "at": [19.94, 50.06], "t": "1939-09-06", "sources": [] }],
+  "pockets": [{ "place": "Warszawa", "at": [21.01, 52.23], "radiusKm": 14,
+                "encircled": "1939-09-14", "fell": "1939-09-28" }],
+  "limit": [[22.1, 54.3], [22.5, 53.1]]
+}
+```
+
+To correct a front, correct the date of one place. `limit` is a line the advance never crossed.
+
+### A story
+
+Each step has a `time` that plays while it is on screen, a `view`, the `layers` to show, a `heading`
+and a `text`. `focus` highlights a record. See `ww2-1939/stories/how-the-war-began.json`.
+
+## Checks
+
+`npm run data:validate` reports, with file and field:
+
+- values that do not fit the schema, unknown kinds and components
+- references to records or sources that do not exist
+- curated records without a source
+- journeys that go back in time or move faster than anyone could
+- pockets that fall before they are encircled

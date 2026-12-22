@@ -1,1 +1,47 @@
-# atlas-history
+# History Atlas
+
+An open atlas of world history. A globe, a timeline and every moment in between: borders since
+3400 BCE, wars and treaties, inventions, disasters, moving front lines and the weather of the day.
+
+The atlas is built from plain JSON files. Anyone can read them, correct them and add to them without
+touching the code that draws them.
+
+## Run it
+
+Requires Node 24.
+
+```sh
+npm install
+npm run data:build   # compiles data/ into build/atlas, downloads base data the first time
+npm run dev          # http://localhost:5180
+```
+
+For production, `npm run build` and then `npm start` serve everything from one process on port 4180.
+
+## What is in it
+
+| Dataset               | Content                                                       | Origin            | Licence       |
+| --------------------- | ------------------------------------------------------------- | ----------------- | ------------- |
+| `borders-world`       | 1,600 states and empires, 3400 BCE to today                   | Cliopatria        | CC BY 4.0     |
+| `borders-europe-1936` | Borders in Europe by day, 1936–1940                           | OpenHistoricalMap | CC0           |
+| `world-events`        | 1,400 well-known events, imported and not reviewed one by one | Wikidata          | CC0           |
+| `ww2-1939`            | The road to war and the invasion of Poland, with sources      | Curated here      | CC BY 4.0     |
+| `milestones`          | Inventions, discoveries, medicine, space flight, exploration  | Curated here      | CC BY 4.0     |
+| `weather-1939-09`     | Clouds, rain and wind, September 1939                         | NOAA 20CRv3       | Public domain |
+
+September 1939 is the showcase. It shows how detailed the atlas can become for any other time.
+
+## How it fits together
+
+```
+data/  →  compiler  →  build/atlas (SQLite + packed assets)  →  API  →  web app
+```
+
+- [Architecture](docs/architecture.md): the parts, their borders and where to extend them
+- [Data format](docs/data-format.md): how to describe an event, a front, a journey or a story
+- [Decisions](docs/adr): why it is built this way
+- [Contributing](CONTRIBUTING.md): how to correct a date or add an event
+
+## Licence
+
+Code is under the [MIT licence](LICENSE). Data has its own terms, see [data/LICENSE.md](data/LICENSE.md).
