@@ -43,7 +43,8 @@ have to be open.
    ```
 
 3. Say who runs the site. On the server, copy `config/operator.example.json` to `config/operator.json` and
-   fill it in. Without `phone` or `host` the page leaves them out.
+   fill it in. Without `phone` or `host` the page leaves them out. If the address is on a website of yours, give
+   `name` and `website` instead of `address` and `email`. That website then needs a legal notice of its own.
 4. For other domains, copy `.env.example` to `.env` and change them there.
 5. Start it. This takes about two minutes:
 
