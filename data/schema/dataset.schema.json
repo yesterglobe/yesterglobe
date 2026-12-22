@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "object",
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "de",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Text by language code."
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "de",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Text by language code."
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX identifier."
+    },
+    "attribution": {
+      "type": "string"
+    },
+    "homepage": {
+      "type": "string",
+      "format": "uri"
+    },
+    "origin": {
+      "type": "string",
+      "enum": [
+        "curated",
+        "imported"
+      ],
+      "description": "curated: written and reviewed here. imported: taken over from another project."
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "time": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "string"
+                },
+                "end": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "calendar": {
+                  "type": "string",
+                  "enum": [
+                    "gregorian",
+                    "julian"
+                  ]
+                }
+              },
+              "required": [
+                "start"
+              ],
+              "additionalProperties": false
+            }
+          ],
+          "description": "One EDTF date, or a start and an end. \"end\": null means ongoing."
+        },
+        "bbox": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "items": false,
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "time"
+      ],
+      "additionalProperties": false
+    },
+    "priority": {
+      "default": 0,
+      "description": "Within its scope, a territory dataset replaces those with a lower priority.",
+      "type": "integer",
+      "minimum": -9007199254740991,
+      "maximum": 9007199254740991
+    },
+    "contents": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "records"
+              },
+              "path": {
+                "type": "string",
+                "description": "Folder of JSON files with one record each, or an .ndjson file."
+              }
+            },
+            "required": [
+              "type",
+              "path"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "territories"
+              },
+              "path": {
+                "type": "string",
+                "description": "GeoJSON, relative to the dataset or to the download cache."
+              },
+              "adapter": {
+                "type": "string",
+                "enum": [
+                  "atlas",
+                  "cliopatria"
+                ]
+              },
+              "download": {
+                "description": "For sources too large to keep in Git. Pinned by checksum.",
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "minLength": 64,
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "url",
+                  "sha256"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "type",
+              "path",
+              "adapter"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "weather"
+              },
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "path"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "description",
+    "license",
+    "attribution",
+    "origin",
+    "scope",
+    "contents"
+  ],
+  "additionalProperties": false
+}

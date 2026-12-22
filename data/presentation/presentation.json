@@ -1,25 +1,130 @@
 {
   "marks": {
-    "event": { "mark": "calm", "color": "#d8d2c4", "glyph": "dot" },
-    "event.battle": { "mark": "clash", "color": "#ff7a4d", "glyph": "swords" },
-    "event.battle.siege": { "mark": "clash", "color": "#ff9a5c", "glyph": "tower" },
-    "event.battle.naval": { "mark": "clash", "color": "#6fc3ff", "glyph": "anchor" },
-    "event.bombing": { "mark": "impact", "color": "#ffb35c", "glyph": "bomb" },
-    "event.atrocity": { "mark": "silence", "color": "#b9a7c9", "glyph": "candle" },
-    "event.war": { "mark": "clash", "color": "#ff5b4a", "glyph": "swords" },
-    "event.politics": { "mark": "calm", "color": "#9fd0c4", "glyph": "column" },
-    "event.politics.treaty": { "mark": "calm", "color": "#a9dcc0", "glyph": "seal" },
-    "event.politics.declaration": { "mark": "calm", "color": "#f0a48f", "glyph": "megaphone" },
-    "event.politics.annexation": { "mark": "calm", "color": "#e3a57e", "glyph": "flag" },
-    "event.politics.revolution": { "mark": "impact", "color": "#f07f6b", "glyph": "flag" },
-    "event.disaster": { "mark": "impact", "color": "#e8b04b", "glyph": "warning" },
-    "event.disaster.earthquake": { "mark": "impact", "color": "#e2a14a", "glyph": "quake" },
-    "event.disaster.eruption": { "mark": "impact", "color": "#ff8240", "glyph": "volcano" },
-    "event.science": { "mark": "calm", "color": "#8fc7ff", "glyph": "spark" },
-    "event.culture": { "mark": "calm", "color": "#d9b8ff", "glyph": "spark" },
-    "operation": { "mark": "none", "color": "#e8e2d2", "glyph": "arrow" },
-    "actor": { "mark": "none", "color": "#c9c4b6", "glyph": "flag" },
-    "story": { "mark": "none", "color": "#e8e2d2", "glyph": "book" }
+    "event": {
+      "mark": "calm",
+      "color": "#d8d2c4",
+      "glyph": "dot"
+    },
+    "event.battle": {
+      "mark": "clash",
+      "color": "#ff7a4d",
+      "glyph": "swords"
+    },
+    "event.battle.siege": {
+      "mark": "clash",
+      "color": "#ff9a5c",
+      "glyph": "tower"
+    },
+    "event.battle.naval": {
+      "mark": "clash",
+      "color": "#6fc3ff",
+      "glyph": "anchor"
+    },
+    "event.bombing": {
+      "mark": "impact",
+      "color": "#ffb35c",
+      "glyph": "bomb"
+    },
+    "event.atrocity": {
+      "mark": "silence",
+      "color": "#b9a7c9",
+      "glyph": "candle"
+    },
+    "event.war": {
+      "mark": "clash",
+      "color": "#ff5b4a",
+      "glyph": "swords"
+    },
+    "event.politics": {
+      "mark": "calm",
+      "color": "#9fd0c4",
+      "glyph": "column"
+    },
+    "event.politics.treaty": {
+      "mark": "calm",
+      "color": "#a9dcc0",
+      "glyph": "seal"
+    },
+    "event.politics.declaration": {
+      "mark": "calm",
+      "color": "#f0a48f",
+      "glyph": "megaphone"
+    },
+    "event.politics.annexation": {
+      "mark": "calm",
+      "color": "#e3a57e",
+      "glyph": "flag"
+    },
+    "event.politics.revolution": {
+      "mark": "impact",
+      "color": "#f07f6b",
+      "glyph": "flag"
+    },
+    "event.disaster": {
+      "mark": "impact",
+      "color": "#e8b04b",
+      "glyph": "warning"
+    },
+    "event.disaster.earthquake": {
+      "mark": "impact",
+      "color": "#e2a14a",
+      "glyph": "quake"
+    },
+    "event.disaster.eruption": {
+      "mark": "impact",
+      "color": "#ff8240",
+      "glyph": "volcano"
+    },
+    "event.science": {
+      "mark": "calm",
+      "color": "#8fc7ff",
+      "glyph": "spark"
+    },
+    "event.science.technology": {
+      "mark": "calm",
+      "color": "#7fd3f5",
+      "glyph": "gear"
+    },
+    "event.science.discovery": {
+      "mark": "calm",
+      "color": "#9fb8ff",
+      "glyph": "spark"
+    },
+    "event.science.medicine": {
+      "mark": "calm",
+      "color": "#7fe0c3",
+      "glyph": "medicine"
+    },
+    "event.science.space": {
+      "mark": "calm",
+      "color": "#c9d6ff",
+      "glyph": "rocket"
+    },
+    "event.exploration": {
+      "mark": "calm",
+      "color": "#f2d48a",
+      "glyph": "compass"
+    },
+    "event.culture": {
+      "mark": "calm",
+      "color": "#d9b8ff",
+      "glyph": "spark"
+    },
+    "operation": {
+      "mark": "none",
+      "color": "#e8e2d2",
+      "glyph": "arrow"
+    },
+    "actor": {
+      "mark": "none",
+      "color": "#c9c4b6",
+      "glyph": "flag"
+    },
+    "story": {
+      "mark": "none",
+      "color": "#e8e2d2",
+      "glyph": "book"
+    }
   },
   "actors": {
     "german-reich": "#7d8791",
@@ -66,7 +171,10 @@
   "eras": [
     {
       "at": "-3399",
-      "name": { "de": "Frühe Hochkulturen", "en": "Early civilisations" },
+      "name": {
+        "de": "Frühe Hochkulturen",
+        "en": "Early civilisations"
+      },
       "colors": {
         "abyss": "#0b1a24",
         "ocean": "#12303d",
@@ -81,8 +189,30 @@
       }
     },
     {
+      "at": "-0799",
+      "name": {
+        "de": "Antike",
+        "en": "Antiquity"
+      },
+      "colors": {
+        "abyss": "#0a1c2b",
+        "ocean": "#0f3448",
+        "shelf": "#1b5367",
+        "lowland": "#4a4433",
+        "upland": "#6c5c40",
+        "summit": "#d2bd97",
+        "coast": "#ecd4a4",
+        "river": "#3d7a90",
+        "halo": "#e2c08c",
+        "ink": "#f6ecd8"
+      }
+    },
+    {
       "at": "0600",
-      "name": { "de": "Mittelalter", "en": "Middle Ages" },
+      "name": {
+        "de": "Mittelalter",
+        "en": "Middle Ages"
+      },
       "colors": {
         "abyss": "#0a1626",
         "ocean": "#102a45",
@@ -98,7 +228,10 @@
     },
     {
       "at": "1500",
-      "name": { "de": "Neuzeit", "en": "Early modern era" },
+      "name": {
+        "de": "Frühe Neuzeit",
+        "en": "Early modern era"
+      },
       "colors": {
         "abyss": "#0a1a22",
         "ocean": "#0f2f38",
@@ -113,8 +246,30 @@
       }
     },
     {
+      "at": "1789",
+      "name": {
+        "de": "Zeitalter der Revolutionen",
+        "en": "Age of revolutions"
+      },
+      "colors": {
+        "abyss": "#0a141c",
+        "ocean": "#0f2630",
+        "shelf": "#1a3e48",
+        "lowland": "#323a32",
+        "upland": "#515344",
+        "summit": "#bcb9a4",
+        "coast": "#c8cab6",
+        "river": "#3a6976",
+        "halo": "#7fb6c8",
+        "ink": "#eceade"
+      }
+    },
+    {
       "at": "1880",
-      "name": { "de": "Moderne", "en": "Modern era" },
+      "name": {
+        "de": "Moderne",
+        "en": "Modern era"
+      },
       "colors": {
         "abyss": "#090f16",
         "ocean": "#0f1c28",
@@ -132,29 +287,53 @@
   "chapters": [
     {
       "id": "rome",
-      "title": { "de": "Rom auf dem Höhepunkt", "en": "Rome at its height" },
-      "time": { "start": "0098", "end": "0180" },
+      "title": {
+        "de": "Rom auf dem Höhepunkt",
+        "en": "Rome at its height"
+      },
+      "time": {
+        "start": "0098",
+        "end": "0180"
+      },
       "center": [18, 40],
       "zoom": 3.4
     },
     {
       "id": "mongols",
-      "title": { "de": "Das Mongolenreich", "en": "The Mongol Empire" },
-      "time": { "start": "1206", "end": "1294" },
+      "title": {
+        "de": "Das Mongolenreich",
+        "en": "The Mongol Empire"
+      },
+      "time": {
+        "start": "1206",
+        "end": "1294"
+      },
       "center": [85, 44],
       "zoom": 2.6
     },
     {
       "id": "ww2-road",
-      "title": { "de": "Der Weg in den Krieg", "en": "The road to war" },
-      "time": { "start": "1936-03-01", "end": "1939-08-31" },
+      "title": {
+        "de": "Der Weg in den Krieg",
+        "en": "The road to war"
+      },
+      "time": {
+        "start": "1936-03-01",
+        "end": "1939-08-31"
+      },
       "center": [14, 50],
       "zoom": 4
     },
     {
       "id": "ww2-poland",
-      "title": { "de": "Der Überfall auf Polen", "en": "The invasion of Poland" },
-      "time": { "start": "1939-08-31", "end": "1939-10-07" },
+      "title": {
+        "de": "Der Überfall auf Polen",
+        "en": "The invasion of Poland"
+      },
+      "time": {
+        "start": "1939-08-31",
+        "end": "1939-10-07"
+      },
       "center": [20.5, 52],
       "zoom": 5.4
     }

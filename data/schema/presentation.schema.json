@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "marks": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "mark": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-f]{6}$"
+          },
+          "glyph": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "mark",
+          "color",
+          "glyph"
+        ],
+        "additionalProperties": false
+      },
+      "description": "By kind; a kind without an entry inherits from its parent."
+    },
+    "actors": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^#[0-9a-f]{6}$"
+      },
+      "description": "Colour by entity key or record id."
+    },
+    "territoryPalette": {
+      "minItems": 8,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^#[0-9a-f]{6}$"
+      }
+    },
+    "eras": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "string"
+          },
+          "name": {
+            "type": "object",
+            "properties": {
+              "de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "de",
+              "en"
+            ],
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Text by language code."
+          },
+          "colors": {
+            "type": "object",
+            "properties": {
+              "abyss": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "ocean": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "shelf": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "lowland": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "upland": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "summit": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "coast": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "river": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "halo": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              },
+              "ink": {
+                "type": "string",
+                "pattern": "^#[0-9a-f]{6}$"
+              }
+            },
+            "required": [
+              "abyss",
+              "ocean",
+              "shelf",
+              "lowland",
+              "upland",
+              "summit",
+              "coast",
+              "river",
+              "halo",
+              "ink"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "at",
+          "name",
+          "colors"
+        ],
+        "additionalProperties": false
+      },
+      "description": "The look of the map by period. The renderer blends between neighbours."
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "object",
+            "properties": {
+              "de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "de",
+              "en"
+            ],
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Text by language code."
+          },
+          "time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "start": {
+                    "type": "string"
+                  },
+                  "end": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "calendar": {
+                    "type": "string",
+                    "enum": [
+                      "gregorian",
+                      "julian"
+                    ]
+                  }
+                },
+                "required": [
+                  "start"
+                ],
+                "additionalProperties": false
+              }
+            ],
+            "description": "One EDTF date, or a start and an end. \"end\": null means ongoing."
+          },
+          "center": {
+            "type": "array",
+            "prefixItems": [
+              {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              }
+            ],
+            "items": false,
+            "minItems": 2,
+            "maxItems": 2,
+            "description": "[longitude, latitude] in WGS 84."
+          },
+          "zoom": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "time",
+          "center",
+          "zoom"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "marks",
+    "actors",
+    "territoryPalette",
+    "eras",
+    "chapters"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,1309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+    },
+    "kind": {
+      "type": "string",
+      "pattern": "^[a-z]+(?:\\.[a-z-]+)*$",
+      "description": "A kind from data/ontology/kinds.json, e.g. \"event.battle\"."
+    },
+    "title": {
+      "type": "object",
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "de",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Text by language code."
+    },
+    "summary": {
+      "type": "object",
+      "properties": {
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "de",
+        "en"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "description": "Text by language code."
+    },
+    "time": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "string"
+            },
+            "end": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "calendar": {
+              "type": "string",
+              "enum": [
+                "gregorian",
+                "julian"
+              ]
+            }
+          },
+          "required": [
+            "start"
+          ],
+          "additionalProperties": false
+        }
+      ],
+      "description": "One EDTF date, or a start and an end. \"end\": null means ongoing."
+    },
+    "salience": {
+      "default": 3,
+      "description": "5 changed the world and shows at any zoom; 1 matters locally.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "confidence": {
+      "default": "documented",
+      "type": "string",
+      "enum": [
+        "documented",
+        "approximate",
+        "disputed",
+        "legendary",
+        "derived"
+      ]
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "wikidata": {
+          "type": "string",
+          "pattern": "^Q\\d+$"
+        },
+        "wikipedia": {
+          "description": "Article title by language.",
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "more": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "object",
+                "properties": {
+                  "de": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "de",
+                  "en"
+                ],
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": "Text by language code."
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            },
+            "required": [
+              "title",
+              "url"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "description": "Id of an entry in data/sources.",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "title": {
+            "type": "string"
+          },
+          "locator": {
+            "description": "Page, chapter, section or map sheet.",
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "components": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "place": {
+          "type": "object",
+          "properties": {
+            "at": {
+              "type": "array",
+              "prefixItems": [
+                {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                },
+                {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                }
+              ],
+              "items": false,
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "[longitude, latitude] in WGS 84."
+            },
+            "name": {
+              "description": "The name of the place at the time, if it differs from the title.",
+              "type": "object",
+              "properties": {
+                "de": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "de",
+                "en"
+              ],
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "radiusKm": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "documented",
+                "approximate",
+                "disputed",
+                "legendary",
+                "derived"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "description": "Id of an entry in data/sources.",
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "locator": {
+                    "description": "Page, chapter, section or map sheet.",
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "note": {
+              "type": "object",
+              "properties": {
+                "de": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "de",
+                "en"
+              ],
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": "Text by language code."
+            }
+          },
+          "required": [
+            "at"
+          ],
+          "additionalProperties": false
+        },
+        "track": {
+          "type": "object",
+          "properties": {
+            "actor": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+            },
+            "means": {
+              "default": "army",
+              "type": "string",
+              "enum": [
+                "army",
+                "armour",
+                "air",
+                "naval",
+                "person",
+                "trade"
+              ]
+            },
+            "path": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "t": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "at": {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      }
+                    ],
+                    "items": false,
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "description": "[longitude, latitude] in WGS 84."
+                  },
+                  "place": {
+                    "type": "string"
+                  },
+                  "confidence": {
+                    "type": "string",
+                    "enum": [
+                      "documented",
+                      "approximate",
+                      "disputed",
+                      "legendary",
+                      "derived"
+                    ]
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "description": "Id of an entry in data/sources.",
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "locator": {
+                          "description": "Page, chapter, section or map sheet.",
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "note": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  }
+                },
+                "required": [
+                  "t",
+                  "at"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "additionalProperties": false
+        },
+        "advance": {
+          "type": "object",
+          "properties": {
+            "actor": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "description": "Who advances."
+            },
+            "against": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+              "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+            },
+            "theatre": {
+              "type": "object",
+              "properties": {
+                "dataset": {
+                  "type": "string"
+                },
+                "entity": {
+                  "type": "string"
+                },
+                "at": {
+                  "type": "string",
+                  "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                }
+              },
+              "required": [
+                "dataset",
+                "entity",
+                "at"
+              ],
+              "additionalProperties": false,
+              "description": "The territory in which the front moves; it clips the result."
+            },
+            "origin": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "t": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "line": {
+                    "minItems": 2,
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number",
+                          "minimum": -180,
+                          "maximum": 180
+                        },
+                        {
+                          "type": "number",
+                          "minimum": -90,
+                          "maximum": 90
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "description": "[longitude, latitude] in WGS 84."
+                    }
+                  }
+                },
+                "required": [
+                  "t",
+                  "line"
+                ],
+                "additionalProperties": false
+              },
+              "description": "Lines from which the advance starts, with the time it starts there."
+            },
+            "anchors": {
+              "minItems": 3,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "t": {
+                    "type": "string",
+                    "description": "When control passed to the actor."
+                  },
+                  "at": {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      }
+                    ],
+                    "items": false,
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "description": "[longitude, latitude] in WGS 84."
+                  },
+                  "place": {
+                    "type": "string"
+                  },
+                  "confidence": {
+                    "type": "string",
+                    "enum": [
+                      "documented",
+                      "approximate",
+                      "disputed",
+                      "legendary",
+                      "derived"
+                    ]
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "description": "Id of an entry in data/sources.",
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "locator": {
+                          "description": "Page, chapter, section or map sheet.",
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "note": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  }
+                },
+                "required": [
+                  "t",
+                  "at",
+                  "place"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "limit": {
+              "description": "A line the advance never crossed. Places beyond it stay untouched.",
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "type": "array",
+                "prefixItems": [
+                  {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  },
+                  {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  }
+                ],
+                "items": false,
+                "minItems": 2,
+                "maxItems": 2,
+                "description": "[longitude, latitude] in WGS 84."
+              }
+            },
+            "heldUntil": {
+              "description": "Until when the occupied area is shown by this front. After that, territories take over.",
+              "type": "string"
+            },
+            "pockets": {
+              "default": [],
+              "description": "Encircled areas that held out after the front had passed.",
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "place": {
+                    "type": "string"
+                  },
+                  "at": {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      },
+                      {
+                        "type": "number",
+                        "minimum": -90,
+                        "maximum": 90
+                      }
+                    ],
+                    "items": false,
+                    "minItems": 2,
+                    "maxItems": 2,
+                    "description": "[longitude, latitude] in WGS 84."
+                  },
+                  "radiusKm": {
+                    "type": "number",
+                    "exclusiveMinimum": 0
+                  },
+                  "encircled": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "fell": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "confidence": {
+                    "type": "string",
+                    "enum": [
+                      "documented",
+                      "approximate",
+                      "disputed",
+                      "legendary",
+                      "derived"
+                    ]
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "description": "Id of an entry in data/sources.",
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "locator": {
+                          "description": "Page, chapter, section or map sheet.",
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "note": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  }
+                },
+                "required": [
+                  "place",
+                  "at",
+                  "radiusKm",
+                  "encircled",
+                  "fell"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "actor",
+            "against",
+            "theatre",
+            "origin",
+            "anchors"
+          ],
+          "additionalProperties": false
+        },
+        "parties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "actor": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "attacker",
+                  "defender",
+                  "signatory",
+                  "victim",
+                  "perpetrator",
+                  "participant"
+                ]
+              }
+            },
+            "required": [
+              "actor",
+              "role"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "narrative": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "object",
+              "properties": {
+                "de": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "de",
+                "en"
+              ],
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": "Paragraphs separated by a blank line. Written for the atlas, never copied."
+            },
+            "significance": {
+              "description": "One sentence: why it mattered.",
+              "type": "object",
+              "properties": {
+                "de": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "de",
+                "en"
+              ],
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "confidence": {
+              "type": "string",
+              "enum": [
+                "documented",
+                "approximate",
+                "disputed",
+                "legendary",
+                "derived"
+              ]
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "description": "Id of an entry in data/sources.",
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "title": {
+                    "type": "string"
+                  },
+                  "locator": {
+                    "description": "Page, chapter, section or map sheet.",
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "note": {
+              "type": "object",
+              "properties": {
+                "de": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "en": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "de",
+                "en"
+              ],
+              "additionalProperties": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": "Text by language code."
+            }
+          },
+          "required": [
+            "body"
+          ],
+          "additionalProperties": false
+        },
+        "media": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "image",
+                  "video",
+                  "audio"
+                ]
+              },
+              "commons": {
+                "type": "string",
+                "description": "File name on Wikimedia Commons, without the \"File:\" prefix."
+              },
+              "caption": {
+                "type": "object",
+                "properties": {
+                  "de": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "de",
+                  "en"
+                ],
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": "Text by language code."
+              },
+              "credit": {
+                "type": "string"
+              },
+              "license": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "commons",
+              "caption",
+              "credit",
+              "license"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "metrics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "measure": {
+                "type": "string",
+                "enum": [
+                  "killed",
+                  "casualties",
+                  "captured",
+                  "strength",
+                  "displaced",
+                  "victims"
+                ]
+              },
+              "of": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+              },
+              "low": {
+                "type": "number",
+                "minimum": 0
+              },
+              "best": {
+                "type": "number",
+                "minimum": 0
+              },
+              "high": {
+                "type": "number",
+                "minimum": 0
+              },
+              "confidence": {
+                "type": "string",
+                "enum": [
+                  "documented",
+                  "approximate",
+                  "disputed",
+                  "legendary",
+                  "derived"
+                ]
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "description": "Id of an entry in data/sources.",
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "locator": {
+                      "description": "Page, chapter, section or map sheet.",
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "note": {
+                "type": "object",
+                "properties": {
+                  "de": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "de",
+                  "en"
+                ],
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": "Text by language code."
+              }
+            },
+            "required": [
+              "measure"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "part-of",
+                  "caused-by",
+                  "follows",
+                  "about"
+                ]
+              },
+              "to": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+              },
+              "confidence": {
+                "type": "string",
+                "enum": [
+                  "documented",
+                  "approximate",
+                  "disputed",
+                  "legendary",
+                  "derived"
+                ]
+              },
+              "sources": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "source": {
+                      "description": "Id of an entry in data/sources.",
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "title": {
+                      "type": "string"
+                    },
+                    "locator": {
+                      "description": "Page, chapter, section or map sheet.",
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "note": {
+                "type": "object",
+                "properties": {
+                  "de": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "de",
+                  "en"
+                ],
+                "additionalProperties": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": "Text by language code."
+              }
+            },
+            "required": [
+              "type",
+              "to"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "story": {
+          "type": "object",
+          "properties": {
+            "steps": {
+              "minItems": 2,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "time": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "start": {
+                            "type": "string"
+                          },
+                          "end": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "calendar": {
+                            "type": "string",
+                            "enum": [
+                              "gregorian",
+                              "julian"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "start"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ],
+                    "description": "The clock runs from start to end while the step is on screen."
+                  },
+                  "seconds": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "description": "How long that takes."
+                  },
+                  "view": {
+                    "type": "object",
+                    "properties": {
+                      "center": {
+                        "type": "array",
+                        "prefixItems": [
+                          {
+                            "type": "number",
+                            "minimum": -180,
+                            "maximum": 180
+                          },
+                          {
+                            "type": "number",
+                            "minimum": -90,
+                            "maximum": 90
+                          }
+                        ],
+                        "items": false,
+                        "minItems": 2,
+                        "maxItems": 2,
+                        "description": "[longitude, latitude] in WGS 84."
+                      },
+                      "zoom": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 14
+                      },
+                      "pitch": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 75
+                      },
+                      "bearing": {
+                        "type": "number",
+                        "minimum": -180,
+                        "maximum": 180
+                      }
+                    },
+                    "required": [
+                      "center",
+                      "zoom"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "focus": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+                    "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+                  },
+                  "layers": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "heading": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  },
+                  "text": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  }
+                },
+                "required": [
+                  "time",
+                  "seconds",
+                  "view",
+                  "heading",
+                  "text"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "steps"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": {}
+    }
+  },
+  "required": [
+    "id",
+    "kind",
+    "title",
+    "time"
+  ],
+  "additionalProperties": false,
+  "description": "One thing that existed or happened."
+}
