@@ -1,4 +1,4 @@
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { LonLat } from '@atlas/format';
 import { cached, request } from '../net.ts';
@@ -23,7 +23,7 @@ const CLASSES: { kind: string; item: string; sitelinks: number }[] = [
   { kind: 'event.disaster', item: 'Q3839081', sitelinks: 30 },
   { kind: 'event.disaster', item: 'Q8065', sitelinks: 30 },
   { kind: 'event.politics', item: 'Q3882219', sitelinks: 30 },
-  { kind: 'event.science', item: 'Q2401485', sitelinks: 20 },
+  { kind: 'event.exploration', item: 'Q2401485', sitelinks: 20 },
   { kind: 'event.science', item: 'Q752783', sitelinks: 20 },
   { kind: 'event.war', item: 'Q198', sitelinks: 50 },
 ];
@@ -48,7 +48,8 @@ interface Entity {
 /**
  * Fills the globe outside our curated chapters: well-known events with a place and
  * a date from Wikidata (CC0). They are marked as imported and never overwrite a
- * curated record.
+ * curated record. What Wikidata gets wrong for our purpose is set right in
+ * corrections.json, which survives the next import.
  */
 export async function importWikidataEvents(dataset: string): Promise<string> {
   const kinds = new Map<string, string>();
@@ -69,20 +70,26 @@ export async function importWikidataEvents(dataset: string): Promise<string> {
   }
   const locations = await fetchEntities([...places], 'claims');
 
+  const folder = path.join(DATASETS_DIR, dataset);
+  const corrections = JSON.parse(
+    await readFile(path.join(folder, 'corrections.json'), 'utf8'),
+  ) as Record<string, ({ because: string } & Record<string, unknown>) | null>;
   const lines: [number, string][] = [];
   const counts = new Map<string, number>();
   for (const [qid, entity] of entities) {
     const position =
       coordinate(entity) ?? coordinate(locations.get(idOf(best(entity, 'P276')) ?? ''));
-    const kind = kinds.get(qid) ?? 'event';
-    const record = position && toRecord(entity, kind, fame.get(qid) ?? 0, position);
-    if (!record) continue;
-    counts.set(kind, (counts.get(kind) ?? 0) + 1);
+    const found =
+      position && toRecord(entity, kinds.get(qid) ?? 'event', fame.get(qid) ?? 0, position);
+    if (!found || corrections[qid] === null) continue;
+    const { because: _, ...correction } = corrections[qid] ?? {};
+    const record = { ...found, ...correction };
+    counts.set(record.kind, (counts.get(record.kind) ?? 0) + 1);
     lines.push([Number(qid.slice(1)), JSON.stringify(record)]);
   }
   lines.sort(([a], [b]) => a - b);
   await writeFile(
-    path.join(DATASETS_DIR, dataset, 'events.ndjson'),
+    path.join(folder, 'events.ndjson'),
     `${lines.map(([, line]) => line).join('\n')}\n`,
   );
   return `${lines.length} events\n  ${[...counts].map(([k, n]) => `${k} ${n}`).join('\n  ')}`;
