@@ -642,6 +642,12 @@ a:hover {
   gap: 10px 18px;
   margin-top: 28px;
 }
+.tales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
 .enter .text {
   height: 48px;
   margin-left: -8px;
@@ -985,6 +991,22 @@ dialog::backdrop {
   .enter {
     margin-top: 18px;
   }
+  /* One row to push aside, however many stories there are. The next one looks in at the edge. */
+  .tales {
+    flex: none;
+    flex-wrap: nowrap;
+    width: 100vw;
+    margin-left: calc(-1 * var(--edge));
+    padding: 0 var(--edge);
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scroll-padding: 0 var(--edge);
+    scrollbar-width: none;
+  }
+  .tales > * {
+    flex: none;
+    scroll-snap-align: start;
+  }
   .story {
     top: auto;
     bottom: 176px;
@@ -1054,6 +1076,16 @@ dialog::backdrop {
 @media (max-height: 720px) {
   .intro .lead {
     display: none;
+  }
+  .intro .tagline {
+    margin-top: 16px;
+  }
+  .enter {
+    row-gap: 4px;
+    margin-top: 18px;
+  }
+  .enter :is(.solid, .outline) {
+    min-height: 50px;
   }
 }
 @media (max-width: 900px) and (max-height: 600px) {
