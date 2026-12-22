@@ -44,6 +44,21 @@ browser. Decisions that shape more than one package get a short record in `docs/
 
 `main` is protected. Work on a branch or in a fork and open a pull request; the same checks run there.
 
+## Record a story
+
+Stories are read by an artificial voice, one file per sentence in `data/voice`. If you change the text of a
+story, you do not have to record anything: `npm run check` warns about sentences without a recording, and we
+add it. To do it yourself you need Python, [ffmpeg](https://ffmpeg.org) and Piper:
+
+```sh
+python3 -m venv .cache/piper
+.cache/piper/bin/pip install piper-tts==1.9.2
+PIPER_PYTHON=.cache/piper/bin/python npm run data:voice
+```
+
+The first run downloads two voices, about 180 MB. Listen to the new files before you commit them. If a name
+sounds wrong, correct it under `names` in `data/voice/voices.json` and run the command again.
+
 ## Licence and conduct
 
 Code you contribute is under the [MIT licence](LICENSE), curated data under

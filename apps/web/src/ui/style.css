@@ -644,11 +644,18 @@ a:hover {
 }
 .enter .text {
   height: 48px;
+  margin-left: -8px;
 }
 .enter :is(.solid, .outline) {
   min-height: 58px;
   text-align: left;
   line-height: 1.2;
+}
+.aloud[aria-checked="true"] {
+  color: var(--ink);
+}
+.aloud[aria-checked="true"] svg {
+  color: var(--red);
 }
 .enter small {
   display: block;

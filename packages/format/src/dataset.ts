@@ -119,3 +119,27 @@ export const PresentationFile = z.strictObject({
   ),
 });
 export type Presentation = z.infer<typeof PresentationFile>;
+
+const Download = z.strictObject({ url: z.url(), sha256: z.string().length(64) });
+export const VoiceSchema = z.strictObject({
+  name: z.string(),
+  model: Download.describe('A voice for Piper, pinned by checksum.'),
+  config: Download,
+  pace: z.number().min(0.5).max(2).describe('Above 1 is slower than the model speaks by itself.'),
+  license: z.string().describe('SPDX identifier, or "Public Domain".'),
+  attribution: z.string(),
+  homepage: z.url(),
+  names: z
+    .record(z.string(), z.string())
+    .describe(
+      'How to say names, in the phonetic alphabet. Changing one records its sentences anew.',
+    ),
+});
+/** Who reads the stories aloud. */
+export const VoicesFile = z.strictObject({
+  $schema: z.string().optional(),
+  de: VoiceSchema,
+  en: VoiceSchema,
+});
+export type VoiceModel = z.infer<typeof VoiceSchema>;
+export type Voices = z.infer<typeof VoicesFile>;

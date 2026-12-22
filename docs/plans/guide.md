@@ -1,7 +1,6 @@
 # Plan: a guide you can talk to
 
-**Status:** idea, worked out. The first half of phase 0 is built: stories read themselves aloud with captions,
-using the voices of the device. Facts about providers were read on 22 December 2026.
+**Status:** idea, worked out. Phase 0 is built: the stories read themselves aloud, with captions. Facts about providers were read on 22 December 2026.
 
 ## The idea
 
@@ -179,17 +178,18 @@ same machine can write the file.
 
 | Way                                                    | Quality               | Costs                                                  | Data leaves the house        | Good for                       |
 | ------------------------------------------------------ | --------------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------ |
-| Rendered at build time (Piper, German voice under CC0) | not judged by ear yet | nothing per listener, about 2 MB per tour and language | no                           | curated stories, no key needed |
+| Recorded ahead of time (Piper, German voice under CC0) | good                  | nothing per listener, about 2 MB per tour and language | no                           | curated stories, no key needed |
 | Piper in the browser                                   | the same voice        | one download of about 63 MB                            | no                           | generated tours, schools       |
 | The browser's own voices                               | varies widely         | nothing                                                | depends on browser and voice | fallback                       |
 | Hosted                                                 | probably best         | see below                                              | yes, text only               | operators who want it          |
 
-The device's own voices are built in (`apps/web/src/voice`), limited to those that run on the device, so no text
-leaves it. How numbers and dates are said lives in `packages/speech` and serves every way in the table.
+The first and the third way are built (`apps/web/src/voice`): recordings, and where one is missing a voice that runs
+on the device, so no text leaves it. How numbers and dates are said lives in `packages/speech` and serves every
+way in the table. See [ADR 9](../adr/0009-a-recording-belongs-to-its-sentence.md).
 
-For the recorded voice two models have a clean origin: `de_DE-thorsten-medium` (recordings CC0, trained on top of
-a CC0 voice) and `en_GB-cori-high` (public domain recordings, trained from scratch). `de_DE-thorsten-high` does
-not: it is built on the Lessac voice, whose recordings have a licence of their own.
+The recorded voices have a clean origin: `de_DE-thorsten-medium` (recordings CC0, trained on top of a CC0 voice)
+and `en_GB-cori-high` (public domain recordings, trained from scratch). `de_DE-thorsten-high` does not: it is
+built on the Lessac voice, whose recordings have a licence of their own.
 
 Listening works the same way: Whisper in the browser first, a hosted service if the operator chooses one. The
 microphone is only open while a button is held or a visible light is on. The browser's built-in recognition is

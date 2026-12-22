@@ -1,8 +1,9 @@
 import type { Locale } from '@atlas/chronology';
 import type { I18nText } from '@atlas/format';
-import { createContext, useContext, useSyncExternalStore } from 'react';
+import { createContext, useCallback, useContext, useSyncExternalStore } from 'react';
 import type { Atlas } from '../engine/atlas.ts';
 import type { Observable } from '../engine/emitter.ts';
+import { narrator } from '../voice/narrator.ts';
 import { dictionaries } from './i18n.ts';
 
 export const AtlasContext = createContext<Atlas | null>(null);
@@ -20,8 +21,13 @@ export function useLocale() {
   return {
     locale,
     t: dictionaries[locale],
-    tr: (text: I18nText | undefined) => translate(text, locale),
+    tr: useCallback((text: I18nText | undefined) => translate(text, locale), [locale]),
   };
+}
+/** Whether something can be read aloud: from a recording, or else by the device. */
+export function useAudible(recorded: boolean | undefined): boolean {
+  const { locale } = useLocale();
+  return useValue(narrator.deviceLocales).includes(locale) || recorded === true;
 }
 export function translate(text: I18nText | undefined, locale: Locale): string {
   return typeset(text?.[locale] ?? text?.en ?? '');

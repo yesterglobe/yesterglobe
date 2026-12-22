@@ -88,6 +88,13 @@ countries; a `bbox` leaves out their overseas territories.
 Each step has a `time` that plays while it is on screen, a `view`, the `layers` to show, a `heading`
 and a `text`. `focus` highlights a record. See `ww2-1939/stories/how-the-war-began.json`.
 
+Stories are read aloud. Write dates and numbers as usual, `packages/speech` turns them into words. How a name is
+said stands in `data/voice/voices.json`, in the phonetic alphabet:
+
+```json
+"names": { "Compiègne": "kɔmpjˈɛnjə", "Vichy": "vɪʃˈiː" }
+```
+
 ## Checks
 
 `npm run data:validate` reports, with file and field:

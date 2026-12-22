@@ -2,6 +2,7 @@ import type { Manifest } from '@atlas/format';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Atlas, permalink } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
+import { narrator } from '../voice/narrator.ts';
 import { About } from './About.tsx';
 import { AtlasContext, useAtlas, useLocale, useValue } from './context.ts';
 import { DateReadout } from './DateReadout.tsx';
@@ -167,7 +168,10 @@ function Interface() {
                 key={story.id}
                 type="button"
                 className={i === 0 ? 'solid' : 'outline'}
-                onClick={() => setMode({ type: 'story', id: story.id })}
+                onClick={() => {
+                  narrator.wake();
+                  setMode({ type: 'story', id: story.id });
+                }}
               >
                 <span>
                   {story.title[locale] ?? story.title.en}
@@ -186,6 +190,7 @@ function Interface() {
             >
               {t.explore}
             </button>
+            {stories.length > 0 && <Aloud />}
           </div>
         </main>
       )}
@@ -197,6 +202,24 @@ function Interface() {
       {dialog === 'search' && <Search onClose={() => setDialog(null)} />}
       {dialog === 'about' && <About onClose={() => setDialog(null)} />}
     </div>
+  );
+}
+
+/** Decides before a story begins whether it speaks. */
+function Aloud() {
+  const { t } = useLocale();
+  const wanted = useValue(narrator.wanted);
+  return (
+    <button
+      type="button"
+      className="text aloud"
+      role="switch"
+      aria-checked={wanted}
+      onClick={() => narrator.want(!wanted)}
+    >
+      <Icon name={wanted ? 'voice' : 'mute'} />
+      {t.readStories}
+    </button>
   );
 }
 

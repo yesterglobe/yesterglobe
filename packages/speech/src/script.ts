@@ -57,6 +57,10 @@ export function script(text: string, locale: Locale): Script {
   return sentences;
 }
 
+/** The heading and the paragraphs of a page. Recordings and captions both count on this order. */
+export const page = (heading: string, text: string, locale: Locale): Script[] =>
+  [heading, ...text.split(/\n\s*\n/)].map((part) => script(part, locale));
+
 function ends(token: string, next: string, locale: Locale): boolean {
   if (!/[.!?…][“”"»)]*$/.test(token) || ABBREVIATIONS.test(token)) return false;
   return !(locale === 'de' && isOrdinal(token, next));

@@ -1,6 +1,7 @@
 import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
 import type { CitationInput, LonLat } from '@atlas/format';
 import type { Atlas, LoadedRecord } from './load.ts';
+import { takes } from './voice/takes.ts';
 
 export interface Report {
   errors: string[];
@@ -53,6 +54,12 @@ export function inspect(atlas: Atlas): Report {
     components.story?.steps.forEach((step) => {
       refer(step.focus, 'story');
     });
+
+    for (const [locale, steps] of Object.entries(takes(record, atlas.voices) ?? {})) {
+      const missing = steps.flat().filter((take) => !atlas.recordings.has(take.file)).length;
+      if (missing > 0)
+        warn(`${missing} sentences (${locale}) have no recording yet, see npm run data:voice`);
+    }
 
     const span = parseSpan(record.time);
     const { advance, track } = components;

@@ -4,6 +4,7 @@ const HELP = `atlas <command>
 
   validate              check every record, source and reference
   build                 compile data/ into build/atlas
+  voice                 record the sentences of stories that have no recording yet
   schema                write JSON Schemas to data/schema (editor completion)
   import borders        refresh data/datasets/borders-europe-1936
   import weather <id>   refresh one of data/datasets/weather-*
@@ -38,6 +39,10 @@ try {
   } else if (command === 'build') {
     const { build } = await import('./build/index.ts');
     process.exitCode = (await build()) ? 0 : 1;
+  } else if (command === 'voice') {
+    const { loadAtlas } = await import('./load.ts');
+    const { record } = await import('./voice/record.ts');
+    console.log(await record(await loadAtlas()));
   } else if (command === 'schema') {
     const { writeSchemas } = await import('./schema.ts');
     console.log(await writeSchemas());

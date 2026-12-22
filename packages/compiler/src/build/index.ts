@@ -1,11 +1,17 @@
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
-import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { promisify } from 'node:util';
 import { brotliCompress, constants } from 'node:zlib';
-import { fromGregorian, type Instant, parseSpan, type SpanInput } from '@atlas/chronology';
+import {
+  fromGregorian,
+  type Instant,
+  type Locale,
+  parseSpan,
+  type SpanInput,
+} from '@atlas/chronology';
 import {
   type AssetInfo,
   type ComponentName,
@@ -14,16 +20,26 @@ import {
   type FrontMeta,
   type Manifest,
   type RecordSummary,
+  type StoryVoice,
   type TerritoriesMeta,
+  type VoiceModel,
   type WeatherMeta,
 } from '@atlas/format';
 import { SCHEMA } from '@atlas/store';
 import { check } from '../check.ts';
 import { type Atlas, type LoadedRecord, loadAtlas } from '../load.ts';
-import { BUILD_DIR, CACHE_DIR, DATASETS_DIR } from '../paths.ts';
+import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
+import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
 import { buildFront } from './front.ts';
 import { buildTerritories, type TerritoryBuild } from './territories.ts';
+
+interface AssetFile {
+  name: string;
+  mime: string;
+  /** Sound is compressed already, everything else gets a Brotli version. */
+  packed: boolean;
+}
 
 const compress = promisify(brotliCompress);
 const ONGOING = fromGregorian(2100);
@@ -39,7 +55,7 @@ export async function build(): Promise<boolean> {
   await mkdir(path.join(target, 'assets'), { recursive: true });
   await mkdir(path.join(CACHE_DIR, 'brotli'), { recursive: true });
   const assets: AssetInfo[] = [];
-  const files: { name: string; mime: string }[] = [];
+  const files: AssetFile[] = [];
 
   async function emit(
     id: string,
@@ -66,7 +82,11 @@ export async function build(): Promise<boolean> {
       await writeFile(cache, packed);
     }
     await Promise.all([writeFile(file, bytes), writeFile(`${file}.br`, packed)]);
-    files.push({ name, mime: json ? 'application/geo+json' : 'application/octet-stream' });
+    files.push({
+      name,
+      mime: json ? 'application/geo+json' : 'application/octet-stream',
+      packed: true,
+    });
     assets.push({ id, type, url: `/v1/assets/${name}`, bytes: packed.byteLength, start, end });
     console.log(`${id.padEnd(26)} ${(packed.byteLength / 1024).toFixed(0).padStart(6)} KB`);
   }
@@ -105,13 +125,14 @@ export async function build(): Promise<boolean> {
     }
   }
   await Promise.all(jobs);
+  const voices = await copyVoices(atlas, path.join(target, 'assets'), files);
   assets.sort((a, b) => a.id.localeCompare(b.id));
 
   const summaries = atlas.records.map(summarise);
   const manifest: Manifest = {
     format: FORMAT_VERSION,
     revision: createHash('sha256')
-      .update(JSON.stringify([atlas.records, assets]))
+      .update(JSON.stringify([atlas.records, assets, atlas.voices, [...voices.values()]]))
       .digest('hex')
       .slice(0, 12),
     extent: { start: territories.start, end: fromGregorian(new Date().getUTCFullYear() + 1) },
@@ -121,9 +142,10 @@ export async function build(): Promise<boolean> {
     datasets: atlas.datasets.map(({ contents: _, ...dataset }) => dataset),
     assets,
     stories: summaries.filter((s) => s.has.includes('story')).sort((a, b) => a.start - b.start),
+    voices: { de: credit(atlas.voices.de), en: credit(atlas.voices.en) },
     density: density(summaries, territories.start, ONGOING),
   };
-  writeDatabase(path.join(target, 'atlas.db'), atlas, summaries, files, manifest);
+  writeDatabase(path.join(target, 'atlas.db'), atlas, summaries, files, voices, manifest);
 
   await rm(`${BUILD_DIR}.old`, { recursive: true, force: true });
   await rename(BUILD_DIR, `${BUILD_DIR}.old`).catch(() => {});
@@ -131,6 +153,43 @@ export async function build(): Promise<boolean> {
   await rm(`${BUILD_DIR}.old`, { recursive: true, force: true });
   return true;
 }
+
+/** Puts the recordings next to the other assets and notes which sentence each belongs to. */
+async function copyVoices(
+  atlas: Atlas,
+  folder: string,
+  files: AssetFile[],
+): Promise<Map<string, StoryVoice>> {
+  const voices = new Map<string, StoryVoice>();
+  const used = new Set<string>();
+  const address = (file: string) => {
+    if (!atlas.recordings.has(file)) return null;
+    used.add(file);
+    return `/v1/assets/${assetName(file)}`;
+  };
+  for (const { record } of atlas.records) {
+    const needed = takes(record, atlas.voices);
+    if (!needed) continue;
+    const inLanguage = (locale: Locale) =>
+      needed[locale].map((step) => step.map((take) => address(take.file)));
+    voices.set(record.id, { de: inLanguage('de'), en: inLanguage('en') });
+  }
+  await Promise.all(
+    [...used].map((file) => {
+      files.push({ name: assetName(file), mime: 'audio/mpeg', packed: false });
+      return copyFile(path.join(VOICE_DIR, file), path.join(folder, assetName(file)));
+    }),
+  );
+  console.log(`voices: ${used.size} sentences`);
+  return voices;
+}
+const assetName = (recording: string) => `voice-${recording.replace('/', '-')}`;
+const credit = ({ name, license, attribution, homepage }: VoiceModel) => ({
+  name,
+  license,
+  attribution,
+  homepage,
+});
 
 /**
  * The topology takes most of the build and rarely changes. Its cache key covers the
@@ -201,7 +260,8 @@ function writeDatabase(
   file: string,
   atlas: Atlas,
   summaries: RecordSummary[],
-  files: { name: string; mime: string }[],
+  files: AssetFile[],
+  voices: Map<string, StoryVoice>,
   manifest: Manifest,
 ): void {
   const db = new DatabaseSync(file);
@@ -251,8 +311,10 @@ function writeDatabase(
   for (const s of atlas.sources.values()) source.run(s.id, JSON.stringify(s));
   const dataset = db.prepare('INSERT INTO dataset VALUES (?, ?)');
   for (const d of atlas.datasets) dataset.run(d.id, JSON.stringify(d));
-  const asset = db.prepare('INSERT INTO asset VALUES (?, ?)');
-  for (const f of files) asset.run(f.name, f.mime);
+  const asset = db.prepare('INSERT INTO asset VALUES (?, ?, ?)');
+  for (const f of files) asset.run(f.name, f.mime, f.packed ? 1 : 0);
+  const voice = db.prepare('INSERT INTO voice VALUES (?, ?)');
+  for (const [id, urls] of voices) voice.run(id, JSON.stringify(urls));
   db.prepare('INSERT INTO meta VALUES (?, ?)').run('manifest', JSON.stringify(manifest));
   db.exec('COMMIT');
   db.exec('ANALYZE; VACUUM;');

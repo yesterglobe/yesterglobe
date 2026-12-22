@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "de": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 64,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "url",
+            "sha256"
+          ],
+          "additionalProperties": false,
+          "description": "A voice for Piper, pinned by checksum."
+        },
+        "config": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 64,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "url",
+            "sha256"
+          ],
+          "additionalProperties": false
+        },
+        "pace": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2,
+          "description": "Above 1 is slower than the model speaks by itself."
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX identifier, or \"Public Domain\"."
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "homepage": {
+          "type": "string",
+          "format": "uri"
+        },
+        "names": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "How to say names, in the phonetic alphabet. Changing one records its sentences anew."
+        }
+      },
+      "required": [
+        "name",
+        "model",
+        "config",
+        "pace",
+        "license",
+        "attribution",
+        "homepage",
+        "names"
+      ],
+      "additionalProperties": false
+    },
+    "en": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "model": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 64,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "url",
+            "sha256"
+          ],
+          "additionalProperties": false,
+          "description": "A voice for Piper, pinned by checksum."
+        },
+        "config": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 64,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "url",
+            "sha256"
+          ],
+          "additionalProperties": false
+        },
+        "pace": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2,
+          "description": "Above 1 is slower than the model speaks by itself."
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX identifier, or \"Public Domain\"."
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "homepage": {
+          "type": "string",
+          "format": "uri"
+        },
+        "names": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "How to say names, in the phonetic alphabet. Changing one records its sentences anew."
+        }
+      },
+      "required": [
+        "name",
+        "model",
+        "config",
+        "pace",
+        "license",
+        "attribution",
+        "homepage",
+        "names"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "de",
+    "en"
+  ],
+  "additionalProperties": false
+}

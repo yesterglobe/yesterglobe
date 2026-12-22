@@ -19,7 +19,11 @@ const store = {
     id === 'a:b' ? { record: { links: { wikipedia: { en: 'Thing' } } } } : null,
   search: () => [],
   asset: (name: string) =>
-    name === 'thing.bin' ? { file, mime: 'application/octet-stream' } : null,
+    name === 'thing.bin'
+      ? { file, mime: 'application/octet-stream', packed: true }
+      : name === 'voice.mp3'
+        ? { file, mime: 'audio/mpeg', packed: false }
+        : null,
   usesMedia: (name: string) => name === 'Known.jpg',
   close: () => {},
 };
@@ -57,6 +61,9 @@ describe('api', () => {
     expect(small.headers.get('Cache-Control')).toContain('immutable');
     expect(await small.text()).toBe('small');
     expect(await (await get('/v1/assets/thing.bin')).text()).toBe('plain');
+    const sound = await get('/v1/assets/voice.mp3', { 'Accept-Encoding': 'br' });
+    expect(sound.headers.get('Content-Encoding')).toBeNull();
+    expect(await sound.text()).toBe('plain');
     expect((await get('/v1/assets/..%2Fatlas.db')).status).toBe(404);
   });
 
