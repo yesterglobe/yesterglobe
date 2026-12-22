@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:greco-italian-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Griechisch-Italienischer Krieg",
+    "en": "Greco-Italian War"
+  },
+  "summary": {
+    "de": "Mussolini will einen schnellen Sieg über Griechenland. Seine Armee wird zurückgeworfen und steckt den Winter über in Albanien fest.",
+    "en": "Mussolini wants a quick victory over Greece. His army is thrown back and is stuck in Albania all winter."
+  },
+  "time": {
+    "start": "1940-10-28",
+    "end": "1941-04-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q223604",
+    "wikipedia": {
+      "de": "Griechisch-Italienischer Krieg",
+      "en": "Greco-Italian War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 226–234"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+      "title": "Wikipedia (en): Greco-Italian War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.6, 40.1],
+      "name": {
+        "de": "Epirus und Südalbanien",
+        "en": "Epirus and southern Albania"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 15. Oktober 1940 versprach General Sebastiano Visconti Prasca in Rom einen leichten Sieg. Marschall Pietro Badoglio warnte: Man brauche zwanzig Divisionen, in Albanien stünden neun. Mussolini entschied sich für den Angriff. Hitler hörte von den Vorbereitungen und griff nicht ein. Am 28. Oktober stellte Mussolini ihn vor vollendete Tatsachen.\n\nDie Griechen kannten ihre Berge, und sie kämpften um ihr eigenes Land. Nach zwei Wochen war der Angriff gescheitert, danach drangen sie selbst tief nach Albanien vor. Im Januar 1941 kam die Front im Schnee zum Stehen. Auf beiden Seiten starben je mehr als 13.000 Soldaten. Zehntausenden erfroren Hände oder Füße.",
+        "en": "On 15 October 1940 General Sebastiano Visconti Prasca promised an easy victory in Rome. Marshal Pietro Badoglio warned: twenty divisions were needed, and there were nine in Albania. Mussolini decided to attack. Hitler had been told of the preparations and did not step in. On 28 October Mussolini presented him with a done deed.\n\nThe Greeks knew their mountains, and they were fighting for their own country. After two weeks the attack had failed, and then they themselves pushed deep into Albania. In January 1941 the front came to a halt in the snow. On each side more than 13,000 soldiers died. Tens of thousands suffered frostbite in their hands or feet."
+      },
+      "significance": {
+        "de": "Es war die erste große Niederlage der Achse. Im April 1941 griff Deutschland Griechenland an und besetzte es gemeinsam mit Italien und Bulgarien.",
+        "en": "It was the first major defeat of the Axis. In April 1941 Germany attacked Greece and occupied it together with Italy and Bulgaria."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "best": 13755
+      },
+      {
+        "measure": "killed",
+        "of": "state:greece",
+        "best": 13325
+      }
+    ]
+  }
+}

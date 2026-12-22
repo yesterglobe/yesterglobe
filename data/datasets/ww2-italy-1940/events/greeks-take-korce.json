@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:greeks-take-korce",
+  "kind": "event.battle",
+  "title": {
+    "de": "Griechische Truppen nehmen Korça ein",
+    "en": "Greek troops take Korçë"
+  },
+  "summary": {
+    "de": "Dreieinhalb Wochen nach dem Überfall steht die griechische Armee in Albanien. Die Nachricht geht um die Welt.",
+    "en": "Three and a half weeks after the invasion the Greek army is in Albania. The news goes around the world."
+  },
+  "time": {
+    "start": "1940-11-14",
+    "end": "1940-11-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4871791",
+    "wikipedia": {
+      "en": "Battle of Morava–Ivan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Morava–Ivan",
+      "title": "Wikipedia (en): Battle of Morava–Ivan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+      "title": "Wikipedia (en): Greco-Italian War"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 227–234"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.7808, 40.6186],
+      "name": {
+        "de": "Korça, Albanien",
+        "en": "Korçë, Albania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:greece",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 14. November 1940 griff die griechische Armee auf der ganzen Front an. In den Bergen Morava und Ivan, fast 1.800 Meter hoch, hielten die Italiener gute Stellungen. Panzer hatten die Griechen keine. Sie kamen zu Fuß über die Höhen.\n\nIn der Nacht zum 22. November zogen die Italiener ab, um nicht eingeschlossen zu werden. Am nächsten Tag war Korça in griechischer Hand. 624 griechische Soldaten waren im Kampf um die Hochebene gestorben. Albanien selbst hatte Italien erst 1939 besetzt. Nun war es das Schlachtfeld zweier fremder Armeen.",
+        "en": "On 14 November 1940 the Greek army attacked along the whole front. In the mountains of Morava and Ivan, almost 1,800 metres high, the Italians held good positions. The Greeks had no tanks. They came over the heights on foot.\n\nIn the night before 22 November the Italians left so as not to be surrounded. The next day Korçë was in Greek hands. 624 Greek soldiers had died in the fight for the plateau. Italy had occupied Albania itself only in 1939. Now it was the battlefield of two foreign armies."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:greece",
+        "best": 624
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:greco-italian-war"
+      }
+    ]
+  }
+}

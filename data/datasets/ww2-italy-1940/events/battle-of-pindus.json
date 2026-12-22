@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-pindus",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht im Pindos",
+    "en": "Battle of Pindus"
+  },
+  "summary": {
+    "de": "Die Alpendivision Julia soll einen Gebirgspass erobern. Griechische Soldaten schließen sie ein, Frauen aus den Dörfern tragen den Nachschub.",
+    "en": "The Alpine division Julia is to take a mountain pass. Greek soldiers surround it, and women from the villages carry the supplies."
+  },
+  "time": {
+    "start": "1940-10-28",
+    "end": "1940-11-13"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q716722",
+    "wikipedia": {
+      "en": "Battle of Pindus"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+      "title": "Wikipedia (en): Battle of Pindus"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+      "title": "Wikipedia (en): Greco-Italian War"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 233"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.9253, 40.0889],
+      "name": {
+        "de": "Pindosgebirge",
+        "en": "Pindus Mountains"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rund 10.800 Mann der Division Julia zogen in Regen und Schnee durch das Gebirge, Richtung Metsovo. Der Pass dort hätte Griechenlands Front geteilt. Ihnen gegenüber stand Oberst Konstantinos Davakis mit nur 2.000 Mann.\n\nDie Straßen waren zu schlecht für Lastwagen. Also trugen Frauen aus den Dörfern Waffen, Essen und Kleidung zur Front. Bald kam Verstärkung. Am 3. November war die Spitze der Julia eingeschlossen. Sie brach aus, verlor aber etwa ein Fünftel ihrer Leute. Die Dörfer Samarina und Vovousa waren wieder frei.",
+        "en": "About 10,800 men of the Julia division marched through the mountains in rain and snow, towards Metsovo. The pass there would have split the Greek front. Facing them was Colonel Konstantinos Davakis with only 2,000 men.\n\nThe roads were too bad for lorries. So women from the villages carried weapons, food and clothes to the front. Soon reinforcements came. On 3 November the spearhead of the Julia was surrounded. It broke out but lost about a fifth of its men. The villages of Samarina and Vovousa were free again."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:greco-italian-war"
+      }
+    ]
+  }
+}

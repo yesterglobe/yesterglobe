@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:greece-says-no",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Griechenland sagt Nein",
+    "en": "Greece says no"
+  },
+  "summary": {
+    "de": "Um drei Uhr nachts fordert Italien, Teile Griechenlands zu besetzen. Der Diktator Ioannis Metaxas lehnt ab. Um sechs beginnt der Krieg.",
+    "en": "At three in the morning Italy demands to occupy parts of Greece. The dictator Ioannis Metaxas refuses. At six the war begins."
+  },
+  "time": "1940-10-28",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q830166",
+    "wikipedia": {
+      "de": "Ochi-Tag",
+      "en": "Ohi Day"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 228"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ohi_Day",
+      "title": "Wikipedia (en): Ohi Day"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/4th_of_August_Regime",
+      "title": "Wikipedia (en): 4th of August Regime"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.8083, 38.0744],
+      "name": {
+        "de": "Kifissia bei Athen",
+        "en": "Kifissia near Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der italienische Gesandte Emanuele Grazzi weckte Metaxas in seinem Haus. Er übergab ihm ein Ultimatum: Italienische Truppen sollten wichtige Orte in Griechenland besetzen dürfen. Welche, stand nicht darin. Metaxas antwortete auf Französisch, das bedeute also Krieg.\n\nAm Morgen war die Nachricht im ganzen Land. Aus der Antwort wurde ein einziges Wort: Ochi, Nein. Metaxas hat es wohl nie so gesagt. 1941 begingen Menschen im besetzten Athen den Tag zum ersten Mal, als Zeichen des Widerstands. Heute ist der 28. Oktober in Griechenland Nationalfeiertag.",
+        "en": "The Italian envoy Emanuele Grazzi woke Metaxas in his house. He handed him an ultimatum: Italian troops were to be allowed to occupy important places in Greece. It did not say which ones. Metaxas answered in French that this meant war.\n\nBy the morning the whole country had the news. The answer became a single word: Ohi, no. Metaxas probably never said it like that. In 1941 people in occupied Athens marked the day for the first time, as a sign of resistance. Today 28 October is a national holiday in Greece."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:greco-italian-war"
+      }
+    ]
+  }
+}

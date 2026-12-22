@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-compass",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Compass",
+    "en": "Operation Compass"
+  },
+  "summary": {
+    "de": "Ein Angriff, der fünf Tage dauern soll, dauert zwei Monate. Zwei britische Divisionen vernichten eine ganze italienische Armee.",
+    "en": "An attack planned for five days lasts two months. Two British divisions destroy a whole Italian army."
+  },
+  "time": {
+    "start": "1940-12-09",
+    "end": "1941-02-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696018",
+    "wikipedia": {
+      "de": "Operation Compass",
+      "en": "Operation Compass"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 230"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-14.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 14, p. 262"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-19.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 19, p. 362"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+      "title": "Wikipedia (en): Operation Compass"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.5, 31.6],
+      "name": {
+        "de": "Ägypten und Kyrenaika",
+        "en": "Egypt and Cyrenaica"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Archibald Wavell wollte die Italiener nur aus Ägypten vertreiben. Er hielt den Plan so geheim, dass selbst Winston Churchill ihn erst durch einen Boten erfuhr. Für den Marsch durch die Wüste lagen Wasser, Benzin und Essen für fünf Tage versteckt im Sand.\n\nDann brach eine Stellung nach der anderen. Soldaten aus Großbritannien, Indien, Australien und Neuseeland kamen rund 800 Kilometer weit, bis hinter Bengasi. Etwa 130.000 Italiener und Libyer gerieten in Gefangenschaft. 500 Soldaten der Angreifer starben.",
+        "en": "General Archibald Wavell only wanted to drive the Italians out of Egypt. He kept the plan so secret that even Winston Churchill learned of it only through a messenger. For the march through the desert, water, petrol and food for five days lay hidden in the sand.\n\nThen one position after another broke. Soldiers from Britain, India, Australia and New Zealand came about 800 kilometres, to beyond Benghazi. About 130,000 Italians and Libyans became prisoners. 500 soldiers of the attacking side died."
+      },
+      "significance": {
+        "de": "Italien konnte Libyen allein nicht mehr halten. Im Februar 1941 kam General Erwin Rommel mit deutschen Truppen nach Tripolis.",
+        "en": "Italy could no longer hold Libya alone. In February 1941 General Erwin Rommel came to Tripoli with German troops."
+      },
+      "note": {
+        "de": "Andere Darstellungen nennen 133.000 oder 138.000 Gefangene.",
+        "en": "Other accounts give 133,000 or 138,000 prisoners."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:italy",
+        "low": 130000,
+        "high": 138000
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 500
+      }
+    ]
+  }
+}

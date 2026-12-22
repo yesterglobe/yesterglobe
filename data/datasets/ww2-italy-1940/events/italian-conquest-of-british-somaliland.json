@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:italian-conquest-of-british-somaliland",
+  "kind": "event.battle",
+  "title": {
+    "de": "Italien erobert Britisch-Somaliland",
+    "en": "Italy conquers British Somaliland"
+  },
+  "summary": {
+    "de": "Italienische Truppen aus Äthiopien nehmen die kleine britische Kolonie am Golf von Aden ein.",
+    "en": "Italian troops from Ethiopia take the small British colony on the Gulf of Aden."
+  },
+  "time": {
+    "start": "1940-08-03",
+    "end": "1940-08-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1202078",
+    "wikipedia": {
+      "de": "Italienische Eroberung der britischen Kolonie Somaliland",
+      "en": "Italian invasion of British Somaliland"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-9.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 9, p. 174–179"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_British_Somaliland",
+      "title": "Wikipedia (en): Italian invasion of British Somaliland"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.0547, 9.5661],
+      "name": {
+        "de": "Tug Argan",
+        "en": "Tug Argan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 3. August 1940 überschritten 26 Bataillone die Grenze, 23 davon aus den italienischen Kolonien. Die Briten hatten fünf Bataillone, vor allem Soldaten aus Rhodesien, Ostafrika und Indien, dazu das Kamelkorps aus Somaliland.\n\nAn der Lücke von Tug Argan hielten sie vier Tage stand. Dann fuhren Schiffe rund 7.000 Menschen nach Aden. Am 19. August zogen die Italiener in Berbera ein. Sie hatten 2.052 Mann verloren, die Briten 260.\n\nDas Land der Somali war damit von einer Kolonialmacht an die andere gegangen. Gefragt wurden sie nicht.",
+        "en": "On 3 August 1940 26 battalions crossed the border, 23 of them from the Italian colonies. The British had five battalions, mostly soldiers from Rhodesia, East Africa and India, and the Camel Corps from Somaliland.\n\nAt the gap of Tug Argan they held out for four days. Then ships took about 7,000 people to Aden. On 19 August the Italians entered Berbera. They had lost 2,052 men, the British 260.\n\nThe land of the Somalis had passed from one colonial power to another. They were not asked."
+      },
+      "note": {
+        "de": "Verluste heißt hier: Tote, Verwundete und Vermisste.",
+        "en": "Losses here means dead, wounded and missing."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:italy",
+        "best": 2052
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 260
+      }
+    ]
+  }
+}

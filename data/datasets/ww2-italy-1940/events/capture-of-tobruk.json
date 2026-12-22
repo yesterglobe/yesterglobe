@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:capture-of-tobruk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Eroberung von Tobruk",
+    "en": "Capture of Tobruk"
+  },
+  "summary": {
+    "de": "Australier und Briten nehmen den wichtigsten Hafen im Osten Libyens ein.",
+    "en": "Australians and British take the most important harbour in eastern Libya."
+  },
+  "time": {
+    "start": "1941-01-21",
+    "end": "1941-01-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q76643875",
+    "wikipedia": {
+      "en": "British capture of Tobruk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 15, p. 293"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Australia/Bengazi/Benghazi-9.html",
+      "title": "Gavin Long, To Benghazi, Australia in the War of 1939–1945, 1952",
+      "locator": "ch. 9, p. 207"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/British_capture_of_Tobruk",
+      "title": "Wikipedia (en): British capture of Tobruk"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.9614, 32.0761],
+      "name": {
+        "de": "Tobruk",
+        "en": "Tobruk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ohne Hafen musste jeder Liter Wasser und Benzin Hunderte Kilometer weit durch die Wüste gefahren werden. Tobruk war deshalb das nächste Ziel. Rund um die Stadt lief ein Verteidigungsring von 54 Kilometern. Dafür hatten die Italiener zu wenige Soldaten, und Hilfe kam nicht mehr.\n\nAm Morgen des 21. Januar 1941 brachen die Australier im Süden durch. Am nächsten Nachmittag gab die letzte Stellung auf. 25.000 Mann wurden gefangen genommen. Im Hafen brannte der alte Kreuzer San Giorgio. Das Kraftwerk aber lief noch, und in den Speichern lagen 10.000 Tonnen Wasser.",
+        "en": "Without a harbour every litre of water and petrol had to be driven hundreds of kilometres through the desert. That is why Tobruk was the next target. A ring of defences 54 kilometres long ran around the town. The Italians had too few soldiers for it, and no more help came.\n\nOn the morning of 21 January 1941 the Australians broke through in the south. The next afternoon the last position gave up. 25,000 men were taken prisoner. In the harbour the old cruiser San Giorgio was burning. But the power station was still working, and there were 10,000 tonnes of water in the tanks."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:italy",
+        "best": 25000
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}
