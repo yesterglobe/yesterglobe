@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-over-the-channel",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kampf um den Kanal",
+    "en": "Battle over the Channel"
+  },
+  "summary": {
+    "de": "Einen Monat lang greift die Luftwaffe britische Schiffe im Ärmelkanal an. Sie will die britischen Jäger aufs Meer hinauslocken.",
+    "en": "For a month the Luftwaffe attacks British ships in the Channel. It wants to lure the British fighters out over the sea."
+  },
+  "time": {
+    "start": "1940-07-10",
+    "end": "1940-08-11"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16821007",
+    "wikipedia": {
+      "en": "Kanalkampf"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-10.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 10, p. 163–166"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-X.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix X, p. 450–451"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kanalkampf",
+      "title": "Wikipedia (en): Kanalkampf"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.35, 51.05],
+      "name": {
+        "de": "Straße von Dover",
+        "en": "Strait of Dover"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Durch den Ärmelkanal fuhren jeden Tag Schiffe, viele davon mit Kohle. Am 10. Juli 1940 griffen deutsche Bomber vor Dover einen Geleitzug an, und Jäger beider Seiten kämpften darüber. Mit diesem Tag beginnt für die Briten die Luftschlacht um England.\n\nDie Warnzeit war kurz, deshalb trafen oft wenige britische Jäger auf viele deutsche. Trotzdem verlor die Luftwaffe mehr Flugzeuge. Die Marine musste große Geleitzüge im Kanal für einige Wochen aussetzen. Danach fuhren wieder Schiffe.",
+        "en": "Ships passed through the Channel every day, many of them with coal. On 10 July 1940 German bombers attacked a convoy off Dover, and fighters of both sides fought above it. For the British the Battle of Britain begins with this day.\n\nThe warning time was short, so a few British fighters often met many German ones. Even so the Luftwaffe lost more aircraft. The navy had to suspend large convoys in the Channel for a few weeks. After that ships sailed again."
+      },
+      "note": {
+        "de": "Vom 10. Juli bis zum 12. August gingen nach den Akten beider Seiten 150 britische Jäger und 286 deutsche Flugzeuge verloren.",
+        "en": "From 10 July to 12 August, according to the files of both sides, 150 British fighters and 286 German aircraft were lost."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Convoy14july1940.jpg",
+        "caption": {
+          "de": "Deutsche Sturzkampfbomber greifen am 14. Juli 1940 einen britischen Geleitzug an.",
+          "en": "German dive bombers attack a British convoy on 14 July 1940."
+        },
+        "credit": "Unknown author, United Kingdom Government",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The Battle of Britain HU69116.jpg",
+        "caption": {
+          "de": "Jäger vom Typ Hurricane rollen in Hawkinge bei Dover zum Start, 29. Juli 1940.",
+          "en": "Hurricane fighters taxi for take-off at Hawkinge near Dover, 29 July 1940."
+        },
+        "credit": "Unknown author / Imperial War Museums, HU 69116",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

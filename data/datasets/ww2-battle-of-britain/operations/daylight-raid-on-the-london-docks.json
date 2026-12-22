@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:daylight-raid-on-the-london-docks",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Angriff auf die Londoner Docks",
+    "en": "Raid on the London docks"
+  },
+  "summary": {
+    "de": "Der erste Verband von mehr als 300 Bombern fliegt am Nachmittag des 7. September 1940 die Themse hinauf nach London.",
+    "en": "On the afternoon of 7 September 1940 the first formation of more than 300 bombers flies up the Thames to London."
+  },
+  "time": {
+    "start": "1940-09-07"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 15, p. 235–237"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "air",
+      "path": [
+        {
+          "t": "1940-09-07T16:20+01:00",
+          "at": [1.8564, 50.9481],
+          "place": "Pas-de-Calais",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 15, p. 235–236"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Verbände kamen von vielen Plätzen. Gezeigt ist ein vereinfachter Weg.",
+            "en": "The formations came from many airfields. A simplified route is shown."
+          }
+        },
+        {
+          "t": "1940-09-07T17:00+01:00",
+          "at": [0.831, 51.391],
+          "place": "Thames Estuary",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 15, p. 236"
+            }
+          ],
+          "note": {
+            "de": "Um fünf Uhr eröffneten die Flakgeschütze an Themse und Medway das Feuer.",
+            "en": "At five o’clock the guns along the Thames and Medway opened fire."
+          }
+        },
+        {
+          "t": "1940-09-07T17:15+01:00",
+          "at": [0.03, 51.5],
+          "place": "London Docks",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 15, p. 236–237"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-07T18:10+01:00",
+          "at": [1.8564, 50.9481],
+          "place": "Pas-de-Calais",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 15, p. 237"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Weg und Uhrzeit sind geschätzt.",
+            "en": "Route and time are estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:black-saturday-in-london"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:flight-from-aalborg-to-driffield",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Bomber aus Aalborg",
+    "en": "Bombers from Aalborg"
+  },
+  "summary": {
+    "de": "Rund 50 Bomber fliegen am 15. August 1940 ohne Jäger von Dänemark nach Yorkshire. Sie treffen den Flugplatz Driffield.",
+    "en": "On 15 August 1940 about 50 bombers fly from Denmark to Yorkshire without fighters. They hit Driffield airfield."
+  },
+  "time": {
+    "start": "1940-08-15"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 12, p. 194–195"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "air",
+      "path": [
+        {
+          "t": "1940-08-15T11:05+01:00",
+          "at": [9.8492, 57.0928],
+          "place": "Aalborg",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 12, p. 194"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-08-15T13:15+01:00",
+          "at": [-0.083, 54.116],
+          "place": "Flamborough Head",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 12, p. 194"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-08-15T13:22+01:00",
+          "at": [-0.4864, 53.9947],
+          "place": "Driffield",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 12, p. 194–195"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-08-15T15:35+01:00",
+          "at": [9.8492, 57.0928],
+          "place": "Aalborg",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 12, p. 194"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:air-raids-from-norway"
+      }
+    ]
+  }
+}

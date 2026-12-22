@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:pathfinders-to-coventry",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pfadfinder nach Coventry",
+    "en": "Pathfinders to Coventry"
+  },
+  "summary": {
+    "de": "Zwölf oder dreizehn Bomber fliegen am 14. November 1940 mit Funkleitstrahlen voraus. Ihre Brände zeigen rund 450 weiteren Bombern den Weg.",
+    "en": "On 14 November 1940 twelve or thirteen bombers fly ahead guided by radio beams. Their fires show the way to about 450 more bombers."
+  },
+  "time": {
+    "start": "1940-11-14"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 7, p. 210"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coventry_Blitz",
+      "title": "Wikipedia (en): Coventry Blitz"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Flughafen_Vannes-Golfe_du_Morbihan",
+      "title": "Wikipedia (de): Flughafen Vannes-Golfe du Morbihan"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "air",
+      "path": [
+        {
+          "t": "1940-11-14T17:15+01:00",
+          "at": [-2.7233, 47.7192],
+          "place": "Vannes",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Flughafen_Vannes-Golfe_du_Morbihan",
+              "title": "Wikipedia (de): Flughafen Vannes-Golfe du Morbihan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-11-14T18:17+01:00",
+          "at": [-2.9, 50.7],
+          "place": "Lyme Bay",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html",
+              "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+              "locator": "ch. 7, p. 210"
+            }
+          ]
+        },
+        {
+          "t": "1940-11-14T19:20+01:00",
+          "at": [-1.5072, 52.4083],
+          "place": "Coventry",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Coventry_Blitz",
+              "title": "Wikipedia (en): Coventry Blitz"
+            }
+          ],
+          "note": {
+            "de": "Eine amtliche britische Darstellung nennt 20.15 Uhr. Das passt nicht zur Flugzeit von der Küste.",
+            "en": "A British official account gives 20:15. That does not fit the flying time from the coast."
+          }
+        },
+        {
+          "t": "1940-11-14T21:20+01:00",
+          "at": [-2.7233, 47.7192],
+          "place": "Vannes",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Flughafen_Vannes-Golfe_du_Morbihan",
+              "title": "Wikipedia (de): Flughafen Vannes-Golfe du Morbihan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Weg und Uhrzeit sind geschätzt.",
+            "en": "Route and time are estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-of-coventry"
+      }
+    ]
+  }
+}

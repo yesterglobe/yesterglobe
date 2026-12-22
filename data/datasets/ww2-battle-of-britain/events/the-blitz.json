@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:the-blitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Blitz: Luftangriffe auf britische Städte",
+    "en": "The Blitz"
+  },
+  "summary": {
+    "de": "Acht Monate lang bombardiert die Luftwaffe London und andere britische Städte, meist bei Nacht. Rund 40.000 Menschen sterben.",
+    "en": "For eight months the Luftwaffe bombs London and other British cities, mostly by night. About 40,000 people die."
+  },
+  "time": {
+    "start": "1940-09-07",
+    "end": "1941-05-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6900329",
+    "wikipedia": {
+      "de": "The Blitz",
+      "en": "The Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-16.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 16, p. 251–258"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 17, p. 261–281"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 7, p. 204–217"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXXI.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXXI, p. 506"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (en): The Blitz"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (de): The Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0753, 51.5056],
+      "name": {
+        "de": "London und andere Städte",
+        "en": "London and other cities"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vom 7. September 1940 an wurde London an 56 von 57 Tagen oder Nächten bombardiert. Viele Menschen schliefen in den Stationen der U-Bahn, Ende September bis zu 177.000. Die meisten blieben aber zu Hause oder in kleinen Unterständen im Garten.\n\nAb Mitte November trafen die Angriffe auch Coventry, Birmingham, Liverpool, Bristol, Plymouth, Glasgow, Belfast und andere Städte. Ziele waren vor allem Häfen und Fabriken. Bei Nacht trafen die Bomben aber oft die Wohnviertel daneben. Über eine Million Häuser wurde beschädigt oder zerstört.\n\nIm Mai 1941 endeten die großen Angriffe. Die Luftwaffe wurde für den Überfall auf die Sowjetunion gebraucht.",
+        "en": "From 7 September 1940 London was bombed on 56 of 57 days or nights. Many people slept in the stations of the Underground, up to 177,000 at the end of September. Most, however, stayed at home or in small shelters in the garden.\n\nFrom mid-November the raids also hit Coventry, Birmingham, Liverpool, Bristol, Plymouth, Glasgow, Belfast and other cities. The targets were above all ports and factories. But at night the bombs often hit the homes next to them. More than a million houses were damaged or destroyed.\n\nIn May 1941 the large raids ended. The Luftwaffe was needed for the invasion of the Soviet Union."
+      },
+      "significance": {
+        "de": "Die Luftwaffe konnte weder die Industrie lahmlegen noch den Willen der Menschen brechen.",
+        "en": "The Luftwaffe could neither cripple industry nor break the will of the people."
+      },
+      "note": {
+        "de": "Im ganzen Krieg wurden im Vereinigten Königreich 51.509 Zivilisten durch Bomben aus Flugzeugen getötet, die meisten davon in diesen acht Monaten.",
+        "en": "In the whole war 51,509 civilians in the United Kingdom were killed by bombs from aircraft, most of them in these eight months."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Home Front in Britain during the Second World War HU44272.jpg",
+        "caption": {
+          "de": "Menschen schlafen in der U-Bahn-Station Aldwych in London, 1940.",
+          "en": "People sleep in the Underground station Aldwych in London, 1940."
+        },
+        "credit": "Unknown author / Imperial War Museums, HU 44272",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "London Blitz 9 September 1940.jpg",
+        "caption": {
+          "de": "Ein Bus lehnt nach einem Angriff an einer Hauswand in London, 9. September 1940. Er war leer.",
+          "en": "After a raid a bus leans against a house in London, 9 September 1940. It was empty."
+        },
+        "credit": "H. F. Davis",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Air Raid Damage in London, 1940 HU36206.jpg",
+        "caption": {
+          "de": "Frauen retten Topfpflanzen und eine Uhr aus ihrem zerstörten Haus, London 1940.",
+          "en": "Women save plants and a clock from their bombed house, London 1940."
+        },
+        "credit": "Unknown author / Imperial War Museums, HU 36206",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 40000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten.",
+          "en": "Civilians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

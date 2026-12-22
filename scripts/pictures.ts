@@ -57,6 +57,13 @@ const FRANCE: Scene = {
   zoom: 5.5,
   pitch: 35,
 };
+const BRITAIN: Scene = {
+  t: fromCivil(1940, 9, 7) + 0.67,
+  span: 40,
+  center: [1.2, 51.2],
+  zoom: 6.6,
+  pitch: 25,
+};
 const NORWAY: Scene = {
   t: fromCivil(1940, 4, 26),
   span: 40,
@@ -86,6 +93,11 @@ const STORIES = {
     scene: FRANCE,
     de: ['Wie Frankreich fiel', '1940'],
     en: ['How France fell', '1940'],
+  },
+  'ww2-battle-in-the-sky': {
+    scene: BRITAIN,
+    de: ['Die Schlacht am Himmel', '1940–1941'],
+    en: ['The battle in the sky', '1940–1941'],
   },
 } as const;
 
@@ -137,6 +149,11 @@ function cards(): Map<string, Card> {
     scene: FRANCE,
     title: l === 'de' ? 'Der Krieg im Westen' : 'The war in the west',
     line: '1940',
+  }));
+  both('topic-ww2-battle-of-britain', (l) => ({
+    scene: BRITAIN,
+    title: l === 'de' ? 'Die Luftschlacht um England' : 'The Battle of Britain',
+    line: '1940–1941',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

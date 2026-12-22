@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-great-raid-on-london",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der letzte große Angriff auf London",
+    "en": "The last great raid on London"
+  },
+  "summary": {
+    "de": "In der Nacht zum 11. Mai 1941 sterben in London mehr als 1.400 Menschen. Das Unterhaus wird zerstört. Danach enden die großen Angriffe.",
+    "en": "In the night before 11 May 1941 more than 1,400 people die in London. The House of Commons is destroyed. After that the large raids end."
+  },
+  "time": {
+    "start": "1941-05-10",
+    "end": "1941-05-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (en): The Blitz"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 17, p. 277"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 7, p. 217"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:The_Second_World_War_1939_-_1945-_the_Home_Front_HU1129.jpg",
+      "title": "Imperial War Museums, HU 1129, on Wikimedia Commons"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1247, 51.4992],
+      "name": {
+        "de": "Westminster, London",
+        "en": "Westminster, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Deutsche Bomber flogen in dieser Nacht 571 Einsätze, manche Besatzungen starteten zwei- oder dreimal. Mehr als 2.000 Brände brachen aus. 1.436 Menschen wurden getötet und 1.792 schwer verletzt. Ein Drittel der Straßen war gesperrt, fast alle Bahnhöfe waren blockiert.\n\nDer Saal des Unterhauses wurde zerstört, Westminster Abbey beschädigt. Sechs Tage später endete der Blitz mit einem Angriff auf Birmingham. Die meisten deutschen Verbände zogen nach Osten, zum Überfall auf die Sowjetunion.",
+        "en": "In this night German bombers flew 571 sorties, some crews taking off two or three times. More than 2,000 fires broke out. 1,436 people were killed and 1,792 seriously injured. A third of the streets were closed, and almost all railway stations were blocked.\n\nThe chamber of the House of Commons was destroyed and Westminster Abbey damaged. Six days later the Blitz ended with a raid on Birmingham. Most German units moved east for the invasion of the Soviet Union."
+      },
+      "note": {
+        "de": "Das Imperial War Museum nennt 1.486 Tote.",
+        "en": "The Imperial War Museum gives 1,486 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Second World War 1939 - 1945- the Home Front HU1129.jpg",
+        "caption": {
+          "de": "Feuerwehrleute löschen Häuser in der Queen Victoria Street nach dem letzten großen Angriff auf London.",
+          "en": "Firefighters hose down buildings in Queen Victoria Street after the last great raid on London."
+        },
+        "credit": "London Fire Brigade photographer / Imperial War Museums, HU 1129",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "low": 1436,
+        "high": 1486
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

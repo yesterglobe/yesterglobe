@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:black-saturday-in-london",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Schwarzer Samstag in London",
+    "en": "Black Saturday in London"
+  },
+  "summary": {
+    "de": "Mehr als 300 deutsche Bomber greifen am Nachmittag des 7. September 1940 London an. In der Nacht kommen weitere. Etwa 400 Menschen sterben.",
+    "en": "On the afternoon of 7 September 1940 more than 300 German bombers attack London. More come in the night. About 400 people die."
+  },
+  "time": {
+    "start": "1940-09-07T17:00+01:00",
+    "end": "1940-09-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 15, p. 235–240"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXIV.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXIV, p. 491"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (en): The Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.03, 51.5],
+      "name": {
+        "de": "Hafen und East End, London",
+        "en": "Docks and East End, London"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gegen fünf Uhr nachmittags flogen mehr als 300 Bomber und etwa 600 Jäger auf die Hauptstadt zu. Die britischen Jäger warteten bei ihren Flugplätzen, weil sie dort den Angriff erwarteten. So erreichten die meisten Bomber ihr Ziel, den Hafen im Osten der Stadt.\n\nDie Bomben trafen Docks und Lagerhäuser, aber auch Dutzende eng bewohnter Straßen. Die Brände waren so groß, dass die Bomber der Nacht sie als Wegweiser benutzten. Etwa 1.600 Menschen wurden getötet oder verletzt.",
+        "en": "Towards five in the afternoon more than 300 bombers and about 600 fighters flew towards the capital. The British fighters were waiting near their airfields because they expected the attack there. So most of the bombers reached their target, the docks in the east of the city.\n\nThe bombs hit docks and warehouses, but also dozens of crowded streets. The fires were so large that the bombers of the night used them as signposts. About 1,600 people were killed or injured."
+      },
+      "significance": {
+        "de": "Mit diesem Tag beginnen die Luftangriffe auf London, die Briten nennen sie „the Blitz“. Die Flugplätze der Jäger bekamen dagegen Zeit für Reparaturen.",
+        "en": "With this day the air raids on London begin, which the British call the Blitz. The airfields of the fighters, on the other hand, gained time for repairs."
+      },
+      "note": {
+        "de": "Die amtliche britische Darstellung nennt 28 verlorene britische und mehr als 40 deutsche Flugzeuge.",
+        "en": "The British official history gives 28 British and more than 40 German aircraft lost."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Heinkel He 111 over Wapping, East London.jpg",
+        "caption": {
+          "de": "Ein deutscher Bomber über den Docks von Wapping am Abend des 7. September 1940, aus einem anderen deutschen Flugzeug aufgenommen.",
+          "en": "A German bomber over the docks of Wapping on the evening of 7 September 1940, taken from another German aircraft."
+        },
+        "credit": "German Air Force photographer",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "London Blitz 791940.jpg",
+        "caption": {
+          "de": "Rauch über den Londoner Docks am 7. September 1940. Vorn die Tower Bridge.",
+          "en": "Smoke over the London docks on 7 September 1940. Tower Bridge is in the foreground."
+        },
+        "credit": "New York Times Paris Bureau Collection / U.S. National Archives",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Winston Churchill visiting bomb-damaged areas of the East End of London, 8 September 1940. H3978.jpg",
+        "caption": {
+          "de": "Churchill am 8. September 1940 vor zerstörten Häusern im East End.",
+          "en": "Churchill in front of destroyed houses in the East End on 8 September 1940."
+        },
+        "credit": "Puttnam, War Office official photographer / Imperial War Museums, H 3978",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 400,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vor allem Zivilisten.",
+          "en": "Mostly civilians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

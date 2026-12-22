@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:second-great-fire-of-london",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der zweite große Brand von London",
+    "en": "Second Great Fire of London"
+  },
+  "summary": {
+    "de": "Brandbomben setzen am 29. Dezember 1940 die alte City in Flammen. Die Kathedrale St Paul’s bleibt stehen und wird zum Symbol.",
+    "en": "On 29 December 1940 firebombs set the old City ablaze. St Paul’s Cathedral remains standing and becomes a symbol."
+  },
+  "time": {
+    "start": "1940-12-29"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7443327",
+    "wikipedia": {
+      "en": "Second Great Fire of London"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Great_Fire_of_London",
+      "title": "Wikipedia (en): Second Great Fire of London"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 17, p. 272–273"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXX, p. 503–505"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0983, 51.5138],
+      "name": {
+        "de": "City of London",
+        "en": "City of London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An diesem Sonntagabend waren viele Büros, Lager und Kirchen der City abgeschlossen und unbewacht. 136 Bomber warfen vor allem kleine Brandbomben. Rund 1.500 Brände entstanden. Eine Wasserleitung war getroffen, und die Themse stand so niedrig, dass die Pumpen kaum Wasser bekamen.\n\nAuf St Paul’s und seine Umgebung fielen 28 Brandbomben. Eine Feuerwache schützte die Kirche. Ein Foto der Kuppel über dem Rauch wurde berühmt. Etwa 160 Menschen starben, zwölf davon waren Feuerwehrleute.",
+        "en": "On this Sunday evening many offices, warehouses and churches of the City were locked and unguarded. 136 bombers dropped mainly small firebombs. About 1,500 fires broke out. A water main had been hit, and the Thames was so low that the pumps got hardly any water.\n\n28 firebombs fell on St Paul’s and around it. A team of fire watchers protected the church. A photograph of the dome above the smoke became famous. About 160 people died, twelve of them firefighters."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A House Collapsing on Two Firemen, Shoe Lane, London, EC4 (Art.IWM ART LD 1353).jpg",
+        "caption": {
+          "de": "Eine Hauswand stürzt auf zwei Feuerwehrmänner. Gemälde von Leonard Rosoman, der in dieser Nacht Feuerwehrmann war. Kurz zuvor hatte er selbst dort gestanden.",
+          "en": "A wall falls on two firemen. Painting by Leonard Rosoman, who was a fireman that night. Shortly before he had been standing there himself."
+        },
+        "credit": "Leonard Rosoman / Imperial War Museums, Art.IWM ART LD 1353",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 160,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}
