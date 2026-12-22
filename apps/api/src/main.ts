@@ -3,6 +3,9 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { SqliteStore } from '@atlas/store';
 import { serve } from '@hono/node-server';
+import { Hono } from 'hono';
+import { compress } from 'hono/compress';
+import { secureHeaders } from 'hono/secure-headers';
 import { createApp, sendFile } from './app.ts';
 import { Upstream } from './upstream.ts';
 
@@ -17,7 +20,26 @@ if (!existsSync(path.join(DATA, 'atlas.db'))) {
   process.exit(1);
 }
 
-const app = createApp(new SqliteStore(DATA), new Upstream(CACHE));
+const app = new Hono();
+app.use(compress());
+/** Everything comes from this server, and the browser is told to insist on that. */
+app.use(
+  secureHeaders({
+    contentSecurityPolicy: {
+      defaultSrc: ["'self'"],
+      imgSrc: ["'self'", 'data:', 'blob:'],
+      styleSrc: ["'self'", "'unsafe-inline'"],
+      workerSrc: ["'self'", 'blob:'],
+      objectSrc: ["'none'"],
+      baseUri: ["'none'"],
+      frameAncestors: ["'self'"],
+    },
+    referrerPolicy: 'strict-origin-when-cross-origin',
+    // Only a server that knows it is behind TLS may promise TLS.
+    strictTransportSecurity: false,
+  }),
+);
+app.route('/', createApp(new SqliteStore(DATA), new Upstream(CACHE)));
 
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',

@@ -1,4 +1,5 @@
-import { decodePack, type TerritoriesMeta, VarintReader } from '@atlas/format';
+import type { TerritoriesMeta } from '@atlas/format';
+import { decodePack, VarintReader } from '@atlas/format/pack';
 import earcut from 'earcut';
 
 /**

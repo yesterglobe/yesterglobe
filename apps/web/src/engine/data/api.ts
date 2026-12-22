@@ -1,12 +1,6 @@
 import type { Instant, parseSpan } from '@atlas/chronology';
-import {
-  type AssetInfo,
-  decodePack,
-  type Manifest,
-  type Pack,
-  type RecordDetail,
-  type RecordSummary,
-} from '@atlas/format';
+import type { AssetInfo, Manifest, RecordDetail, RecordSummary } from '@atlas/format';
+import { decodePack, type Pack } from '@atlas/format/pack';
 
 async function get(url: string, signal?: AbortSignal): Promise<Response> {
   const response = await fetch(url, signal ? { signal } : {});
