@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:gudovac-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Gudovac",
+    "en": "Gudovac massacre"
+  },
+  "summary": {
+    "de": "Ustascha-Männer erschießen in einem Dorf bei Bjelovar rund 190 Serben. Es ist ihr erster Massenmord.",
+    "en": "Ustaše men shoot about 190 Serbs in a village near Bjelovar. It is their first mass murder."
+  },
+  "time": "1941-04-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5614677",
+    "wikipedia": {
+      "en": "Gudovac massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gudovac_massacre",
+      "title": "Wikipedia (en): Gudovac massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia",
+      "title": "Wikipedia (en): Independent State of Croatia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.7853, 45.8811],
+      "name": {
+        "de": "Gudovac, Kroatien",
+        "en": "Gudovac, Croatia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:yugoslavia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der neue Staat war keine drei Wochen alt. Am 28. April 1941 holten Ustascha-Männer Serben aus Gudovac und den Dörfern ringsum ab. Man sagte ihnen, sie seien Rebellen. Auf einem Feld schossen bis zu 70 Wachleute auf sie. Fünf Männer überlebten und krochen davon. Die Bewohner mussten das Massengrab ausheben.\n\nAngehörige meldeten die Tat den Deutschen. Diese nahmen 40 Verdächtige fest. Ein hoher Funktionär der Ustascha sorgte dafür, dass sie freikamen. Untersucht wurde nichts. Es folgten viele weitere Massaker in Kroatien und Bosnien.",
+        "en": "The new state was less than three weeks old. On 28 April 1941 Ustaše men took Serbs from Gudovac and the villages around it. They were told that they were rebels. In a field up to 70 guards fired at them. Five men survived and crawled away. The inhabitants had to dig the mass grave.\n\nRelatives reported the crime to the Germans. They arrested 40 suspects. A senior Ustaše official saw to it that they were released. There was no investigation. Many more massacres followed in Croatia and Bosnia."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:yugoslavia",
+        "low": 184,
+        "high": 196,
+        "best": 190,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

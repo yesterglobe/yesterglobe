@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:over-the-white-mountains",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Über die Weißen Berge",
+    "en": "Over the White Mountains"
+  },
+  "summary": {
+    "de": "Erschöpfte Soldaten gehen im Mai 1941 zu Fuß von der Sudabucht über das Gebirge zur Südküste Kretas.",
+    "en": "In May 1941 exhausted soldiers walk from Suda Bay across the mountains to the south coast of Crete."
+  },
+  "time": {
+    "start": "1941-05-27",
+    "end": "1941-06-01"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+      "title": "Wikipedia (en): Battle of Crete"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-4.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 4, p. 139"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "army",
+      "path": [
+        {
+          "t": "1941-05-27T12:00+02:00",
+          "at": [24.0167, 35.5167],
+          "place": "Canea",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-05-28T04:00+02:00",
+          "at": [24.1381, 35.4833],
+          "place": "Suda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-05-29T12:00+02:00",
+          "at": [24.2, 35.29],
+          "place": "Askifou",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-05-30T12:00+02:00",
+          "at": [24.1372, 35.2008],
+          "place": "Sfakia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-06-01T08:00+02:00",
+          "at": [24.1372, 35.2008],
+          "place": "Sfakia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-4.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 4, p. 139"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-crete"
+      }
+    ]
+  }
+}

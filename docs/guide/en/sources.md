@@ -17,10 +17,10 @@ A map always looks more certain than history is. That is why we say openly here 
 
 ## How precise the borders are
 
-| Time                       | Precision   | Origin                                                                           |
-| -------------------------- | ----------- | -------------------------------------------------------------------------------- |
-| Europe, 1936 to April 1941 | to the day  | [OpenHistoricalMap](https://www.openhistoricalmap.org)                           |
-| World, 3400 BCE to 2024    | to the year | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars |
+| Time                      | Precision   | Origin                                                                           |
+| ------------------------- | ----------- | -------------------------------------------------------------------------------- |
+| Europe, 1936 to June 1941 | to the day  | [OpenHistoricalMap](https://www.openhistoricalmap.org)                           |
+| World, 3400 BCE to 2024   | to the year | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars |
 
 Three things you should know:
 

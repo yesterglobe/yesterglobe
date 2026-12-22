@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:razing-of-kandanos",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Zerstörung von Kandanos",
+    "en": "The razing of Kandanos"
+  },
+  "summary": {
+    "de": "Einen Tag nach Kondomari vernichten deutsche Truppen ein ganzes Dorf auf Kreta. Rund 180 Menschen werden ermordet.",
+    "en": "One day after Kondomari German troops destroy a whole village on Crete. About 180 people are murdered."
+  },
+  "time": "1941-06-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4377502",
+    "wikipedia": {
+      "en": "Kandanos massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kandanos_massacre",
+      "title": "Wikipedia (en): Kandanos massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7417, 35.3269],
+      "name": {
+        "de": "Kandanos, Kreta",
+        "en": "Kandanos, Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:greece",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bei Kandanos hatten Einwohner deutsche Soldaten zwei Tage lang aufgehalten. Am 3. Juni 1941 kam die Rache. Soldaten ermordeten rund 180 Menschen, töteten das Vieh und brannten alle Häuser nieder.\n\nAn den Zufahrten stellten sie Schilder auf, auf Deutsch und Griechisch. Darauf stand, das Dorf sei zerstört worden und dürfe nie wieder aufgebaut werden. Heute steht Kandanos wieder, und Nachbildungen der Schilder erinnern an das Verbrechen.\n\nIm Oktober 2024 bat Bundespräsident Frank-Walter Steinmeier in Kandanos um Vergebung.",
+        "en": "At Kandanos inhabitants had held up German soldiers for two days. On 3 June 1941 came the revenge. Soldiers murdered about 180 people, killed the livestock and burned down all the houses.\n\nOn the roads into the village they put up signs in German and Greek. They said that the village had been destroyed and must never be rebuilt. Today Kandanos stands again, and copies of the signs recall the crime.\n\nIn October 2024 the German president Frank-Walter Steinmeier asked for forgiveness in Kandanos."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kandanos Mahnmal.jpg",
+        "caption": {
+          "de": "Mahnmal in Kandanos mit Nachbildungen der Schilder. Mit diesen Sätzen rechtfertigten die Täter ihr Verbrechen.",
+          "en": "Memorial in Kandanos with copies of the signs. With these sentences the perpetrators justified their crime."
+        },
+        "credit": "Apeto",
+        "license": "CC BY-SA 2.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:greece",
+        "best": 180,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-crete"
+      }
+    ]
+  }
+}

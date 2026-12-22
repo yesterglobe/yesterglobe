@@ -26,6 +26,8 @@ const Config = z.object({
       z.object({ from: z.string().optional(), to: z.string().optional(), because: z.string() }),
     )
     .default({}),
+  /** Relations that reach into a neighbour, by relation id. They give way to it. */
+  overlaps: z.record(z.string(), z.object({ with: z.string(), because: z.string() })).default({}),
   /**
    * Areas that changed hands before the source says who got them, or that were occupied
    * while the source keeps showing the state as it was in law. The new owner gets the
@@ -125,6 +127,8 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
       geometry: { type: 'MultiPolygon', coordinates: polygons },
     });
   }
+  for (const [id, { with: neighbour }] of Object.entries(config.overlaps))
+    giveWay(features, id, neighbour);
   const outlines = new Map<string, Geom>();
   for (const { within } of config.handovers) {
     if (typeof within !== 'string') continue;
@@ -149,6 +153,22 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
 }
 
 type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
+
+/** Cuts a relation back to where the neighbour of the same days begins. */
+export function giveWay(features: Shape[], id: string, neighbour: string): void {
+  const own = features.find((f) => f.properties.source?.endsWith(`/${id}`));
+  const other = features.find(
+    ({ properties: p }) =>
+      p.entity === neighbour &&
+      own &&
+      p.from <= own.properties.from &&
+      (p.to === null || p.to > own.properties.from),
+  );
+  if (!own || !other) throw new Error(`${id} has no neighbour ${neighbour}`);
+  own.geometry = shape(
+    difference(own.geometry.coordinates as Geom, other.geometry.coordinates as Geom),
+  );
+}
 
 /** Works through the handovers in order, so that a later one sees the result of those before. */
 export function handOver(

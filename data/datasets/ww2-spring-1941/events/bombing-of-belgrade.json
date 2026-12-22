@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-belgrade",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Belgrad",
+    "en": "The bombing of Belgrade"
+  },
+  "summary": {
+    "de": "Ohne Kriegserklärung greift die Luftwaffe die Hauptstadt Jugoslawiens an. Tausende Menschen sterben, die Nationalbibliothek verbrennt.",
+    "en": "Without a declaration of war the Luftwaffe attacks the capital of Yugoslavia. Thousands of people die, and the National Library burns down."
+  },
+  "time": {
+    "start": "1941-04-06",
+    "end": "1941-04-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q472100",
+    "wikipedia": {
+      "de": "Luftangriff auf Belgrad",
+      "en": "German bombing of Belgrade"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://avalon.law.yale.edu/imt/judyugo.asp",
+      "title": "International Military Tribunal, Judgment: The Aggression against Yugoslavia and Greece, 1946"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_bombing_of_Belgrade",
+      "title": "Wikipedia (en): German bombing of Belgrade"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/National_Library_of_Serbia",
+      "title": "Wikipedia (en): National Library of Serbia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.4569, 44.8178],
+      "name": {
+        "de": "Belgrad",
+        "en": "Belgrade"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:yugoslavia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Regierung hatte Belgrad zur offenen Stadt erklärt. Hitler ließ sie trotzdem bombardieren, als Strafe für den Putsch. Der Deckname lautete „Strafgericht“. Am Morgen des 6. April 1941, einem Sonntag, kamen die ersten Flugzeuge. Drei weitere Wellen folgten noch am selben Tag.\n\nFast die Hälfte der Wohnungen wurde nach einer Schätzung zerstört, dazu Wasserleitungen und das Stromnetz. In der Nationalbibliothek verbrannten Hunderttausende Bücher, Karten und Handschriften aus dem Mittelalter.\n\nWie viele Menschen starben, ist bis heute umstritten. Die Besatzer nannten 2.271 Tote. Der Historiker Jozo Tomasevich hält 3.000 bis 4.000 für wahrscheinlich.",
+        "en": "The government had declared Belgrade an open city. Hitler had it bombed all the same, as a punishment for the coup. The code name was “Retribution”. On the morning of 6 April 1941, a Sunday, the first aircraft came. Three more waves followed on the same day.\n\nBy one estimate almost half of the housing was destroyed, along with water pipes and the power supply. In the National Library hundreds of thousands of books, maps and medieval manuscripts burned.\n\nHow many people died is still disputed. The occupiers gave a figure of 2,271 dead. The historian Jozo Tomasevich considers 3,000 to 4,000 likely."
+      },
+      "significance": {
+        "de": "General Alexander Löhr, der den Angriff leitete, wurde nach dem Krieg in Jugoslawien wegen Kriegsverbrechen verurteilt und hingerichtet.",
+        "en": "General Alexander Löhr, who led the attack, was convicted of war crimes in Yugoslavia after the war and executed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 141-1005, Belgrad, Zerstörungen.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Belgrad, 1941.",
+          "en": "Destroyed houses in Belgrade, 1941."
+        },
+        "credit": "Bundesarchiv, Bild 141-1005",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bombed National Library Belgrad.JPG",
+        "caption": {
+          "de": "Was von der Nationalbibliothek übrig ist. Die Ruine blieb als Mahnmal stehen.",
+          "en": "What is left of the National Library. The ruin was kept as a memorial."
+        },
+        "credit": "Orjen",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:yugoslavia",
+        "low": 2271,
+        "high": 4000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Veröffentlicht wurden Zahlen zwischen 1.500 und 17.000.",
+          "en": "Figures between 1,500 and 17,000 have been published."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-yugoslavia"
+      }
+    ]
+  }
+}

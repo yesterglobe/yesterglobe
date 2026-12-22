@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-crete",
+  "kind": "event.battle",
+  "title": {
+    "de": "Luftlandeschlacht um Kreta",
+    "en": "Battle of Crete"
+  },
+  "summary": {
+    "de": "Zum ersten Mal soll eine große Insel aus der Luft erobert werden. Es gelingt, aber zu einem Preis, den Hitler nicht noch einmal zahlen will.",
+    "en": "For the first time a large island is to be taken from the air. It succeeds, but at a price that Hitler does not want to pay again."
+  },
+  "time": {
+    "start": "1941-05-20",
+    "end": "1941-06-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q153316",
+    "wikipedia": {
+      "de": "Unternehmen Merkur",
+      "en": "Battle of Crete"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-4.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 4, p. 129–141"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+      "title": "Wikipedia (en): Battle of Crete"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-11.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 11, p. 324"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.8475, 35.5222],
+      "name": {
+        "de": "Maleme, Kreta",
+        "en": "Maleme, Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 20. Mai 1941 sprangen Tausende deutsche Fallschirmjäger über Kreta ab. Unten warteten griechische, neuseeländische, australische und britische Soldaten. Sie wussten aus entschlüsselten Funksprüchen, was kam. Viele Angreifer starben, bevor sie den Boden erreichten. Auch Dorfbewohner kämpften, mit allem, was sie in Küche und Scheune fanden.\n\nAm Abend hatten die Deutschen kein einziges Ziel erreicht. In der Nacht aber gaben die Verteidiger durch Missverständnisse die Höhe 107 über dem Flugplatz Maleme auf. Am nächsten Tag landeten dort die ersten Transportflugzeuge mit Gebirgsjägern. Damit war die Schlacht entschieden.\n\nDie Briten zogen sich über die Berge nach Sfakia an der Südküste zurück. Schiffe holten nachts je nach Quelle 15.000 bis 18.600 Mann ab. Rund 12.000 Briten, Australier und Neuseeländer und Tausende Griechen gerieten in Gefangenschaft.",
+        "en": "On the morning of 20 May 1941 thousands of German paratroopers jumped over Crete. Below, Greek, New Zealand, Australian and British soldiers were waiting. They knew from deciphered radio messages what was coming. Many attackers died before they reached the ground. Villagers fought too, with whatever they found in kitchen and barn.\n\nIn the evening the Germans had not reached a single one of their goals. But in the night the defenders gave up Hill 107 above the airfield of Maleme through misunderstandings. On the next day the first transport aircraft with mountain troops landed there. That decided the battle.\n\nThe British withdrew across the mountains to Sfakia on the south coast. At night ships picked up 15,000 to 18,600 men, depending on the source. About 12,000 Britons, Australians and New Zealanders and thousands of Greeks were taken prisoner."
+      },
+      "significance": {
+        "de": "Hitler scheute danach große Landungen aus der Luft. Die Fallschirmjäger kämpften vor allem am Boden.",
+        "en": "After that Hitler shied away from large landings from the air. The paratroopers fought mainly on the ground."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Paratroopers Crete '41.JPG",
+        "caption": {
+          "de": "Deutsche Fallschirmjäger über Kreta, Mai 1941.",
+          "en": "German paratroopers over Crete, May 1941."
+        },
+        "credit": "Arthur Conry",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Maleme airfield after the Battle of Crete.jpg",
+        "caption": {
+          "de": "Zerstörte Transportflugzeuge auf dem Flugplatz Maleme.",
+          "en": "Wrecked transport aircraft on the airfield of Maleme."
+        },
+        "credit": "I. S. O. Playfair, 1956",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Wounded British troops disembarking.jpg",
+        "caption": {
+          "de": "Verwundete aus Kreta gehen in Ägypten an Land, 31. Mai 1941.",
+          "en": "Wounded men from Crete go ashore in Egypt, 31 May 1941."
+        },
+        "credit": "L. B. Davies, Imperial War Museums, E 3282",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1742,
+        "note": {
+          "de": "Nur das Heer, Briten und Commonwealth",
+          "en": "Army only, British and Commonwealth troops"
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "low": 3986,
+        "high": 6453,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die deutschen Berichte unterscheiden sich.",
+          "en": "German reports differ."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:paratroopers-to-maleme",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Fallschirmjäger nach Kreta",
+    "en": "Paratroopers to Crete"
+  },
+  "summary": {
+    "de": "Hunderte Transportflugzeuge starten am 20. Mai 1941 von griechischen Flugplätzen. Um acht Uhr springen die ersten Soldaten ab.",
+    "en": "Hundreds of transport aircraft take off from Greek airfields on 20 May 1941. At eight o’clock the first soldiers jump."
+  },
+  "time": {
+    "start": "1941-05-20",
+    "end": "1941-05-20"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-4.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 4, p. 129"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+      "title": "Wikipedia (en): Battle of Crete"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "air",
+      "path": [
+        {
+          "t": "1941-05-20T06:00+02:00",
+          "at": [23.3444, 37.9964],
+          "place": "Megara",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Flugzeuge kamen von mehreren Plätzen um Athen und Korinth. Gezeigt ist ein Beispiel.",
+            "en": "The aircraft came from several airfields around Athens and Corinth. One example is shown."
+          }
+        },
+        {
+          "t": "1941-05-20T07:20+02:00",
+          "at": [23.3, 36.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-05-20T08:00+02:00",
+          "at": [23.8475, 35.5222],
+          "place": "Maleme",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-4.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 4, p. 129"
+            }
+          ]
+        },
+        {
+          "t": "1941-05-20T10:30+02:00",
+          "at": [23.3444, 37.9964],
+          "place": "Megara",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crete",
+              "title": "Wikipedia (en): Battle of Crete"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-crete"
+      }
+    ]
+  }
+}

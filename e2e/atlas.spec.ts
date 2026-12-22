@@ -297,6 +297,7 @@ test('the operator and the privacy notice are one click away', async ({ page }) 
 });
 
 for (const [width, height] of [
+  [920, 740],
   [1100, 680],
   [1280, 722],
   [1366, 801],

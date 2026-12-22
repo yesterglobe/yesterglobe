@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:panzers-to-belgrade",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Panzer nach Belgrad",
+    "en": "Panzers to Belgrade"
+  },
+  "summary": {
+    "de": "Die Panzergruppe Kleist fährt im April 1941 in fünf Tagen von der bulgarischen Grenze durch das Tal der Morava nach Belgrad.",
+    "en": "In April 1941 Kleist’s panzer group drives in five days from the Bulgarian border through the Morava valley to Belgrade."
+  },
+  "time": {
+    "start": "1941-04-08",
+    "end": "1941-04-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 2, p. 50"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 2, p. 54"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1941-04-08T05:00+02:00",
+          "at": [23.05, 42.85],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 2, p. 50"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-04-08T12:00+02:00",
+          "at": [22.6, 43.1667],
+          "place": "Pirot",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 2, p. 50"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-04-09T12:00+02:00",
+          "at": [21.8958, 43.3208],
+          "place": "Niš",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 2, p. 50"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-04-11T12:00+02:00",
+          "at": [21.4167, 43.8667],
+          "place": "Paraćin",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 2, p. 50"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-04-13T06:32+02:00",
+          "at": [20.4569, 44.8178],
+          "place": "Belgrade",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+              "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+              "locator": "part 2, p. 54"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-yugoslavia"
+      }
+    ]
+  }
+}

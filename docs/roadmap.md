@@ -19,9 +19,11 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **[Connections, graphs and discovery](plans/connections.md)**: could a graph database or another kind of
       storage link events better, help people search and even support research with AI? Needs deep research
       first: what exists, what historians need, what it would bring to everyone else
-- [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, and for 1940 Norway,
-      the west, the air war over Britain and Italy in Africa and Greece. Next: 1941, with borders by day after
-      April. The yearly ones show Northern Transylvania as Romanian although it was Hungarian until 1944
+- [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, for 1940 Norway, the
+      west, the air war over Britain and Italy in Africa and Greece, and for 1941 the Balkans, Crete and Africa
+      until June. Next: the invasion of the Soviet Union, with borders by day after 21 June 1941. The yearly
+      ones show Northern Transylvania as Romanian although it was Hungarian until 1944, and from May 1941 the
+      coast of Libya as German, Tobruk included
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in
