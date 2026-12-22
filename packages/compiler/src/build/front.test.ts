@@ -1,7 +1,13 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { parseDate } from '@atlas/chronology';
-import { type AtlasRecord, decodePack, type FrontMeta, type LonLat, RecordSchema } from '@atlas/format';
+import {
+  type AtlasRecord,
+  decodePack,
+  type FrontMeta,
+  type LonLat,
+  RecordSchema,
+} from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
 import { buildFront, mercator, signedDistance, UNITS_PER_DAY } from './front.ts';
@@ -39,7 +45,19 @@ const square: TerritoryRow = {
   dataset: 'test',
   from: parseDate('1938').earliest,
   to: parseDate('1940').earliest,
-  polygons: [[([[10, 50], [14, 50], [14, 53], [10, 53], [10, 50]] as LonLat[]).map(grid)]],
+  polygons: [
+    [
+      (
+        [
+          [10, 50],
+          [14, 50],
+          [14, 53],
+          [10, 53],
+          [10, 50],
+        ] as LonLat[]
+      ).map(grid),
+    ],
+  ],
 };
 
 function campaign(advance: object): AtlasRecord {
@@ -53,7 +71,15 @@ function campaign(advance: object): AtlasRecord {
         actor: 'state:a',
         against: ['state:b'],
         theatre: { dataset: 'test', entities: ['land'], at: '1939-09-01' },
-        origin: [{ t: '1939-09-01', line: [[10, 50], [10, 53]] }],
+        origin: [
+          {
+            t: '1939-09-01',
+            line: [
+              [10, 50],
+              [10, 53],
+            ],
+          },
+        ],
         anchors: [
           { place: 'A', at: [11, 51.5], t: '1939-09-05' },
           { place: 'B', at: [12, 51.5], t: '1939-09-09' },
@@ -69,7 +95,11 @@ describe('fronts', () => {
   it('starts on the line of departure and reaches every place on its day', () => {
     const front = reader(buildFront(campaign({}), [square], '#fff'));
     expect(front.at([10.02, 51.5])).toBeLessThan(parseDate('1939-09-02').earliest);
-    for (const [lon, day] of [[11, '05'], [12, '09'], [13, '13']] as const) {
+    for (const [lon, day] of [
+      [11, '05'],
+      [12, '09'],
+      [13, '13'],
+    ] as const) {
       const noon = parseDate(`1939-09-${day}`).earliest + 0.5;
       expect(Math.abs(front.at([lon, 51.5]) - noon)).toBeLessThan(0.5);
     }
@@ -86,13 +116,31 @@ describe('fronts', () => {
 
   it('does not cross the limit of advance', () => {
     const front = reader(
-      buildFront(campaign({ limit: [[13.5, 49], [13.5, 54]] }), [square], '#fff'),
+      buildFront(
+        campaign({
+          limit: [
+            [13.5, 49],
+            [13.5, 54],
+          ],
+        }),
+        [square],
+        '#fff',
+      ),
     );
     expect(front.at([13.9, 51.5])).toBeGreaterThan(parseDate('1939-10-15').earliest);
   });
 
   it('stands still on a line and then moves on', () => {
-    const halts = [{ from: '1939-09-05', until: '1939-09-12', line: [[11.2, 50], [11.2, 53]] }];
+    const halts = [
+      {
+        from: '1939-09-05',
+        until: '1939-09-12',
+        line: [
+          [11.2, 50],
+          [11.2, 53],
+        ],
+      },
+    ];
     const anchors = [
       { place: 'A', at: [10.6, 51.5], t: '1939-09-03' },
       { place: 'B', at: [12, 51.5], t: '1939-09-14' },
@@ -106,11 +154,28 @@ describe('fronts', () => {
   });
 
   it('runs through several countries and knows who held a place before', () => {
-    const [west, east] = [[10, 12], [12, 14]].map(([a, b], i): TerritoryRow => ({
-      ...square,
-      entity: ['west', 'east'][i] as string,
-      polygons: [[([[a, 50], [b, 50], [b, 53], [a, 53], [a, 50]] as LonLat[]).map(grid)]],
-    })) as [TerritoryRow, TerritoryRow];
+    const [west, east] = [
+      [10, 12],
+      [12, 14],
+    ].map(
+      ([a, b], i): TerritoryRow => ({
+        ...square,
+        entity: ['west', 'east'][i] as string,
+        polygons: [
+          [
+            (
+              [
+                [a, 50],
+                [b, 50],
+                [b, 53],
+                [a, 53],
+                [a, 50],
+              ] as LonLat[]
+            ).map(grid),
+          ],
+        ],
+      }),
+    ) as [TerritoryRow, TerritoryRow];
     const theatre = { dataset: 'test', entities: ['west', 'east'], at: '1939-09-01' };
     const colors: Record<string, string> = { west: '#111111', east: '#222222' };
     const { meta } = reader(
@@ -148,21 +213,25 @@ describe('the invasion of Poland', () => {
   >;
   const rows = borders.features
     .filter((f) => f.properties.entity === 'poland')
-    .map(({ properties: p, geometry }): TerritoryRow => ({
-      entity: p.entity,
-      name: p.name,
-      dataset: 'borders-europe-1936',
-      from: parseDate(p.from).earliest,
-      to: parseDate(p.to ?? '2000').earliest,
-      polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
-    }));
+    .map(
+      ({ properties: p, geometry }): TerritoryRow => ({
+        entity: p.entity,
+        name: p.name,
+        dataset: 'borders-europe-1936',
+        from: parseDate(p.from).earliest,
+        to: parseDate(p.to ?? '2000').earliest,
+        polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
+      }),
+    );
 
   it.each(['fall-weiss', 'soviet-invasion-front'])('%s meets its documented places', (name) => {
     const record = RecordSchema.parse(read(`ww2-1939/operations/${name}.json`)) as AtlasRecord;
     const front = reader(buildFront(record, rows, '#fff'));
     const { anchors = [], pockets = [] } = record.components.advance ?? {};
     const free = anchors.filter(({ at }) =>
-      pockets.every((p) => Math.hypot((at[0] - p.at[0]) * 69, (at[1] - p.at[1]) * 111) > p.radiusKm),
+      pockets.every(
+        (p) => Math.hypot((at[0] - p.at[0]) * 69, (at[1] - p.at[1]) * 111) > p.radiusKm,
+      ),
     );
     const misses = free.map(({ place, at, t }) => {
       const { earliest, latest } = parseDate(t);

@@ -32,7 +32,9 @@ export async function buildBasemap(): Promise<{ id: string; bytes: Uint8Array }[
         }
         return { type: 'Feature', properties: { rank }, geometry: trim(feature.geometry, digits) };
       });
-      const bytes = new TextEncoder().encode(JSON.stringify({ type: 'FeatureCollection', features }));
+      const bytes = new TextEncoder().encode(
+        JSON.stringify({ type: 'FeatureCollection', features }),
+      );
       return { id: `basemap-${out}`, bytes };
     }),
   );
@@ -45,7 +47,8 @@ function trim(geometry: GeoJSON.Geometry, digits: number): GeoJSON.Geometry {
   if (geometry.type === 'GeometryCollection') return geometry;
   const factor = 10 ** digits;
   const visit = (value: Nested): Nested => {
-    if (typeof value[0] === 'number') return (value as number[]).slice(0, 2).map((n) => Math.round(n * factor) / factor);
+    if (typeof value[0] === 'number')
+      return (value as number[]).slice(0, 2).map((n) => Math.round(n * factor) / factor);
     const children = (value as Nested[]).map(visit);
     if (typeof children[0]?.[0] !== 'number') return children.filter((c) => c.length > 0);
     const line = (children as LonLat[]).filter(
@@ -58,7 +61,8 @@ function trim(geometry: GeoJSON.Geometry, digits: number): GeoJSON.Geometry {
 
 /** Seas are only labelled, so the innermost point of their largest part is all we need. */
 function centre(geometry: GeoJSON.Geometry): GeoJSON.Point {
-  if (geometry.type !== 'Polygon' && geometry.type !== 'MultiPolygon') throw new Error('Seas have to be polygons');
+  if (geometry.type !== 'Polygon' && geometry.type !== 'MultiPolygon')
+    throw new Error('Seas have to be polygons');
   const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
   const size = (p: Polygon) => Math.abs(ringArea(p[0] ?? []));
   const largest = (polygons as Polygon[]).reduce((a, b) => (size(b) > size(a) ? b : a));

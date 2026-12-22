@@ -38,7 +38,9 @@ export function buildFront(
   const when = parseDate(advance.theatre.at).earliest;
   const { dataset, entities, bbox } = advance.theatre;
   const theatre = entities.map((entity) => {
-    const row = rows.find((r) => r.dataset === dataset && r.entity === entity && r.from <= when && when < r.to);
+    const row = rows.find(
+      (r) => r.dataset === dataset && r.entity === entity && r.from <= when && when < r.to,
+    );
     if (!row) throw new Error(`${record.id}: ${entity} not found at ${advance.theatre.at}`);
     return row;
   });
@@ -58,7 +60,8 @@ export function buildFront(
 
   const samples: Sample[] = [];
   for (const { t, line } of advance.origin) {
-    for (const p of densify(line, 14)) samples.push({ ...project(p), t: parseDate(t).earliest - start });
+    for (const p of densify(line, 14))
+      samples.push({ ...project(p), t: parseDate(t).earliest - start });
   }
   const places = advance.anchors.map(({ place, at, t: text }) => {
     const date = parseDate(text);
@@ -68,7 +71,8 @@ export function buildFront(
     return { name: place, at, t, before: colorOf(before) };
   });
   for (const { at, t } of places) samples.push({ ...project(at), t: t - start });
-  if (advance.halts.length > 0) samples.push(...banks(advance.halts, project, start, interpolate(samples)));
+  if (advance.halts.length > 0)
+    samples.push(...banks(advance.halts, project, start, interpolate(samples)));
   const field = interpolate(samples);
 
   const limit = advance.limit?.map(project);
@@ -85,8 +89,8 @@ export function buildFront(
   let end = 0;
   for (let j = 0; j < height; j++) {
     for (let i = 0; i < WIDTH; i++) {
-      const x = (((i + 0.5) / WIDTH) * (east - west)) * kmPerUnit;
-      const y = (((j + 0.5) / height) * (south - north)) * kmPerUnit;
+      const x = ((i + 0.5) / WIDTH) * (east - west) * kmPerUnit;
+      const y = ((j + 0.5) / height) * (south - north) * kmPerUnit;
       let t = Math.max(0, field(x, y));
       if (limit) {
         const beyond = -sign * signedDistance({ x, y }, limit);
@@ -117,7 +121,9 @@ export function buildFront(
     places,
   };
   // Neighbouring cells differ little: store differences, the client adds them up again.
-  const delta = out.map((v, i) => (v - (i % WIDTH === 0 ? (out[i - WIDTH] ?? 0) : (out[i - 1] ?? 0))) & 0xffff);
+  const delta = out.map(
+    (v, i) => (v - (i % WIDTH === 0 ? (out[i - WIDTH] ?? 0) : (out[i - 1] ?? 0))) & 0xffff,
+  );
   return encodePack(meta, { field: delta });
 }
 
@@ -125,7 +131,8 @@ export const mercator = ([lon, lat]: LonLat): [number, number] => [
   (lon + 180) / 360,
   0.5 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / (2 * Math.PI),
 ];
-const latitudeOf = (y: number) => (Math.atan(Math.exp((0.5 - y) * 2 * Math.PI)) * 360) / Math.PI - 90;
+const latitudeOf = (y: number) =>
+  (Math.atan(Math.exp((0.5 - y) * 2 * Math.PI)) * 360) / Math.PI - 90;
 
 /**
  * Both sides of every line on which the front stood still. Which side the attacker
@@ -144,7 +151,10 @@ function banks(
       const b = points[Math.min(points.length - 1, i + 1)] ?? p;
       const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
       const [nx, ny] = [(-(b.y - a.y) / length) * REST, ((b.x - a.x) / length) * REST];
-      return [{ x: p.x + nx, y: p.y + ny }, { x: p.x - nx, y: p.y - ny }] as const;
+      return [
+        { x: p.x + nx, y: p.y + ny },
+        { x: p.x - nx, y: p.y - ny },
+      ] as const;
     });
     // Judged a good way off the line and for all of it at once, so that a single bend cannot flip it.
     const lead = sides.reduce((sum, [l, r]) => {
@@ -180,11 +190,18 @@ function contains(row: TerritoryRow, at: LonLat): boolean {
 function nearest(rows: TerritoryRow[], at: LonLat): TerritoryRow {
   const [x, y] = toGrid(at);
   const distance = (row: TerritoryRow) =>
-    row.polygons.flat(2).reduce((d, [px, py]) => Math.min(d, Math.hypot(px - x, py - y)), Number.POSITIVE_INFINITY);
+    row.polygons
+      .flat(2)
+      .reduce((d, [px, py]) => Math.min(d, Math.hypot(px - x, py - y)), Number.POSITIVE_INFINITY);
   return [...rows].sort((a, b) => distance(a) - distance(b))[0] as TerritoryRow;
 }
 
-function boxBounds([west, south, east, north]: [number, number, number, number]): FrontMeta['bounds'] {
+function boxBounds([west, south, east, north]: [
+  number,
+  number,
+  number,
+  number,
+]): FrontMeta['bounds'] {
   return [...mercator([west, north]), ...mercator([east, south])];
 }
 
@@ -193,7 +210,12 @@ function mercatorBounds(rows: TerritoryRow[]): FrontMeta['bounds'] {
   for (const ring of rows.flatMap((row) => row.polygons.map((p) => p[0] ?? []))) {
     for (const [px, py] of ring) {
       const [x, y] = mercator([px * STEP - 180, py * STEP - 90]);
-      [west, north, east, south] = [Math.min(west, x), Math.min(north, y), Math.max(east, x), Math.max(south, y)];
+      [west, north, east, south] = [
+        Math.min(west, x),
+        Math.min(north, y),
+        Math.max(east, x),
+        Math.max(south, y),
+      ];
     }
   }
   const pad = (east - west) * 0.02;
@@ -205,10 +227,10 @@ function densify(line: LonLat[], km: number): LonLat[] {
     const next = line[i + 1];
     if (!next) return [p];
     const n = Math.max(1, Math.round(distanceKm(p, next) / km));
-    return Array.from({ length: n }, (_, k): LonLat => [
-      p[0] + ((next[0] - p[0]) * k) / n,
-      p[1] + ((next[1] - p[1]) * k) / n,
-    ]);
+    return Array.from(
+      { length: n },
+      (_, k): LonLat => [p[0] + ((next[0] - p[0]) * k) / n, p[1] + ((next[1] - p[1]) * k) / n],
+    );
   });
 }
 
@@ -221,7 +243,10 @@ const centroid = (points: { x: number; y: number }[]) => ({
  * Distance to an open line; the sign tells the side. At a sharp corner two segments
  * are equally close, and only the one the point faces more squarely knows its side.
  */
-export function signedDistance(p: { x: number; y: number }, line: { x: number; y: number }[]): number {
+export function signedDistance(
+  p: { x: number; y: number },
+  line: { x: number; y: number }[],
+): number {
   let best = Number.POSITIVE_INFINITY;
   let offset = 0;
   for (let i = 0; i < line.length - 1; i++) {

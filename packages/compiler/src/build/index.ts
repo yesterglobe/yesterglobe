@@ -41,7 +41,13 @@ export async function build(): Promise<boolean> {
   const assets: AssetInfo[] = [];
   const files: { name: string; mime: string }[] = [];
 
-  async function emit(id: string, type: AssetInfo['type'], bytes: Uint8Array, start: Instant | null, end: Instant | null) {
+  async function emit(
+    id: string,
+    type: AssetInfo['type'],
+    bytes: Uint8Array,
+    start: Instant | null,
+    end: Instant | null,
+  ) {
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
     const json = type === 'basemap';
     const name = `${id}.${hash}.${json ? 'json' : 'apk'}`;
@@ -52,7 +58,10 @@ export async function build(): Promise<boolean> {
     try {
       packed = await readFile(cache);
     } catch {
-      const params = { [constants.BROTLI_PARAM_QUALITY]: 10, [constants.BROTLI_PARAM_SIZE_HINT]: bytes.byteLength };
+      const params = {
+        [constants.BROTLI_PARAM_QUALITY]: 10,
+        [constants.BROTLI_PARAM_SIZE_HINT]: bytes.byteLength,
+      };
       packed = await compress(bytes, { params });
       await writeFile(cache, packed);
     }
@@ -68,20 +77,29 @@ export async function build(): Promise<boolean> {
     emit('territories', 'territories', territories.pack, territories.start, territories.end),
     ...basemap.map(({ id, bytes }) => emit(id, 'basemap', bytes, null, null)),
   ];
-  const { entities } = decodePack<TerritoriesMeta>(territories.pack.slice().buffer as ArrayBuffer).meta;
+  const { entities } = decodePack<TerritoriesMeta>(
+    territories.pack.slice().buffer as ArrayBuffer,
+  ).meta;
   const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
   for (const { record } of atlas.records) {
     if (!record.components.advance) continue;
     const actor = record.components.advance.actor;
     const color = atlas.presentation.actors[actor.replace('state:', '')] ?? '#c0392b';
-    const pack = buildFront(record, territories.rows, color, (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff');
+    const pack = buildFront(
+      record,
+      territories.rows,
+      color,
+      (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff',
+    );
     const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
     jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));
   }
   for (const dataset of atlas.datasets) {
     for (const content of dataset.contents) {
       if (content.type !== 'weather') continue;
-      const bytes = new Uint8Array(await readFile(path.join(DATASETS_DIR, dataset.id, content.path)));
+      const bytes = new Uint8Array(
+        await readFile(path.join(DATASETS_DIR, dataset.id, content.path)),
+      );
       const { start, days } = decodePack<WeatherMeta>(bytes.buffer as ArrayBuffer).meta;
       jobs.push(emit(dataset.id, 'weather', bytes, start, start + days));
     }
@@ -92,7 +110,10 @@ export async function build(): Promise<boolean> {
   const summaries = atlas.records.map(summarise);
   const manifest: Manifest = {
     format: FORMAT_VERSION,
-    revision: createHash('sha256').update(JSON.stringify([atlas.records, assets])).digest('hex').slice(0, 12),
+    revision: createHash('sha256')
+      .update(JSON.stringify([atlas.records, assets]))
+      .digest('hex')
+      .slice(0, 12),
     extent: { start: territories.start, end: fromGregorian(new Date().getUTCFullYear() + 1) },
     counts: { records: summaries.length, territories: territories.count },
     kinds: atlas.kinds,
@@ -132,7 +153,10 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
   }
   const folder = path.join(CACHE_DIR, 'territories', hash.digest('hex').slice(0, 24));
   try {
-    const rest = JSON.parse(await readFile(path.join(folder, 'build.json'), 'utf8')) as Omit<TerritoryBuild, 'pack'>;
+    const rest = JSON.parse(await readFile(path.join(folder, 'build.json'), 'utf8')) as Omit<
+      TerritoryBuild,
+      'pack'
+    >;
     return { ...rest, pack: new Uint8Array(await readFile(path.join(folder, 'pack.apk'))) };
   } catch {
     const { pack, ...rest } = await buildTerritories(atlas);
@@ -191,7 +215,16 @@ function writeDatabase(
   atlas.records.forEach(({ record: r, dataset }, i) => {
     const s = summaries[i] as RecordSummary;
     const rowid = i + 1;
-    record.run(rowid, r.id, dataset.id, s.start, s.end, s.salience, JSON.stringify(s), JSON.stringify(r));
+    record.run(
+      rowid,
+      r.id,
+      dataset.id,
+      s.start,
+      s.end,
+      s.salience,
+      JSON.stringify(s),
+      JSON.stringify(r),
+    );
     const points = [
       ...(r.components.place ? [r.components.place.at] : []),
       ...(r.components.track?.path.map((p) => p.at) ?? []),
@@ -199,7 +232,15 @@ function writeDatabase(
     ];
     if (points.length > 0) {
       const [lons, lats] = [points.map((p) => p[0]), points.map((p) => p[1])];
-      moment.run(rowid, Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats), s.start, s.end);
+      moment.run(
+        rowid,
+        Math.min(...lons),
+        Math.max(...lons),
+        Math.min(...lats),
+        Math.max(...lats),
+        s.start,
+        s.end,
+      );
     }
     phrase.run(rowid, Object.values(r.title).join(' '), Object.values(r.summary ?? {}).join(' '));
     for (const x of r.components.relations ?? []) relation.run(r.id, x.to, x.type);

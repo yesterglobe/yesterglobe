@@ -139,11 +139,17 @@ export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     rowParts: rowStream.finish(),
     partArea: Float32Array.from(parts, (p) => p.area),
     partPole: Int32Array.from(parts.flatMap((p) => p.pole)),
-    rowEntity: Uint16Array.from(merged, ({ row }) => index.get(`${row.dataset}/${row.entity}/${row.name.en}`) ?? 0),
+    rowEntity: Uint16Array.from(
+      merged,
+      ({ row }) => index.get(`${row.dataset}/${row.entity}/${row.name.en}`) ?? 0,
+    ),
     rowFrom: Int32Array.from(merged, ({ row }) => row.from),
     rowTo: Int32Array.from(merged, ({ row }) => row.to),
   });
-  const before = rows.reduce((n, r) => n + r.polygons.reduce((m, p) => m + p.reduce((k, ring) => k + ring.length, 0), 0), 0);
+  const before = rows.reduce(
+    (n, r) => n + r.polygons.reduce((m, p) => m + p.reduce((k, ring) => k + ring.length, 0), 0),
+    0,
+  );
   const after = arcs.reduce((n, a) => n + a.length, 0);
   return {
     pack,
@@ -183,7 +189,9 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
       const bytes = await readFile(file);
       const names = await readNames(path.join(DATASETS_DIR, dataset.id));
       const text = (file.endsWith('.zip') ? readFirstZipEntry(bytes) : bytes).toString('utf8');
-      const { features } = JSON.parse(text) as GeoJSON.FeatureCollection<GeoJSON.Polygon | GeoJSON.MultiPolygon>;
+      const { features } = JSON.parse(text) as GeoJSON.FeatureCollection<
+        GeoJSON.Polygon | GeoJSON.MultiPolygon
+      >;
       for (const feature of features) {
         const row = content.adapter === 'cliopatria' ? fromCliopatria(feature) : fromAtlas(feature);
         if (!row) continue;
@@ -199,7 +207,9 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
 
 /** Translations for a dataset we do not maintain ourselves; those made by hand win over imported ones. */
 async function readNames(folder: string): Promise<Record<string, Record<string, string>>> {
-  const files = ['names.wikidata.json', 'names.json'].map((f) => path.join(folder, f)).filter((f) => existsSync(f));
+  const files = ['names.wikidata.json', 'names.json']
+    .map((f) => path.join(folder, f))
+    .filter((f) => existsSync(f));
   const read = await Promise.all(files.map(async (f) => JSON.parse(await readFile(f, 'utf8'))));
   return Object.assign({}, ...read);
 }
@@ -220,11 +230,19 @@ const FUTURE = fromGregorian(2100);
 
 /** Years are inclusive and count 1 BCE as -1. Names in brackets are alliances, not territories. */
 function fromCliopatria(feature: GeoJSON.Feature): RowHead | null {
-  const p = feature.properties as { Name: string; FromYear: number; ToYear: number; Wikidata: string };
+  const p = feature.properties as {
+    Name: string;
+    FromYear: number;
+    ToYear: number;
+    Wikidata: string;
+  };
   if (p.Name.startsWith('(')) return null;
   const astronomical = (year: number) => (year < 0 ? year + 1 : year);
   return {
-    entity: p.Name.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+    entity: p.Name.toLowerCase()
+      .normalize('NFD')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, ''),
     name: { de: p.Name, en: p.Name },
     ...(p.Wikidata ? { wikidata: p.Wikidata } : {}),
     from: fromCivil(astronomical(p.FromYear)),
@@ -238,7 +256,10 @@ function snap(geometry: GeoJSON.Polygon | GeoJSON.MultiPolygon): Polygon[] {
     const rings = polygon.map((ring) => {
       const out: Ring = [];
       for (const p of ring) {
-        const q: LonLat = [Math.round(((p[0] ?? 0) + 180) / STEP), Math.round(((p[1] ?? 0) + 90) / STEP)];
+        const q: LonLat = [
+          Math.round(((p[0] ?? 0) + 180) / STEP),
+          Math.round(((p[1] ?? 0) + 90) / STEP),
+        ];
         if (!samePoint(q, out.at(-1))) out.push(q);
       }
       return out;
@@ -246,7 +267,10 @@ function snap(geometry: GeoJSON.Polygon | GeoJSON.MultiPolygon): Polygon[] {
     return (rings[0]?.length ?? 0) < 4 ? [] : [rings.filter((ring) => ring.length >= 4)];
   });
 }
-const unsnap = (p: readonly number[]): LonLat => [(p[0] ?? 0) * STEP - 180, (p[1] ?? 0) * STEP - 90];
+const unsnap = (p: readonly number[]): LonLat => [
+  (p[0] ?? 0) * STEP - 180,
+  (p[1] ?? 0) * STEP - 90,
+];
 
 /**
  * Inside the scope of a more precise dataset, coarser ones give way. Work goes by
@@ -277,8 +301,11 @@ function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRo
       }))
       .filter((r) => r.from < r.to && r.polygons.length > 0);
     const weaker = new Set(datasets.filter((d) => d.priority < better.priority).map((d) => d.id));
-    const cover = own.flatMap((r) => r.polygons.map((polygon) => ({ polygon, box: bounds(polygon[0] ?? []) })));
-    const isCovered = (p: LonLat) => cover.some((c) => inBounds(p, c.box) && pointInPolygon(p, c.polygon));
+    const cover = own.flatMap((r) =>
+      r.polygons.map((polygon) => ({ polygon, box: bounds(polygon[0] ?? []) })),
+    );
+    const isCovered = (p: LonLat) =>
+      cover.some((c) => inBounds(p, c.box) && pointInPolygon(p, c.polygon));
 
     const others = result.flatMap((row): TerritoryRow[] => {
       if (row.dataset === better.id) return [];
@@ -286,7 +313,10 @@ function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRo
       const covered = row.polygons.map((polygon) => share(polygon, isCovered) > 0.5);
       if (!covered.includes(true)) return [row];
       const area = (keep: boolean) =>
-        row.polygons.reduce((sum, p, i) => sum + (covered[i] === keep ? Math.abs(ringArea(p[0] ?? [])) : 0), 0);
+        row.polygons.reduce(
+          (sum, p, i) => sum + (covered[i] === keep ? Math.abs(ringArea(p[0] ?? [])) : 0),
+          0,
+        );
       const mostlyCovered = area(true) > area(false);
       const remaining = row.polygons.filter(
         // Small islands of a replaced state would otherwise stay behind in its old colour.
@@ -310,7 +340,10 @@ function share(polygon: Polygon, condition: (p: LonLat) => boolean): number {
   let [inside, fulfilled] = [0, 0];
   for (let i = 0; i < steps; i++) {
     for (let j = 0; j < steps; j++) {
-      const p: LonLat = [west + ((i + 0.5) / steps) * (east - west), south + ((j + 0.5) / steps) * (north - south)];
+      const p: LonLat = [
+        west + ((i + 0.5) / steps) * (east - west),
+        south + ((j + 0.5) / steps) * (north - south),
+      ];
       if (!pointInPolygon(p, polygon)) continue;
       inside++;
       if (condition(p)) fulfilled++;
@@ -322,7 +355,8 @@ function share(polygon: Polygon, condition: (p: LonLat) => boolean): number {
 
 function bounds(ring: Ring): [number, number, number, number] {
   let box: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
-  for (const [x, y] of ring) box = [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)];
+  for (const [x, y] of ring)
+    box = [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)];
   return box;
 }
 const inBounds = (p: LonLat, b: [number, number, number, number]) =>
@@ -343,7 +377,8 @@ function measure(polygon: Polygon): { area: number; pole: [number, number] } {
   const latitude = unsnap(outer[0] ?? [0, 0])[1];
   const kmPerStep = STEP * 111.32;
   const area =
-    (Math.abs(ringArea(outer)) - polygon.slice(1).reduce((n, hole) => n + Math.abs(ringArea(hole)), 0)) *
+    (Math.abs(ringArea(outer)) -
+      polygon.slice(1).reduce((n, hole) => n + Math.abs(ringArea(hole)), 0)) *
     kmPerStep ** 2 *
     Math.cos((latitude * Math.PI) / 180);
   return { area, pole: [Math.round(pole[0] ?? 0), Math.round(pole[1] ?? 0)] };
@@ -355,7 +390,9 @@ type Held = { row: TerritoryRow; parts: number[] };
 function mergeUnchanged(held: Held[]): Held[] {
   const sorted = [...held].sort(
     (a, b) =>
-      a.row.dataset.localeCompare(b.row.dataset) || a.row.entity.localeCompare(b.row.entity) || a.row.from - b.row.from,
+      a.row.dataset.localeCompare(b.row.dataset) ||
+      a.row.entity.localeCompare(b.row.entity) ||
+      a.row.from - b.row.from,
   );
   const out: Held[] = [];
   for (const item of sorted) {
@@ -392,16 +429,27 @@ function describeEntities(
   for (const { row, parts: ids } of held) {
     const id = `${row.dataset}/${row.entity}`;
     const area = ids.reduce((n, p) => n + (parts[p]?.area ?? 0), 0);
-    const draft = drafts.get(id) ?? { key: row.entity, dataset: row.dataset, names: new Map(), weight: 0 };
+    const draft = drafts.get(id) ?? {
+      key: row.entity,
+      dataset: row.dataset,
+      names: new Map(),
+      weight: 0,
+    };
     draft.weight += area * Math.sqrt(row.to - row.from);
-    draft.names.set(row.name.en, { name: row.name, ...(row.wikidata ? { wikidata: row.wikidata } : {}) });
+    draft.names.set(row.name.en, {
+      name: row.name,
+      ...(row.wikidata ? { wikidata: row.wikidata } : {}),
+    });
     drafts.set(id, draft);
     for (const p of ids) {
       for (const ref of parts[p]?.rings.flat() ?? []) {
         const arc = ref < 0 ? ~ref : ref;
         const use = users.get(arc) ?? new Map<string, [Instant, Instant]>();
         const span = use.get(id);
-        use.set(id, span ? [Math.min(span[0], row.from), Math.max(span[1], row.to)] : [row.from, row.to]);
+        use.set(
+          id,
+          span ? [Math.min(span[0], row.from), Math.max(span[1], row.to)] : [row.from, row.to],
+        );
         users.set(arc, use);
       }
     }
