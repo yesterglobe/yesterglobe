@@ -1,0 +1,40 @@
+{
+  "name": "atlas-history",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open, data-driven atlas of world history.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "atlas": "node packages/compiler/src/cli.ts",
+    "data:validate": "npm run atlas -- validate",
+    "data:build": "npm run atlas -- build",
+    "data:schema": "npm run atlas -- schema",
+    "dev": "node scripts/dev.ts",
+    "build": "npm run data:build && npm run build -w @atlas/web",
+    "start": "node apps/api/src/main.ts",
+    "typecheck": "tsc -b",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check": "npm run lint && npm run typecheck && npm test && npm run data:validate"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.1",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "@types/topojson-server": "^3.0.4",
+    "@types/topojson-specification": "^1.0.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
