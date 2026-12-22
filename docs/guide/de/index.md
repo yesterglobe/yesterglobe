@@ -24,8 +24,8 @@ Yesterglobe gehört niemandem allein. Jede Angabe im Atlas steht in einer kleine
 
 ## Wo gerade Hilfe fehlt
 
-- **Zweite Quellen.** Viele Einträge zu 1939 und alle Meilensteine stützen sich bisher nur auf Wikipedia. Wer Fachbücher zur Hand hat, kann hier am meisten bewirken.
-- **Meilensteine mit eigenem Text.** Zu Erfindungen wie dem Buchdruck oder der Impfung gibt es oft nur einen Satz.
+- **Zweite Quellen.** Viele Einträge zu 1939 und die meisten Meilensteine stützen sich bisher nur auf Wikipedia. Wer Fachbücher zur Hand hat, kann hier am meisten bewirken.
+- **Meilensteine mit eigenem Text.** Zu Erfindungen wie dem Papier oder dem Transistor gibt es bisher nur einen Satz.
 - **Weitere Themen.** Bisher sind Rom, der Überfall auf Polen und der Krieg im Westen 1940 ausgearbeitet. Afrika, Asien und Amerika fehlen.
 - **Prüfen.** Rund 1.400 Ereignisse kommen automatisch aus Wikidata. Niemand hat sie einzeln angesehen.
 
