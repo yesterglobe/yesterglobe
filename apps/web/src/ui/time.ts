@@ -37,6 +37,13 @@ export function when(
   return format(start, use, locale);
 }
 
+/** "1936–1939", or a single year. */
+export function years({ start, end }: Pick<RecordSummary, 'start' | 'end'>): string {
+  // The end is exclusive: a story that ends with the year must not reach into the next.
+  const [first, last] = [toCivil(start).year, toCivil(end - 0.01).year];
+  return first === last ? String(first) : `${first}–${last}`;
+}
+
 export function toIso(t: Instant): string {
   const { year, month, day } = toCivil(t);
   const two = (n: number) => String(n).padStart(2, '0');

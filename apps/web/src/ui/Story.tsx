@@ -1,5 +1,5 @@
 import { type Instant, type Locale, parseSpan } from '@atlas/chronology';
-import type { ComponentData, RecordDetail } from '@atlas/format';
+import type { ComponentData, RecordDetail, RecordSummary } from '@atlas/format';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { LayerName } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
@@ -26,7 +26,17 @@ function rest(step: Step, locale: Locale): number {
 }
 
 /** A guided story: each step moves the camera, then lets a stretch of time run. */
-export function Story({ id, onExit }: { id: string; onExit: () => void }) {
+export function Story({
+  id,
+  next,
+  onOpen,
+  onExit,
+}: {
+  id: string;
+  next: RecordSummary | undefined;
+  onOpen: (id: string) => void;
+  onExit: () => void;
+}) {
   const atlas = useAtlas();
   const { t, tr, locale } = useLocale();
   const [detail, setDetail] = useState<RecordDetail | null>(null);
@@ -167,8 +177,13 @@ export function Story({ id, onExit }: { id: string; onExit: () => void }) {
           <Icon name={running ? 'pause' : 'play'} />
         </button>
         {last ? (
-          <button type="button" className="solid" onClick={onExit}>
-            {t.explore}
+          <button
+            type="button"
+            className="solid"
+            title={next && tr(next.title)}
+            onClick={() => (next ? onOpen(next.id) : onExit())}
+          >
+            {next ? t.nextStory : t.explore}
           </button>
         ) : (
           <button

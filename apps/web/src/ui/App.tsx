@@ -13,7 +13,7 @@ import { Search } from './Search.tsx';
 import { Story } from './Story.tsx';
 import { Timeline } from './Timeline.tsx';
 import { Tools } from './Tools.tsx';
-import { toIso } from './time.ts';
+import { toIso, years } from './time.ts';
 
 export function App() {
   const stage = useRef<HTMLDivElement>(null);
@@ -125,7 +125,7 @@ function Interface() {
 
   useKeys(mode.type === 'explore' && dialog === null, () => setDialog('search'));
   const exitStory = useCallback(() => setMode({ type: 'explore' }), []);
-  const story = atlas.manifest.stories.at(0);
+  const { stories } = atlas.manifest;
 
   return (
     <div
@@ -147,7 +147,15 @@ function Interface() {
       <Tools onAbout={() => setDialog('about')} />
       {mode.type === 'explore' && <Now />}
       {mode.type === 'explore' && <Detail />}
-      {mode.type === 'story' && <Story id={mode.id} onExit={exitStory} />}
+      {mode.type === 'story' && (
+        <Story
+          key={mode.id}
+          id={mode.id}
+          next={stories[stories.findIndex((s) => s.id === mode.id) + 1]}
+          onOpen={(id) => setMode({ type: 'story', id })}
+          onExit={exitStory}
+        />
+      )}
       {mode.type === 'intro' && (
         <main className="intro">
           <h1>
@@ -157,19 +165,23 @@ function Interface() {
           <p className="tagline">{t.tagline}</p>
           <p className="lead">{t.lead}</p>
           <div className="enter">
-            {story && (
+            {stories.map((story, i) => (
               <button
+                key={story.id}
                 type="button"
-                className="solid"
+                className={i === 0 ? 'solid' : 'outline'}
                 onClick={() => setMode({ type: 'story', id: story.id })}
               >
-                {story.title[locale] ?? story.title.en}
+                <span>
+                  {story.title[locale] ?? story.title.en}
+                  <small>{years(story)}</small>
+                </span>
                 <Icon name="right" size={18} />
               </button>
-            )}
+            ))}
             <button
               type="button"
-              className={story ? 'text' : 'solid'}
+              className={stories.length > 0 ? 'text' : 'solid'}
               onClick={() => {
                 atlas.settle();
                 setMode({ type: 'explore' });

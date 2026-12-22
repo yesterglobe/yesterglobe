@@ -208,6 +208,25 @@ a:hover {
 .solid:hover {
   background: #ff7459;
 }
+.outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  color: var(--ink);
+  font-weight: 650;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.34);
+  backdrop-filter: blur(10px);
+  transition:
+    background 0.15s,
+    box-shadow 0.15s;
+}
+.outline:hover {
+  background: rgb(255 255 255 / 0.1);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.6);
+}
 
 .masthead {
   position: absolute;
@@ -625,6 +644,18 @@ a:hover {
 }
 .enter .text {
   height: 48px;
+}
+.enter :is(.solid, .outline) {
+  min-height: 58px;
+  text-align: left;
+  line-height: 1.2;
+}
+.enter small {
+  display: block;
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.72;
 }
 [data-mode="intro"] .masthead,
 [data-mode="intro"] .transport {
