@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { I18nText, LonLat, Territory } from '@atlas/format';
-import { difference, type Geom } from 'polyclip-ts';
+import { difference, type Geom, intersection } from 'polyclip-ts';
 import { z } from 'zod';
 import { assembleRings, ringArea, toPolygons } from '../geo/rings.ts';
 import { simplifyLine } from '../geo/simplify.ts';
@@ -19,14 +19,26 @@ const Config = z.object({
   include: z.array(z.number()),
   exclude: z.array(z.number()),
   toleranceDegrees: z.number(),
+  /** Dates of single relations that the source has wrong or leaves open, by relation id. */
+  dates: z
+    .record(
+      z.string(),
+      z.object({ from: z.string().optional(), to: z.string().optional(), because: z.string() }),
+    )
+    .default({}),
   /**
-   * Areas that changed hands before the source says who got them. The new owner gets
-   * the shape the area had last, without what others already hold by then.
+   * Areas that changed hands before the source says who got them, or that were occupied
+   * while the source keeps showing the state as it was in law. The new owner gets the
+   * shape the area had last: only the part `within` a box or a polygon file, and without
+   * what others already hold by then. What lies outside `within` stays where it was.
    */
   handovers: z
     .array(
       z.object({
         area: z.string(),
+        within: z
+          .union([z.tuple([z.number(), z.number(), z.number(), z.number()]), z.string()])
+          .optional(),
         without: z.array(z.string()).default([]),
         to: z.string(),
         name: z.object({ de: z.string(), en: z.string() }).optional(),
@@ -105,59 +117,103 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
       properties: {
         entity: entity.key,
         name,
-        from: tags.start_date ?? config.from,
-        to: tags.end_date ?? null,
+        from: config.dates[id]?.from ?? tags.start_date ?? config.from,
+        to: config.dates[id]?.to ?? tags.end_date ?? null,
         ...(tags.wikidata ? { wikidata: tags.wikidata } : {}),
         source: `https://www.openhistoricalmap.org/relation/${id}`,
       },
       geometry: { type: 'MultiPolygon', coordinates: polygons },
     });
   }
-  features.push(...handOver(features, config.handovers));
-  features.sort((a, b) =>
+  const outlines = new Map<string, Geom>();
+  for (const { within } of config.handovers) {
+    if (typeof within !== 'string') continue;
+    const { geometry } = JSON.parse(await readFile(path.join(folder, within), 'utf8'));
+    outlines.set(within, geometry.coordinates);
+  }
+  const result = handOver(features, config.handovers, outlines);
+  result.sort((a, b) =>
     `${a.properties.entity} ${a.properties.from}`.localeCompare(
       `${b.properties.entity} ${b.properties.from}`,
     ),
   );
-  const text = features.map((f) => JSON.stringify(f)).join(',\n');
+  const text = result.map((f) => JSON.stringify(f)).join(',\n');
   await writeFile(
     path.join(folder, 'borders.geojson'),
     `{"type":"FeatureCollection","features":[\n${text}\n]}\n`,
   );
   const points = [...lines.values()].reduce((n, l) => n + l.length, 0);
-  return [
-    `${features.length} territories, ${lines.size} lines, ${points} points`,
-    ...problems,
-  ].join('\n  ');
+  return [`${result.length} territories, ${lines.size} lines, ${points} points`, ...problems].join(
+    '\n  ',
+  );
 }
 
 type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
 
+/** Works through the handovers in order, so that a later one sees the result of those before. */
 export function handOver(
   features: Shape[],
   handovers: z.infer<typeof Config>['handovers'],
+  outlines: ReadonlyMap<string, Geom> = new Map(),
 ): Shape[] {
-  return handovers.map(({ area, without, to, name, from, until, source }) => {
+  const result = [...features];
+  for (const { area, within, without, to, name, from, until, source } of handovers) {
     const during = (entity: string) =>
-      features.find(
+      result.find(
         ({ properties: p }) =>
-          p.entity === entity && p.from <= from && (p.to === null || (p.to ?? '') > from),
+          p.entity === entity && p.from <= from && (p.to === null || p.to > from),
       );
-    const last = features.find(({ properties: p }) => p.entity === area && p.to === from);
+    const last = result
+      .filter(({ properties: p }) => p.entity === area && p.from <= from)
+      .sort((a, b) => a.properties.from.localeCompare(b.properties.from))
+      .at(-1);
     const owner = during(to);
     const others = without.map(during);
-    if (!last || !owner || others.includes(undefined))
+    if (!last || !owner || others.includes(undefined) || (last.properties.to ?? from) < from)
       throw new Error(`Cannot hand over ${area} to ${to} on ${from}`);
-    let polygons = last.geometry.coordinates as Geom;
-    for (const other of others)
-      polygons = difference(polygons, other?.geometry.coordinates as Geom);
-    const visible = (polygons as LonLat[][][]).filter((p) => Math.abs(ringArea(p[0] ?? [])) > 1e-3);
-    return {
-      ...last,
+
+    const whole = last.geometry.coordinates as Geom;
+    const outline = typeof within === 'string' ? outlines.get(within) : within && box(within);
+    if (within && !outline) throw new Error(`${within} is missing`);
+    let given = outline ? intersection(whole, outline) : whole;
+    for (const other of others) given = difference(given, other?.geometry.coordinates as Geom);
+
+    const { properties } = last;
+    if (properties.to === null || properties.to > until)
+      result.push({ ...last, properties: { ...properties, from: until } });
+    // Until then only what lies outside stays as it was.
+    if (outline && properties.to !== from) {
+      const rest = shape(difference(whole, outline));
+      if (rest.coordinates.length > 0)
+        result.push({ ...last, properties: { ...properties, from, to: until }, geometry: rest });
+    }
+    if (properties.from === from) result.splice(result.indexOf(last), 1);
+    else result[result.indexOf(last)] = { ...last, properties: { ...properties, to: from } };
+    result.push({
+      type: 'Feature',
       properties: { ...owner.properties, ...(name ? { name } : {}), from, to: until, source },
-      geometry: { type: 'MultiPolygon', coordinates: visible },
-    };
-  });
+      geometry: shape(given),
+    });
+  }
+  return result;
+}
+
+const box = ([w, s, e, n]: [number, number, number, number]): Geom => [
+  [
+    [w, s],
+    [e, s],
+    [e, n],
+    [w, n],
+    [w, s],
+  ],
+];
+
+/** Cutting leaves slivers along lines that were simplified differently; nobody lives there. */
+function shape(polygons: Geom): GeoJSON.MultiPolygon {
+  const coordinates = (polygons as LonLat[][][])
+    .filter((p) => Math.abs(ringArea(p[0] ?? [])) > 1e-3)
+    .map((p) => p.map((ring) => ring.map(([x, y]): LonLat => [round(x), round(y)])));
+  return { type: 'MultiPolygon', coordinates };
 }
 
 const round = (n: number) => Math.round(n * 1e4) / 1e4;
