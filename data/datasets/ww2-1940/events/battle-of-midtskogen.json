@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-midtskogen",
+  "kind": "event.battle",
+  "title": {
+    "de": "Gefecht bei Midtskogen",
+    "en": "Battle of Midtskogen"
+  },
+  "summary": {
+    "de": "Eine zusammengewürfelte norwegische Truppe stoppt nachts die deutschen Fallschirmjäger, die den König fangen sollen.",
+    "en": "At night a makeshift Norwegian force stops the German paratroopers sent to capture the king."
+  },
+  "time": {
+    "start": "1940-04-10T02:00+01:00",
+    "end": "1940-04-10T03:00+01:00"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1061048",
+    "wikipedia": {
+      "en": "Battle of Midtskogen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Midtskogen",
+      "title": "Wikipedia (en): Battle of Midtskogen"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3, p. 38"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.4623, 60.8751],
+      "name": {
+        "de": "Midtskogen",
+        "en": "Midtskogen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa hundert Fallschirmjäger fuhren in beschlagnahmten Bussen von Oslo nach Norden. Hauptmann Eberhard Spiller, Luftattaché der deutschen Gesandtschaft, wollte König und Regierung gefangen nehmen. Am Hof Midtskogen vor Elverum hatten Gardisten, Rekruten und Männer aus Schützenvereinen die Straße mit Autos versperrt.\n\nNach einer Stunde kehrten die Deutschen um. Fünf von ihnen starben, auch Spiller. Auf norwegischer Seite gab es drei Verwundete.",
+        "en": "About a hundred paratroopers drove north from Oslo in seized buses. Captain Eberhard Spiller, air attaché at the German legation, wanted to capture the king and the government. At the farm of Midtskogen outside Elverum guardsmen, recruits and members of rifle clubs had blocked the road with cars.\n\nAfter an hour the Germans turned back. Five of them died, Spiller among them. On the Norwegian side three men were wounded."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 5
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "caused-by",
+        "to": "ww2:flight-of-king-haakon"
+      }
+    ]
+  }
+}

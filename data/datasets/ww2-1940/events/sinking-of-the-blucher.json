@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-blucher",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Untergang der Blücher",
+    "en": "Sinking of the Blücher"
+  },
+  "summary": {
+    "de": "Eine alte norwegische Festung versenkt den neuen deutschen Kreuzer Blücher im Oslofjord. König und Regierung gewinnen Zeit zur Flucht.",
+    "en": "An old Norwegian fortress sinks the new German cruiser Blücher in the Oslofjord. The king and the government gain time to escape."
+  },
+  "time": {
+    "start": "1940-04-09T04:21+01:00",
+    "end": "1940-04-09T06:22+01:00"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q567787",
+    "wikipedia": {
+      "en": "Battle of Drøbak Sound"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dr%C3%B8bak_Sound",
+      "title": "Wikipedia (en): Battle of Drøbak Sound"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3, p. 35–36"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 51–52"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.6071, 59.6735],
+      "name": {
+        "de": "Festung Oscarsborg",
+        "en": "Oscarsborg Fortress"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Blücher führte in der Nacht zum 9. April 1940 die Schiffe an, die Oslo besetzen sollten. An der engsten Stelle des Fjords, bei Drøbak, liegt die Festung Oscarsborg. Ihre Geschütze waren rund 40 Jahre alt. Oberst Birger Eriksen ließ schießen, obwohl er nicht sicher wusste, wer da kam. Entweder werde man ihn ehren oder vor ein Kriegsgericht stellen, sagte er.\n\nZwei Granaten setzten das Schiff in Brand, dann trafen Torpedos. Nach etwa zwei Stunden kenterte die Blücher. Mehrere Hundert Menschen starben, darunter Teile des Stabes, der Oslo übernehmen sollte. Die übrigen Schiffe kehrten um.",
+        "en": "In the night before 9 April 1940 the Blücher led the ships that were to occupy Oslo. At the narrowest point of the fjord, near Drøbak, lies the fortress of Oscarsborg. Its guns were about 40 years old. Colonel Birger Eriksen gave the order to fire although he did not know for certain who was coming. He said that he would either be honoured or court-martialled.\n\nTwo shells set the ship on fire, then torpedoes hit. After about two hours the Blücher capsized. Several hundred people died, among them part of the staff that was to take over Oslo. The other ships turned back."
+      },
+      "significance": {
+        "de": "Oslo fiel erst gegen Mittag, durch Truppen aus der Luft. In diesen Stunden entkamen König, Regierung, Parlament und das Gold der Bank.",
+        "en": "Oslo fell only around midday, to troops arriving by air. In those hours the king, the government, parliament and the gold of the bank got away."
+      },
+      "note": {
+        "de": "Die Zahl der Toten ist umstritten. Neuere Angaben nennen 650 bis 800, ältere etwa 1.000.",
+        "en": "The number of dead is disputed. More recent figures give 650 to 800, older ones about 1,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German cruiser Blücher sinking.jpg",
+        "caption": {
+          "de": "Die Blücher am Morgen des 9. April 1940. Sie liegt schwer zur Seite und sinkt kurz darauf.",
+          "en": "The Blücher on the morning of 9 April 1940. She is listing heavily and sinks shortly afterwards."
+        },
+        "credit": "Unknown author",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 650,
+        "high": 1000,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

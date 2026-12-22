@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:capitulation-of-norway",
+  "kind": "event.politics.treaty",
+  "title": {
+    "de": "Kapitulation der norwegischen Truppen",
+    "en": "Capitulation of the Norwegian forces"
+  },
+  "summary": {
+    "de": "Nach 62 Tagen legen die norwegischen Truppen im Land die Waffen nieder. Der Staat Norwegen bleibt im Krieg.",
+    "en": "After 62 days the Norwegian forces in the country lay down their arms. Norway as a state remains at war."
+  },
+  "time": {
+    "start": "1940-06-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Norwegian_campaign",
+      "title": "Wikipedia (en): Norwegian campaign"
+    },
+    {
+      "url": "https://no.wikipedia.org/wiki/Angrepet_p%C3%A5_Norge_i_1940",
+      "title": "Wikipedia (no): Angrepet på Norge i 1940"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-14.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 14, p. 222"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 104"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.4, 63.44],
+      "name": {
+        "de": "Trondheim",
+        "en": "Trondheim"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:norway",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "signatory"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ohne die Alliierten konnte die norwegische 6. Division im Norden nicht weiterkämpfen. Die Regierung überließ es General Otto Ruge, der im Land blieb, über das Ende zu verhandeln. Am 10. Juni 1940 um 17 Uhr wurde das Abkommen im Hotel Britannia in Trondheim unterschrieben.\n\nEs galt für die Truppen auf dem Festland. Der König, die Regierung, die Marine und die Handelsflotte kämpften von Großbritannien aus weiter.",
+        "en": "Without the Allies the Norwegian 6th Division in the north could not go on fighting. The government left it to General Otto Ruge, who stayed in the country, to negotiate the end. On 10 June 1940 at 5 p.m. the agreement was signed in the Hotel Britannia in Trondheim.\n\nIt applied to the forces on the mainland. The king, the government, the navy and the merchant fleet fought on from Britain."
+      },
+      "significance": {
+        "de": "Außer der Sowjetunion hielt kein Land einem deutschen Einmarsch so lange stand. Die Besatzung dauerte bis zum 8. Mai 1945.",
+        "en": "Apart from the Soviet Union no country held out so long against a German invasion. The occupation lasted until 8 May 1945."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:king-haakon-leaves-norway"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:quislings-coup",
+  "kind": "event.politics",
+  "title": {
+    "de": "Quislings Putsch",
+    "en": "Quisling’s coup"
+  },
+  "summary": {
+    "de": "Der norwegische Faschist Vidkun Quisling erklärt sich am Tag des Überfalls im Radio zum Regierungschef. Sechs Tage später muss er aufgeben.",
+    "en": "On the day of the invasion the Norwegian fascist Vidkun Quisling declares himself head of government on the radio. Six days later he has to give up."
+  },
+  "time": {
+    "start": "1940-04-09T19:32+01:00",
+    "end": "1940-04-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Quisling_regime",
+      "title": "Wikipedia (en): Quisling regime"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quisling",
+      "title": "Wikipedia (en): Quisling"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3, p. 38–39"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 56–58"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.7389, 59.9133],
+      "name": {
+        "de": "Oslo",
+        "en": "Oslo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:norway",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 9. April 1940 ging Quisling, der Führer der kleinen Partei Nasjonal Samling, in das Funkhaus in Oslo. Er behauptete, die Regierung sei geflohen, und befahl, den Widerstand einzustellen. Hitler unterstützte ihn und verlangte vom König, ihn zu ernennen.\n\nKaum jemand folgte ihm. Der Polizeichef von Oslo lehnte seine Befehle ab, und der König weigerte sich. Am 15. April setzten Richter des Obersten Gerichts mit deutscher Zustimmung einen Verwaltungsrat für die besetzten Gebiete ein, und Quisling trat ab.",
+        "en": "On the evening of 9 April 1940 Quisling, the leader of the small party Nasjonal Samling, went to the broadcasting house in Oslo. He claimed that the government had fled and ordered all resistance to stop. Hitler supported him and demanded that the king appoint him.\n\nHardly anyone followed him. The chief of police in Oslo refused his orders, and so did the king. On 15 April judges of the Supreme Court, with German consent, set up an administrative council for the occupied areas, and Quisling stepped down."
+      },
+      "significance": {
+        "de": "In vielen Sprachen steht sein Name bis heute für Verräter. 1942 machten ihn die Besatzer zum Chef einer Regierung von ihren Gnaden.",
+        "en": "In many languages his name still means traitor. In 1942 the occupiers made him head of a government that depended on them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "06M P833S1D1358 0001 1 VIDKUN QUISLING (Norwegian Fascist politician WW2 Nazi collaborator 1887-1945) Leader of Nasjonal Samling NS Portrait BAnQ Bibliothèque et Archives nationales du Québec PDM cropped.jpg",
+        "caption": {
+          "de": "Vidkun Quisling, Führer der Partei Nasjonal Samling. Pressefoto aus den Kriegsjahren.",
+          "en": "Vidkun Quisling, leader of the party Nasjonal Samling. Press photograph from the war years."
+        },
+        "credit": "Unknown author / Bibliothèque et Archives nationales du Québec",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

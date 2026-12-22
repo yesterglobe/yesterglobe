@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-dombas",
+  "kind": "event.battle",
+  "title": {
+    "de": "Fallschirmjäger bei Dombås",
+    "en": "Paratroopers at Dombås"
+  },
+  "summary": {
+    "de": "Eine deutsche Kompanie springt über dem Bahnknoten Dombås ab und sperrt fünf Tage lang Straße und Schiene. Dann muss sie aufgeben.",
+    "en": "A German company is dropped over the railway junction of Dombås and blocks road and rail for five days. Then it has to give up."
+  },
+  "time": {
+    "start": "1940-04-14",
+    "end": "1940-04-19"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1800260",
+    "wikipedia": {
+      "en": "Battle of Dombås"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Domb%C3%A5s",
+      "title": "Wikipedia (en): Battle of Dombås"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 70"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-7.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 7, p. 99–100"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.1279, 62.0755],
+      "name": {
+        "de": "Dombås",
+        "en": "Dombås"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 14. April 1940 sprang eine Kompanie bei Dombås ab, wo sich die Bahnen nach Trondheim und Åndalsnes trennen. Norwegische Soldaten beschossen die Flugzeuge beim Anflug. Nur sieben von 15 überstanden den Flug.\n\nDie Überlebenden verschanzten sich in Bauernhöfen. Am 19. April halfen britische Marinesoldaten mit einem Geschütz, und die rund 150 Deutschen ergaben sich.",
+        "en": "On the evening of 14 April 1940 a company was dropped near Dombås, where the railways to Trondheim and Åndalsnes part. Norwegian soldiers fired at the aircraft as they approached. Only seven of 15 survived the flight.\n\nThe survivors dug in at farms. On 19 April British marines helped with a gun, and the roughly 150 Germans surrendered."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 21
+      },
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 150,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}
