@@ -1,0 +1,114 @@
+{
+  "id": "ww2:encirclement-in-the-vosges",
+  "kind": "event.battle",
+  "title": {
+    "de": "Einkesselung in den Vogesen",
+    "en": "Encirclement in the Vosges",
+    "fr": "Encerclement des armées de l’Est dans les Vosges"
+  },
+  "summary": {
+    "de": "Drei französische Armeen werden zwischen Nancy und Belfort eingeschlossen und ergeben sich.",
+    "en": "Three French armies are surrounded between Nancy and Belfort and surrender."
+  },
+  "time": {
+    "start": "1940-06-17",
+    "end": "1940-06-22"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Westfeldzug",
+      "title": "Wikipedia (de): Westfeldzug"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_Rot",
+      "title": "Wikipedia (en): Fall Rot"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/%C3%89mile_Laure",
+      "title": "Wikipedia (fr): Émile Laure"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Gaston_Pr%C3%A9telat",
+      "title": "Wikipedia (en): André-Gaston Prételat"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Donon",
+      "title": "Wikipedia (fr): Donon"
+    },
+    {
+      "url": "https://digital.blb-karlsruhe.de/download/pdf/3601031.pdf",
+      "title": "Der Führer (Karlsruhe), 23. Juni 1940",
+      "locator": "Wehrmachtbericht vom 22. Juni 1940 (NS-Zeitung)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.88, 48.08],
+      "name": {
+        "de": "Vogesen bei Gérardmer, zwischen Nancy und Belfort",
+        "en": "Vosges near Gérardmer, between Nancy and Belfort"
+      },
+      "radiusKm": 50
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die französische Heeresgruppe 2 unter General Gaston Prételat bekam erst am 12. Juni 1940 den Befehl, die Stellungen in Lothringen und im Elsass zu räumen. Das war zu spät. Die Panzergruppe Guderian erreichte am 17. Juni die Schweizer Grenze und traf am 19. Juni bei Belfort auf die 7. Armee, die über den Rhein gekommen war. Damit saßen die 3., die 5. und die 8. französische Armee fest.\n\nDie Truppen zogen sich in die Vogesen zurück und wurden dort in immer kleinere Gruppen aufgespalten. Am 22. Juni wurde General Émile Laure, Befehlshaber der 8. Armee, in La Bresse mit weiteren Generälen gefangen genommen, und der größte Teil der eingeschlossenen Truppen ergab sich. Einzelne Gruppen, etwa am Donon, hielten bis zum 24. oder 25. Juni aus.",
+        "en": "The French Army Group 2 under General Gaston Prételat was ordered only on 12 June 1940 to evacuate its positions in Lorraine and Alsace. This was too late. Guderian’s panzer group reached the Swiss border on 17 June and near Belfort on 19 June met the 7th Army, which had crossed the Rhine. The French 3rd, 5th and 8th Armies were trapped.\n\nThe troops withdrew into the Vosges and were split into ever smaller groups there. On 22 June General Émile Laure, commander of the 8th Army, was captured with other generals in La Bresse, and most of the surrounded troops surrendered. Individual groups, for example at the Donon, held out until 24 or 25 June."
+      },
+      "significance": {
+        "de": "Mit den drei Armeen verlor Frankreich seine letzten großen zusammenhängenden Verbände im Osten. Ein erheblicher Teil der französischen Kriegsgefangenen des Jahres 1940 stammte aus ihnen.",
+        "en": "With the three armies France lost its last large connected formations in the east. A considerable share of the French prisoners of war of 1940 came from them."
+      },
+      "note": {
+        "de": "Die häufig genannte Zahl von 500.000 Gefangenen geht auf die deutsche Meldung vom Juni 1940 zurück und ist nicht unabhängig bestätigt. Auch ein einheitliches Datum der Kapitulation gibt es nicht, die Verbände ergaben sich zwischen dem 21. und dem 25. Juni.",
+        "en": "The often quoted figure of 500,000 prisoners goes back to the German announcement of June 1940 and is not independently confirmed. There is also no single date of surrender; the formations surrendered between 21 and 25 June."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Capitulation of the french forces in Nancy.jpg",
+        "caption": {
+          "de": "Französische und deutsche Soldaten bei der Übergabe in Nancy, Juni 1940. Private Aufnahme.",
+          "en": "French and German soldiers at the surrender in Nancy, June 1940. Private photograph."
+        },
+        "credit": "Willi Ude",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:france",
+        "best": 500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Deutsche Angabe von 1940.",
+          "en": "German figure of 1940."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "caused-by",
+        "to": "ww2:breakthrough-at-the-maginot-line"
+      }
+    ]
+  }
+}

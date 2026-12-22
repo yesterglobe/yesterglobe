@@ -1,0 +1,109 @@
+{
+  "id": "ww2:fall-of-paris-1940",
+  "kind": "event",
+  "title": {
+    "de": "Einmarsch der Wehrmacht in Paris",
+    "en": "Fall of Paris",
+    "fr": "Entrée des Allemands dans Paris"
+  },
+  "summary": {
+    "de": "Deutsche Truppen besetzen kampflos die zur offenen Stadt erklärte französische Hauptstadt.",
+    "en": "German troops occupy the French capital, declared an open city, without a fight."
+  },
+  "time": "1940-06-14",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paris_in_World_War_II",
+      "title": "Wikipedia (en): Paris in World War II"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Paris_pendant_la_Seconde_Guerre_mondiale",
+      "title": "Wikipedia (fr): Paris pendant la Seconde Guerre mondiale"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Westfeldzug",
+      "title": "Wikipedia (de): Westfeldzug"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_France",
+      "title": "Wikipedia (en): Battle of France"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Thierry_de_Martel",
+      "title": "Wikipedia (fr): Thierry de Martel"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3522, 48.8567],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:german-18th-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die französische Regierung verließ Paris am 10. Juni 1940, wich nach Tours und dann nach Bordeaux aus. Die Hauptstadt wurde zur offenen Stadt erklärt und nicht verteidigt. Etwa zwei Drittel der Einwohner waren geflohen. Am frühen Morgen des 14. Juni rückten die ersten Einheiten der deutschen 18. Armee an der Porte de la Villette in die Stadt ein. Noch am selben Tag hing am Triumphbogen die Hakenkreuzfahne, und Truppen marschierten über die Champs-Élysées und die Avenue Foch.\n\nFür die Pariser begann eine Besatzung, die über vier Jahre dauerte. Die Uhren wurden auf deutsche Zeit umgestellt, deutsche Stäbe zogen in die großen Hotels, Lebensmittel wurden knapp. Der Chirurg Thierry de Martel nahm sich am Tag des Einmarschs das Leben. Schon bald kehrten viele Geflohene zurück, im Juli lebten wieder rund 1,5 Millionen Menschen in der Stadt.",
+        "en": "The French government left Paris on 10 June 1940 and moved to Tours and then to Bordeaux. The capital was declared an open city and was not defended. About two thirds of the inhabitants had fled. In the early morning of 14 June the first units of the German 18th Army entered the city at the Porte de la Villette. On the same day the swastika flag hung from the Arc de Triomphe, and troops marched along the Champs-Élysées and the Avenue Foch.\n\nFor the people of Paris an occupation began that lasted more than four years. Clocks were set to German time, German staffs moved into the grand hotels, and food became scarce. The surgeon Thierry de Martel took his own life on the day the Germans entered. Many refugees soon returned, and in July about 1.5 million people were living in the city again."
+      },
+      "significance": {
+        "de": "Mit der Hauptstadt fiel das politische und wirtschaftliche Zentrum Frankreichs. Unter der Besatzung wurden aus der Region Paris rund 43.000 Juden deportiert, 34.000 von ihnen wurden ermordet.",
+        "en": "With the capital, the political and economic centre of France was lost. Under the occupation about 43,000 Jews were deported from the Paris region, and 34,000 of them were murdered."
+      },
+      "note": {
+        "de": "Die Erklärung zur offenen Stadt wird teils auf den 10., teils auf den 12. Juni datiert.",
+        "en": "The declaration as an open city is dated to 10 June in some sources and to 12 June in others."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-L05487, Paris, Avenue Foch, Siegesparade.jpg",
+        "caption": {
+          "de": "Parade der deutschen 30. Infanterie-Division auf der Avenue Foch, 14. Juni 1940. Deutsche Propagandaaufnahme.",
+          "en": "Parade of the German 30th Infantry Division on the Avenue Foch, 14 June 1940. German propaganda photograph."
+        },
+        "credit": "Bundesarchiv, Bild 183-L05487 / Folkerts / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "state:france",
+        "best": 2000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Aus der Stadt Paris Geflohene.",
+          "en": "People who fled the city of Paris."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:battle-of-the-somme-1940"
+      }
+    ]
+  }
+}

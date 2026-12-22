@@ -1,0 +1,141 @@
+{
+  "id": "ww2:battle-of-the-alps-1940",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht in den Westalpen",
+    "en": "Battle of the Alps 1940",
+    "fr": "Bataille des Alpes",
+    "it": "Battaglia delle Alpi Occidentali"
+  },
+  "summary": {
+    "de": "Italien greift Frankreich über die Alpen an. Die weit unterlegene französische Alpenarmee hält ihre Stellungen fast überall.",
+    "en": "Italy attacks France across the Alps. The heavily outnumbered French Army of the Alps holds its positions almost everywhere."
+  },
+  "time": {
+    "start": "1940-06-10",
+    "end": "1940-06-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q698178",
+    "wikipedia": {
+      "de": "Schlacht in den Westalpen",
+      "en": "Italian invasion of France",
+      "fr": "Bataille des Alpes",
+      "it": "Battaglia delle Alpi Occidentali"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_France",
+      "title": "Wikipedia (en): Italian invasion of France"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bataille_des_Alpes",
+      "title": "Wikipedia (fr): Bataille des Alpes"
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Battaglia_delle_Alpi_Occidentali",
+      "title": "Wikipedia (it): Battaglia delle Alpi Occidentali"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_in_den_Westalpen",
+      "title": "Wikipedia (de): Schlacht in den Westalpen"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.6736, 45.2022],
+      "name": {
+        "de": "Westalpen zwischen Mont Blanc und Mittelmeer",
+        "en": "Western Alps between Mont Blanc and the Mediterranean"
+      },
+      "radiusKm": 130
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der Kriegserklärung vom 10. Juni 1940 blieb es an der Alpengrenze zunächst bei kleineren Gefechten. Beide Seiten bombardierten Ziele im Hinterland, die französische Flotte beschoss am 14. Juni Anlagen bei Genua und Savona. Erst als Frankreich um einen Waffenstillstand bat, befahl Mussolini einen Großangriff, um noch Gebiet zu gewinnen. Er begann am 21. Juni.\n\nEtwa 300.000 italienischen Soldaten standen an der Front rund 85.000 Franzosen unter General René Olry gegenüber. Sie verteidigten befestigte Stellungen auf den Pässen. Die Italiener griffen in Schnee und Nebel an, schlecht ausgerüstet und ohne wirksame Artillerie. Über 2.000 Mann erlitten Erfrierungen. Auch die Besatzung des hoch gelegenen Forts Chaberton wurde am 21. Juni von französischen Mörsern ausgeschaltet. Die einzige größere Eroberung war ein Teil von Menton, dessen Einwohner Anfang Juni evakuiert worden waren.",
+        "en": "After the declaration of war of 10 June 1940 there were at first only minor clashes on the Alpine border. Both sides bombed targets behind the front, and on 14 June the French fleet shelled installations near Genoa and Savona. Only when France asked for an armistice did Mussolini order a general offensive in order to gain territory in time. It began on 21 June.\n\nAbout 300,000 Italian soldiers faced some 85,000 French at the front under General René Olry. The French defended fortified positions on the passes. The Italians attacked in snow and fog, poorly equipped and without effective artillery. More than 2,000 men suffered frostbite. On 21 June French mortars also put the high-altitude fort of Chaberton out of action. The only larger gain was part of Menton, whose inhabitants had been evacuated in early June."
+      },
+      "significance": {
+        "de": "Italien besetzte nur 832 Quadratkilometer mit 28.500 Einwohnern. Der Feldzug zeigte, wie wenig die italienische Armee auf den Krieg vorbereitet war.",
+        "en": "Italy occupied only 832 square kilometres with 28,500 inhabitants. The campaign showed how little the Italian army was prepared for war."
+      },
+      "note": {
+        "de": "Die Zahlen weichen leicht voneinander ab. Für Italien werden 631 oder 642 Tote genannt, für Frankreich 32 bis 40. Ein Teil der 616 italienischen Vermissten ist ebenfalls umgekommen.",
+        "en": "The figures differ slightly. For Italy 631 or 642 dead are given, for France 32 to 40. Some of the 616 Italian missing also died."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Italian occupation of Menton 1940.jpg",
+        "caption": {
+          "de": "Italienische Soldaten vor einem beschädigten Hotel im besetzten Menton, Juni 1940. Italienische Aufnahme.",
+          "en": "Italian soldiers in front of a damaged hotel in occupied Menton, June 1940. Italian photograph."
+        },
+        "credit": "Unknown author / Archivio Centrale dello Stato",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:italy",
+        "best": 300000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "strength",
+        "of": "state:france",
+        "best": 85000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Truppen an der Front.",
+          "en": "Troops at the front."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "low": 631,
+        "high": 642
+      },
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "low": 32,
+        "high": 40,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:france",
+        "low": 145,
+        "high": 155,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "caused-by",
+        "to": "ww2:italy-enters-the-war"
+      }
+    ]
+  }
+}

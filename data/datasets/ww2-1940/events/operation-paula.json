@@ -1,0 +1,102 @@
+{
+  "id": "ww2:operation-paula",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Unternehmen Paula",
+    "en": "Operation Paula",
+    "fr": "Opération Paula"
+  },
+  "summary": {
+    "de": "Die Luftwaffe bombardiert Flugplätze, Fabriken und Bahnanlagen im Raum Paris. Etwa 250 Menschen werden getötet.",
+    "en": "The Luftwaffe bombs airfields, factories and railway sites in the Paris region. About 250 people are killed."
+  },
+  "time": "1940-06-03",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2078945",
+    "wikipedia": {
+      "de": "Unternehmen Paula",
+      "en": "Operation Paula",
+      "fr": "Opération Paula (1940)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Paula",
+      "title": "Wikipedia (en): Operation Paula"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Unternehmen_Paula",
+      "title": "Wikipedia (de): Unternehmen Paula"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ration_Paula_(1940)",
+      "title": "Wikipedia (fr): Opération Paula (1940)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3522, 48.8567],
+      "name": {
+        "de": "Raum Paris",
+        "en": "Paris region"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 3. Juni 1940 griffen rund 1.100 deutsche Flugzeuge Ziele im Raum Paris an. Sie sollten vor dem Angriff über die Somme die französische Luftwaffe am Boden zerstören. Getroffen werden sollten Flugplätze, Flugzeugwerke und Bahnanlagen. Ausdrücklich gewollt war auch eine Wirkung auf die Stimmung in der Hauptstadt.\n\nDie Briten hatten deutsche Funksprüche entschlüsselt und die Franzosen gewarnt. Trotzdem kam nur ein Teil der Jäger rechtzeitig in die Luft. Am Boden wurden 254 Menschen getötet und 652 verletzt, die meisten Toten waren Zivilisten. Getroffen wurden unter anderem Gebäude der Werke von Renault und Citroën. Die Franzosen verloren etwa 35 Flugzeuge, die Deutschen neun oder zehn. Sechs von sechzehn angegriffenen Flugplätzen waren schwer beschädigt, nach 48 Stunden waren alle wieder in Betrieb.",
+        "en": "On 3 June 1940 about 1,100 German aircraft attacked targets in the Paris region. They were meant to destroy the French air force on the ground before the attack across the Somme. The targets were airfields, aircraft factories and railway sites. An effect on morale in the capital was also explicitly intended.\n\nThe British had decrypted German radio messages and warned the French. Even so, only part of the fighters got into the air in time. On the ground 254 people were killed and 652 injured, and most of the dead were civilians. Buildings of the Renault and Citroën works were among those hit. The French lost about 35 aircraft, the Germans nine or ten. Six of the sixteen airfields attacked were badly damaged, and all were back in use after 48 hours."
+      },
+      "significance": {
+        "de": "Der militärische Zweck wurde verfehlt. Die Luftwaffe meldete dagegen Hunderte zerstörte Flugzeuge und überschätzte den Erfolg weit.",
+        "en": "The military aim was missed. The Luftwaffe nevertheless reported hundreds of aircraft destroyed and greatly overestimated its success."
+      },
+      "note": {
+        "de": "Die französische Wikipedia nennt 906 Verletzte. Das entspricht der Summe aus 254 Toten und 652 Verletzten und ist wohl ein Übertragungsfehler. Die deutsche Ausgabe spricht von etwa 250 getöteten Zivilisten.",
+        "en": "The French Wikipedia gives 906 injured. This equals the sum of 254 dead and 652 injured and is probably a transcription error. The German edition speaks of about 250 civilians killed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "low": 250,
+        "best": 254,
+        "high": 254,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote am Boden, überwiegend Zivilisten.",
+          "en": "Dead on the ground, mostly civilians."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:france",
+        "best": 906,
+        "confidence": "approximate",
+        "note": {
+          "de": "254 Tote und 652 Verletzte am Boden.",
+          "en": "254 dead and 652 injured on the ground."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      }
+    ]
+  }
+}
