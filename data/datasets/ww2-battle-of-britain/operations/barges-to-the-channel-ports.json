@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:barges-to-the-channel-ports",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lastkähne für die Landung",
+    "en": "Barges for the landing"
+  },
+  "summary": {
+    "de": "Anfang September 1940 sammelt die deutsche Marine rund 1.900 Lastkähne in den Häfen am Kanal. Britische Flugzeuge fotografieren sie dort.",
+    "en": "In early September 1940 the German navy gathers about 1,900 barges in the Channel ports. British aircraft photograph them there."
+  },
+  "time": {
+    "start": "1940-08-28",
+    "end": "1940-09-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-11.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 11, p. 176–178"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 14, p. 221–227"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1940-08-28",
+          "at": [4.48, 51.92],
+          "place": "Rotterdam",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-11.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 11, p. 178"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1940-09-02",
+          "at": [3.5667, 51.45],
+          "place": "Vlissingen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 222"
+            }
+          ],
+          "note": {
+            "de": "Am 4. September lagen hier etwa hundert Kähne, die seit Monatsbeginn angekommen waren.",
+            "en": "On 4 September about a hundred barges lay here that had arrived since the beginning of the month."
+          }
+        },
+        {
+          "t": "1940-09-04",
+          "at": [2.9194, 51.2258],
+          "place": "Oostende",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 222"
+            }
+          ],
+          "note": {
+            "de": "Am 31. August lagen hier 18 Kähne, am 7. September 270.",
+            "en": "On 31 August 18 barges lay here, on 7 September 270."
+          }
+        },
+        {
+          "t": "1940-09-05",
+          "at": [2.3775, 51.0383],
+          "place": "Dunkerque",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 222"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-06",
+          "at": [1.8564, 50.9481],
+          "place": "Calais",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 222"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-07",
+          "at": [1.6147, 50.7264],
+          "place": "Boulogne",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 222"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1940-09-17",
+          "at": [1.6147, 50.7264],
+          "place": "Boulogne",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html",
+              "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+              "locator": "ch. 14, p. 226–227"
+            }
+          ],
+          "note": {
+            "de": "An diesem Tag verschob Hitler die Landung. Danach wurden die Kähne verteilt.",
+            "en": "On this day Hitler postponed the landing. After that the barges were dispersed."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-sea-lion"
+      }
+    ]
+  }
+}

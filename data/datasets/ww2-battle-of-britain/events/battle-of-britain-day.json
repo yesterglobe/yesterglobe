@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-britain-day",
+  "kind": "event.battle",
+  "title": {
+    "de": "15. September 1940: Tag der Luftschlacht",
+    "en": "15 September 1940: Battle of Britain Day"
+  },
+  "summary": {
+    "de": "Die Luftwaffe greift London zweimal bei Tag an und wird beide Male zurückgeschlagen. Zwei Tage später verschiebt Hitler die Landung.",
+    "en": "The Luftwaffe attacks London twice by day and is beaten back both times. Two days later Hitler postpones the landing."
+  },
+  "time": {
+    "start": "1940-09-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4870555",
+    "wikipedia": {
+      "en": "Battle of Britain Day"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 15, p. 242–245"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXIV.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXIV, p. 491"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Britain_Day",
+      "title": "Wikipedia (en): Battle of Britain Day"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1089, 51.4842],
+      "name": {
+        "de": "London",
+        "en": "London"
+      },
+      "radiusKm": 25
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      },
+      {
+        "actor": "state:czechoslovakia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An diesem Sonntag wollte die Luftwaffe die letzten britischen Jäger vernichten. Mehr als 200 Bomber waren unterwegs, dazu etwa 700 Einsätze von Jägern. Diesmal hatten die Briten genug Zeit. Als die ersten Deutschen die Küste erreichten, waren 17 Staffeln in der Luft.\n\nAm Nachmittag kam die zweite, größere Welle. Über London kämpften fünf Paare von Staffeln und ein großer Verband aus dem Norden gleichzeitig. Bomben fielen verstreut auf viele Stadtteile, eine landete auf dem Gelände des Buckingham-Palasts und explodierte nicht.",
+        "en": "On this Sunday the Luftwaffe wanted to destroy the last British fighters. More than 200 bombers were on their way, with about 700 sorties by fighters. This time the British had enough time. When the first Germans reached the coast, 17 squadrons were in the air.\n\nIn the afternoon came the second, larger wave. Five pairs of squadrons and a large formation from the north fought over London at the same time. Bombs fell scattered over many districts, and one landed in the grounds of Buckingham Palace and did not explode."
+      },
+      "significance": {
+        "de": "Der Tag zeigte, dass die britische Luftwaffe nicht besiegt war. In Großbritannien wird bis heute an ihm an die Schlacht erinnert.",
+        "en": "The day showed that the Royal Air Force was not beaten. In Britain the battle is still commemorated on this day."
+      },
+      "note": {
+        "de": "Damals meldeten die Briten 185 Abschüsse. In Wirklichkeit verlor die Luftwaffe rund 60 Flugzeuge, das Fighter Command 26.",
+        "en": "At the time the British reported 185 kills. In fact the Luftwaffe lost about 60 aircraft, Fighter Command 26."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dorniervictoriastation.jpg",
+        "caption": {
+          "de": "Ein abgeschossener deutscher Bomber stürzt am 15. September 1940 auf den Londoner Bahnhof Victoria.",
+          "en": "A German bomber that has been shot down falls on Victoria station in London on 15 September 1940."
+        },
+        "credit": "Unknown author",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

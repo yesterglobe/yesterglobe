@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-coventry",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Luftangriff auf Coventry",
+    "en": "Bombing of Coventry"
+  },
+  "summary": {
+    "de": "Rund 450 Bomber zerstören in einer Nacht das Zentrum der Industriestadt Coventry. Über 550 Menschen sterben, die Kathedrale brennt aus.",
+    "en": "In one night about 450 bombers destroy the centre of the industrial city of Coventry. More than 550 people die, and the cathedral burns out."
+  },
+  "time": {
+    "start": "1940-11-14",
+    "end": "1940-11-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1875586",
+    "wikipedia": {
+      "en": "Coventry Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 17, p. 263–265"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXX, p. 503–505"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 7, p. 210–211"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coventry_Blitz",
+      "title": "Wikipedia (en): Coventry Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.5072, 52.4083],
+      "name": {
+        "de": "Coventry",
+        "en": "Coventry"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Coventry standen viele Werke für Flugmotoren und Maschinen, mitten zwischen Wohnhäusern. Am Abend des 14. November 1940 setzte eine deutsche Spezialeinheit mit Funkleitstrahlen die ersten Brände. Danach warfen rund 450 Bomber etwa zehn Stunden lang ihre Bomben. Innerhalb einer Stunde brannte die Innenstadt.\n\nDie Kathedrale aus dem Mittelalter brannte bis auf die Mauern nieder. Die Wasserleitungen waren zerstört, die Feuerwehr konnte kaum löschen. Die britische Abwehr schoss nur ein oder zwei Flugzeuge ab. Die meisten Fabriken arbeiteten nach einigen Wochen oder Monaten wieder.",
+        "en": "Coventry had many works for aircraft engines and machines, right among its homes. On the evening of 14 November 1940 a German special unit guided by radio beams lit the first fires. Then about 450 bombers dropped their bombs for some ten hours. Within an hour the city centre was burning.\n\nThe medieval cathedral burned down to its walls. The water mains were destroyed, and the fire brigade could do little. The British defences shot down only one or two aircraft. Most factories were working again after some weeks or months."
+      },
+      "significance": {
+        "de": "Die Ruine der Kathedrale blieb als Mahnmal stehen, daneben wurde eine neue gebaut. Im Dezember 1940 griffen britische Bomber zur Vergeltung Mannheim an. Von da an bombardierten auch die Briten immer öfter ganze Stadtgebiete.",
+        "en": "The ruins of the cathedral were kept as a memorial, and a new one was built next to them. In December 1940 British bombers attacked Mannheim in retaliation. From then on the British too bombed whole city areas more and more often."
+      },
+      "note": {
+        "de": "Die genaue Zahl der Toten ist nicht bekannt, genannt werden 554 und 568. Dass Churchill von dem Angriff wusste und die Stadt nicht warnen ließ, ist eine Legende: Er wusste von einem großen Angriff, aber nicht, wo.",
+        "en": "The exact number of dead is not known, 554 and 568 are given. That Churchill knew of the raid and did not have the city warned is a legend: he knew of a large raid but not where."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Blitz, 1940 - 1941 H5597.jpg",
+        "caption": {
+          "de": "Die Ruine der Kathedrale von Coventry am 16. November 1940.",
+          "en": "The ruins of Coventry Cathedral on 16 November 1940."
+        },
+        "credit": "Taylor, War Office official photographer / Imperial War Museums, H 5597",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Coventry bomb damage H5600.jpg",
+        "caption": {
+          "de": "Broadgate im Zentrum von Coventry nach dem Angriff.",
+          "en": "Broadgate in the centre of Coventry after the raid."
+        },
+        "credit": "Taylor, War Office official photographer / Imperial War Museums, H 5600",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "low": 554,
+        "high": 568,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

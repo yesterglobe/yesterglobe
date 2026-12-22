@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:air-raids-from-norway",
+  "kind": "event.battle",
+  "title": {
+    "de": "Angriff über die Nordsee",
+    "en": "Attack across the North Sea"
+  },
+  "summary": {
+    "de": "Am 15. August 1940 greift die Luftwaffe auch aus Norwegen und Dänemark an. Die Bomber fliegen fast ohne Schutz und werden abgefangen.",
+    "en": "On 15 August 1940 the Luftwaffe also attacks from Norway and Denmark. The bombers fly almost without protection and are intercepted."
+  },
+  "time": {
+    "start": "1940-08-15"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 12, p. 191–195"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftschlacht_um_England",
+      "title": "Wikipedia (de): Luftschlacht um England"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.3, 55.4],
+      "name": {
+        "de": "Küste von Northumberland",
+        "en": "Coast of Northumberland"
+      },
+      "radiusKm": 50
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die deutsche Führung glaubte, alle britischen Jäger seien im Süden. Deshalb schickte sie am Mittag des 15. August 1940 rund 65 Bomber aus Stavanger und 50 aus Aalborg nach Nordengland. Aus Norwegen flogen etwa 35 zweimotorige Jäger mit, aus Dänemark keiner.\n\nDas Radar entdeckte sie weit draußen über der See. Als sie die Küste erreichten, warteten die Jäger schon. Bei Newcastle fielen die meisten Bomben ins Meer. In Sunderland und Bridlington wurden Häuser zerstört, auf dem Flugplatz Driffield brannten Hallen und Bomber.",
+        "en": "The German command believed that all British fighters were in the south. So at midday on 15 August 1940 it sent about 65 bombers from Stavanger and 50 from Aalborg to northern England. About 35 twin-engined fighters flew with those from Norway, none with those from Denmark.\n\nRadar found them far out over the sea. When they reached the coast the fighters were already waiting. Near Newcastle most of the bombs fell into the sea. In Sunderland and Bridlington houses were destroyed, and at Driffield airfield hangars and bombers burned."
+      },
+      "significance": {
+        "de": "Von Norwegen und Dänemark aus kam bei Tag kein solcher Angriff mehr. Der ganze Kampf lag nun bei den Verbänden in Frankreich und Belgien.",
+        "en": "No such attack by day came from Norway or Denmark again. The whole fight now lay with the units in France and Belgium."
+      },
+      "note": {
+        "de": "Die Angreifer aus dem Norden verloren 16 Bomber und 7 Jäger, das Fighter Command dort kein Flugzeug. Am ganzen Tag gingen im ganzen Land 75 deutsche und 34 britische Flugzeuge verloren.",
+        "en": "The attackers from the north lost 16 bombers and 7 fighters, Fighter Command lost no aircraft there. On the whole day and in the whole country 75 German and 34 British aircraft were lost."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

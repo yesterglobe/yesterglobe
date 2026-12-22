@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:polish-303-squadron",
+  "kind": "event.battle",
+  "title": {
+    "de": "Polnische Flieger der Staffel 303",
+    "en": "Polish airmen of 303 Squadron"
+  },
+  "summary": {
+    "de": "Ihr Land ist besetzt, sie kämpfen von Northolt bei London aus weiter. Ihre Staffel wird eine der erfolgreichsten der Schlacht.",
+    "en": "Their country is occupied, and they fight on from Northolt near London. Their squadron becomes one of the most successful of the battle."
+  },
+  "time": {
+    "start": "1940-08-30",
+    "end": "1940-10-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1269413",
+    "wikipedia": {
+      "en": "No. 303 Squadron RAF"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/No._303_Squadron_RAF",
+      "title": "Wikipedia (en): No. 303 Squadron RAF"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+      "title": "Wikipedia (en): Battle of Britain"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 12, p. 200–201"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXV.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XXV, p. 493"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.4183, 51.5531],
+      "name": {
+        "de": "Flugplatz Northolt",
+        "en": "Northolt airfield"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die polnischen Piloten waren gut ausgebildet und hatten Erfahrung im Kampf. Trotzdem ließ die britische Führung sie zunächst nur üben, vor allem wegen der Sprache. Am 30. August 1940 schoss Ludwik Paszkiewicz auf einem Übungsflug ein deutsches Flugzeug ab. Einen Tag später durfte die Staffel kämpfen.\n\nIn sechs Wochen meldete sie 126 Abschüsse. Spätere Forscher halten 44 für belegt, auch damit lag sie unter 66 Staffeln auf dem vierten Platz. Erfolgreichster Flieger der Staffel war der Tscheche Josef František. Er starb am 8. Oktober bei einem Absturz.",
+        "en": "The Polish pilots were well trained and had experience of combat. Even so the British command at first let them only train, mainly because of the language. On 30 August 1940 Ludwik Paszkiewicz shot down a German aircraft on a training flight. One day later the squadron was allowed to fight.\n\nIn six weeks it reported 126 kills. Later researchers consider 44 proven, and even that put it fourth among 66 squadrons. The most successful airman of the squadron was the Czech Josef František. He died in a crash on 8 October."
+      },
+      "note": {
+        "de": "Zeitgenössische Zahlen von Abschüssen sind auf beiden Seiten zu hoch, weil oft mehrere Piloten dasselbe Flugzeug meldeten.",
+        "en": "Kill figures of the time are too high on both sides because several pilots often reported the same aircraft."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pilots of No. 303 (Polish) Squadron RAF with one of their Hawker Hurricanes, October 1940. CH1535.jpg",
+        "caption": {
+          "de": "Piloten der polnischen Staffel 303 vor einem ihrer Flugzeuge, Oktober 1940.",
+          "en": "Pilots of the Polish 303 Squadron in front of one of their aircraft, October 1940."
+        },
+        "credit": "Stanley Arthur Devon / Imperial War Museums, CH 1535",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "best": 29,
+        "note": {
+          "de": "Polnische Piloten des Fighter Command, die vom 10. Juli bis zum 31. Oktober 1940 starben, in allen Staffeln.",
+          "en": "Polish pilots of Fighter Command who died from 10 July to 31 October 1940, in all squadrons."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}

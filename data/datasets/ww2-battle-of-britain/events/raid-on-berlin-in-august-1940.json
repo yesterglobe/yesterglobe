@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-berlin-in-august-1940",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Erster britischer Luftangriff auf Berlin",
+    "en": "First British air raid on Berlin"
+  },
+  "summary": {
+    "de": "In der Nacht nach den ersten Bomben auf London fliegen britische Bomber nach Berlin. Der Schaden ist gering, die Wirkung auf Hitler groß.",
+    "en": "In the night after the first bombs on London, British bombers fly to Berlin. The damage is slight, the effect on Hitler is great."
+  },
+  "time": {
+    "start": "1940-08-25",
+    "end": "1940-08-26"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikipedia": {
+      "de": "Luftangriffe der Alliierten auf Berlin",
+      "en": "Bombing of Berlin in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "ch. 6, p. 182"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "ch. 15, p. 234"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XIV.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "appendix XIV, p. 458"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Berlin in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4017, 52.4736],
+      "name": {
+        "de": "Berlin-Tempelhof",
+        "en": "Berlin-Tempelhof"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 25. August 1940 fielen deutsche Bomben auf London, obwohl die Stadt nicht das Ziel war. In der folgenden Nacht schickte die britische Führung 95 Flugzeuge nach Berlin. 81 warfen dort ihre Bomben ab. Gemeint waren der Flughafen Tempelhof und die Werke in Siemensstadt.\n\nWeitere Angriffe folgten. Am 4. September drohte Hitler öffentlich mit Vergeltung an London. Der Plan, die Hauptstadt anzugreifen, war da schon zwei Tage alt.",
+        "en": "In the night before 25 August 1940 German bombs fell on London although the city was not the target. On the following night the British command sent 95 aircraft to Berlin. 81 dropped their bombs there. The targets were Tempelhof airport and the factories in Siemensstadt.\n\nMore raids followed. On 4 September Hitler publicly threatened to take revenge on London. By then the plan to attack the capital was already two days old."
+      },
+      "note": {
+        "de": "Oft heißt es, erst dieser Angriff habe die Luftwaffe von den Flugplätzen auf London gelenkt. Die amtliche britische Darstellung hält das nicht für die ganze Erklärung: Die deutsche Führung hoffte auch, über London die letzten britischen Jäger zu stellen.",
+        "en": "It is often said that only this raid turned the Luftwaffe from the airfields to London. The British official history does not see this as the whole explanation: the German command also hoped to force the last British fighters into battle over London."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-L09711b, Berlin, Aufräumungsarbeiten nach Luftangriff.jpg",
+        "caption": {
+          "de": "Aufräumen nach einem Luftangriff in Berlin, Oktober 1940. Das Bild stammt aus der gelenkten Presse des NS-Staats.",
+          "en": "Clearing up after an air raid in Berlin, October 1940. The picture comes from the controlled press of the Nazi state."
+        },
+        "credit": "Bundesarchiv, Bild 183-L09711b",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "A British airman is amongst a group of civilians crowded around the window of a shop in Holborn, London, to look at a map illustrating how the RAF is striking back at Germany during 1940. D1254.jpg",
+        "caption": {
+          "de": "In London zeigt eine Karte im Schaufenster, wo britische Bomber Deutschland angreifen, 1940.",
+          "en": "In London a map in a shop window shows where British bombers attack Germany, 1940."
+        },
+        "credit": "Ministry of Information / Imperial War Museums, D 1254",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-britain"
+      }
+    ]
+  }
+}
