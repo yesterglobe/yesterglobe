@@ -16,6 +16,7 @@ function only(record: object): Atlas {
   });
   return {
     ...atlas,
+    recordings: new Set(),
     records: [{ record: RecordSchema.parse(record) as never, dataset, file: 'test.json' }],
   };
 }

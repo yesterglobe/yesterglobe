@@ -31,6 +31,7 @@ export function createStyle(
   });
   const empty = {
     type: 'geojson' as const,
+    promoteId: 'id',
     data: { type: 'FeatureCollection' as const, features: [] },
   };
   return {
@@ -64,6 +65,11 @@ export function createStyle(
 }
 
 const SPLIT = 4.4;
+
+/** Layers with names that step back where the interface has text of its own. */
+export const NAMES = ['label-state', 'town', 'unit', 'mark'];
+const COVERED: ExpressionSpecification = ['boolean', ['feature-state', 'covered'], false];
+const unlessCovered = (opacity: number): ExpressionSpecification => ['case', COVERED, 0, opacity];
 
 function layers(c: Colors): LayerSpecification[] {
   return [
@@ -229,7 +235,7 @@ function layers(c: Colors): LayerSpecification[] {
       },
       paint: {
         'text-color': c.ink,
-        'text-opacity': 0.82,
+        'text-opacity': unlessCovered(0.82),
         'text-halo-color': 'rgba(8, 11, 15, 0.8)',
         'text-halo-width': 1.2,
       },
@@ -250,6 +256,7 @@ function layers(c: Colors): LayerSpecification[] {
       },
       paint: {
         'text-color': ['get', 'color'],
+        'text-opacity': unlessCovered(1),
         'text-halo-color': 'rgba(8, 11, 15, 0.92)',
         'text-halo-width': 1.6,
       },
@@ -272,6 +279,7 @@ function layers(c: Colors): LayerSpecification[] {
       },
       paint: {
         'text-color': '#fffaf0',
+        'text-opacity': unlessCovered(1),
         'text-halo-color': 'rgba(8, 11, 15, 0.9)',
         'text-halo-width': 1.8,
         'text-halo-blur': 1,
@@ -305,7 +313,7 @@ function stateSize(): ExpressionSpecification {
 function stateOpacity(): ExpressionSpecification {
   const stops = Array.from({ length: 45 }, (_, i) => i / 4).map((z) => [
     z,
-    ['case', ['<=', ['get', 'min'], z], 0.88, 0],
+    ['case', COVERED, 0, ['<=', ['get', 'min'], z], 0.88, 0],
   ]);
   return [
     'interpolate',

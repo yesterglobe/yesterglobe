@@ -6,7 +6,14 @@ interface AtlasHandle {
   flat: { get(): boolean };
   selection: { get(): string | null };
   clock: { now: number; playing: { get(): boolean } };
-  map: { getZoom(): number; getCenter(): { lng: number; lat: number } };
+  map: {
+    getZoom(): number;
+    getCenter(): { lng: number; lat: number };
+    queryRenderedFeatures(
+      box: [[number, number], [number, number]],
+      options: { layers: string[] },
+    ): { properties: { name: string }; state: { covered?: boolean } }[];
+  };
 }
 declare global {
   interface Window {
@@ -76,6 +83,26 @@ test('a record leads to its page and to the form for corrections', async ({ page
     'href',
     /github\.com\/.*template=correction\.yml&record=ww2%3Abattle-of-wizna/,
   );
+});
+
+test('names on the map give way to the list of events', async ({ page }) => {
+  await open(page, '#t=1648-05-01&s=9000&at=48,30,3.1');
+  const list = page.getByRole('region', { name: 'Zu dieser Zeit' }).getByRole('list');
+  await expect(list.getByRole('listitem')).not.toHaveCount(0);
+  const names = () =>
+    list.evaluate((element) => {
+      const { left, top, right, bottom } = element.getBoundingClientRect();
+      const box: [[number, number], [number, number]] = [
+        [left, top],
+        [right, bottom],
+      ];
+      const found = window.atlas?.map.queryRenderedFeatures(box, {
+        layers: ['label-state', 'mark'],
+      });
+      return (found ?? []).map((f) => `${f.properties.name}: ${f.state.covered === true}`);
+    });
+  await expect.poll(names).toContain('Königreich Frankreich: true');
+  await expect.poll(async () => (await names()).filter((n) => n.endsWith('false'))).toEqual([]);
 });
 
 test('a link plays a story in the language it was read in', async ({ page }) => {

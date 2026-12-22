@@ -106,8 +106,8 @@ To add a
 
 Every sentence of a story is one recording, named after its words
 ([ADR 9](docs/adr/0009-a-recording-belongs-to-its-sentence.md)). After a change to a text, `data:validate` warns
-and the unit test `takes.test.ts` fails until the sentence is recorded. If you cannot record it, leave the test
-as it is and ask for the recording in the pull request.
+until the sentence is recorded, and a voice of the device reads it. If you cannot record it, ask for the
+recording in the pull request.
 
 ## Working on pages
 

@@ -1,3 +1,4 @@
+import { useCallback } from 'react';
 import { useAtlas, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
 import { when } from './time.ts';
@@ -9,12 +10,29 @@ export function Now() {
   const happenings = useValue(atlas.happenings);
   const selection = useValue(atlas.selection);
   const { start, end } = useValue(atlas.window);
+  // The names on the map keep clear of this list, wherever it ends.
+  const cover = useCallback(
+    (list: HTMLElement | null) => {
+      if (!list) return;
+      const measure = () => {
+        const { width, left, top, right, bottom } = list.getBoundingClientRect();
+        atlas.setCover(width > 0 ? { left, top, right, bottom } : null);
+      };
+      const observer = new ResizeObserver(measure);
+      observer.observe(list);
+      return () => {
+        observer.disconnect();
+        atlas.setCover(null);
+      };
+    },
+    [atlas],
+  );
   if (happenings.length === 0) return null;
   const shown = [...happenings].sort((a, b) => b.record.start - a.record.start);
   return (
     <section className="now" aria-label={t.now}>
       <h2>{t.now}</h2>
-      <ul>
+      <ul ref={cover}>
         {shown.map(({ record }) => {
           const style = atlas.marks.styleOf(record.kind);
           return (
