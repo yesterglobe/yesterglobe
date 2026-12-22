@@ -8,6 +8,7 @@ import type {
   RecordDetail,
   RecordSummary,
   Source,
+  StoryVoice,
 } from '@atlas/format';
 import type { AtlasStore, StoredAsset, WindowQuery } from './port.ts';
 
@@ -30,7 +31,8 @@ export const SCHEMA = `
   CREATE INDEX relation_target ON relation (target);
   CREATE TABLE source (id TEXT PRIMARY KEY, document TEXT NOT NULL) STRICT;
   CREATE TABLE dataset (id TEXT PRIMARY KEY, document TEXT NOT NULL) STRICT;
-  CREATE TABLE asset (name TEXT PRIMARY KEY, mime TEXT NOT NULL) STRICT;
+  CREATE TABLE asset (name TEXT PRIMARY KEY, mime TEXT NOT NULL, packed INTEGER NOT NULL) STRICT;
+  CREATE TABLE voice (id TEXT PRIMARY KEY, document TEXT NOT NULL) STRICT;
   CREATE TABLE media (file TEXT PRIMARY KEY) STRICT;
   CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL) STRICT;
 `;
@@ -110,6 +112,7 @@ export class SqliteStore implements AtlasStore {
       }));
     if (!dataset) throw new Error(`Record ${id} belongs to an unknown dataset`);
     const { title, license, attribution, homepage, origin } = dataset;
+    const voice = this.#document<StoryVoice>('voice', id);
     return {
       record,
       summary: toSummary(row),
@@ -124,6 +127,7 @@ export class SqliteStore implements AtlasStore {
         origin,
         ...(homepage ? { homepage } : {}),
       },
+      ...(voice ? { voice } : {}),
     };
   }
 
@@ -141,10 +145,12 @@ export class SqliteStore implements AtlasStore {
   }
 
   asset(name: string): StoredAsset | null {
-    const row = this.#db.prepare('SELECT mime FROM asset WHERE name = ?').get(name) as
+    const row = this.#db.prepare('SELECT mime, packed FROM asset WHERE name = ?').get(name) as
       | Row
       | undefined;
-    return row ? { file: path.join(this.#folder, 'assets', name), mime: String(row.mime) } : null;
+    if (!row) return null;
+    const file = path.join(this.#folder, 'assets', name);
+    return { file, mime: String(row.mime), packed: row.packed === 1 };
   }
 
   usesMedia(file: string): boolean {
@@ -155,7 +161,7 @@ export class SqliteStore implements AtlasStore {
     this.#db.close();
   }
 
-  #document<T>(table: 'dataset' | 'source', id: string): T | null {
+  #document<T>(table: 'dataset' | 'source' | 'voice', id: string): T | null {
     const row = this.#db.prepare(`SELECT document FROM ${table} WHERE id = ?`).get(id) as
       | Row
       | undefined;

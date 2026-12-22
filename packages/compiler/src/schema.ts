@@ -6,6 +6,7 @@ import {
   PresentationFile,
   RecordSchema,
   SourcesFile,
+  VoicesFile,
 } from '@atlas/format';
 import { z } from 'zod';
 import { DATA_DIR } from './paths.ts';
@@ -18,6 +19,7 @@ export async function writeSchemas(): Promise<string> {
     sources: SourcesFile,
     kinds: KindsFile,
     presentation: PresentationFile,
+    voices: VoicesFile,
   };
   const folder = path.join(DATA_DIR, 'schema');
   await mkdir(folder, { recursive: true });

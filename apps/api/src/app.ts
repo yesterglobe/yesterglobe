@@ -82,7 +82,7 @@ export function createApp(store: AtlasStore, upstream: Upstream): Hono {
   app.get('/v1/assets/:name', async (c) => {
     const asset = store.asset(c.req.param('name'));
     if (!asset) return c.notFound();
-    const brotli = c.req.header('Accept-Encoding')?.includes('br') ?? false;
+    const brotli = asset.packed && (c.req.header('Accept-Encoding')?.includes('br') ?? false);
     return sendFile(c, brotli ? `${asset.file}.br` : asset.file, asset.mime, {
       'Cache-Control': FOREVER,
       Vary: 'Accept-Encoding',

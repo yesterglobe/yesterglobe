@@ -86,6 +86,9 @@ beforeAll(() => {
     db.prepare('INSERT INTO phrase (rowid, title, summary) VALUES (?, ?, ?)').run(i + 1, title, '');
   });
   db.prepare('INSERT INTO relation VALUES (?, ?, ?)').run('e:warsaw', 'e:war', 'part-of');
+  db.prepare('INSERT INTO asset VALUES (?, ?, ?)').run('voice-de-1.mp3', 'audio/mpeg', 0);
+  const voice = { de: [['/v1/assets/voice-de-1.mp3']], en: [[null]] };
+  db.prepare('INSERT INTO voice VALUES (?, ?)').run('e:war', JSON.stringify(voice));
   db.close();
   store = new SqliteStore(folder);
 });
@@ -122,6 +125,12 @@ describe('sqlite store', () => {
     });
     expect(store.record('e:war')?.related).toMatchObject([{ direction: 'in' }]);
     expect(store.record('nobody')).toBeNull();
+  });
+  it('knows which recordings belong to a story', () => {
+    expect(store.record('e:war')?.voice?.de).toEqual([['/v1/assets/voice-de-1.mp3']]);
+    expect(store.record('e:warsaw')).not.toHaveProperty('voice');
+    expect(store.asset('voice-de-1.mp3')).toMatchObject({ mime: 'audio/mpeg', packed: false });
+    expect(store.asset('../atlas.db')).toBeNull();
   });
   it('searches by prefix and without diacritics', () => {
     expect(ids(store.search('lod'))).toEqual([]);

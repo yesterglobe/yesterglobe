@@ -127,6 +127,43 @@ test('one story leads to the next', async ({ page }) => {
 });
 
 test('a story reads itself aloud and turns its pages', async ({ page }) => {
+  // Listens in on what is played, and plays it ten times as fast.
+  await page.addInitScript(() => {
+    const played: number[] = [];
+    Object.assign(window, { played });
+    const { start } = AudioBufferSourceNode.prototype;
+    AudioBufferSourceNode.prototype.start = function (...when) {
+      played.push(this.buffer?.duration ?? 0);
+      this.playbackRate.value = 10;
+      start.apply(this, when);
+    };
+  });
+  const played = () => page.evaluate(() => (window as unknown as { played: number[] }).played);
+  await open(page);
+  await page.locator('.enter button').first().click();
+  await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
+  expect(await played()).toEqual([]);
+  await page.getByRole('button', { name: 'Vorlesen' }).click();
+  await expect(page.locator('.page [data-state="now"]')).toHaveCount(1);
+  await expect.poll(async () => (await played()).length).toBeGreaterThan(1);
+  await expect(page.locator('.page')).toContainText('Am 7. März 1936 marschieren');
+
+  await page.getByRole('button', { name: 'Anhalten' }).click();
+  const sentences = (await played()).length;
+  // Not to wait for the rest of the journey through time.
+  await page.evaluate((end) => window.atlas?.clock.seek(end), day(1936, 3, 14));
+  expect(await played()).toHaveLength(sentences);
+  await page.getByRole('button', { name: 'Abspielen' }).click();
+  await expect(page.getByRole('heading', { name: 'Österreich verschwindet' })).toBeVisible();
+  // One heading and four sentences, and the one that was interrupted a second time.
+  const all = await played();
+  expect(all.length).toBeGreaterThanOrEqual(5);
+  expect(Math.min(...all)).toBeGreaterThan(0.5);
+  await page.getByRole('button', { name: 'Vorlesen' }).click();
+  await expect(page.locator('.page [data-state]')).toHaveCount(0);
+});
+
+test('a voice of the device steps in where nothing has been recorded', async ({ page }) => {
   // The browser of the tests has no voices. This one says a sentence in a tenth of a second.
   await page.addInitScript(() => {
     const said: string[] = [];
@@ -156,30 +193,20 @@ test('a story reads itself aloud and turns its pages', async ({ page }) => {
     }))
       Object.defineProperty(window, name, { value });
   });
-  const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said);
   await open(page);
+  await page.route(/\/v1\/records\/[^/?]+$/, async (route) => {
+    const response = await route.fetch();
+    const { voice: _, ...detail } = await response.json();
+    await route.fulfill({ response, json: detail });
+  });
+  // The choice can be made before the story begins.
+  await page.getByRole('switch', { name: 'Vorlesen' }).click();
   await page.locator('.enter button').first().click();
-  await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
-  expect(await said()).toEqual([]);
-  await page.getByRole('button', { name: 'Vorlesen' }).click();
-  await expect(page.locator('.page [data-state="now"]')).toHaveCount(1);
   await expect
-    .poll(said)
+    .poll(() => page.evaluate(() => (window as unknown as { said: string[] }).said))
     .toContain(
       'Test: Am siebten März neunzehnhundertsechsunddreißig marschieren deutsche Truppen ins Rheinland ein.',
     );
-  await expect(page.locator('.page')).toContainText('Am 7. März 1936 marschieren');
-
-  await page.getByRole('button', { name: 'Anhalten' }).click();
-  const sentences = (await said()).length;
-  // Not to wait for the rest of the journey through time.
-  await page.evaluate((end) => window.atlas?.clock.seek(end), day(1936, 3, 14));
-  expect(await said()).toHaveLength(sentences);
-  await page.getByRole('button', { name: 'Abspielen' }).click();
-  await expect(page.getByRole('heading', { name: 'Österreich verschwindet' })).toBeVisible();
-  expect((await said()).join()).toContain('dass ein Vertragsbruch folgenlos bleiben kann.');
-  await page.getByRole('button', { name: 'Vorlesen' }).click();
-  await expect(page.locator('.page [data-state]')).toHaveCount(0);
 });
 
 test('language and projection can be changed', async ({ page }) => {

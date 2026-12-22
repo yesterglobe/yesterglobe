@@ -1,6 +1,6 @@
-import type { HistoricalDate, Instant, Precision } from '@atlas/chronology';
+import type { HistoricalDate, Instant, Locale, Precision } from '@atlas/chronology';
 import type { ComponentName } from './components/index.ts';
-import type { Dataset, Kind, Presentation, Source } from './dataset.ts';
+import type { Dataset, Kind, Presentation, Source, VoiceModel } from './dataset.ts';
 import type { ConfidenceLevel, I18nText, LonLat } from './primitives.ts';
 import type { AtlasRecord } from './record.ts';
 
@@ -31,7 +31,14 @@ export interface RecordDetail {
   /** Records this one points to, or that point to it. */
   related: { type: string; direction: 'out' | 'in'; record: RecordSummary }[];
   dataset: Pick<Dataset, 'id' | 'title' | 'license' | 'attribution' | 'homepage' | 'origin'>;
+  voice?: StoryVoice;
 }
+
+/**
+ * Recordings of a story: by language, step and sentence, in the order of `page()` from
+ * @atlas/speech. `null` where a sentence has not been recorded.
+ */
+export type StoryVoice = Record<Locale, (string | null)[][]>;
 
 export interface AssetInfo {
   id: string;
@@ -54,6 +61,7 @@ export interface Manifest {
   assets: AssetInfo[];
   /** Guided stories, offered on the start page. */
   stories: RecordSummary[];
+  voices: Record<Locale, Pick<VoiceModel, 'name' | 'license' | 'attribution' | 'homepage'>>;
   /** Number of records per time bucket; the timeline draws its relief from it. */
   density: { start: Instant; end: Instant; counts: number[] };
 }

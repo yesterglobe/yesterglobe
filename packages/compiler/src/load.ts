@@ -12,9 +12,11 @@ import {
   RecordSchema,
   type Source,
   SourcesFile,
+  type Voices,
+  VoicesFile,
 } from '@atlas/format';
 import type { z } from 'zod';
-import { DATA_DIR, DATASETS_DIR, ROOT } from './paths.ts';
+import { DATA_DIR, DATASETS_DIR, ROOT, VOICE_DIR } from './paths.ts';
 
 export interface LoadedRecord {
   record: AtlasRecord;
@@ -28,6 +30,9 @@ export interface Atlas {
   sources: Map<string, Source>;
   datasets: Dataset[];
   records: LoadedRecord[];
+  voices: Voices;
+  /** Files in data/voice, such as "de/0f3a….mp3". */
+  recordings: Set<string>;
   /** Everything that did not pass its schema, ready to print. */
   problems: string[];
 }
@@ -59,7 +64,8 @@ export async function loadAtlas(): Promise<Atlas> {
     PresentationFile,
     path.join(DATA_DIR, 'presentation/presentation.json'),
   );
-  if (!kinds || !presentation) throw new Error(problems.join('\n'));
+  const voices = await read(VoicesFile, path.join(VOICE_DIR, 'voices.json'));
+  if (!kinds || !presentation || !voices) throw new Error(problems.join('\n'));
 
   const sources = new Map<string, Source>();
   for (const file of await jsonFiles(path.join(DATA_DIR, 'sources'))) {
@@ -109,6 +115,12 @@ export async function loadAtlas(): Promise<Atlas> {
     sources,
     datasets,
     records: preferCurated(records),
+    voices,
+    recordings: new Set(
+      (await readdir(VOICE_DIR, { recursive: true }))
+        .filter((name) => name.endsWith('.mp3'))
+        .map((name) => name.replaceAll(path.sep, '/')),
+    ),
     problems,
   };
 }

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { Fragment, useEffect, useRef } from 'react';
 import { useAtlas, useLocale } from './context.ts';
 import { Icon } from './icons.tsx';
 
@@ -9,7 +9,7 @@ export function About({ onClose }: { onClose: () => void }) {
   useEffect(() => {
     dialog.current?.showModal();
   }, []);
-  const { datasets, format, revision, counts } = atlas.manifest;
+  const { datasets, format, revision, counts, voices } = atlas.manifest;
   return (
     // biome-ignore lint/a11y/useKeyWithClickEvents: Escape closes a modal dialog by itself.
     <dialog
@@ -55,6 +55,21 @@ export function About({ onClose }: { onClose: () => void }) {
             >
               Terrain Tiles: Mapzen, USGS, NASA, ESA et al.
             </a>
+          </small>
+        </li>
+        <li>
+          <h3>{t.voices}</h3>
+          <p>{t.voicesText}</p>
+          <small>
+            {Object.values(voices).map((voice, i) => (
+              <Fragment key={voice.name}>
+                {i > 0 && ' · '}
+                <a href={voice.homepage} target="_blank" rel="noreferrer">
+                  {voice.name}: {voice.attribution}
+                </a>
+                , {voice.license}
+              </Fragment>
+            ))}
           </small>
         </li>
       </ul>

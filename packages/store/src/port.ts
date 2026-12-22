@@ -13,6 +13,8 @@ export interface WindowQuery {
 export interface StoredAsset {
   file: string;
   mime: string;
+  /** Whether a Brotli version lies next to it. */
+  packed: boolean;
 }
 
 /**

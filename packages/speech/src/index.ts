@@ -1,5 +1,6 @@
 export {
   duration,
+  page,
   type Script,
   type Sentence,
   script,

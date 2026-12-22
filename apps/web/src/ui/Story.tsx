@@ -1,11 +1,11 @@
 import { type Instant, type Locale, parseSpan } from '@atlas/chronology';
 import type { ComponentData, RecordDetail, RecordSummary } from '@atlas/format';
-import { type Script, type Sentence, script } from '@atlas/speech';
+import { page, type Script, type Sentence } from '@atlas/speech';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { LayerName } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
 import { narrator } from '../voice/narrator.ts';
-import { typeset, useAtlas, useLocale, useValue } from './context.ts';
+import { typeset, useAtlas, useAudible, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
 
 type Step = NonNullable<ComponentData['story']>['steps'][number];
@@ -27,15 +27,6 @@ function bounds(step: Step): { start: Instant; end: Instant } {
 function rest(step: Step, locale: Locale): number {
   const words = (step.text[locale] ?? step.text.en ?? '').split(/\s+/).length;
   return Math.max(3, words / READING - step.seconds - ARRIVE);
-}
-
-/** The heading and the paragraphs of a page, each as the voice will say it. */
-function pages(step: Step | undefined, locale: Locale): Script[] {
-  if (!step) return [];
-  const text = step.text[locale] ?? step.text.en ?? '';
-  return [step.heading[locale] ?? step.heading.en ?? '', ...text.split(/\n\s*\n/)].map((part) =>
-    script(part, locale),
-  );
 }
 
 /** A guided story: each step moves the camera, then lets a stretch of time run. */
@@ -65,10 +56,18 @@ export function Story({
   const step = steps[index];
   const last = index >= steps.length - 1;
 
-  const parts = useMemo(() => pages(step, locale), [step, locale]);
-  const audible = useValue(narrator.voice.locales).includes(locale);
+  const parts = useMemo(
+    () => (step ? page(tr(step.heading), tr(step.text), locale) : []),
+    [step, tr, locale],
+  );
+  const recordings = detail?.voice?.[locale]?.[index];
+  const audible = useAudible(recordings?.some(Boolean));
   const reading = useValue(narrator.wanted) && audible;
 
+  const toggle = useCallback(() => {
+    narrator.wake();
+    setRunning((r) => !r);
+  }, []);
   const go = useCallback((i: number) => setIndex(Math.max(0, i)), []);
 
   const turn = useCallback(() => {
@@ -108,8 +107,10 @@ export function Story({
   useEffect(() => {
     if (!running || !step) return;
     const { start, end } = bounds(step);
-    const sentences = parts.flat();
-    const told = !reading || narrator.position.get().sentence >= sentences.length;
+    const lines = parts
+      .flatMap((part) => part.map((sentence, i) => ({ sentence, locale, opens: i === 0 })))
+      .map((line, i) => ({ ...line, recording: recordings?.[i] }));
+    const told = !reading || narrator.position.get().sentence >= lines.length;
     if (last && told && atlas.clock.now >= end - 1e-6) {
       // Play on the last page, after everything has been said, means once more.
       atlas.clock.seek(start);
@@ -131,15 +132,13 @@ export function Story({
     if (now >= end - 1e-6) finish('time', reading ? QUIET : 0.6);
     else if (now > start + 1e-6) run();
     else timer.current = setTimeout(run, ARRIVE * 1000);
-    const silence = reading
-      ? narrator.read(sentences, locale, () => finish('voice', QUIET))
-      : undefined;
+    const silence = reading ? narrator.read(lines, () => finish('voice', QUIET)) : undefined;
     return () => {
       silence?.();
       clearTimeout(timer.current);
       atlas.clock.pause();
     };
-  }, [atlas, step, last, parts, locale, running, reading, turn]);
+  }, [atlas, step, last, parts, recordings, locale, running, reading, turn]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -149,14 +148,14 @@ export function Story({
       else if (event.key === 'ArrowLeft') go(index - 1);
       else if (event.key === 'Escape') onExit();
       else if (event.key === 'v' && audible) narrator.want(!reading);
-      else if (event.key === ' ' && !target.closest('button')) setRunning((r) => !r);
+      else if (event.key === ' ' && !target.closest('button')) toggle();
       else return;
       event.preventDefault();
       event.stopPropagation();
     };
     window.addEventListener('keydown', onKey, true);
     return () => window.removeEventListener('keydown', onKey, true);
-  }, [go, index, last, onExit, audible, reading]);
+  }, [go, index, last, onExit, toggle, audible, reading]);
 
   if (!detail || !step) return null;
   // A screen reader stays quiet while the atlas itself is speaking.
@@ -211,7 +210,7 @@ export function Story({
           className="icon"
           aria-label={running ? t.pause : t.play}
           title={running ? t.pause : t.play}
-          onClick={() => setRunning(!running)}
+          onClick={toggle}
         >
           <Icon name={running ? 'pause' : 'play'} />
         </button>

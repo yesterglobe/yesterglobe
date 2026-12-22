@@ -4,9 +4,6 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **A recorded voice for the stories**: they already read themselves aloud with captions, but only where the
-      device has a voice, and it sounds different everywhere. Recordings made at build time sound the same for
-      everyone. Second half of phase 0 of the [guide](plans/guide.md)
 - [ ] **Rome**: about 60 curated records, from the founding to the fall, with daily life and not only battles.
       Phase 1 of the [guide](plans/guide.md), and useful without it
 - [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
