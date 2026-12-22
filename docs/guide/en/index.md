@@ -25,7 +25,7 @@ Nobody owns Yesterglobe alone. Every statement in the atlas is in a small text f
 ## Where help is missing right now
 
 - **Second sources.** Many entries on 1939 and most milestones rest on Wikipedia alone so far. If you have scholarly books at hand, this is where you can do the most.
-- **Milestones with a text of their own.** Inventions such as paper or the transistor have only one sentence so far.
+- **Milestones with a text of their own.** Inventions such as the battery or the light bulb have only one sentence so far.
 - **More topics.** So far Rome, the invasion of Poland and the war in the west in 1940 are worked out. Africa, Asia and the Americas are missing.
 - **Checking.** About 1,400 events come from Wikidata automatically. Nobody has looked at them one by one.
 
