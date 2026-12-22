@@ -5,6 +5,10 @@ event.
 
 ## Correct something
 
+Not a developer? Fill in the
+[correction form](https://github.com/yesterglobe/yesterglobe/issues/new?template=correction.yml), that is enough.
+To change it yourself:
+
 1. Find the file. The web app shows the id of every record in its address, for example
    `r=ww2:battle-of-wizna`, and the file has the same name.
 2. Change the value and add or replace the source that supports it.
@@ -37,3 +41,11 @@ explains every part.
 
 `npm run check` runs lint, types, tests and data validation. `npm run test:e2e` drives the app in a
 browser. Decisions that shape more than one package get a short record in `docs/adr`.
+
+`main` is protected. Work on a branch or in a fork and open a pull request; the same checks run there.
+
+## Licence and conduct
+
+Code you contribute is under the [MIT licence](LICENSE), curated data under
+[CC BY 4.0](data/LICENSE.md). You keep the copyright. Everyone here follows the
+[Code of Conduct](CODE_OF_CONDUCT.md), and [Governance](GOVERNANCE.md) says how decisions are made.

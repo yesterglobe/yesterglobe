@@ -1,0 +1,15 @@
+name: The app misbehaves / Die App macht Fehler
+description: Something looks wrong, is slow or does not work.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect? / Was passiert, und was hast du erwartet?
+      description: The address from the browser helps, it contains the moment and the view. Pictures are welcome.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Browser and device / Browser und Gerät

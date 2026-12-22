@@ -1,0 +1,22 @@
+name: Suggest something for the atlas / Etwas vorschlagen
+description: An event, a person, a campaign or a whole era is missing.
+labels: ["addition"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing? / Was fehlt?
+      description: What happened, when and where?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Sources / Quellen
+      description: Where can one read about it?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Help / Mithilfe
+      options:
+        - label: I would like to add it myself. / Ich möchte es selbst eintragen.

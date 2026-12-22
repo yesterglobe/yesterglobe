@@ -1,0 +1,22 @@
+name: Correct something / Etwas berichtigen
+description: A date, a place, a number, a border or a text is wrong.
+labels: ["correction"]
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Where? / Wo?
+      description: The address of the page shows the id, for example `r=ww2:battle-of-wizna`. A link is fine too.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong, and what is right? / Was stimmt nicht, und wie ist es richtig?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Quelle
+      description: A book with its page, an archive, a paper or a link. Without one we can still look into it.
