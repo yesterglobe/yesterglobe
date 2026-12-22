@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-hms-glorious",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Untergang der Glorious",
+    "en": "Sinking of HMS Glorious"
+  },
+  "summary": {
+    "de": "Zwei deutsche Schlachtschiffe versenken den britischen Flugzeugträger Glorious und seine beiden Zerstörer. Mehr als 1.500 Menschen sterben.",
+    "en": "Two German battleships sink the British aircraft carrier Glorious and her two destroyers. More than 1,500 people die."
+  },
+  "time": {
+    "start": "1940-06-08"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2484596",
+    "wikipedia": {
+      "en": "Operation Juno",
+      "de": "Unternehmen Juno"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-14.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 14, p. 223–226"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Juno",
+      "title": "Wikipedia (en): Operation Juno"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Glorious",
+      "title": "Wikipedia (en): HMS Glorious"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.0, 69.0],
+      "name": {
+        "de": "Nordmeer",
+        "en": "Norwegian Sea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Schlachtschiffe Scharnhorst und Gneisenau suchten am 8. Juni 1940 nach alliierten Schiffen, die aus Norwegen kamen. Am Nachmittag sahen sie den Träger Glorious, der nur von den Zerstörern Ardent und Acasta begleitet wurde. Keines seiner Flugzeuge war in der Luft.\n\nNach gut einer Stunde sank die Glorious. Die Zerstörer griffen trotzdem an. Ein Torpedo der Acasta traf die Scharnhorst, dann ging auch sie unter. Die Deutschen fuhren ab, ohne jemanden zu retten. Auf einem Floß saßen 32 Männer, vier lebten noch, als ein norwegisches Schiff sie fand. Insgesamt überlebten 45.",
+        "en": "On 8 June 1940 the battleships Scharnhorst and Gneisenau were searching for Allied ships coming from Norway. In the afternoon they saw the carrier Glorious, escorted only by the destroyers Ardent and Acasta. None of her aircraft was in the air.\n\nAfter a good hour the Glorious sank. The destroyers attacked all the same. A torpedo from the Acasta hit the Scharnhorst, then she too went down. The Germans left without rescuing anyone. Thirty-two men sat on one raft, and four were still alive when a Norwegian ship found them. In all, 45 survived."
+      },
+      "significance": {
+        "de": "Weil die Scharnhorst beschädigt war, liefen die deutschen Schiffe Trondheim an. Die Truppentransporter, die ihnen folgten, kamen durch.",
+        "en": "Because the Scharnhorst was damaged, the German ships made for Trondheim. The troopships that followed got through."
+      },
+      "note": {
+        "de": "Der Kreuzer Devonshire mit dem König an Bord war etwa 160 Kilometer entfernt und fing einen unklaren Funkspruch auf. Er schwieg, um den König nicht zu gefährden. Für die Toten nennen die Quellen 1.515 oder 1.519.",
+        "en": "The cruiser Devonshire with the king on board was about 160 kilometres away and picked up an unclear message. She kept silent so as not to endanger the king. For the dead the sources give 1,515 or 1,519."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Glorious last picture.jpg",
+        "caption": {
+          "de": "Die Glorious mit einem Zerstörer als Begleitung im Mai 1940. Es ist eines der letzten Bilder von ihr.",
+          "en": "The Glorious with an escorting destroyer in May 1940. It is one of the last pictures of her."
+        },
+        "credit": "Crew member of HMS Ark Royal / U.S. Naval Historical Center, NH 60793",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "low": 1515,
+        "high": 1519
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

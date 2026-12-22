@@ -109,6 +109,9 @@ Every sentence of a story is one recording, named after its words
 until the sentence is recorded, and a voice of the device reads it. If you cannot record it, ask for the
 recording in the pull request.
 
+A new story also needs pictures for its page and for sharing: add its scene to `STORIES` in
+`scripts/pictures.ts`, then `npm run pictures -- story-ww2-… scene-ww2-…`.
+
 ## Working on pages
 
 The site has a page for everything we wrote, see [ADR 10](docs/adr/0010-pages-from-the-same-records.md).

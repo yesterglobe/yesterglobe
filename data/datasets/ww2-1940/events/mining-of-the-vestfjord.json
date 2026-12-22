@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:mining-of-the-vestfjord",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Britische Minen vor Norwegen",
+    "en": "British mines off Norway"
+  },
+  "summary": {
+    "de": "Britische Zerstörer legen am Morgen des 8. April 1940 Minen in norwegischen Gewässern. Sie sollen den Erzhandel mit Deutschland stoppen.",
+    "en": "On the morning of 8 April 1940 British destroyers lay mines in Norwegian waters. They are meant to stop the ore trade with Germany."
+  },
+  "time": {
+    "start": "1940-04-08"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2026504",
+    "wikipedia": {
+      "en": "Operation Wilfred"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Wilfred",
+      "title": "Wikipedia (en): Operation Wilfred"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-2.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 2, p. 23–24"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3, p. 26"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.6, 67.4],
+      "name": {
+        "de": "Vestfjord",
+        "en": "Vestfjord"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Schwedisches Eisenerz kam im Winter über Narvik nach Deutschland. Die Schiffe fuhren dabei geschützt durch norwegische Gewässer. Großbritannien und Frankreich wollten diesen Weg sperren und rechneten damit, dass Deutschland darauf in Norwegen angreift. Für diesen Fall standen Truppen bereit.\n\nIm Morgengrauen des 8. April legten vier Zerstörer ein Minenfeld im Vestfjord. Vor Bud bei Molde täuschten zwei weitere eines vor. Die deutschen Schiffe waren zu diesem Zeitpunkt schon unterwegs. Der Überfall am nächsten Tag war also keine Antwort auf die Minen.",
+        "en": "In winter Swedish iron ore reached Germany by way of Narvik. The ships sailed in the shelter of Norwegian waters. Britain and France wanted to block this route and expected Germany to respond by attacking Norway. Troops stood ready for that case.\n\nAt dawn on 8 April four destroyers laid a minefield in the Vestfjord. Two more pretended to lay one off Bud near Molde. By then the German ships were already on their way. The invasion on the next day was therefore not an answer to the mines."
+      },
+      "note": {
+        "de": "Der Deckname der Aktion war Wilfred. Auch das Minenlegen verletzte die Neutralität Norwegens.",
+        "en": "The code name of the operation was Wilfred. The mining too violated the neutrality of Norway."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:namsos-campaign",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kampf um Namsos",
+    "en": "Namsos campaign"
+  },
+  "summary": {
+    "de": "Britische und französische Truppen landen in Namsos, um Trondheim zurückzuerobern. Nach zwei Wochen fahren sie wieder ab, ihre Hafenstadt ist zerstört.",
+    "en": "British and French troops land at Namsos to retake Trondheim. After two weeks they leave again, and their port is in ruins."
+  },
+  "time": {
+    "start": "1940-04-14",
+    "end": "1940-05-03"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3533492",
+    "wikipedia": {
+      "en": "Namsos campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 6, p. 83–96"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 9, p. 140–144"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 78–81"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Namsos_campaign",
+      "title": "Wikipedia (en): Namsos campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.5117, 64.4939],
+      "name": {
+        "de": "Namsos",
+        "en": "Namsos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Alliierten wollten Trondheim von zwei Seiten angreifen. Im Norden gingen eine britische Brigade und französische Alpenjäger in Namsos an Land. Gegen Flugzeuge konnten sie sich nicht wehren. Am 20. April zerstörten 63 Bomber die Stadt aus Holz, 22 Menschen starben.\n\nEinen Tag später landeten deutsche Truppen im Rücken der Briten am Fjord und schlugen sie bei Vist. In der Nacht zum 3. Mai holten Schiffe die letzten Alliierten ab. Zwei Zerstörer gingen auf der Rückfahrt verloren. Die norwegischen Truppen in der Gegend mussten sich am selben Tag ergeben.",
+        "en": "The Allies wanted to attack Trondheim from two sides. In the north a British brigade and French alpine troops went ashore at Namsos. They had no defence against aircraft. On 20 April 63 bombers destroyed the wooden town, and 22 people died.\n\nA day later German troops landed on the fjord behind the British and beat them at Vist. In the night before 3 May ships took off the last Allied troops. Two destroyers were lost on the way back. The Norwegian troops in the area had to surrender the same day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "British troops arriving on the quayside at Namsos in Norway prior to evacuation, 2 May 1940. N108.jpg",
+        "caption": {
+          "de": "Britische Soldaten am Kai von Namsos vor der Abfahrt, 2. Mai 1940.",
+          "en": "British soldiers on the quay of Namsos before leaving, 2 May 1940."
+        },
+        "credit": "Geoffrey Keating / Imperial War Museums, N 108",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Woundedatnamsos.jpg",
+        "caption": {
+          "de": "Ärzte und eine norwegische Krankenschwester versorgen britische Verwundete in Namsos, April 1940.",
+          "en": "Doctors and a Norwegian nurse care for wounded British soldiers in Namsos, April 1940."
+        },
+        "credit": "Geoffrey Keating / Imperial War Museums, N 92",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

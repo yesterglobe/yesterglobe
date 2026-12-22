@@ -167,23 +167,27 @@ function Interface() {
           <p className="tagline">{t.tagline}</p>
           <p className="lead">{t.lead}</p>
           <div className="enter">
-            {stories.map((story, i) => (
-              <button
-                key={story.id}
-                type="button"
-                className={i === 0 ? 'solid' : 'outline'}
-                onClick={() => {
-                  narrator.wake();
-                  setMode({ type: 'story', id: story.id });
-                }}
-              >
-                <span>
-                  {story.title[locale] ?? story.title.en}
-                  <small>{years(story, locale)}</small>
-                </span>
-                <Icon name="right" size={18} />
-              </button>
-            ))}
+            {stories.length > 0 && (
+              <div className="tales">
+                {stories.map((story, i) => (
+                  <button
+                    key={story.id}
+                    type="button"
+                    className={i === 0 ? 'solid' : 'outline'}
+                    onClick={() => {
+                      narrator.wake();
+                      setMode({ type: 'story', id: story.id });
+                    }}
+                  >
+                    <span>
+                      {story.title[locale] ?? story.title.en}
+                      <small>{years(story, locale)}</small>
+                    </span>
+                    <Icon name="right" size={18} />
+                  </button>
+                ))}
+              </div>
+            )}
             <button
               type="button"
               className={stories.length > 0 ? 'text' : 'solid'}

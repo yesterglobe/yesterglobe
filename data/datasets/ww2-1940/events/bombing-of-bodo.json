@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-bodo",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bombardierung von Bodø",
+    "en": "Bombing of Bodø"
+  },
+  "summary": {
+    "de": "An einem Abend legen deutsche Bomber den größten Teil von Bodø in Asche. Mehr als die Hälfte der Bewohner verliert ihr Zuhause.",
+    "en": "In one evening German bombers lay most of Bodø in ashes. More than half of the residents lose their homes."
+  },
+  "time": {
+    "start": "1940-05-27"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://no.wikipedia.org/wiki/Bod%C3%B8",
+      "title": "Wikipedia (no): Bodø"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-14.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 14, p. 214–215"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 99"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.3831, 67.2831],
+      "name": {
+        "de": "Bodø",
+        "en": "Bodø"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:norway",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Britische Jagdflugzeuge starteten seit dem 26. Mai 1940 von einem neuen Feldflugplatz in Bodø. Am nächsten Tag griff die deutsche Luftwaffe an. Von 18 Uhr bis 20:30 Uhr fielen über 200 Sprengbomben und mehr als 1.000 Brandbomben auf die Stadt.\n\n15 Menschen starben. 420 Häuser waren zerstört, und mehr als 3.700 der 6.300 Bewohner standen ohne Wohnung da. Wenige Tage später verließen die britischen Truppen die Stadt, am 1. Juni kamen die Deutschen.",
+        "en": "From 26 May 1940 British fighters took off from a new airstrip in Bodø. The next day the German air force attacked. Between 6 p.m. and 8.30 p.m. more than 200 explosive bombs and over 1,000 incendiaries fell on the town.\n\nFifteen people died. 420 houses were destroyed, and more than 3,700 of the 6,300 residents had no home. A few days later the British troops left the town, and on 1 June the Germans arrived."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:norway",
+        "best": 15,
+        "note": {
+          "de": "Tote bei allen Angriffen auf die Stadt im Mai 1940.",
+          "en": "Dead in all raids on the town in May 1940."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

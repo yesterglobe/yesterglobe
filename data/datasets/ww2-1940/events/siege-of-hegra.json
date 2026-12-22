@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-hegra",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung der Festung Hegra",
+    "en": "Siege of Hegra Fortress"
+  },
+  "summary": {
+    "de": "In einer stillgelegten Festung bei Trondheim halten rund 250 norwegische Freiwillige 25 Tage lang aus.",
+    "en": "In a disused fortress near Trondheim about 250 Norwegian volunteers hold out for 25 days."
+  },
+  "time": {
+    "start": "1940-04-10",
+    "end": "1940-05-05"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4871202",
+    "wikipedia": {
+      "en": "Battle of Hegra Fortress",
+      "no": "Hegra festning"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hegra_Fortress",
+      "title": "Wikipedia (en): Battle of Hegra Fortress"
+    },
+    {
+      "url": "https://no.wikipedia.org/wiki/Hegra_festning",
+      "title": "Wikipedia (no): Hegra festning"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.1625, 63.4508],
+      "name": {
+        "de": "Festung Hegra",
+        "en": "Hegra Fortress"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Festung Hegra war 1910 gegen Schweden gebaut und 1926 stillgelegt worden. Major Hans Reidar Holtermann sammelte dort im April 1940 Freiwillige. Als einzige Frau war Anne Margrethe Strømsheim dabei, sie versorgte die Verwundeten.\n\nAb dem 15. April griffen deutsche Truppen an, dann beschossen und bombardierten sie die Festung. Sechs Norweger fielen, alle in den ersten beiden Tagen. Am 5. Mai, als Südnorwegen schon verloren war und Essen und Wasser zu Ende gingen, ergaben sich die letzten rund 190.",
+        "en": "The fortress of Hegra had been built in 1910 against Sweden and closed in 1926. In April 1940 Major Hans Reidar Holtermann gathered volunteers there. Anne Margrethe Strømsheim, the only woman, cared for the wounded.\n\nFrom 15 April German troops attacked, then they shelled and bombed the fortress. Six Norwegians fell, all of them in the first two days. On 5 May, when southern Norway was already lost and food and water were running out, the last 190 or so surrendered."
+      },
+      "note": {
+        "de": "Die Zahl der Verteidiger änderte sich, weil Verwundete und Unbewaffnete gehen durften. Genannt werden 250 bis 284.",
+        "en": "The number of defenders changed because the wounded and the unarmed were allowed to leave. Figures range from 250 to 284."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hegra Fortress - surrender 5 May 1940.jpg",
+        "caption": {
+          "de": "Die Besatzung vor der Festung Hegra nach der Kapitulation am 5. Mai 1940.",
+          "en": "The garrison in front of Hegra Fortress after the surrender on 5 May 1940."
+        },
+        "credit": "Unknown Norwegian military personnel",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:norway",
+        "best": 6
+      },
+      {
+        "measure": "strength",
+        "of": "state:norway",
+        "low": 190,
+        "high": 284
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

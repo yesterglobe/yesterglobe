@@ -34,17 +34,22 @@ interface Sample extends Point {
  * is the line where that function equals now, so it moves continuously, passes every
  * documented place at the documented time and changes when a single date is corrected.
  * Where it stood still, the days it waited are added behind the line.
+ *
+ * An advance through the country of its own actor wins it back. Its places were in the
+ * hands of the opponent before, whose colour is `foe`.
  */
 export function buildFront(
   record: AtlasRecord,
   rows: TerritoryRow[],
   color: string,
   colorOf: (row: TerritoryRow) => string = () => '#ffffff',
+  foe = '#ffffff',
 ): Uint8Array {
   const advance = record.components.advance;
   if (!advance) throw new Error(`${record.id} has no advance component`);
   const when = parseDate(advance.theatre.at).earliest;
   const { dataset, entities, bbox } = advance.theatre;
+  const regains = entities.some((entity) => advance.actor === `state:${entity}`);
   const theatre = entities.map((entity) => {
     const row = rows.find(
       (r) => r.dataset === dataset && r.entity === entity && r.from <= when && when < r.to,
@@ -76,7 +81,7 @@ export function buildFront(
     // A place taken "on the 6th" fell some time that day; noon is the unbiased guess.
     const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
     const before = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
-    return { name: place, at, t, before: colorOf(before) };
+    return { name: place, at, t, before: regains ? foe : colorOf(before) };
   });
   const towns = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
   samples.push(...towns);
@@ -149,6 +154,7 @@ export function buildFront(
     end: held,
     theatre: { dataset, entities },
     color,
+    regains,
     places,
   };
   // Neighbouring cells differ little: store differences, the client adds them up again.

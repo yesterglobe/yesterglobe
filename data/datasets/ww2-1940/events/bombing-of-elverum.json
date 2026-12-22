@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-elverum",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bombardierung von Elverum und Nybergsund",
+    "en": "Bombing of Elverum and Nybergsund"
+  },
+  "summary": {
+    "de": "Einen Tag nach dem Nein des Königs zerstören deutsche Flugzeuge Elverum. Auch Nybergsund, wo sich der König aufhält, wird bombardiert.",
+    "en": "One day after the king’s refusal German aircraft destroy Elverum. Nybergsund, where the king is staying, is bombed as well."
+  },
+  "time": {
+    "start": "1940-04-11"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://lokalhistoriewiki.no/wiki/Bombinga_av_Elverum_1940",
+      "title": "Lokalhistoriewiki: Bombinga av Elverum 1940"
+    },
+    {
+      "url": "https://no.wikipedia.org/wiki/Kongens_f%C3%B8rste_nei",
+      "title": "Wikipedia (no): Kongens første nei"
+    },
+    {
+      "url": "https://www.newsinenglish.no/2015/04/08/the-kings-defiance-and-chaotic-escape/",
+      "title": "News in English: The king’s defiance, and chaotic escape, 2015"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nybergsund",
+      "title": "Wikipedia (en): Nybergsund"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.5667, 60.8833],
+      "name": {
+        "de": "Elverum",
+        "en": "Elverum"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:norway",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Nachmittag des 11. April 1940 griffen 19 Bomber den Ortskern von Elverum an. Brandbomben und Sprengbomben zerstörten fast alles. Im Keller des Schlachthofs starben 13 Menschen. Die meisten Bewohner waren vorher in Sicherheit gebracht worden, unter den Toten waren deshalb viele Soldaten.\n\nGegen 17 Uhr fielen Bomben auf Nybergsund. Der König, der Kronprinz und die Minister flohen aus dem Gasthof in den verschneiten Wald. Dort starb niemand.",
+        "en": "On the afternoon of 11 April 1940 nineteen bombers attacked the centre of Elverum. Incendiary and explosive bombs destroyed almost everything. In the cellar of the slaughterhouse 13 people died. Most residents had been evacuated beforehand, so many of the dead were soldiers.\n\nAt about 5 p.m. bombs fell on Nybergsund. The king, the crown prince and the ministers fled from their inn into the snowy woods. Nobody died there."
+      },
+      "note": {
+        "de": "Ältere Darstellungen nennen 41 oder 52 Tote. Der Lokalhistoriker Trond Bækkevold kommt auf 34 oder 35. Ob der Angriff Rache war oder der Mobilmachung galt, ist umstritten.",
+        "en": "Older accounts give 41 or 52 dead. The local historian Trond Bækkevold arrives at 34 or 35. Whether the raid was revenge or aimed at the mobilisation is disputed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:norway",
+        "low": 34,
+        "high": 52,
+        "best": 35,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote in Elverum, Soldaten und Zivilisten.",
+          "en": "Dead in Elverum, soldiers and civilians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:the-kings-no"
+      }
+    ]
+  }
+}

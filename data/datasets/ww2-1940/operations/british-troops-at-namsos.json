@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-troops-at-namsos",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Britische Truppen aus Namsos",
+    "en": "British troops from Namsos"
+  },
+  "summary": {
+    "de": "Die britische 146. Brigade soll von Norden her Trondheim zurückgewinnen. Sie kommt bis kurz vor Verdalsøra und muss nach vier Tagen zurück.",
+    "en": "The British 146th Brigade is to retake Trondheim from the north. It gets close to Verdalsøra and has to turn back after four days."
+  },
+  "time": {
+    "start": "1940-04-16",
+    "end": "1940-05-03"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 6"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 9"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "army",
+      "path": [
+        {
+          "t": "1940-04-16T22:00+01:00",
+          "at": [11.5117, 64.4939],
+          "place": "Namsos",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 6, p. 85"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-04-17",
+          "at": [11.4969, 64.0131],
+          "place": "Steinkjer",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 6, p. 86"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-19",
+          "at": [11.58, 63.8],
+          "place": "Stiklestad",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 6, p. 86"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-21T12:00+01:00",
+          "at": [11.4146, 63.9641],
+          "place": "Vist",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 9, p. 129"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-22",
+          "at": [11.4146, 63.9641],
+          "place": "Vist",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 9, p. 129"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-24",
+          "at": [11.38, 64.38],
+          "place": "Bangsund",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 6, p. 95"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-05-02T21:30+01:00",
+          "at": [11.38, 64.38],
+          "place": "Bangsund",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 9, p. 141"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-03T01:00+01:00",
+          "at": [11.5117, 64.4939],
+          "place": "Namsos",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 9, p. 142"
+            }
+          ],
+          "confidence": "approximate"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:namsos-campaign"
+      }
+    ]
+  }
+}

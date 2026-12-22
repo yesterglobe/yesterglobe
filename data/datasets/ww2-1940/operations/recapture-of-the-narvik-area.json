@@ -1,0 +1,302 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:recapture-of-the-narvik-area",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Rückeroberung des Raums Narvik",
+    "en": "Recapture of the Narvik area"
+  },
+  "summary": {
+    "de": "Norweger, Franzosen, Polen und Briten drängen die deutschen Truppen bei Narvik zwischen Ende April und Anfang Juni 1940 bis an die schwedische Grenze zurück.",
+    "en": "Norwegians, French, Poles and British push the German troops at Narvik back to the Swedish border between late April and early June 1940."
+  },
+  "time": {
+    "start": "1940-04-24",
+    "end": "1940-06-08"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-10.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 10"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 13"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "ch. 5"
+    }
+  ],
+  "components": {
+    "narrative": {
+      "body": {
+        "de": "Am 24. April griffen norwegische Bataillone im Schneesturm bei Gratangen an und verloren dabei eines ihrer besten. Die Deutschen gaben den Ort trotzdem auf. Südlich von Narvik landeten am 29. April Briten bei Håkvik. Am 13. Mai ging die französische Fremdenlegion bei Bjerkvik an Land, am 28. Mai setzte sie mit einem norwegischen Bataillon über den Rombaksfjord, und Narvik war wieder frei. Polnische Truppen nahmen Ankenes und stießen nach Beisfjord vor.\n\nDanach hielten die Deutschen nur noch einen Streifen an der Erzbahn vor der schwedischen Grenze. Dort endete der Vormarsch, weil die Alliierten abzogen.",
+        "en": "On 24 April Norwegian battalions attacked at Gratangen in a snowstorm and lost one of their best. The Germans gave up the village all the same. South of Narvik British troops landed at Håkvik on 29 April. On 13 May the French Foreign Legion went ashore at Bjerkvik, and on 28 May it crossed the Rombaksfjord together with a Norwegian battalion, and Narvik was free again. Polish troops took Ankenes and pushed on to Beisfjord.\n\nAfter that the Germans held only a strip along the ore railway before the Swedish border. The advance ended there because the Allies withdrew."
+      },
+      "note": {
+        "de": "Die Fläche trägt die Farbe Norwegens, weil das Land wieder unter norwegischer Verwaltung stand. Am Abend des 8. Juni kehrten die Deutschen nach Narvik zurück. Die Karte zeigt das erst mit der Kapitulation am 10. Juni.",
+        "en": "The area has the colour of Norway because the land was again under Norwegian administration. On the evening of 8 June the Germans returned to Narvik. The map shows this only with the capitulation on 10 June."
+      }
+    },
+    "advance": {
+      "actor": "state:norway",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["norway"],
+        "at": "1940-04-09",
+        "bbox": [4.2, 57.8, 20.2, 69.9]
+      },
+      "origin": [
+        {
+          "t": "1940-04-26",
+          "line": [[17.4, 68.7], [17.55, 68.69], [17.75, 68.695], [17.98, 68.69]]
+        },
+        {
+          "t": "1940-04-29",
+          "line": [[17.24, 68.4], [17.3083, 68.4052]]
+        },
+        {
+          "t": "1940-05-13T01:00+01:00",
+          "line": [[17.54, 68.545], [17.57, 68.549]]
+        },
+        {
+          "t": "1940-05-28T00:00+01:00",
+          "line": [[17.4594, 68.4518], [17.5, 68.449]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1940-04-26",
+          "at": [17.9006, 68.6727],
+          "place": "Lapphaugen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-10.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 10, p. 151"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Deutschen räumten Lapphaugen und Gratangen ein bis zwei Tage nach dem norwegischen Angriff vom 24. April.",
+            "en": "The Germans gave up Lapphaugen and Gratangen a day or two after the Norwegian attack of 24 April."
+          }
+        },
+        {
+          "t": "1940-04-26",
+          "at": [17.5072, 68.676],
+          "place": "Laberget",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-10.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 10, p. 151"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-05-13",
+          "at": [17.5569, 68.5492],
+          "place": "Bjerkvik",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 93"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-13",
+          "at": [17.5833, 68.55],
+          "place": "Elvegårdsmoen",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 93"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-13",
+          "at": [17.5139, 68.4725],
+          "place": "Øyjord",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 93"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-14",
+          "at": [17.66, 68.62],
+          "place": "Kvandal",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 199"
+            },
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 93"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "An der Straße von Gratangen nach Bjerkvik trafen sich die beiden Angriffe.",
+            "en": "The two attacks met on the road from Gratangen to Bjerkvik."
+          }
+        },
+        {
+          "t": "1940-05-22",
+          "at": [17.9539, 68.5344],
+          "place": "Kuberget",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 207"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-28",
+          "at": [17.3807, 68.4211],
+          "place": "Ankenes",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 210–211"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-28T17:00+01:00",
+          "at": [17.4278, 68.4383],
+          "place": "Narvik",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 211"
+            }
+          ]
+        },
+        {
+          "t": "1940-05-28",
+          "at": [17.5958, 68.3761],
+          "place": "Beisfjord",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 211"
+            }
+          ]
+        },
+        {
+          "t": "1940-06-02",
+          "at": [17.6545, 68.4411],
+          "place": "Straumsnes",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-14.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 14, p. 217"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "An diesem Tag trafen Fremdenlegionäre und Polen an der Bahn zusammen.",
+            "en": "On this day the Foreign Legion and the Poles met at the railway line."
+          }
+        }
+      ],
+      "limit": [
+        [18.2, 68.545],
+        [18.02, 68.525],
+        [17.92, 68.49],
+        [17.8, 68.455],
+        [17.765, 68.42],
+        [17.78, 68.36],
+        [17.74, 68.3],
+        [17.5, 68.27],
+        [16.9, 68.27],
+        [16.2, 68.27]
+      ],
+      "halts": [
+        {
+          "from": "1940-05-14",
+          "until": "1940-05-28",
+          "line": [
+            [17.36, 68.455],
+            [17.44, 68.462],
+            [17.52, 68.462],
+            [17.6, 68.458],
+            [17.68, 68.455],
+            [17.78, 68.47]
+          ],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 207"
+            }
+          ],
+          "note": {
+            "de": "Der Rombaksfjord trennte die Alliierten von Narvik und der Erzbahn.",
+            "en": "The Rombaksfjord separated the Allies from Narvik and the ore railway."
+          }
+        },
+        {
+          "from": "1940-05-02",
+          "until": "1940-05-28",
+          "line": [
+            [17.33, 68.44],
+            [17.345, 68.42],
+            [17.38, 68.405],
+            [17.46, 68.385],
+            [17.55, 68.365],
+            [17.62, 68.34]
+          ],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-10.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 10, p. 153–154"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-13.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 13, p. 207"
+            }
+          ],
+          "note": {
+            "de": "Vor Ankenes und auf dem Höhenzug am Beisfjord standen sich beide Seiten fast den ganzen Mai gegenüber.",
+            "en": "In front of Ankenes and on the ridge along the Beisfjord the two sides faced each other for almost all of May."
+          }
+        }
+      ],
+      "heldUntil": "1940-06-10"
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battles-of-narvik"
+      }
+    ]
+  }
+}

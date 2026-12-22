@@ -1,0 +1,154 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:warship-group-to-oslo",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Kriegsschiffe in den Oslofjord",
+    "en": "Warships into the Oslofjord"
+  },
+  "summary": {
+    "de": "Die Blücher führt die Schiffe, die Oslo im Morgengrauen besetzen sollen. Vor der Festung Oscarsborg sinkt sie, die übrigen kommen einen Tag zu spät.",
+    "en": "The Blücher leads the ships that are to occupy Oslo at dawn. She sinks off the fortress of Oscarsborg, and the others arrive a day late."
+  },
+  "time": {
+    "start": "1940-04-07",
+    "end": "1940-04-10"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 51–52"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3, p. 35–36"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1940-04-07",
+          "at": [14.25, 53.95],
+          "place": "Swinemünde",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 51"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-07T21:00+02:00",
+          "at": [10.3, 54.5],
+          "place": "Kieler Bucht",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 51"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-04-08T03:00+02:00",
+          "at": [10.95, 55.35],
+          "place": "Großer Belt",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 51"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-08T10:00+02:00",
+          "at": [11.3, 56.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg über See ist geschätzt.",
+            "en": "The course at sea is estimated."
+          }
+        },
+        {
+          "t": "1940-04-08T19:00+02:00",
+          "at": [10.9, 57.8],
+          "place": "Skagen",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 51"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-08T23:06+01:00",
+          "at": [10.62, 59.05],
+          "place": "Oslofjord",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+              "title": "T. K. Derry, The Campaign in Norway, 1952",
+              "locator": "ch. 3, p. 35"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-09T04:20+01:00",
+          "at": [10.59, 59.66],
+          "place": "Drøbak",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Dr%C3%B8bak_Sound",
+              "title": "Wikipedia (en): Battle of Drøbak Sound"
+            }
+          ],
+          "confidence": "approximate"
+        },
+        {
+          "t": "1940-04-09T19:00+02:00",
+          "at": [10.6333, 59.6667],
+          "place": "Drøbak",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 52"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-10T11:45+02:00",
+          "at": [10.72, 59.895],
+          "place": "Oslo",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 52"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:front-in-norway-1940"
+      }
+    ]
+  }
+}

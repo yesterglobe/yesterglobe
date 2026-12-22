@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:altmark-incident",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Altmark-Zwischenfall",
+    "en": "Altmark incident"
+  },
+  "summary": {
+    "de": "Ein britischer Zerstörer entert im neutralen Norwegen das deutsche Schiff Altmark und befreit rund 300 gefangene Seeleute.",
+    "en": "In neutral Norway a British destroyer boards the German ship Altmark and frees about 300 captured sailors."
+  },
+  "time": {
+    "start": "1940-02-16T22:20+01:00"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q177283",
+    "wikipedia": {
+      "en": "Altmark incident",
+      "de": "Altmark-Zwischenfall"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Altmark_incident",
+      "title": "Wikipedia (en): Altmark incident"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-2.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 2, p. 17–18"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.3403, 58.3194],
+      "name": {
+        "de": "Jøssingfjord",
+        "en": "Jøssingfjord"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:norway",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Altmark brachte 299 britische Seeleute nach Deutschland, deren Schiffe der Kreuzer Graf Spee versenkt hatte. Ihr Weg führte durch norwegische Gewässer. Norwegische Marineoffiziere kamen am 15. Februar 1940 dreimal an Bord, sahen aber nicht in den Laderäumen nach.\n\nAm späten Abend des 16. Februar ging der Zerstörer Cossack im Jøssingfjord längsseits. Nach einem kurzen Kampf waren die Gefangenen frei, sieben oder acht deutsche Seeleute starben. Norwegen protestierte, weil es neutral war.",
+        "en": "The Altmark was taking 299 British sailors to Germany whose ships had been sunk by the cruiser Graf Spee. Her route led through Norwegian waters. Norwegian naval officers came aboard three times on 15 February 1940 but did not look into the holds.\n\nLate in the evening of 16 February the destroyer Cossack came alongside in the Jøssingfjord. After a short fight the prisoners were free, and seven or eight German sailors died. Norway protested because it was neutral."
+      },
+      "significance": {
+        "de": "Hitler sah sich in der Sorge bestätigt, dass Norwegen seine Neutralität nicht schützen könne. Drei Tage später ließ er den Überfall mit mehr Eile vorbereiten.",
+        "en": "Hitler felt confirmed in his concern that Norway could not protect its neutrality. Three days later he had the preparations for the invasion speeded up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Altmark in Jøssingfjord.jpg",
+        "caption": {
+          "de": "Die Altmark im Jøssingfjord, kurz vor der Befreiung der Gefangenen aus einem britischen Flugzeug aufgenommen.",
+          "en": "The Altmark in the Jøssingfjord, taken from a British aircraft shortly before the prisoners were freed."
+        },
+        "credit": "Royal Air Force official photographer / Imperial War Museums, CS 24",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 7,
+        "high": 8
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

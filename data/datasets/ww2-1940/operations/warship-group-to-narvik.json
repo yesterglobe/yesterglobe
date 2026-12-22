@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:warship-group-to-narvik",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Zerstörer nach Narvik",
+    "en": "Destroyers to Narvik"
+  },
+  "summary": {
+    "de": "Zehn deutsche Zerstörer bringen 2.000 Gebirgsjäger durch einen Sturm nach Narvik. Keiner von ihnen kehrt zurück.",
+    "en": "Ten German destroyers carry 2,000 mountain troops to Narvik through a storm. None of them returns."
+  },
+  "time": {
+    "start": "1940-04-07",
+    "end": "1940-04-09"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 45–47"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-3.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 3"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1940-04-07T00:00+02:00",
+          "at": [8.45, 53.75],
+          "place": "Wesermünde",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 45"
+            }
+          ],
+          "note": {
+            "de": "Der Weg über See ist geschätzt.",
+            "en": "The course at sea is estimated."
+          }
+        },
+        {
+          "t": "1940-04-07T14:00+02:00",
+          "at": [6.2, 56.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg über See ist geschätzt.",
+            "en": "The course at sea is estimated."
+          }
+        },
+        {
+          "t": "1940-04-08T00:00+02:00",
+          "at": [3.4, 60.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg über See ist geschätzt.",
+            "en": "The course at sea is estimated."
+          }
+        },
+        {
+          "t": "1940-04-08T10:00+02:00",
+          "at": [6.3, 64.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg über See ist geschätzt.",
+            "en": "The course at sea is estimated."
+          }
+        },
+        {
+          "t": "1940-04-08T22:00+02:00",
+          "at": [11.9, 67.35],
+          "place": "Lofoten",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 46"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-09T04:00+02:00",
+          "at": [16.1, 68.32],
+          "place": "Barøya",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 47"
+            }
+          ]
+        },
+        {
+          "t": "1940-04-09T05:15+02:00",
+          "at": [17.4278, 68.4383],
+          "place": "Narvik",
+          "sources": [
+            {
+              "url": "https://archive.org/details/PAM20-271",
+              "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+              "locator": "p. 47"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:front-in-norway-1940"
+      }
+    ]
+  }
+}

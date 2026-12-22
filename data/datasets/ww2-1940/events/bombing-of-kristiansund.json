@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-kristiansund",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bombardierung von Kristiansund",
+    "en": "Bombing of Kristiansund"
+  },
+  "summary": {
+    "de": "Vier Tage lang bombardieren deutsche Flugzeuge die Hafenstadt Kristiansund. Etwa 800 von 1.300 Häusern werden zerstört oder beschädigt.",
+    "en": "For four days German aircraft bomb the port of Kristiansund. About 800 of 1,300 buildings are destroyed or damaged."
+  },
+  "time": {
+    "start": "1940-04-28",
+    "end": "1940-05-01"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q11961853",
+    "wikipedia": {
+      "no": "Bombingen av Kristiansund"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://no.wikipedia.org/wiki/Bombingen_av_Kristiansund",
+      "title": "Wikipedia (no): Bombingen av Kristiansund"
+    },
+    {
+      "url": "https://no.wikipedia.org/wiki/Bombingen_av_Steinkjer",
+      "title": "Wikipedia (no): Bombingen av Steinkjer"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-6.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 6, p. 90"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-9.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 9, p. 129–138"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.732, 63.1115],
+      "name": {
+        "de": "Kristiansund",
+        "en": "Kristiansund"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:norway",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende April 1940 griff die deutsche Luftwaffe fast jeden Hafen an, den die Alliierten nutzen konnten. Kristiansund brannte vom 28. April bis zum 1. Mai. Rund 13.000 Menschen waren in der Stadt, als die ersten Bomben fielen. Sechs von ihnen starben.\n\nAuch Steinkjer, Namsos, Åndalsnes und Molde brannten in diesen Wochen. In Steinkjer lagen vier Fünftel der Häuser in Trümmern und rund 2.000 Menschen waren obdachlos. Weil der Ort vorher geräumt war, starb dort niemand.",
+        "en": "In late April 1940 the German air force attacked almost every port that the Allies could use. Kristiansund burned from 28 April to 1 May. About 13,000 people were in the town when the first bombs fell. Six of them died.\n\nSteinkjer, Namsos, Åndalsnes and Molde burned in these weeks as well. In Steinkjer four fifths of the buildings lay in ruins and about 2,000 people were homeless. Because the town had been cleared beforehand, nobody died there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bombingen av Kristiansund, 1940, Riksarkivet, Arkivreferanse PA 1667U2 050.jpg",
+        "caption": {
+          "de": "Kristiansund nach den Bombenangriffen im Frühjahr 1940.",
+          "en": "Kristiansund after the air raids in the spring of 1940."
+        },
+        "credit": "Riksarkivet (National Archives of Norway)",
+        "license": "No restrictions"
+      },
+      {
+        "type": "image",
+        "commons": "A-destroyed-place-during-the-German-occupation-of-Norway-352029208986.jpg",
+        "caption": {
+          "de": "Trümmer in Steinkjer, 1940.",
+          "en": "Ruins in Steinkjer, 1940."
+        },
+        "credit": "Unknown author",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:norway",
+        "best": 6
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}

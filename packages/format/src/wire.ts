@@ -99,6 +99,8 @@ export interface FrontMeta {
   end: Instant;
   theatre: { dataset: string; entities: string[] };
   color: string;
+  /** Wins back land instead of conquering it: counts only where an opponent had come before. */
+  regains: boolean;
   /** The dated places the front was computed from, with the colour of whoever held them before. */
   places: { name: string; at: LonLat; t: Instant; before: string }[];
 }

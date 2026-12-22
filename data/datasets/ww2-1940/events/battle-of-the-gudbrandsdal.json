@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-gudbrandsdal",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kämpfe im Gudbrandsdal",
+    "en": "Fighting in the Gudbrandsdal"
+  },
+  "summary": {
+    "de": "Norweger und Briten versuchen, das wichtigste Tal zwischen Oslo und Trondheim zu halten. Gegen Panzer und Flugzeuge haben sie zu wenig.",
+    "en": "Norwegians and British try to hold the main valley between Oslo and Trondheim. They have too little against tanks and aircraft."
+  },
+  "time": {
+    "start": "1940-04-21",
+    "end": "1940-04-30"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-7.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 7, p. 99, 103–112"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Norway/UK-NWE-Norway-8.html",
+      "title": "T. K. Derry, The Campaign in Norway, 1952",
+      "locator": "ch. 8, p. 113–128"
+    },
+    {
+      "url": "https://archive.org/details/PAM20-271",
+      "title": "Earl F. Ziemke, The German Northern Theater of Operations 1940–1945, 1959",
+      "locator": "p. 72–77"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.3006, 61.3144],
+      "name": {
+        "de": "Gudbrandsdal",
+        "en": "Gudbrandsdal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Durch das Gudbrandsdal führen Straße und Bahn nach Norden. General Otto Ruge wollte die Deutschen dort aufhalten, bis genug alliierte Truppen da sind. Eine britische Brigade kam ihm zu Hilfe. Ihre Fahrzeuge und die Hälfte ihrer Flugabwehr hatte ein U-Boot unterwegs versenkt, und kaum einer ihrer Offiziere hatte je gekämpft.\n\nAm 23. April wurde sie in der Schlucht von Tretten zerschlagen. Die Panzergewehre der Briten durchschlugen die deutschen Panzer nicht. Eine zweite Brigade hielt am 25. und 26. April in Kvam und am 28. April bei Otta stand. Dann beschloss London den Rückzug. In den Tälern der Umgebung ergaben sich bis zum 3. Mai Tausende norwegische Soldaten.",
+        "en": "Road and railway to the north run through the Gudbrandsdal. General Otto Ruge wanted to stop the Germans there until enough Allied troops had arrived. A British brigade came to his aid. A submarine had sunk its vehicles and half of its anti-aircraft guns on the way, and hardly any of its officers had ever been in battle.\n\nOn 23 April it was shattered in the gorge of Tretten. The British anti-tank rifles did not pierce the German tanks. A second brigade stood its ground in Kvam on 25 and 26 April and near Otta on 28 April. Then London decided to withdraw. By 3 May thousands of Norwegian soldiers had surrendered in the surrounding valleys."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Norwegian-Armed-Forces-1940-142341988554.jpg",
+        "caption": {
+          "de": "Norwegische Soldaten in Lillehammer, April 1940.",
+          "en": "Norwegian soldiers in Lillehammer, April 1940."
+        },
+        "credit": "Unknown author / Folket i Bild",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:norway",
+        "low": 6373,
+        "note": {
+          "de": "In Gausdal am 29. April 3.750 und am Dovrefjell am 3. Mai 2.623 Mann.",
+          "en": "3,750 men in Gausdal on 29 April and 2,623 on the Dovrefjell on 3 May."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-norway"
+      }
+    ]
+  }
+}
