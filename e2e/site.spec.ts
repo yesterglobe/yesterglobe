@@ -17,7 +17,7 @@ interface PageSeen {
 }
 
 const decode = (text: string) =>
-  text.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'");
+  text.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&amp;', '&');
 const one = (html: string, pattern: RegExp) => decode(pattern.exec(html)?.[1] ?? '');
 
 function read(url: string, html: string): PageSeen {

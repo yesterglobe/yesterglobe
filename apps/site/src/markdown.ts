@@ -177,11 +177,14 @@ export function renderMarkdown(source: string, options: MarkdownOptions = {}): R
     return [`<${tag}>${items.join('')}</${tag}>`, i];
   }
 
-  const lines = source
-    .replace(/\r\n/g, '\n')
-    .replace(/<!--[\s\S]*?-->/g, '')
-    .split('\n');
+  const lines = withoutComments(source.replace(/\r\n/g, '\n')).split('\n');
   return { html: blocks(lines), headings };
+}
+
+/** Notes for authors stay in the file. One that is never closed hides the rest, as in HTML. */
+function withoutComments(text: string): string {
+  const [first = '', ...rest] = text.split('<!--');
+  return first + rest.map((part) => part.split('-->').slice(1).join('-->')).join('');
 }
 
 const startsBlock = (line: string) => /^(#{1,6}\s|>|\s*```|\||\s*([-*+]|\d+[.)])\s+\S)/.test(line);

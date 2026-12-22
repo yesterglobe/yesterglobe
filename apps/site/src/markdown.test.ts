@@ -56,4 +56,10 @@ describe('markdown', () => {
     expect(html(plain(text))).toBe('<p>1. Mai: *nicht* [hier] &lt;b&gt; | a_b_c # x</p>');
     expect(strip(plain(text))).toBe(text);
   });
+
+  it('leaves out notes for authors, even if they are nested or never closed', () => {
+    expect(html('a <!-- note --> b <!-- two\nlines --> c')).toBe('<p>a  b  c</p>');
+    expect(html('a <!<!-- x -->-- b -->')).not.toContain('<!--');
+    expect(html('a\n\n<!-- open')).toBe('<p>a</p>');
+  });
 });
