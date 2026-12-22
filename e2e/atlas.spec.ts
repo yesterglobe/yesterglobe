@@ -85,6 +85,16 @@ test('a record leads to its page and to the form for corrections', async ({ page
   );
 });
 
+test('a link stays in the address while the atlas is loading', async ({ page }) => {
+  // On a slow line the relief takes a while, and someone may reload in the meantime.
+  await page.route(/\/v1\/relief\//, () => {});
+  await page.goto('/atlas#t=1939-09-12&s=30&at=52.00,20.00,5.50');
+  await page.waitForFunction(() => window.atlas !== undefined, null, { timeout: 40_000 });
+  await page.waitForTimeout(3000);
+  expect(await page.evaluate(() => window.atlas?.ready.get())).toBe(false);
+  expect(page.url()).toContain('t=1939-09-12');
+});
+
 test('names on the map give way to the list of events', async ({ page }) => {
   await open(page, '#t=1648-05-01&s=9000&at=48,30,3.1');
   const list = page.getByRole('region', { name: 'Zu dieser Zeit' }).getByRole('list');
