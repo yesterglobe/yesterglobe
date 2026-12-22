@@ -176,12 +176,12 @@ same machine can write the file.
 
 ### Voice
 
-| Way                                                    | Quality               | Costs                                                  | Data leaves the house        | Good for                       |
-| ------------------------------------------------------ | --------------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------ |
-| Recorded ahead of time (Piper, German voice under CC0) | good                  | nothing per listener, about 2 MB per tour and language | no                           | curated stories, no key needed |
-| Piper in the browser                                   | the same voice        | one download of about 63 MB                            | no                           | generated tours, schools       |
-| The browser's own voices                               | varies widely         | nothing                                                | depends on browser and voice | fallback                       |
-| Hosted                                                 | probably best         | see below                                              | yes, text only               | operators who want it          |
+| Way                                                    | Quality        | Costs                                                  | Data leaves the house        | Good for                       |
+| ------------------------------------------------------ | -------------- | ------------------------------------------------------ | ---------------------------- | ------------------------------ |
+| Recorded ahead of time (Piper, German voice under CC0) | good           | nothing per listener, about 2 MB per tour and language | no                           | curated stories, no key needed |
+| Piper in the browser                                   | the same voice | one download of about 63 MB                            | no                           | generated tours, schools       |
+| The browser's own voices                               | varies widely  | nothing                                                | depends on browser and voice | fallback                       |
+| Hosted                                                 | probably best  | see below                                              | yes, text only               | operators who want it          |
 
 The first and the third way are built (`apps/web/src/voice`): recordings, and where one is missing a voice that runs
 on the device, so no text leaves it. How numbers and dates are said lives in `packages/speech` and serves every
