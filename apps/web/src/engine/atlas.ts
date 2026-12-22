@@ -23,7 +23,7 @@ import { MovementLayer } from './layers/movements.ts';
 import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
 import { Quality } from './quality.ts';
-import { createStyle, paintEra } from './style.ts';
+import { createStyle, NAMES, paintEra } from './style.ts';
 
 setWorkerUrl(workerUrl);
 
@@ -33,6 +33,12 @@ export interface View {
   zoom: number;
   pitch?: number;
   bearing?: number;
+}
+export interface Box {
+  left: number;
+  top: number;
+  right: number;
+  bottom: number;
 }
 export interface TimeWindow {
   start: Instant;
@@ -96,6 +102,8 @@ export class Atlas {
   #frame: Frame;
   #last = performance.now();
   #labelsDue = 0;
+  #cover: Box | null = null;
+  #covered = new Map<string, { source: string; id: string }>();
   #quality = new Quality(window.devicePixelRatio);
   #stale = { states: true, marks: true };
   #loaded = new Set<string>();
@@ -283,6 +291,11 @@ export class Atlas {
     if (this.#flight && rest > 100) this.fly(this.#flight.view, rest / 1000);
     else if (!this.#showcase)
       this.map.easeTo({ padding: this.#padding, duration: this.#frame.still ? 0 : 700 });
+  }
+
+  /** The part of the map that carries text of the interface, in pixels. */
+  setCover(box: Box | null): void {
+    this.#cover = box;
   }
 
   /** Views are composed for a screen of 1440 by 900; this adapts them to the space there is. */
@@ -586,10 +599,10 @@ export class Atlas {
       this.#setPoints(
         'states',
         this.territories.active
-          .flatMap(({ entity, labels }) => labels.map((label) => ({ entity, label })))
+          .flatMap(({ entity, labels }) => labels.map((label, part) => ({ entity, label, part })))
           .sort((a, b) => b.label[2] - a.label[2])
           .slice(0, 260)
-          .map(({ entity, label: [x, y, area] }, order) => {
+          .map(({ entity, label: [x, y, area], part }, order) => {
             const name = entity.name[locale] ?? entity.name.en;
             const [lon, lat] = fromMercator(x, y);
             const longest = Math.max(
@@ -602,7 +615,14 @@ export class Atlas {
             const spacing = Math.min(0.32, 0.06 + Math.sqrt(area) / 9000);
             return {
               at: [lon, lat],
-              properties: { name, s, spacing, order, min: Math.log2(9.5 / s) - 0.5 },
+              properties: {
+                id: `${entity.dataset} ${entity.key} ${part}`,
+                name,
+                s,
+                spacing,
+                order,
+                min: Math.log2(9.5 / s) - 0.5,
+              },
             };
           }),
       );
@@ -616,6 +636,7 @@ export class Atlas {
           shown.map(({ record }) => ({
             at: record.at as [number, number],
             properties: {
+              id: record.id,
               name: record.title[locale] ?? record.title.en,
               salience: record.salience,
             },
@@ -646,19 +667,43 @@ export class Atlas {
         'towns',
         towns.map(({ name, at, holders }) => ({
           at,
-          properties: { name, color: holders.findLast((h) => h.t <= now)?.color ?? '#ffffff' },
+          properties: {
+            id: name,
+            name,
+            color: holders.findLast((h) => h.t <= now)?.color ?? '#ffffff',
+          },
         })),
       );
     }
     this.#setPoints(
       'units',
       this.movements.visible
-        ? this.movements.heads.map(({ title, mercator }) => ({
+        ? this.movements.heads.map(({ id, title, mercator }) => ({
             at: fromMercator(...mercator),
-            properties: { name: title[locale] ?? title.en, color: '#ffeeda' },
+            properties: { id, name: title[locale] ?? title.en, color: '#ffeeda' },
           }))
         : [],
     );
+    this.#uncover();
+  }
+
+  /** Two texts on top of each other are both lost, so the names of the map give way. */
+  #uncover(): void {
+    const covered = new Map<string, { source: string; id: string }>();
+    if (this.#cover) {
+      const { left, top, right, bottom } = this.#cover;
+      const box: [[number, number], [number, number]] = [
+        [left, top],
+        [right, bottom],
+      ];
+      for (const { source, id } of this.map.queryRenderedFeatures(box, { layers: NAMES }))
+        covered.set(`${source} ${id}`, { source, id: String(id) });
+    }
+    for (const [key, feature] of this.#covered)
+      if (!covered.has(key)) this.map.setFeatureState(feature, { covered: false });
+    for (const [key, feature] of covered)
+      if (!this.#covered.has(key)) this.map.setFeatureState(feature, { covered: true });
+    this.#covered = covered;
   }
 
   #points = new Map<string, string>();

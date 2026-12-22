@@ -19,6 +19,7 @@ export function inspect(atlas: Atlas): Report {
     byId.set(item.record.id, item);
   }
 
+  const unused = new Set(atlas.recordings);
   for (const { record, dataset, file } of atlas.records) {
     const error = (message: string) => errors.push(`${file}: ${message}`);
     const warn = (message: string) => warnings.push(`${file}: ${message}`);
@@ -56,6 +57,7 @@ export function inspect(atlas: Atlas): Report {
     });
 
     for (const [locale, steps] of Object.entries(takes(record, atlas.voices) ?? {})) {
+      for (const take of steps.flat()) unused.delete(take.file);
       const missing = steps.flat().filter((take) => !atlas.recordings.has(take.file)).length;
       if (missing > 0)
         warn(`${missing} sentences (${locale}) have no recording yet, see npm run data:voice`);
@@ -99,12 +101,19 @@ export function inspect(atlas: Atlas): Report {
       }
     }
   }
+  if (unused.size > 0)
+    warnings.push(
+      `data/voice: ${unused.size} recordings belong to no sentence any more, see npm run data:voice`,
+    );
   return { errors, warnings };
 }
 
 export function check(atlas: Atlas): boolean {
   const { errors, warnings } = inspect(atlas);
   for (const line of warnings) console.log(`warning  ${line}`);
+  // Nobody reads the log of a check that passed, so GitHub shows these on the pull request.
+  if (process.env.GITHUB_ACTIONS && warnings.length > 0)
+    console.log(`::warning::${warnings.join('\n').replace(/%/g, '%25').replace(/\r?\n/g, '%0A')}`);
   for (const line of errors) console.error(`error    ${line}`);
   const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
   console.log(
