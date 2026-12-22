@@ -1,0 +1,132 @@
+{
+  "id": "ww2:battle-of-the-grebbeberg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht am Grebbeberg",
+    "en": "Battle of the Grebbeberg",
+    "nl": "Slag om de Grebbeberg"
+  },
+  "summary": {
+    "de": "Am Grebbeberg bei Rhenen hält die niederländische Armee drei Tage lang stand, dann durchbrechen Wehrmacht und SS die Stellung.",
+    "en": "On the Grebbeberg near Rhenen the Dutch army holds out for three days before Wehrmacht and SS troops break through."
+  },
+  "time": {
+    "start": "1940-05-11",
+    "end": "1940-05-13"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q610000",
+    "wikipedia": {
+      "de": "Schlacht am Grebbeberg",
+      "en": "Battle of the Grebbeberg",
+      "fr": "Bataille de Grebbeberg",
+      "nl": "Slag om de Grebbeberg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Grebbeberg",
+      "title": "Wikipedia (en): Battle of the Grebbeberg"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Slag_om_de_Grebbeberg",
+      "title": "Wikipedia (nl): Slag om de Grebbeberg"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_am_Grebbeberg",
+      "title": "Wikipedia (de): Schlacht am Grebbeberg"
+    },
+    {
+      "url": "https://www.waroverholland.nl/13-may/part-ii-the-grebbeline",
+      "title": "War over Holland: The Grebbeline, 13 May"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.6, 51.954],
+      "name": {
+        "de": "Grebbeberg bei Rhenen",
+        "en": "Grebbeberg near Rhenen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:german-18th-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Grebbeberg war der südliche Eckpunkt der Grebbelinie, der Hauptstellung des niederländischen Feldheeres. Am 11. Mai 1940 griff die SS-Standarte „Der Führer“ die Vorposten an, danach folgte die 207. Infanterie-Division. Am 12. Mai drang die SS in die vordere Linie ein. Niederländische Gegenangriffe blieben liegen, weil Einheiten schlecht abgestimmt waren und teils auf eigene Truppen schossen. Am 13. Mai flogen Sturzkampfbomber einen Angriff, die Front brach zusammen, und das Heer zog sich auf die Neue Holländische Wasserlinie zurück.\n\nMindestens 400 niederländische Soldaten starben. Gefangene berichteten, Angehörige der SS hätten sie als menschliche Schutzschilde vor sich hergetrieben. Auf niederländischer Seite ließ ein Kriegsgericht am 12. Mai den Sergeanten Chris Meijer erschießen, dem Fahnenflucht vorgeworfen wurde. Er war der einzige niederländische Soldat, der in den Maitagen hingerichtet wurde.",
+        "en": "The Grebbeberg was the southern cornerstone of the Grebbe Line, the main position of the Dutch field army. On 11 May 1940 the SS regiment 'Der Führer' attacked the outposts, followed by the 207th Infantry Division. On 12 May the SS entered the front line. Dutch counter-attacks stalled because units were poorly coordinated and in part fired on their own troops. On 13 May dive bombers attacked, the front collapsed and the army fell back to the New Dutch Water Line.\n\nAt least 400 Dutch soldiers died. Prisoners reported that SS men had driven them ahead as human shields. On the Dutch side, a court martial had Sergeant Chris Meijer shot on 12 May on a charge of desertion. He was the only Dutch soldier to be executed during the May days."
+      },
+      "significance": {
+        "de": "Mit der Grebbelinie verlor die niederländische Armee ihre wichtigste Stellung im Osten. Der Grebbeberg ist heute ein nationaler Gedenkort mit Soldatenfriedhof.",
+        "en": "With the Grebbe Line the Dutch army lost its most important position in the east. The Grebbeberg is now a national memorial site with a military cemetery."
+      },
+      "note": {
+        "de": "Meist werden 417 niederländische Gefallene genannt, die deutschsprachige Wikipedia nennt 471, vermutlich ein Zahlendreher.",
+        "en": "The usual figure for Dutch dead is 417. German Wikipedia gives 471, probably a transposition of digits."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cemetery Grebbeberg the Netherlands.jpg",
+        "caption": {
+          "de": "Der Soldatenfriedhof auf dem Grebbeberg, 2005.",
+          "en": "The military cemetery on the Grebbeberg, 2005."
+        },
+        "credit": "Niels Bosboom",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "low": 417,
+        "best": 417,
+        "high": 471
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 275,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "strength",
+        "of": "state:netherlands",
+        "best": 15000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 23000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-netherlands"
+      }
+    ]
+  }
+}

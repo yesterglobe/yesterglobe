@@ -1,0 +1,110 @@
+{
+  "id": "ww2:battle-of-boulogne-1940",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Boulogne",
+    "en": "Battle of Boulogne",
+    "fr": "Siège de Boulogne-sur-Mer"
+  },
+  "summary": {
+    "de": "Die 2. Panzer-Division erobert den Hafen Boulogne. Britische Zerstörer holen einen Teil der Verteidiger unter Beschuss ab.",
+    "en": "The 2nd Panzer Division captures the port of Boulogne. British destroyers take off part of the defenders under fire."
+  },
+  "time": {
+    "start": "1940-05-22",
+    "end": "1940-05-25"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q11636595",
+    "wikipedia": {
+      "de": "Schlacht um Boulogne",
+      "en": "Battle of Boulogne",
+      "fr": "Siège de Boulogne-sur-Mer (1940)",
+      "nl": "Slag om Boulogne"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Boulogne",
+      "title": "Wikipedia (en): Battle of Boulogne"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Boulogne",
+      "title": "Wikipedia (de): Schlacht um Boulogne"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Boulogne-sur-Mer_(1940)",
+      "title": "Wikipedia (fr): Siège de Boulogne-sur-Mer (1940)"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-10.html",
+      "title": "L. F. Ellis: The War in France and Flanders 1939-1940 (HMSO 1953)",
+      "locator": "Chapter X"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.6125, 50.725],
+      "name": {
+        "de": "Boulogne-sur-Mer",
+        "en": "Boulogne-sur-Mer"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:panzer-group-kleist",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:british-expeditionary-force",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 22. Mai 1940 landeten zwei Bataillone der britischen 20. Guards Brigade in Boulogne. Noch am selben Tag traf die 2. Panzer-Division auf die Verteidiger, zu denen auch Teile der französischen 21. Infanterie-Division unter General Lanquetot gehörten. Am 23. Mai drangen die Deutschen in die Stadt ein. Am Abend befahl London die Räumung. Zerstörer legten im Hafen an und beschossen deutsche Panzer aus kurzer Entfernung, während die Soldaten an Bord gingen. Rund 4.300 Mann kamen nach England.\n\nDie Franzosen in der Zitadelle wurden darüber nicht rechtzeitig unterrichtet und kämpften weiter. Lanquetot ergab sich am Morgen des 25. Mai, eine letzte Gruppe britischer und französischer Soldaten im Hafen einige Stunden später. Etwa 5.000 Soldaten wurden gefangen genommen, die meisten waren Franzosen.",
+        "en": "On 22 May 1940 two battalions of the British 20th Guards Brigade landed at Boulogne. The same day the 2nd Panzer Division met the defenders, who included parts of the French 21st Infantry Division under General Lanquetot. On 23 May the Germans entered the town. In the evening London ordered the evacuation. Destroyers berthed in the harbour and fired on German tanks at close range while the soldiers went on board. About 4,300 men reached England.\n\nThe French in the citadel were not told of this in time and fought on. Lanquetot surrendered on the morning of 25 May, and a last group of British and French soldiers in the harbour a few hours later. About 5,000 soldiers were captured, most of them French."
+      },
+      "significance": {
+        "de": "Der Verlust von Boulogne ließ den Alliierten nur noch Calais und Dünkirchen als Häfen. Der Abzug ohne Absprache belastete das Verhältnis zwischen Briten und Franzosen.",
+        "en": "The loss of Boulogne left the Allies only Calais and Dunkirk as ports. The withdrawal without consultation strained relations between the British and the French."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:france",
+        "best": 5000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle Gefangenen, überwiegend Franzosen.",
+          "en": "All prisoners, mostly French."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:germans-reach-the-channel"
+      }
+    ]
+  }
+}

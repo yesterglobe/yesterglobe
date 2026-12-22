@@ -1,0 +1,123 @@
+{
+  "id": "ww2:siege-of-lille-1940",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Kessel von Lille",
+    "en": "Siege of Lille",
+    "fr": "Poche de Lille"
+  },
+  "summary": {
+    "de": "Eingeschlossene Teile der französischen 1. Armee kämpfen in Lille vier Tage weiter und binden sieben deutsche Divisionen.",
+    "en": "Encircled parts of the French 1st Army fight on in Lille for four days and tie down seven German divisions."
+  },
+  "time": {
+    "start": "1940-05-28",
+    "end": "1940-05-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q714207",
+    "wikipedia": {
+      "de": "Kessel von Lille",
+      "en": "Siege of Lille (1940)",
+      "fr": "Poche de Lille"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Lille_(1940)",
+      "title": "Wikipedia (en): Siege of Lille (1940)"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Poche_de_Lille",
+      "title": "Wikipedia (fr): Poche de Lille"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Kessel_von_Lille",
+      "title": "Wikipedia (de): Kessel von Lille"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.0667, 50.6333],
+      "name": {
+        "de": "Lille",
+        "en": "Lille"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:german-6th-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:french-1st-army",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Mai 1940 schlossen deutsche Truppen südwestlich von Lille große Teile der französischen 1. Armee ein. Rund 35.000 bis 40.000 Mann unter General Molinié verschanzten sich in Lille und den Vororten Loos, Haubourdin und Lambersart. Unter ihnen waren viele Soldaten aus Nordafrika. Mehrere Ausbruchsversuche scheiterten. Die Truppen kämpften in den Straßen gegen sieben deutsche Divisionen, bis Munition und Verpflegung ausgingen.\n\nIn der Nacht zum 1. Juni ergaben sie sich. Der deutsche General Wäger ließ die Franzosen mit militärischen Ehren über die Grand Place ziehen. Zur selben Zeit starben Gefangene durch deutsche Hand: Nach französischen Angaben töteten deutsche Soldaten in Haubourdin einen Teil der gefangenen Nordafrikaner. In Lille und den Vororten kamen auch viele Zivilisten ums Leben.",
+        "en": "At the end of May 1940 German troops encircled large parts of the French 1st Army south-west of Lille. About 35,000 to 40,000 men under General Molinié dug in in Lille and its suburbs of Loos, Haubourdin and Lambersart. Many of them were soldiers from North Africa. Several attempts to break out failed. The troops fought in the streets against seven German divisions until ammunition and food ran out.\n\nIn the night before 1 June they surrendered. The German general Wäger let the French march across the Grand Place with military honours. At the same time prisoners died at German hands: according to French accounts, German soldiers in Haubourdin killed some of the captured North Africans. Many civilians also lost their lives in Lille and the suburbs."
+      },
+      "significance": {
+        "de": "Der Widerstand hielt deutsche Divisionen von Dünkirchen fern, während dort die Einschiffung lief. Churchill hob das später ausdrücklich hervor.",
+        "en": "The resistance kept German divisions away from Dunkirk while the embarkation there was under way. Churchill later expressly acknowledged this."
+      },
+      "note": {
+        "de": "Der Mord an nordafrikanischen Gefangenen in Haubourdin ist hier nur durch die französischsprachige Wikipedia belegt. Zum Umfang gibt es dort keine Zahl.",
+        "en": "The killing of North African prisoners in Haubourdin is supported here only by French Wikipedia, which gives no figure."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 121-0396, Frankreich, Allee mit zerstörten Fahrzeugen.jpg",
+        "caption": {
+          "de": "Zerstörte Fahrzeuge an einer Allee bei Lille, 1940. Deutsche Aufnahme.",
+          "en": "Wrecked vehicles on a tree-lined road near Lille, 1940. German photograph."
+        },
+        "credit": "Bundesarchiv, Bild 121-0396 / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:france",
+        "low": 35000,
+        "high": 40000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:france",
+        "best": 34950,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "low": 110000,
+        "high": 160000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "ww2:battle-of-montcornet",
+  "kind": "event.battle",
+  "title": {
+    "de": "Gefecht bei Montcornet",
+    "en": "Battle of Montcornet",
+    "fr": "Bataille de Montcornet"
+  },
+  "summary": {
+    "de": "Oberst de Gaulle greift mit der neu aufgestellten 4. Panzerdivision die deutsche Flanke an und muss sich am Abend zurückziehen.",
+    "en": "Colonel de Gaulle attacks the German flank with the newly formed 4th Armoured Division and has to withdraw in the evening."
+  },
+  "time": "1940-05-17",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2889367",
+    "wikipedia": {
+      "en": "Battle of Montcornet",
+      "fr": "Bataille de Montcornet",
+      "nl": "Slag om Montcornet"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Montcornet",
+      "title": "Wikipedia (fr): Bataille de Montcornet"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Montcornet",
+      "title": "Wikipedia (en): Battle of Montcornet"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Slag_om_Montcornet",
+      "title": "Wikipedia (nl): Slag om Montcornet"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Haltebefehl",
+      "title": "Wikipedia (de): Haltebefehl"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.0181, 49.6964],
+      "name": {
+        "de": "Montcornet",
+        "en": "Montcornet"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:france",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:french-4th-armoured-division",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:panzer-group-kleist",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Oberst Charles de Gaulle hatte die 4. Panzerdivision erst wenige Tage zuvor übernommen, sie war noch nicht vollständig. Am Morgen des 17. Mai 1940 ließ er etwa 85 Panzer aus dem Raum Laon nach Nordosten vorstoßen. Sie überraschten deutsche Nachschubkolonnen und erreichten gegen Mittag Montcornet, einen wichtigen Straßenknoten hinter der deutschen Panzerspitze.\n\nBegleitende Infanterie, Luftunterstützung und Funkverbindungen fehlten weitgehend. Deutsche Flak vom Kaliber 8,8 Zentimeter und Sturzkampfbomber zwangen die Panzer am Nachmittag zum Rückzug. 23 von ihnen gingen verloren oder wurden beschädigt. Zwei Tage später griff die Division bei Crécy-sur-Serre erneut an und wurde wieder abgewiesen.",
+        "en": "Colonel Charles de Gaulle had taken over the 4th Armoured Division only a few days earlier, and it was not yet complete. On the morning of 17 May 1940 he sent about 85 tanks north-east from the Laon area. They surprised German supply columns and around noon reached Montcornet, an important road junction behind the German armoured spearhead.\n\nAccompanying infantry, air support and radio links were largely missing. German 8.8 cm anti-aircraft guns and dive bombers forced the tanks to withdraw in the afternoon. Twenty-three of them were lost or damaged. Two days later the division attacked again at Crécy-sur-Serre and was again repelled."
+      },
+      "significance": {
+        "de": "Der Angriff hielt den deutschen Vormarsch nicht auf. Bekannt wurde er vor allem, weil de Gaulle später das Freie Frankreich führte.",
+        "en": "The attack did not stop the German advance. It became well known mainly because de Gaulle later led Free France."
+      },
+      "note": {
+        "de": "Die Bewertung reicht von einem taktischen Erfolg bis zu einem Fehlschlag. Der deutsche Halt am 17. und 18. Mai ging nicht auf diesen Angriff zurück, sondern auf die allgemeine Sorge der Führung um ihre Flanken. Die Angaben zu den deutschen Verlusten sind widersprüchlich.",
+        "en": "Assessments range from a tactical success to a failure. The German halt on 17 and 18 May was not caused by this attack but by the command's general worry about its flanks. Figures for German losses contradict each other."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "La Ville-aux-Bois-lès-Dizy (Aisne) mémorial char Sampiero-corso, commandant Bescond (02).JPG",
+        "caption": {
+          "de": "Denkmal für die Besatzung des französischen Panzers Sampiero Corso, die am 17. Mai 1940 bei Montcornet starb.",
+          "en": "Memorial to the crew of the French tank Sampiero Corso, who died near Montcornet on 17 May 1940."
+        },
+        "credit": "Havang(nl)",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "best": 14,
+        "high": 23,
+        "note": {
+          "de": "14 Tote und neun Vermisste.",
+          "en": "14 dead and nine missing."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 100,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 130,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:battle-of-sedan-1940"
+      }
+    ]
+  }
+}

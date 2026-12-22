@@ -1,0 +1,140 @@
+{
+  "id": "ww2:dynamo-route-z",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Operation Dynamo: Route Z",
+    "en": "Operation Dynamo: Route Z"
+  },
+  "summary": {
+    "de": "Route Z war mit 39 Seemeilen der kürzeste Weg von Dünkirchen nach Dover. Sie führte an der französischen Küste entlang bis vor Calais und lag im Feuer deutscher Batterien, deshalb war sie seit dem 28. Mai 1940 nur nachts befahrbar.",
+    "en": "At 39 nautical miles Route Z was the shortest way from Dunkirk to Dover. It ran along the French coast to a point off Calais and lay under fire from German batteries, so from 28 May 1940 it could be used only at night."
+  },
+  "time": {
+    "start": "1940-05-26",
+    "end": "1940-05-29"
+  },
+  "salience": 3,
+  "links": {
+    "wikipedia": {
+      "de": "Operation Dynamo",
+      "en": "Dunkirk evacuation",
+      "fr": "Évacuation de Dunkerque"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38017.pdf",
+      "title": "Bertram Ramsay, The Evacuation of the Allied Armies from Dunkirk and Neighbouring Beaches, Supplement to The London Gazette 38017, 17 July 1947"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-12.html",
+      "title": "L. F. Ellis, The War in France and Flanders 1939-1940, 1953",
+      "locator": "Chapter XII"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+      "title": "Wikipedia (en): Dunkirk evacuation"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1940-05-26",
+          "at": [2.3775, 51.0383],
+          "place": "Dunkerque",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38017.pdf",
+              "title": "Bertram Ramsay, The Evacuation of the Allied Armies from Dunkirk and Neighbouring Beaches, Supplement to The London Gazette 38017, 17 July 1947"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+              "title": "Wikipedia (en): Dunkirk evacuation"
+            },
+            {
+              "url": "https://fr.wikipedia.org/wiki/Dunkerque",
+              "title": "Wikipedia (fr): Dunkerque"
+            }
+          ],
+          "note": {
+            "de": "Die Operation wurde um 18.57 Uhr befohlen, Personenschiffe fuhren schon seit dem Nachmittag.",
+            "en": "The operation was ordered at 18:57, but personnel ships had been sailing since the afternoon."
+          }
+        },
+        {
+          "t": "1940-05-26",
+          "at": [1.86, 51.06],
+          "place": "No. 6 Calais Buoy",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38017.pdf",
+              "title": "Bertram Ramsay, The Evacuation of the Allied Armies from Dunkirk and Neighbouring Beaches, Supplement to The London Gazette 38017, 17 July 1947"
+            }
+          ],
+          "note": {
+            "de": "Position aus einer Karte der Routen abgelesen, die Quellen nennen den Punkt ohne Koordinaten.",
+            "en": "Position read from a map of the routes; the sources name the point without coordinates."
+          }
+        },
+        {
+          "t": "1940-05-26T22:30+01:00",
+          "at": [1.3294, 51.1192],
+          "place": "Dover",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/LondonGazette/38017.pdf",
+              "title": "Bertram Ramsay, The Evacuation of the Allied Armies from Dunkirk and Neighbouring Beaches, Supplement to The London Gazette 38017, 17 July 1947"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-12.html",
+              "title": "L. F. Ellis, The War in France and Flanders 1939-1940, 1953",
+              "locator": "Chapter XII"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Port_of_Dover",
+              "title": "Wikipedia (en): Port of Dover"
+            }
+          ],
+          "note": {
+            "de": "Ankunft des ersten Schiffes mit Truppen um 22.30 Uhr britischer Zeit.",
+            "en": "Arrival of the first ship with troops at 22:30 British time."
+          }
+        }
+      ]
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:british-expeditionary-force",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 26. und 27. Mai fuhren Schiffe hier auch bei Tag. Am 27. Mai zwang Beschuss mehrere Transporter zur Umkehr. Am 29. Mai erlaubte Vizeadmiral Bertram Ramsay die Route noch einmal für Schiffe aus Dover, wenn sie den Abschnitt zwischen Calais und Dünkirchen in der Dunkelheit passierten.",
+        "en": "On 26 and 27 May ships sailed here by day as well. On 27 May shelling forced several transports to turn back. On 29 May Vice-Admiral Ramsay again allowed the route for ships from Dover, provided they passed the section between Calais and Dunkirk in darkness."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "about",
+        "to": "formation:british-expeditionary-force"
+      }
+    ]
+  }
+}

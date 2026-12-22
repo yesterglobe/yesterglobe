@@ -1,0 +1,124 @@
+{
+  "id": "ww2:battle-for-the-hague",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Den Haag",
+    "en": "Battle for The Hague",
+    "nl": "Slag om Den Haag"
+  },
+  "summary": {
+    "de": "Deutsche Luftlandetruppen sollen die niederländische Staatsführung gefangen nehmen. Die Niederländer erobern die drei Flugplätze noch am selben Tag zurück.",
+    "en": "German airborne troops are to capture the Dutch leadership. The Dutch retake the three airfields the same day."
+  },
+  "time": "1940-05-10",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1891631",
+    "wikipedia": {
+      "de": "Schlacht um Den Haag",
+      "en": "Battle of the Hague (1940)",
+      "fr": "Bataille de La Haye",
+      "nl": "Slag om Den Haag"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hague_(1940)",
+      "title": "Wikipedia (en): Battle of the Hague (1940)"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Slag_om_Den_Haag",
+      "title": "Wikipedia (nl): Slag om Den Haag"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Den_Haag",
+      "title": "Wikipedia (de): Schlacht um Den Haag"
+    },
+    {
+      "url": "https://www.waroverholland.nl/10-may/airlanding/ypenburg",
+      "title": "War over Holland: Ypenburg"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/luftlandungen-in-holland-1940",
+      "title": "LeMO (DHM): Luftlandungen in Holland 1940"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.3167, 52.0833],
+      "name": {
+        "de": "Den Haag",
+        "en": "The Hague"
+      },
+      "radiusKm": 12
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am frühen Morgen des 10. Mai 1940 bombardierte die Luftwaffe die Flugplätze Ypenburg, Ockenburg und Valkenburg sowie Kasernen in Den Haag. Dann sprangen Fallschirmjäger ab, Transportflugzeuge brachten Teile der 22. Luftlande-Division unter General Graf Sponeck. Sie sollten die Stadt besetzen und Königin Wilhelmina, die Regierung und die Armeeführung gefangen nehmen.\n\nNiederländische Infanterie und Artillerie griffen die Landeplätze an und hatten bis zum Abend alle drei wieder in ihrer Hand. Viele Transportflugzeuge wurden zerstört oder blieben im weichen Boden stecken. Rund 1.750 deutsche Soldaten gerieten in Gefangenschaft, die meisten von ihnen wurden nach England gebracht. Versprengte Gruppen hielten sich bis zur Kapitulation am 14. Mai in den Dünen und in Overschie.",
+        "en": "Early on 10 May 1940 the Luftwaffe bombed the airfields of Ypenburg, Ockenburg and Valkenburg as well as barracks in The Hague. Paratroops then jumped, and transport aircraft brought in parts of the 22nd Air Landing Division under General Graf Sponeck. They were to occupy the city and capture Queen Wilhelmina, the government and the army command.\n\nDutch infantry and artillery attacked the landing grounds and had all three back in their hands by the evening. Many transport aircraft were destroyed or got stuck in soft ground. About 1,750 German soldiers were captured, and most of them were taken to England. Scattered groups held out in the dunes and in Overschie until the capitulation on 14 May."
+      },
+      "significance": {
+        "de": "Der Plan, die Niederlande an einem Tag durch einen Schlag gegen den Regierungssitz auszuschalten, war gescheitert. Königin und Regierung konnten drei Tage später nach England ausreisen.",
+        "en": "The plan to knock out the Netherlands in a day with a blow at the seat of government had failed. The queen and government were able to leave for England three days later."
+      },
+      "note": {
+        "de": "Für die deutschen Toten reichen die Angaben von 134 bis 400.",
+        "en": "Figures for the German dead range from 134 to 400."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German paratroopers landing at Ockenburg airstrip near The Hague, 10 May 1940.jpg",
+        "caption": {
+          "de": "Deutsche Fallschirmjäger landen am Flugplatz Ockenburg bei Den Haag, 10. Mai 1940.",
+          "en": "German paratroops landing at Ockenburg airfield near The Hague, 10 May 1940."
+        },
+        "credit": "NIOD",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "best": 515
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 134,
+        "high": 400,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "low": 1600,
+        "best": 1745,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-netherlands"
+      }
+    ]
+  }
+}

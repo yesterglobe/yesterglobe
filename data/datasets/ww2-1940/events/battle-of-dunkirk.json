@@ -1,0 +1,150 @@
+{
+  "id": "ww2:battle-of-dunkirk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht von Dünkirchen",
+    "en": "Battle of Dunkirk",
+    "fr": "Bataille de Dunkerque"
+  },
+  "summary": {
+    "de": "Alliierte Truppen halten den Brückenkopf Dünkirchen, bis die Evakuierung endet. Zuletzt verteidigen ihn vor allem Franzosen.",
+    "en": "Allied troops hold the Dunkirk bridgehead until the evacuation ends. At the last it is defended mainly by the French."
+  },
+  "time": {
+    "start": "1940-05-26",
+    "end": "1940-06-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208529",
+    "wikipedia": {
+      "de": "Schlacht von Dünkirchen",
+      "en": "Battle of Dunkirk",
+      "fr": "Bataille de Dunkerque",
+      "nl": "Slag om Duinkerke (1940)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dunkirk",
+      "title": "Wikipedia (en): Battle of Dunkirk"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_D%C3%BCnkirchen",
+      "title": "Wikipedia (de): Schlacht von Dünkirchen"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bataille_de_Dunkerque",
+      "title": "Wikipedia (fr): Bataille de Dunkerque"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+      "title": "Wikipedia (en): Dunkirk evacuation"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-NWE-Flanders/UK-NWE-Flanders-15.html",
+      "title": "L. F. Ellis: The War in France and Flanders 1939-1940 (HMSO 1953)",
+      "locator": "Chapter XV"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3809, 51.0484],
+      "name": {
+        "de": "Dünkirchen",
+        "en": "Dunkirk"
+      },
+      "radiusKm": 15
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:german-18th-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:british-expeditionary-force",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:french-1st-army",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Mai 1940 zogen sich das britische Expeditionskorps und Teile der französischen 1. Armee in einen Brückenkopf um Dünkirchen zurück. Kanäle und überflutetes Gelände erschwerten den Angriff. Französische Truppen unter General Fagalde hielten den Westen, britische den Osten. Schwere Luftangriffe, besonders am 27. Mai, zerstörten die Stadt. Rund 1.000 Einwohner starben, etwa ein Drittel der noch verbliebenen Bevölkerung.\n\nIn den ersten Junitagen verließen die letzten britischen Einheiten den Brückenkopf. Die Verteidigung lag nun bei französischen Divisionen, die unter hohen Verlusten auch die letzten Einschiffungen deckten. Am Morgen des 4. Juni besetzten deutsche Truppen die Stadt. Rund 35.000 bis 40.000 Soldaten, fast alle Franzosen, gerieten in Gefangenschaft.",
+        "en": "At the end of May 1940 the British Expeditionary Force and parts of the French 1st Army withdrew into a bridgehead around Dunkirk. Canals and flooded ground made attack difficult. French troops under General Fagalde held the west and British troops the east. Heavy air raids, above all on 27 May, destroyed the town. About 1,000 inhabitants died, around a third of the population still there.\n\nIn the first days of June the last British units left the bridgehead. Its defence now rested with French divisions, which also covered the final embarkations at heavy cost. On the morning of 4 June German troops occupied the town. About 35,000 to 40,000 soldiers, almost all of them French, were captured."
+      },
+      "significance": {
+        "de": "Mit dem Fall von Dünkirchen endete der erste Teil des Westfeldzugs. Einen Tag später begann der deutsche Angriff an Somme und Aisne.",
+        "en": "The fall of Dunkirk ended the first part of the campaign in the west. The German attack on the Somme and Aisne began a day later."
+      },
+      "note": {
+        "de": "Die Zahl der Gefangenen und Gefallenen ist umstritten. Die deutschsprachige Wikipedia nennt 80.000 Gefangene. Für die französischen Toten werden 16.000 bis 18.000 genannt, was wahrscheinlich Kämpfe außerhalb des Brückenkopfs einschließt.",
+        "en": "The numbers of prisoners and dead are disputed. German Wikipedia gives 80,000 prisoners. For the French dead, 16,000 to 18,000 is quoted, which probably includes fighting outside the bridgehead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The British Evacuation From Dunkirk in 1940 HU2286.jpg",
+        "caption": {
+          "de": "Zurückgelassene britische Flugabwehrgeschütze bei Dünkirchen, 1940.",
+          "en": "Abandoned British anti-aircraft guns at Dunkirk, 1940."
+        },
+        "credit": "Imperial War Museums, HU 2286",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:france",
+        "low": 35000,
+        "best": 40000,
+        "high": 80000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "low": 16000,
+        "high": 18000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "victims",
+        "of": "state:france",
+        "best": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bei Luftangriffen getötete Einwohner.",
+          "en": "Inhabitants killed in air raids."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:halt-order"
+      }
+    ]
+  }
+}

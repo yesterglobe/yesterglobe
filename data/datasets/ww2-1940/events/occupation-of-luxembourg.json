@@ -1,0 +1,121 @@
+{
+  "id": "ww2:occupation-of-luxembourg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Besetzung Luxemburgs",
+    "en": "German occupation of Luxembourg",
+    "fr": "Invasion du Luxembourg"
+  },
+  "summary": {
+    "de": "Deutsche Panzerdivisionen besetzen das neutrale Luxemburg fast ohne Widerstand. Großherzogin und Regierung fliehen nach Frankreich.",
+    "en": "German armoured divisions occupy neutral Luxembourg almost without resistance. The grand duchess and government flee to France."
+  },
+  "time": "1940-05-10",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q13435464",
+    "wikipedia": {
+      "en": "German invasion of Luxembourg",
+      "fr": "Invasion du Luxembourg en 1940",
+      "nl": "Duitse inval in Luxemburg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Luxembourg",
+      "title": "Wikipedia (en): German invasion of Luxembourg"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Duitse_inval_in_Luxemburg",
+      "title": "Wikipedia (nl): Duitse inval in Luxemburg"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Invasion_du_Luxembourg_en_1940",
+      "title": "Wikipedia (fr): Invasion du Luxembourg en 1940"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/besetzung-von-luxemburg-1940",
+      "title": "LeMO (DHM): Die Besetzung von Luxemburg 1940"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.13, 49.6114],
+      "name": {
+        "de": "Luxemburg",
+        "en": "Luxembourg City"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:panzer-group-kleist",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:luxembourg",
+        "role": "defender"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Luxemburg war neutral und besaß nur eine Freiwilligenkompanie von etwa 425 Mann und rund 250 Gendarmen. In der Nacht zum 10. Mai 1940 schlossen sie die Tore der Straßensperren an der Grenze. Am frühen Morgen überschritten die 1., 2. und 10. Panzer-Division bei Wallendorf, Vianden und Echternach die Grenze. Die Sperren hielten sie nur kurz auf. Eine französische Kavalleriedivision rückte von Süden ein, musste sich aber noch am selben Tag zurückziehen.\n\nGroßherzogin Charlotte und die Regierung gingen nach Frankreich und später ins Exil nach London. Sieben luxemburgische Gendarmen und Soldaten wurden verwundet, etwa 75 gefangen genommen. Ende Juli 1940 übernahm Gauleiter Gustav Simon die Verwaltung. Er betrieb die „Germanisierung“ des Landes, das faktisch dem Deutschen Reich angegliedert wurde.",
+        "en": "Luxembourg was neutral and had only a volunteer company of about 425 men and some 250 gendarmes. In the night before 10 May 1940 they closed the gates of the road barriers on the border. Early in the morning the 1st, 2nd and 10th Panzer Divisions crossed the border at Wallendorf, Vianden and Echternach. The barriers held them up only briefly. A French cavalry division moved in from the south but had to withdraw the same day.\n\nGrand Duchess Charlotte and the government went to France and later into exile in London. Seven Luxembourg gendarmes and soldiers were wounded and about 75 captured. At the end of July 1940 Gauleiter Gustav Simon took over the administration. He pursued the 'Germanisation' of the country, which was in effect annexed to Germany."
+      },
+      "significance": {
+        "de": "Durch Luxemburg führten die Straßen in die Ardennen und nach Sedan. Die deutschen Panzer erreichten so am selben Tag belgisches Gebiet.",
+        "en": "The roads into the Ardennes and to Sedan led through Luxembourg. This allowed the German tanks to reach Belgian soil the same day."
+      },
+      "note": {
+        "de": "Die Angabe von 36 deutschen Toten stammt nur aus der englischsprachigen Wikipedia.",
+        "en": "The figure of 36 German dead is found only in English Wikipedia."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Germans invade Luxembourg.jpg",
+        "caption": {
+          "de": "Deutsche Truppen in Luxemburg, Mai 1940. Abbildung aus dem Graubuch der luxemburgischen Exilregierung.",
+          "en": "German troops in Luxembourg, May 1940. Illustration from the Grey Book of the Luxembourg government in exile."
+        },
+        "credit": "Luxembourg Grey Book / Wikimedia Commons",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:luxembourg",
+        "low": 75,
+        "high": 76
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 36,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "best": 5,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-france"
+      }
+    ]
+  }
+}
