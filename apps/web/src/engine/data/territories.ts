@@ -115,11 +115,11 @@ export class TerritoryModel {
       this.#worker.postMessage({ type: 'mesh', parts: missing } satisfies ToWorker);
   }
 
-  /** The parts of one state at one moment, e.g. the theatre of a campaign. */
-  partsOf(entity: string, dataset: string, time: Instant): Uint32Array {
-    const row = this.active(time).find(
-      (r) => r.entity.key === entity && r.entity.dataset === dataset,
+  /** The parts of some states at one moment, e.g. the theatre of a campaign. */
+  partsOf(entities: string[], dataset: string, time: Instant): Uint32Array {
+    const rows = this.active(time).filter(
+      (r) => entities.includes(r.entity.key) && r.entity.dataset === dataset,
     );
-    return row ? row.parts : new Uint32Array();
+    return Uint32Array.from(rows.flatMap((r) => [...r.parts]));
   }
 }

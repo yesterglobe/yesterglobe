@@ -32,6 +32,9 @@ const FIELD = `
     float y = 1.0 - x;
     return vec4(y * y * y, 3.0 * x * x * x - 6.0 * x * x + 4.0, 3.0 * y * y * y - 6.0 * y * y + 4.0, x * x * x) / 6.0;
   }
+  bool outside() {
+    return any(lessThan(v_mercator, u_bounds.xy)) || any(greaterThan(v_mercator, u_bounds.zw));
+  }
   float arrival(int layer) {
     ivec2 size = textureSize(u_field, 0).xy;
     vec2 p = (v_mercator - u_bounds.xy) / (u_bounds.zw - u_bounds.xy) * vec2(size) - 0.5;
@@ -50,6 +53,7 @@ const FIELD = `
 
 const PAINT = `${FIELD}
   void main() {
+    if (outside()) discard;
     float latest = -1e6;
     vec3 color = vec3(0.0);
     for (int i = 0; i < u_count; i++) {
@@ -71,6 +75,7 @@ const EFFECTS = `${FIELD}
     return 1.0 - smoothstep(0.10 - w, 0.10 + w, a);
   }
   void main() {
+    if (outside()) discard;
     float times[${MOST}];
     float slopes[${MOST}];
     int owner = -1;
@@ -142,7 +147,9 @@ export class FrontLayer implements Layer {
 
   /** Fronts in the same theatre are drawn together: later control overrides earlier. */
   setFronts(packs: Pack<FrontMeta>[]): void {
-    const groups = Map.groupBy(packs, (p) => p.meta.theatre);
+    const groups = Map.groupBy(packs, ({ meta: { theatre, bounds } }) =>
+      JSON.stringify([theatre, bounds]),
+    );
     this.#theatres = [...groups.values()].map((group) => {
       const fronts = group.map((p) => p.meta).slice(0, MOST);
       const { width, height } = fronts[0] as FrontMeta;
@@ -214,8 +221,8 @@ export class FrontLayer implements Layer {
     const gl = this.#gl;
     if (!gl) return;
     if (theatre.parts.length === 0) {
-      const [dataset = '', entity = ''] = theatre.fronts[0]?.theatre.split('/') ?? [];
-      theatre.parts = this.#model.partsOf(entity, dataset, theatre.start);
+      const { dataset, entities } = (theatre.fronts[0] as FrontMeta).theatre;
+      theatre.parts = this.#model.partsOf(entities, dataset, theatre.start);
       this.#model.prepare(theatre.start, theatre.start + 1);
     }
     // The shared vertex memory moves when it grows; the vertex array has to follow.

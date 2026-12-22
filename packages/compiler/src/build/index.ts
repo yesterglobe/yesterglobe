@@ -1,0 +1,219 @@
+import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
+import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { DatabaseSync } from 'node:sqlite';
+import { promisify } from 'node:util';
+import { brotliCompress, constants } from 'node:zlib';
+import { fromGregorian, type Instant, parseSpan, type SpanInput } from '@atlas/chronology';
+import {
+  type AssetInfo,
+  type ComponentName,
+  decodePack,
+  FORMAT_VERSION,
+  type FrontMeta,
+  type Manifest,
+  type RecordSummary,
+  type TerritoriesMeta,
+  type WeatherMeta,
+} from '@atlas/format';
+import { SCHEMA } from '@atlas/store';
+import { check } from '../check.ts';
+import { type Atlas, type LoadedRecord, loadAtlas } from '../load.ts';
+import { BUILD_DIR, CACHE_DIR, DATASETS_DIR } from '../paths.ts';
+import { buildBasemap } from './basemap.ts';
+import { buildFront } from './front.ts';
+import { buildTerritories, type TerritoryBuild } from './territories.ts';
+
+const compress = promisify(brotliCompress);
+const ONGOING = fromGregorian(2100);
+
+/** Compiles data/ into build/atlas: one database and a folder of immutable assets. */
+export async function build(): Promise<boolean> {
+  const atlas = await loadAtlas();
+  if (!check(atlas)) return false;
+
+  // Build next to the old version and swap at the end, so a running server never sees half of it.
+  const target = `${BUILD_DIR}.next`;
+  await rm(target, { recursive: true, force: true });
+  await mkdir(path.join(target, 'assets'), { recursive: true });
+  await mkdir(path.join(CACHE_DIR, 'brotli'), { recursive: true });
+  const assets: AssetInfo[] = [];
+  const files: { name: string; mime: string }[] = [];
+
+  async function emit(id: string, type: AssetInfo['type'], bytes: Uint8Array, start: Instant | null, end: Instant | null) {
+    const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
+    const json = type === 'basemap';
+    const name = `${id}.${hash}.${json ? 'json' : 'apk'}`;
+    const file = path.join(target, 'assets', name);
+    // Compression at this level is slow and its result only depends on the content.
+    const cache = path.join(CACHE_DIR, 'brotli', hash);
+    let packed: Uint8Array;
+    try {
+      packed = await readFile(cache);
+    } catch {
+      const params = { [constants.BROTLI_PARAM_QUALITY]: 10, [constants.BROTLI_PARAM_SIZE_HINT]: bytes.byteLength };
+      packed = await compress(bytes, { params });
+      await writeFile(cache, packed);
+    }
+    await Promise.all([writeFile(file, bytes), writeFile(`${file}.br`, packed)]);
+    files.push({ name, mime: json ? 'application/geo+json' : 'application/octet-stream' });
+    assets.push({ id, type, url: `/v1/assets/${name}`, bytes: packed.byteLength, start, end });
+    console.log(`${id.padEnd(26)} ${(packed.byteLength / 1024).toFixed(0).padStart(6)} KB`);
+  }
+
+  const [territories, basemap] = await Promise.all([cachedTerritories(atlas), buildBasemap()]);
+  console.log(`territories: ${territories.report}`);
+  const jobs = [
+    emit('territories', 'territories', territories.pack, territories.start, territories.end),
+    ...basemap.map(({ id, bytes }) => emit(id, 'basemap', bytes, null, null)),
+  ];
+  const { entities } = decodePack<TerritoriesMeta>(territories.pack.slice().buffer as ArrayBuffer).meta;
+  const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
+  for (const { record } of atlas.records) {
+    if (!record.components.advance) continue;
+    const actor = record.components.advance.actor;
+    const color = atlas.presentation.actors[actor.replace('state:', '')] ?? '#c0392b';
+    const pack = buildFront(record, territories.rows, color, (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff');
+    const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
+    jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));
+  }
+  for (const dataset of atlas.datasets) {
+    for (const content of dataset.contents) {
+      if (content.type !== 'weather') continue;
+      const bytes = new Uint8Array(await readFile(path.join(DATASETS_DIR, dataset.id, content.path)));
+      const { start, days } = decodePack<WeatherMeta>(bytes.buffer as ArrayBuffer).meta;
+      jobs.push(emit(dataset.id, 'weather', bytes, start, start + days));
+    }
+  }
+  await Promise.all(jobs);
+  assets.sort((a, b) => a.id.localeCompare(b.id));
+
+  const summaries = atlas.records.map(summarise);
+  const manifest: Manifest = {
+    format: FORMAT_VERSION,
+    revision: createHash('sha256').update(JSON.stringify([atlas.records, assets])).digest('hex').slice(0, 12),
+    extent: { start: territories.start, end: fromGregorian(new Date().getUTCFullYear() + 1) },
+    counts: { records: summaries.length, territories: territories.count },
+    kinds: atlas.kinds,
+    presentation: atlas.presentation,
+    datasets: atlas.datasets.map(({ contents: _, ...dataset }) => dataset),
+    assets,
+    stories: summaries.filter((s) => s.has.includes('story')).sort((a, b) => a.start - b.start),
+    density: density(summaries, territories.start, ONGOING),
+  };
+  writeDatabase(path.join(target, 'atlas.db'), atlas, summaries, files, manifest);
+
+  await rm(`${BUILD_DIR}.old`, { recursive: true, force: true });
+  await rename(BUILD_DIR, `${BUILD_DIR}.old`).catch(() => {});
+  await rename(target, BUILD_DIR);
+  await rm(`${BUILD_DIR}.old`, { recursive: true, force: true });
+  return true;
+}
+
+/**
+ * The topology takes most of the build and rarely changes. Its cache key covers the
+ * data, the colours and the code, so a stale result cannot survive.
+ */
+async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
+  const hash = createHash('sha256');
+  const { actors, territoryPalette } = atlas.presentation;
+  hash.update(JSON.stringify([actors, territoryPalette, atlas.datasets]));
+  hash.update(await readFile(path.join(import.meta.dirname, 'territories.ts')));
+  for (const dataset of atlas.datasets) {
+    for (const content of dataset.contents) {
+      if (content.type !== 'territories') continue;
+      const own = content.download ? [] : [content.path];
+      for (const name of [...own, 'names.json', 'names.wikidata.json']) {
+        const file = path.join(DATASETS_DIR, dataset.id, name);
+        if (existsSync(file)) hash.update(await readFile(file));
+      }
+    }
+  }
+  const folder = path.join(CACHE_DIR, 'territories', hash.digest('hex').slice(0, 24));
+  try {
+    const rest = JSON.parse(await readFile(path.join(folder, 'build.json'), 'utf8')) as Omit<TerritoryBuild, 'pack'>;
+    return { ...rest, pack: new Uint8Array(await readFile(path.join(folder, 'pack.apk'))) };
+  } catch {
+    const { pack, ...rest } = await buildTerritories(atlas);
+    // Only theatres need polygons later, and those come from datasets of our own format.
+    const own = new Set(atlas.datasets.filter((d) => d.priority > 0).map((d) => d.id));
+    const slim = { ...rest, rows: rest.rows.filter((r) => own.has(r.dataset)) };
+    await mkdir(folder, { recursive: true });
+    await writeFile(path.join(folder, 'pack.apk'), pack);
+    await writeFile(path.join(folder, 'build.json'), JSON.stringify(slim));
+    return { pack, ...slim };
+  }
+}
+
+function summarise({ record, dataset }: LoadedRecord): RecordSummary {
+  const span = parseSpan(record.time as SpanInput);
+  const { place, track, advance } = record.components;
+  return {
+    id: record.id,
+    kind: record.kind,
+    title: record.title,
+    start: span.start.earliest,
+    end: span.end?.latest ?? ONGOING,
+    precision: span.start.precision,
+    salience: record.salience,
+    confidence: record.confidence,
+    at: place?.at ?? track?.path[0]?.at ?? advance?.anchors[0]?.at ?? null,
+    dataset: dataset.id,
+    has: Object.keys(record.components) as ComponentName[],
+  };
+}
+
+function density(records: RecordSummary[], start: Instant, end: Instant): Manifest['density'] {
+  const counts = new Array<number>(2048).fill(0);
+  for (const r of records) {
+    const i = Math.floor(((r.start - start) / (end - start)) * counts.length);
+    if (i >= 0 && i < counts.length) counts[i] = (counts[i] ?? 0) + r.salience;
+  }
+  return { start, end, counts };
+}
+
+function writeDatabase(
+  file: string,
+  atlas: Atlas,
+  summaries: RecordSummary[],
+  files: { name: string; mime: string }[],
+  manifest: Manifest,
+): void {
+  const db = new DatabaseSync(file);
+  db.exec(SCHEMA);
+  db.exec('BEGIN');
+  const record = db.prepare('INSERT INTO record VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+  const moment = db.prepare('INSERT INTO moment VALUES (?, ?, ?, ?, ?, ?, ?)');
+  const phrase = db.prepare('INSERT INTO phrase (rowid, title, summary) VALUES (?, ?, ?)');
+  const relation = db.prepare('INSERT INTO relation VALUES (?, ?, ?)');
+  const media = db.prepare('INSERT OR IGNORE INTO media VALUES (?)');
+  atlas.records.forEach(({ record: r, dataset }, i) => {
+    const s = summaries[i] as RecordSummary;
+    const rowid = i + 1;
+    record.run(rowid, r.id, dataset.id, s.start, s.end, s.salience, JSON.stringify(s), JSON.stringify(r));
+    const points = [
+      ...(r.components.place ? [r.components.place.at] : []),
+      ...(r.components.track?.path.map((p) => p.at) ?? []),
+      ...(r.components.advance?.anchors.map((p) => p.at) ?? []),
+    ];
+    if (points.length > 0) {
+      const [lons, lats] = [points.map((p) => p[0]), points.map((p) => p[1])];
+      moment.run(rowid, Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats), s.start, s.end);
+    }
+    phrase.run(rowid, Object.values(r.title).join(' '), Object.values(r.summary ?? {}).join(' '));
+    for (const x of r.components.relations ?? []) relation.run(r.id, x.to, x.type);
+    for (const x of r.components.parties ?? []) relation.run(r.id, x.actor, x.role);
+    for (const x of r.components.media ?? []) media.run(x.commons);
+  });
+  const source = db.prepare('INSERT INTO source VALUES (?, ?)');
+  for (const s of atlas.sources.values()) source.run(s.id, JSON.stringify(s));
+  const dataset = db.prepare('INSERT INTO dataset VALUES (?, ?)');
+  for (const d of atlas.datasets) dataset.run(d.id, JSON.stringify(d));
+  const asset = db.prepare('INSERT INTO asset VALUES (?, ?)');
+  for (const f of files) asset.run(f.name, f.mime);
+  db.prepare('INSERT INTO meta VALUES (?, ?)').run('manifest', JSON.stringify(manifest));
+  db.exec('COMMIT');
+  db.exec('ANALYZE; VACUUM;');
+  db.close();
+}

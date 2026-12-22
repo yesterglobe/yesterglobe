@@ -58,7 +58,7 @@ export function inspect(atlas: Atlas): Report {
     const { advance, track } = components;
     if (advance) {
       refer(advance.actor, 'advance.actor');
-      refer(advance.against, 'advance.against');
+      for (const id of advance.against) refer(id, 'advance.against');
       for (const anchor of advance.anchors) {
         const t = parseDate(anchor.t).earliest;
         if (t < span.start.earliest || (span.end && t > span.end.latest)) {
@@ -68,6 +68,11 @@ export function inspect(atlas: Atlas): Report {
       for (const pocket of advance.pockets) {
         if (parseDate(pocket.fell).earliest < parseDate(pocket.encircled).earliest) {
           error(`the pocket ${pocket.place} falls before it is encircled`);
+        }
+      }
+      for (const halt of advance.halts) {
+        if (parseDate(halt.until).earliest <= parseDate(halt.from).earliest) {
+          error(`the halt from ${halt.from} ends before it begins`);
         }
       }
     }

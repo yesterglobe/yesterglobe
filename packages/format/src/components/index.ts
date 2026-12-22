@@ -37,14 +37,18 @@ export const track = z.strictObject({
  */
 export const advance = z.strictObject({
   actor: RecordId.describe('Who advances.'),
-  against: RecordId,
+  against: z.array(RecordId).min(1).describe('Who is pushed back.'),
   theatre: z
     .strictObject({
       dataset: z.string(),
-      entity: z.string(),
+      entities: z.array(z.string()).min(1),
       at: DateText,
+      bbox: z
+        .tuple([z.number(), z.number(), z.number(), z.number()])
+        .optional()
+        .describe('West, south, east, north. Leaves out overseas parts of these countries.'),
     })
-    .describe('The territory in which the front moves; it clips the result.'),
+    .describe('The countries in which the front moves; their borders clip the result.'),
   origin: z
     .array(z.strictObject({ t: DateText, line: z.array(Position).min(2) }))
     .min(1)
@@ -59,6 +63,17 @@ export const advance = z.strictObject({
       }),
     )
     .min(3),
+  halts: z
+    .array(
+      z.strictObject({
+        from: DateText,
+        until: DateText,
+        line: z.array(Position).min(2),
+        ...claim,
+      }),
+    )
+    .default([])
+    .describe('Lines on which the front stood still, such as a river, and for how long.'),
   limit: z
     .array(Position)
     .min(2)

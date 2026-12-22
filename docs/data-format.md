@@ -67,17 +67,20 @@ Positions are `[longitude, latitude]`.
 ```json
 "advance": {
   "actor": "state:german-reich",
-  "against": "state:poland",
-  "theatre": { "dataset": "borders-europe-1936", "entity": "poland", "at": "1939-09-01" },
+  "against": ["state:poland"],
+  "theatre": { "dataset": "borders-europe-1936", "entities": ["poland"], "at": "1939-09-01" },
   "origin": [{ "t": "1939-09-01T04:45+01:00", "line": [[18.6, 54.7], [17.9, 54.8]] }],
   "anchors": [{ "place": "Kraków", "at": [19.94, 50.06], "t": "1939-09-06", "sources": [] }],
   "pockets": [{ "place": "Warszawa", "at": [21.01, 52.23], "radiusKm": 14,
                 "encircled": "1939-09-14", "fell": "1939-09-28" }],
+  "halts": [{ "from": "1940-05-21", "until": "1940-06-05", "line": [[1.6, 50.2], [2.3, 49.9]] }],
   "limit": [[22.1, 54.3], [22.5, 53.1]]
 }
 ```
 
-To correct a front, correct the date of one place. `limit` is a line the advance never crossed.
+To correct a front, correct the date of one place. `halts` are lines on which the front stood still, in
+this example the Somme in 1940. `limit` is a line the advance never crossed. A `theatre` may cover several
+countries; a `bbox` leaves out their overseas territories.
 
 ### A story
 
@@ -92,4 +95,4 @@ and a `text`. `focus` highlights a record. See `ww2-1939/stories/how-the-war-beg
 - references to records or sources that do not exist
 - curated records without a source
 - journeys that go back in time or move faster than anyone could
-- pockets that fall before they are encircled
+- pockets that fall before they are encircled, and halts that end before they begin

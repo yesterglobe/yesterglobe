@@ -442,9 +442,14 @@
               "description": "Who advances."
             },
             "against": {
-              "type": "string",
-              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
-              "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:[a-z0-9]+(?:-[a-z0-9]+)*$",
+                "description": "Permanent identifier, e.g. \"ww2:battle-of-westerplatte\"."
+              },
+              "description": "Who is pushed back."
             },
             "theatre": {
               "type": "object",
@@ -452,21 +457,46 @@
                 "dataset": {
                   "type": "string"
                 },
-                "entity": {
-                  "type": "string"
+                "entities": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
                 },
                 "at": {
                   "type": "string",
                   "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                },
+                "bbox": {
+                  "description": "West, south, east, north. Leaves out overseas parts of these countries.",
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "items": false,
+                  "minItems": 4,
+                  "maxItems": 4
                 }
               },
               "required": [
                 "dataset",
-                "entity",
+                "entities",
                 "at"
               ],
               "additionalProperties": false,
-              "description": "The territory in which the front moves; it clips the result."
+              "description": "The countries in which the front moves; their borders clip the result."
             },
             "origin": {
               "minItems": 1,
@@ -604,6 +634,110 @@
                   "t",
                   "at",
                   "place"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "halts": {
+              "default": [],
+              "description": "Lines on which the front stood still, such as a river, and for how long.",
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "from": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "until": {
+                    "type": "string",
+                    "description": "EDTF date: 1939, 1939-09, 1939-09-01, 1939-09-01T04:47+01:00, -0043-03-15, 0632~"
+                  },
+                  "line": {
+                    "minItems": 2,
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number",
+                          "minimum": -180,
+                          "maximum": 180
+                        },
+                        {
+                          "type": "number",
+                          "minimum": -90,
+                          "maximum": 90
+                        }
+                      ],
+                      "items": false,
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "description": "[longitude, latitude] in WGS 84."
+                    }
+                  },
+                  "confidence": {
+                    "type": "string",
+                    "enum": [
+                      "documented",
+                      "approximate",
+                      "disputed",
+                      "legendary",
+                      "derived"
+                    ]
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "source": {
+                          "description": "Id of an entry in data/sources.",
+                          "type": "string",
+                          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "title": {
+                          "type": "string"
+                        },
+                        "locator": {
+                          "description": "Page, chapter, section or map sheet.",
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  },
+                  "note": {
+                    "type": "object",
+                    "properties": {
+                      "de": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "en": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "de",
+                      "en"
+                    ],
+                    "additionalProperties": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "description": "Text by language code."
+                  }
+                },
+                "required": [
+                  "from",
+                  "until",
+                  "line"
                 ],
                 "additionalProperties": false
               }

@@ -79,15 +79,16 @@ export interface TerritoriesMeta {
 export interface FrontMeta {
   record: string;
   actor: string;
-  against: string;
   /** Mercator bounds of the field, 0..1. */
   bounds: [number, number, number, number];
   width: number;
   height: number;
   start: Instant;
   end: Instant;
-  theatre: string;
+  theatre: { dataset: string; entities: string[] };
   color: string;
+  /** The dated places the front was computed from, with the colour of whoever held them before. */
+  places: { name: string; at: LonLat; t: Instant; before: string }[];
 }
 
 export interface WeatherMeta {
