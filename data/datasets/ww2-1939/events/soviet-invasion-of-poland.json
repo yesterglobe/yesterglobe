@@ -1,0 +1,128 @@
+{
+  "id": "ww2:soviet-invasion-of-poland",
+  "kind": "event.war",
+  "title": {
+    "de": "Sowjetischer Einmarsch in Ostpolen",
+    "en": "Soviet invasion of Poland",
+    "pl": "Agresja ZSRR na Polskę"
+  },
+  "summary": {
+    "de": "Die Rote Armee greift Polen von Osten an und besetzt etwa die Hälfte des Landes.",
+    "en": "The Red Army attacks Poland from the east and occupies about half of the country."
+  },
+  "time": {
+    "start": "1939-09-17",
+    "end": "1939-10-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2305266",
+    "wikipedia": {
+      "de": "Sowjetische Besetzung Ostpolens",
+      "en": "Soviet invasion of Poland",
+      "pl": "Agresja ZSRR na Polskę"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Poland",
+      "title": "Wikipedia (en): Soviet invasion of Poland"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Sowjetische_Besetzung_Ostpolens",
+      "title": "Wikipedia (de): Sowjetische Besetzung Ostpolens"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Agresja_ZSRR_na_Polsk%C4%99",
+      "title": "Wikipedia (pl): Agresja ZSRR na Polskę"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Invasion of Poland, Fall 1939"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+      "title": "Deutsches Historisches Museum, LeMO: Der Überfall auf Polen 1939"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.1031, 52.1153],
+      "name": {
+        "de": "Ostpolen",
+        "en": "Eastern Poland"
+      },
+      "radiusKm": 350,
+      "confidence": "approximate",
+      "note": {
+        "de": "Näherung für das gesamte besetzte Gebiet, gesetzt bei Pinsk.",
+        "en": "Approximation for the whole occupied area, set at Pinsk."
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 17. September 1939 wurde dem polnischen Botschafter Wacław Grzybowski in Moskau eine Note verlesen. Der polnische Staat habe aufgehört zu bestehen, hieß es darin, und die Sowjetunion müsse Ukrainer und Belarussen schützen. Der Botschafter nahm die Note nicht an. Im Morgengrauen überschritten zwei Heeresgruppen mit mindestens 450.000 Soldaten die Grenze.\n\nAn der Ostgrenze standen fast nur Verbände des Grenzschutzes. Marschall Edward Rydz-Śmigły wies die Truppen an, nur zur Selbstverteidigung zu kämpfen und nach Rumänien oder Ungarn auszuweichen. Dennoch gab es Kämpfe, etwa in Grodno. Mehr als 200.000 polnische Soldaten gerieten in sowjetische Gefangenschaft.",
+        "en": "In the night to 17 September 1939 a note was read out to the Polish ambassador Wacław Grzybowski in Moscow. It said that the Polish state had ceased to exist and that the Soviet Union had to protect Ukrainians and Belarusians. The ambassador refused to accept it. At dawn two army groups with at least 450,000 soldiers crossed the border.\n\nHardly any units except the border guards stood on the eastern frontier. Marshal Edward Rydz-Śmigły told his troops to fight only in self-defence and to escape to Romania or Hungary. There was fighting all the same, for example in Grodno. More than 200,000 Polish soldiers were taken prisoner by the Soviets."
+      },
+      "significance": {
+        "de": "Der Einmarsch folgte dem geheimen Protokoll vom August und nahm Polen jede Möglichkeit zu längerem Widerstand. Im Frühjahr 1940 ermordete die sowjetische Geheimpolizei bei Katyn und an anderen Orten rund 22.000 Polen, darunter viele kriegsgefangene Offiziere.",
+        "en": "The invasion followed the secret protocol of August and took away any chance of prolonged Polish resistance. In spring 1940 the Soviet secret police murdered about 22,000 Poles at Katyn and other places, among them many captured officers."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:soviet-union",
+        "low": 450000,
+        "high": 1000000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "captured",
+        "of": "state:poland",
+        "low": 230000,
+        "high": 450000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "low": 3000,
+        "high": 7000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "low": 737,
+        "high": 3000,
+        "confidence": "disputed",
+        "note": {
+          "de": "737 ist die amtliche sowjetische Zahl.",
+          "en": "737 is the official Soviet figure."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      },
+      {
+        "type": "follows",
+        "to": "ww2:molotov-ribbentrop-pact"
+      }
+    ]
+  }
+}

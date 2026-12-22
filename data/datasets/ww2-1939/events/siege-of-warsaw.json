@@ -1,0 +1,123 @@
+{
+  "id": "ww2:siege-of-warsaw",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung von Warschau",
+    "en": "Siege of Warsaw",
+    "pl": "Obrona Warszawy"
+  },
+  "summary": {
+    "de": "Soldaten und Einwohner verteidigen die polnische Hauptstadt fast drei Wochen gegen Beschuss und Luftangriffe.",
+    "en": "For almost three weeks soldiers and residents defend the Polish capital against shelling and air raids."
+  },
+  "time": {
+    "start": "1939-09-08",
+    "end": "1939-09-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q182240",
+    "wikipedia": {
+      "de": "Schlacht um Warschau (1939)",
+      "en": "Siege of Warsaw (1939)",
+      "pl": "Obrona Warszawy (1939)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Warsaw_(1939)",
+      "title": "Wikipedia (en): Siege of Warsaw (1939)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Warschau_(1939)",
+      "title": "Wikipedia (de): Schlacht um Warschau (1939)"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Obrona_Warszawy_(1939)",
+      "title": "Wikipedia (pl): Obrona Warszawy (1939)"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+      "title": "Deutsches Historisches Museum, LeMO: Der Überfall auf Polen 1939"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.0083, 52.2322],
+      "name": {
+        "de": "Warschau",
+        "en": "Warsaw"
+      },
+      "radiusKm": 10
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Nachmittag des 8. September 1939 erreichten deutsche Panzer den Stadtteil Ochota. Die Verteidiger unter General Walerian Czuma schlugen diesen und einen zweiten Angriff am nächsten Tag zurück. Tausende Einwohner hatten Barrikaden gebaut und Gräben ausgehoben. Stadtpräsident Stefan Starzyński sprach der Bevölkerung täglich im Radio Mut zu.\n\nNach der Schlacht an der Bzura schloss die Wehrmacht die Stadt ein. Artillerie und Flugzeuge trafen Wohnhäuser, Krankenhäuser und das Königsschloss. Trinkwasser, Löschwasser, Lebensmittel und Medikamente fehlten. Dem schwersten Luftangriff am 25. September folgte der Sturm auf die Vorstädte. Am 28. September unterschrieb die Armeeführung die Kapitulation.",
+        "en": "On the afternoon of 8 September 1939 German tanks reached the district of Ochota. The defenders under General Walerian Czuma drove back this attack and a second one the next day. Thousands of residents had built barricades and dug trenches. The mayor, Stefan Starzyński, encouraged the population every day on the radio.\n\nAfter the battle on the Bzura the Wehrmacht surrounded the city. Artillery and aircraft hit homes, hospitals and the Royal Castle. Drinking water, water for fighting fires, food and medicine ran short. The heaviest air raid, on 25 September, was followed by an assault on the suburbs. On 28 September the army command signed the capitulation."
+      },
+      "significance": {
+        "de": "Die Belagerung kostete weit mehr Zivilisten als Soldaten das Leben. Mit Warschau verlor Polen den letzten großen Widerstandskern des Landes.",
+        "en": "The siege killed far more civilians than soldiers. With Warsaw, Poland lost the last major centre of resistance in the country."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Polish kid in the ruins of Warsaw September 1939.jpg",
+        "caption": {
+          "de": "Junge in den Trümmern von Warschau, September 1939. Der amerikanische Fotograf Julien Bryan dokumentierte die belagerte Stadt.",
+          "en": "A boy in the ruins of Warsaw, September 1939. The American photographer Julien Bryan documented the besieged city."
+        },
+        "credit": "Julien Bryan",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "low": 5000,
+        "high": 6000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Gefallene polnische Soldaten.",
+          "en": "Polish soldiers killed."
+        }
+      },
+      {
+        "measure": "victims",
+        "low": 10000,
+        "high": 25800,
+        "confidence": "disputed",
+        "note": {
+          "de": "Getötete Zivilisten. Die Angaben gehen weit auseinander.",
+          "en": "Civilians killed. Figures vary widely."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 1500,
+        "high": 1800,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "ww2:belorussian-front-axis-wilno",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Belarussische Front: Vormarsch auf Wilna",
+    "en": "Belorussian Front: advance on Wilno"
+  },
+  "summary": {
+    "de": "Der Nordflügel der Belarussischen Front erreichte in zwei Tagen Wilna.",
+    "en": "The northern wing of the Belorussian Front reached Wilno within two days."
+  },
+  "time": {
+    "start": "1939-09-17T06:00+01:00",
+    "end": "1939-09-19T16:00+01:00"
+  },
+  "salience": 3,
+  "links": {
+    "wikidata": "Q5213713",
+    "wikipedia": {
+      "ru": "Белорусский фронт (1939)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+      "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/Белорусский_фронт_(1939)",
+      "title": "Wikipedia (ru): Белорусский фронт (1939)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_order_of_battle_for_invasion_of_Poland_in_1939",
+      "title": "Wikipedia (en): Soviet order of battle for invasion of Poland in 1939"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1939-09-17T06:00+01:00",
+          "at": [27.7667, 54.8833],
+          "place": "Dokszyce",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+              "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+            }
+          ],
+          "note": {
+            "de": "8:00 Uhr Moskauer Zeit. Nur durch eine Quelle belegt.",
+            "en": "8:00 Moscow time. Supported by a single source."
+          }
+        },
+        {
+          "t": "1939-09-17T16:00+01:00",
+          "at": [27.2417, 55.0753],
+          "place": "Duniłowicze",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+              "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+            }
+          ],
+          "note": {
+            "de": "18 Uhr Moskauer Zeit. Nur durch eine Quelle belegt.",
+            "en": "18:00 Moscow time. Supported by a single source."
+          }
+        },
+        {
+          "t": "1939-09-18T05:00+01:00",
+          "at": [26.8333, 55.1167],
+          "place": "Postawy",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+              "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+            }
+          ],
+          "note": {
+            "de": "7:00 Uhr Moskauer Zeit. Nur durch eine Quelle belegt.",
+            "en": "7:00 Moscow time. Supported by a single source."
+          }
+        },
+        {
+          "t": "1939-09-18T12:00+01:00",
+          "at": [26.1667, 55.1333],
+          "place": "Święciany",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+              "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Švenčionys",
+              "title": "Wikipedia (en): Švenčionys"
+            }
+          ],
+          "note": {
+            "de": "14:00 Uhr Moskauer Zeit.",
+            "en": "14:00 Moscow time."
+          }
+        },
+        {
+          "t": "1939-09-19T16:00+01:00",
+          "at": [25.2833, 54.6833],
+          "place": "Wilno",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Польский_поход_Красной_армии_(1939)",
+              "title": "Wikipedia (ru): Польский поход Красной армии (1939)"
+            },
+            {
+              "url": "https://pl.wikipedia.org/wiki/Wilno",
+              "title": "Wikipedia (pl): Wilno"
+            },
+            {
+              "url": "https://de.wikipedia.org/wiki/Vilnius",
+              "title": "Wikipedia (de): Vilnius"
+            },
+            {
+              "url": "https://uk.wikipedia.org/wiki/Вільнюс",
+              "title": "Wikipedia (uk): Вільнюс"
+            }
+          ],
+          "note": {
+            "de": "18:00 Uhr Moskauer Zeit. Erste sowjetische Panzer erreichten die Stadt am 18. September. Angegeben ist das Ende des organisierten Widerstands.",
+            "en": "18:00 Moscow time. The first Soviet tanks reached the city on 18 September. The time given is the end of organised resistance."
+          }
+        }
+      ]
+    },
+    "parties": [
+      {
+        "actor": "formation:soviet-belorussian-front",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-invasion-front"
+      }
+    ]
+  }
+}

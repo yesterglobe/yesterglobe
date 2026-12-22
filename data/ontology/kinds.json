@@ -1,0 +1,39 @@
+{
+  "kinds": {
+    "event": { "label": { "de": "Ereignis", "en": "Event" } },
+    "event.battle": { "label": { "de": "Schlacht", "en": "Battle" }, "requires": ["place"] },
+    "event.battle.siege": { "label": { "de": "Belagerung", "en": "Siege" } },
+    "event.battle.naval": { "label": { "de": "Seegefecht", "en": "Naval battle" } },
+    "event.bombing": { "label": { "de": "Luftangriff", "en": "Air raid" }, "requires": ["place"] },
+    "event.atrocity": { "label": { "de": "Verbrechen", "en": "Atrocity" }, "requires": ["place"] },
+    "event.war": { "label": { "de": "Krieg", "en": "War" } },
+    "event.politics": { "label": { "de": "Politik", "en": "Politics" } },
+    "event.politics.treaty": { "label": { "de": "Vertrag", "en": "Treaty" } },
+    "event.politics.declaration": {
+      "label": { "de": "Kriegserklärung", "en": "Declaration of war" }
+    },
+    "event.politics.annexation": { "label": { "de": "Annexion", "en": "Annexation" } },
+    "event.politics.revolution": { "label": { "de": "Revolution", "en": "Revolution" } },
+    "event.disaster": { "label": { "de": "Katastrophe", "en": "Disaster" } },
+    "event.disaster.earthquake": { "label": { "de": "Erdbeben", "en": "Earthquake" } },
+    "event.disaster.eruption": { "label": { "de": "Vulkanausbruch", "en": "Volcanic eruption" } },
+    "event.science": {
+      "label": { "de": "Wissenschaft und Technik", "en": "Science and technology" }
+    },
+    "event.culture": { "label": { "de": "Kultur", "en": "Culture" } },
+    "operation": { "label": { "de": "Operation", "en": "Operation" } },
+    "operation.campaign": {
+      "label": { "de": "Feldzug", "en": "Campaign" },
+      "requires": ["advance"]
+    },
+    "operation.movement": {
+      "label": { "de": "Vormarsch", "en": "Movement" },
+      "requires": ["track"]
+    },
+    "actor": { "label": { "de": "Akteur", "en": "Actor" } },
+    "actor.state": { "label": { "de": "Staat", "en": "State" } },
+    "actor.formation": { "label": { "de": "Verband", "en": "Formation" } },
+    "actor.person": { "label": { "de": "Person", "en": "Person" } },
+    "story": { "label": { "de": "Erzählung", "en": "Story" }, "requires": ["story"] }
+  }
+}

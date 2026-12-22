@@ -1,0 +1,110 @@
+{
+  "id": "ww2:battle-of-hel",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Kampf um die Halbinsel Hel",
+    "en": "Battle of Hel",
+    "pl": "Obrona Helu"
+  },
+  "summary": {
+    "de": "Auf der Halbinsel Hel hält sich die polnische Marine länger als jede andere Stellung an der Küste.",
+    "en": "On the Hel peninsula the Polish navy holds out longer than any other position on the coast."
+  },
+  "time": {
+    "start": "1939-09-01",
+    "end": "1939-10-02"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q704550",
+    "wikipedia": {
+      "de": "Belagerung der Halbinsel Hel",
+      "en": "Battle of Hel",
+      "pl": "Obrona Helu"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hel",
+      "title": "Wikipedia (en): Battle of Hel"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Belagerung_der_Halbinsel_Hel",
+      "title": "Wikipedia (de): Belagerung der Halbinsel Hel"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Obrona_Helu",
+      "title": "Wikipedia (pl): Obrona Helu"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.7814, 54.6417],
+      "name": {
+        "de": "Halbinsel Hel",
+        "en": "Hel Peninsula"
+      },
+      "radiusKm": 20
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die schmale Halbinsel vor der Danziger Bucht war ein befestigter Stützpunkt der polnischen Marine. Etwa 2.800 bis 3.000 Mann unter Włodzimierz Steyer verteidigten sie. Seit dem 1. September 1939 wurde Hel aus der Luft angegriffen, später auch von Kriegsschiffen beschossen. Die polnische Küstenbatterie traf das Linienschiff „Schleswig-Holstein“.\n\nEnde September sprengten die Verteidiger bei Chałupy die Landverbindung mit Torpedoköpfen, um den Vormarsch aufzuhalten. Doch Nachschub gab es keinen mehr, und die Moral sank. Am 1. Oktober beschloss Flottenchef Józef Unrug aufzugeben. Am nächsten Tag wurde die Kapitulation in Sopot unterschrieben. Rund 3.600 Mann gerieten in Gefangenschaft.",
+        "en": "The narrow peninsula off the Bay of Danzig was a fortified base of the Polish navy. About 2,800 to 3,000 men under Włodzimierz Steyer defended it. From 1 September 1939 Hel was attacked from the air and later also shelled by warships. The Polish coastal battery hit the battleship Schleswig-Holstein.\n\nAt the end of September the defenders blew up the land link near Chałupy with torpedo warheads to halt the advance. But there were no more supplies, and morale was falling. On 1 October the fleet commander Józef Unrug decided to give up. The capitulation was signed in Sopot the next day. About 3,600 men were taken prisoner."
+      },
+      "significance": {
+        "de": "Mit Hel verlor Polen seine letzte Stellung an der Ostsee. Danach kämpfte nur noch die Gruppe „Polesie“ bei Kock.",
+        "en": "With Hel, Poland lost its last position on the Baltic. After that only the Polesie group near Kock was still fighting."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kapitulacja Helu002.jpg",
+        "caption": {
+          "de": "Józef Unrug (rechts) und Konteradmiral Hubert Schmundt bei der Übergabe von Hel, Oktober 1939.",
+          "en": "Józef Unrug (right) and Rear Admiral Hubert Schmundt at the surrender of Hel, October 1939."
+        },
+        "credit": "Unknown photographer, in: Jerzy Pertek, Wielkie dni małej floty",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:poland",
+        "low": 2800,
+        "high": 3000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "best": 50,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:poland",
+        "best": 3600,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      }
+    ]
+  }
+}

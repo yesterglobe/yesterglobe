@@ -1,0 +1,119 @@
+{
+  "id": "ww2:battle-of-westerplatte",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kampf um die Westerplatte",
+    "en": "Battle of Westerplatte",
+    "pl": "Obrona Westerplatte"
+  },
+  "summary": {
+    "de": "Ein deutsches Linienschiff beschießt das polnische Munitionsdepot bei Danzig. Die kleine Besatzung hält sieben Tage aus.",
+    "en": "A German battleship shells the Polish munitions depot near Danzig. The small garrison holds out for seven days."
+  },
+  "time": {
+    "start": "1939-09-01T04:47+01:00",
+    "end": "1939-09-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q533034",
+    "wikipedia": {
+      "de": "Kampf um die Westerplatte",
+      "en": "Battle of Westerplatte",
+      "pl": "Obrona Westerplatte"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Kampf_um_die_Westerplatte",
+      "title": "Wikipedia (de): Kampf um die Westerplatte"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Westerplatte",
+      "title": "Wikipedia (en): Battle of Westerplatte"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Obrona_Westerplatte",
+      "title": "Wikipedia (pl): Obrona Westerplatte"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+      "title": "Deutsches Historisches Museum, LeMO: Der Überfall auf Polen 1939"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.6714, 54.4075],
+      "name": {
+        "de": "Westerplatte, Danzig",
+        "en": "Westerplatte, Danzig"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:danzig",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Linienschiff „Schleswig-Holstein“ war angeblich zu einem Freundschaftsbesuch nach Danzig gekommen. Am 1. September 1939 eröffnete es gegen 4:47 Uhr das Feuer auf das polnische Militärdepot auf der Westerplatte. Der Sturmangriff einer Marinekompanie wurde abgewehrt, ebenso weitere Angriffe von Heer, Polizei und SS aus Danzig. Am zweiten Tag bombardierte die Luftwaffe das Gelände.\n\nDas Depot sollte eigentlich nur wenige Stunden standhalten. Unter Major Henryk Sucharski und Hauptmann Franciszek Dąbrowski kämpften etwa 200 Polen bis zum 7. September weiter. Dann kapitulierten sie, erschöpft und ohne Aussicht auf Hilfe. Der Funker Kazimierz Rasiński wurde in der Gefangenschaft ermordet, weil er die Codes nicht verriet.",
+        "en": "The battleship Schleswig-Holstein had come to Danzig on what was called a courtesy visit. On 1 September 1939 at about 4:47 it opened fire on the Polish military depot on the Westerplatte. An assault by a naval company was beaten back, as were further attacks by army, police and SS units from Danzig. On the second day the Luftwaffe bombed the site.\n\nThe depot was meant to hold for only a few hours. Under Major Henryk Sucharski and Captain Franciszek Dąbrowski, about 200 Poles fought on until 7 September. They then surrendered, exhausted and without hope of relief. The radio operator Kazimierz Rasiński was murdered in captivity because he would not reveal the codes."
+      },
+      "significance": {
+        "de": "Die Beschießung gilt oft als Beginn des Zweiten Weltkriegs. Die Westerplatte ist in Polen bis heute das bekannteste Symbol des Widerstands von 1939.",
+        "en": "The shelling is often regarded as the start of the Second World War. In Poland the Westerplatte remains the best known symbol of the resistance of 1939."
+      },
+      "note": {
+        "de": "Für den ersten Schuss werden Zeiten zwischen 4:43 und 4:48 Uhr genannt.",
+        "en": "Times between 4:43 and 4:48 are given for the first shot."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schleswig-Holstein podczas ostrzału Westerplatte.jpg",
+        "caption": {
+          "de": "Die „Schleswig-Holstein“ beschießt die Westerplatte, September 1939.",
+          "en": "The Schleswig-Holstein shelling the Westerplatte, September 1939."
+        },
+        "credit": "Unknown photographer, Instytut Pamięci Narodowej",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "low": 15,
+        "high": 20
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 30,
+        "high": 50,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzungen, amtliche Gesamtzahlen fehlen.",
+          "en": "Estimates, there are no official totals."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      }
+    ]
+  }
+}

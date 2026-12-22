@@ -1,0 +1,111 @@
+{
+  "id": "ww2:battle-of-the-bzura",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht an der Bzura",
+    "en": "Battle of the Bzura",
+    "pl": "Bitwa nad Bzurą"
+  },
+  "summary": {
+    "de": "Zwei polnische Armeen greifen überraschend an und werden dann eingeschlossen. Es ist die größte Schlacht des Feldzugs.",
+    "en": "Two Polish armies launch a surprise attack and are then surrounded. It is the largest battle of the campaign."
+  },
+  "time": {
+    "start": "1939-09-09",
+    "end": "1939-09-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q165549",
+    "wikipedia": {
+      "de": "Schlacht an der Bzura",
+      "en": "Battle of the Bzura",
+      "pl": "Bitwa nad Bzurą"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bzura",
+      "title": "Wikipedia (en): Battle of the Bzura"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_an_der_Bzura",
+      "title": "Wikipedia (de): Schlacht an der Bzura"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Bitwa_nad_Bzur%C4%85",
+      "title": "Wikipedia (pl): Bitwa nad Bzurą"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/%C3%9Cberfall_auf_Polen",
+      "title": "Wikipedia (de): Überfall auf Polen"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.3667, 52.2333],
+      "name": {
+        "de": "Kutno und die Bzura",
+        "en": "Kutno and the Bzura"
+      },
+      "radiusKm": 45
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Während die Wehrmacht auf Warschau vorrückte, stand die Armee Posen unter General Tadeusz Kutrzeba fast unberührt in ihrer Flanke. Am 9. September griff sie zusammen mit Teilen der Armee Pommerellen über die Bzura nach Süden an. Die deutsche 30. Infanteriedivision wurde etwa 20 Kilometer zurückgeworfen, die Polen nahmen Łęczyca und Piątek wieder ein.\n\nDie deutsche Führung zog daraufhin Panzer und Flugzeuge von der Front vor Warschau ab und schloss die beiden Armeen ein. Ab dem 16. September griffen Hunderte Flugzeuge die zusammengedrängten Truppen an. Nur ein Teil schlug sich durch den Wald von Kampinos nach Warschau und Modlin durch.",
+        "en": "While the Wehrmacht advanced on Warsaw, the Poznań Army under General Tadeusz Kutrzeba stood almost untouched on its flank. On 9 September, together with parts of the Pomeranian Army, it attacked south across the Bzura. The German 30th Infantry Division was thrown back about 20 kilometres, and the Poles retook Łęczyca and Piątek.\n\nThe German command then pulled tanks and aircraft away from Warsaw and surrounded the two armies. From 16 September hundreds of aircraft attacked the crowded troops. Only part of them fought their way through the Kampinos forest to Warsaw and Modlin."
+      },
+      "significance": {
+        "de": "Der Angriff verschaffte Warschau Zeit. Mit der Niederlage verlor Polen aber die stärksten Verbände, die ihm im Westen geblieben waren.",
+        "en": "The attack gained time for Warsaw. With the defeat, however, Poland lost the strongest forces it still had in the west."
+      },
+      "note": {
+        "de": "Einzelne polnische Darstellungen setzen das Ende der Kämpfe erst auf den 22. September an.",
+        "en": "Some Polish accounts place the end of the fighting as late as 22 September."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Piechota niemiecka forsuje Bzurę (2-34).jpg",
+        "caption": {
+          "de": "Deutsche Infanterie überquert die Bzura auf einer Behelfsbrücke, September 1939. Aufnahme der deutschen Bildpropaganda.",
+          "en": "German infantry crossing the Bzura on a makeshift bridge, September 1939. German propaganda photograph."
+        },
+        "credit": "Narodowe Archiwum Cyfrowe, 2-34",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:poland",
+        "best": 170000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "best": 20000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      }
+    ]
+  }
+}

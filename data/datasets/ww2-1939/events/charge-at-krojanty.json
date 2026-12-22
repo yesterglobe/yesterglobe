@@ -1,0 +1,85 @@
+{
+  "id": "ww2:charge-at-krojanty",
+  "kind": "event.battle",
+  "title": {
+    "de": "Gefecht bei Krojanty",
+    "en": "Charge at Krojanty",
+    "pl": "Szarża pod Krojantami"
+  },
+  "summary": {
+    "de": "Polnische Ulanen greifen deutsche Infanterie an. Daraus macht die Propaganda die Legende von Reitern gegen Panzer.",
+    "en": "Polish lancers charge German infantry. Propaganda turns it into the legend of horsemen against tanks."
+  },
+  "time": "1939-09-01T19:00+01:00",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q469416",
+    "wikipedia": {
+      "de": "Gefecht bei Krojanty",
+      "en": "Charge at Krojanty",
+      "pl": "Bitwa pod Krojantami"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Charge_at_Krojanty",
+      "title": "Wikipedia (en): Charge at Krojanty"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Gefecht_bei_Krojanty",
+      "title": "Wikipedia (de): Gefecht bei Krojanty"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Bitwa_pod_Krojantami",
+      "title": "Wikipedia (pl): Bitwa pod Krojantami"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.6536, 53.7119],
+      "name": {
+        "de": "Krojanty",
+        "en": "Krojanty"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 1. September 1939 sollten zwei Schwadronen des 18. Ulanenregiments den Rückzug polnischer Infanterie zur Brda decken. Etwa 250 Reiter überraschten bei Krojanty ein rastendes deutsches Infanteriebataillon und trieben es zunächst auseinander. Dann gerieten sie in das Maschinengewehrfeuer von Panzerspähwagen. Ihr Kommandeur, Oberst Kazimierz Mastalerz, fiel. Der deutsche Vormarsch kam für diesen Abend zum Stehen.\n\nAm nächsten Tag sahen Kriegsberichterstatter das Schlachtfeld mit toten Pferden und inzwischen eingetroffenen Panzern. Daraus entstand die Geschichte, polnische Kavallerie habe mit Lanzen Panzer angegriffen. Das ist falsch. Panzer wurden bei Krojanty nicht attackiert.",
+        "en": "On the evening of 1 September 1939 two squadrons of the 18th Lancer Regiment were to cover the retreat of Polish infantry to the river Brda. Near Krojanty about 250 riders surprised a resting German infantry battalion and at first scattered it. They then came under machine-gun fire from armoured cars. Their commander, Colonel Kazimierz Mastalerz, was killed. The German advance halted for that evening.\n\nThe next day war correspondents saw the field with dead horses and with tanks that had since arrived. This gave rise to the story that Polish cavalry had attacked tanks with lances. It is false. No tanks were charged at Krojanty."
+      },
+      "significance": {
+        "de": "Die deutsche Propaganda nutzte die Legende, um die polnische Armee als rückständig darzustellen. Sie hielt sich nach dem Krieg noch jahrzehntelang.",
+        "en": "German propaganda used the legend to portray the Polish army as backward. It persisted for decades after the war."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:poland",
+        "best": 75,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die polnische Wikipedia nennt rund 25 Tote und 50 Verwundete, andere Darstellungen etwa ein Drittel der Reiter.",
+          "en": "Polish Wikipedia gives about 25 dead and 50 wounded, other accounts about a third of the riders."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-poland"
+      }
+    ]
+  }
+}
