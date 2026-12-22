@@ -120,14 +120,15 @@ function Interface() {
   }, [atlas, mode.type, selection]);
 
   useEffect(() => {
-    if (mode.type === 'intro') return;
+    // Until then the address still holds what the visitor asked for.
+    if (!ready || mode.type === 'intro') return;
     const timer = setInterval(() => {
       const { start, end } = atlas.window.get();
       if (!atlas.clock.moving && !atlas.map.isMoving())
         permalink.write(atlas, toIso(atlas.clock.now), end - start);
     }, 700);
     return () => clearInterval(timer);
-  }, [atlas, mode.type]);
+  }, [atlas, ready, mode.type]);
 
   useKeys(mode.type === 'explore' && dialog === null, () => setDialog('search'));
   const exitStory = useCallback(() => setMode({ type: 'explore' }), []);
