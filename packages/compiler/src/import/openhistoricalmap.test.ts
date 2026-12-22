@@ -1,6 +1,6 @@
 import type { Territory } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { handOver } from './openhistoricalmap.ts';
+import { giveWay, handOver } from './openhistoricalmap.ts';
 
 const box = (
   entity: string,
@@ -73,5 +73,19 @@ describe('handing over an area', () => {
       ['land', '1940-06-25', '1941-01-01', 1, 4],
       ['west', '1940-06-25', '1941-01-01', 0, 1],
     ]);
+  });
+});
+
+describe('two states drawn over each other', () => {
+  it('ends one where the other begins', () => {
+    const features = [
+      box('east', [3, 9], '1941-04-20', null),
+      box('west', [0, 4], '1941-04-20', null),
+      box('east', [2, 9], '1930', '1941-04-20'),
+    ];
+    for (const [i, f] of features.entries()) f.properties.source = `https://example.org/${i}`;
+    giveWay(features, '1', 'east');
+    const xs = features[1]?.geometry.coordinates.flat(2).map(([x]) => x ?? 0) ?? [];
+    expect([Math.min(...xs), Math.max(...xs)]).toEqual([0, 3]);
   });
 });

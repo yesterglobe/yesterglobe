@@ -1,11 +1,23 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1941-04-06",
+  "to": "1941-06-22",
   "include": [2704750],
   "exclude": [2694422, 2694430, 2839234, 2862597],
   "toleranceDegrees": 0.004,
   "dates": {
+    "2692357": {
+      "from": "1941-04-18",
+      "because": "The military commander took over on 22 April 1941, German troops had held the area since the surrender."
+    },
+    "2692713": {
+      "from": "1941-04-18",
+      "because": "The state was proclaimed on 10 April 1941. The map shows it from the end of the fighting, because Yugoslavia existed until then."
+    },
+    "2695478": {
+      "from": "1941-04-20",
+      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+    },
     "2696299": {
       "to": "1940-06-25",
       "because": "The armistice was signed on 22 June and took effect on 25 June 1940."
@@ -14,9 +26,39 @@
       "to": "1940-07-21",
       "because": "Latvia was occupied on 17 June but became a Soviet republic on 21 July 1940."
     },
+    "2704713": {
+      "to": "1941-04-18",
+      "because": "The source already shows northern Slovenia as German while Yugoslavia was still fighting."
+    },
+    "2704717": {
+      "from": "1941-04-18",
+      "because": "The source already shows northern Slovenia as German while Yugoslavia was still fighting."
+    },
+    "2747831": {
+      "to": "1941-06-22",
+      "because": "The source ends the kingdom with the attack on 6 April. It surrendered on 18 April 1941, from then on the handovers below say who held which part."
+    },
     "2848250": {
       "to": "1940-07-21",
       "because": "The source shows the republic and the Soviet republic at the same time."
+    },
+    "2855603": {
+      "to": "1941-04-20",
+      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+    },
+    "2873762": {
+      "to": "1941-04-20",
+      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+    },
+    "2920398": {
+      "from": "1941-04-20",
+      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+    }
+  },
+  "overlaps": {
+    "2695478": {
+      "with": "greece",
+      "because": "The source draws central Macedonia with Salonika as Greek and as Bulgarian at the same time. It was the German zone."
     }
   },
   "handovers": [
@@ -48,7 +90,7 @@
         "en": "German-occupied Denmark"
       },
       "from": "1940-04-09",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
     },
     {
@@ -71,7 +113,7 @@
         "en": "German-occupied Netherlands"
       },
       "from": "1940-05-15",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://de.wikipedia.org/wiki/Reichskommissariat_Niederlande"
     },
     {
@@ -83,7 +125,7 @@
         "en": "German-occupied Norway"
       },
       "from": "1940-06-10",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://de.wikipedia.org/wiki/Norwegen_unter_deutscher_Besatzung"
     },
     {
@@ -108,7 +150,7 @@
         "en": "German-occupied France"
       },
       "from": "1940-06-25",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://www.data.gouv.fr/datasets/ligne-de-demarcation"
     },
     {
@@ -119,7 +161,7 @@
         "en": "German-occupied Guernsey"
       },
       "from": "1940-06-30",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -130,8 +172,101 @@
         "en": "German-occupied Jersey"
       },
       "from": "1940-07-01",
-      "until": "1941-04-06",
+      "until": "1941-06-22",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
+    },
+    {
+      "area": "yugoslavia",
+      "within": [18, 45, 20.5, 46.4],
+      "without": ["german-reich", "italy", "croatia", "serbia-occupied"],
+      "to": "hungary",
+      "name": {
+        "de": "Ungarisch besetztes Jugoslawien",
+        "en": "Hungarian-occupied Yugoslavia"
+      },
+      "from": "1941-04-18",
+      "until": "1941-06-22",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+    },
+    {
+      "area": "yugoslavia",
+      "within": [15.8, 46.2, 17.4, 47],
+      "without": ["german-reich", "italy", "croatia", "serbia-occupied"],
+      "to": "hungary",
+      "name": {
+        "de": "Ungarisch besetztes Jugoslawien",
+        "en": "Hungarian-occupied Yugoslavia"
+      },
+      "from": "1941-04-18",
+      "until": "1941-06-22",
+      "source": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+    },
+    {
+      "area": "yugoslavia",
+      "without": ["german-reich", "italy", "croatia", "serbia-occupied"],
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Jugoslawien",
+        "en": "German-occupied Yugoslavia"
+      },
+      "from": "1941-04-18",
+      "until": "1941-04-20",
+      "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
+    },
+    {
+      "area": "yugoslavia",
+      "without": ["german-reich", "italy", "croatia", "serbia-occupied", "bulgaria"],
+      "to": "italy",
+      "name": {
+        "de": "Italienisch besetztes Jugoslawien",
+        "en": "Italian-occupied Yugoslavia"
+      },
+      "from": "1941-04-20",
+      "until": "1941-06-07",
+      "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
+    },
+    {
+      "area": "yugoslavia",
+      "without": [
+        "german-reich",
+        "italy",
+        "croatia",
+        "serbia-occupied",
+        "bulgaria",
+        "albania-italian"
+      ],
+      "to": "italy",
+      "name": {
+        "de": "Italienisch besetztes Montenegro",
+        "en": "Italian-occupied Montenegro"
+      },
+      "from": "1941-06-07",
+      "until": "1941-06-22",
+      "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
+    },
+    {
+      "area": "greece",
+      "within": "greece-without-crete.geojson",
+      "to": "german-reich",
+      "name": {
+        "de": "Besetztes Griechenland",
+        "en": "Occupied Greece"
+      },
+      "from": "1941-04-30",
+      "until": "1941-06-22",
+      "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+    },
+    {
+      "area": "greece",
+      "within": [23, 34.5, 27, 36],
+      "to": "german-reich",
+      "name": {
+        "de": "Besetztes Kreta",
+        "en": "Occupied Crete"
+      },
+      "from": "1941-06-01",
+      "until": "1941-06-22",
+      "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     }
   ],
   "entities": {
@@ -439,6 +574,16 @@
       "key": "iraq",
       "de": "Irak",
       "en": "Iraq"
+    },
+    "Q153128": {
+      "key": "croatia",
+      "de": "Unabhängiger Staat Kroatien",
+      "en": "Independent State of Croatia"
+    },
+    "Q701914": {
+      "key": "serbia-occupied",
+      "de": "Deutsch besetztes Serbien",
+      "en": "German-occupied Serbia"
     }
   }
 }
