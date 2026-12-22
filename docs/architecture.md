@@ -136,6 +136,8 @@ The store, the API and the search need no change, because they pass components t
 ## Limits known today
 
 - Borders before about 1800 are rough by nature, and `borders-world` simplifies them further.
+- `borders-world` knows only years, so a change shows on 1 January. Where that would tell something wrong,
+  `years.json` next to it names the day, for the whole world at once. So far 1940 and 1941 have one.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need

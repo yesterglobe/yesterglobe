@@ -13,6 +13,7 @@ import {
 } from '@atlas/format';
 import polylabel from 'polylabel';
 import { topology } from 'topojson-server';
+import { z } from 'zod';
 import { type Polygon, pointInPolygon, type Ring, ringArea, samePoint } from '../geo/rings.ts';
 import type { Atlas } from '../load.ts';
 import { download } from '../net.ts';
@@ -188,12 +189,14 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
         : path.join(DATASETS_DIR, dataset.id, content.path);
       const bytes = await readFile(file);
       const names = await readNames(path.join(DATASETS_DIR, dataset.id));
+      const years = await readYears(path.join(DATASETS_DIR, dataset.id));
       const text = (file.endsWith('.zip') ? readFirstZipEntry(bytes) : bytes).toString('utf8');
       const { features } = JSON.parse(text) as GeoJSON.FeatureCollection<
         GeoJSON.Polygon | GeoJSON.MultiPolygon
       >;
       for (const feature of features) {
-        const row = content.adapter === 'cliopatria' ? fromCliopatria(feature) : fromAtlas(feature);
+        const row =
+          content.adapter === 'cliopatria' ? fromCliopatria(feature, years) : fromAtlas(feature);
         if (!row) continue;
         const polygons = snap(feature.geometry);
         if (polygons.length === 0) continue;
@@ -214,6 +217,21 @@ async function readNames(folder: string): Promise<Record<string, Record<string, 
   return Object.assign({}, ...read);
 }
 
+/**
+ * A source that knows only years shows for all of 1941 what was true after the spring. Here
+ * stands the day from which its picture of a year holds. Until then the year before stays.
+ */
+const Years = z.record(
+  z.string().regex(/^-?\d+$/),
+  z.object({ from: z.string(), because: z.string(), source: z.url() }),
+);
+export type Years = z.infer<typeof Years>;
+
+async function readYears(folder: string): Promise<Years> {
+  const file = path.join(folder, 'years.json');
+  return existsSync(file) ? Years.parse(JSON.parse(await readFile(file, 'utf8'))) : {};
+}
+
 type RowHead = Omit<TerritoryRow, 'dataset' | 'polygons'>;
 
 function fromAtlas(feature: GeoJSON.Feature): RowHead {
@@ -229,7 +247,7 @@ function fromAtlas(feature: GeoJSON.Feature): RowHead {
 const FUTURE = fromGregorian(2100);
 
 /** Years are inclusive and count 1 BCE as -1. Names in brackets are alliances, not territories. */
-function fromCliopatria(feature: GeoJSON.Feature): RowHead | null {
+export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): RowHead | null {
   const p = feature.properties as {
     Name: string;
     FromYear: number;
@@ -237,6 +255,10 @@ function fromCliopatria(feature: GeoJSON.Feature): RowHead | null {
     Wikidata: string;
   };
   if (p.Name.startsWith('(')) return null;
+  const begin = (year: number) => {
+    const day = years[year]?.from;
+    return day ? parseDate(day).earliest : fromCivil(year);
+  };
   const astronomical = (year: number) => (year < 0 ? year + 1 : year);
   return {
     entity: p.Name.toLowerCase()
@@ -245,8 +267,8 @@ function fromCliopatria(feature: GeoJSON.Feature): RowHead | null {
       .replace(/^-|-$/g, ''),
     name: { de: p.Name, en: p.Name },
     ...(p.Wikidata ? { wikidata: p.Wikidata } : {}),
-    from: fromCivil(astronomical(p.FromYear)),
-    to: fromCivil(astronomical(p.ToYear) + 1),
+    from: begin(astronomical(p.FromYear)),
+    to: begin(astronomical(p.ToYear) + 1),
   };
 }
 

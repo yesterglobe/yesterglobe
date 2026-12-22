@@ -53,9 +53,10 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 
 ## Correct a border
 
-- **Europe from 1936 to 1940** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
+- **Europe from 1936 to April 1941** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
+- **A border changes on the wrong day?** Cliopatria knows only whole years. The day from which its picture of a year holds is written in `data/datasets/borders-world/years.json`, with a reason and a source.
 
 ## Correct an imported event
 
