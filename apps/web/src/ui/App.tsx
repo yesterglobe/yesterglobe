@@ -126,7 +126,7 @@ function Interface() {
 
   useKeys(mode.type === 'explore' && dialog === null, () => setDialog('search'));
   const exitStory = useCallback(() => setMode({ type: 'explore' }), []);
-  const { stories } = atlas.manifest;
+  const { stories, legal } = atlas.manifest;
 
   return (
     <div
@@ -191,6 +191,11 @@ function Interface() {
             </button>
             {stories.length > 0 && <Aloud />}
           </div>
+          {legal && (
+            <a className="legal" href={`${legal}?lang=${locale}`}>
+              {t.legal}
+            </a>
+          )}
         </main>
       )}
       <div className="foot">

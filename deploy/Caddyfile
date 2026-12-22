@@ -1,0 +1,23 @@
+{
+	# Visitors stay unknown: there is no access log, and errors are written down without them.
+	log {
+		format filter {
+			request>remote_ip delete
+			request>remote_port delete
+			request>client_ip delete
+			request>headers delete
+		}
+	}
+}
+
+{$DOMAIN} {
+	header Strict-Transport-Security max-age=31536000
+	reverse_proxy atlas:4180 {
+		# An update takes a few seconds. Visitors wait for it instead of seeing an error.
+		lb_try_duration 30s
+	}
+}
+
+{$REDIRECTS} {
+	redir https://{$DOMAIN}{uri} permanent
+}

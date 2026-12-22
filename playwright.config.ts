@@ -26,7 +26,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'node apps/api/src/main.ts',
-    env: { PORT: String(PORT) },
+    env: { PORT: String(PORT), ATLAS_OPERATOR: 'deploy/config/operator.example.json' },
     url: `http://localhost:${PORT}/v1/manifest`,
     reuseExistingServer: false,
   },

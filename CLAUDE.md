@@ -9,6 +9,7 @@ work on that part:
 - [docs/architecture.md](docs/architecture.md): the parts, what each may know, how to extend them
 - [docs/data-format.md](docs/data-format.md): records, dates, components
 - [CONTRIBUTING.md](CONTRIBUTING.md): rules for content, recording a story
+- [docs/hosting.md](docs/hosting.md): the image, the server, legal notice and privacy
 - [docs/adr](docs/adr): why it is built this way. Do not undo a decision without a new record
 - [docs/roadmap.md](docs/roadmap.md): what could come next
 
@@ -49,6 +50,7 @@ npx playwright test -g "phone"           # one of them
 | `apps/web/src/engine` | Clock, camera, WebGL layers. No React                 | chronology, format                                  |
 | `apps/web/src/ui`     | React, texts in `i18n.ts`, all styles in `style.css`  | engine, voice, chronology, format, speech. No WebGL |
 | `apps/web/src/voice`  | Reading stories aloud                                 | chronology, speech                                  |
+| `deploy`              | Docker Compose, Caddy and the setup of a server       |                                                     |
 | `data/datasets`       | One folder per dataset, one JSON file per record      |                                                     |
 
 Generated, never edit by hand:
@@ -112,6 +114,8 @@ as it is and ask for the recording in the pull request.
 - Named exports. Comments are short sentences that say why, not what.
 - **The browser talks to our API only**, never to another service, not even for a font
   ([ADR 7](docs/adr/0007-visitors-only-talk-to-us.md)). The browser tests fail on any other request.
+- What the site stores about visitors is promised in `apps/api/src/legal.ts`: nothing. A cookie, a log or a new
+  entry in `localStorage` changes that text too.
 - Every text in the interface is in `i18n.ts`, in both languages. A missing one is a type error.
 - A layer reads components and draws them. It does not know other layers or the interface. `Frame.still` means
   that the visitor wants less motion.

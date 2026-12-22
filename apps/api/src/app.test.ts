@@ -55,6 +55,20 @@ describe('api', () => {
     });
   });
 
+  it('has a legal page only if it knows who runs it', async () => {
+    expect((await get('/legal')).status).toBe(404);
+    expect(await (await get('/v1/manifest')).json()).toEqual({ revision: 'r1' });
+    const operator = { name: 'Ada', address: ['Town'], email: 'a@b.org' };
+    const known = createApp(
+      store as unknown as AtlasStore,
+      upstream as unknown as Upstream,
+      operator,
+    );
+    expect(await (await known.request('/v1/manifest')).json()).toMatchObject({ legal: '/legal' });
+    expect(await (await known.request('/legal')).text()).toContain('<html lang="de">');
+    expect(await (await known.request('/legal?lang=en')).text()).toContain('Legal notice');
+  });
+
   it('serves assets compressed and forever', async () => {
     const small = await get('/v1/assets/thing.bin', { 'Accept-Encoding': 'gzip, br' });
     expect(small.headers.get('Content-Encoding')).toBe('br');

@@ -3,6 +3,7 @@ import { stat } from 'node:fs/promises';
 import { Readable } from 'node:stream';
 import type { AtlasStore } from '@atlas/store';
 import { type Context, Hono } from 'hono';
+import { legalPage, type Operator } from './legal.ts';
 import type { Upstream } from './upstream.ts';
 
 const FOREVER = 'public, max-age=31536000, immutable';
@@ -12,9 +13,14 @@ const DAY = 'public, max-age=86400';
  * The HTTP surface of the atlas. Read-only: history changes through pull requests,
  * not through the API.
  */
-export function createApp(store: AtlasStore, upstream: Upstream): Hono {
+export function createApp(
+  store: AtlasStore,
+  upstream: Upstream,
+  operator: Operator | null = null,
+): Hono {
   const app = new Hono();
-  const { revision } = store.manifest();
+  const manifest = { ...store.manifest(), ...(operator ? { legal: '/legal' } : {}) };
+  const { revision } = manifest;
 
   app.onError((error, c) => {
     console.error(error);
@@ -22,7 +28,14 @@ export function createApp(store: AtlasStore, upstream: Upstream): Hono {
   });
   app.notFound((c) => c.json({ error: 'not found' }, 404));
 
-  app.get('/v1/manifest', (c) => c.json(store.manifest(), 200, { 'Cache-Control': 'no-cache' }));
+  app.get('/v1/manifest', (c) => c.json(manifest, 200, { 'Cache-Control': 'no-cache' }));
+
+  if (operator)
+    app.get('/legal', (c) =>
+      c.html(legalPage(operator, c.req.query('lang') === 'en' ? 'en' : 'de'), 200, {
+        'Cache-Control': 'no-cache',
+      }),
+    );
 
   app.get('/v1/records', (c) => {
     const from = Number(c.req.query('from'));

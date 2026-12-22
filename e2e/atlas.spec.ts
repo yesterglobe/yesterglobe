@@ -229,6 +229,33 @@ test('language and projection can be changed', async ({ page }) => {
   await expect.poll(() => page.evaluate(() => window.atlas?.flat.get())).toBe(true);
 });
 
+test('the operator and the privacy notice are one click away', async ({ page }) => {
+  await open(page);
+  await page.getByRole('link', { name: 'Impressum und Datenschutz' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Impressum und Datenschutz');
+  await expect(page.getByText('First name and surname').first()).toBeVisible();
+  await page.getByRole('link', { name: 'English' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Legal notice and privacy');
+  expect(problems).toEqual([]);
+});
+
+for (const [width, height] of [
+  [1100, 680],
+  [375, 740],
+  [375, 664],
+  [375, 553],
+] as const)
+  test(`the start page fits on a screen of ${width} by ${height}`, async ({ page }) => {
+    await page.setViewportSize({ width, height });
+    await open(page);
+    const title = await page.locator('.intro h1').boundingBox();
+    const link = await page.locator('.intro .legal').boundingBox();
+    const date = await page.locator('.date').boundingBox();
+    if (!title || !link || !date) throw new Error('Something is missing on the start page');
+    expect(title.y).toBeGreaterThan(0);
+    expect(date.y - link.y - link.height).toBeGreaterThan(5);
+  });
+
 test.describe('on a phone', () => {
   test.use({ viewport: { width: 390, height: 844 } });
   test('details open as a sheet that can be closed', async ({ page }) => {

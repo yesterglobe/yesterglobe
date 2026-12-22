@@ -68,7 +68,8 @@ Three things are derived rather than stored:
 
 The API is read-only. It answers four questions (manifest, window, record, search) and serves
 assets. It also fetches terrain, pictures and article summaries from other services and caches them,
-so a visitor's browser never contacts a third party.
+so a visitor's browser never contacts a third party. In production the same process serves the web app,
+see [Hosting](hosting.md).
 
 The engine keeps one clock. Every frame it asks each layer to `update`, and layers that changed are
 drawn. A layer reads components and draws them; it does not know other layers or the interface. The
