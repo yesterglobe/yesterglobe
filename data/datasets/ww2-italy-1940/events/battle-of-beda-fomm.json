@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-beda-fomm",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht bei Beda Fomm",
+    "en": "Battle of Beda Fomm"
+  },
+  "summary": {
+    "de": "Eine kleine britische Truppe fährt quer durch die Wüste und schneidet der italienischen Armee den Rückweg ab.",
+    "en": "A small British force drives straight across the desert and cuts off the Italian army’s retreat."
+  },
+  "time": {
+    "start": "1941-02-05",
+    "end": "1941-02-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15310269",
+    "wikipedia": {
+      "en": "Battle of Beda Fomm"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-19.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 19, p. 358"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Australia/Bengazi/Benghazi-11.html",
+      "title": "Gavin Long, To Benghazi, Australia in the War of 1939–1945, 1952",
+      "locator": "ch. 11, p. 268–272"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Beda_Fomm",
+      "title": "Wikipedia (en): Battle of Beda Fomm"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.3086, 31.2411],
+      "name": {
+        "de": "Beda Fomm, südlich von Bengasi",
+        "en": "Beda Fomm, south of Benghazi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die italienische 10. Armee zog sich auf der Küstenstraße nach Westen zurück. Die Briten nahmen den kürzeren Weg durch die Wüste, über Steine und ohne Straße. Am 5. Februar 1941 um halb eins erreichten die ersten Panzerwagen die Straße. Kurz darauf kam die Spitze der italienischen Kolonne.\n\nZwei Tage lang versuchten die Italiener durchzubrechen, immer in kleinen Gruppen. Sie wussten nicht, wie wenige Gegner vor ihnen standen. Am Morgen des 7. Februar gaben sie auf. Ihr General Giuseppe Tellera war gefallen. Rund 20.000 Mann gingen in Gefangenschaft, darunter auch Zivilisten.",
+        "en": "The Italian 10th Army was retreating west on the coastal road. The British took the shorter way through the desert, over stones and without a road. On 5 February 1941 at half past twelve the first armoured cars reached the road. Shortly afterwards the head of the Italian column arrived.\n\nFor two days the Italians tried to break through, always in small groups. They did not know how few opponents stood in front of them. On the morning of 7 February they gave up. Their general Giuseppe Tellera had been killed. About 20,000 men went into captivity, civilians among them."
+      },
+      "note": {
+        "de": "Andere Darstellungen nennen 25.000 Gefangene.",
+        "en": "Other accounts give 25,000 prisoners."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:italy",
+        "low": 20000,
+        "high": 25000
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-taranto",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Angriff auf Tarent",
+    "en": "Attack on Taranto"
+  },
+  "summary": {
+    "de": "Zwanzig langsame Doppeldecker setzen in einer Nacht die halbe italienische Schlachtflotte außer Gefecht.",
+    "en": "In one night twenty slow biplanes put half of the Italian battle fleet out of action."
+  },
+  "time": {
+    "start": "1940-11-11",
+    "end": "1940-11-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q543255",
+    "wikipedia": {
+      "de": "Angriff auf Tarent",
+      "en": "Battle of Taranto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 236–238"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taranto",
+      "title": "Wikipedia (en): Battle of Taranto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.2075, 40.4511],
+      "name": {
+        "de": "Hafen von Tarent",
+        "en": "Taranto harbour"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Alle sechs italienischen Schlachtschiffe lagen im Hafen von Tarent, geschützt von Netzen, Ballons und Kanonen. Am Abend des 11. November 1940 starteten vom Flugzeugträger Illustrious Doppeldecker vom Typ Swordfish, 270 Kilometer entfernt. Einige warfen Leuchtbomben. Die anderen flogen so tief auf die Schiffe zu, dass sie fast das Wasser berührten, und warfen ihre Torpedos ab.\n\nDrei Schlachtschiffe wurden getroffen. Die Cavour fuhr nie wieder aufs Meer, die beiden anderen fielen für Monate aus. Mindestens 59 italienische Seeleute und zwei britische Flieger starben. Am nächsten Tag verließen die übrigen großen Schiffe den Hafen.",
+        "en": "All six Italian battleships lay in the harbour of Taranto, protected by nets, balloons and guns. On the evening of 11 November 1940 Swordfish biplanes took off from the aircraft carrier Illustrious, 270 kilometres away. Some dropped flares. The others flew towards the ships so low that they almost touched the water, and dropped their torpedoes.\n\nThree battleships were hit. The Cavour never went to sea again, and the other two were out of action for months. At least 59 Italian sailors and two British airmen died. The next day the other big ships left the harbour."
+      },
+      "significance": {
+        "de": "Zum ersten Mal hatten Flugzeuge eine Flotte im Hafen besiegt. Auch die japanische Marine sah sich den Angriff genau an, bevor sie 1941 Pearl Harbor überfiel.",
+        "en": "For the first time aircraft had defeated a fleet in harbour. The Japanese navy also studied the attack closely before it raided Pearl Harbor in 1941."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Italian battleship CONTE DI CAVOUR after the attack. Only her funnels and super-structure remain above the water.jpg",
+        "caption": {
+          "de": "Die Conte di Cavour nach dem Angriff. Nur die Aufbauten ragen aus dem Wasser.",
+          "en": "The Conte di Cavour after the attack. Only her upper works rise above the water."
+        },
+        "credit": "Imperial War Museums",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "low": 59
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 2
+      }
+    ]
+  }
+}

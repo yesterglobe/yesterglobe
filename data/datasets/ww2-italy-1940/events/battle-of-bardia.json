@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-bardia",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Bardia",
+    "en": "Battle of Bardia"
+  },
+  "summary": {
+    "de": "Australische Soldaten erobern in drei Tagen die italienische Festung an der Küste Libyens.",
+    "en": "In three days Australian soldiers take the Italian fortress on the coast of Libya."
+  },
+  "time": {
+    "start": "1941-01-03",
+    "end": "1941-01-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2426368",
+    "wikipedia": {
+      "en": "Battle of Bardia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 15, p. 284–287"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Australia/Bengazi/Benghazi-8.html",
+      "title": "Gavin Long, To Benghazi, Australia in the War of 1939–1945, 1952",
+      "locator": "ch. 8, p. 199"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bardia",
+      "title": "Wikipedia (en): Battle of Bardia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.095, 31.76],
+      "name": {
+        "de": "Bardia",
+        "en": "Bardia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für die 6. australische Division war es die erste Schlacht dieses Krieges. Vor Sonnenaufgang schoben Pioniere Sprengrohre unter den Stacheldraht und schaufelten den Panzergraben zu. Dann fuhren 23 Panzer durch die Lücke.\n\nSchon am ersten Morgen ergaben sich 8.000 Italiener, am Ende waren es Zehntausende. Mancherorts gab es heftige Kämpfe, anderswo hoben die Soldaten ohne einen Schuss weiße Fahnen. Die Angreifer verloren 456 Mann.",
+        "en": "For the 6th Australian Division it was the first battle of this war. Before sunrise engineers pushed explosive tubes under the barbed wire and shovelled the anti-tank ditch full. Then 23 tanks drove through the gap.\n\nOn the first morning 8,000 Italians surrendered, and in the end there were tens of thousands. In some places there was fierce fighting, elsewhere soldiers raised white flags without a shot. The attackers lost 456 men."
+      },
+      "note": {
+        "de": "Die Zahl der Gefangenen schwankt zwischen 36.000 und 40.000. Verluste heißt hier: Tote und Verwundete.",
+        "en": "The number of prisoners varies between 36,000 and 40,000. Losses here means dead and wounded."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bardia AWM006083.jpg",
+        "caption": {
+          "de": "Australische Soldaten in den Straßen von Bardia, 4. Januar 1941.",
+          "en": "Australian soldiers in the streets of Bardia, 4 January 1941."
+        },
+        "credit": "Australian War Memorial, 006083",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:italy",
+        "low": 36000,
+        "high": 40000
+      },
+      {
+        "measure": "casualties",
+        "of": "state:australia",
+        "best": 456
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:swordfish-to-taranto",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Doppeldecker nach Tarent",
+    "en": "Biplanes to Taranto"
+  },
+  "summary": {
+    "de": "Zwölf Swordfish starten am Abend des 11. November 1940 von der Illustrious. Eine Stunde später folgen acht weitere.",
+    "en": "On the evening of 11 November 1940 twelve Swordfish take off from the Illustrious. An hour later eight more follow."
+  },
+  "time": {
+    "start": "1940-11-11",
+    "end": "1940-11-12"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 236–237"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taranto",
+      "title": "Wikipedia (en): Battle of Taranto"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "air",
+      "path": [
+        {
+          "t": "1940-11-11T20:40+01:00",
+          "at": [19.4, 38.7],
+          "place": "HMS Illustrious",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 12, p. 236–237"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Taranto",
+              "title": "Wikipedia (en): Battle of Taranto"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1940-11-11T22:56+01:00",
+          "at": [17.2431, 40.4711],
+          "place": "Taranto",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 12, p. 236–237"
+            }
+          ],
+          "note": {
+            "de": "Gezeigt ist die erste Welle. Kurz vor elf trennten sich die Flugzeuge mit den Leuchtbomben von den anderen.",
+            "en": "The first wave is shown. Just before eleven the aircraft with the flares left the others."
+          }
+        },
+        {
+          "t": "1940-11-12T01:10+01:00",
+          "at": [19.8, 38.4],
+          "place": "HMS Illustrious",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 12, p. 236–237"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-taranto"
+      }
+    ]
+  }
+}

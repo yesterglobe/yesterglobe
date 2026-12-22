@@ -26,7 +26,7 @@ Nobody owns Yesterglobe alone. Every statement in the atlas is in a small text f
 
 - **Second sources.** Many entries on 1939 and most milestones rest on Wikipedia alone so far. If you have scholarly books at hand, this is where you can do the most.
 - **Milestones with a text of their own.** Inventions such as the battery or the light bulb have only one sentence so far.
-- **More topics.** So far Rome, the invasion of Poland, the fight for Norway, the war in the west in 1940 and the Battle of Britain are worked out. Africa, Asia and the Americas are missing.
+- **More topics.** So far Rome, the invasion of Poland, the fight for Norway, the war in the west in 1940, the Battle of Britain and Italy's war in Africa and Greece are worked out. Africa, Asia and the Americas are missing.
 - **Checking.** About 1,400 events come from Wikidata automatically. Nobody has looked at them one by one.
 
 The whole list is in the [roadmap](../../roadmap.md). Small tasks to begin with carry the label [good first issue](https://github.com/yesterglobe/yesterglobe/labels/good%20first%20issue) on GitHub.

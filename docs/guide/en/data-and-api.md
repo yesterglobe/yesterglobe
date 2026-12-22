@@ -94,7 +94,7 @@ Texts and our own data are under [CC BY 4.0](https://creativecommons.org/license
 
 > Yesterglobe (yesterglobe.org), CC BY 4.0
 
-The borders come from others. For the whole world name "Cliopatria, Seshat Global History Databank, CC BY 4.0", and for Europe from 1936 to 1940 "OpenHistoricalMap contributors". Every answer of the borders API says under `sources` what applies. Pictures come from Wikimedia Commons and have licences of their own.
+The borders come from others. For the whole world name "Cliopatria, Seshat Global History Databank, CC BY 4.0", and for Europe from 1936 to April 1941 "OpenHistoricalMap contributors". Every answer of the borders API says under `sources` what applies. Pictures come from Wikimedia Commons and have licences of their own.
 
 ## Be fair
 

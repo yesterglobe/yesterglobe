@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:julia-division-in-the-pindus",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Division Julia im Pindos",
+    "en": "The Julia division in the Pindus"
+  },
+  "summary": {
+    "de": "Die Alpendivision zieht durch das Gebirge bis Vovousa. Metsovo erreicht sie nie. Dann muss sie zurück nach Albanien.",
+    "en": "The Alpine division marches through the mountains as far as Vovousa. It never reaches Metsovo. Then it has to go back to Albania."
+  },
+  "time": {
+    "start": "1940-10-28",
+    "end": "1940-11-10"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+      "title": "Wikipedia (en): Battle of Pindus"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+      "title": "Wikipedia (en): Greco-Italian War"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 233"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:italy",
+      "means": "army",
+      "path": [
+        {
+          "t": "1940-10-28T06:00+02:00",
+          "at": [20.6833, 40.3333],
+          "place": "Ersekë",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+              "title": "Wikipedia (en): Greco-Italian War"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Division marschierte in fünf Kolonnen. Gezeigt ist ein vereinfachter Weg.",
+            "en": "The division marched in five columns. A simplified route is shown."
+          }
+        },
+        {
+          "t": "1940-10-31",
+          "at": [21.0667, 40.1],
+          "place": "Samarina",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+              "title": "Wikipedia (en): Battle of Pindus"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1940-11-02",
+          "at": [21.05, 39.9333],
+          "place": "Vovousa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Greco-Italian_War",
+              "title": "Wikipedia (en): Greco-Italian War"
+            }
+          ]
+        },
+        {
+          "t": "1940-11-04",
+          "at": [21.05, 39.9333],
+          "place": "Vovousa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+              "title": "Wikipedia (en): Battle of Pindus"
+            }
+          ]
+        },
+        {
+          "t": "1940-11-10",
+          "at": [20.7667, 40.6167],
+          "place": "Korça",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Pindus",
+              "title": "Wikipedia (en): Battle of Pindus"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-pindus"
+      }
+    ]
+  }
+}

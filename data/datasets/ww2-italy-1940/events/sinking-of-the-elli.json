@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-elli",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Versenkung der Elli",
+    "en": "The sinking of the Elli"
+  },
+  "summary": {
+    "de": "An einem hohen Feiertag versenkt ein italienisches U-Boot einen griechischen Kreuzer, mitten im Frieden.",
+    "en": "On a major religious holiday an Italian submarine sinks a Greek cruiser, in the middle of peace."
+  },
+  "time": "1940-08-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q637886",
+    "wikipedia": {
+      "en": "Greek cruiser Elli (1912)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greek_cruiser_Elli_(1912)",
+      "title": "Wikipedia (en): Greek cruiser Elli (1912)"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-12.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 12, p. 223"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.1508, 37.5358],
+      "name": {
+        "de": "Tinos",
+        "en": "Tinos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 15. August 1940 feierten viele Menschen auf der Insel Tinos Mariä Entschlafung. Der Kreuzer Elli lag zu Ehren des Festes vor Anker. Um 8:25 Uhr traf ihn ein Torpedo. Neun Seeleute starben, 24 wurden verletzt. Weitere Torpedos verfehlten zwei Passagierschiffe und trafen die Hafenmauer.\n\nAus den Resten der Torpedos ließ sich erkennen, dass sie aus Italien stammten. Die Regierung in Athen erklärte trotzdem, das U-Boot sei unbekannt. Sie wollte Italien keinen Anlass zum Krieg geben. Die Menschen im Land ahnten, wer es war.",
+        "en": "On 15 August 1940 many people on the island of Tinos were celebrating the Dormition of Mary. The cruiser Elli lay at anchor in honour of the feast. At 8:25 a torpedo hit it. Nine sailors died and 24 were injured. More torpedoes missed two passenger ships and hit the harbour wall.\n\nThe remains of the torpedoes showed that they came from Italy. The government in Athens still declared that the submarine was unknown. It did not want to give Italy a reason for war. The people of the country knew well enough who it was."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cruiser Elli.jpg",
+        "caption": {
+          "de": "Der griechische Kreuzer Elli vor dem Krieg.",
+          "en": "The Greek cruiser Elli before the war."
+        },
+        "credit": "Hellenic Navy History Service",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:greece",
+        "best": 9
+      }
+    ]
+  }
+}

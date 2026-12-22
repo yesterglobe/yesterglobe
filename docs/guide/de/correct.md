@@ -53,9 +53,10 @@ Fronten zeichnet niemand von Hand. Der Atlas berechnet sie aus Orten und dem Tag
 
 ## Eine Grenze korrigieren
 
-- **Europa von 1936 bis 1940** stammt aus [OpenHistoricalMap](https://www.openhistoricalmap.org). Am besten verbesserst du sie dort, dann haben alle etwas davon.
+- **Europa von 1936 bis April 1941** stammt aus [OpenHistoricalMap](https://www.openhistoricalmap.org). Am besten verbesserst du sie dort, dann haben alle etwas davon.
 - **Alle anderen Zeiten** stammen aus [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Auch dort sind Hinweise willkommen.
 - **Der Name eines Staates** ist falsch übersetzt? Das ändern wir hier, in `data/datasets/borders-world/names.json`.
+- **Eine Grenze wechselt am falschen Tag?** Cliopatria kennt nur ganze Jahre. Ab welchem Tag das Bild eines Jahres gilt, steht in `data/datasets/borders-world/years.json`, mit Grund und Quelle.
 
 ## Ein übernommenes Ereignis korrigieren
 
