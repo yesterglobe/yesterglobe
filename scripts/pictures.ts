@@ -78,6 +78,13 @@ const ITALY: Scene = {
   zoom: 4.3,
   pitch: 25,
 };
+const BALKANS: Scene = {
+  t: fromCivil(1941, 5, 20) + 0.33,
+  span: 40,
+  center: [22, 38.6],
+  zoom: 4.8,
+  pitch: 25,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -110,6 +117,11 @@ const STORIES = {
     scene: ITALY,
     de: ['Mussolinis eigener Krieg', '1940–1941'],
     en: ['Mussolini’s own war', '1940–1941'],
+  },
+  'ww2-the-detour-to-the-south': {
+    scene: BALKANS,
+    de: ['Der Umweg nach Süden', '1941'],
+    en: ['The detour to the south', '1941'],
   },
 } as const;
 
@@ -171,6 +183,11 @@ function cards(): Map<string, Card> {
     scene: ITALY,
     title: l === 'de' ? 'Italiens Krieg' : 'Italy’s war',
     line: l === 'de' ? 'Afrika und Griechenland, 1940–1941' : 'Africa and Greece, 1940–1941',
+  }));
+  both('topic-ww2-spring-1941', (l) => ({
+    scene: BALKANS,
+    title: l === 'de' ? 'Frühjahr 1941' : 'Spring 1941',
+    line: l === 'de' ? 'Balkan, Kreta und Afrika' : 'The Balkans, Crete and Africa',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

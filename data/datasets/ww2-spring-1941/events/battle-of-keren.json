@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-keren",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht von Keren",
+    "en": "Battle of Keren"
+  },
+  "summary": {
+    "de": "Fast acht Wochen lang kämpfen indische und britische Soldaten um eine Schlucht in den Bergen von Eritrea. Danach ist der Weg ans Rote Meer frei.",
+    "en": "For almost eight weeks Indian and British soldiers fight for a gorge in the mountains of Eritrea. After that the way to the Red Sea is open."
+  },
+  "time": {
+    "start": "1941-02-03",
+    "end": "1941-03-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1970005",
+    "wikipedia": {
+      "de": "Schlacht von Keren",
+      "en": "Battle of Keren"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/India/EAfrica/EAfrica-8.html",
+      "title": "Bisheshwar Prasad (ed.), East African Campaign, 1940–41, Official History of the Indian Armed Forces in the Second World War, 1963",
+      "locator": "ch. 8, p. 120–121"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-23.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 23, p. 439"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Keren",
+      "title": "Wikipedia (en): Battle of Keren"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [38.4581, 15.7778],
+      "name": {
+        "de": "Keren, Eritrea",
+        "en": "Keren, Eritrea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nur eine Straße führte vom Westen Eritreas hinauf zur Hauptstadt Asmara. Bei Keren ging sie durch die enge Dongolaas-Schlucht. Auf den Bergen links und rechts lagen italienische Truppen und Soldaten aus den Kolonien, zusammen über 30.000 Mann.\n\nZwei indische Divisionen griffen an. Die ersten Angriffe im Februar scheiterten. Ab dem 15. März kletterten die Soldaten wieder die Hänge hinauf, bei großer Hitze und unter Beschuss von oben. Als Pioniere die gesprengte Straße geräumt hatten, fuhren Panzer durch die Schlucht. Am 27. März 1941 gaben die Italiener Keren auf.\n\nDie Briten zählten 536 Tote und 3.229 Verwundete. Die Italiener verloren nach eigenen Angaben 3.000 Tote.",
+        "en": "Only one road led from the west of Eritrea up to the capital Asmara. At Keren it passed through the narrow Dongolaas gorge. On the mountains to the left and right lay Italian troops and soldiers from the colonies, more than 30,000 men in all.\n\nTwo Indian divisions attacked. The first attacks in February failed. From 15 March the soldiers climbed the slopes again, in great heat and under fire from above. When engineers had cleared the blown-up road, tanks drove through the gorge. On 27 March 1941 the Italians gave up Keren.\n\nThe British counted 536 killed and 3,229 wounded. By their own account the Italians lost 3,000 killed."
+      },
+      "significance": {
+        "de": "Nach Keren fielen Asmara und der Hafen Massaua innerhalb von zwei Wochen. Der Seeweg durch das Rote Meer war wieder sicher.",
+        "en": "After Keren Asmara and the port of Massawa fell within two weeks. The sea route through the Red Sea was safe again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Indian troops stand next to a Cheren (Keren) signpost, May 1941.jpg",
+        "caption": {
+          "de": "Indische Soldaten an einem Wegweiser vor Keren, um Mai 1941. Italienisch hieß der Ort Cheren.",
+          "en": "Indian soldiers at a signpost near Keren, about May 1941. In Italian the place was called Cheren."
+        },
+        "credit": "Frank Hurley",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Indian-field-gun-keren.jpg",
+        "caption": {
+          "de": "Indische Soldaten an einem getarnten Geschütz vor Keren.",
+          "en": "Indian soldiers at a camouflaged gun near Keren."
+        },
+        "credit": "Library of Congress, FSA-OWI Collection",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 536,
+        "note": {
+          "de": "Britische und indische Soldaten zusammen",
+          "en": "British and Indian soldiers together"
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "best": 3000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Angabe des italienischen Generals Frusci",
+          "en": "Figure given by the Italian general Frusci"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fall-of-athens",
+  "kind": "event",
+  "title": {
+    "de": "Athen wird besetzt",
+    "en": "Athens is occupied"
+  },
+  "summary": {
+    "de": "Deutsche Motorradtruppen fahren am Morgen in die griechische Hauptstadt. Über der Akropolis weht die Hakenkreuzfahne.",
+    "en": "German motorcycle troops ride into the Greek capital in the morning. The swastika flies over the Acropolis."
+  },
+  "time": "1941-04-27",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-3.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 3, p. 111"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alexandros_Koryzis",
+      "title": "Wikipedia (en): Alexandros Koryzis"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece",
+      "title": "Wikipedia (en): Axis occupation of Greece"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7261, 37.9717],
+      "name": {
+        "de": "Akropolis, Athen",
+        "en": "Acropolis, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:greece",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Neun Tage vorher hatte sich Ministerpräsident Alexandros Koryzis erschossen. König und Regierung waren nach Kreta gegangen. Am Morgen des 27. April 1941 kamen die ersten Deutschen über die Straßen im Norden.\n\nIn Athen setzten die Besatzer eine griechische Regierung ein, die tat, was sie verlangten. Deutsche und italienische Truppen nahmen Getreide, Öl, Fahrzeuge und Rohstoffe. Im Winter hungerte die Stadt.",
+        "en": "Nine days earlier Prime Minister Alexandros Koryzis had shot himself. King and government had gone to Crete. On the morning of 27 April 1941 the first Germans came along the roads from the north.\n\nIn Athens the occupiers installed a Greek government that did what they demanded. German and Italian troops took grain, oil, vehicles and raw materials. In winter the city starved."
+      },
+      "note": {
+        "de": "Oft wird erzählt, der Wachsoldat Konstantinos Koukidis habe sich an diesem Tag mit der griechischen Fahne von der Akropolis gestürzt. Belege dafür gibt es nicht.",
+        "en": "It is often told that the guard Konstantinos Koukidis threw himself from the Acropolis with the Greek flag on this day. There is no evidence for it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-164-0357-29A, Athen, Einmarsch deutscher Truppen.jpg",
+        "caption": {
+          "de": "Deutsche Truppen in Athen, Frühjahr 1941.",
+          "en": "German troops in Athens, spring 1941."
+        },
+        "credit": "Rauch, Bundesarchiv, Bild 101I-164-0357-29A",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-greece"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:invasion-of-yugoslavia",
+  "kind": "event.war",
+  "title": {
+    "de": "Überfall auf Jugoslawien",
+    "en": "Invasion of Yugoslavia"
+  },
+  "summary": {
+    "de": "Deutschland, Italien und Ungarn überfallen Jugoslawien. Nach zwölf Tagen gibt die Armee auf, und die Sieger teilen das Land unter sich auf.",
+    "en": "Germany, Italy and Hungary invade Yugoslavia. After twelve days the army gives up, and the victors divide the country among themselves."
+  },
+  "time": {
+    "start": "1941-04-06",
+    "end": "1941-04-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q697842",
+    "wikipedia": {
+      "en": "Invasion of Yugoslavia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-2.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 2, p. 54–64"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/imt/judyugo.asp",
+      "title": "International Military Tribunal, Judgment: The Aggression against Yugoslavia and Greece, 1946"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Yugoslavia",
+      "title": "Wikipedia (en): Invasion of Yugoslavia"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-5.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 5, p. 149"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.7, 44.0],
+      "name": {
+        "de": "Jugoslawien",
+        "en": "Yugoslavia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:yugoslavia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 6. April 1941 griff Deutschland ohne Kriegserklärung an. Die jugoslawische Armee war noch nicht vollständig einberufen und stand verteilt an langen Grenzen. Deutsche Panzer kamen aus Bulgarien, Rumänien, Ungarn und Österreich. Am 12. April war Belgrad erreicht. Der König floh ins Ausland.\n\nAm 17. April unterschrieben jugoslawische Vertreter in Belgrad die bedingungslose Kapitulation. Sie galt ab dem nächsten Mittag. Die deutsche Armee zählte 151 Tote. Rund 254.000 jugoslawische Soldaten kamen in Gefangenschaft.\n\nDanach verschwand der Staat von der Karte. Deutschland, Italien, Ungarn und Bulgarien nahmen sich große Teile. Serbien wurde deutsch besetzt, und in Kroatien und Bosnien herrschte die Ustascha.",
+        "en": "On 6 April 1941 Germany attacked without a declaration of war. The Yugoslav army had not been fully called up and was spread along lengthy borders. German tanks came from Bulgaria, Romania, Hungary and Austria. By 12 April they had reached Belgrade. The king fled abroad.\n\nOn 17 April Yugoslav representatives signed the unconditional surrender in Belgrade. It took effect at noon the next day. The German army counted 151 dead. About 254,000 Yugoslav soldiers were taken prisoner.\n\nAfter that the state vanished from the map. Germany, Italy, Hungary and Bulgaria took large parts. Serbia was occupied by Germany, and in Croatia and Bosnia the Ustaše ruled."
+      },
+      "significance": {
+        "de": "Die Deutschen zogen ihre Truppen schnell wieder ab, viele Waffen blieben versteckt. Schon im Sommer 1941 begann der Aufstand gegen die Besatzer.",
+        "en": "The Germans soon withdrew their troops, and many weapons stayed hidden. As early as the summer of 1941 the uprising against the occupiers began."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1975-036-24, Jugoslawien, serbische Gefangene.jpg",
+        "caption": {
+          "de": "Gefangene jugoslawische Soldaten, April 1941.",
+          "en": "Captured Yugoslav soldiers, April 1941."
+        },
+        "credit": "Leander Gofferjé, Bundesarchiv, Bild 146-1975-036-24",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 151
+      },
+      {
+        "measure": "captured",
+        "of": "state:yugoslavia",
+        "best": 254000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

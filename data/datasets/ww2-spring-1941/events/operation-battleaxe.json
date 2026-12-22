@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-battleaxe",
+  "kind": "event.battle",
+  "title": {
+    "de": "Unternehmen Battleaxe",
+    "en": "Operation Battleaxe"
+  },
+  "summary": {
+    "de": "Die Briten wollen Tobruk befreien. Am Halfaya-Pass verlieren sie in drei Tagen fast hundert Panzer.",
+    "en": "The British want to relieve Tobruk. At the Halfaya Pass they lose almost a hundred tanks in three days."
+  },
+  "time": {
+    "start": "1941-06-15",
+    "end": "1941-06-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q682399",
+    "wikipedia": {
+      "de": "Operation Battleaxe",
+      "en": "Operation Battleaxe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Battleaxe",
+      "title": "Wikipedia (en): Operation Battleaxe"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Tobruk",
+      "title": "Wikipedia (en): Siege of Tobruk"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.1875, 31.505],
+      "name": {
+        "de": "Halfaya-Pass",
+        "en": "Halfaya Pass"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Mai war ein Geleitzug mit neuen Panzern durch das Mittelmeer gekommen. Churchill drängte General Archibald Wavell zum Angriff. Am 15. Juni 1941 fuhren die Panzer an der ägyptischen Grenze los.\n\nDie Deutschen erwarteten sie mit eingegrabenen Geschützen, darunter Flugabwehrkanonen vom Kaliber 8,8 Zentimeter. Am dritten Tag drohte die Einkesselung, und die Briten zogen sich zurück. Sie hatten 98 Panzer verloren. 122 ihrer Soldaten waren tot, auf der anderen Seite allein 93 Deutsche.\n\nChurchill setzte Wavell ab. Tobruk blieb bis November belagert.",
+        "en": "In May a convoy with new tanks had come through the Mediterranean. Churchill pressed General Archibald Wavell to attack. On 15 June 1941 the tanks set off at the Egyptian border.\n\nThe Germans were waiting for them with guns that were dug in, among them 88-millimetre anti-aircraft guns. On the third day the British were in danger of being surrounded and withdrew. They had lost 98 tanks. 122 of their soldiers were dead, on the other side 93 Germans alone.\n\nChurchill dismissed Wavell. Tobruk remained under siege until November."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "IWM-E-003660-4700-32.jpg",
+        "caption": {
+          "de": "Indische Soldaten bemalen ihren Lastwagen, 21. Juni 1941. „Hellfire Pass“ nannten die Briten den Halfaya-Pass.",
+          "en": "Indian soldiers write on their lorry, 21 June 1941. “Hellfire Pass” was the British name for the Halfaya Pass."
+        },
+        "credit": "W. G. Vanderson, Imperial War Museums, E 3660",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "PanzersJune1941.jpg",
+        "caption": {
+          "de": "Deutsche Panzer in der Wüste, kurz vor der Schlacht bei Sollum.",
+          "en": "German tanks in the desert, shortly before the battle at Sollum."
+        },
+        "credit": "Franz Selinger, Imperial War Museums, MH 5588",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 122
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 93
+      }
+    ]
+  }
+}

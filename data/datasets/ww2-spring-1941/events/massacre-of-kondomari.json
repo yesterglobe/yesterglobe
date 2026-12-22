@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:massacre-of-kondomari",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Kondomari",
+    "en": "Massacre of Kondomari"
+  },
+  "summary": {
+    "de": "Deutsche Fallschirmjäger erschießen Männer eines Dorfes auf Kreta. Ein Soldat fotografiert das Verbrechen.",
+    "en": "German paratroopers shoot men of a village on Crete. A soldier photographs the crime."
+  },
+  "time": "1941-06-02",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q568880",
+    "wikipedia": {
+      "de": "Massaker von Kondomari",
+      "en": "Massacre of Kondomari"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_of_Kondomari",
+      "title": "Wikipedia (en): Massacre of Kondomari"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.85, 35.5],
+      "name": {
+        "de": "Kondomari, Kreta",
+        "en": "Kondomari, Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:greece",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Kurt Student hatte Vergeltung befohlen, weil sich Einwohner Kretas gegen die Landung gewehrt hatten. Ermittlungen oder Gerichte sollte es nicht geben. Am 2. Juni 1941 umstellten Soldaten unter Oberleutnant Horst Trebes das Dorf und trieben alle auf den Platz. Frauen und Kinder ließen sie gehen. Eine Gruppe von Männern führten sie in einen Olivenhain und erschossen sie.\n\nDeutsche Akten nennen 23 Tote, andere Quellen rund 60. Der Fotograf Franz-Peter Weixler hielt alles fest. Nach dem Krieg schrieb er für den Prozess in Nürnberg auf, was er gesehen hatte. Seine Bilder wurden erst 1980 in einem deutschen Archiv entdeckt.",
+        "en": "General Kurt Student had ordered reprisals because people of Crete had fought back against the landing. There were to be no investigations and no courts. On 2 June 1941 soldiers under First Lieutenant Horst Trebes surrounded the village and drove everyone to the square. They let the women and children go. They led a group of men into an olive grove and shot them.\n\nGerman records give 23 dead, other sources about 60. The photographer Franz-Peter Weixler recorded everything. After the war he wrote down for the trial at Nuremberg what he had seen. His pictures were discovered in a German archive only in 1980."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-166-0525-27, Kreta, Kondomari, Erschießung von Zivilisten.jpg",
+        "caption": {
+          "de": "Männer aus Kondomari, kurz bevor deutsche Soldaten sie erschossen, 2. Juni 1941.",
+          "en": "Men of Kondomari shortly before German soldiers shot them, 2 June 1941."
+        },
+        "credit": "Franz-Peter Weixler, Bundesarchiv, Bild 101I-166-0525-27",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:greece",
+        "low": 23,
+        "high": 60,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-crete"
+      }
+    ]
+  }
+}

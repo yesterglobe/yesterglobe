@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-cape-matapan",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Seeschlacht bei Kap Matapan",
+    "en": "Battle of Cape Matapan"
+  },
+  "summary": {
+    "de": "Britische Schiffe überraschen in der Nacht drei schwere italienische Kreuzer. Mehr als 2.000 Seeleute sterben.",
+    "en": "British ships surprise three heavy Italian cruisers at night. More than 2,000 sailors die."
+  },
+  "time": {
+    "start": "1941-03-27",
+    "end": "1941-03-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q544090",
+    "wikipedia": {
+      "de": "Seeschlacht bei Kap Matapan (1941)",
+      "en": "Battle of Cape Matapan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan",
+      "title": "Wikipedia (en): Battle of Cape Matapan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mavis_Batey",
+      "title": "Wikipedia (en): Mavis Batey"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Warspite_(03)",
+      "title": "Wikipedia (en): HMS Warspite (03)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.0, 35.35],
+      "name": {
+        "de": "Mittelmeer, südwestlich von Kap Matapan",
+        "en": "Mediterranean, south-west of Cape Matapan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die italienische Flotte lief aus, um Geleitzüge nach Griechenland abzufangen. In Bletchley Park in England hatten Mavis Lever und ihre Kollegen den Funk der italienischen Marine entziffert. Deshalb wusste Admiral Andrew Cunningham, wann sie kam.\n\nAm Abend des 28. März 1941 traf ein Torpedo eines Flugzeugs den Kreuzer Pola. Er blieb liegen, und zwei weitere Kreuzer kehrten um, um ihm zu helfen. Sie hatten kein Radar. Aus nächster Nähe eröffneten drei britische Schlachtschiffe das Feuer.\n\nDie Kreuzer Pola, Zara und Fiume und zwei Zerstörer sanken. Bis zu 2.303 Seeleute starben, rund 1.000 wurden von den Alliierten gerettet. Als am Morgen Luftangriffe drohten, funkte Cunningham den Italienern, wo noch Überlebende trieben.",
+        "en": "The Italian fleet put to sea to intercept convoys to Greece. At Bletchley Park in England Mavis Lever and her colleagues had deciphered the signals of the Italian navy. That is how Admiral Andrew Cunningham knew when it was coming.\n\nOn the evening of 28 March 1941 a torpedo from an aircraft hit the cruiser Pola. It lay dead in the water, and two more cruisers turned back to help. They had no radar. Three British battleships opened fire from very close.\n\nThe cruisers Pola, Zara and Fiume and two destroyers sank. Up to 2,303 sailors died, about 1,000 were rescued by the Allies. When air attacks threatened in the morning, Cunningham radioed the Italians where survivors were still drifting."
+      },
+      "note": {
+        "de": "Mavis Lever hieß nach ihrer Heirat Mavis Batey.",
+        "en": "After her marriage Mavis Lever was called Mavis Batey."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bolzano under air torpedo attack.jpg",
+        "caption": {
+          "de": "Der italienische Kreuzer Bolzano weicht am 28. März 1941 britischen Torpedoflugzeugen aus.",
+          "en": "The Italian cruiser Bolzano dodges British torpedo aircraft on 28 March 1941."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "high": 2303,
+        "best": 2303,
+        "confidence": "approximate",
+        "note": {
+          "de": "Höchste Angabe",
+          "en": "Highest figure"
+        }
+      }
+    ]
+  }
+}

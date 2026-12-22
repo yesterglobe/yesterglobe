@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:evacuation-of-greece",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Rückzug über das Meer",
+    "en": "The evacuation of Greece"
+  },
+  "summary": {
+    "de": "Nacht für Nacht holen Schiffe die Truppen der Alliierten von griechischen Stränden. Rund 50.000 Menschen entkommen, das schwere Gerät bleibt zurück.",
+    "en": "Night after night ships fetch the Allied troops from Greek beaches. About 50,000 people escape, the heavy equipment stays behind."
+  },
+  "time": {
+    "start": "1941-04-24",
+    "end": "1941-04-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Greece",
+      "title": "Wikipedia (en): German invasion of Greece"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/ETO/East/Balkans/Campaigns/Campaigns-3.html",
+      "title": "Department of the Army, The German Campaigns in the Balkans (Spring 1941), Pamphlet 20-260, 1953",
+      "locator": "part 3, p. 107"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Corinth_Canal",
+      "title": "Wikipedia (en): Battle of the Corinth Canal"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.8, 37.5658],
+      "name": {
+        "de": "Nauplia und andere Häfen",
+        "en": "Nafplio and other ports"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "participant"
+      },
+      {
+        "actor": "state:greece",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 21. April 1941 fiel der Entschluss, Griechenland zu verlassen. Der Hafen Piräus war schon in der ersten Nacht des Krieges durch Bomben zerstört worden. Deshalb kamen die Schiffe nachts an kleine Häfen und Strände in Attika und auf der Peloponnes. Sobald es hell wurde, griff die Luftwaffe an.\n\nAm 26. April besetzten deutsche Fallschirmjäger den Kanal von Korinth, doch der größte Teil der Truppen war schon weiter südlich. Bis zum 30. April wurden rund 50.000 Soldaten abgeholt. Viele kamen nach Kreta. Bei Kalamata gerieten Tausende in Gefangenschaft, darunter Freiwillige aus Zypern und Palästina.",
+        "en": "On 21 April 1941 the decision was made to leave Greece. The port of Piraeus had been destroyed by bombs on the very first night of the war. So the ships came at night to small harbours and beaches in Attica and on the Peloponnese. As soon as it was light, the Luftwaffe attacked.\n\nOn 26 April German paratroopers took the Corinth Canal, but most of the troops were already further south. By 30 April about 50,000 soldiers had been picked up. Many were taken to Crete. At Kalamata thousands were taken prisoner, among them volunteers from Cyprus and Palestine."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Canal of korinth greece.jpg",
+        "caption": {
+          "de": "Der Kanal von Korinth heute. Am 26. April 1941 landeten hier deutsche Fallschirmjäger.",
+          "en": "The Corinth Canal today. On 26 April 1941 German paratroopers landed here."
+        },
+        "credit": "Vancouverquadra",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-greece"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:the-fleet-to-matapan",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte aus Alexandria",
+    "en": "The fleet from Alexandria"
+  },
+  "summary": {
+    "de": "Admiral Cunningham verlässt am Abend des 27. März 1941 heimlich den Hafen und trifft am nächsten Abend auf drei italienische Kreuzer.",
+    "en": "On the evening of 27 March 1941 Admiral Cunningham secretly leaves port, and on the next evening he meets three Italian cruisers."
+  },
+  "time": {
+    "start": "1941-03-27",
+    "end": "1941-03-28"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan",
+      "title": "Wikipedia (en): Battle of Cape Matapan"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1941-03-27T19:00+02:00",
+          "at": [29.8925, 31.1975],
+          "place": "Alexandria",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan",
+              "title": "Wikipedia (en): Battle of Cape Matapan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-03-28T12:20+02:00",
+          "at": [24.3, 34.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan",
+              "title": "Wikipedia (en): Battle of Cape Matapan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-03-28T22:20+02:00",
+          "at": [21.05, 35.33],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Matapan",
+              "title": "Wikipedia (en): Battle of Cape Matapan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-cape-matapan"
+      }
+    ]
+  }
+}
