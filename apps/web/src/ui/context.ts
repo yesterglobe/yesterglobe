@@ -28,4 +28,4 @@ export function translate(text: I18nText | undefined, locale: Locale): string {
 }
 
 /** Keeps "8. September", "20 Kilometer" and the like on one line. */
-const typeset = (text: string) => text.replace(/(\d\.?) (?=\p{L})/gu, '$1\u00a0');
+export const typeset = (text: string) => text.replace(/(\d\.?) (?=\p{L})/gu, '$1\u00a0');

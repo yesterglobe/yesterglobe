@@ -744,6 +744,24 @@ a:hover {
 .story .page p + p {
   margin-top: 0.7em;
 }
+.page [data-state] {
+  color: var(--ink-3);
+  transition: color 0.35s;
+}
+.page [data-state="said"] {
+  color: var(--ink-2);
+}
+.page [data-state="now"] {
+  color: var(--ink);
+}
+.page mark {
+  background: none;
+  color: inherit;
+}
+.page mark[data-now] {
+  text-decoration: underline 2px var(--red);
+  text-underline-offset: 0.18em;
+}
 .actions {
   display: flex;
   flex: none;
@@ -954,8 +972,14 @@ dialog::backdrop {
   .story h2 {
     margin: 4px 0 8px;
   }
-  .story .over {
+  .story :is(.over, .count) {
     display: none;
+  }
+  .actions {
+    flex-wrap: wrap;
+  }
+  .exit {
+    margin-left: 0;
   }
   [data-mode="intro"] .shade,
   [data-mode="story"] .shade {
@@ -964,6 +988,14 @@ dialog::backdrop {
       rgb(5 8 12 / 0.97) 34%,
       rgb(5 8 12 / 0.72) 58%,
       transparent 74%
+    );
+  }
+  [data-mode="story"] .shade {
+    background: linear-gradient(
+      to top,
+      rgb(5 8 12 / 0.97) 40%,
+      rgb(5 8 12 / 0.82) 64%,
+      transparent 80%
     );
   }
   [data-mode="intro"] .tools .group:first-child,

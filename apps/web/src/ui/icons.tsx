@@ -47,6 +47,9 @@ const PATHS: Record<string, string> = {
   expand: 'M4 12h16M7.5 8.5 4 12l3.5 3.500M16.5 8.5 20 12l-3.5 3.5',
   left: 'M14.5 5.5 8 12l6.5 6.5',
   right: 'M9.5 5.5 16 12l-6.5 6.5',
+  voice:
+    'M4 9.500v5h3.500L12.500 19V5L7.500 9.500H4ZM15.800 9a4.200 4.200 0 0 1 0 6M18.300 6.500a7.800 7.800 0 0 1 0 11',
+  mute: 'M4 9.500v5h3.500L12.500 19V5L7.500 9.500H4ZM16 9.700l4.600 4.600M20.600 9.700 16 14.300',
   link: 'M9 5H5v14h14v-4M13 5h6v6M19 5l-8.5 8.5',
 };
 const FILLED = new Set(['play', 'previous', 'next', 'dot']);

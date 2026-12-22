@@ -114,11 +114,72 @@ test('one story leads to the next', async ({ page }) => {
   await page.getByRole('button', { name: /Wie der Zweite Weltkrieg begann/ }).click();
   await page.locator('.progress button').last().click();
   await expect(page.getByRole('heading', { name: 'Ein Land wird ausgelöscht' })).toBeVisible();
+  // Play at the very end shows the last page once more.
+  await page.getByRole('button', { name: 'Anhalten' }).click();
+  await page.evaluate((later) => window.atlas?.clock.seek(later), day(1945, 1, 1));
+  await page.getByRole('button', { name: 'Abspielen' }).click();
+  await expect.poll(() => now(page)).toBeLessThan(day(1940, 1, 1));
   await page.getByRole('button', { name: 'Wie es weiterging' }).click();
   await expect(page.getByRole('heading', { name: 'Acht Monate Warten' })).toBeVisible();
   await page.locator('.progress button').nth(8).click();
   await expect(page.getByRole('heading', { name: 'Dünkirchen' })).toBeVisible();
   await expect.poll(() => now(page)).toBeGreaterThan(day(1940, 5, 26));
+});
+
+test('a story reads itself aloud and turns its pages', async ({ page }) => {
+  // The browser of the tests has no voices. This one says a sentence in a tenth of a second.
+  await page.addInitScript(() => {
+    const said: string[] = [];
+    class Utterance {
+      onstart?: () => void;
+      onend?: () => void;
+      constructor(readonly text: string) {}
+    }
+    const voices = [
+      { name: 'Far away', lang: 'de-DE', localService: false },
+      { name: 'Test', lang: 'de-DE', localService: true },
+    ];
+    const speechSynthesis = {
+      getVoices: () => voices,
+      addEventListener: () => {},
+      cancel: () => {},
+      speak: (utterance: Utterance & { voice: { name: string } }) => {
+        said.push(`${utterance.voice.name}: ${utterance.text}`);
+        setTimeout(() => utterance.onstart?.(), 10);
+        setTimeout(() => utterance.onend?.(), 100);
+      },
+    };
+    for (const [name, value] of Object.entries({
+      said,
+      speechSynthesis,
+      SpeechSynthesisUtterance: Utterance,
+    }))
+      Object.defineProperty(window, name, { value });
+  });
+  const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said);
+  await open(page);
+  await page.locator('.enter button').first().click();
+  await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
+  expect(await said()).toEqual([]);
+  await page.getByRole('button', { name: 'Vorlesen' }).click();
+  await expect(page.locator('.page [data-state="now"]')).toHaveCount(1);
+  await expect
+    .poll(said)
+    .toContain(
+      'Test: Am siebten März neunzehnhundertsechsunddreißig marschieren deutsche Truppen ins Rheinland ein.',
+    );
+  await expect(page.locator('.page')).toContainText('Am 7. März 1936 marschieren');
+
+  await page.getByRole('button', { name: 'Anhalten' }).click();
+  const sentences = (await said()).length;
+  // Not to wait for the rest of the journey through time.
+  await page.evaluate((end) => window.atlas?.clock.seek(end), day(1936, 3, 14));
+  expect(await said()).toHaveLength(sentences);
+  await page.getByRole('button', { name: 'Abspielen' }).click();
+  await expect(page.getByRole('heading', { name: 'Österreich verschwindet' })).toBeVisible();
+  expect((await said()).join()).toContain('dass ein Vertragsbruch folgenlos bleiben kann.');
+  await page.getByRole('button', { name: 'Vorlesen' }).click();
+  await expect(page.locator('.page [data-state]')).toHaveCount(0);
 });
 
 test('language and projection can be changed', async ({ page }) => {
