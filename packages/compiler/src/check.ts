@@ -1,0 +1,125 @@
+import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
+import type { CitationInput, LonLat } from '@atlas/format';
+import type { Atlas, LoadedRecord } from './load.ts';
+
+export interface Report {
+  errors: string[];
+  warnings: string[];
+}
+
+/** Rules that look at more than one file. Errors stop a build, warnings ask for a second look. */
+export function inspect(atlas: Atlas): Report {
+  const errors = [...atlas.problems];
+  const warnings: string[] = [];
+  const byId = new Map<string, LoadedRecord>();
+  for (const item of atlas.records) {
+    const twin = byId.get(item.record.id);
+    if (twin) errors.push(`${item.file}: id "${item.record.id}" is already used in ${twin.file}`);
+    byId.set(item.record.id, item);
+  }
+
+  for (const { record, dataset, file } of atlas.records) {
+    const error = (message: string) => errors.push(`${file}: ${message}`);
+    const warn = (message: string) => warnings.push(`${file}: ${message}`);
+    const refer = (id: string | undefined, from: string) => {
+      if (id && !byId.has(id)) error(`${from} points to "${id}", which does not exist`);
+    };
+    const { components } = record;
+
+    if (!atlas.kinds[record.kind])
+      error(`kind "${record.kind}" is not in data/ontology/kinds.json`);
+    for (const required of requirements(atlas, record.kind)) {
+      if (!(required in components))
+        error(`a record of kind "${record.kind}" needs the component "${required}"`);
+    }
+    if (dataset.origin === 'curated' && record.sources.length === 0)
+      error('a curated record needs a source');
+    for (const citation of citations(record)) {
+      if (!citation.source && !citation.url) error('a citation needs a source or a url');
+      if (citation.source && !atlas.sources.has(citation.source)) {
+        error(`source "${citation.source}" is not in data/sources`);
+      }
+    }
+
+    components.parties?.forEach((party) => {
+      refer(party.actor, 'parties');
+    });
+    components.relations?.forEach((relation) => {
+      refer(relation.to, 'relations');
+    });
+    components.metrics?.forEach((metric) => {
+      refer(metric.of, 'metrics');
+    });
+    components.story?.steps.forEach((step) => {
+      refer(step.focus, 'story');
+    });
+
+    const span = parseSpan(record.time);
+    const { advance, track } = components;
+    if (advance) {
+      refer(advance.actor, 'advance.actor');
+      refer(advance.against, 'advance.against');
+      for (const anchor of advance.anchors) {
+        const t = parseDate(anchor.t).earliest;
+        if (t < span.start.earliest || (span.end && t > span.end.latest)) {
+          warn(`${anchor.place} changes hands on ${anchor.t}, outside the time of the record`);
+        }
+      }
+      for (const pocket of advance.pockets) {
+        if (parseDate(pocket.fell).earliest < parseDate(pocket.encircled).earliest) {
+          error(`the pocket ${pocket.place} falls before it is encircled`);
+        }
+      }
+    }
+    if (track) {
+      refer(track.actor, 'track.actor');
+      let previous: { t: Instant; at: LonLat } | null = null;
+      for (const point of track.path) {
+        const t = parseDate(point.t).earliest;
+        if (previous && t < previous.t) error(`track goes back in time at ${point.t}`);
+        if (previous && track.means !== 'air') {
+          const speed = distanceKm(previous.at, point.at) / Math.max(1, t - previous.t);
+          const limit = track.means === 'naval' ? 1100 : 160;
+          if (speed > limit)
+            warn(`${Math.round(speed)} km per day up to ${point.place ?? point.t} seems too fast`);
+        }
+        previous = { t, at: point.at };
+      }
+    }
+  }
+  return { errors, warnings };
+}
+
+export function check(atlas: Atlas): boolean {
+  const { errors, warnings } = inspect(atlas);
+  for (const line of warnings) console.log(`warning  ${line}`);
+  for (const line of errors) console.error(`error    ${line}`);
+  const count = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+  console.log(
+    `${count(atlas.records.length, 'record')} in ${count(atlas.datasets.length, 'dataset')}, ${count(errors.length, 'error')}, ${count(warnings.length, 'warning')}`,
+  );
+  return errors.length === 0;
+}
+
+/** A kind inherits what its parents require. */
+function requirements(atlas: Atlas, kind: string): string[] {
+  const parts = kind.split('.');
+  return parts.flatMap((_, i) => atlas.kinds[parts.slice(0, i + 1).join('.')]?.requires ?? []);
+}
+
+/** Finds citations at any depth, so that new components are covered without touching this file. */
+function citations(value: unknown): CitationInput[] {
+  if (Array.isArray(value)) return value.flatMap(citations);
+  if (typeof value !== 'object' || value === null) return [];
+  return Object.entries(value).flatMap(([key, child]) =>
+    key === 'sources' && Array.isArray(child) ? (child as CitationInput[]) : citations(child),
+  );
+}
+
+export function distanceKm(a: LonLat, b: LonLat): number {
+  const rad = Math.PI / 180;
+  const h =
+    Math.sin(((b[1] - a[1]) * rad) / 2) ** 2 +
+    Math.cos(a[1] * rad) * Math.cos(b[1] * rad) * Math.sin(((b[0] - a[0]) * rad) / 2) ** 2;
+  return 12742 * Math.asin(Math.min(1, Math.sqrt(h)));
+}

@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "../../.cache/types/compiler",
+    "tsBuildInfoFile": "../../.cache/types/compiler.tsbuildinfo"
+  },
+  "include": ["src"],
+  "references": [{ "path": "../chronology" }, { "path": "../format" }, { "path": "../store" }]
+}
