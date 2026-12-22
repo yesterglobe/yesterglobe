@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const USER_AGENT = 'atlas-history/0.1 (open source history atlas)';
+const USER_AGENT = 'yesterglobe/0.1 (open source history atlas)';
 
 export interface Picture {
   /** File name on Wikimedia Commons. */

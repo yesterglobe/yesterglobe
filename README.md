@@ -1,4 +1,6 @@
-# History Atlas
+# Yesterglobe
+
+![The start page: a globe in 529 BCE](docs/images/start.jpg)
 
 An open atlas of world history. A globe, a timeline and every moment in between: borders since
 3400 BCE, wars and treaties, inventions, disasters, moving front lines and the weather of the day.
@@ -33,6 +35,8 @@ For production, `npm run build` and then `npm start` serve everything from one p
 
 September 1939 and the summer of 1940 are the showcase. They show how detailed the atlas can become for
 any other time.
+
+![The front in the west on 26 May 1940](docs/images/front-1940.jpg)
 
 ## How it fits together
 

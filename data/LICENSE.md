@@ -4,7 +4,7 @@ Every dataset names its licence in `dataset.json`. The web app shows it next to 
 
 | Folder                                                                                      | Licence                                                                         | Credit                                    |
 | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------- |
-| `datasets/ww2-1939`, `datasets/ww2-1940`, `datasets/milestones`, `ontology`, `presentation` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                       | History Atlas contributors                |
+| `datasets/ww2-1939`, `datasets/ww2-1940`, `datasets/milestones`, `ontology`, `presentation` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                       | Yesterglobe contributors                  |
 | `datasets/borders-world`                                                                    | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                       | Cliopatria, Bennett et al. 2025           |
 | `datasets/borders-europe-1936`                                                              | [CC0](https://creativecommons.org/publicdomain/zero/1.0/)                       | OpenHistoricalMap contributors            |
 | `datasets/borders-europe-1936/occupied-france.geojson`                                      | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) | Département de l'Ain, simplified          |

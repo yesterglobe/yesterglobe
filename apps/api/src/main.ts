@@ -69,5 +69,5 @@ app.get('*', async (c) => {
 });
 
 serve({ fetch: app.fetch, port: PORT, hostname: process.env.HOST ?? '127.0.0.1' }, ({ port }) => {
-  console.log(`History Atlas on http://localhost:${port}`);
+  console.log(`Yesterglobe on http://localhost:${port}`);
 });

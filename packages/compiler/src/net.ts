@@ -4,7 +4,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { CACHE_DIR } from './paths.ts';
 
-const USER_AGENT = 'atlas-history-importer/0.1 (open source history atlas)';
+const USER_AGENT = 'yesterglobe-importer/0.1 (open source history atlas)';
 
 export async function request(url: string, init: RequestInit = {}): Promise<Response> {
   let failure: unknown;

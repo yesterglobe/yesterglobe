@@ -137,7 +137,7 @@ function Interface() {
       <div className="shade" />
       <header className="masthead">
         <button type="button" className="wordmark" onClick={() => setMode({ type: 'intro' })}>
-          History Atlas
+          Yesterglobe
         </button>
         <button type="button" className="text find" onClick={() => setDialog('search')}>
           <Icon name="search" size={18} />
@@ -158,10 +158,7 @@ function Interface() {
       )}
       {mode.type === 'intro' && (
         <main className="intro">
-          <h1>
-            History <br />
-            Atlas
-          </h1>
+          <h1>Yesterglobe</h1>
           <p className="tagline">{t.tagline}</p>
           <p className="lead">{t.lead}</p>
           <div className="enter">
