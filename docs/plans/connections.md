@@ -8,8 +8,8 @@ before anyone picks a technology or writes code.
 History is a web of causes, people, places, goods and ideas, and the atlas shows it as separate marks on a map.
 If it knew very many connections, it could
 
-- answer other questions: *what led to this, what followed, who knew whom, what happened at the same time
-  elsewhere?*
+- answer other questions: _what led to this, what followed, who knew whom, what happened at the same time
+  elsewhere?_
 - make connections visible that nobody notices in a list,
 - and support research: people, and AI, could look for patterns nobody has described yet.
 
@@ -17,13 +17,13 @@ The question behind it: do we need another kind of database for this, such as a 
 
 ## Where we stand
 
-| | |
-| --- | --- |
-| Kinds of connection in the format | 4: `part-of`, `caused-by`, `follows`, `about` |
-| Connections in the data | 80, all between curated records. `caused-by`: 4 |
-| Connections with a source of their own | 0, although the format allows it |
-| Imported events with any connection | 0 of 1,421 |
-| Stored as | a table in SQLite, readable in both directions |
+|                                        |                                                 |
+| -------------------------------------- | ----------------------------------------------- |
+| Kinds of connection in the format      | 4: `part-of`, `caused-by`, `follows`, `about`   |
+| Connections in the data                | 80, all between curated records. `caused-by`: 4 |
+| Connections with a source of their own | 0, although the format allows it                |
+| Imported events with any connection    | 0 of 1,421                                      |
+| Stored as                              | a table in SQLite, readable in both directions  |
 
 So the first bottleneck is not the database. A graph database would hold 80 lines today. What is missing are
 connections, good kinds of connection, and sources for them.
@@ -55,13 +55,13 @@ ideas as records of their own first?
 **5. Which technology, if any?** Compare with real questions and a realistic amount of data (say 100,000 records
 and a million connections):
 
-| Candidate | Would be good at |
-| --- | --- |
-| SQLite as it is, with recursive queries | Few steps, no new part to run |
-| A property graph (Neo4j, Memgraph, Apache AGE and others) | Long paths, patterns, graph algorithms |
-| An RDF store with SPARQL (Oxigraph and others) | Linking with Wikidata and other research data |
-| A vector index | Similar in meaning: "revolts like this one". Also useful for the [guide](guide.md) |
-| An analytical engine such as DuckDB | Statistics over everything |
+| Candidate                                                 | Would be good at                                                                   |
+| --------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| SQLite as it is, with recursive queries                   | Few steps, no new part to run                                                      |
+| A property graph (Neo4j, Memgraph, Apache AGE and others) | Long paths, patterns, graph algorithms                                             |
+| An RDF store with SPARQL (Oxigraph and others)            | Linking with Wikidata and other research data                                      |
+| A vector index                                            | Similar in meaning: "revolts like this one". Also useful for the [guide](guide.md) |
+| An analytical engine such as DuckDB                       | Statistics over everything                                                         |
 
 To measure: speed, size, memory, effort for someone who runs the atlas at home, licence, and how alive the project
 is. One process and `npm start` is a strength worth keeping.
