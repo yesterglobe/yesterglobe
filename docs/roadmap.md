@@ -22,6 +22,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 ## Later
 
 - [ ] **[A guide you can talk to](plans/guide.md)**: tours on request, questions by voice, simple language
+- [ ] **[Connections, graphs and discovery](plans/connections.md)**: could a graph database or another kind of
+      storage link events better, help people search and even support research with AI? Needs deep research
+      first: what exists, what historians need, what it would bring to everyone else
 - [ ] **The rest of the Second World War**, campaign by campaign
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
