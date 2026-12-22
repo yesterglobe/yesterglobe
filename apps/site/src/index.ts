@@ -11,6 +11,7 @@ import { markdownPath, renderPage, type Surroundings } from './layout.ts';
 import { isStory, Library } from './library.ts';
 import { MAP_STYLE, standalone } from './map.ts';
 import { createMcp } from './mcp.ts';
+import { Memory } from './memory.ts';
 import { type Page, toMarkdown } from './page.ts';
 import { dataPage, datasetPage } from './pages/data.ts';
 import { docPage, Shelf } from './pages/docs.ts';
@@ -86,15 +87,14 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
   }
 
   /** A story draws a map for every part, and search engines ask for everything. */
-  const recent = new Map<string, { html: string; tag: string }>();
+  const recent = new Memory<{ html: string; tag: string }>(20_000_000);
   function written(c: Context, page: Page) {
     const key = `${originOf(c)} ${page.path} ${page.title}`;
     const known = recent.get(key);
     if (known) return known;
     const html = renderPage(page, around(c));
     const tag = `"${revision}-${createHash('sha256').update(html).digest('hex').slice(0, 16)}"`;
-    if (recent.size >= 200) recent.delete(recent.keys().next().value as string);
-    recent.set(key, { html, tag });
+    recent.set(key, { html, tag }, html.length);
     return { html, tag };
   }
 

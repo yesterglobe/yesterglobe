@@ -232,7 +232,7 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
     description:
       'Finds events, stories, states and armies by words in their name or summary, in German or English. Use `fetch` with an id to read one of them.',
     input: z.object({
-      query: z.string().min(1).describe('A few words, for example "battle of cannae".'),
+      query: z.string().min(1).max(200).describe('A few words, for example "battle of cannae".'),
       language,
       limit: limit(50, 10),
     }),
@@ -248,6 +248,7 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
     input: z.object({
       id: z
         .string()
+        .max(200)
         .describe('An id from `search` or `what_happened`, such as "rome:founding-of-rome".'),
       language,
     }),
@@ -285,10 +286,15 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
     description:
       'Lists what happened between two dates, the most important first. Can be narrowed to a region, a kind of event or a minimum importance.',
     input: z.object({
-      from: z.string().describe('A date: "1939-09-01", "1939-09", "1648" or "44 BCE".'),
-      to: z.string().optional().describe('The last day, month or year. Left out: only `from`.'),
+      from: z.string().max(40).describe('A date: "1939-09-01", "1939-09", "1648" or "44 BCE".'),
+      to: z
+        .string()
+        .max(40)
+        .optional()
+        .describe('The last day, month or year. Left out: only `from`.'),
       kind: z
         .string()
+        .max(60)
         .regex(/^[a-z-]+(\.[a-z-]+)*$/)
         .default('event')
         .describe('Such as "event.battle", "event.science", "event.politics", "event.disaster".'),
@@ -330,7 +336,7 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
     title: 'The world in a year',
     description:
       'Which states and empires existed in a year from 3400 BCE to 2024, in the order of their size, and what happened around that time. For the shapes of the borders use the address of the GeoJSON at the end of the answer.',
-    input: z.object({ year: z.string().describe('Such as "1648" or "44 BCE".'), language }),
+    input: z.object({ year: z.string().max(40).describe('Such as "1648" or "44 BCE".'), language }),
     run: (input, origin) => {
       const year = readYear(input.year);
       const page = year === null ? null : find(`/${input.language}/years/${yearToSlug(year)}`);

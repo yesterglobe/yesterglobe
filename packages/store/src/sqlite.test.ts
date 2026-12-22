@@ -156,5 +156,6 @@ describe('sqlite store', () => {
     expect(ids(store.search('war sieg'))).toEqual(['e:warsaw']);
     expect(store.search('"); DROP TABLE record; --')).toEqual([]);
     expect(store.search('  ')).toEqual([]);
+    expect(ids(store.search('war '.repeat(50_000)))).toEqual(ids(store.search('war')));
   });
 });

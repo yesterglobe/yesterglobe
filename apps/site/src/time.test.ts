@@ -52,6 +52,9 @@ describe('time on pages', () => {
   it('understands years as people type them', () => {
     expect(readYear('1648')).toBe(1648);
     expect(readYear(' 44 v. Chr. ')).toBe(-43);
+    expect(readYear('44 v.Chr.')).toBe(-43);
+    expect(readYear('44\u00a0v.  Chr')).toBe(-43);
+    expect(readYear(`1${' '.repeat(100_000)}x`)).toBeNull();
     expect(readYear('44 BC')).toBe(-43);
     expect(readYear('-44')).toBe(-43);
     expect(readYear('800 n. Chr.')).toBe(800);

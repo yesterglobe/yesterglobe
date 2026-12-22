@@ -3,6 +3,7 @@ import type { Instant, Locale } from '@atlas/chronology';
 import type { I18nText, LonLat, Manifest, RecordDetail, RecordSummary } from '@atlas/format';
 import { type AtlasStore, type Borders, openBorders } from '@atlas/store';
 import { Cartographer } from './map.ts';
+import { Memory } from './memory.ts';
 import type { ShareImage } from './page.ts';
 
 export interface Entry {
@@ -26,7 +27,7 @@ export class Library {
   /** Curated datasets by id, each in the order of time. */
   readonly topics = new Map<string, Entry[]>();
   readonly #maps: Cartographer | null;
-  readonly #drawn = new Map<string, string>();
+  readonly #drawn = new Memory<string>(20_000_000);
   readonly #shares: (name: string) => string | null;
 
   constructor(store: AtlasStore, shares: (name: string) => string | null) {
@@ -67,7 +68,7 @@ export class Library {
     return state ? tr(state.entity.name, locale) : key;
   }
 
-  /** A map is drawn once and then kept. There are only as many as there are pages. */
+  /** A map is drawn when someone looks at it, and kept for a while. */
   map(key: string, draw: (maps: Cartographer) => string): (() => string) | null {
     const maps = this.#maps;
     if (!maps) return null;
@@ -75,9 +76,7 @@ export class Library {
       let svg = this.#drawn.get(key);
       if (svg === undefined) {
         svg = draw(maps);
-        // Years can be asked for one by one, and there are thousands of them.
-        if (this.#drawn.size > 1500) this.#drawn.clear();
-        this.#drawn.set(key, svg);
+        this.#drawn.set(key, svg, svg.length);
       }
       return svg;
     };

@@ -143,9 +143,18 @@ export class SqliteStore implements AtlasStore {
   }
 
   search(text: string, limit = 12): RecordSummary[] {
-    const words = text.normalize('NFKC').match(/[\p{L}\p{N}]+/gu);
-    if (!words) return [];
-    const query = words.map((word) => `"${word}"*`).join(' ');
+    // Every word costs time. Whoever pastes a whole page is not looking for one event.
+    const words = new Set(
+      text
+        .slice(0, 400)
+        .normalize('NFKC')
+        .match(/[\p{L}\p{N}]+/gu),
+    );
+    if (words.size === 0) return [];
+    const query = [...words]
+      .slice(0, 12)
+      .map((word) => `"${word}"*`)
+      .join(' ');
     return this.#db
       .prepare(
         `SELECT r.summary FROM phrase JOIN record r ON r.rowid = phrase.rowid

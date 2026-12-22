@@ -82,8 +82,12 @@ export function slugToYear(slug: string): number | null {
 
 /** What someone typed into the field for a year: "1648", "44 v. Chr.", "-43", "500 BC". */
 export function readYear(text: string): number | null {
+  // Nobody needs more room for a year, and a pattern should not have to search through a book.
+  if (text.length > 40) return null;
   const match =
-    /^\s*(-?\d{1,4})\s*(v\.?\s*(chr|u)\.?.*|bce?|b\.c\..*)?(n\.?\s*chr\.?|ce|ad)?\s*$/i.exec(text);
+    /^(-?\d{1,4}) ?(v\. ?(?:chr|u)\b.*|v (?:chr|u)\b.*|bce?|b\.c\..*)?(n\.? ?chr\.?|ce|ad)?$/i.exec(
+      text.trim().replace(/\s+/g, ' '),
+    );
   if (!match) return null;
   const year = Number(match[1]);
   if (match[2]) return year > 0 ? 1 - year : null;
