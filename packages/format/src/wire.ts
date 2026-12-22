@@ -1,0 +1,102 @@
+import type { HistoricalDate, Instant, Precision } from '@atlas/chronology';
+import type { ComponentName } from './components/index.ts';
+import type { Dataset, Kind, Presentation, Source } from './dataset.ts';
+import type { ConfidenceLevel, I18nText, LonLat } from './primitives.ts';
+import type { AtlasRecord } from './record.ts';
+
+/** The contract between the API and any client. */
+
+/** Enough to place, draw and list a record without loading all of it. */
+export interface RecordSummary {
+  id: string;
+  kind: string;
+  title: I18nText;
+  start: Instant;
+  end: Instant;
+  /** Of the start; nothing should be displayed more precisely than it is known. */
+  precision: Precision;
+  salience: number;
+  confidence: ConfidenceLevel;
+  at: LonLat | null;
+  dataset: string;
+  has: ComponentName[];
+}
+
+export interface RecordDetail {
+  record: AtlasRecord;
+  summary: RecordSummary;
+  /** `null` for the end of something that is still going on. */
+  time: { start: HistoricalDate; end: HistoricalDate | null };
+  sources: Record<string, Source>;
+  /** Records this one points to, or that point to it. */
+  related: { type: string; direction: 'out' | 'in'; record: RecordSummary }[];
+  dataset: Pick<Dataset, 'id' | 'title' | 'license' | 'attribution' | 'homepage' | 'origin'>;
+}
+
+export interface AssetInfo {
+  id: string;
+  type: 'territories' | 'front' | 'weather' | 'basemap';
+  url: string;
+  bytes: number;
+  start: Instant | null;
+  end: Instant | null;
+}
+
+export interface Manifest {
+  format: string;
+  /** Changes with every build that changes content. */
+  revision: string;
+  extent: { start: Instant; end: Instant };
+  counts: { records: number; territories: number };
+  kinds: Record<string, Kind>;
+  presentation: Presentation;
+  datasets: Omit<Dataset, 'contents'>[];
+  assets: AssetInfo[];
+  /** Guided stories, offered on the start page. */
+  stories: RecordSummary[];
+  /** Number of records per time bucket; the timeline draws its relief from it. */
+  density: { start: Instant; end: Instant; counts: number[] };
+}
+
+/** Meta of the "territories" pack; see compiler/src/build/territories.ts for the blocks. */
+export interface TerritoriesMeta {
+  bits: number;
+  arcs: number;
+  parts: number;
+  rows: number;
+  /** One entry per name: a state that changes its name appears once for each, with the same key. */
+  entities: {
+    key: string;
+    name: I18nText;
+    wikidata?: string;
+    color: string;
+    dataset: string;
+    /** Rows of datasets with a higher priority are drawn on top. */
+    priority: number;
+  }[];
+}
+
+export interface FrontMeta {
+  record: string;
+  actor: string;
+  against: string;
+  /** Mercator bounds of the field, 0..1. */
+  bounds: [number, number, number, number];
+  width: number;
+  height: number;
+  start: Instant;
+  end: Instant;
+  theatre: string;
+  color: string;
+}
+
+export interface WeatherMeta {
+  start: Instant;
+  days: number;
+  width: number;
+  height: number;
+  /** Metres per second per unit for the wind blocks. */
+  windScale: number;
+}
+
+export const FORMAT_VERSION = '1.0';
