@@ -1,4 +1,5 @@
 import type { Locale } from '@atlas/chronology';
+import { permalink } from '../engine/atlas.ts';
 
 const de = {
   search: 'Suchen',
@@ -38,14 +39,22 @@ const de = {
   aboutText:
     'Alles, was du siehst, entsteht aus offenen Datensätzen. Jede Angabe lässt sich in der Datenquelle nachlesen und verbessern. Frontlinien sind aus Orten mit belegtem Datum berechnet und dazwischen geschätzt. Alte Grenzen sind Näherungen.',
   legal: 'Impressum und Datenschutz',
+  github: 'Quellcode auf GitHub',
+  aboutProject: 'Über das Projekt',
+  report: 'Fehler melden',
+  article: 'Als Seite lesen',
+  joinIn: 'Mitmachen',
+  joinInText:
+    'Der Atlas ist ein offenes Projekt. Du kannst Fehler melden, Ereignisse ergänzen und am Code mitarbeiten, auch ohne Vorkenntnisse.',
+  joinInLink: 'So geht es',
   shortcuts: 'Tastatur',
   numbers: 'Zahlen',
   parties: 'Beteiligte',
   context: 'Zusammenhang',
   fromWikipedia: 'Aus Wikipedia',
   readMore: 'Weiterlesen auf Wikipedia',
-  imported: 'Automatisch übernommen, noch nicht redaktionell geprüft.',
-  curated: 'Redaktionell geprüft.',
+  imported: 'Automatisch übernommen, noch nicht einzeln geprüft.',
+  curated: 'Für den Atlas geschrieben und mit Quellen belegt.',
   file: 'Datensatz',
   chapter: 'Abschnitt',
   exitStory: 'Geschichte verlassen',
@@ -136,6 +145,14 @@ const en: Dictionary = {
   aboutText:
     'Everything you see is made from open datasets. Every statement can be looked up and improved in the data. Front lines are computed from places with a documented date and estimated in between. Old borders are approximations.',
   legal: 'Legal notice and privacy',
+  github: 'Source code on GitHub',
+  aboutProject: 'About the project',
+  report: 'Report a mistake',
+  article: 'Read as a page',
+  joinIn: 'Take part',
+  joinInText:
+    'The atlas is an open project. You can report mistakes, add events and work on the code, also without experience.',
+  joinInLink: 'How it works',
   shortcuts: 'Keyboard',
   numbers: 'Numbers',
   parties: 'Parties',
@@ -143,7 +160,7 @@ const en: Dictionary = {
   fromWikipedia: 'From Wikipedia',
   readMore: 'Read more on Wikipedia',
   imported: 'Imported automatically, not yet reviewed.',
-  curated: 'Reviewed by editors.',
+  curated: 'Written for the atlas and backed by sources.',
   file: 'Dataset',
   chapter: 'Part',
   exitStory: 'Leave the story',
@@ -196,6 +213,9 @@ const en: Dictionary = {
 
 export const dictionaries: Record<Locale, Dictionary> = { de, en };
 
+/** A link from one of our pages says in which language it was read. Otherwise the browser decides. */
 export function preferredLocale(): Locale {
+  const { locale } = permalink.read();
+  if (locale) return locale;
   return navigator.language.toLowerCase().startsWith('de') ? 'de' : 'en';
 }

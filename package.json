@@ -21,6 +21,7 @@
     "dev": "node scripts/dev.ts",
     "build": "npm run data:build && npm run build -w @atlas/web",
     "start": "node apps/api/src/main.ts",
+    "pictures": "node scripts/pictures.ts",
     "typecheck": "tsc -b",
     "lint": "biome check .",
     "format": "biome check --write .",

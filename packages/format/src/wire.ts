@@ -30,6 +30,8 @@ export interface RecordDetail {
   sources: Record<string, Source>;
   /** Records this one points to, or that point to it. */
   related: { type: string; direction: 'out' | 'in'; record: RecordSummary }[];
+  /** Where it is written down, relative to the repository. */
+  file: string;
   dataset: Pick<Dataset, 'id' | 'title' | 'license' | 'attribution' | 'homepage' | 'origin'>;
   voice?: StoryVoice;
 }

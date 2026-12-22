@@ -1,0 +1,66 @@
+---
+
+title: How to correct a mistake in the history atlas
+description: A date, a place or a border is wrong? Report it in two minutes or fix it yourself, right in the browser and without installing anything.
+group: contribute
+order: 1
+---
+
+# Correct a mistake
+
+A wrong date that looks right is the worst mistake a history atlas can have. Thank you for looking closely.
+
+## Report it, in two minutes
+
+1. Open the event in the atlas or on its page.
+2. Choose **Report a mistake**. The form on GitHub opens, and the id of the event is already filled in.
+3. Write what is wrong and what is right. A source helps a lot but is not required.
+
+You need a free GitHub account for this. We take care of the rest.
+
+## Change it yourself, in the browser
+
+1. Open the page of the event and choose **Open the file on GitHub** at the bottom.
+2. Click the pencil at the top right of the file. GitHub makes a copy of your own for this.
+3. Change the value. Add the source that supports it under `sources`.
+4. Choose **Commit changes** and then **Propose changes**. This creates a pull request, which is a suggestion.
+5. After about a minute GitHub shows whether the file is valid. If not, the check names the file and the field.
+
+### What the file says
+
+```json
+"time": { "start": "1939-09-07", "end": "1939-09-10" },
+"confidence": "disputed",
+"components": {
+  "place": { "at": [22.4897, 53.2125] }
+}
+```
+
+- A date is year, month, day. `1939-09` means that the day is not known.
+- Before our era there is a year 0. That is why 44 BCE is written `-0043`.
+- In a place the longitude comes first, then the latitude. Most map services do it the other way round.
+- `confidence` says how certain the statement is.
+
+The [data format](../../data-format.md) explains all fields.
+
+## Correct a front line
+
+Nobody draws fronts by hand. The atlas computes them from places and the day on which they changed hands. So you only correct the date of a place:
+
+```json
+{ "place": "Kraków", "at": [19.94, 50.06], "t": "1939-09-06" }
+```
+
+## Correct a border
+
+- **Europe from 1936 to 1940** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
+- **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
+- **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
+
+## Correct an imported event
+
+Events from Wikidata are overwritten by the next import. So enter the correction in `data/datasets/world-events/corrections.json`, with a reason. Or improve it in Wikidata right away.
+
+## When sources disagree
+
+Then it is not the loudest voice that decides. The better source wins. If that cannot be settled, the atlas names both sides or a range. [Sources and uncertainty](sources.md) shows how.

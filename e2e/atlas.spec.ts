@@ -45,7 +45,7 @@ async function open(page: Page, hash = '') {
       },
     }),
   );
-  await page.goto(`/${hash}`);
+  await page.goto(`/atlas${hash}`);
   await page.waitForFunction(() => window.atlas?.ready.get(), null, { timeout: 40_000 });
 }
 const now = (page: Page) => page.evaluate(() => window.atlas?.clock.now ?? Number.NaN);
@@ -64,6 +64,23 @@ test('a link restores time, place and record', async ({ page }) => {
   expect(Math.abs((await now(page)) - day(1939, 9, 12))).toBeLessThan(1.5);
   const view = await page.evaluate(() => window.atlas?.map.getZoom());
   expect(view).toBeCloseTo(5.5, 0);
+});
+
+test('a record leads to its page and to the form for corrections', async ({ page }) => {
+  await open(page, '#r=ww2:battle-of-wizna');
+  await expect(page.getByRole('link', { name: 'Als Seite lesen' })).toHaveAttribute(
+    'href',
+    '/de/events/ww2/battle-of-wizna',
+  );
+  await expect(page.getByRole('link', { name: 'Fehler melden' })).toHaveAttribute(
+    'href',
+    /github\.com\/.*template=correction\.yml&record=ww2%3Abattle-of-wizna/,
+  );
+});
+
+test('a link plays a story in the language it was read in', async ({ page }) => {
+  await open(page, '#lang=en&story=rome:rise-and-fall');
+  await expect(page.getByRole('heading', { name: 'A few huts by the Tiber' })).toBeVisible();
 });
 
 test('search finds a record, opens it and moves time there', async ({ page }) => {

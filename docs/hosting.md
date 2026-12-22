@@ -1,7 +1,7 @@
 # Hosting
 
 The atlas is one container image with everything in it: data, API and web app. It needs no database and no
-secrets, about 100 MB of memory and a few gigabytes of disk. Any server that runs Docker will do.
+secrets, about 200 MB of memory and a few gigabytes of disk. Any server that runs Docker will do.
 
 ```
 merge into main → GitHub builds and tries the image → the server fetches it → the atlas is up to date
@@ -83,6 +83,9 @@ systemctl list-timers yesterglobe-update.timer    # when it looks for a new vers
   again.
 - **Disk.** Terrain and pictures are kept up to 4 GB, then the ones unused for longest are removed.
   `ATLAS_CACHE_MB` changes the limit.
+- **Addresses.** Pages name their own address, for search engines and previews. They take it from the request.
+  If a proxy in front changes the name, set `ATLAS_URL` to the public address, such as
+  `https://yesterglobe.org`.
 
 ## Without a server
 

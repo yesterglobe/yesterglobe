@@ -267,12 +267,12 @@ function writeDatabase(
   const db = new DatabaseSync(file);
   db.exec(SCHEMA);
   db.exec('BEGIN');
-  const record = db.prepare('INSERT INTO record VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+  const record = db.prepare('INSERT INTO record VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)');
   const moment = db.prepare('INSERT INTO moment VALUES (?, ?, ?, ?, ?, ?, ?)');
   const phrase = db.prepare('INSERT INTO phrase (rowid, title, summary) VALUES (?, ?, ?)');
   const relation = db.prepare('INSERT INTO relation VALUES (?, ?, ?)');
   const media = db.prepare('INSERT OR IGNORE INTO media VALUES (?)');
-  atlas.records.forEach(({ record: r, dataset }, i) => {
+  atlas.records.forEach(({ record: r, dataset, file }, i) => {
     const s = summaries[i] as RecordSummary;
     const rowid = i + 1;
     record.run(
@@ -284,6 +284,8 @@ function writeDatabase(
       s.salience,
       JSON.stringify(s),
       JSON.stringify(r),
+      // An imported event is one line of a large file, and its number says nothing for long.
+      file.replace(/:\d+$/, ''),
     );
     const points = [
       ...(r.components.place ? [r.components.place.at] : []),

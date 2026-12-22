@@ -7,6 +7,10 @@
 An open atlas of world history. A globe, a timeline and every moment in between: borders since
 3400 BCE, wars and treaties, inventions, disasters, moving front lines and the weather of the day.
 
+**[Open the atlas](https://yesterglobe.org/atlas)** ·
+[What it is](https://yesterglobe.org/en/) · [Take part](https://yesterglobe.org/en/docs) ·
+[Data and API](https://yesterglobe.org/en/docs/data-and-api) · [auf Deutsch](https://yesterglobe.org/de/)
+
 The atlas is built from plain JSON files. Anyone can read them, correct them and add to them without
 touching the code that draws them.
 
@@ -48,10 +52,29 @@ any other time.
 
 ![The front in the west on 26 May 1940](docs/images/front-1940.jpg)
 
+## Use the data
+
+Every border and event can be queried, without a key:
+
+```sh
+curl "https://yesterglobe.org/v1/borders?at=1648"                       # GeoJSON
+curl "https://yesterglobe.org/v1/records?during=1939-09&kind=event"     # what happened
+curl "https://yesterglobe.org/v1/datasets/rome.csv"                     # a whole dataset
+```
+
+[Data and API](docs/guide/en/data-and-api.md) explains the rest, [openapi.json](https://yesterglobe.org/openapi.json)
+describes it for machines, and [llms.txt](https://yesterglobe.org/llms.txt) for language models.
+AI assistants can ask the atlas directly: `https://yesterglobe.org/mcp` is an MCP server.
+
+## Take part
+
+You do not have to program. Start with the [guide](docs/guide/en/index.md)
+([auf Deutsch](docs/guide/de/index.md)): report a mistake, add an event, write a story or work on the code.
+
 ## How it fits together
 
 ```
-data/  →  compiler  →  build/atlas (SQLite + packed assets)  →  API  →  web app
+data/  →  compiler  →  build/atlas (SQLite + packed assets)  →  API  →  globe and pages
 ```
 
 - [Architecture](docs/architecture.md): the parts, their borders and where to extend them

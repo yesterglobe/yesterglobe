@@ -1,5 +1,8 @@
 # Contributing
 
+New here? The [guides](docs/guide/en/index.md) show every way to take part step by step, also
+[in German](docs/guide/de/index.md). This page is the short version with all rules.
+
 You do not need to program to improve the atlas. History lives in `data/datasets`, one JSON file per
 event.
 

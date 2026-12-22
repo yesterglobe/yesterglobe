@@ -21,7 +21,7 @@ export const SCHEMA = `
   CREATE TABLE record (
     rowid INTEGER PRIMARY KEY, id TEXT NOT NULL UNIQUE, dataset TEXT NOT NULL,
     start REAL NOT NULL, finish REAL NOT NULL, salience INTEGER NOT NULL,
-    summary TEXT NOT NULL, document TEXT NOT NULL
+    summary TEXT NOT NULL, document TEXT NOT NULL, file TEXT NOT NULL
   ) STRICT;
   CREATE INDEX record_time ON record (salience, start);
   CREATE VIRTUAL TABLE moment USING rtree(rowid, west, east, south, north, start, finish);
@@ -60,6 +60,7 @@ export class SqliteStore implements AtlasStore {
     to,
     bbox = [-180, -90, 180, 90],
     minSalience = 1,
+    kind,
     limit = 2000,
   }: WindowQuery): RecordSummary[] {
     const [west, south, east, north] = bbox;
@@ -74,6 +75,7 @@ export class SqliteStore implements AtlasStore {
       .prepare(
         `SELECT r.summary FROM record r
          WHERE r.salience >= :salience AND r.start < :to AND r.finish > :from ${area}
+           ${kind ? "AND (r.summary ->> 'kind' = :kind OR r.summary ->> 'kind' LIKE :below)" : ''}
          ORDER BY r.salience DESC, r.start LIMIT :limit`,
       )
       .all({
@@ -81,6 +83,7 @@ export class SqliteStore implements AtlasStore {
         to,
         salience: minSalience,
         limit,
+        ...(kind ? { kind, below: `${kind}.%` } : {}),
         ...(everywhere ? {} : { west, south, east, north }),
       });
     return rows.map(toSummary);
@@ -88,7 +91,7 @@ export class SqliteStore implements AtlasStore {
 
   record(id: string): RecordDetail | null {
     const row = this.#db
-      .prepare('SELECT summary, document, dataset FROM record WHERE id = ?')
+      .prepare('SELECT summary, document, dataset, file FROM record WHERE id = ?')
       .get(id) as Row | undefined;
     if (!row) return null;
     const record = JSON.parse(String(row.document)) as AtlasRecord;
@@ -119,6 +122,7 @@ export class SqliteStore implements AtlasStore {
       time: parseSpan(record.time as Parameters<typeof parseSpan>[0]),
       sources,
       related,
+      file: String(row.file),
       dataset: {
         id: dataset.id,
         title,
@@ -129,6 +133,13 @@ export class SqliteStore implements AtlasStore {
       },
       ...(voice ? { voice } : {}),
     };
+  }
+
+  documents(dataset: string): AtlasRecord[] {
+    return this.#db
+      .prepare('SELECT document FROM record WHERE dataset = ? ORDER BY start, id')
+      .all(dataset)
+      .map((row) => JSON.parse(String((row as Row).document)) as AtlasRecord);
   }
 
   search(text: string, limit = 12): RecordSummary[] {

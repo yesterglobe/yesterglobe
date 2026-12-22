@@ -8,6 +8,7 @@ work on that part:
 
 - [docs/architecture.md](docs/architecture.md): the parts, what each may know, how to extend them
 - [docs/data-format.md](docs/data-format.md): records, dates, components
+- [docs/guide](docs/guide/en/index.md): guides for people who take part, also pages of the site
 - [CONTRIBUTING.md](CONTRIBUTING.md): rules for content, recording a story
 - [docs/hosting.md](docs/hosting.md): the image, the server, legal notice and privacy
 - [docs/adr](docs/adr): why it is built this way. Do not undo a decision without a new record
@@ -24,6 +25,7 @@ npm run dev                              # app on :5180, API on :4180; restarts 
 npm run check                            # lint, types, unit tests, data. Must pass before a pull request
 npm run format                           # fixes formatting, also of JSON and Markdown
 npm run data:validate                    # data only, takes a second
+npm run pictures                         # preview pictures of the site, needs `npm start` running
 
 npx vitest run packages/speech           # one folder
 npx vitest run packages/speech -t "BCE"  # one test
@@ -46,23 +48,25 @@ npx playwright test -g "phone"           # one of them
 | `packages/speech`     | Written text → spoken text                            | chronology                                          |
 | `packages/store`      | `AtlasStore` and its SQLite version                   | chronology, format                                  |
 | `packages/compiler`   | Check, derive, pack, import. The command line `atlas` | all packages                                        |
-| `apps/api`            | Read-only HTTP, cache for other services              | format, store                                       |
+| `apps/api`            | Read-only HTTP, cache for other services              | chronology, format, store, site                     |
 | `apps/web/src/engine` | Clock, camera, WebGL layers. No React                 | chronology, format                                  |
 | `apps/web/src/ui`     | React, texts in `i18n.ts`, all styles in `style.css`  | engine, voice, chronology, format, speech. No WebGL |
 | `apps/web/src/voice`  | Reading stories aloud                                 | chronology, speech                                  |
+| `apps/site`           | Pages to read, for search engines and models          | chronology, format, store                           |
 | `deploy`              | Docker Compose, Caddy and the setup of a server       |                                                     |
 | `data/datasets`       | One folder per dataset, one JSON file per record      |                                                     |
 
 Generated, never edit by hand:
 
-| File                                                | Comes from                        | Change instead             |
-| --------------------------------------------------- | --------------------------------- | -------------------------- |
-| `data/schema/*`                                     | `npm run data:schema`             | `packages/format`          |
-| `data/datasets/world-events/events.ndjson`          | `npm run atlas -- import events`  | `corrections.json` there   |
-| `data/datasets/borders-world/names.wikidata.json`   | `npm run atlas -- import names`   | `names.json` there         |
-| `data/datasets/borders-europe-1936/borders.geojson` | `npm run atlas -- import borders` | `import.json` there        |
-| `data/voice/**/*.mp3`                               | `npm run data:voice`              | the text, or `voices.json` |
-| `build/`, `.cache/`                                 | any build                         | nothing, both are ignored  |
+| File                                                             | Comes from                        | Change instead             |
+| ---------------------------------------------------------------- | --------------------------------- | -------------------------- |
+| `data/schema/*`                                                  | `npm run data:schema`             | `packages/format`          |
+| `data/datasets/world-events/events.ndjson`                       | `npm run atlas -- import events`  | `corrections.json` there   |
+| `data/datasets/borders-world/names.wikidata.json`                | `npm run atlas -- import names`   | `names.json` there         |
+| `data/datasets/borders-europe-1936/borders.geojson`              | `npm run atlas -- import borders` | `import.json` there        |
+| `data/voice/**/*.mp3`                                            | `npm run data:voice`              | the text, or `voices.json` |
+| `apps/site/public/share/*`, `scene-*`, `globe.webp`, `front.jpg` | `npm run pictures`                | `scripts/pictures.ts`      |
+| `build/`, `.cache/`                                              | any build                         | nothing, both are ignored  |
 
 Imports ask other people's servers for a lot. Run one only if the task is about it.
 
@@ -104,6 +108,20 @@ Every sentence of a story is one recording, named after its words
 ([ADR 9](docs/adr/0009-a-recording-belongs-to-its-sentence.md)). After a change to a text, `data:validate` warns
 and the unit test `takes.test.ts` fails until the sentence is recorded. If you cannot record it, leave the test
 as it is and ask for the recording in the pull request.
+
+## Working on pages
+
+The site has a page for everything we wrote, see [ADR 10](docs/adr/0010-pages-from-the-same-records.md).
+
+- A curated record gets its page, its place in the sitemap and in `llms.txt` by itself. Only what has a text of
+  its own is offered to search engines.
+- Guides are Markdown in `docs/guide/de` and `docs/guide/en`, with the same file names. `title` and
+  `description` at the top are what a search result shows: at most about 60 and 160 characters, in the words
+  people search for.
+- An address that was once public keeps working. If a page moves, the old address leads to the new one.
+- Every page needs a picture for previews. It works as a square too, because WhatsApp cuts it, and is smaller
+  than 300 KB.
+- No text only for search engines, no hidden words, no claims we cannot prove.
 
 ## Working on code
 

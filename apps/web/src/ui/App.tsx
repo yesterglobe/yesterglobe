@@ -9,6 +9,7 @@ import { DateReadout } from './DateReadout.tsx';
 import { Detail } from './Detail.tsx';
 import { dictionaries, preferredLocale } from './i18n.ts';
 import { Icon } from './icons.tsx';
+import { REPOSITORY } from './links.ts';
 import { Now } from './Now.tsx';
 import { Search } from './Search.tsx';
 import { Story } from './Story.tsx';
@@ -78,9 +79,13 @@ function Interface() {
   const ready = useValue(atlas.ready);
   const selection = useValue(atlas.selection);
   const [link] = useState(() => permalink.read());
-  const [mode, setMode] = useState<Mode>(() => ({
-    type: Object.keys(link).length > 0 ? 'explore' : 'intro',
-  }));
+  const [mode, setMode] = useState<Mode>(() => {
+    const { locale: _, story, ...place } = link;
+    // A story that no longer exists must not leave an empty screen.
+    if (story && atlas.manifest.stories.some((s) => s.id === story))
+      return { type: 'story', id: story };
+    return { type: Object.keys(place).length > 0 ? 'explore' : 'intro' };
+  });
   const [dialog, setDialog] = useState<'search' | 'about' | null>(null);
 
   useEffect(() => {
@@ -191,11 +196,11 @@ function Interface() {
             </button>
             {stories.length > 0 && <Aloud />}
           </div>
-          {legal && (
-            <a className="legal" href={`${legal}?lang=${locale}`}>
-              {t.legal}
-            </a>
-          )}
+          <p className="legal">
+            <a href={`/${locale}/`}>{t.aboutProject}</a>
+            <a href={REPOSITORY}>{t.github}</a>
+            {legal && <a href={`${legal}?lang=${locale}`}>{t.legal}</a>}
+          </p>
         </main>
       )}
       <div className="foot">

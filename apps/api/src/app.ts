@@ -1,9 +1,14 @@
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { Readable } from 'node:stream';
+import { type Instant, parseSpan } from '@atlas/chronology';
+import { originOf } from '@atlas/site';
 import type { AtlasStore } from '@atlas/store';
 import { type Context, Hono } from 'hono';
+import { cors } from 'hono/cors';
+import { bordersAt, datasetAs, listDatasets } from './exports.ts';
 import { legalPage, type Operator } from './legal.ts';
+import { describeApi } from './openapi.ts';
 import type { Upstream } from './upstream.ts';
 
 const FOREVER = 'public, max-age=31536000, immutable';
@@ -28,6 +33,24 @@ export function createApp(
   });
   app.notFound((c) => c.json({ error: 'not found' }, 404));
 
+  // Whoever builds something of their own may ask from their own page. The relief and the pictures
+  // are left out: they belong to others, and we only pass them on to our own visitors.
+  for (const open of [
+    'manifest',
+    'records',
+    'records/*',
+    'search',
+    'datasets',
+    'datasets/*',
+    'borders',
+  ])
+    app.use(`/v1/${open}`, cors({ origin: '*', allowMethods: ['GET'] }));
+  app.use('/openapi.json', cors({ origin: '*', allowMethods: ['GET'] }));
+
+  app.get('/openapi.json', (c) =>
+    c.json(describeApi(originOf(c)), 200, { 'Cache-Control': 'public, max-age=3600' }),
+  );
+
   app.get('/v1/manifest', (c) => c.json(manifest, 200, { 'Cache-Control': 'no-cache' }));
 
   if (operator)
@@ -38,19 +61,34 @@ export function createApp(
     );
 
   app.get('/v1/records', (c) => {
-    const from = Number(c.req.query('from'));
-    const to = Number(c.req.query('to'));
+    const during = c.req.query('during');
+    const span = during === undefined ? null : readSpan(during);
+    const from = span ? span[0] : Number(c.req.query('from') ?? Number.NaN);
+    const to = span ? span[1] : Number(c.req.query('to') ?? Number.NaN);
     if (!Number.isFinite(from) || !Number.isFinite(to) || from >= to) {
-      return c.json({ error: 'from and to must be numbers with from < to' }, 400);
+      return c.json(
+        {
+          error:
+            during === undefined
+              ? 'say when: during=1939-09 or during=1939-09-01/1939-10-06, or from and to in days since 1970 with from < to'
+              : 'during must be a date such as 1939, 1939-09, 1939-09-01 or -0043, or two of them with a slash in between',
+        },
+        400,
+      );
     }
     const box = c.req.query('bbox')?.split(',').map(Number);
     if (box && (box.length !== 4 || box.some((n) => !Number.isFinite(n)))) {
       return c.json({ error: 'bbox must be west,south,east,north' }, 400);
     }
+    const kind = c.req.query('kind');
+    if (kind !== undefined && !/^[a-z-]+(\.[a-z-]+)*$/.test(kind)) {
+      return c.json({ error: 'kind must look like event or event.battle' }, 400);
+    }
     const records = store.window({
       from,
       to,
       ...(box ? { bbox: box as [number, number, number, number] } : {}),
+      ...(kind ? { kind } : {}),
       minSalience: clamp(c.req.query('salience'), 1, 5, 1),
       limit: clamp(c.req.query('limit'), 1, 5000, 2000),
     });
@@ -63,6 +101,34 @@ export function createApp(
   app.get('/v1/records/:id', (c) => {
     const detail = store.record(c.req.param('id'));
     return detail ? c.json(detail, 200, { 'Cache-Control': 'public, max-age=300' }) : c.notFound();
+  });
+
+  app.get('/v1/datasets', (c) =>
+    c.json({ datasets: listDatasets(store) }, 200, { 'Cache-Control': DAY }),
+  );
+
+  app.get('/v1/datasets/:name', (c) => {
+    const [, id = '', form = ''] =
+      /^([a-z0-9-]+)\.(json|geojson|csv)$/.exec(c.req.param('name')) ?? [];
+    const file = datasetAs(store, id, form);
+    if (!file) return c.notFound();
+    return c.body(file.text, 200, {
+      'Content-Type': file.mime,
+      'Content-Disposition': `inline; filename="yesterglobe-${id}.${form}"`,
+      'Cache-Control': DAY,
+    });
+  });
+
+  /** The world of one day as GeoJSON. */
+  app.get('/v1/borders', (c) => {
+    const asked = c.req.query('at');
+    const span = asked === undefined ? null : readSpan(asked);
+    if (!span) return c.json({ error: 'at must be a date such as 1648, 1939-09-01 or -0043' }, 400);
+    // A whole year stands for its middle. Its first day still has the borders of the year before.
+    const shapes = bordersAt(store, (span[0] + span[1]) / 2);
+    return shapes
+      ? c.body(shapes, 200, { 'Content-Type': 'application/geo+json', 'Cache-Control': DAY })
+      : c.json({ error: 'unavailable' }, 503);
   });
 
   /** The opening paragraph and picture of the linked Wikipedia article. */
@@ -126,6 +192,17 @@ export function createApp(
   });
 
   return app;
+}
+
+/** "1939", "1939-09" or "1939-09-01/1939-10-06", as the first and the last moment. */
+function readSpan(text: string): [from: Instant, to: Instant] | null {
+  const [first = '', last] = text.split('/');
+  try {
+    const { start, end } = parseSpan({ start: first, end: last ?? first });
+    return end ? [start.earliest, end.latest] : null;
+  } catch {
+    return null;
+  }
 }
 
 /** Commons renders PNG, GIF and WebP as they are and everything else as JPEG. */
