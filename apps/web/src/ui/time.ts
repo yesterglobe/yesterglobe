@@ -1,0 +1,176 @@
+import {
+  formatInstant,
+  formatYear,
+  fromCivil,
+  type Instant,
+  type Locale,
+  monthName,
+  type Resolution,
+  toCivil,
+} from '@atlas/chronology';
+import type { RecordSummary } from '@atlas/format';
+
+/** Clock times are shown in Central European Time; whole days are the same either way. */
+export const ZONE_MINUTES = 60;
+
+/** Names a moment only as precisely as anyone could follow at this pace. */
+export function resolutionFor(span: number, speed: number): Resolution {
+  if (span > 365 * 40 || speed > 365 * 1.5) return 'year';
+  if (span > 365 * 5 || speed > 40) return 'month';
+  if (span > 9 || speed > 0.6) return 'day';
+  return 'minute';
+}
+
+export const format = (t: Instant, resolution: Resolution, locale: Locale) =>
+  formatInstant(t, resolution, locale, resolution === 'minute' ? ZONE_MINUTES : 0);
+
+const FINENESS: Resolution[] = ['year', 'month', 'day', 'minute'];
+
+/** When something began, never more precise than the source is. */
+export function when(
+  { start, precision }: RecordSummary,
+  resolution: Resolution,
+  locale: Locale,
+): string {
+  const known = precision === 'century' || precision === 'decade' ? 'year' : precision;
+  const use = FINENESS[Math.min(FINENESS.indexOf(known), FINENESS.indexOf(resolution))] ?? 'year';
+  return format(start, use, locale);
+}
+
+export function toIso(t: Instant): string {
+  const { year, month, day } = toCivil(t);
+  const two = (n: number) => String(n).padStart(2, '0');
+  return `${year < 0 ? '-' : ''}${String(Math.abs(year)).padStart(4, '0')}-${two(month)}-${two(day)}`;
+}
+
+export interface Tick {
+  t: Instant;
+  label: string;
+  major: boolean;
+}
+
+const YEAR_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
+const MONTH_STEPS = [1, 3, 6];
+const DAY_STEPS = [1, 2, 5, 10];
+
+/** Round dates for a scale, at least `gap` pixels apart. */
+export function ticks(
+  start: Instant,
+  end: Instant,
+  width: number,
+  gap: number,
+  locale: Locale,
+): Tick[] {
+  const pixels = width / (end - start);
+  const out: Tick[] = [];
+  const first = toCivil(start);
+  const last = toCivil(end);
+
+  const days = DAY_STEPS.find((d) => d * pixels >= gap);
+  if (days !== undefined) {
+    const small = pixels >= 9 ? 1 : days;
+    for (let m = first.year * 12 + first.month - 1; m <= last.year * 12 + last.month - 1; m++) {
+      const [year, month] = [Math.floor(m / 12), (m % 12) + 1];
+      const base = fromCivil(year, month);
+      const next = fromCivil(Math.floor((m + 1) / 12), ((m + 1) % 12) + 1);
+      for (let d = 0; base + d < next; d += small) {
+        const t = base + d;
+        if (t < start - 1 || t > end) continue;
+        // The tick at the end of a long month would touch the first of the next one.
+        const major = d % days === 0 && (d === 0 || next - t >= days * 0.7);
+        const name = monthName(month, locale, true);
+        const label =
+          d === 0 ? `${name} ${year}` : locale === 'de' ? `${d + 1}. ${name}` : `${d + 1} ${name}`;
+        out.push({ t, label: major ? label : '', major });
+      }
+    }
+    return out;
+  }
+  const months = MONTH_STEPS.find((n) => n * 30.4 * pixels >= gap);
+  if (months !== undefined) {
+    for (let m = first.year * 12; m <= last.year * 12 + 11; m++) {
+      const [year, month] = [Math.floor(m / 12), (m % 12) + 1];
+      const t = fromCivil(year, month);
+      const major = (month - 1) % months === 0;
+      if (t >= start && t <= end && (major || 30.4 * pixels > 7)) {
+        out.push({
+          t,
+          label: major
+            ? month === 1
+              ? formatYear(year, locale)
+              : monthName(month, locale, true)
+            : '',
+          major,
+        });
+      }
+    }
+    return out;
+  }
+  const step = YEAR_STEPS.find((y) => y * 365.25 * pixels >= gap) ?? 1000;
+  const small = step >= 10 ? step / 10 : step === 5 ? 1 : step / 2;
+  const use = small >= 1 && small * 365.25 * pixels > 7 ? small : step;
+  for (let y = Math.floor(first.year / step) * step - step; y <= last.year + step; y += use) {
+    // Round years before our era are round when counted backwards: 500 BCE is year -499.
+    const year = y > 0 ? y : y === 0 ? 1 : y + 1;
+    const t = fromCivil(year);
+    if (t < start || t > end) continue;
+    const major = y % step === 0;
+    out.push({ t, label: major ? formatYear(year, locale) : '', major });
+  }
+  return out;
+}
+
+export interface Rate {
+  days: number;
+  label: (locale: Locale) => string;
+}
+const unit =
+  (n: number, one: Record<Locale, string>, many: Record<Locale, string>) => (locale: Locale) =>
+    `${n.toLocaleString(locale)} ${n === 1 ? one[locale] : many[locale]}`;
+const YEAR = 365.2425;
+export const RATES: Rate[] = [
+  { days: 0.25, label: unit(6, { de: 'Stunde', en: 'hour' }, { de: 'Stunden', en: 'hours' }) },
+  { days: 1, label: unit(1, { de: 'Tag', en: 'day' }, { de: 'Tage', en: 'days' }) },
+  { days: 7, label: unit(1, { de: 'Woche', en: 'week' }, { de: 'Wochen', en: 'weeks' }) },
+  { days: YEAR / 12, label: unit(1, { de: 'Monat', en: 'month' }, { de: 'Monate', en: 'months' }) },
+  { days: YEAR, label: unit(1, { de: 'Jahr', en: 'year' }, { de: 'Jahre', en: 'years' }) },
+  { days: YEAR * 10, label: unit(10, { de: 'Jahr', en: 'year' }, { de: 'Jahre', en: 'years' }) },
+  { days: YEAR * 50, label: unit(50, { de: 'Jahr', en: 'year' }, { de: 'Jahre', en: 'years' }) },
+  { days: YEAR * 200, label: unit(200, { de: 'Jahr', en: 'year' }, { de: 'Jahre', en: 'years' }) },
+];
+
+/** Reads "1648", "44 v. Chr.", "3.9.1939", "1939-09-03", "September 1939". */
+export function parseMoment(text: string): { t: Instant; resolution: Resolution } | null {
+  const s = text.trim().toLowerCase();
+  let m = /^(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{1,4})$/.exec(s);
+  if (m) return valid(Number(m[3]), Number(m[2]), Number(m[1]));
+  m = /^(-?\d{4})-(\d{1,2})(?:-(\d{1,2}))?$/.exec(s);
+  if (m) return valid(Number(m[1]), Number(m[2]), m[3] ? Number(m[3]) : undefined);
+  m = /^(\d{1,4})\s*(v\.?\s*chr\.?|v\.?\s*u\.?\s*z\.?|bce?|bc)$/.exec(s);
+  if (m) return valid(1 - Number(m[1]));
+  m = /^(-?\d{1,4})(\s*(n\.?\s*chr\.?|ad|ce))?$/.exec(s);
+  if (m && Number(m[1]) !== 0) return valid(Number(m[1]));
+  m = /^(?:(\d{1,2})\.?\s+)?([a-zä]+)\.?\s+(\d{1,4})$/.exec(s);
+  if (m) {
+    for (const locale of ['de', 'en'] as const) {
+      for (let month = 1; month <= 12; month++) {
+        const name = monthName(month, locale).toLowerCase();
+        if ((m[2]?.length ?? 0) >= 3 && name.startsWith(m[2] ?? '')) {
+          return valid(Number(m[3]), month, m[1] ? Number(m[1]) : undefined);
+        }
+      }
+    }
+  }
+  return null;
+}
+
+function valid(
+  year: number,
+  month?: number,
+  day?: number,
+): { t: Instant; resolution: Resolution } | null {
+  if (month !== undefined && (month < 1 || month > 12)) return null;
+  if (day !== undefined && (day < 1 || day > 31)) return null;
+  const t = fromCivil(year, month ?? 1, day ?? 1);
+  return Number.isFinite(t) ? { t, resolution: day ? 'day' : month ? 'month' : 'year' } : null;
+}

@@ -1,0 +1,249 @@
+import type { Manifest } from '@atlas/format';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Atlas, permalink } from '../engine/atlas.ts';
+import { api } from '../engine/data/api.ts';
+import { About } from './About.tsx';
+import { AtlasContext, useAtlas, useLocale, useValue } from './context.ts';
+import { DateReadout } from './DateReadout.tsx';
+import { Detail } from './Detail.tsx';
+import { dictionaries, preferredLocale } from './i18n.ts';
+import { Icon } from './icons.tsx';
+import { Now } from './Now.tsx';
+import { Search } from './Search.tsx';
+import { Story } from './Story.tsx';
+import { Timeline } from './Timeline.tsx';
+import { Tools } from './Tools.tsx';
+import { toIso } from './time.ts';
+
+export function App() {
+  const stage = useRef<HTMLDivElement>(null);
+  const [atlas, setAtlas] = useState<Atlas | null>(null);
+  const [problem, setProblem] = useState<string | null>(null);
+  const t = dictionaries[preferredLocale()];
+
+  useEffect(() => {
+    let created: Atlas | null = null;
+    let cancelled = false;
+    (async () => {
+      if (!document.createElement('canvas').getContext('webgl2')) throw new Error(t.noWebgl);
+      const manifest: Manifest = await api.manifest();
+      if (cancelled || !stage.current) return;
+      created = await Atlas.create(stage.current, manifest, preferredLocale());
+      if (cancelled) return created.dispose();
+      // Handy in the console, and used by the end-to-end tests.
+      Object.assign(window, { atlas: created });
+      setAtlas(created);
+    })().catch((error) => {
+      console.error(error);
+      if (!cancelled)
+        setProblem(
+          error instanceof Error && error.message === t.noWebgl ? error.message : t.failed,
+        );
+    });
+    return () => {
+      cancelled = true;
+      created?.dispose();
+    };
+  }, [t]);
+
+  return (
+    <>
+      <div className="stage" ref={stage} />
+      {problem ? (
+        <div className="splash">
+          <p>{problem}</p>
+          <button type="button" className="solid" onClick={() => location.reload()}>
+            {t.retry}
+          </button>
+        </div>
+      ) : atlas ? (
+        <AtlasContext value={atlas}>
+          <Interface />
+        </AtlasContext>
+      ) : (
+        <div className="splash">
+          <p>{t.loading}</p>
+        </div>
+      )}
+    </>
+  );
+}
+
+type Mode = { type: 'intro' } | { type: 'explore' } | { type: 'story'; id: string };
+
+function Interface() {
+  const atlas = useAtlas();
+  const { t, locale } = useLocale();
+  const ready = useValue(atlas.ready);
+  const selection = useValue(atlas.selection);
+  const [link] = useState(() => permalink.read());
+  const [mode, setMode] = useState<Mode>(() => ({
+    type: Object.keys(link).length > 0 ? 'explore' : 'intro',
+  }));
+  const [dialog, setDialog] = useState<'search' | 'about' | null>(null);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
+  useEffect(() => {
+    if (!ready) return;
+    if (link.flat) atlas.setFlat(true);
+    if (link.view) atlas.map.jumpTo({ center: link.view.center, zoom: link.view.zoom });
+    if (link.time !== undefined) {
+      atlas.focusTime(link.time, link.span ?? 365 * 30);
+      atlas.clock.seek(link.time);
+    }
+    if (link.record) {
+      if (link.time === undefined) void atlas.visit(link.record);
+      else atlas.select(link.record);
+    }
+  }, [atlas, ready, link]);
+
+  // The start page is the atlas itself: history runs, the globe turns.
+  useEffect(() => {
+    if (!ready || mode.type !== 'intro') return;
+    atlas.showcase(true);
+    return () => atlas.showcase(false);
+  }, [atlas, ready, mode.type]);
+
+  useEffect(() => {
+    const side =
+      mode.type === 'story' || mode.type === 'intro' ? 'left' : selection ? 'right' : null;
+    atlas.setInset(side);
+  }, [atlas, mode.type, selection]);
+
+  useEffect(() => {
+    if (mode.type === 'intro') return;
+    const timer = setInterval(() => {
+      const { start, end } = atlas.window.get();
+      if (!atlas.clock.moving && !atlas.map.isMoving())
+        permalink.write(atlas, toIso(atlas.clock.now), end - start);
+    }, 700);
+    return () => clearInterval(timer);
+  }, [atlas, mode.type]);
+
+  useKeys(mode.type === 'explore' && dialog === null, () => setDialog('search'));
+  const exitStory = useCallback(() => setMode({ type: 'explore' }), []);
+  const story = atlas.manifest.stories.at(0);
+
+  return (
+    <div
+      className="interface"
+      data-mode={mode.type}
+      data-ready={ready}
+      data-detail={selection !== null}
+    >
+      <div className="shade" />
+      <header className="masthead">
+        <button type="button" className="wordmark" onClick={() => setMode({ type: 'intro' })}>
+          History Atlas
+        </button>
+        <button type="button" className="text find" onClick={() => setDialog('search')}>
+          <Icon name="search" size={18} />
+          <span>{t.search}</span>
+        </button>
+      </header>
+      <Tools onAbout={() => setDialog('about')} />
+      {mode.type === 'explore' && <Now />}
+      {mode.type === 'explore' && <Detail />}
+      {mode.type === 'story' && <Story id={mode.id} onExit={exitStory} />}
+      {mode.type === 'intro' && (
+        <main className="intro">
+          <h1>
+            History <br />
+            Atlas
+          </h1>
+          <p className="tagline">{t.tagline}</p>
+          <p className="lead">{t.lead}</p>
+          <div className="enter">
+            {story && (
+              <button
+                type="button"
+                className="solid"
+                onClick={() => setMode({ type: 'story', id: story.id })}
+              >
+                {story.title[locale] ?? story.title.en}
+                <Icon name="right" size={18} />
+              </button>
+            )}
+            <button
+              type="button"
+              className={story ? 'text' : 'solid'}
+              onClick={() => {
+                atlas.settle();
+                setMode({ type: 'explore' });
+              }}
+            >
+              {t.explore}
+            </button>
+          </div>
+        </main>
+      )}
+      <div className="foot">
+        <DateReadout />
+        <Timeline />
+      </div>
+      <Tip />
+      {dialog === 'search' && <Search onClose={() => setDialog(null)} />}
+      {dialog === 'about' && <About onClose={() => setDialog(null)} />}
+    </div>
+  );
+}
+
+function Tip() {
+  const hover = useValue(useAtlas().hover);
+  if (!hover) return null;
+  return (
+    <div className="tip" style={{ transform: `translate(${hover.x}px, ${hover.y}px)` }}>
+      <b>{hover.title}</b>
+      {hover.detail}
+    </div>
+  );
+}
+
+function useKeys(active: boolean, onSearch: () => void) {
+  const atlas = useAtlas();
+  useEffect(() => {
+    if (!active) return;
+    const onKey = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        return onSearch();
+      }
+      if (
+        event.metaKey ||
+        event.ctrlKey ||
+        event.altKey ||
+        (event.target as HTMLElement).closest('input, select, dialog')
+      )
+        return;
+      const { start, end } = atlas.window.get();
+      const span = end - start;
+      const zoom = (factor: number) => {
+        const { now } = atlas.clock;
+        atlas.setWindow({ start: now - (now - start) * factor, end: now + (end - now) * factor });
+      };
+      const actions: Record<string, () => void> = {
+        ' ': () => atlas.clock.toggle(),
+        ArrowRight: () => atlas.clock.seek(atlas.clock.now + span / 60),
+        ArrowLeft: () => atlas.clock.seek(atlas.clock.now - span / 60),
+        ArrowUp: () => zoom(0.7),
+        ArrowDown: () => zoom(1.4),
+        n: () => atlas.step(1),
+        p: () => atlas.step(-1),
+        g: () => atlas.setFlat(!atlas.flat.get()),
+        '/': onSearch,
+        Escape: () => atlas.select(null),
+      };
+      const action = actions[event.key];
+      // A focused button keeps the space bar for itself.
+      if (!action || (event.key === ' ' && (event.target as HTMLElement).closest('button'))) return;
+      event.preventDefault();
+      event.stopPropagation();
+      action();
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [atlas, active, onSearch]);
+}

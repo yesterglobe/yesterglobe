@@ -1,0 +1,49 @@
+import { fromCivil, parseDate } from '@atlas/chronology';
+import type { RecordSummary } from '@atlas/format';
+import { describe, expect, it } from 'vitest';
+import { parseMoment, ticks, toIso, when } from './time.ts';
+
+const iso = (text: string) => {
+  const found = parseMoment(text);
+  return found && `${toIso(found.t)} ${found.resolution}`;
+};
+
+describe('typed dates', () => {
+  it.each([
+    ['1648', '1648-01-01 year'],
+    ['44 v. Chr.', '-0043-01-01 year'],
+    ['44 BC', '-0043-01-01 year'],
+    ['3.9.1939', '1939-09-03 day'],
+    ['1939-09-03', '1939-09-03 day'],
+    ['September 1939', '1939-09-01 month'],
+    ['3. Sept. 1939', '1939-09-03 day'],
+    ['14 October 1066', '1066-10-14 day'],
+  ])('%s', (text, expected) => expect(iso(text)).toBe(expected));
+
+  it.each(['', 'Napoleon', '0', '32.1.1900', '1.13.1900'])('rejects "%s"', (text) =>
+    expect(parseMoment(text)).toBeNull(),
+  );
+});
+
+describe('scale', () => {
+  it.each([
+    ['all of history', fromCivil(-3399), fromCivil(2026)],
+    ['a century', fromCivil(1900), fromCivil(2000)],
+    ['a month', fromCivil(1939, 9), fromCivil(1939, 10)],
+    ['a few days', fromCivil(1939, 9, 1), fromCivil(1939, 9, 4)],
+  ])('labels %s without crowding', (_, start, end) => {
+    const labels = ticks(start, end, 1200, 90, 'en').filter((t) => t.label);
+    expect(labels.length).toBeGreaterThan(1);
+    const x = labels.map(({ t }) => ((t - start) / (end - start)) * 1200);
+    const gaps = x.slice(1).map((v, i) => v - (x[i] ?? 0));
+    expect(Math.min(...gaps)).toBeGreaterThan(60);
+  });
+});
+
+describe('dates of records', () => {
+  it('never claims more than is known', () => {
+    const { earliest, precision } = parseDate('0722');
+    const summary = { start: earliest, precision } as RecordSummary;
+    expect(when(summary, 'day', 'en')).toBe('722');
+  });
+});

@@ -1,0 +1,759 @@
+import { fromGregorian, type Instant, type Locale, parseDate, parseSpan } from '@atlas/chronology';
+import type {
+  AssetInfo,
+  FrontMeta,
+  Manifest,
+  RecordDetail,
+  RecordSummary,
+  WeatherMeta,
+} from '@atlas/format';
+import { type GeoJSONSource, Map as MapLibre, setWorkerUrl } from 'maplibre-gl';
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+import { Clock } from './clock.ts';
+import { api, RecordIndex } from './data/api.ts';
+import { TerritoryModel } from './data/territories.ts';
+import { Observable } from './emitter.ts';
+import { Eras } from './eras.ts';
+import { fromMercator, toMercator } from './gl.ts';
+import type { Frame, Layer } from './layer.ts';
+import { AtmosphereLayer } from './layers/atmosphere.ts';
+import { FrontLayer } from './layers/fronts.ts';
+import { MarkLayer } from './layers/marks.ts';
+import { MovementLayer } from './layers/movements.ts';
+import { TerritoryLayer } from './layers/territories.ts';
+import { WeatherLayer } from './layers/weather.ts';
+import { createStyle, paintEra } from './style.ts';
+
+setWorkerUrl(workerUrl);
+
+export type LayerName = 'territories' | 'fronts' | 'marks' | 'movements' | 'weather';
+export interface View {
+  center: [number, number];
+  zoom: number;
+  pitch?: number;
+  bearing?: number;
+}
+export interface TimeWindow {
+  start: Instant;
+  end: Instant;
+}
+export interface Happening {
+  record: RecordSummary;
+  opacity: number;
+}
+
+interface Town {
+  name: string;
+  at: [number, number];
+  start: Instant;
+  end: Instant;
+  /** Who held it, in order; the first one from the start. */
+  holders: { t: Instant; color: string }[];
+}
+
+/**
+ * Brings time, data and layers together. The interface talks to this class only; it
+ * never touches the map or a shader.
+ */
+export class Atlas {
+  readonly manifest: Manifest;
+  readonly clock: Clock;
+  readonly map: MapLibre;
+
+  readonly ready = new Observable(false);
+  /** The current time for display, at most twenty times per second. */
+  readonly time: Observable<Instant>;
+  readonly window: Observable<TimeWindow>;
+  readonly happenings = new Observable<Happening[]>([]);
+  readonly selection = new Observable<string | null>(null);
+  readonly hover = new Observable<{ x: number; y: number; title: string; detail: string } | null>(
+    null,
+  );
+  readonly flat = new Observable(false);
+  /** Lets the pace follow the visible part of the timeline. */
+  readonly autoRate = new Observable(true);
+  readonly locale: Observable<Locale>;
+  readonly layers = new Observable<Record<LayerName, boolean>>({
+    territories: true,
+    fronts: true,
+    marks: true,
+    movements: true,
+    weather: false,
+  });
+
+  readonly territories: TerritoryLayer;
+  readonly fronts: FrontLayer;
+  readonly marks: MarkLayer;
+  readonly movements = new MovementLayer();
+  readonly weather = new WeatherLayer();
+  readonly atmosphere = new AtmosphereLayer();
+  readonly index: RecordIndex;
+
+  #order: Layer[];
+  #eras: Eras;
+  #era = '';
+  #frame: Frame;
+  #last = performance.now();
+  #labelsDue = 0;
+  #stale = { states: true, marks: true };
+  #loaded = new Set<string>();
+  #fronts: { pack: Awaited<ReturnType<typeof api.pack<FrontMeta>>>; meta: FrontMeta }[] = [];
+  #towns = new Map<string, Town>();
+  #taken = -1;
+  #tracks: RecordDetail[] = [];
+  #frameListeners = new Set<(frame: Frame) => void>();
+  #running = true;
+  #showcase = false;
+  #padding = { top: 0, right: 0, bottom: 0, left: 0 };
+  #flight: { view: View; until: number } | null = null;
+
+  static async create(container: HTMLElement, manifest: Manifest, locale: Locale): Promise<Atlas> {
+    const asset = manifest.assets.find((a) => a.type === 'territories');
+    if (!asset) throw new Error('The build has no territories');
+    const [model] = await Promise.all([
+      TerritoryModel.load(new URL(asset.url, location.href).href),
+      // Labels are drawn into textures once; a font that arrives later would never show.
+      document.fonts.load('600 24px "Archivo Variable"'),
+      document.fonts.load('italic 24px "Newsreader Variable"'),
+    ]);
+    return new Atlas(container, manifest, model, locale);
+  }
+
+  private constructor(
+    container: HTMLElement,
+    manifest: Manifest,
+    model: TerritoryModel,
+    locale: Locale,
+  ) {
+    this.manifest = manifest;
+    this.locale = new Observable<Locale>(locale);
+    this.clock = new Clock(manifest.extent.start, manifest.extent);
+    this.time = new Observable(this.clock.now);
+    this.window = new Observable<TimeWindow>({ ...manifest.extent });
+    this.index = new RecordIndex(() => {
+      this.#stale.marks = true;
+      this.#loadTracks();
+    });
+    this.#eras = new Eras(manifest.presentation);
+    this.territories = new TerritoryLayer(model);
+    this.fronts = new FrontLayer(model, this.territories);
+    this.marks = new MarkLayer(manifest.presentation, () => this.index.records.values());
+    this.#order = [
+      this.territories,
+      this.fronts,
+      this.movements,
+      this.weather,
+      this.atmosphere,
+      this.marks,
+    ];
+    this.territories.onChange = () => {
+      this.#stale.states = true;
+    };
+    this.marks.onChange = () => {
+      this.#stale.marks = true;
+    };
+    this.#frame = {
+      now: this.clock.now,
+      speed: 0,
+      dt: 0,
+      wall: 0,
+      zoom: 1.6,
+      ratio: 1,
+      span: manifest.extent.end - manifest.extent.start,
+      still: matchMedia('(prefers-reduced-motion: reduce)').matches,
+    };
+
+    this.map = new MapLibre({
+      container,
+      style: createStyle(manifest.assets, this.#eras.at(this.clock.now).colors, location.origin),
+      center: [28, 30],
+      zoom: 1.7,
+      minZoom: 0.6,
+      maxZoom: 10.5,
+      maxPitch: 70,
+      attributionControl: false,
+      renderWorldCopies: false,
+      fadeDuration: 250,
+      canvasContextAttributes: { antialias: true, contextType: 'webgl2' },
+    });
+    this.map.on('style.load', () => {
+      // Reserves the room of a mark, see the layer "mark-room".
+      const side = 18;
+      this.map.addImage('room', {
+        width: side,
+        height: side,
+        data: new Uint8Array(side * side * 4),
+      });
+    });
+    this.map.on('load', () => {
+      for (const layer of this.#order) this.#mount(layer);
+      this.#applyEra(true);
+      this.#translate();
+      this.ready.set(true);
+    });
+    this.map.on('moveend', () => {
+      this.#stale.marks = true;
+    });
+    this.map.on('mousemove', (event) => this.#point(event.point.x, event.point.y));
+    this.map.on('mouseout', () => this.hover.set(null));
+    this.map.on('click', (event) => {
+      const mark = this.#markAt(event.point.x, event.point.y);
+      this.select(mark?.record.id ?? null);
+    });
+    this.layers.subscribe(() => {
+      const on = this.layers.get();
+      for (const name of Object.keys(on) as LayerName[]) this[name].visible = on[name];
+      for (const id of ['label-state']) this.#show(id, on.territories);
+      for (const id of ['mark', 'mark-room']) this.#show(id, on.marks);
+      for (const id of ['unit']) this.#show(id, on.movements);
+      for (const id of ['town', 'town-dot']) this.#show(id, on.fronts);
+      this.map.triggerRepaint();
+    });
+    this.locale.subscribe(() => this.#translate());
+    requestAnimationFrame(this.#tick);
+  }
+
+  onFrame(listener: (frame: Frame) => void): () => void {
+    this.#frameListeners.add(listener);
+    return () => this.#frameListeners.delete(listener);
+  }
+
+  dispose(): void {
+    this.#running = false;
+    this.map.remove();
+  }
+
+  // Commands ---------------------------------------------------------------
+
+  select(id: string | null): void {
+    this.selection.set(id);
+    this.marks.highlight = id;
+  }
+
+  /** Goes to a record: time, place and details. */
+  async visit(id: string): Promise<void> {
+    const detail = await api.record(id);
+    this.index.records.set(id, detail.summary);
+    this.clock.pause();
+    const { start, end, at } = detail.summary;
+    this.focusTime(start, Math.max(20, Math.min(365 * 60, (end - start) * 4)));
+    this.clock.seek(start + Math.min(0.5, (end - start) / 2));
+    this.select(id);
+    if (at) this.fly({ center: at, zoom: Math.max(this.map.getZoom(), 4.4) });
+  }
+
+  fly(view: View, seconds = 2.6): void {
+    const target = {
+      center: view.center,
+      zoom: view.zoom,
+      pitch: view.pitch ?? 0,
+      bearing: view.bearing ?? 0,
+      padding: this.#padding,
+    };
+    this.#flight = { view, until: performance.now() + seconds * 1000 };
+    if (this.#frame.still) this.map.jumpTo(target);
+    else this.map.flyTo({ ...target, duration: seconds * 1000, curve: 1.25, essential: true });
+  }
+
+  /** Keeps the subject in the part of the map that no text covers. */
+  setInset(side: 'left' | 'right' | null): void {
+    const { clientWidth: width, clientHeight: height } = this.map.getContainer();
+    const wide = width > 900;
+    const text = Math.min(480, width * 0.34);
+    this.#padding = {
+      top: 0,
+      bottom: wide ? 90 : side ? height * 0.36 : 60,
+      left: wide && side === 'left' ? text : 0,
+      right: wide && side === 'right' ? text : 0,
+    };
+    const rest = (this.#flight?.until ?? 0) - performance.now();
+    // Changing the padding would end a running flight, so continue it instead.
+    if (this.#flight && rest > 100) this.fly(this.#flight.view, rest / 1000);
+    else if (!this.#showcase)
+      this.map.easeTo({ padding: this.#padding, duration: this.#frame.still ? 0 : 700 });
+  }
+
+  /** Views are composed for a screen of 1440 by 900; this adapts them to the space there is. */
+  fitZoom(zoom: number): number {
+    const { clientWidth: width, clientHeight: height } = this.map.getContainer();
+    const { left, right, bottom } = this.#padding;
+    const factor = Math.min((width - left - right) / 960, (height - bottom) / 810);
+    return zoom + Math.max(-1.7, Math.min(0.7, Math.log2(factor)));
+  }
+
+  /** The start page: the globe turns while all of history passes by. */
+  showcase(on: boolean): void {
+    this.#showcase = on;
+    if (!on) return;
+    this.select(null);
+    this.setFlat(false);
+    this.setWindow(this.manifest.extent);
+    this.clock.setLoop(null);
+    this.clock.setRate(365.25 * 42);
+    this.clock.seek(fromGregorian(-549));
+    this.setInset('left');
+    this.map.jumpTo({
+      center: [22, 24],
+      zoom: this.fitZoom(2.35),
+      pitch: 0,
+      bearing: 0,
+      padding: this.#padding,
+    });
+    if (!this.#frame.still) this.clock.play();
+  }
+
+  /** From the start page into free exploration, without a jump. */
+  settle(): void {
+    this.clock.pause();
+    this.fly({ center: [this.map.getCenter().lng, 28], zoom: this.fitZoom(2.35) }, 1.4);
+  }
+
+  openChapter(id: string): void {
+    const chapter = this.manifest.presentation.chapters.find((c) => c.id === id);
+    if (!chapter) return;
+    const { start, end } = parseSpan(chapter.time);
+    const from = start.earliest;
+    const to = end?.latest ?? from + 1;
+    this.select(null);
+    this.focusTime((from + to) / 2, (to - from) * 1.25);
+    this.autoRate.set(true);
+    this.clock.seek(from);
+    this.fly({ center: chapter.center, zoom: this.fitZoom(chapter.zoom) });
+    this.clock.play();
+  }
+
+  /** The next or previous event that is important enough for the current scale. */
+  step(direction: 1 | -1): void {
+    const { start, end } = this.window.get();
+    const least = this.marks.least(end - start, 9);
+    const { now } = this.clock;
+    let best: RecordSummary | null = null;
+    for (const r of this.index.records.values()) {
+      const chosen = r.id === this.selection.get();
+      if (!r.at || chosen || r.salience < least || this.marks.styleOf(r.kind).mark === 'none')
+        continue;
+      const ahead = (r.start - now) * direction;
+      if (ahead <= 1e-6 && !(ahead === 0 && direction === 1)) continue;
+      if (!best || ahead < (best.start - now) * direction) best = r;
+    }
+    if (!best?.at) return;
+    this.clock.pause();
+    this.clock.seek(best.start);
+    if (best.start < start || best.start > end) this.focusTime(best.start, end - start);
+    this.select(best.id);
+    this.fly({ center: best.at, zoom: Math.max(this.map.getZoom(), 3) }, 1.8);
+  }
+
+  eraName(locale: Locale): string {
+    const { name } = this.#eras.at(this.clock.now);
+    return name[locale] ?? name.en;
+  }
+  get weatherRange(): TimeWindow | null {
+    const asset = this.manifest.assets.find((a) => a.type === 'weather');
+    return asset?.start != null && asset.end != null
+      ? { start: asset.start, end: asset.end }
+      : null;
+  }
+
+  /** Shows a stretch of time around a moment on the timeline. */
+  focusTime(center: Instant, span: number): void {
+    this.setWindow({ start: center - span / 2, end: center + span / 2 });
+  }
+  setWindow({ start, end }: TimeWindow): void {
+    const { extent } = this.manifest;
+    const whole = extent.end - extent.start;
+    const span = Math.max(1.5, Math.min(whole * 1.04, end - start));
+    const low = extent.start - whole * 0.02;
+    const high = extent.end + whole * 0.02;
+    let from = (start + end - span) / 2;
+    from = Math.max(low, Math.min(high - span, from));
+    this.window.set({ start: from, end: from + span });
+  }
+
+  /** Unrolls the globe into a map and back. */
+  setFlat(flat: boolean): void {
+    if (flat === this.flat.get()) return;
+    this.flat.set(flat);
+    const settle = (): void => {
+      this.map.setProjection({ type: flat ? 'mercator' : 'globe' });
+    };
+    if (this.#frame.still) {
+      settle();
+      return;
+    }
+    const begun = performance.now();
+    const step = (): void => {
+      const x = Math.min(1, (performance.now() - begun) / 1100);
+      const eased = x < 0.5 ? 4 * x ** 3 : 1 - (-2 * x + 2) ** 3 / 2;
+      if (x === 1) {
+        settle();
+        return;
+      }
+      const t = flat ? eased : 1 - eased;
+      this.map.setProjection({
+        type: ['vertical-perspective', 'mercator', Math.max(0.001, Math.min(0.999, t))],
+      });
+      requestAnimationFrame(step);
+    };
+    if (flat) this.map.easeTo({ pitch: 0, bearing: 0, duration: 1100 });
+    step();
+  }
+
+  setLayer(name: LayerName, visible: boolean): void {
+    this.layers.update((layers) => ({ ...layers, [name]: visible }));
+  }
+
+  // Frame loop --------------------------------------------------------------
+
+  #tick = (at: number): void => {
+    if (!this.#running) return;
+    requestAnimationFrame(this.#tick);
+    const dt = Math.min(0.1, Math.max(0, (at - this.#last) / 1000));
+    this.#last = at;
+    const { start, end } = this.window.get();
+    if (this.autoRate.get() && !this.#showcase) {
+      const rate = (end - start) / 50;
+      if (Math.abs(rate / this.clock.state.get().rate - 1) > 0.02) this.clock.setRate(rate);
+    }
+    this.clock.tick(dt);
+    if (this.#showcase && !this.#frame.still && this.ready.get()) this.#turn(dt);
+    const changed = this.clock.now !== this.#frame.now;
+    this.#frame = {
+      ...this.#frame,
+      now: this.clock.now,
+      speed: this.clock.speed,
+      dt,
+      wall: this.#frame.wall + dt,
+      zoom: this.map.getZoom(),
+      ratio: this.map.getPixelRatio(),
+      span: end - start,
+    };
+    for (const listener of this.#frameListeners) listener(this.#frame);
+    if (!this.ready.get()) return;
+
+    let animating = changed;
+    for (const layer of this.#order) animating = layer.update(this.#frame) || animating;
+    if (changed) this.#follow();
+    this.index.request(Math.min(start, this.clock.now), Math.max(end, this.clock.now));
+    this.#loadAssets();
+    if (this.#frame.wall >= this.#labelsDue) {
+      this.#labelsDue = this.#frame.wall + 0.05;
+      this.time.set(this.clock.now);
+      this.#applyEra(false);
+      this.#updateLabels();
+    }
+    if (animating) this.map.triggerRepaint();
+  };
+
+  #turn(dt: number): void {
+    const { lng, lat } = this.map.getCenter();
+    this.map.jumpTo({ center: [lng + dt * 2.4, lat] });
+    if (!this.clock.moving) {
+      this.clock.seek(fromGregorian(-2999));
+      this.clock.play();
+    }
+  }
+
+  /** Keeps the needle in view while time runs. */
+  #follow(): void {
+    if (!this.clock.moving) return;
+    const { start, end } = this.window.get();
+    const span = end - start;
+    const edge = start + span * 0.78;
+    if (this.clock.now > edge && end < this.manifest.extent.end) {
+      const shift = this.clock.now - edge;
+      this.setWindow({ start: start + shift, end: end + shift });
+    } else if (this.clock.now < start) {
+      this.setWindow({ start: this.clock.now - span * 0.2, end: this.clock.now + span * 0.8 });
+    }
+  }
+
+  #mount(layer: Layer): void {
+    layer.attach?.(this.map, this.map.painter.context.gl as WebGL2RenderingContext);
+    this.map.addLayer(
+      {
+        id: `atlas-${layer.id}`,
+        type: 'custom',
+        renderingMode: '2d',
+        ...(layer.prerender
+          ? {
+              prerender: (gl, args) =>
+                layer.prerender?.(gl as WebGL2RenderingContext, args, this.#frame),
+            }
+          : {}),
+        render: (gl, args) => layer.render?.(gl as WebGL2RenderingContext, args, this.#frame),
+      },
+      layer.below,
+    );
+  }
+
+  #translate(): void {
+    this.map.setLayoutProperty('label-sea', 'text-field', ['get', this.locale.get()]);
+    this.#stale = { states: true, marks: true };
+  }
+
+  #show(id: string, visible: boolean): void {
+    this.map.setLayoutProperty(id, 'visibility', visible ? 'visible' : 'none');
+  }
+
+  #applyEra(force: boolean): void {
+    const era = this.#eras.at(this.clock.now);
+    if (era.key === this.#era && !force) return;
+    this.#era = era.key;
+    paintEra(this.map, era.colors);
+    this.territories.ink = era.raw.ink;
+    this.atmosphere.halo = era.raw.halo;
+  }
+
+  // Data that is only needed near its time ----------------------------------
+
+  #near(asset: AssetInfo): boolean {
+    const { start, end } = this.window.get();
+    if (asset.start === null || asset.end === null || end - start > 365 * 40) return false;
+    return asset.start < end && asset.end > start;
+  }
+
+  #loadAssets(): void {
+    for (const asset of this.manifest.assets) {
+      if (this.#loaded.has(asset.id) || !this.#near(asset)) continue;
+      if (asset.type === 'front') {
+        this.#loaded.add(asset.id);
+        void this.#loadFront(asset).catch(() => this.#loaded.delete(asset.id));
+      } else if (asset.type === 'weather' && this.layers.get().weather) {
+        this.#loaded.add(asset.id);
+        void api
+          .pack<WeatherMeta>(asset)
+          .then((pack) => this.weather.setWeather(pack))
+          .catch(() => this.#loaded.delete(asset.id));
+      }
+    }
+  }
+
+  async #loadFront(asset: AssetInfo): Promise<void> {
+    const pack = await api.pack<FrontMeta>(asset);
+    const { record } = await api.record(pack.meta.record);
+    this.#fronts.push({ pack, meta: pack.meta });
+    this.fronts.setFronts(this.#fronts.map((f) => f.pack));
+    const { actors } = this.manifest.presentation;
+    const { against, color, start, end } = pack.meta;
+    for (const { place, at, t: text } of record.components.advance?.anchors ?? []) {
+      const date = parseDate(text);
+      const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
+      let town = this.#towns.get(place);
+      if (!town) {
+        town = {
+          name: place,
+          at,
+          start,
+          end,
+          holders: [{ t: -Infinity, color: actors[plainId(against)] ?? '#ffffff' }],
+        };
+        this.#towns.set(place, town);
+      }
+      // Some places changed hands twice within weeks.
+      town.start = Math.min(town.start, start);
+      town.end = Math.max(town.end, end);
+      town.holders = [...town.holders, { t, color }].sort((a, b) => a.t - b.t);
+    }
+    this.#taken = -1;
+  }
+
+  #loadTracks(): void {
+    for (const record of this.index.records.values()) {
+      if (!record.has.includes('track') || this.#loaded.has(record.id)) continue;
+      this.#loaded.add(record.id);
+      void api.record(record.id).then((detail) => {
+        this.#tracks.push(detail);
+        this.movements.setTracks(this.#tracks, this.manifest.presentation.actors);
+      });
+    }
+  }
+
+  // Labels and pointing -------------------------------------------------------
+
+  #updateLabels(): void {
+    const locale = this.locale.get();
+    const quick = this.clock.speed > 365 * 5;
+    // Laying out text is the most expensive step; during fast playback less often is enough.
+    if (this.#stale.states && (!quick || this.#frame.wall % 0.3 < 0.05)) {
+      this.#stale.states = false;
+      this.#setPoints(
+        'states',
+        this.territories.active
+          .flatMap(({ entity, labels }) => labels.map((label) => ({ entity, label })))
+          .sort((a, b) => b.label[2] - a.label[2])
+          .slice(0, 260)
+          .map(({ entity, label: [x, y, area] }, order) => {
+            const name = entity.name[locale] ?? entity.name.en;
+            const [lon, lat] = fromMercator(x, y);
+            const longest = Math.max(
+              ...name.split(/[\s-]+/).map((w) => w.length),
+              name.length / 2.4,
+            );
+            // Text about half as wide as the territory, seen at zoom 0.
+            const pixels = (Math.sqrt(area) * 512) / (40075 * Math.cos((lat * Math.PI) / 180));
+            const s = (pixels * 0.62) / (longest * 0.82);
+            const spacing = Math.min(0.32, 0.06 + Math.sqrt(area) / 9000);
+            return {
+              at: [lon, lat],
+              properties: { name, s, spacing, order, min: Math.log2(9.5 / s) - 0.5 },
+            };
+          }),
+      );
+    }
+    if (this.#stale.marks || this.happenings.get().length > 0) {
+      if (this.#stale.marks && (!quick || this.#frame.wall % 0.3 < 0.05)) {
+        this.#stale.marks = false;
+        const shown = [...this.marks.shown].reverse();
+        this.#setPoints(
+          'marks',
+          shown.map(({ record }) => ({
+            at: record.at as [number, number],
+            properties: {
+              name: record.title[locale] ?? record.title.en,
+              salience: record.salience,
+            },
+          })),
+        );
+        const near = (m: (typeof shown)[number]) =>
+          this.marks.facing(m.mercator) &&
+          this.map.getBounds().contains(m.record.at as [number, number])
+            ? 1
+            : 0;
+        this.happenings.set(
+          shown
+            .sort((a, b) => near(b) - near(a))
+            .slice(0, 6)
+            .map(({ record, opacity }) => ({ record, opacity })),
+        );
+      }
+    }
+    const now = this.clock.now;
+    const towns = [...this.#towns.values()].filter((t) => now >= t.start - 40 && now <= t.end + 3);
+    const taken = towns.reduce(
+      (n, t) => n + t.holders.filter((h) => h.t <= now).length,
+      towns.length * 1000,
+    );
+    if (taken !== this.#taken) {
+      this.#taken = taken;
+      this.#setPoints(
+        'towns',
+        towns.map(({ name, at, holders }) => ({
+          at,
+          properties: { name, color: holders.findLast((h) => h.t <= now)?.color ?? '#ffffff' },
+        })),
+      );
+    }
+    this.#setPoints(
+      'units',
+      this.movements.visible
+        ? this.movements.heads.map(({ title, mercator }) => ({
+            at: fromMercator(...mercator),
+            properties: { name: title[locale] ?? title.en, color: '#ffeeda' },
+          }))
+        : [],
+    );
+  }
+
+  #points = new Map<string, string>();
+  #setPoints(
+    source: string,
+    points: { at: number[]; properties: Record<string, unknown> }[],
+  ): void {
+    const features = points.map(({ at, properties }) => ({
+      type: 'Feature' as const,
+      properties,
+      geometry: { type: 'Point' as const, coordinates: at },
+    }));
+    const text = JSON.stringify(features);
+    if (this.#points.get(source) === text) return;
+    this.#points.set(source, text);
+    (this.map.getSource(source) as GeoJSONSource | undefined)?.setData({
+      type: 'FeatureCollection',
+      features,
+    });
+  }
+
+  #markAt(x: number, y: number) {
+    let best = null;
+    let distance = 22;
+    for (const mark of this.marks.visible ? this.marks.shown : []) {
+      if (!this.marks.facing(mark.mercator)) continue;
+      const p = this.map.project(mark.record.at as [number, number]);
+      const d = Math.hypot(p.x - x, p.y - y) - mark.record.salience;
+      if (d < distance) [distance, best] = [d, mark];
+    }
+    return best;
+  }
+
+  #point(x: number, y: number): void {
+    if (this.map.isMoving()) {
+      this.hover.set(null);
+      return;
+    }
+    const locale = this.locale.get();
+    const mark = this.#markAt(x, y);
+    this.map.getCanvas().style.cursor = mark ? 'pointer' : '';
+    if (mark) {
+      const kind = this.manifest.kinds[mark.record.kind]?.label;
+      this.hover.set({
+        x,
+        y,
+        title: mark.record.title[locale] ?? '',
+        detail: kind?.[locale] ?? '',
+      });
+      return;
+    }
+    const { lng, lat } = this.map.unproject([x, y]);
+    const [mx, my] = toMercator(lng, lat);
+    const front = this.layers.get().fronts
+      ? this.fronts.controllerAt(mx, my, this.clock.now)
+      : null;
+    if (!front) {
+      this.hover.set(null);
+      return;
+    }
+    const entity = this.territories.active.find(
+      (r) => `state:${r.entity.key}` === front.actor,
+    )?.entity;
+    const text = { de: 'Besetzt', en: 'Occupied' }[locale];
+    this.hover.set(entity ? { x, y, title: entity.name[locale] ?? '', detail: text } : null);
+  }
+}
+
+const plainId = (id: string) => id.slice(id.indexOf(':') + 1);
+
+/** Reads and writes the address bar, so that every view can be shared. */
+export const permalink = {
+  read(): { time?: Instant; span?: number; view?: View; record?: string; flat?: boolean } {
+    const p = new URLSearchParams(location.hash.slice(1));
+    const [lat, lon, zoom] = (p.get('at') ?? '').split(',').map(Number);
+    let time: Instant | undefined;
+    try {
+      const t = p.get('t');
+      if (t) time = parseSpan(t).start.earliest;
+    } catch {
+      // A broken link should still open the atlas.
+    }
+    const ok = [lat, lon, zoom].every((n) => Number.isFinite(n)) && p.has('at');
+    return {
+      ...(time !== undefined ? { time } : {}),
+      ...(Number(p.get('s')) > 0 ? { span: Number(p.get('s')) } : {}),
+      ...(ok ? { view: { center: [lon as number, lat as number], zoom: zoom as number } } : {}),
+      ...(p.get('r') ? { record: p.get('r') as string } : {}),
+      ...(p.get('map') === 'flat' ? { flat: true } : {}),
+    };
+  },
+  write(atlas: Atlas, iso: string, span: number): void {
+    const { lng, lat } = atlas.map.getCenter();
+    const parts = [
+      `t=${iso}`,
+      `s=${span.toFixed(span < 10 ? 1 : 0)}`,
+      `at=${lat.toFixed(2)},${lng.toFixed(2)},${atlas.map.getZoom().toFixed(2)}`,
+    ];
+    if (atlas.flat.get()) parts.push('map=flat');
+    const id = atlas.selection.get();
+    if (id) parts.push(`r=${id}`);
+    history.replaceState(null, '', `#${parts.join('&')}`);
+  },
+};
