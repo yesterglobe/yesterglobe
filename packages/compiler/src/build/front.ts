@@ -14,6 +14,8 @@ interface Sample {
   x: number;
   y: number;
   t: number;
+  /** How far the surface may miss this sample to stay smooth. */
+  slack?: number;
 }
 
 /**
@@ -70,9 +72,15 @@ export function buildFront(
     const before = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
     return { name: place, at, t, before: colorOf(before) };
   });
-  for (const { at, t } of places) samples.push({ ...project(at), t: t - start });
-  if (advance.halts.length > 0)
-    samples.push(...banks(advance.halts, project, start, interpolate(samples)));
+  const towns = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
+  samples.push(...towns);
+  if (advance.halts.length > 0) {
+    const still = banks(advance.halts, project, start, towns, interpolate(samples));
+    samples.push(...still);
+    // Days or weeks lie between two banks a few kilometres apart. That is a fact here, not noise.
+    for (const s of samples)
+      if (still.some((b) => Math.hypot(b.x - s.x, b.y - s.y) < REST * 3)) s.slack = 0.1;
+  }
   const field = interpolate(samples);
 
   const limit = advance.limit?.map(project);
@@ -137,36 +145,51 @@ const latitudeOf = (y: number) =>
 /**
  * Both sides of every line on which the front stood still. Which side the attacker
  * came from does not have to be written down: it is the one the other places reach first.
+ * A town on the line belongs to one bank, and its date says to which. The line bends
+ * around it, and the town speaks for its bank.
  */
 function banks(
   halts: NonNullable<AtlasRecord['components']['advance']>['halts'],
   project: (p: LonLat) => { x: number; y: number },
   start: Instant,
+  towns: Sample[],
   field: (x: number, y: number) => number,
 ): Sample[] {
   return halts.flatMap(({ from, until, line }) => {
     const points = densify(line, 14).map(project);
-    const sides = points.map((p, i) => {
+    const normals = points.map((p, i) => {
       const a = points[Math.max(0, i - 1)] ?? p;
       const b = points[Math.min(points.length - 1, i + 1)] ?? p;
       const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
-      const [nx, ny] = [(-(b.y - a.y) / length) * REST, ((b.x - a.x) / length) * REST];
-      return [
-        { x: p.x + nx, y: p.y + ny },
-        { x: p.x - nx, y: p.y - ny },
-      ] as const;
+      return { x: -(b.y - a.y) / length, y: (b.x - a.x) / length };
     });
     // Judged a good way off the line and for all of it at once, so that a single bend cannot flip it.
-    const lead = sides.reduce((sum, [l, r]) => {
-      const [dx, dy] = [(l.x - r.x) * 4, (l.y - r.y) * 4];
-      return sum + field(l.x + dx, l.y + dy) - field(r.x - dx, r.y - dy);
+    const lead = points.reduce((sum, p, i) => {
+      const n = normals[i] as { x: number; y: number };
+      const d = REST * 9;
+      return sum + field(p.x + n.x * d, p.y + n.y * d) - field(p.x - n.x * d, p.y - n.y * d);
     }, 0);
+    const ahead = lead <= 0 ? -1 : 1;
     const arrival = parseDate(from).earliest - start;
     const departure = parseDate(until).earliest - start;
-    return sides.flatMap(([left, right]) => [
-      { ...left, t: lead <= 0 ? arrival : departure },
-      { ...right, t: lead <= 0 ? departure : arrival },
-    ]);
+    return points.flatMap((p, i) => {
+      const n = normals[i] as { x: number; y: number };
+      const bank = (offset: number, t: number): Sample => ({
+        x: p.x + n.x * ahead * offset,
+        y: p.y + n.y * ahead * offset,
+        t,
+      });
+      const town = towns
+        .map((s) => ({ t: s.t, away: Math.hypot(s.x - p.x, s.y - p.y), s }))
+        .filter((s) => s.away < REST * 2)
+        .sort((a, b) => a.away - b.away)[0];
+      if (!town) return [bank(-REST, arrival), bank(REST, departure)];
+      const offset = ((town.s.x - p.x) * n.x + (town.s.y - p.y) * n.y) * ahead;
+      // The town keeps some ground around it, wider than a cell of the raster.
+      return town.t < (arrival + departure) / 2
+        ? [bank(offset + REST, town.t), bank(Math.max(REST, offset + REST * 3), departure)]
+        : [bank(offset - REST, town.t), bank(Math.min(-REST, offset - REST * 3), arrival)];
+    });
   });
 }
 
@@ -281,7 +304,7 @@ export function interpolate(samples: Sample[]): (x: number, y: number) => number
       const b = samples[j] as Sample;
       row[j] = -Math.hypot(a.x - b.x, a.y - b.y);
     }
-    row[i] = 1.5;
+    row[i] = a.slack ?? 1.5;
     row.set([1, a.x, a.y, a.t], n);
     (m[n] as Float64Array)[i] = 1;
     (m[n + 1] as Float64Array)[i] = a.x;

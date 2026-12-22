@@ -79,7 +79,8 @@ Positions are `[longitude, latitude]`.
 ```
 
 To correct a front, correct the date of one place. `halts` are lines on which the front stood still, in
-this example the Somme in 1940. `limit` is a line the advance never crossed. A `theatre` may cover several
+this example the Somme in 1940. A town on such a line belongs to one bank, and its own date decides to
+which. `limit` is a line the advance never crossed. A `theatre` may cover several
 countries; a `bbox` leaves out their overseas territories.
 
 ### A story

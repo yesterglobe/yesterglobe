@@ -153,6 +153,28 @@ describe('fronts', () => {
     }
   });
 
+  it('bends a line around the towns on it, to the side their date says', () => {
+    const halts = [
+      {
+        from: '1939-09-05',
+        until: '1939-09-12',
+        line: [
+          [11.2, 50],
+          [11.2, 53],
+        ],
+      },
+    ];
+    const anchors = [
+      { place: 'A', at: [10.6, 51.5], t: '1939-09-03' },
+      { place: 'Early', at: [11.2, 51], t: '1939-09-04' },
+      { place: 'Late', at: [11.2, 52], t: '1939-09-13' },
+      { place: 'C', at: [13, 51.5], t: '1939-09-17' },
+    ];
+    const front = reader(buildFront(campaign({ halts, anchors }), [square], '#fff'));
+    expect(front.at([11.2, 51])).toBeLessThan(parseDate('1939-09-06').earliest);
+    expect(front.at([11.2, 52])).toBeGreaterThan(parseDate('1939-09-11').earliest);
+  });
+
   it('runs through several countries and knows who held a place before', () => {
     const [west, east] = [
       [10, 12],
@@ -205,27 +227,29 @@ describe('fronts', () => {
   });
 });
 
-describe('the invasion of Poland', () => {
+describe('the campaigns of 1939 and 1940', () => {
   const read = (file: string) => JSON.parse(readFileSync(path.join(DATASETS_DIR, file), 'utf8'));
   const borders = read('borders-europe-1936/borders.geojson') as GeoJSON.FeatureCollection<
     GeoJSON.MultiPolygon,
     { entity: string; name: { de: string; en: string }; from: string; to: string | null }
   >;
-  const rows = borders.features
-    .filter((f) => f.properties.entity === 'poland')
-    .map(
-      ({ properties: p, geometry }): TerritoryRow => ({
-        entity: p.entity,
-        name: p.name,
-        dataset: 'borders-europe-1936',
-        from: parseDate(p.from).earliest,
-        to: parseDate(p.to ?? '2000').earliest,
-        polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
-      }),
-    );
+  const rows = borders.features.map(
+    ({ properties: p, geometry }): TerritoryRow => ({
+      entity: p.entity,
+      name: p.name,
+      dataset: 'borders-europe-1936',
+      from: parseDate(p.from).earliest,
+      to: parseDate(p.to ?? '2000').earliest,
+      polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
+    }),
+  );
 
-  it.each(['fall-weiss', 'soviet-invasion-front'])('%s meets its documented places', (name) => {
-    const record = RecordSchema.parse(read(`ww2-1939/operations/${name}.json`)) as AtlasRecord;
+  it.each([
+    'ww2-1939/operations/fall-weiss',
+    'ww2-1939/operations/soviet-invasion-front',
+    'ww2-1940/operations/front-in-the-west-1940',
+  ])('%s meets its documented places', (name) => {
+    const record = RecordSchema.parse(read(`${name}.json`)) as AtlasRecord;
     const front = reader(buildFront(record, rows, '#fff'));
     const { anchors = [], pockets = [] } = record.components.advance ?? {};
     const free = anchors.filter(({ at }) =>
