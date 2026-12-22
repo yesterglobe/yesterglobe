@@ -20,8 +20,14 @@ npm run data:build   # compiles data/ into build/atlas, downloads base data the 
 npm run dev          # http://localhost:5180
 ```
 
-For production, `npm run build` and then `npm start` serve everything from one process on port 4180. The same
-as a container, and how to run it on a server: [Hosting](docs/hosting.md).
+Or run the finished atlas without the code:
+
+```sh
+docker run --rm -p 4180:4180 ghcr.io/yesterglobe/yesterglobe    # http://localhost:4180
+```
+
+For production, `npm run build` and then `npm start` serve everything from one process on port 4180. How to
+run it on a server: [Hosting](docs/hosting.md).
 
 ## What is in it
 

@@ -21,6 +21,15 @@ Unattended-Upgrade::Automatic-Reboot "true";
 Unattended-Upgrade::Automatic-Reboot-Time "04:00";
 CONF
 
+# On a small server an update of the system must not push the atlas out of memory.
+if [ -z "$(swapon --show --noheadings)" ] && [ "$(awk '/^MemTotal/ {print $2}' /proc/meminfo)" -lt 3000000 ]; then
+  [ -f /swapfile ] || fallocate -l 1G /swapfile
+  chmod 600 /swapfile
+  mkswap /swapfile > /dev/null
+  swapon /swapfile
+  grep -q '^/swapfile ' /etc/fstab || echo '/swapfile none swap sw 0 0' >> /etc/fstab
+fi
+
 # Passwords are guessed all day long. Only if there is a key, or nobody could log in any more.
 if [ -s /root/.ssh/authorized_keys ]; then
   echo 'PasswordAuthentication no' > /etc/ssh/sshd_config.d/00-keys-only.conf

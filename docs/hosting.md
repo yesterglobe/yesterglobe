@@ -21,11 +21,13 @@ server. Whoever takes over the repository could change the atlas, but not the ma
 
 ## Set up a server
 
-You need a server with a current Ubuntu LTS and your SSH key on it. The smallest one is enough. Only ports
-22, 80 and 443 (TCP and UDP) have to be open.
+You need a server with a current Ubuntu LTS and your SSH key on it. The smallest one is enough: with one
+processor and 400 MB of memory, 50 readers at once were no problem. Only ports 22, 80 and 443 (TCP and UDP)
+have to be open.
 
 1. Point the names to the server. Each name needs an `A` record with the IPv4 address and an `AAAA` record
-   with the IPv6 address. Replace **both** if there are old ones, or some visitors end up at the old place.
+   with the IPv6 address. That is the address of the server, usually ending in `::1`, not the network that ends
+   in `::`. Replace **both** if there are old ones, or some visitors end up at the old place.
    Leave `MX` records alone, they are for mail.
 
    | Domain            | Names      |
@@ -84,6 +86,7 @@ systemctl list-timers yesterglobe-update.timer    # when it looks for a new vers
 ## Without a server
 
 ```sh
-docker build -t yesterglobe .
-docker run --rm -p 4180:4180 yesterglobe          # http://localhost:4180
+docker run --rm -p 4180:4180 ghcr.io/yesterglobe/yesterglobe    # http://localhost:4180
+
+docker build -t yesterglobe .                                    # the same from your own copy
 ```
