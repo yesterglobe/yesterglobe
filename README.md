@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="96" alt="Yesterglobe logo">
+
 # Yesterglobe
 
 ![The start page: a globe in 529 BCE](docs/images/start.jpg)
