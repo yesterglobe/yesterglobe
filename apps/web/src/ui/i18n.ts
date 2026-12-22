@@ -37,6 +37,7 @@ const de = {
   about: 'Quellen und Lizenzen',
   aboutText:
     'Alles, was du siehst, entsteht aus offenen Datensätzen. Jede Angabe lässt sich in der Datenquelle nachlesen und verbessern. Frontlinien sind aus Orten mit belegtem Datum berechnet und dazwischen geschätzt. Alte Grenzen sind Näherungen.',
+  legal: 'Impressum und Datenschutz',
   shortcuts: 'Tastatur',
   numbers: 'Zahlen',
   parties: 'Beteiligte',
@@ -134,6 +135,7 @@ const en: Dictionary = {
   about: 'Sources and licences',
   aboutText:
     'Everything you see is made from open datasets. Every statement can be looked up and improved in the data. Front lines are computed from places with a documented date and estimated in between. Old borders are approximations.',
+  legal: 'Legal notice and privacy',
   shortcuts: 'Keyboard',
   numbers: 'Numbers',
   parties: 'Parties',

@@ -7,6 +7,7 @@ import { Hono } from 'hono';
 import { compress } from 'hono/compress';
 import { secureHeaders } from 'hono/secure-headers';
 import { createApp, sendFile } from './app.ts';
+import { readOperator } from './legal.ts';
 import { Upstream } from './upstream.ts';
 
 const ROOT = path.resolve(import.meta.dirname, '../../..');
@@ -14,6 +15,8 @@ const DATA = process.env.ATLAS_DATA ?? path.join(ROOT, 'build/atlas');
 const WEB = process.env.ATLAS_WEB ?? path.join(ROOT, 'apps/web/dist');
 const CACHE = process.env.ATLAS_CACHE ?? path.join(ROOT, '.cache/upstream');
 const PORT = Number(process.env.PORT ?? 4180);
+/** Terrain exists for every spot on earth. Whoever looks at all of it must not fill the disk. */
+const CACHE_LIMIT = Number(process.env.ATLAS_CACHE_MB ?? 4000) * 1e6;
 
 if (!existsSync(path.join(DATA, 'atlas.db'))) {
   console.error('No atlas has been built yet. Run: npm run data:build');
@@ -39,7 +42,14 @@ app.use(
     strictTransportSecurity: false,
   }),
 );
-app.route('/', createApp(new SqliteStore(DATA), new Upstream(CACHE)));
+app.route(
+  '/',
+  createApp(
+    new SqliteStore(DATA),
+    new Upstream(CACHE, CACHE_LIMIT),
+    readOperator(process.env.ATLAS_OPERATOR),
+  ),
+);
 
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',

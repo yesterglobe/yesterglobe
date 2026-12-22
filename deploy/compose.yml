@@ -1,0 +1,42 @@
+# The atlas and, in front of it, Caddy for HTTPS. See docs/hosting.md.
+name: yesterglobe
+
+x-careful: &careful
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  # Keeps a few megabytes of messages and throws older ones away.
+  logging:
+    driver: local
+
+services:
+  atlas:
+    <<: *careful
+    image: ghcr.io/yesterglobe/yesterglobe:${ATLAS_VERSION:-latest}
+    init: true
+    environment:
+      ATLAS_OPERATOR: /config/operator.json
+    volumes:
+      - pictures:/cache
+      - ./config:/config:ro
+
+  caddy:
+    <<: *careful
+    image: caddy:2-alpine
+    depends_on: [atlas]
+    cap_add: [NET_BIND_SERVICE]
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in the file .env}
+      REDIRECTS: ${REDIRECTS:?Set REDIRECTS in the file .env}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy:/config
+
+volumes:
+  # Terrain, pictures and summaries from other services. Fetched again if it is lost.
+  pictures:
+  certificates:
+  caddy:

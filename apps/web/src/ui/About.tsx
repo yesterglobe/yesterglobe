@@ -4,12 +4,12 @@ import { Icon } from './icons.tsx';
 
 export function About({ onClose }: { onClose: () => void }) {
   const atlas = useAtlas();
-  const { t, tr } = useLocale();
+  const { t, tr, locale } = useLocale();
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => {
     dialog.current?.showModal();
   }, []);
-  const { datasets, format, revision, counts, voices } = atlas.manifest;
+  const { datasets, format, revision, counts, voices, legal } = atlas.manifest;
   return (
     // biome-ignore lint/a11y/useKeyWithClickEvents: Escape closes a modal dialog by itself.
     <dialog
@@ -82,6 +82,11 @@ export function About({ onClose }: { onClose: () => void }) {
           </div>
         ))}
       </dl>
+      {legal && (
+        <p>
+          <a href={`${legal}?lang=${locale}`}>{t.legal}</a>
+        </p>
+      )}
       <p className="origin">
         Format {format} · {revision} · {counts.records.toLocaleString()} /{' '}
         {counts.territories.toLocaleString()}

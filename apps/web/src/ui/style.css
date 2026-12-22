@@ -664,6 +664,16 @@ a:hover {
   font-weight: 500;
   opacity: 0.72;
 }
+.legal {
+  display: block;
+  width: fit-content;
+  margin-top: 4px;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+.legal:hover {
+  color: var(--ink);
+}
 [data-mode="intro"] .masthead,
 [data-mode="intro"] .transport {
   display: none;
@@ -956,7 +966,7 @@ dialog::backdrop {
   }
   .intro {
     top: auto;
-    bottom: 250px;
+    bottom: 176px;
     transform: none;
   }
   .intro .tagline {
@@ -1027,5 +1037,17 @@ dialog::backdrop {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* On a low screen the start page must neither lose its title nor cover the date. */
+@media (max-height: 720px) {
+  .intro .lead {
+    display: none;
+  }
+}
+@media (max-width: 900px) and (max-height: 600px) {
+  .intro .tagline {
+    display: none;
   }
 }

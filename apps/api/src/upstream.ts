@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { Shelf } from './shelf.ts';
 
 const USER_AGENT = 'yesterglobe/0.1 (open source history atlas)';
 
@@ -23,14 +24,17 @@ const FREE = /^(public domain|pd|cc0|cc by(-sa)?[ -]?\d|no restrictions)/i;
 
 /**
  * The only place that talks to other servers. Visitors never contact them directly,
- * which keeps their addresses private, and everything is fetched once and then kept.
+ * which keeps their addresses private, and everything is fetched once and then kept, until
+ * the shelf is full.
  */
 export class Upstream {
   #folder: string;
+  #shelf: Shelf;
   #running = new Map<string, Promise<string | null>>();
 
-  constructor(folder: string) {
+  constructor(folder: string, limit = Number.POSITIVE_INFINITY) {
     this.#folder = folder;
+    this.#shelf = new Shelf(folder, limit);
   }
 
   /** Elevation from Mapzen's Terrain Tiles on the AWS Open Data registry. */
@@ -109,7 +113,10 @@ export class Upstream {
   /** Concurrent requests for the same file share one download. */
   #fetch(name: string, url: string, type: string): Promise<string | null> {
     const file = path.join(this.#folder, name);
-    if (existsSync(file)) return Promise.resolve(file);
+    if (existsSync(file)) {
+      this.#shelf.touch(file);
+      return Promise.resolve(file);
+    }
     const running = this.#running.get(file);
     if (running) return running;
     const job = this.#download(file, url, type).finally(() => this.#running.delete(file));
@@ -131,6 +138,7 @@ export class Upstream {
       await mkdir(path.dirname(file), { recursive: true });
       await writeFile(`${file}.part`, bytes);
       await rename(`${file}.part`, file);
+      this.#shelf.put(file, bytes.length);
       return file;
     } catch (error) {
       console.warn(`upstream ${error instanceof Error ? error.message : error} ${url}`);

@@ -20,7 +20,8 @@ npm run data:build   # compiles data/ into build/atlas, downloads base data the 
 npm run dev          # http://localhost:5180
 ```
 
-For production, `npm run build` and then `npm start` serve everything from one process on port 4180.
+For production, `npm run build` and then `npm start` serve everything from one process on port 4180. The same
+as a container, and how to run it on a server: [Hosting](docs/hosting.md).
 
 ## What is in it
 
@@ -50,6 +51,7 @@ data/  →  compiler  →  build/atlas (SQLite + packed assets)  →  API  →  
 - [Architecture](docs/architecture.md): the parts, their borders and where to extend them
 - [Data format](docs/data-format.md): how to describe an event, a front, a journey or a story
 - [Decisions](docs/adr): why it is built this way
+- [Hosting](docs/hosting.md): how the atlas gets onto a server and stays up to date
 - [Contributing](CONTRIBUTING.md): how to correct a date or add an event
 - [Open list](docs/roadmap.md): what could come next, and the bigger plans
 

@@ -64,6 +64,8 @@ export interface Manifest {
   voices: Record<Locale, Pick<VoiceModel, 'name' | 'license' | 'attribution' | 'homepage'>>;
   /** Number of records per time bucket; the timeline draws its relief from it. */
   density: { start: Instant; end: Instant; counts: number[] };
+  /** Page about the operator of this server and about privacy, if there is one. */
+  legal?: string;
 }
 
 /** Meta of the "territories" pack; see compiler/src/build/territories.ts for the blocks. */
