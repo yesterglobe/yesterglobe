@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "../../.cache/types/speech",
+    "tsBuildInfoFile": "../../.cache/types/speech.tsbuildinfo"
+  },
+  "include": ["src"],
+  "references": [{ "path": "../chronology" }]
+}

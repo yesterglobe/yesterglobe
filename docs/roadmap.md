@@ -4,8 +4,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **The stories speak**: voice and captions for the existing stories, without any language model.
-      Phase 0 of the [guide](plans/guide.md)
+- [ ] **A recorded voice for the stories**: they already read themselves aloud with captions, but only where the
+      device has a voice, and it sounds different everywhere. Recordings made at build time sound the same for
+      everyone. Second half of phase 0 of the [guide](plans/guide.md)
 - [ ] **Rome**: about 60 curated records, from the founding to the fall, with daily life and not only battles.
       Phase 1 of the [guide](plans/guide.md), and useful without it
 - [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
@@ -28,4 +29,3 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in
 - [ ] **Speed on real graphics cards**: so far measured only with software rendering
-- [ ] **Publish on GitHub**, with checks for every pull request

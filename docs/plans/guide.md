@@ -1,6 +1,7 @@
 # Plan: a guide you can talk to
 
-**Status:** idea, worked out, nothing built. Facts about providers were read on 22 December 2026.
+**Status:** idea, worked out. The first half of phase 0 is built: stories read themselves aloud with captions,
+using the voices of the device. Facts about providers were read on 22 December 2026.
 
 ## The idea
 
@@ -116,7 +117,8 @@ sequenceDiagram
 | ---------------------------- | ---------------------------------------------------------------------------------- | --------- |
 | `packages/guide`             | Prompts, tools over `AtlasStore`, checks, budget. Defines the port `LanguageModel` | new       |
 | `packages/guide/providers/*` | One small adapter each: Anthropic, OpenAI, OpenAI-compatible, later Google         | new       |
-| `packages/speech`            | Ports `Voice` and `Ear` with local and hosted adapters                             | new       |
+| `packages/speech`            | How text is said: sentences, numbers, dates, captions                              | built     |
+| `apps/web/src/voice`         | Port `Voice`, the voices of the device, later `Ear` and hosted adapters            | begun     |
 | `apps/api`                   | `POST /v1/guide/tours` and `/v1/guide/questions`, answering as an event stream     | extended  |
 | `packages/format`            | `story` learns `narration`, `cites` and `ask`                                      | extended  |
 | `packages/compiler`          | Renders the voice of curated stories into audio files, like any other asset        | extended  |
@@ -181,6 +183,13 @@ same machine can write the file.
 | Piper in the browser                                   | the same voice        | one download of about 63 MB                            | no                           | generated tours, schools       |
 | The browser's own voices                               | varies widely         | nothing                                                | depends on browser and voice | fallback                       |
 | Hosted                                                 | probably best         | see below                                              | yes, text only               | operators who want it          |
+
+The device's own voices are built in (`apps/web/src/voice`), limited to those that run on the device, so no text
+leaves it. How numbers and dates are said lives in `packages/speech` and serves every way in the table.
+
+For the recorded voice two models have a clean origin: `de_DE-thorsten-medium` (recordings CC0, trained on top of
+a CC0 voice) and `en_GB-cori-high` (public domain recordings, trained from scratch). `de_DE-thorsten-high` does
+not: it is built on the Lessac voice, whose recordings have a licence of their own.
 
 Listening works the same way: Whisper in the browser first, a hosted service if the operator chooses one. The
 microphone is only open while a button is held or a visible light is on. The browser's built-in recognition is

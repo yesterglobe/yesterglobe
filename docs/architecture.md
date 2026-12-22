@@ -24,6 +24,7 @@ flowchart LR
 | --------------------- | ------------------------------------------------ | ------------------------ |
 | `packages/chronology` | Calendars, precision, BCE                        | Anything about the atlas |
 | `packages/format`     | The shape of data and of what goes over the wire | Files, databases, HTTP   |
+| `packages/speech`     | How written text is said: sentences, numbers     | Voices, browsers, sound  |
 | `packages/compiler`   | How to check, derive and pack data               | Who reads the result     |
 | `packages/store`      | How to answer "what happened here, then"         | HTTP                     |
 | `apps/api`            | HTTP, caching, upstream services                 | SQL                      |
