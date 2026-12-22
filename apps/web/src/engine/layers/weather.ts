@@ -85,18 +85,25 @@ const WIND_FRAGMENT = `
     o_color = vec4(color * alpha, alpha);
   }`;
 
+/** One stretch of days with weather, and its textures once it has been drawn. */
+interface Period {
+  meta: WeatherMeta;
+  pack: Pack<WeatherMeta>;
+  cloud: WebGLTexture | null;
+  rain: WebGLTexture | null;
+}
+
 /** The weather of the day: real cloud cover, rain and wind from a historical reanalysis. */
 export class WeatherLayer implements Layer {
   readonly id = 'weather';
   readonly below = 'label-sea';
   visible = false;
   #map: MapLibre | null = null;
-  #meta: WeatherMeta | null = null;
-  #pack: Pack<WeatherMeta> | null = null;
+  #periods: Period[] = [];
+  /** The period on screen; it stays while it fades out. */
+  #current: Period | null = null;
   #clouds: Program | null = null;
   #wind: Program | null = null;
-  #cloudTexture: WebGLTexture | null = null;
-  #rainTexture: WebGLTexture | null = null;
   #empty: WebGLVertexArrayObject | null = null;
   #vao: WebGLVertexArrayObject | null = null;
   #buffer: WebGLBuffer | null = null;
@@ -106,18 +113,8 @@ export class WeatherLayer implements Layer {
   #vertices = new Float32Array(PARTICLES * (TRAIL - 1) * 6);
   #strength = 0;
 
-  covers(now: number): boolean {
-    return (
-      this.#meta !== null && now >= this.#meta.start && now < this.#meta.start + this.#meta.days
-    );
-  }
-  get range(): { start: number; end: number } | null {
-    return this.#meta ? { start: this.#meta.start, end: this.#meta.start + this.#meta.days } : null;
-  }
-
-  setWeather(pack: Pack<WeatherMeta>): void {
-    this.#pack = pack;
-    this.#meta = pack.meta;
+  addPeriod(pack: Pack<WeatherMeta>): void {
+    this.#periods.push({ meta: pack.meta, pack, cloud: null, rain: null });
   }
 
   attach(map: MapLibre, gl: Gl): void {
@@ -140,7 +137,9 @@ export class WeatherLayer implements Layer {
   }
 
   update({ now, dt, still }: Frame): boolean {
-    const target = this.visible && this.covers(now) ? 1 : 0;
+    const here = this.#periods.find((p) => now >= p.meta.start && now < p.meta.start + p.meta.days);
+    if (here) this.#current = here;
+    const target = this.visible && here ? 1 : 0;
     this.#strength +=
       Math.sign(target - this.#strength) *
       Math.min(Math.abs(target - this.#strength), still ? 1 : dt * 1.4);
@@ -150,11 +149,12 @@ export class WeatherLayer implements Layer {
 
   /** Moves the particles with the wind of the day, faster than life so that it can be seen. */
   #advect(now: number, dt: number): void {
-    const { start = 0, days = 1, windScale = 1 } = this.#meta ?? {};
     const map = this.#map;
-    if (!this.#pack || !map) return;
-    const u = this.#pack.block<Int8Array>('u');
-    const v = this.#pack.block<Int8Array>('v');
+    if (!this.#current || !map) return;
+    const { meta, pack } = this.#current;
+    const { start, days, windScale } = meta;
+    const u = pack.block<Int8Array>('u');
+    const v = pack.block<Int8Array>('v');
     const time = Math.max(0, Math.min(days - 1.001, now - start - 0.5));
     const day = Math.floor(time);
     const blend = time - day;
@@ -216,19 +216,18 @@ export class WeatherLayer implements Layer {
   }
 
   render(gl: Gl, args: CustomRenderMethodInput, { now, zoom, wall, ratio, still }: Frame): void {
-    if (this.#strength <= 0 || !this.#pack || !this.#meta || !this.#clouds || !this.#wind) return;
-    const { start, days } = this.#meta;
-    if (!this.#cloudTexture) {
-      this.#cloudTexture = volume(gl, this.#pack.block('cloud'), 360, 181, days);
-      this.#rainTexture = volume(gl, this.#pack.block('rain'), 180, 91, days);
-    }
+    const period = this.#current;
+    if (this.#strength <= 0 || !period || !this.#clouds || !this.#wind) return;
+    const { start, days } = period.meta;
+    period.cloud ??= volume(gl, period.pack.block('cloud'), 360, 181, days);
+    period.rain ??= volume(gl, period.pack.block('rain'), 180, 91, days);
     flat(gl);
     // Up close the clouds thin out, so that they never hide the events below.
     const alpha = this.#strength * (0.62 - 0.44 * Math.max(0, Math.min(1, (zoom - 2.5) / 3.5)));
     this.#clouds
       .use(args)
-      .texture('u_cloud', 0, gl.TEXTURE_3D, this.#cloudTexture)
-      .texture('u_rain', 1, gl.TEXTURE_3D, this.#rainTexture)
+      .texture('u_cloud', 0, gl.TEXTURE_3D, period.cloud)
+      .texture('u_rain', 1, gl.TEXTURE_3D, period.rain)
       .float('u_day', (now - start) / days)
       .float('u_alpha', alpha)
       .float('u_drift', still ? 0 : wall * 0.012)

@@ -6,23 +6,21 @@ const HELP = `atlas <command>
   build                 compile data/ into build/atlas
   schema                write JSON Schemas to data/schema (editor completion)
   import borders        refresh data/datasets/borders-europe-1936
-  import weather        refresh data/datasets/weather-1939-09
+  import weather <id>   refresh one of data/datasets/weather-*
   import events         refresh data/datasets/world-events
   import names          refresh German state names in data/datasets/borders-world
 `;
 
 const { positionals } = parseArgs({ allowPositionals: true });
-const [command, target] = positionals;
+const [command, target, dataset] = positionals;
 
 const imports: Record<string, () => Promise<string>> = {
   borders: async () =>
     (await import('./import/openhistoricalmap.ts')).importOpenHistoricalMap('borders-europe-1936'),
-  weather: async () =>
-    (await import('./import/weather.ts')).importWeather(
-      'weather-1939-09',
-      '1939-08-31',
-      '1939-10-07',
-    ),
+  weather: async () => {
+    if (!dataset) throw new Error('Which one? Name a dataset, e.g. weather-1940-05');
+    return (await import('./import/weather.ts')).importWeather(dataset);
+  },
   events: async () =>
     (await import('./import/wikidata-events.ts')).importWikidataEvents('world-events'),
   names: async () => (await import('./import/state-names.ts')).importStateNames('borders-world'),

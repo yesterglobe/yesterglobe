@@ -1,7 +1,7 @@
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fromGregorian, parseDate } from '@atlas/chronology';
-import { encodePack, type WeatherMeta } from '@atlas/format';
+import { fromGregorian, parseSpan, toGregorian } from '@atlas/chronology';
+import { DatasetSchema, encodePack, type WeatherMeta } from '@atlas/format';
 import { request } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
 
@@ -11,17 +11,23 @@ const LON = 360;
 
 /**
  * Cuts a few weeks of daily fields out of the NOAA-CIRES-DOE 20th Century
- * Reanalysis v3. Only the days asked for are transferred (OPeNDAP).
+ * Reanalysis v3. The scope of the dataset says which days, and only those are
+ * transferred (OPeNDAP). They have to lie within one year.
  *
  * Blocks, all with rows from north to south and longitudes from 180° W:
  *   u, v    i8  wind at 10 m, every second degree
  *   cloud   u8  total cloud cover, 0..255
  *   rain    u8  precipitation per day in mm, square root scale, 255 = 65 mm
  */
-export async function importWeather(dataset: string, from: string, to: string): Promise<string> {
-  const start = parseDate(from).earliest;
-  const days = parseDate(to).latest - start;
-  const year = Number(from.slice(0, 4));
+export async function importWeather(dataset: string): Promise<string> {
+  const { scope } = DatasetSchema.parse(
+    JSON.parse(await readFile(path.join(DATASETS_DIR, dataset, 'dataset.json'), 'utf8')),
+  );
+  const span = parseSpan(scope.time);
+  if (!span.end) throw new Error(`${dataset}: the scope needs an end`);
+  const start = span.start.earliest;
+  const days = span.end.latest - start;
+  const { year } = toGregorian(start);
   const first = start - fromGregorian(year);
 
   const [u, v, cloud, rain] = await Promise.all([

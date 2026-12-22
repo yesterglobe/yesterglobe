@@ -15,10 +15,9 @@ export function Tools({ onAbout }: { onAbout: () => void }) {
   const { t, locale } = useLocale();
   const layers = useValue(atlas.layers);
   const flat = useValue(atlas.flat);
-  const weather = atlas.weatherRange;
   const { start, end } = useValue(atlas.window);
   const weatherHere =
-    weather !== null && weather.start < end && weather.end > start && end - start < 365 * 40;
+    end - start < 365 * 40 && atlas.weatherPeriods.some((p) => p.start < end && p.end > start);
   return (
     <nav className="tools" aria-label={t.layers}>
       <div className="group">
@@ -34,6 +33,10 @@ export function Tools({ onAbout }: { onAbout: () => void }) {
               data-tip={off ? t.weatherOff : t[name]}
               aria-label={off ? t.weatherOff : t[name]}
               onClick={() => {
+                const { now } = atlas.clock;
+                const [weather] = atlas.weatherPeriods.sort(
+                  (a, b) => Math.abs(a.start - now) - Math.abs(b.start - now),
+                );
                 if (off && weather) {
                   // Instead of a dead button: go where there is weather.
                   atlas.clock.pause();

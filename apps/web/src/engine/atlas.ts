@@ -1,4 +1,4 @@
-import { fromGregorian, type Instant, type Locale, parseDate, parseSpan } from '@atlas/chronology';
+import { fromGregorian, type Instant, type Locale, parseSpan } from '@atlas/chronology';
 import type {
   AssetInfo,
   FrontMeta,
@@ -351,11 +351,11 @@ export class Atlas {
     const { name } = this.#eras.at(this.clock.now);
     return name[locale] ?? name.en;
   }
-  get weatherRange(): TimeWindow | null {
-    const asset = this.manifest.assets.find((a) => a.type === 'weather');
-    return asset?.start != null && asset.end != null
-      ? { start: asset.start, end: asset.end }
-      : null;
+  /** The stretches of time for which there is weather. */
+  get weatherPeriods(): TimeWindow[] {
+    return this.manifest.assets.flatMap(({ type, start, end }) =>
+      type === 'weather' && start !== null && end !== null ? [{ start, end }] : [],
+    );
   }
 
   /** Shows a stretch of time around a moment on the timeline. */
@@ -530,7 +530,7 @@ export class Atlas {
         this.#loaded.add(asset.id);
         void api
           .pack<WeatherMeta>(asset)
-          .then((pack) => this.weather.setWeather(pack))
+          .then((pack) => this.weather.addPeriod(pack))
           .catch(() => this.#loaded.delete(asset.id));
       }
     }
@@ -538,24 +538,14 @@ export class Atlas {
 
   async #loadFront(asset: AssetInfo): Promise<void> {
     const pack = await api.pack<FrontMeta>(asset);
-    const { record } = await api.record(pack.meta.record);
     this.#fronts.push({ pack, meta: pack.meta });
     this.fronts.setFronts(this.#fronts.map((f) => f.pack));
-    const { actors } = this.manifest.presentation;
-    const { against, color, start, end } = pack.meta;
-    for (const { place, at, t: text } of record.components.advance?.anchors ?? []) {
-      const date = parseDate(text);
-      const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
-      let town = this.#towns.get(place);
+    const { places, color, start, end } = pack.meta;
+    for (const { name, at, t, before } of places) {
+      let town = this.#towns.get(name);
       if (!town) {
-        town = {
-          name: place,
-          at,
-          start,
-          end,
-          holders: [{ t: -Infinity, color: actors[plainId(against)] ?? '#ffffff' }],
-        };
-        this.#towns.set(place, town);
+        town = { name, at, start, end, holders: [{ t: -Infinity, color: before }] };
+        this.#towns.set(name, town);
       }
       // Some places changed hands twice within weeks.
       town.start = Math.min(town.start, start);
@@ -727,8 +717,6 @@ export class Atlas {
     this.hover.set(entity ? { x, y, title: entity.name[locale] ?? '', detail: text } : null);
   }
 }
-
-const plainId = (id: string) => id.slice(id.indexOf(':') + 1);
 
 /** Reads and writes the address bar, so that every view can be shared. */
 export const permalink = {
