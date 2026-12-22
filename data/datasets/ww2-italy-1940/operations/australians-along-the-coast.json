@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:australians-along-the-coast",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Australier an der Küste",
+    "en": "The Australians along the coast"
+  },
+  "summary": {
+    "de": "Die 6. Australische Division erobert im Januar und Februar 1941 einen Hafen nach dem anderen, von Bardia bis Bengasi.",
+    "en": "In January and February 1941 the 6th Australian Division takes one harbour after another, from Bardia to Benghazi."
+  },
+  "time": {
+    "start": "1941-01-03",
+    "end": "1941-02-06"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 15, p. 284–293"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-19.html",
+      "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+      "locator": "ch. 19, p. 359"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Australia/Bengazi/Benghazi-10.html",
+      "title": "Gavin Long, To Benghazi, Australia in the War of 1939–1945, 1952",
+      "locator": "ch. 10, p. 250"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:australia",
+      "means": "army",
+      "path": [
+        {
+          "t": "1941-01-03T05:30+02:00",
+          "at": [25.075, 31.76],
+          "place": "Bardia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 15, p. 284–293"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-05T13:00+02:00",
+          "at": [25.075, 31.76],
+          "place": "Bardia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 15, p. 284–293"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-21T05:40+02:00",
+          "at": [23.9614, 32.0761],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 15, p. 284–293"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/British_capture_of_Tobruk",
+              "title": "Wikipedia (en): British capture of Tobruk"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-22T15:45+02:00",
+          "at": [23.9614, 32.0761],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-15.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 15, p. 284–293"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-30",
+          "at": [22.6361, 32.7636],
+          "place": "Derna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/Australia/Bengazi/Benghazi-10.html",
+              "title": "Gavin Long, To Benghazi, Australia in the War of 1939–1945, 1952",
+              "locator": "ch. 10, p. 250"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-05",
+          "at": [20.8339, 32.4867],
+          "place": "Barce",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-19.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 19, p. 359"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-06T17:00+02:00",
+          "at": [20.0667, 32.1167],
+          "place": "Benghazi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-19.html",
+              "title": "I. S. O. Playfair, The Mediterranean and Middle East, vol. 1: The Early Successes Against Italy, 1954",
+              "locator": "ch. 19, p. 359"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}
