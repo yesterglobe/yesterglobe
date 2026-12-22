@@ -27,7 +27,8 @@ For production, `npm run build` and then `npm start` serve everything from one p
 | `world-events`        | 1,400 well-known events, imported and not reviewed one by one | Wikidata          | CC0           |
 | `ww2-1939`            | The road to war and the invasion of Poland, with sources      | Curated here      | CC BY 4.0     |
 | `milestones`          | Inventions, discoveries, medicine, space flight, exploration  | Curated here      | CC BY 4.0     |
-| `weather-1939-09`     | Clouds, rain and wind, September 1939                         | NOAA 20CRv3       | Public domain |
+| `weather-1939-09`     | Clouds, rain and wind, September 1939                         | NOAA 20CRv3       | CC BY 4.0     |
+| `weather-1940-05`     | The same for May and June 1940                                | NOAA 20CRv3       | CC BY 4.0     |
 
 September 1939 is the showcase. It shows how detailed the atlas can become for any other time.
 
@@ -41,6 +42,7 @@ data/  →  compiler  →  build/atlas (SQLite + packed assets)  →  API  →  
 - [Data format](docs/data-format.md): how to describe an event, a front, a journey or a story
 - [Decisions](docs/adr): why it is built this way
 - [Contributing](CONTRIBUTING.md): how to correct a date or add an event
+- [Open list](docs/roadmap.md): what could come next, and the bigger plans
 
 ## Licence
 

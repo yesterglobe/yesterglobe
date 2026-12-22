@@ -1,0 +1,30 @@
+# Open list
+
+What could come next, roughly in order. Bigger ideas have their own plan. Take something, or add to it.
+
+## In progress
+
+- [ ] **The campaign in the west, 1940**: front from dated places, about 50 events, movements, the divided
+      France, and the story "How France fell"
+
+## Next
+
+- [ ] **The stories speak**: voice and captions for the existing stories, without any language model.
+      Phase 0 of the [guide](plans/guide.md)
+- [ ] **Rome**: about 60 curated records, from the founding to the fall, with daily life and not only battles.
+      Phase 1 of the [guide](plans/guide.md), and useful without it
+- [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
+      Berlin Wall
+- [ ] **Look at the imported events**: 1,421 titles from Wikidata, some politically contested, none reviewed one
+      by one
+- [ ] **Second sources**: about half of the curated records on 1939 and all milestones rest on Wikipedia alone
+
+## Later
+
+- [ ] **[A guide you can talk to](plans/guide.md)**: tours on request, questions by voice, simple language
+- [ ] **The rest of the Second World War**, campaign by campaign
+- [ ] **Videos** next to pictures, from Wikimedia Commons
+- [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
+- [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in
+- [ ] **Speed on real graphics cards**: so far measured only with software rendering
+- [ ] **Publish on GitHub**, with checks for every pull request
