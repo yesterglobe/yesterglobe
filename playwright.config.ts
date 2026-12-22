@@ -5,7 +5,8 @@ const PORT = 4190;
 /** Drives the production build: run `npm run build` first. */
 export default defineConfig({
   testDir: 'e2e',
-  timeout: 60_000,
+  // The machines of GitHub draw without a graphics card and need about twice as long.
+  timeout: process.env.CI ? 180_000 : 60_000,
   expect: { timeout: 15_000 },
   fullyParallel: true,
   workers: 2,
