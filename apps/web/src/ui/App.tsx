@@ -152,7 +152,6 @@ function Interface() {
         <Story
           key={mode.id}
           id={mode.id}
-          next={stories[stories.findIndex((s) => s.id === mode.id) + 1]}
           onOpen={(id) => setMode({ type: 'story', id })}
           onExit={exitStory}
         />
@@ -175,7 +174,7 @@ function Interface() {
               >
                 <span>
                   {story.title[locale] ?? story.title.en}
-                  <small>{years(story)}</small>
+                  <small>{years(story, locale)}</small>
                 </span>
                 <Icon name="right" size={18} />
               </button>

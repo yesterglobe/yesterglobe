@@ -89,7 +89,7 @@ function enOrdinal(n: number): string {
 }
 
 function enYear(n: number): string {
-  if (n < 1100 || (n >= 2000 && n < 2010)) return enCardinal(n);
+  if (n < 100 || (n >= 1000 && n < 1100) || (n >= 2000 && n < 2010)) return enCardinal(n);
   const rest = n % 100;
   const century = enBelowHundred(Math.floor(n / 100));
   if (rest === 0) return `${century} hundred`;

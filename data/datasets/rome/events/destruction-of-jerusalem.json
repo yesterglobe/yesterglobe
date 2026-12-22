@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:destruction-of-jerusalem",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Zerstörung Jerusalems",
+    "en": "The destruction of Jerusalem"
+  },
+  "summary": {
+    "de": "Nach fünf Monaten Belagerung erobert Titus Jerusalem. Der Tempel, die Mitte des jüdischen Lebens, brennt nieder.",
+    "en": "After a siege of five months Titus takes Jerusalem. The Temple, the centre of Jewish life, burns down."
+  },
+  "time": {
+    "start": "0070-04",
+    "end": "0070-09"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q844886",
+    "wikipedia": {
+      "de": "Eroberung von Jerusalem (70 n. Chr.)",
+      "en": "Siege of Jerusalem (70 CE)"
+    }
+  },
+  "sources": [
+    {
+      "title": "Josephus, Jewish War (ToposText)",
+      "url": "https://topostext.org/work/566#6.249",
+      "locator": "5–7"
+    },
+    {
+      "title": "Wikipedia (de): Eroberung von Jerusalem (70 n. Chr.)",
+      "url": "https://de.wikipedia.org/wiki/Eroberung_von_Jerusalem_(70_n._Chr.)"
+    },
+    {
+      "title": "Wikipedia (en): Siege of Jerusalem (70 CE)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.2354, 31.778],
+      "name": {
+        "de": "Jerusalem",
+        "en": "Jerusalem"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vier Jahre zuvor hatte sich Judäa gegen die römische Herrschaft erhoben. Titus, der Sohn des neuen Kaisers Vespasian, schloss die Stadt zum Pessachfest ein, als sie voller Pilger war. Drinnen bekämpften sich verfeindete Gruppen, und der Hunger wurde unerträglich. Im Sommer ging der Tempel in Flammen auf.\n\nTausende wurden getötet, die Überlebenden versklavt, in Bergwerke geschickt oder in Arenen getötet. Der Titusbogen in Rom zeigt, wie Soldaten den siebenarmigen Leuchter wegtragen. Ohne Tempel wurden Gebet und Lehre in der Synagoge zum Zentrum des Judentums.",
+        "en": "Four years earlier Judaea had risen against Roman rule. Titus, son of the new emperor Vespasian, closed the ring around the city at Passover, when it was full of pilgrims. Inside, hostile groups fought each other, and the hunger became unbearable. In summer the Temple went up in flames.\n\nThousands were killed, the survivors enslaved, sent to mines or killed in arenas. The Arch of Titus in Rome shows soldiers carrying away the seven-branched lampstand. Without the Temple, prayer and teaching in the synagogue became the centre of Judaism."
+      },
+      "significance": {
+        "de": "An die Zerstörung erinnern Jüdinnen und Juden bis heute jedes Jahr am Fastentag Tischa beAv.",
+        "en": "To this day Jews remember the destruction every year on the fast day of Tisha B’Av."
+      },
+      "note": {
+        "de": "Josephus, der dabei war, nennt 1,1 Millionen Tote und 97.000 Gefangene. Die erste Zahl gilt als unmöglich hoch.",
+        "en": "Josephus, who was there, gives 1.1 million dead and 97,000 captives. The first figure is considered impossibly high."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "(Venice) La distruzione del tempio di Gerusalemme -Francesco Hayez - gallerie Accademia Venice.jpg",
+        "caption": {
+          "de": "Die Zerstörung des Tempels. Gemälde von Francesco Hayez, 1867.",
+          "en": "The destruction of the Temple. Painting by Francesco Hayez, 1867."
+        },
+        "credit": "Francesco Hayez / Didier Descouens",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 97000,
+        "note": {
+          "de": "Gefangene des ganzen Krieges nach Josephus.",
+          "en": "Captives of the whole war according to Josephus."
+        }
+      }
+    ]
+  }
+}

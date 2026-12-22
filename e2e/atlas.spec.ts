@@ -101,7 +101,7 @@ test('time plays and stops', async ({ page }) => {
 
 test('the story runs and can be left', async ({ page }) => {
   await open(page);
-  await page.locator('.enter button').first().click();
+  await page.getByRole('button', { name: /Wie der Zweite Weltkrieg begann/ }).click();
   await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
   await page.locator('.progress button').nth(7).click();
   await expect(page.getByRole('heading', { name: '1. September 1939' })).toBeVisible();
@@ -126,6 +126,18 @@ test('one story leads to the next', async ({ page }) => {
   await expect.poll(() => now(page)).toBeGreaterThan(day(1940, 5, 26));
 });
 
+test('a story without a sequel ends with the open globe', async ({ page }) => {
+  await open(page);
+  const rome = page.getByRole('button', { name: /Rom, vom Dorf zum Weltreich/ });
+  await expect(rome).toContainText('753\u00a0v. Chr. – 476');
+  await rome.click();
+  await page.locator('.progress button').last().click();
+  await expect(page.getByRole('heading', { name: 'Der Letzte heißt Romulus' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Wie es weiterging' })).toHaveCount(0);
+  await page.locator('.story').getByRole('button', { name: 'Selbst erkunden' }).click();
+  await expect(page.locator('.story')).toHaveCount(0);
+});
+
 test('a story reads itself aloud and turns its pages', async ({ page }) => {
   // Listens in on what is played, and plays it ten times as fast.
   await page.addInitScript(() => {
@@ -140,7 +152,7 @@ test('a story reads itself aloud and turns its pages', async ({ page }) => {
   });
   const played = () => page.evaluate(() => (window as unknown as { played: number[] }).played);
   await open(page);
-  await page.locator('.enter button').first().click();
+  await page.getByRole('button', { name: /Wie der Zweite Weltkrieg begann/ }).click();
   await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
   expect(await played()).toEqual([]);
   await page.getByRole('button', { name: 'Vorlesen' }).click();
@@ -201,7 +213,7 @@ test('a voice of the device steps in where nothing has been recorded', async ({ 
   });
   // The choice can be made before the story begins.
   await page.getByRole('switch', { name: 'Vorlesen' }).click();
-  await page.locator('.enter button').first().click();
+  await page.getByRole('button', { name: /Wie der Zweite Weltkrieg begann/ }).click();
   await expect
     .poll(() => page.evaluate(() => (window as unknown as { said: string[] }).said))
     .toContain(

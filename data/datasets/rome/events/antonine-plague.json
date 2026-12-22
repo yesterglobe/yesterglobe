@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:antonine-plague",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Antoninische Pest",
+    "en": "The Antonine Plague"
+  },
+  "summary": {
+    "de": "Soldaten bringen eine Seuche aus dem Osten mit. Fünfzehn Jahre lang zieht sie durch das Reich und tötet Millionen.",
+    "en": "Soldiers bring a disease back from the east. For fifteen years it moves through the empire and kills millions."
+  },
+  "time": {
+    "start": "0165",
+    "end": "0180~"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q599141",
+    "wikipedia": {
+      "de": "Antoninische Pest",
+      "en": "Antonine Plague"
+    }
+  },
+  "sources": [
+    {
+      "title": "Historia Augusta, Marcus Aurelius (ToposText)",
+      "url": "https://topostext.org/work/586#13",
+      "locator": "13, 17"
+    },
+    {
+      "title": "Wikipedia (de): Antoninische Pest",
+      "url": "https://de.wikipedia.org/wiki/Antoninische_Pest"
+    },
+    {
+      "title": "Wikipedia (en): Antonine Plague",
+      "url": "https://en.wikipedia.org/wiki/Antonine_Plague"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4853, 41.8925],
+      "name": {
+        "de": "Rom",
+        "en": "Rome"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Das Heer kam aus dem Krieg gegen die Parther zurück und trug die Krankheit in die Lager und Städte. Der Arzt Galen beschrieb Fieber, Durchfall und einen Ausschlag am ganzen Körper. Lange galt sie als eine Form der Pocken. In Rom fuhr man die Toten auf Wagen hinaus.\n\nÄcker lagen brach, Soldaten und Steuern fehlten, und an der Donau griffen Markomannen und Quaden an. Kaiser Marc Aurel verbrachte Jahre im Feldlager. Dort schrieb er seine „Selbstbetrachtungen“ über Pflicht und Vergänglichkeit.",
+        "en": "The army came back from the war against the Parthians and carried the disease into camps and cities. The physician Galen described fever, diarrhoea and a rash all over the body. It was long thought to be a form of smallpox. In Rome the dead were taken away in wagons.\n\nFields lay fallow, soldiers and taxes were lacking, and on the Danube the Marcomanni and Quadi attacked. Emperor Marcus Aurelius spent years in the field. There he wrote his “Meditations” on duty and on how everything passes."
+      },
+      "note": {
+        "de": "Schätzungen reichen von wenigen Millionen bis zu zehn Millionen Toten. Der Erreger ist nicht nachgewiesen, und genetische Funde sprechen gegen die schwere Form der Pocken.",
+        "en": "Estimates range from a few million to ten million dead. The germ has not been identified, and genetic finds speak against the severe form of smallpox."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Detail.from.column.of.marcus.aurelius.arp.jpg",
+        "caption": {
+          "de": "Die Säule des Marc Aurel zeigt die Kriege an der Donau, die mit der Seuche zusammenfielen.",
+          "en": "The Column of Marcus Aurelius shows the wars on the Danube, which coincided with the plague."
+        },
+        "credit": "Adrian Pingstone",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:roman-empire",
+        "low": 5000000,
+        "high": 10000000
+      }
+    ]
+  }
+}

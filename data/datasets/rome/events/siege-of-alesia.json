@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:siege-of-alesia",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung von Alesia",
+    "en": "The siege of Alesia"
+  },
+  "summary": {
+    "de": "Vercingetorix hat fast ganz Gallien gegen Caesar vereint. In Alesia wird er eingeschlossen und muss aufgeben.",
+    "en": "Vercingetorix has united almost all of Gaul against Caesar. In Alesia he is surrounded and has to give up."
+  },
+  "time": "-0051-09~",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q131386",
+    "wikipedia": {
+      "de": "Schlacht um Alesia",
+      "en": "Battle of Alesia"
+    }
+  },
+  "sources": [
+    {
+      "title": "Caesar, Gallic War (ToposText)",
+      "url": "https://topostext.org/work/683#7.69",
+      "locator": "7.68–89"
+    },
+    {
+      "title": "Wikipedia (de): Schlacht um Alesia",
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Alesia"
+    },
+    {
+      "title": "Wikipedia (en): Battle of Alesia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.5003, 47.5372],
+      "name": {
+        "de": "Alesia",
+        "en": "Alesia"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Caesar ließ zwei Ringe aus Gräben, Wällen und Türmen bauen: einen nach innen gegen die Stadt, einen nach außen gegen das Heer, das zum Entsatz kam. In der Stadt ging das Essen aus. Die Gallier schickten Frauen, Kinder und Alte hinaus, doch Caesar ließ sie nicht durch. Sie blieben zwischen den Linien.\n\nNach mehreren Angriffen von beiden Seiten brach der Widerstand zusammen. Vercingetorix ergab sich, saß sechs Jahre in Haft und wurde nach Caesars Triumphzug getötet.",
+        "en": "Caesar had two rings of ditches, ramparts and towers built: one facing inwards against the town, one facing outwards against the army that came to relieve it. In the town the food ran out. The Gauls sent out women, children and old people, but Caesar did not let them through. They remained between the lines.\n\nAfter several attacks from both sides the resistance collapsed. Vercingetorix surrendered, spent six years in prison and was killed after Caesar’s triumph."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Alise-Sainte-Reine - Contrevallation.jpg",
+        "caption": {
+          "de": "Nachbau von Caesars Belagerungswerk in Alise-Sainte-Reine.",
+          "en": "Reconstruction of Caesar’s siege works at Alise-Sainte-Reine."
+        },
+        "credit": "Benjamin Smith",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "rome:gallic-war"
+      }
+    ]
+  }
+}

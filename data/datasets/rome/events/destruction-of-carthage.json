@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:destruction-of-carthage",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Zerstörung Karthagos",
+    "en": "The destruction of Carthage"
+  },
+  "summary": {
+    "de": "Nach drei Jahren Belagerung stürmt Rom Karthago, brennt die Stadt nieder und verkauft die Überlebenden in die Sklaverei.",
+    "en": "After a siege of three years Rome storms Carthage, burns the city down and sells the survivors into slavery."
+  },
+  "time": {
+    "start": "-0148",
+    "end": "-0145"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815160",
+    "wikipedia": {
+      "de": "Belagerung von Karthago",
+      "en": "Siege of Carthage (Third Punic War)"
+    }
+  },
+  "sources": [
+    {
+      "title": "Appian, Punic Wars (ToposText)",
+      "url": "https://topostext.org/work/880#128",
+      "locator": "74–135"
+    },
+    {
+      "title": "Polybius, Histories (ToposText)",
+      "url": "https://topostext.org/work/129#38.19.1",
+      "locator": "38.19–22"
+    },
+    {
+      "title": "Wikipedia (de): Belagerung von Karthago",
+      "url": "https://de.wikipedia.org/wiki/Belagerung_von_Karthago"
+    },
+    {
+      "title": "Wikipedia (en): Siege of Carthage (Third Punic War)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.33, 36.853],
+      "name": {
+        "de": "Karthago",
+        "en": "Carthage"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-republic",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:carthage",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Karthago war keine Gefahr mehr, aber wieder reich. In Rom drängte der alte Cato immer wieder darauf, die Stadt zu zerstören. Die Karthager lieferten ihre Waffen ab. Als sie auch noch ihre Stadt aufgeben sollten, schlossen sie die Tore und wehrten sich.\n\nIm Frühjahr 146 v. Chr. drangen die Soldaten ein. Appian beschreibt, wie sie sich Haus für Haus zur Burg vorkämpften und die Straßen in Brand steckten, während noch Menschen in den Gebäuden waren. Die letzten 50.000, die sich ergaben, wurden versklavt. Auf dem Gebiet entstand die Provinz Africa.",
+        "en": "Carthage was no longer a threat, but it was rich again. In Rome old Cato kept urging that the city be destroyed. The Carthaginians handed over their weapons. When they were told to give up their city as well, they shut the gates and fought.\n\nIn the spring of 146 BCE the soldiers broke in. Appian describes how they fought their way house by house to the citadel and set the streets on fire while people were still in the buildings. The last 50,000, who surrendered, were enslaved. The territory became the province of Africa."
+      },
+      "note": {
+        "de": "Dass die Römer Salz auf die Felder streuten, ist eine Erfindung aus späterer Zeit. Im selben Jahr zerstörten sie auch Korinth.",
+        "en": "That the Romans sowed the fields with salt is an invention of later times. In the same year they also destroyed Corinth."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Maison punique byrsa.jpg",
+        "caption": {
+          "de": "Wohnhäuser am Burghügel Byrsa. Sie wurden 146 v. Chr. zerstört und lagen lange unter Schutt.",
+          "en": "Houses on the Byrsa, the citadel hill. They were destroyed in 146 BCE and long lay under rubble."
+        },
+        "credit": "Pradigue",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:carthage",
+        "best": 50000
+      }
+    ]
+  }
+}

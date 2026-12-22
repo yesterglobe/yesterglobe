@@ -4,15 +4,14 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Rome**: about 60 curated records, from the founding to the fall, with daily life and not only battles.
-      Phase 1 of the [guide](plans/guide.md), and useful without it
 - [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
       Berlin Wall
 - [ ] **Look at the imported events**: 1,421 titles from Wikidata, some politically contested, none reviewed one
       by one
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Second sources**: about half of the curated records on 1939 and all milestones rest on Wikipedia alone
+- [ ] **Second sources**: about half of the curated records on 1939 and all milestones rest on Wikipedia alone.
+      On Rome the ancient authors are cited, modern research only here and there
 
 ## Later
 

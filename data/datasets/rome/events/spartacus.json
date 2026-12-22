@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "rome:spartacus",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Aufstand des Spartacus",
+    "en": "The revolt of Spartacus"
+  },
+  "summary": {
+    "de": "Gut 70 Gladiatoren brechen in Capua aus. Zwei Jahre lang schlagen Zehntausende Versklavte ein römisches Heer nach dem anderen.",
+    "en": "Some 70 gladiators break out at Capua. For two years tens of thousands of enslaved people defeat one Roman army after another."
+  },
+  "time": {
+    "start": "-0072",
+    "end": "-0070"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q194378",
+    "wikipedia": {
+      "de": "Spartacus",
+      "en": "Third Servile War"
+    }
+  },
+  "sources": [
+    {
+      "title": "Appian, Civil Wars (ToposText)",
+      "url": "https://topostext.org/work/498#1.14.116",
+      "locator": "1.116–120"
+    },
+    {
+      "title": "Plutarch, Life of Crassus (ToposText)",
+      "url": "https://topostext.org/work/193#8.1",
+      "locator": "8–11"
+    },
+    {
+      "title": "Wikipedia (de): Spartacus",
+      "url": "https://de.wikipedia.org/wiki/Spartacus"
+    },
+    {
+      "title": "Wikipedia (en): Third Servile War",
+      "url": "https://en.wikipedia.org/wiki/Third_Servile_War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.25, 41.0861],
+      "name": {
+        "de": "Capua",
+        "en": "Capua"
+      }
+    },
+    "track": {
+      "means": "army",
+      "path": [
+        {
+          "t": "-0072-06~",
+          "at": [14.25, 41.086],
+          "place": "Capua",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0072-07~",
+          "at": [14.426, 40.821],
+          "place": "Vesuv",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0072-12~",
+          "at": [16.49, 39.72],
+          "place": "Thurii",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0071-05~",
+          "at": [15.9, 41.7],
+          "place": "Gargano",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0071-08~",
+          "at": [10.93, 44.65],
+          "place": "Mutina",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0071-12~",
+          "at": [16.45, 39.65],
+          "place": "Thurii",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0070-01~",
+          "at": [15.75, 38.2],
+          "place": "Straße von Messina",
+          "confidence": "approximate"
+        },
+        {
+          "t": "-0070-04~",
+          "at": [15.27, 40.65],
+          "place": "Silarus",
+          "confidence": "approximate"
+        }
+      ]
+    },
+    "narrative": {
+      "body": {
+        "de": "Mit Küchenmessern und Spießen flohen die Kämpfer aus ihrer Schule und verschanzten sich am Vesuv. Der Thraker Spartacus und die Gallier Crixus und Oenomaus führten sie an. Hirten und Feldarbeiter schlossen sich ihnen an. Sie zogen durch ganz Italien bis in den Norden und kehrten dann aus ungeklärten Gründen wieder um.\n\n71 v. Chr. stellte Marcus Crassus sie im Süden. Spartacus fiel, seine Leiche wurde nie gefunden. 6.000 Gefangene ließ Crassus entlang der Via Appia von Capua bis Rom kreuzigen.",
+        "en": "With kitchen knives and spits the fighters fled their school and dug in on Vesuvius. They were led by the Thracian Spartacus and the Gauls Crixus and Oenomaus. Herders and field workers joined them. They marched through all of Italy to the north and then, for reasons unknown, turned back.\n\nIn 71 BCE Marcus Crassus brought them to battle in the south. Spartacus fell, his body was never found. Crassus had 6,000 prisoners crucified along the road from Capua to Rome."
+      },
+      "note": {
+        "de": "Alle Berichte stammen von Autoren auf der Seite der Sieger. Was die Aufständischen wollten, wissen wir nicht aus ihrem eigenen Mund. Die Tage und der genaue Weg sind geschätzt.",
+        "en": "All accounts come from writers on the side of the victors. What the rebels wanted we do not know from their own mouths. The dates and the exact route are estimates."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tod des Spartacus by Hermann Vogel.jpg",
+        "caption": {
+          "de": "Der Tod des Spartacus, gezeichnet von Hermann Vogel im 19. Jahrhundert. Bilder aus seiner Zeit gibt es kaum.",
+          "en": "The death of Spartacus, drawn by Hermann Vogel in the 19th century. There are hardly any pictures from his own time."
+        },
+        "credit": "Hermann Vogel",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 6000,
+        "note": {
+          "de": "Gekreuzigte Gefangene.",
+          "en": "Prisoners crucified."
+        }
+      }
+    ]
+  }
+}
