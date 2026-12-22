@@ -51,4 +51,26 @@ describe('checks', () => {
       'event.nonsense',
     );
   });
+  it('lets people travel by train and ship, but not before there were any', () => {
+    const from = (year: string, means: string) =>
+      inspect(
+        only({
+          ...record,
+          kind: 'operation.movement',
+          time: { start: `${year}-05-01`, end: `${year}-05-02` },
+          components: {
+            track: {
+              means,
+              path: [
+                { t: `${year}-05-01`, at: [0, 50] },
+                { t: `${year}-05-02`, at: [10, 50] },
+              ],
+            },
+          },
+        }),
+      ).warnings.join();
+    expect(from('1940', 'person')).not.toContain('too fast');
+    expect(from('1940', 'army')).toContain('too fast');
+    expect(from('0940', 'person')).toContain('too fast');
+  });
 });

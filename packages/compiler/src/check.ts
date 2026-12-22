@@ -3,6 +3,9 @@ import type { CitationInput, LonLat } from '@atlas/format';
 import type { Atlas, LoadedRecord } from './load.ts';
 import { takes } from './voice/takes.ts';
 
+/** About 1840: from then on railways and steamships carry people. */
+const STEAM = parseDate('1840').earliest;
+
 export interface Report {
   errors: string[];
   warnings: string[];
@@ -93,7 +96,9 @@ export function inspect(atlas: Atlas): Report {
         if (previous && t < previous.t) error(`track goes back in time at ${point.t}`);
         if (previous && track.means !== 'air') {
           const speed = distanceKm(previous.at, point.at) / Math.max(1, t - previous.t);
-          const limit = track.means === 'naval' ? 1100 : 160;
+          // Since the age of steam people and goods travel as fast as ships and trains do.
+          const carried = ['person', 'trade'].includes(track.means) && t > STEAM;
+          const limit = track.means === 'naval' || carried ? 1100 : 160;
           if (speed > limit)
             warn(`${Math.round(speed)} km per day up to ${point.place ?? point.t} seems too fast`);
         }
