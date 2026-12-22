@@ -1,0 +1,131 @@
+import { expect, type Page, test } from '@playwright/test';
+
+/** What the tests need from `window.atlas`. */
+interface AtlasHandle {
+  ready: { get(): boolean };
+  flat: { get(): boolean };
+  selection: { get(): string | null };
+  clock: { now: number; playing: { get(): boolean } };
+  map: { getZoom(): number; getCenter(): { lng: number; lat: number } };
+}
+declare global {
+  interface Window {
+    atlas?: AtlasHandle;
+  }
+}
+
+const day = (y: number, m: number, d: number) => Date.UTC(y, m - 1, d) / 86_400_000;
+const problems: string[] = [];
+
+async function open(page: Page, hash = '') {
+  problems.length = 0;
+  page.on('pageerror', (error) => problems.push(error.message));
+  page.on('console', (m) => m.type() === 'error' && problems.push(m.text()));
+  page.on('request', (r) => {
+    const { hostname, protocol } = new URL(r.url());
+    if (protocol.startsWith('http') && hostname !== 'localhost')
+      problems.push(`left for ${r.url()}`);
+  });
+  // Other services are not under test, and their moods should not decide the result.
+  const pixel = Buffer.from(
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==',
+    'base64',
+  );
+  await page.route(/\/v1\/(relief|media)\/|\/picture/, (route) =>
+    route.fulfill({ contentType: 'image/png', body: pixel }),
+  );
+  await page.route(/\/article/, (route) =>
+    route.fulfill({
+      json: {
+        title: 'Article',
+        extract: 'Text',
+        url: 'https://example.org',
+        license: 'CC BY-SA 4.0',
+        picture: null,
+      },
+    }),
+  );
+  await page.goto(`/${hash}`);
+  await page.waitForFunction(() => window.atlas?.ready.get(), null, { timeout: 40_000 });
+}
+const now = (page: Page) => page.evaluate(() => window.atlas?.clock.now ?? Number.NaN);
+
+test.afterEach(() => expect(problems).toEqual([]));
+
+test('opens on a moment in history without talking to anyone else', async ({ page }) => {
+  await open(page);
+  await expect(page.locator('h1')).toBeVisible();
+  await expect(page.locator('canvas').first()).toBeVisible();
+});
+
+test('a link restores time, place and record', async ({ page }) => {
+  await open(page, '#t=1939-09-12&s=30&at=52.00,20.00,5.50&r=ww2:battle-of-the-bzura');
+  await expect(page.getByRole('heading', { name: 'Schlacht an der Bzura' })).toBeVisible();
+  expect(Math.abs((await now(page)) - day(1939, 9, 12))).toBeLessThan(1.5);
+  const view = await page.evaluate(() => window.atlas?.map.getZoom());
+  expect(view).toBeCloseTo(5.5, 0);
+});
+
+test('search finds a record, opens it and moves time there', async ({ page }) => {
+  await open(page, '#t=1500&s=4000&at=30.00,20.00,2.00');
+  await page.keyboard.press('/');
+  await page.getByRole('dialog').getByRole('combobox').fill('westerpl');
+  await page
+    .getByRole('dialog')
+    .getByRole('option', { name: /Westerplatte/ })
+    .first()
+    .click();
+  await expect(page.getByRole('heading', { name: /Westerplatte/ })).toBeVisible();
+  await expect.poll(() => now(page)).toBeGreaterThan(day(1939, 8, 31));
+  await expect(page.getByRole('link', { name: /Wikipedia/ }).first()).toBeVisible();
+});
+
+test('search understands dates', async ({ page }) => {
+  await open(page, '#t=1500&s=4000&at=30.00,20.00,2.00');
+  await page.keyboard.press('/');
+  await page.getByRole('dialog').getByRole('combobox').fill('44 v. Chr.');
+  await page.keyboard.press('Enter');
+  await expect(page.locator('.date-main')).toContainText('44 v. Chr.');
+});
+
+test('time plays and stops', async ({ page }) => {
+  await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,5.00');
+  const before = await now(page);
+  await page.keyboard.press('Space');
+  await expect.poll(() => now(page), { timeout: 15_000 }).toBeGreaterThan(before + 0.2);
+  await page.keyboard.press('Space');
+  const stopped = await now(page);
+  await page.waitForTimeout(400);
+  expect(await now(page)).toBe(stopped);
+});
+
+test('the story runs and can be left', async ({ page }) => {
+  await open(page);
+  await page.locator('.enter button').first().click();
+  await expect(page.getByRole('heading', { name: /Ein Vertrag/ })).toBeVisible();
+  await page.locator('.progress button').nth(7).click();
+  await expect(page.getByRole('heading', { name: '1. September 1939' })).toBeVisible();
+  await page.getByRole('button', { name: 'Geschichte verlassen' }).click();
+  await expect(page.locator('.story')).toHaveCount(0);
+});
+
+test('language and projection can be changed', async ({ page }) => {
+  await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
+  await page.getByRole('button', { name: 'English' }).click();
+  await expect(page.locator('.date-main')).toContainText('5 September 1939');
+  await page.getByRole('button', { name: /map/i }).click();
+  await expect.poll(() => page.evaluate(() => window.atlas?.flat.get())).toBe(true);
+});
+
+test.describe('on a phone', () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+  test('details open as a sheet that can be closed', async ({ page }) => {
+    await open(page, '#t=1939-09-01&s=30&at=54.40,18.70,5.00&r=ww2:battle-of-westerplatte');
+    await expect(page.getByRole('heading', { name: /Westerplatte/ })).toBeVisible();
+    await page.getByRole('button', { name: 'Schließen' }).click();
+    await expect(page.locator('.detail')).toHaveCount(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      390,
+    );
+  });
+});
