@@ -10,7 +10,7 @@ import {
 } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
-import { buildFront, mercator, signedDistance, UNITS_PER_DAY } from './front.ts';
+import { buildFront, mercator, reachInOrder, signedDistance, UNITS_PER_DAY } from './front.ts';
 import type { TerritoryRow } from './territories.ts';
 
 const STEP = 360 / 2 ** 22;
@@ -212,6 +212,13 @@ describe('fronts', () => {
     const [right] = mercator([14, 53]);
     expect(meta.bounds[0]).toBeLessThan(left);
     expect(meta.bounds[2]).toBeGreaterThan(right);
+  });
+
+  it('leaves no island ahead of the line', () => {
+    // From the left, one day per cell; the dip in the middle row would fall on day 1.
+    const days = Float64Array.from([0, 1, 2, 3, 4, 0, 1, 2, 1, 4, 0, 1, 2, 3, 4]);
+    reachInOrder(days, 5, [0, 5, 10]);
+    expect([...days]).toEqual([0, 1, 2, 3, 4, 0, 1, 2, 2, 4, 0, 1, 2, 3, 4]);
   });
 
   it('knows the side of a line at a sharp corner', () => {

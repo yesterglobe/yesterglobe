@@ -6,16 +6,23 @@ import type { TerritoryRow } from './territories.ts';
 const WIDTH = 384;
 export const NEVER = 65535;
 /** Half the width of the strip in which the front creeps while it stands still, in km. */
-const REST = 2.5;
+const RAMP = 3;
+/** How far a town keeps the line on which the front rests away from itself, in km. */
+const BANK = 5;
+/** How far behind that line the wait is no longer felt, in km. */
+const FADE = 100;
+/** How far off the line one looks to see from which side the front came, in km. */
+const JUDGE = 22;
 /** One unit of the stored field is a thousandth of a day, about a minute and a half. */
 export const UNITS_PER_DAY = 1000;
 
-interface Sample {
+interface Point {
   x: number;
   y: number;
+}
+
+interface Sample extends Point {
   t: number;
-  /** How far the surface may miss this sample to stay smooth. */
-  slack?: number;
 }
 
 /**
@@ -26,8 +33,7 @@ interface Sample {
  * linear trend) over the theatre and store it as a raster. The front at any moment
  * is the line where that function equals now, so it moves continuously, passes every
  * documented place at the documented time and changes when a single date is corrected.
- * Where it stood still, both banks of the line are samples: one reached when the front
- * arrived, the other when it moved on.
+ * Where it stood still, the days it waited are added behind the line.
  */
 export function buildFront(
   record: AtlasRecord,
@@ -74,14 +80,16 @@ export function buildFront(
   });
   const towns = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
   samples.push(...towns);
-  if (advance.halts.length > 0) {
-    const still = banks(advance.halts, project, start, towns, interpolate(samples));
-    samples.push(...still);
-    // Days or weeks lie between two banks a few kilometres apart. That is a fact here, not noise.
-    for (const s of samples)
-      if (still.some((b) => Math.hypot(b.x - s.x, b.y - s.y) < REST * 3)) s.slack = 0.1;
-  }
-  const field = interpolate(samples);
+  const halts = restingLines(advance.halts, project, start, towns, () => interpolate(samples));
+  // The surface describes a front that never rests. The days it did are added behind each line,
+  // so that a wait of weeks does not make the surface swing next to it.
+  const moving = interpolate([
+    ...samples.map((s) => ({ ...s, t: s.t - delay(s, halts) })),
+    ...halts.flatMap(({ line, from }) =>
+      line.filter((_, i) => i % 2 === 0).map((p) => ({ ...p, t: from })),
+    ),
+  ]);
+  const field = (x: number, y: number) => moving(x, y) + delay({ x, y }, halts);
 
   const limit = advance.limit?.map(project);
   const inside = limit && centroid(samples);
@@ -93,18 +101,33 @@ export function buildFront(
     fell: parseDate(p.fell).latest - start,
   }));
 
-  const out = new Uint16Array(WIDTH * height);
-  let end = 0;
+  const cellKm = ((east - west) * kmPerUnit) / WIDTH;
+  const arrivals = new Float64Array(WIDTH * height);
   for (let j = 0; j < height; j++) {
     for (let i = 0; i < WIDTH; i++) {
-      const x = ((i + 0.5) / WIDTH) * (east - west) * kmPerUnit;
-      const y = ((j + 0.5) / height) * (south - north) * kmPerUnit;
+      const [x, y] = [(i + 0.5) * cellKm, (j + 0.5) * cellKm];
       let t = Math.max(0, field(x, y));
       if (limit) {
         const beyond = -sign * signedDistance({ x, y }, limit);
         // A steep ramp instead of a step keeps the line smooth when it is filtered.
         if (beyond > 0) t += beyond * 2;
       }
+      arrivals[j * WIDTH + i] = t;
+    }
+  }
+  const departures = advance.origin
+    .flatMap(({ line }) => densify(line, cellKm / 2).map(project))
+    .map(({ x, y }) => ({ i: Math.floor(x / cellKm), j: Math.floor(y / cellKm) }))
+    .filter(({ i, j }) => i >= 0 && i < WIDTH && j >= 0 && j < height)
+    .map(({ i, j }) => j * WIDTH + i);
+  reachInOrder(arrivals, WIDTH, departures);
+
+  const out = new Uint16Array(WIDTH * height);
+  let end = 0;
+  for (let j = 0; j < height; j++) {
+    for (let i = 0; i < WIDTH; i++) {
+      const [x, y] = [(i + 0.5) * cellKm, (j + 0.5) * cellKm];
+      let t = arrivals[j * WIDTH + i] ?? 0;
       for (const pocket of pockets) {
         const d = Math.hypot(x - pocket.x, y - pocket.y) / pocket.r;
         // The ring gives way slowly at first and collapses at the end.
@@ -135,6 +158,61 @@ export function buildFront(
   return encodePack(meta, { field: delta });
 }
 
+/**
+ * No place falls before the front has got there. Next to steep steps the surface can dip,
+ * and a dip would show as an island ahead of the line. Spreading from the lines of departure,
+ * earliest cell first, raises every dip to the day it could be reached.
+ */
+export function reachInOrder(arrivals: Float64Array, width: number, departures: number[]): void {
+  const at = (cell: number) => arrivals[cell] ?? 0;
+  const seen = new Uint8Array(arrivals.length);
+  const heap: number[] = [];
+  const push = (cell: number) => {
+    let k = heap.push(cell) - 1;
+    while (k > 0) {
+      const up = (k - 1) >> 1;
+      if (at(heap[up] as number) <= at(cell)) break;
+      heap[k] = heap[up] as number;
+      k = up;
+    }
+    heap[k] = cell;
+  };
+  const pop = (): number => {
+    const top = heap[0] as number;
+    const last = heap.pop() as number;
+    if (heap.length === 0) return top;
+    let k = 0;
+    for (;;) {
+      let down = 2 * k + 1;
+      if (down >= heap.length) break;
+      if (down + 1 < heap.length && at(heap[down + 1] as number) < at(heap[down] as number)) down++;
+      if (at(heap[down] as number) >= at(last)) break;
+      heap[k] = heap[down] as number;
+      k = down;
+    }
+    heap[k] = last;
+    return top;
+  };
+  for (const cell of departures) {
+    if (seen[cell]) continue;
+    seen[cell] = 1;
+    push(cell);
+  }
+  while (heap.length > 0) {
+    const cell = pop();
+    const column = cell % width;
+    const next = [cell - width, cell + width];
+    if (column > 0) next.push(cell - 1);
+    if (column < width - 1) next.push(cell + 1);
+    for (const n of next) {
+      if (n < 0 || n >= arrivals.length || seen[n]) continue;
+      seen[n] = 1;
+      arrivals[n] = Math.max(at(n), at(cell));
+      push(n);
+    }
+  }
+}
+
 export const mercator = ([lon, lat]: LonLat): [number, number] => [
   (lon + 180) / 360,
   0.5 - Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / (2 * Math.PI),
@@ -142,55 +220,77 @@ export const mercator = ([lon, lat]: LonLat): [number, number] => [
 const latitudeOf = (y: number) =>
   (Math.atan(Math.exp((0.5 - y) * 2 * Math.PI)) * 360) / Math.PI - 90;
 
+interface Halt {
+  line: Point[];
+  from: number;
+  days: number;
+  /** Which side of the line, as `offsetFrom` counts it, was reached only after the halt. */
+  far: 1 | -1;
+}
+
 /**
- * Both sides of every line on which the front stood still. Which side the attacker
- * came from does not have to be written down: it is the one the other places reach first.
- * A town on the line belongs to one bank, and its date says to which. The line bends
- * around it, and the town speaks for its bank.
+ * The lines on which the front stood still. Which side the attacker came from does not have
+ * to be written down: it is the one the other places reach first. A town on the line belongs
+ * to one bank, and its date says to which: the line bends around it.
  */
-function banks(
+function restingLines(
   halts: NonNullable<AtlasRecord['components']['advance']>['halts'],
-  project: (p: LonLat) => { x: number; y: number },
+  project: (p: LonLat) => Point,
   start: Instant,
   towns: Sample[],
-  field: (x: number, y: number) => number,
-): Sample[] {
-  return halts.flatMap(({ from, until, line }) => {
-    const points = densify(line, 14).map(project);
+  surface: () => (x: number, y: number) => number,
+): Halt[] {
+  if (halts.length === 0) return [];
+  const field = surface();
+  return halts.map(({ from, until, line }) => {
+    const points = densify(line, 7).map(project);
     const normals = points.map((p, i) => {
       const a = points[Math.max(0, i - 1)] ?? p;
       const b = points[Math.min(points.length - 1, i + 1)] ?? p;
       const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
       return { x: -(b.y - a.y) / length, y: (b.x - a.x) / length };
     });
+    const along = points.map((p, i) => ({ p, n: normals[i] as Point }));
     // Judged a good way off the line and for all of it at once, so that a single bend cannot flip it.
-    const lead = points.reduce((sum, p, i) => {
-      const n = normals[i] as { x: number; y: number };
-      const d = REST * 9;
-      return sum + field(p.x + n.x * d, p.y + n.y * d) - field(p.x - n.x * d, p.y - n.y * d);
-    }, 0);
-    const ahead = lead <= 0 ? -1 : 1;
-    const arrival = parseDate(from).earliest - start;
-    const departure = parseDate(until).earliest - start;
-    return points.flatMap((p, i) => {
-      const n = normals[i] as { x: number; y: number };
-      const bank = (offset: number, t: number): Sample => ({
-        x: p.x + n.x * ahead * offset,
-        y: p.y + n.y * ahead * offset,
-        t,
-      });
+    const lead = along.reduce(
+      (sum, { p, n }) =>
+        sum +
+        field(p.x + n.x * JUDGE, p.y + n.y * JUDGE) -
+        field(p.x - n.x * JUDGE, p.y - n.y * JUDGE),
+      0,
+    );
+    const far = lead > 0 ? 1 : -1;
+    const [begin, end] = [parseDate(from).earliest - start, parseDate(until).earliest - start];
+    const bent = along.map(({ p, n }) => {
       const town = towns
-        .map((s) => ({ t: s.t, away: Math.hypot(s.x - p.x, s.y - p.y), s }))
-        .filter((s) => s.away < REST * 2)
-        .sort((a, b) => a.away - b.away)[0];
-      if (!town) return [bank(-REST, arrival), bank(REST, departure)];
-      const offset = ((town.s.x - p.x) * n.x + (town.s.y - p.y) * n.y) * ahead;
-      // The town keeps some ground around it, wider than a cell of the raster.
-      return town.t < (arrival + departure) / 2
-        ? [bank(offset + REST, town.t), bank(Math.max(REST, offset + REST * 3), departure)]
-        : [bank(offset - REST, town.t), bank(Math.min(-REST, offset - REST * 3), arrival)];
+        .filter((s) => Math.hypot(s.x - p.x, s.y - p.y) < BANK * 2)
+        .sort((a, b) => Math.hypot(a.x - p.x, a.y - p.y) - Math.hypot(b.x - p.x, b.y - p.y))[0];
+      if (!town) return p;
+      const offset = (town.x - p.x) * n.x + (town.y - p.y) * n.y;
+      const side = town.t < (begin + end) / 2 ? -far : far;
+      const move = side * Math.min(0, side * offset - BANK);
+      return { x: p.x + n.x * move, y: p.y + n.y * move };
     });
+    return { line: bent, from: begin, days: end - begin, far };
   });
+}
+
+/**
+ * How many days later a point was reached because the front stood still before it. Full right
+ * behind the line, fading with the distance, and nothing where one could walk around its end.
+ */
+function delay(p: Point, halts: Halt[]): number {
+  let most = 0;
+  for (const { line, days, far } of halts) {
+    const { distance, across, end } = offsetFrom(p, line);
+    const beyond = Math.sign(across) * far * distance;
+    // A short ramp instead of a step keeps the line smooth when it is filtered.
+    const crossed = Math.max(0, Math.min(1, 0.5 + beyond / (2 * RAMP)));
+    const near = Math.max(0, 1 - Math.max(0, beyond) / FADE);
+    const around = end && distance > 0 ? Math.abs(across) / distance : 1;
+    most = Math.max(most, days * crossed * near * around);
+  }
+  return most;
 }
 
 const STEP = 360 / 2 ** 22;
@@ -262,30 +362,37 @@ const centroid = (points: { x: number; y: number }[]) => ({
   y: points.reduce((n, p) => n + p.y, 0) / points.length,
 });
 
+/** Distance to an open line; the sign tells the side. */
+export function signedDistance(p: Point, line: Point[]): number {
+  const { distance, across } = offsetFrom(p, line);
+  return across < 0 ? -distance : distance;
+}
+
 /**
- * Distance to an open line; the sign tells the side. At a sharp corner two segments
- * are equally close, and only the one the point faces more squarely knows its side.
+ * Where a point lies in relation to an open line: how far away, how far across, and whether
+ * the closest part of the line is one of its ends. At a sharp corner two segments are equally
+ * close, and only the one the point faces more squarely knows its side.
  */
-export function signedDistance(
-  p: { x: number; y: number },
-  line: { x: number; y: number }[],
-): number {
-  let best = Number.POSITIVE_INFINITY;
-  let offset = 0;
+function offsetFrom(p: Point, line: Point[]): { distance: number; across: number; end: boolean } {
+  let distance = Number.POSITIVE_INFINITY;
+  let across = 0;
+  let end = false;
   for (let i = 0; i < line.length - 1; i++) {
-    const a = line[i] as { x: number; y: number };
-    const b = line[i + 1] as { x: number; y: number };
+    const a = line[i] as Point;
+    const b = line[i + 1] as Point;
     const [dx, dy] = [b.x - a.x, b.y - a.y];
     const length = Math.hypot(dx, dy) || 1;
-    const t = Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / length ** 2));
-    const d = Math.hypot(p.x - a.x - t * dx, p.y - a.y - t * dy);
-    const across = (dx * (p.y - a.y) - dy * (p.x - a.x)) / length;
-    if (d < best - 1e-9 || (d < best + 1e-9 && Math.abs(across) > Math.abs(offset))) {
-      best = Math.min(best, d);
-      offset = across;
+    const t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / length ** 2;
+    const on = Math.max(0, Math.min(1, t));
+    const d = Math.hypot(p.x - a.x - on * dx, p.y - a.y - on * dy);
+    const side = (dx * (p.y - a.y) - dy * (p.x - a.x)) / length;
+    if (d < distance - 1e-9 || (d < distance + 1e-9 && Math.abs(side) > Math.abs(across))) {
+      distance = Math.min(distance, d);
+      across = side;
+      end = (i === 0 && t < 0) || (i === line.length - 2 && t > 1);
     }
   }
-  return offset < 0 ? -best : best;
+  return { distance, across, end };
 }
 
 /**
@@ -304,7 +411,7 @@ export function interpolate(samples: Sample[]): (x: number, y: number) => number
       const b = samples[j] as Sample;
       row[j] = -Math.hypot(a.x - b.x, a.y - b.y);
     }
-    row[i] = a.slack ?? 1.5;
+    row[i] = 1.5;
     row.set([1, a.x, a.y, a.t], n);
     (m[n] as Float64Array)[i] = 1;
     (m[n + 1] as Float64Array)[i] = a.x;
