@@ -139,13 +139,15 @@ export class Upstream {
   }
 }
 
-function plainText(html: string): string {
+/** The words of a snippet of HTML, short enough for a credit line. */
+export function plainText(html: string): string {
   const text = html
     .replace(/<[^>]*>/g, ' ')
-    .replace(/&amp;/g, '&')
     .replace(/&quot;/g, '"')
     .replace(/&#0?39;/g, "'")
     .replace(/&nbsp;/g, ' ')
+    // Last, so that an escaped "&amp;quot;" stays the text it was.
+    .replace(/&amp;/g, '&')
     .replace(/\s+/g, ' ')
     .trim();
   return text.length > 90 ? `${text.slice(0, 88)} …` : text;
