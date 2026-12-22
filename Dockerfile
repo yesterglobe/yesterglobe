@@ -2,7 +2,7 @@
 # The whole atlas in one image: data, API and web app. See docs/hosting.md.
 
 # Everything is built on the machine at hand. The results run on every processor.
-FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS tools
+FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS tools
 WORKDIR /app
 COPY package.json package-lock.json ./
 COPY --parents packages/*/package.json apps/*/package.json ./
@@ -22,7 +22,7 @@ FROM tools AS runtime
 RUN npm ci --omit=dev --workspace @atlas/api --no-audit --no-fund && mkdir /cache
 
 # No RUN from here on, so that no other processor has to be emulated.
-FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 LABEL org.opencontainers.image.title="Yesterglobe" \
       org.opencontainers.image.description="An open, data-driven atlas of world history" \
       org.opencontainers.image.source="https://github.com/yesterglobe/yesterglobe" \
