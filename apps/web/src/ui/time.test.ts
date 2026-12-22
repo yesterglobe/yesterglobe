@@ -1,7 +1,7 @@
 import { fromCivil, parseDate } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { parseMoment, ticks, toIso, when } from './time.ts';
+import { parseMoment, ticks, toIso, when, years } from './time.ts';
 
 const iso = (text: string) => {
   const found = parseMoment(text);
@@ -45,5 +45,13 @@ describe('dates of records', () => {
     const { earliest, precision } = parseDate('0722');
     const summary = { start: earliest, precision } as RecordSummary;
     expect(when(summary, 'day', 'en')).toBe('722');
+  });
+});
+
+describe('the period of a story', () => {
+  it('names one year or two', () => {
+    const start = parseDate('1936-01-20').earliest;
+    expect(years({ start, end: parseDate('1939-10-30').latest })).toBe('1936–1939');
+    expect(years({ start, end: parseDate('1936-12-31').latest })).toBe('1936');
   });
 });
