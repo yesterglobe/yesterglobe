@@ -24,6 +24,7 @@ import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
 import { Quality } from './quality.ts';
 import { createStyle, NAMES, paintEra } from './style.ts';
+import { around, between, fit, nextSpan, spanOf, type TimeWindow, zoomed } from './window.ts';
 
 setWorkerUrl(workerUrl);
 
@@ -40,14 +41,13 @@ export interface Box {
   right: number;
   bottom: number;
 }
-export interface TimeWindow {
-  start: Instant;
-  end: Instant;
-}
 export interface Happening {
   record: RecordSummary;
   opacity: number;
 }
+
+/** Seconds that the window of the timeline takes to a new place. */
+const TRAVEL = 0.4;
 
 interface Town {
   name: string;
@@ -116,6 +116,9 @@ export class Atlas {
   #showcase = false;
   #padding = { top: 0, right: 0, bottom: 0, left: 0 };
   #flight: { view: View; until: number } | null = null;
+  #travel: { from: TimeWindow; to: TimeWindow; elapsed: number } | null = null;
+  /** Where the window began one frame ago. */
+  #seen = 0;
 
   static async create(container: HTMLElement, manifest: Manifest, locale: Locale): Promise<Atlas> {
     const asset = manifest.assets.find((a) => a.type === 'territories');
@@ -256,7 +259,7 @@ export class Atlas {
     this.index.records.set(id, detail.summary);
     this.clock.pause();
     const { start, end, at } = detail.summary;
-    this.focusTime(start, Math.max(20, Math.min(365 * 60, (end - start) * 4)));
+    this.glideWindow(around(start, Math.max(20, Math.min(365 * 60, (end - start) * 4))));
     this.clock.seek(start + Math.min(0.5, (end - start) / 2));
     this.select(id);
     if (at) this.fly({ center: at, zoom: Math.max(this.map.getZoom(), 4.4) });
@@ -364,7 +367,7 @@ export class Atlas {
     if (!best?.at) return;
     this.clock.pause();
     this.clock.seek(best.start);
-    if (best.start < start || best.start > end) this.focusTime(best.start, end - start);
+    if (best.start < start || best.start > end) this.glideWindow(around(best.start, end - start));
     this.select(best.id);
     this.fly({ center: best.at, zoom: Math.max(this.map.getZoom(), 3) }, 1.8);
   }
@@ -380,19 +383,97 @@ export class Atlas {
     );
   }
 
+  // The window of the timeline --------------------------------------------
+
   /** Shows a stretch of time around a moment on the timeline. */
   focusTime(center: Instant, span: number): void {
-    this.setWindow({ start: center - span / 2, end: center + span / 2 });
+    this.setWindow(around(center, span));
   }
-  setWindow({ start, end }: TimeWindow): void {
+  setWindow(window: TimeWindow): void {
+    this.#travel = null;
+    this.window.set(fit(window, this.manifest.extent));
+  }
+  /** Changes the window so that the eye can follow. */
+  glideWindow(window: TimeWindow): void {
+    const from = this.window.get();
+    const to = fit(window, this.manifest.extent);
+    const way = Math.abs(to.start + to.end - from.start - from.end) / 2;
+    // From one century into another there is nothing to follow.
+    const far = way > 4 * Math.max(spanOf(from), spanOf(to));
+    if (this.#frame.still || far) this.setWindow(to);
+    else this.#travel = { from, to, elapsed: 0 };
+  }
+  /** Where the window is going, or where it is. */
+  get aim(): TimeWindow {
+    return this.#travel?.to ?? this.window.get();
+  }
+
+  /**
+   * Shows more or less time by hand. What is on the screen is what the map shows, so the needle
+   * comes along when its place falls out of the window.
+   */
+  resizeWindow(window: TimeWindow, glide = false): void {
+    if (glide) this.glideWindow(window);
+    else this.setWindow(window);
+    this.#carry();
+  }
+  zoom(factor: number, center = this.#focus, glide = false): void {
+    this.resizeWindow(zoomed(this.aim, factor, center), glide);
+  }
+  /** One step of the zoom, to the next round span. */
+  zoomStep(direction: 'in' | 'out'): void {
+    const span = nextSpan(spanOf(this.aim), direction);
+    if (span === null) this.resizeWindow(this.manifest.extent, true);
+    else this.zoom(span / spanOf(this.aim), this.#focus, true);
+  }
+  /** What stays in its place when nobody points at anything: the needle, if it can be seen. */
+  get #focus(): Instant {
+    const { start, end } = this.aim;
+    const { now } = this.clock;
+    return now >= start && now <= end ? now : (start + end) / 2;
+  }
+
+  /** Moves through time by hand: the scale passes below the needle, and the map follows. */
+  shift(days: number): void {
+    const { start, end } = this.window.get();
+    this.setWindow({ start: start + days, end: end + days });
+    // A period that is being repeated holds the needle.
+    if (!this.clock.state.get().loop) this.clock.seek(this.clock.now + days);
+    this.#carry();
+  }
+  /** Goes to another window. The needle has the same place in it as before. */
+  leaf(window: TimeWindow): void {
+    const { start, end } = this.aim;
+    const share = (this.clock.now - start) / (end - start);
+    this.glideWindow(window);
+    this.clock.seek(this.aim.start + share * spanOf(this.aim));
+    this.#carry();
+  }
+
+  /** Plays a period over and over, and shows it with both ends inside of the window. */
+  repeat(period: TimeWindow | null): void {
+    if (!period) {
+      this.clock.setLoop(null);
+      return;
+    }
     const { extent } = this.manifest;
-    const whole = extent.end - extent.start;
-    const span = Math.max(1.5, Math.min(whole * 1.04, end - start));
-    const low = extent.start - whole * 0.02;
-    const high = extent.end + whole * 0.02;
-    let from = (start + end - span) / 2;
-    from = Math.max(low, Math.min(high - span, from));
-    this.window.set({ start: from, end: from + span });
+    const loop = {
+      start: Math.max(period.start, extent.start),
+      end: Math.min(period.end, extent.end),
+    };
+    this.clock.setLoop(loop);
+    if (this.clock.now < loop.start || this.clock.now > loop.end) this.clock.seek(loop.start);
+    this.glideWindow(around((loop.start + loop.end) / 2, spanOf(loop) * 1.12));
+  }
+
+  #carry(): void {
+    if (this.clock.state.get().loop) return;
+    const { start, end } = this.aim;
+    const { now } = this.clock;
+    // Not quite to the edge, where half of it would be cut off.
+    const inset = (end - start) * 0.01;
+    if (now < start) this.clock.seek(start + inset);
+    else if (now > end) this.clock.seek(end - inset);
   }
 
   /** Unrolls the globe into a map and back. */
@@ -436,6 +517,7 @@ export class Atlas {
     const elapsed = Math.max(0, (at - this.#last) / 1000);
     const dt = Math.min(0.1, elapsed);
     this.#last = at;
+    this.#advance(dt);
     const { start, end } = this.window.get();
     if (this.autoRate.get() && !this.#showcase) {
       const rate = (end - start) / 50;
@@ -459,8 +541,11 @@ export class Atlas {
 
     let animating = changed;
     for (const layer of this.#order) animating = layer.update(this.#frame) || animating;
-    if (changed) this.#follow();
-    this.index.request(Math.min(start, this.clock.now), Math.max(end, this.clock.now));
+    if (changed) this.#follow(dt);
+    // Whoever rushes through the centuries does not need every event on the way.
+    const rush = Math.abs(start - this.#seen) > (end - start) * dt * 5;
+    this.#seen = start;
+    if (!rush) this.index.request(Math.min(start, this.clock.now), Math.max(end, this.clock.now));
     this.#loadAssets();
     if (this.#frame.wall >= this.#labelsDue) {
       this.#labelsDue = this.#frame.wall + 0.05;
@@ -483,18 +568,29 @@ export class Atlas {
     }
   }
 
+  #advance(dt: number): void {
+    if (!this.#travel) return;
+    this.#travel.elapsed += dt;
+    const { from, to, elapsed } = this.#travel;
+    const x = Math.min(1, elapsed / TRAVEL);
+    this.window.set(between(from, to, 1 - (1 - x) ** 3));
+    if (x === 1) this.#travel = null;
+  }
+
   /** Keeps the needle in view while time runs. */
-  #follow(): void {
+  #follow(dt: number): void {
     if (!this.clock.moving) return;
     const { start, end } = this.window.get();
+    const { now } = this.clock;
     const span = end - start;
-    const edge = start + span * 0.78;
-    if (this.clock.now > edge && end < this.manifest.extent.end) {
-      const shift = this.clock.now - edge;
-      this.setWindow({ start: start + shift, end: end + shift });
-    } else if (this.clock.now < start) {
-      this.setWindow({ start: this.clock.now - span * 0.2, end: this.clock.now + span * 0.8 });
-    }
+    const lag = now - start - span * 0.78;
+    let shift = 0;
+    // Gently, because the needle may have been much further to the right when time began to run.
+    if (lag > 0 && end < this.manifest.extent.end)
+      shift = Math.max(lag * Math.min(1, dt * 6), now - end + span * 0.02);
+    else if (now < start) shift = now - start - span * 0.2;
+    if (shift === 0) return;
+    this.window.set(fit({ start: start + shift, end: end + shift }, this.manifest.extent));
   }
 
   #mount(layer: Layer): void {

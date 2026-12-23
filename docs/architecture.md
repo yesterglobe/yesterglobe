@@ -102,6 +102,12 @@ drawn. A layer reads components and draws them; it does not know other layers or
 interface subscribes to small observable values (`clock`, `selection`, `layers`) and sends commands
 (`visit`, `fly`, `select`).
 
+Next to the clock there is a window: the stretch of time that the timeline shows (`engine/window.ts`). The
+pace, the names on the timeline and the precision of the date follow from its length. When someone changes it
+by hand, the needle comes along, so the map always shows a time that is on the timeline. The strip below holds
+all of history. The frame on it is a lens (`ui/navigator.ts`), because true to scale a year would be a fifth
+of a pixel wide.
+
 MapLibre provides the camera, the globe and the base map. All history is drawn by our own WebGL2
 layers inside its render loop:
 

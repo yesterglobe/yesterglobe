@@ -2,6 +2,7 @@ import type { Manifest } from '@atlas/format';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Atlas, permalink } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
+import { around, spanOf } from '../engine/window.ts';
 import { narrator } from '../voice/narrator.ts';
 import { About } from './About.tsx';
 import { AtlasContext, useAtlas, useLocale, useValue } from './context.ts';
@@ -11,6 +12,7 @@ import { dictionaries, preferredLocale } from './i18n.ts';
 import { Icon } from './icons.tsx';
 import { REPOSITORY } from './links.ts';
 import { Now } from './Now.tsx';
+import { paged, stepped } from './periods.ts';
 import { Search } from './Search.tsx';
 import { Story } from './Story.tsx';
 import { Timeline } from './Timeline.tsx';
@@ -87,6 +89,7 @@ function Interface() {
     return { type: Object.keys(place).length > 0 ? 'explore' : 'intro' };
   });
   const [dialog, setDialog] = useState<'search' | 'about' | null>(null);
+  const [typing, setTyping] = useState(false);
 
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -130,8 +133,19 @@ function Interface() {
     return () => clearInterval(timer);
   }, [atlas, ready, mode.type]);
 
-  useKeys(mode.type === 'explore' && dialog === null, () => setDialog('search'));
+  const exploring = mode.type === 'explore';
+  useKeys(
+    exploring && dialog === null,
+    useCallback(() => setDialog('search'), []),
+    useCallback(() => setTyping(true), []),
+  );
   const exitStory = useCallback(() => setMode({ type: 'explore' }), []);
+  const explore = useCallback(() => {
+    atlas.settle();
+    setMode({ type: 'explore' });
+  }, [atlas]);
+  // Whoever takes hold of the timeline on the start page is exploring already.
+  const grab = mode.type === 'intro' ? explore : undefined;
   const { stories, legal } = atlas.manifest;
 
   return (
@@ -192,10 +206,7 @@ function Interface() {
             <button
               type="button"
               className={stories.length > 0 ? 'text' : 'solid'}
-              onClick={() => {
-                atlas.settle();
-                setMode({ type: 'explore' });
-              }}
+              onClick={explore}
             >
               {t.explore}
             </button>
@@ -208,8 +219,8 @@ function Interface() {
           </p>
         </main>
       )}
-      <div className="foot">
-        <DateReadout />
+      <div className="foot" onPointerDownCapture={grab} onWheelCapture={grab}>
+        <DateReadout typing={typing} onType={exploring ? setTyping : undefined} />
         <Timeline />
       </div>
       <Tip />
@@ -248,7 +259,7 @@ function Tip() {
   );
 }
 
-function useKeys(active: boolean, onSearch: () => void) {
+function useKeys(active: boolean, onSearch: () => void, onType: () => void) {
   const atlas = useAtlas();
   useEffect(() => {
     if (!active) return;
@@ -257,25 +268,34 @@ function useKeys(active: boolean, onSearch: () => void) {
         event.preventDefault();
         return onSearch();
       }
-      if (
-        event.metaKey ||
-        event.ctrlKey ||
-        event.altKey ||
-        (event.target as HTMLElement).closest('input, select, dialog')
-      )
+      const target = event.target as HTMLElement;
+      if (event.metaKey || event.ctrlKey || event.altKey || target.closest('input, select, dialog'))
         return;
-      const { start, end } = atlas.window.get();
-      const span = end - start;
-      const zoom = (factor: number) => {
-        const { now } = atlas.clock;
-        atlas.setWindow({ start: now - (now - start) * factor, end: now + (end - now) * factor });
+      // The browser closes an open panel by itself.
+      if (event.key === 'Escape' && document.querySelector(':popover-open')) return;
+      const { clock } = atlas;
+      const step = (direction: 1 | -1) => {
+        const span = spanOf(atlas.window.get());
+        clock.seek(stepped(clock.now, span, direction, event.shiftKey));
+        // The needle takes the scale along when it leaves the window.
+        const { start, end } = atlas.window.get();
+        if (clock.now < start || clock.now > end) atlas.glideWindow(around(clock.now, span));
       };
       const actions: Record<string, () => void> = {
-        ' ': () => atlas.clock.toggle(),
-        ArrowRight: () => atlas.clock.seek(atlas.clock.now + span / 60),
-        ArrowLeft: () => atlas.clock.seek(atlas.clock.now - span / 60),
-        ArrowUp: () => zoom(0.7),
-        ArrowDown: () => zoom(1.4),
+        ' ': () => clock.toggle(),
+        ArrowRight: () => step(1),
+        ArrowLeft: () => step(-1),
+        ArrowUp: () => atlas.zoomStep('in'),
+        ArrowDown: () => atlas.zoomStep('out'),
+        '+': () => atlas.zoomStep('in'),
+        '=': () => atlas.zoomStep('in'),
+        '-': () => atlas.zoomStep('out'),
+        0: () => atlas.resizeWindow(atlas.manifest.extent, true),
+        PageDown: () => atlas.leaf(paged(atlas.aim, 1)),
+        PageUp: () => atlas.leaf(paged(atlas.aim, -1)),
+        Home: () => clock.seek(atlas.window.get().start),
+        End: () => clock.seek(atlas.window.get().end),
+        d: onType,
         n: () => atlas.step(1),
         p: () => atlas.step(-1),
         g: () => atlas.setFlat(!atlas.flat.get()),
@@ -284,12 +304,12 @@ function useKeys(active: boolean, onSearch: () => void) {
       };
       const action = actions[event.key];
       // A focused button keeps the space bar for itself.
-      if (!action || (event.key === ' ' && (event.target as HTMLElement).closest('button'))) return;
+      if (!action || (event.key === ' ' && target.closest('button'))) return;
       event.preventDefault();
       event.stopPropagation();
       action();
     };
     window.addEventListener('keydown', onKey, true);
     return () => window.removeEventListener('keydown', onKey, true);
-  }, [atlas, active, onSearch]);
+  }, [atlas, active, onSearch, onType]);
 }

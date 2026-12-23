@@ -8,6 +8,7 @@
   --sans: "Archivo Variable", system-ui, sans-serif;
   --serif: "Newsreader Variable", Georgia, serif;
   --edge: clamp(16px, 2.4vw, 36px);
+  --axis: 134px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   color-scheme: dark;
 }
@@ -333,9 +334,46 @@ a:hover {
   white-space: nowrap;
   text-shadow: 0 2px 30px rgb(5 8 12 / 0.6);
 }
-.date-main[data-length="long"] {
+.date-main[data-length="long"],
+input.date-main {
   font-size: clamp(31px, 4.7vw, 68px);
   letter-spacing: -0.028em;
+}
+.date-main[data-length="longest"] {
+  font-size: clamp(28px, 3.9vw, 56px);
+  letter-spacing: -0.02em;
+}
+/* The date takes clicks, the empty space next to it belongs to the globe. */
+button.date-main {
+  display: block;
+  text-align: left;
+  pointer-events: auto;
+}
+button.date-main span {
+  background: linear-gradient(var(--red), var(--red)) 0 100% / 0 3px no-repeat;
+  transition: background-size 0.3s var(--ease);
+}
+button.date-main:hover span {
+  background-size: 100% 3px;
+}
+input.date-main {
+  display: block;
+  width: min(17ch, calc(100vw - 2 * var(--edge)));
+  border-radius: 0;
+  outline: none;
+  box-shadow: 0 3px var(--red);
+  pointer-events: auto;
+}
+input.date-main::selection {
+  background: rgb(255 90 60 / 0.4);
+}
+label.date-above {
+  display: block;
+  pointer-events: auto;
+  text-shadow: 0 1px 8px rgb(5 8 12 / 0.9);
+}
+label.date-above[role="alert"] {
+  color: var(--red);
 }
 .timeline {
   position: relative;
@@ -343,8 +381,13 @@ a:hover {
 .timeline canvas {
   display: block;
   width: 100%;
-  height: 118px;
+  height: var(--axis);
   touch-action: none;
+  user-select: none;
+}
+.timeline canvas:focus-visible {
+  outline: 1px solid var(--ink-3);
+  outline-offset: -1px;
 }
 .transport {
   position: absolute;
@@ -368,6 +411,123 @@ a:hover {
 .speed option {
   background: #10161d;
   color: var(--ink);
+}
+.repeat[aria-pressed="true"] {
+  color: var(--red);
+}
+
+/* How much time the timeline shows */
+.window {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+.window .icon {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.window .icon[aria-disabled="true"] {
+  opacity: 0.3;
+  cursor: default;
+}
+/* Always as wide as the longest text, or the buttons would run away while they are used. */
+.window .span {
+  justify-content: center;
+  gap: 5px;
+  width: 122px;
+  padding: 0;
+  color: var(--ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.window .span svg {
+  color: var(--ink-3);
+  transition: rotate 0.2s;
+}
+.window:has(:popover-open) .span svg {
+  rotate: 180deg;
+}
+.panel {
+  position: fixed;
+  inset: auto calc(var(--edge) - 8px) calc(var(--axis) + 62px + env(safe-area-inset-bottom)) auto;
+  width: min(406px, calc(100vw - 2 * var(--edge) + 16px));
+  padding: 16px;
+  background: #0d131a;
+  color: var(--ink);
+  border: 0;
+  border-radius: 6px;
+  box-shadow: 0 30px 90px rgb(0 0 0 / 0.7);
+}
+.panel:popover-open {
+  animation: appear 0.2s var(--ease);
+}
+.panel h2 {
+  margin-bottom: 8px;
+  color: var(--ink-3);
+  font-size: 13px;
+  font-weight: 550;
+}
+.edges {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+}
+.edges .icon {
+  flex: none;
+  width: 34px;
+  height: 42px;
+}
+.edges label {
+  flex: 1;
+  min-width: 0;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+.edges input {
+  display: block;
+  width: 100%;
+  height: 42px;
+  padding: 0 10px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  background: rgb(241 237 227 / 0.07);
+  border-radius: 3px;
+}
+.edges input[aria-invalid="true"] {
+  box-shadow: inset 0 0 0 2px var(--red);
+}
+.units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0 10px;
+}
+.units button {
+  height: 34px;
+  padding: 0 10px;
+  color: var(--ink-2);
+  font-weight: 550;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.units button:hover {
+  color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink-3);
+}
+.units button[aria-pressed="true"] {
+  background: var(--red);
+  color: #190500;
+  box-shadow: none;
+}
+.play-options {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 -8px -8px;
+}
+.play-options .speed {
+  display: none;
 }
 
 /* What is happening ------------------------------------------------------------- */
@@ -442,7 +602,7 @@ a:hover {
   position: absolute;
   top: 0;
   right: 0;
-  bottom: 172px;
+  bottom: calc(var(--axis) + 54px);
   width: min(480px, 36vw);
   padding: 76px var(--edge) 60px 56px;
   mask-image: linear-gradient(to bottom, #000 calc(100% - 60px), transparent);
@@ -708,9 +868,16 @@ a:hover {
 [data-mode="intro"] .transport {
   display: none;
 }
+/* A little lower than usual, for the sake of everything that has to fit above it. */
+[data-mode="intro"] {
+  --axis: 114px;
+}
 [data-mode="intro"] .timeline {
-  pointer-events: none;
   opacity: 0.75;
+  transition: opacity 0.2s;
+}
+[data-mode="intro"] .timeline:hover {
+  opacity: 1;
 }
 [data-mode="intro"] .date-main {
   font-size: clamp(30px, 3.6vw, 52px);
@@ -945,12 +1112,20 @@ dialog::backdrop {
 
 /* Small screens ----------------------------------------------------------------------------- */
 
-@media (max-width: 1400px) {
-  .wide {
+@media (max-width: 1100px) {
+  /* The pace moves into the panel, and only a period that is being repeated shows its button. */
+  .transport > .speed,
+  .repeat:not([aria-pressed="true"]) {
     display: none;
+  }
+  .play-options .speed {
+    display: block;
   }
 }
 @media (max-width: 900px) {
+  :root {
+    --axis: 118px;
+  }
   .now {
     display: none;
   }
@@ -975,12 +1150,18 @@ dialog::backdrop {
   .date-main[data-length="long"] {
     font-size: clamp(26px, 8.2vw, 52px);
   }
+  .date-main[data-length="longest"] {
+    font-size: clamp(20px, 6.6vw, 44px);
+  }
   .transport {
     position: static;
     padding: 0 calc(var(--edge) - 12px);
   }
-  .timeline canvas {
-    height: 100px;
+  .window {
+    margin-left: auto;
+  }
+  .panel {
+    bottom: calc(var(--axis) + 52px + env(safe-area-inset-bottom));
   }
   .detail {
     top: auto;
@@ -999,7 +1180,7 @@ dialog::backdrop {
   }
   .intro {
     top: auto;
-    bottom: 176px;
+    bottom: calc(var(--axis) + 76px);
     transform: none;
   }
   .intro .tagline {
@@ -1026,7 +1207,7 @@ dialog::backdrop {
   }
   .story {
     top: auto;
-    bottom: 176px;
+    bottom: calc(var(--axis) + 76px);
     width: auto;
     right: var(--edge);
     max-height: 46%;

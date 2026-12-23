@@ -18,10 +18,17 @@ describe('typed dates', () => {
     ['September 1939', '1939-09-01 month'],
     ['3. Sept. 1939', '1939-09-03 day'],
     ['14 October 1066', '1066-10-14 day'],
+    ['15. März 44 v. Chr.', '-0043-03-15 day'],
+    ['15 March 44\u00a0BCE', '-0043-03-15 day'],
+    ['März 44 v. Chr.', '-0043-03-01 month'],
+    ['14 n. Chr.', '0014-01-01 year'],
+    ['-43', '-0043-01-01 year'],
+    ['29.2.1500', '1500-02-29 day'],
   ])('%s', (text, expected) => expect(iso(text)).toBe(expected));
 
-  it.each(['', 'Napoleon', '0', '32.1.1900', '1.13.1900'])('rejects "%s"', (text) =>
-    expect(parseMoment(text)).toBeNull(),
+  it.each(['', 'Napoleon', '0', '0 v. Chr.', '32.1.1900', '1.13.1900', '30.2.1939', '10.10.1582'])(
+    'rejects "%s"',
+    (text) => expect(parseMoment(text)).toBeNull(),
   );
 });
 
