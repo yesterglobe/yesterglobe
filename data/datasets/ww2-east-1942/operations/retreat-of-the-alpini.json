@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:retreat-of-the-alpini",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Rückzug der Alpini vom Don",
+    "en": "The retreat of the Alpini from the Don"
+  },
+  "summary": {
+    "de": "Zwei Wochen lang laufen die italienischen Gebirgsjäger durch den Schnee. Bei Nikolajewka brechen sie aus der Umklammerung aus.",
+    "en": "For two weeks the Italian mountain troops walk through the snow. At Nikolayevka they break out of the encirclement."
+  },
+  "time": {
+    "start": "1943-01-17",
+    "end": "1943-01-31"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nikolayevka",
+      "title": "Wikipedia (en): Battle of Nikolayevka"
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Battaglia_di_Nikolaevka",
+      "title": "Wikipedia (it): Battaglia di Nikolaevka"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:italy",
+      "means": "army",
+      "path": [
+        {
+          "t": "1943-01-17T18:00+03:00",
+          "at": [39.65, 50.4044],
+          "place": "Podgorenski",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nikolayevka",
+              "title": "Wikipedia (en): Battle of Nikolayevka"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-01-26T09:30+03:00",
+          "at": [38.3, 50.45],
+          "place": "Nikolajewka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nikolayevka",
+              "title": "Wikipedia (en): Battle of Nikolayevka"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-31T18:00+03:00",
+          "at": [36.9, 50.4167],
+          "place": "Schebekino",
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Battaglia_di_Nikolaevka",
+              "title": "Wikipedia (it): Battaglia di Nikolaevka"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ostrogozhsk-rossosh-offensive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-tanks-from-the-southern-lakes",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Süden: Panzer aus der Seenkette",
+    "en": "From the south: tanks from the chain of lakes"
+  },
+  "summary": {
+    "de": "Einen Tag später greift die Südfront zwischen den Salzseen an. Ein mechanisiertes Korps fährt um die 6. Armee herum nach Norden.",
+    "en": "One day later the southern front attacks between the salt lakes. A mechanised corps drives north around the 6th Army."
+  },
+  "time": {
+    "start": "1942-11-20",
+    "end": "1942-11-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 22"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Uranus",
+      "title": "Wikipedia (en): Operation Uranus"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1942-11-20T10:00+03:00",
+          "at": [44.6542, 48.1717],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-21T10:00+03:00",
+          "at": [44.4247, 48.14],
+          "place": "Plodowitoje",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Uranus",
+              "title": "Wikipedia (en): Operation Uranus"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-11-21T20:00+03:00",
+          "at": [44.1099, 48.1381],
+          "place": "Abganerowo",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-11-23T16:00+03:00",
+          "at": [43.75, 48.6],
+          "place": "Sowjetski",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-uranus"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-caucasus",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um den Kaukasus",
+    "en": "Battle of the Caucasus"
+  },
+  "summary": {
+    "de": "Deutsche Truppen erreichen das erste Ölfeld und hissen eine Fahne auf dem Elbrus. Das Öl brennt, und nach Baku kommen sie nie.",
+    "en": "German troops reach the first oil field and raise a flag on Mount Elbrus. The oil is burning, and they never get to Baku."
+  },
+  "time": {
+    "start": "1942-07-25",
+    "end": "1943-10-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q653470",
+    "wikipedia": {
+      "de": "Nordkaukasische Operation",
+      "en": "Battle of the Caucasus"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Caucasus",
+      "title": "Wikipedia (en): Battle of the Caucasus"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-18.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Case_Blue",
+      "title": "Wikipedia (en): Case Blue"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [40.0833, 44.6],
+      "name": {
+        "de": "Maikop, Kaukasus",
+        "en": "Maykop, Caucasus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Juli 1942 überschritten deutsche Panzer den Don und fuhren durch die Steppe nach Süden. In zwei Wochen legten sie Hunderte Kilometer zurück. Am 9. August waren sie in Maikop. Die Ölquellen hatten die Verteidiger zerstört.\n\nDann kamen die Berge. Am 21. August hissten deutsche Gebirgsjäger eine Fahne auf dem Elbrus. Für das Öl war damit nichts gewonnen. Im September entließ Hitler den Befehlshaber und führte die Heeresgruppe selbst.\n\nAnfang November standen die Panzer kurz vor Ordschonikidse, dem heutigen Wladikawkas. Weiter kamen sie nicht. Nach der Niederlage bei Stalingrad mussten sie zurück, um nicht abgeschnitten zu werden.",
+        "en": "At the end of July 1942 German tanks crossed the Don and drove south through the steppe. In two weeks they covered hundreds of kilometres. On 9 August they were in Maykop. The defenders had destroyed the oil wells.\n\nThen came the mountains. On 21 August German mountain troops raised a flag on Mount Elbrus. It did nothing to win the oil. In September Hitler dismissed the commander and led the army group himself.\n\nAt the beginning of November the tanks were just outside Ordzhonikidze, today Vladikavkaz. They got no further. After the defeat at Stalingrad they had to go back so as not to be cut off."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1970-033-04, Russland, Kaukasus, Gebirgsjäger.jpg",
+        "caption": {
+          "de": "Deutsche Gebirgsjäger im Kaukasus, September 1942.",
+          "en": "German mountain troops in the Caucasus, September 1942."
+        },
+        "credit": "Bundesarchiv, Bild 146-1970-033-04",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Части Красной армии входят в освобождённый Моздок.jpg",
+        "caption": {
+          "de": "Soldaten der Roten Armee kommen in das befreite Mosdok, Januar 1943.",
+          "en": "Red Army soldiers enter liberated Mozdok, January 1943."
+        },
+        "credit": "Vladimir Nikolayevich Ivanov",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:case-blue"
+      }
+    ]
+  }
+}

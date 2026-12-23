@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-tatsinskaya",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Panzer auf dem Flugplatz: der Vorstoß nach Tazinskaja",
+    "en": "Tanks on the airfield: the raid on Tatsinskaya"
+  },
+  "summary": {
+    "de": "General Wassili Badanows Panzerkorps fährt in einer Woche 240 Kilometer hinter die deutsche Front, bis zu den Flugzeugen für Stalingrad.",
+    "en": "In one week General Vasily Badanov’s tank corps drives 240 kilometres behind the German front, to the aircraft that supply Stalingrad."
+  },
+  "time": {
+    "start": "1942-12-17",
+    "end": "1942-12-28"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+      "title": "Wikipedia (en): Raid on Tatsinskaya"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1942-12-17T11:30+03:00",
+          "at": [40.3967, 50.1678],
+          "place": "Werchni Mamon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+              "title": "Wikipedia (en): Raid on Tatsinskaya"
+            }
+          ]
+        },
+        {
+          "t": "1942-12-19T12:00+03:00",
+          "at": [39.95, 49.7],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+              "title": "Wikipedia (en): Raid on Tatsinskaya"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-12-22T12:00+03:00",
+          "at": [40.9, 48.95],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+              "title": "Wikipedia (en): Raid on Tatsinskaya"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-12-24T07:30+03:00",
+          "at": [41.273, 48.197],
+          "place": "Tazinskaja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+              "title": "Wikipedia (en): Raid on Tatsinskaya"
+            }
+          ]
+        },
+        {
+          "t": "1942-12-28T12:00+03:00",
+          "at": [41.273, 48.197],
+          "place": "Tazinskaja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raid_on_Tatsinskaya",
+              "title": "Wikipedia (en): Raid on Tatsinskaya"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-little-saturn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:surrender-at-stalingrad",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kapitulation in Stalingrad",
+    "en": "Surrender at Stalingrad"
+  },
+  "summary": {
+    "de": "Paulus wird in einem Kaufhauskeller gefangen genommen. 91.000 Männer gehen in Gefangenschaft, 5.000 bis 6.000 kehren zurück.",
+    "en": "Paulus is captured in the cellar of a department store. 91,000 men are taken prisoner, 5,000 to 6,000 return."
+  },
+  "time": {
+    "start": "1943-01-31",
+    "end": "1943-02-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 23"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Stalingrad",
+      "title": "Wikipedia (de): Schlacht von Stalingrad"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Friedrich_Paulus",
+      "title": "Wikipedia (en): Friedrich Paulus"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.5165, 48.7086],
+      "name": {
+        "de": "Kaufhaus Univermag, Stalingrad",
+        "en": "Univermag department store, Stalingrad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 8. Januar 1943 bot die Rote Armee der 6. Armee an, sich zu ergeben. Paulus lehnte ab. Zwei Tage später begann der letzte Angriff.\n\nAm 30. Januar beförderte Hitler Paulus zum Generalfeldmarschall. Noch nie war ein deutscher Feldmarschall in Gefangenschaft geraten. Hitler erwartete, dass Paulus sich tötet. Am nächsten Morgen ergab sich Paulus im Keller eines Kaufhauses. Im Norden der Stadt kämpfte eine zweite Gruppe noch bis zum 2. Februar.\n\n91.000 Männer kamen in Gefangenschaft, halb verhungert und krank. Die meisten starben. Das deutsche Radio meldete am 3. Februar, die Armee sei bis zum letzten Mann gefallen. Von den Gefangenen erfuhren viele nur durch ausländische Sender.",
+        "en": "On 8 January 1943 the Red Army offered the 6th Army terms of surrender. Paulus refused. Two days later the last attack began.\n\nOn 30 January Hitler promoted Paulus to field marshal. No German field marshal had ever been taken prisoner. Hitler expected Paulus to kill himself. The next morning Paulus surrendered in the cellar of a department store. In the north of the city a second group fought on until 2 February.\n\n91,000 men were taken prisoner, half starved and ill. Most of them died. On 3 February German radio reported that the army had fallen to the last man. Many learned of the prisoners only from foreign stations."
+      },
+      "significance": {
+        "de": "Zum ersten Mal ging eine ganze deutsche Armee in Gefangenschaft. Die Niederlage ließ sich vor den Deutschen nicht mehr verbergen.",
+        "en": "For the first time a whole German army was taken prisoner. The defeat could no longer be hidden from the Germans."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-F0316-0204-005, Russland, Paulus in Kriegsgefangenschaft.jpg",
+        "caption": {
+          "de": "Friedrich Paulus nach der Gefangennahme, 31. Januar 1943.",
+          "en": "Friedrich Paulus after his capture, 31 January 1943."
+        },
+        "credit": "Bundesarchiv, Bild 183-F0316-0204-005",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-E0406-0022-010, Kolonne deutscher Kriegsgefangener.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten auf dem Weg in die Gefangenschaft, Februar 1943.",
+          "en": "German soldiers on the way into captivity, February 1943."
+        },
+        "credit": "Bundesarchiv, Bild 183-E0406-0022-010",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 91000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nach sowjetischen Angaben.",
+          "en": "According to Soviet figures."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}

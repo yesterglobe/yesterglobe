@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battles-of-rzhev",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlachten um Rschew",
+    "en": "Battles of Rzhev"
+  },
+  "summary": {
+    "de": "Westlich von Moskau greift die Rote Armee immer wieder an derselben Stelle an. Hunderttausende sterben, und lange redet niemand davon.",
+    "en": "West of Moscow the Red Army attacks again and again at the same place. Hundreds of thousands die, and for a long time nobody speaks of it."
+  },
+  "time": {
+    "start": "1942-01-08",
+    "end": "1943-03-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q261776",
+    "wikipedia": {
+      "de": "Schlacht von Rschew",
+      "en": "Battles of Rzhev"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battles_of_Rzhev",
+      "title": "Wikipedia (en): Battles of Rzhev"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Mars",
+      "title": "Wikipedia (en): Operation Mars"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-20.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 20"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-21.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 21"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.3276, 56.2656],
+      "name": {
+        "de": "Rschew",
+        "en": "Rzhev"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Winter 1941 ragte die deutsche Front bei Rschew weit nach Osten. Von dort waren es nur etwa 200 Kilometer bis Moskau. Vier Mal versuchte die Rote Armee, diesen Bogen abzuschneiden.\n\nIm Sommer 1942 blieben die Angriffe im Regen und im Feuer liegen. Am 25. November griff General Georgi Schukow noch einmal an, sechs Tage nach dem Beginn der Offensive bei Stalingrad. Auch das misslang. Allein in diesen vier Wochen starben mindestens 70.000 sowjetische Soldaten.\n\nErst im März 1943 räumten die Deutschen den Bogen von selbst. Die Soldaten sprachen vom „Fleischwolf von Rschew“. Das große sowjetische Geschichtswerk über den Krieg hatte für die Offensive im November nur zwei Sätze.",
+        "en": "After the winter of 1941 the German front near Rzhev bulged far to the east. From there it was only about 200 kilometres to Moscow. Four times the Red Army tried to cut off this salient.\n\nIn the summer of 1942 the attacks stuck fast in rain and fire. On 25 November General Georgy Zhukov attacked once more, six days after the start of the offensive at Stalingrad. That failed too. In these four weeks alone at least 70,000 Soviet soldiers died.\n\nOnly in March 1943 did the Germans leave the salient of their own accord. The soldiers spoke of the “Rzhev meat grinder”. The great Soviet history of the war had only two sentences for the offensive in November."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 982 Ruins of a house.jpg",
+        "caption": {
+          "de": "Eine Frau und zwei Mädchen vor den Resten ihres Hauses, September 1943.",
+          "en": "A woman and two girls by the remains of their house, September 1943."
+        },
+        "credit": "Semyon Alperin, RIA Novosti archive, image 982",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 392554,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote, Gefangene und Vermisste von Januar 1942 bis März 1943 nach Alexei Issajew. Andere Schätzungen liegen höher.",
+          "en": "Dead, captured and missing from January 1942 to March 1943 according to Aleksei Isayev. Other estimates are higher."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

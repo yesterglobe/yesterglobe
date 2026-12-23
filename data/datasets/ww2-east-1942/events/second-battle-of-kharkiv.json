@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:second-battle-of-kharkiv",
+  "kind": "event.battle",
+  "title": {
+    "de": "Zweite Schlacht um Charkiw",
+    "en": "Second Battle of Kharkiv"
+  },
+  "summary": {
+    "de": "Die Rote Armee greift an, um Charkiw zu befreien, und läuft in eine Falle. Stalin will zu lange nicht umkehren.",
+    "en": "The Red Army attacks to free Kharkiv and walks into a trap. For too long Stalin refuses to turn back."
+  },
+  "time": {
+    "start": "1942-05-12",
+    "end": "1942-05-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155620",
+    "wikipedia": {
+      "de": "Schlacht bei Charkow (1942)",
+      "en": "Second Battle of Kharkov"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Kharkov",
+      "title": "Wikipedia (en): Second Battle of Kharkov"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-13.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.2311, 49.9925],
+      "name": {
+        "de": "Charkiw",
+        "en": "Kharkiv"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Sieg vor Moskau glaubte Stalin, 1942 werde das Jahr der Entscheidung. Am 12. Mai griff Marschall Semjon Timoschenko nördlich und südlich von Charkiw an. In den ersten Tagen ging es schnell voran.\n\nDoch genau dort hatten die Deutschen Panzer für ihre eigene Offensive gesammelt. Am 17. Mai stießen sie von Süden in die Flanke. Der Generalstab warnte, aber Stalin ließ weiter angreifen. Am 22. Mai schloss sich der Ring.\n\nDie Deutschen meldeten 240.000 Gefangene. Der Weg nach Süden stand ihnen offen.",
+        "en": "After the victory before Moscow Stalin believed that 1942 would be the year of decision. On 12 May Marshal Semyon Timoshenko attacked north and south of Kharkiv. In the first days things moved fast.\n\nBut that was exactly where the Germans had gathered tanks for an offensive of their own. On 17 May they struck into the flank from the south. The general staff warned, but Stalin let the attack go on. On 22 May the ring closed.\n\nThe Germans reported 240,000 prisoners. The way south lay open to them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-B26082, Kriegsgefangene auf dem Marsch durch Charkow.jpg",
+        "caption": {
+          "de": "Sowjetische Gefangene marschieren durch Charkiw, Mai 1942. Deutsche Aufnahme.",
+          "en": "Soviet prisoners march through Kharkiv, May 1942. German picture."
+        },
+        "credit": "Schneider, Bundesarchiv, Bild 183-B26082",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "best": 240000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nach deutschen Meldungen.",
+          "en": "According to German reports."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

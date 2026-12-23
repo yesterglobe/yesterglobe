@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-tanks-to-kalach",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Norden: Panzer zur Brücke von Kalatsch",
+    "en": "From the north: tanks to the bridge at Kalach"
+  },
+  "summary": {
+    "de": "Aus einem Brückenkopf am Don brechen sowjetische Panzerkorps durch die rumänische Front. Nach vier Tagen treffen sie die Truppen aus dem Süden.",
+    "en": "From a bridgehead on the Don Soviet tank corps break through the Romanian front. After four days they meet the troops from the south."
+  },
+  "time": {
+    "start": "1942-11-19",
+    "end": "1942-11-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 22"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Uranus",
+      "title": "Wikipedia (en): Operation Uranus"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1942-11-19T08:50+03:00",
+          "at": [43.0619, 49.3147],
+          "place": "Kletskaja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Uranus",
+              "title": "Wikipedia (en): Operation Uranus"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-20T15:00+03:00",
+          "at": [42.9042, 49.0103],
+          "place": "Manoilin",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-11-21T12:00+03:00",
+          "at": [43.25, 48.95],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-22T05:30+03:00",
+          "at": [43.47, 48.69],
+          "place": "Kalatsch",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-23T16:00+03:00",
+          "at": [43.75, 48.6],
+          "place": "Sowjetski",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+              "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+              "locator": "ch. 22"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-uranus"
+      }
+    ]
+  }
+}

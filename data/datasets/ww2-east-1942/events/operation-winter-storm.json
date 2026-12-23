@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-winter-storm",
+  "kind": "event.battle",
+  "title": {
+    "de": "Unternehmen Wintergewitter",
+    "en": "Operation Winter Storm"
+  },
+  "summary": {
+    "de": "Deutsche Panzer sollen die 6. Armee befreien. 48 Kilometer vor dem Kessel bleiben sie stehen.",
+    "en": "German tanks are to free the 6th Army. 48 kilometres short of the pocket they come to a halt."
+  },
+  "time": {
+    "start": "1942-12-12",
+    "end": "1942-12-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q698170",
+    "wikipedia": {
+      "de": "Unternehmen Wintergewitter",
+      "en": "Operation Winter Storm"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Winter_Storm",
+      "title": "Wikipedia (en): Operation Winter Storm"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 23"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [43.8205, 48.135],
+      "name": {
+        "de": "Wassiljewka an der Myschkowa",
+        "en": "Vasilevka on the Myshkova"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Feldmarschall Erich von Manstein sollte den Ring um Stalingrad von außen aufbrechen. Am 12. Dezember 1942 fuhren seine Panzer bei Kotelnikowo los. Dabei kämpften sie tagelang um ein einziges Dorf, Werchne-Kumski.\n\nAm 19. Dezember erreichten sie den Fluss Myschkowa. Bis zum Kessel fehlten noch 48 Kilometer. Paulus hatte kaum Treibstoff, um ihnen entgegenzukommen, und Hitler gab den Befehl zum Ausbruch nicht.\n\nDann brach am mittleren Don die italienische Front zusammen. Manstein musste Panzer dorthin schicken. Am 23. Dezember gab er auf.",
+        "en": "Field Marshal Erich von Manstein was to break the ring around Stalingrad from outside. On 12 December 1942 his tanks set off near Kotelnikovo. On the way they fought for days over a single village, Verkhne-Kumsky.\n\nOn 19 December they reached the river Myshkova. It was another 48 kilometres to the pocket. Paulus had hardly any fuel to come to meet them, and Hitler did not give the order to break out.\n\nThen the Italian front on the middle Don collapsed. Manstein had to send tanks there. On 23 December he gave up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-H01757, Erich von Manstein.jpg",
+        "caption": {
+          "de": "Erich von Manstein, 1938.",
+          "en": "Erich von Manstein, 1938."
+        },
+        "credit": "Bundesarchiv, Bild 183-H01757",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}

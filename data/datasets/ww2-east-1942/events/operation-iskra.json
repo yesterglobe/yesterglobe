@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-iskra",
+  "kind": "event.battle",
+  "title": {
+    "de": "Durchbruch nach Leningrad",
+    "en": "Breaking the ring around Leningrad"
+  },
+  "summary": {
+    "de": "Nach fast 17 Monaten öffnet die Rote Armee einen schmalen Weg nach Leningrad. Bald rollt wieder ein Zug in die Stadt.",
+    "en": "After almost 17 months the Red Army opens a narrow way to Leningrad. Soon a train rolls into the city again."
+  },
+  "time": {
+    "start": "1943-01-12",
+    "end": "1943-01-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q233278",
+    "wikipedia": {
+      "de": "Zweite Ladoga-Schlacht",
+      "en": "Operation Iskra"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Iskra",
+      "title": "Wikipedia (en): Operation Iskra"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.0675, 59.9],
+      "name": {
+        "de": "Südufer des Ladogasees",
+        "en": "Southern shore of Lake Ladoga"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit September 1941 war Leningrad über Land abgeschnitten. Mehrere Versuche, den Ring zu öffnen, waren gescheitert.\n\nAm 12. Januar 1943 griffen zwei Fronten zugleich an. Die einen liefen aus der Stadt heraus über das Eis der Newa, die anderen kamen von Osten. Am Morgen des 18. Januar trafen sie sich. Der Streifen am Ladogasee war nur 8 bis 10 Kilometer breit und lag unter deutschem Feuer.\n\nIn knapp drei Wochen bauten Arbeiter eine Eisenbahn hindurch. Im Februar kam der erste Zug mit Lebensmitteln an. Befreit wurde Leningrad erst ein Jahr später.",
+        "en": "Since September 1941 Leningrad had been cut off by land. Several attempts to open the ring had failed.\n\nOn 12 January 1943 two fronts attacked at the same time. One side ran out of the city across the ice of the Neva, the other came from the east. On the morning of 18 January they met. The strip along Lake Ladoga was only 8 to 10 kilometres wide and lay under German fire.\n\nIn just under three weeks workers built a railway through it. In February the first train with supplies arrived. Leningrad was not freed until a year later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 602484 Joining of Leningrad and Volkhov Fronts.jpg",
+        "caption": {
+          "de": "Soldaten beider Fronten treffen sich, 18. Januar 1943.",
+          "en": "Soldiers of the two fronts meet, 18 January 1943."
+        },
+        "credit": "Dmitry Kozlov, RIA Novosti archive, image 602484",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:siege-of-leningrad"
+      }
+    ]
+  }
+}

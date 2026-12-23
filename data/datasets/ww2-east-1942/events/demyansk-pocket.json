@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:demyansk-pocket",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Kessel von Demjansk",
+    "en": "Demyansk Pocket"
+  },
+  "summary": {
+    "de": "Rund 95.000 deutsche Soldaten sind eingeschlossen und werden aus der Luft versorgt. Es gelingt, und das wird später zum Verhängnis.",
+    "en": "About 95,000 German soldiers are surrounded and supplied from the air. It works, and later that proves fatal."
+  },
+  "time": {
+    "start": "1942-02-08",
+    "end": "1942-04-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q161033",
+    "wikipedia": {
+      "de": "Kesselschlacht von Demjansk",
+      "en": "Demyansk Pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Demyansk_Pocket",
+      "title": "Wikipedia (en): Demyansk Pocket"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-8.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 8"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.4667, 57.65],
+      "name": {
+        "de": "Demjansk",
+        "en": "Demyansk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Januar 1942 griff die Rote Armee an der ganzen Front an. Südlich des Ilmensees schloss sie Anfang Februar ein deutsches Korps und Teile eines zweiten ein. Hitler befahl, auszuharren.\n\nDie Eingeschlossenen brauchten mindestens 200 Tonnen Nachschub am Tag. Flugzeuge brachten ihn, zehn Wochen lang, und nahmen auf dem Rückweg Verwundete mit. Am 21. April öffnete ein Angriff von außen wieder einen Weg. 265 Flugzeuge waren verloren.\n\nFür Hitler war das der Beweis, dass man eine eingeschlossene Armee aus der Luft versorgen kann. Zehn Monate später in Stalingrad waren es dreimal so viele Männer, und es ging nicht.",
+        "en": "In January 1942 the Red Army attacked along the whole front. South of Lake Ilmen it surrounded one German corps and parts of a second at the beginning of February. Hitler ordered them to hold out.\n\nThose trapped needed at least 200 tonnes of supplies a day. Aircraft brought them, for ten weeks, and took wounded men out on the way back. On 21 April an attack from outside opened a way again. 265 aircraft had been lost.\n\nFor Hitler this was proof that a surrounded army can be supplied from the air. Ten months later at Stalingrad there were three times as many men, and it could not be done."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1972-042-42, Russland, Kesselschlacht von Demjansk.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten vor Demjansk, 21. März 1942.",
+          "en": "German soldiers near Demyansk, 21 March 1942."
+        },
+        "credit": "Bundesarchiv, Bild 146-1972-042-42",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}
