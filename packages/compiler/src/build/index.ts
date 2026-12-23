@@ -147,7 +147,7 @@ export async function build(): Promise<boolean> {
     presentation: atlas.presentation,
     datasets: atlas.datasets.map(({ contents: _, ...dataset }) => dataset),
     assets,
-    stories: summaries.filter((s) => s.has.includes('story')).sort((a, b) => a.start - b.start),
+    stories: inTheirOrder(summaries.filter((s) => s.has.includes('story'))),
     voices: { de: credit(atlas.voices.de), en: credit(atlas.voices.en) },
     density: density(summaries, territories.start, ONGOING),
   };
@@ -159,6 +159,10 @@ export async function build(): Promise<boolean> {
   await rm(`${BUILD_DIR}.old`, { recursive: true, force: true });
   return true;
 }
+
+/** A story often looks back before it begins, so its place is where it ends. */
+export const inTheirOrder = <T extends { start: number; end: number }>(stories: T[]): T[] =>
+  stories.toSorted((a, b) => a.end - b.end || a.start - b.start);
 
 /** Puts the recordings next to the other assets and notes which sentence each belongs to. */
 async function copyVoices(
