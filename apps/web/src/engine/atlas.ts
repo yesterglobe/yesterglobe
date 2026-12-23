@@ -15,6 +15,7 @@ import { TerritoryModel } from './data/territories.ts';
 import { Observable } from './emitter.ts';
 import { Eras } from './eras.ts';
 import { fromMercator, toMercator } from './gl.ts';
+import { holderOf, stateLabels } from './labels.ts';
 import type { Frame, Layer } from './layer.ts';
 import { AtmosphereLayer } from './layers/atmosphere.ts';
 import { FrontLayer } from './layers/fronts.ts';
@@ -701,36 +702,7 @@ export class Atlas {
     // Laying out text is the most expensive step; during fast playback less often is enough.
     if (this.#stale.states && (!quick || this.#frame.wall % 0.3 < 0.05)) {
       this.#stale.states = false;
-      this.#setPoints(
-        'states',
-        this.territories.active
-          .flatMap(({ entity, labels }) => labels.map((label, part) => ({ entity, label, part })))
-          .sort((a, b) => b.label[2] - a.label[2])
-          .slice(0, 260)
-          .map(({ entity, label: [x, y, area], part }, order) => {
-            const name = entity.name[locale] ?? entity.name.en;
-            const [lon, lat] = fromMercator(x, y);
-            const longest = Math.max(
-              ...name.split(/[\s-]+/).map((w) => w.length),
-              name.length / 2.4,
-            );
-            // Text about half as wide as the territory, seen at zoom 0.
-            const pixels = (Math.sqrt(area) * 512) / (40075 * Math.cos((lat * Math.PI) / 180));
-            const s = (pixels * 0.62) / (longest * 0.82);
-            const spacing = Math.min(0.32, 0.06 + Math.sqrt(area) / 9000);
-            return {
-              at: [lon, lat],
-              properties: {
-                id: `${entity.dataset} ${entity.key} ${part}`,
-                name,
-                s,
-                spacing,
-                order,
-                min: Math.log2(9.5 / s) - 0.5,
-              },
-            };
-          }),
-      );
+      this.#setPoints('states', stateLabels(this.territories.active, locale));
     }
     if (this.#stale.marks || this.happenings.get().length > 0) {
       if (this.#stale.marks && (!quick || this.#frame.wall % 0.3 < 0.05)) {
@@ -870,9 +842,7 @@ export class Atlas {
       this.hover.set(null);
       return;
     }
-    const entity = this.territories.active.find(
-      (r) => `state:${r.entity.key}` === front.actor,
-    )?.entity;
+    const entity = holderOf(this.territories.active, front.actor);
     const text = { de: 'Besetzt', en: 'Occupied' }[locale];
     this.hover.set(entity ? { x, y, title: entity.name[locale] ?? '', detail: text } : null);
   }

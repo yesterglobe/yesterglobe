@@ -1,0 +1,77 @@
+import type { Locale } from '@atlas/chronology';
+import type { ActiveRow, Entity } from './data/territories.ts';
+import { fromMercator } from './gl.ts';
+
+export interface StateLabel {
+  at: [number, number];
+  properties: {
+    id: string;
+    name: string;
+    /** Size of the text at zoom 0. It doubles with every level, like the ground does. */
+    s: number;
+    /** The largest size it may reach. */
+    cap: number;
+    spacing: number;
+    order: number;
+    /** From this zoom level the land has room for the name. */
+    min: number;
+    /** On the map from one whole level to below the other. Names fade in, but parts do not wait half visible. */
+    from: number;
+    until: number;
+  };
+}
+
+/** Who holds land as this state. Its parts have the same key but are not it. */
+export function holderOf(rows: readonly ActiveRow[], actor: string): Entity | undefined {
+  return rows.find(({ entity: e }) => !e.part && `state:${e.key}` === actor)?.entity;
+}
+
+/**
+ * Names of states, each about half as wide as its land. A state with parts carries its own name
+ * while they are small on the screen. From the level at which half of the parts have room for
+ * theirs, those take over.
+ */
+export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLabel[] {
+  const labels = rows
+    .flatMap(({ entity, labels }) => labels.map((label, part) => ({ entity, label, part })))
+    .sort((a, b) => b.label[2] - a.label[2])
+    .map(({ entity, label: [x, y, area], part }) => {
+      const name = entity.name[locale] ?? entity.name.en;
+      const [lon, lat] = fromMercator(x, y);
+      const longest = Math.max(...name.split(/[\s-]+/).map((w) => w.length), name.length / 2.4);
+      const pixels = (Math.sqrt(area) * 512) / (40075 * Math.cos((lat * Math.PI) / 180));
+      const s = (pixels * 0.62) / (longest * 0.82);
+      const spacing = Math.min(0.32, 0.06 + Math.sqrt(area) / 9000);
+      return { entity, at: [lon, lat] as [number, number], name, part, s, spacing, min: room(s) };
+    });
+
+  const turns = new Map<string, number[]>();
+  for (const { entity, part, min } of labels)
+    if (entity.part && part === 0) turns.set(id(entity), [...(turns.get(id(entity)) ?? []), min]);
+  const turnOf = (entity: Entity) => {
+    const all = turns.get(id(entity))?.sort((a, b) => a - b);
+    // The map takes names away at whole levels only.
+    return all && Math.max(2, Math.round(all[all.length >> 1] ?? 0));
+  };
+
+  return labels.slice(0, 320).map(({ entity, at, name, part, s, spacing, min }, order) => {
+    const turn = turnOf(entity);
+    return {
+      at,
+      properties: {
+        id: `${id(entity)} ${entity.part ? `${entity.name.en} ` : ''}${part}`,
+        name,
+        s,
+        cap: entity.part ? 17 : 30,
+        spacing,
+        order,
+        min,
+        from: entity.part && turn !== undefined ? Math.max(min - 1, turn) : min - 1,
+        until: !entity.part && turn !== undefined ? turn : 99,
+      },
+    };
+  });
+}
+
+const id = (entity: Entity) => `${entity.dataset} ${entity.key}`;
+const room = (s: number) => Math.log2(9.5 / s) - 0.5;

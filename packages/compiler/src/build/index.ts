@@ -100,7 +100,9 @@ export async function build(): Promise<boolean> {
   const { entities } = decodePack<TerritoriesMeta>(
     territories.pack.slice().buffer as ArrayBuffer,
   ).meta;
-  const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
+  // Parts have other tones than their state.
+  const states = entities.filter((e) => !e.part);
+  const colors = new Map(states.map((e) => [`${e.dataset}/${e.key}`, e.color]));
   const records = atlas.records.map(({ record }) => record);
   for (const record of records) {
     if (!record.components.advance) continue;
@@ -213,7 +215,11 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
   const hash = createHash('sha256');
   const { actors, territoryPalette } = atlas.presentation;
   hash.update(JSON.stringify([actors, territoryPalette, atlas.datasets]));
-  hash.update(await readFile(path.join(import.meta.dirname, 'territories.ts')));
+  for (const file of ['territories.ts', 'union.ts'])
+    hash.update(await readFile(path.join(import.meta.dirname, file)));
+  // A divided state is named after its record.
+  const states = atlas.records.filter(({ record }) => record.kind === 'actor.state');
+  hash.update(JSON.stringify(states.map(({ record: r }) => [r.id, r.title, r.links?.wikidata])));
   for (const dataset of atlas.datasets) {
     for (const content of dataset.contents) {
       if (content.type !== 'territories') continue;

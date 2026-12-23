@@ -1,6 +1,6 @@
 import type { Territory } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { giveWay, handOver } from './openhistoricalmap.ts';
+import { change, endOf, giveWay, handOver } from './openhistoricalmap.ts';
 
 const box = (
   entity: string,
@@ -109,5 +109,62 @@ describe('two states drawn over each other', () => {
       ['1942', '1943', 2, 7],
       ['1943', '1944', 2, 9],
     ]);
+  });
+});
+
+describe('the end of a relation', () => {
+  const starts = new Set(['1819-12-14', '1864-10-30']);
+
+  it('is the day after its last day, when the next one begins then', () => {
+    expect(endOf('1819-12-13', starts)).toBe('1819-12-14');
+  });
+
+  it('stays when the next one begins on that day, or none does', () => {
+    expect(endOf('1864-10-30', starts)).toBe('1864-10-30');
+    expect(endOf('1890-05-01', starts)).toBe('1890-05-01');
+    expect(endOf('1787', starts)).toBe('1787');
+    expect(endOf(undefined, starts)).toBeUndefined();
+  });
+});
+
+describe('an area that belongs to another state for a while', () => {
+  const order = { entity: 'south', from: '1861-02-08', until: '1865-05-05', source: 'x' };
+  const spans = (features: ReturnType<typeof change>) =>
+    features.map(({ properties: p }) => `${p.name.en} ${p.entity} ${p.from} ${p.to}`);
+
+  it('keeps its name and comes back', () => {
+    const texas = [box('texas', [0, 4], '1845-12-29', null)];
+    expect(spans(change(texas, [{ ...order, areas: ['texas'] }]))).toEqual([
+      'texas texas 1845-12-29 1861-02-08',
+      'texas south 1861-02-08 1865-05-05',
+      'texas texas 1865-05-05 null',
+    ]);
+  });
+
+  it('changes its shape in between without going back', () => {
+    const virginia = [
+      box('virginia', [0, 4], '1846-09-07', '1863-06-20'),
+      box('virginia', [2, 4], '1863-06-20', null),
+    ];
+    expect(spans(change(virginia, [{ ...order, areas: ['virginia'] }]))).toEqual([
+      'virginia virginia 1846-09-07 1861-02-08',
+      'virginia south 1861-02-08 1863-06-20',
+      'virginia south 1863-06-20 1865-05-05',
+      'virginia virginia 1865-05-05 null',
+    ]);
+  });
+
+  it('can have another name for that time', () => {
+    const strip = [box('disputed', [0, 4], '1784-05-12', '1798-04-07')];
+    const name = { de: 'beansprucht', en: 'claimed' };
+    const treaty = { ...order, name, from: '1795-10-27', until: '1798-04-07' };
+    expect(spans(change(strip, [{ ...treaty, areas: ['disputed'] }]))).toEqual([
+      'disputed disputed 1784-05-12 1795-10-27',
+      'claimed south 1795-10-27 1798-04-07',
+    ]);
+  });
+
+  it('has to be there', () => {
+    expect(() => change([], [{ ...order, areas: ['texas'] }])).toThrow('no texas');
   });
 });

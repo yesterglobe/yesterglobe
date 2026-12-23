@@ -56,6 +56,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 - **Europe from 1936 to February 1943** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
 - **Southeast Asia and the Pacific from 1937 to 1943** are kept by us, in `data/datasets/borders-pacific-1937/borders.geojson`. Every border there names its day and its source.
 - **Libya, Egypt and Tunisia from 1936 to 1943** are kept in the same way, in `data/datasets/borders-africa-1936/borders.geojson`.
+- **The states and territories of the United States since 1783** come from OpenHistoricalMap. A wrong outline is best corrected there. Wrong days we change here, in `data/datasets/borders-united-states/import.json`.
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
 - **A border changes on the wrong day?** Cliopatria knows only whole years. The day from which its picture of a year holds is written in `data/datasets/borders-world/years.json`, with a reason and a source.

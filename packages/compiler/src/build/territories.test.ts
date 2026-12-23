@@ -1,7 +1,14 @@
 import { fromCivil } from '@atlas/chronology';
 import type { Dataset } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { applyPriorities, fromCliopatria, type TerritoryRow, type Years } from './territories.ts';
+import type { Atlas } from '../load.ts';
+import {
+  applyPriorities,
+  fromCliopatria,
+  markParts,
+  type TerritoryRow,
+  type Years,
+} from './territories.ts';
 
 const state = (FromYear: number, ToYear: number): GeoJSON.Feature => ({
   type: 'Feature',
@@ -67,5 +74,67 @@ describe('a dataset about a part of the world', () => {
     const world = { ...europe, id: 'world', priority: 0 } as Dataset;
     const found = applyPriorities(rows, [world, europe]).map((r) => r.entity);
     expect(found).toEqual(['kingdom', 'colony']);
+  });
+
+  it('leaves large land that the better dataset does not know, but no small islands', () => {
+    // Most of the state is replaced. Cuba stays, a crumb beside the coast goes.
+    const world = { ...europe, id: 'world', priority: 0 } as Dataset;
+    const shape = (box: [number, number, number, number]) => row('union', box).polygons;
+    const old = {
+      ...row('old-union', [20, 40, 30, 50]),
+      dataset: 'world',
+      polygons: [
+        [20, 40, 30, 50],
+        [32, 40, 36, 42],
+        [31, 45, 31.2, 45.2],
+      ].flatMap((b) => shape(b as [number, number, number, number])),
+    };
+    const found = applyPriorities([old, row('union', [20, 40, 30, 50])], [world, europe]);
+    const during = found.find((r) => r.entity === 'old-union' && r.from >= fromCivil(1936));
+    expect(during?.polygons).toEqual(shape([32, 40, 36, 42]));
+  });
+
+  it('leaves the old picture on days for which it shows nothing', () => {
+    const texas = { ...row('texas', [20, 40, 24, 44]), dataset: 'world' };
+    const state = { ...row('union', [20, 40, 24, 44]), from: fromCivil(1939) };
+    const world = { ...europe, id: 'world', priority: 0 } as Dataset;
+    const found = applyPriorities([texas, state], [world, europe]);
+    expect(found.map((r) => [r.entity, r.from, r.to])).toEqual([
+      ['texas', fromCivil(1936), fromCivil(1939)],
+      ['union', fromCivil(1939), fromCivil(1942)],
+    ]);
+  });
+});
+
+describe('a state with parts', () => {
+  const piece = (entity: string, name: string, from = 1800, to = 1900): TerritoryRow => ({
+    entity,
+    name: { de: name, en: name },
+    dataset: 'borders',
+    from: fromCivil(from),
+    to: fromCivil(to),
+    polygons: [],
+  });
+  const record = (id: string, en: string) => ({ record: { id, title: { de: en, en } } });
+  const atlas = {
+    records: [record('state:union', 'Union'), record('state:reich', 'Reich')],
+  } as unknown as Atlas;
+  const parts = (rows: TerritoryRow[]) =>
+    markParts(rows, atlas)
+      .filter((r) => r.part)
+      .map((r) => r.name.en);
+
+  it('is one where every piece has a name of its own', () => {
+    expect(parts([piece('union', 'Ohio'), piece('union', 'Texas')])).toEqual(['Ohio', 'Texas']);
+  });
+
+  it('is not one that holds other land besides its own', () => {
+    expect(parts([piece('reich', 'Reich'), piece('reich', 'Ostland')])).toEqual([]);
+  });
+
+  it('is not one that only changed its name', () => {
+    expect(
+      parts([piece('union', 'Kingdom', 1800, 1850), piece('union', 'Republic', 1850)]),
+    ).toEqual([]);
   });
 });

@@ -133,7 +133,8 @@ The store, the API and the search need no change, because they pass components t
 **A new kind of event**: one entry in `data/ontology/kinds.json` and one in
 `data/presentation/presentation.json`.
 
-**A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler.
+**A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler. A state can
+consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md).
 
 **Another database**: implement `AtlasStore` (seven methods).
 

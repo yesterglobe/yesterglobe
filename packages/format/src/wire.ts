@@ -85,6 +85,8 @@ export interface TerritoriesMeta {
     dataset: string;
     /** Rows of datasets with a higher priority are drawn on top. */
     priority: number;
+    /** Only a part of the state with this key, such as Virginia. The state has rows of its own. */
+    part?: true;
   }[];
 }
 
