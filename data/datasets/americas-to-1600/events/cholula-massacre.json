@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cholula-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Cholula",
+    "en": "The massacre of Cholula"
+  },
+  "summary": {
+    "de": "In der heiligen Stadt lässt Cortés die Vornehmen in den Hof des Tempels rufen und töten. In wenigen Stunden sterben Tausende.",
+    "en": "In the holy city Cortés has the nobles called into the temple courtyard and killed. Within a few hours thousands die."
+  },
+  "time": "1519-10-18",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3297424",
+    "wikipedia": {
+      "en": "Cholula massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cholula_massacre",
+      "title": "Wikipedia (en): Cholula massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+      "title": "Wikipedia (en): Great Pyramid of Cholula"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/32474",
+      "title": "Bernal Díaz del Castillo: Memoirs, vol. 1 (Project Gutenberg)",
+      "locator": "ch. 83, note 35"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-98.3064, 19.0633],
+      "name": {
+        "de": "Cholula",
+        "en": "Cholula"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:tlaxcala",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Cholula war eine heilige Stadt, mit der größten Pyramide der Welt. Ein großes Heer hatte sie nicht. Die Stadt öffnete den Spaniern und ihren Verbündeten aus Tlaxcala die Tore.\n\nMalinche hörte von der Frau eines Vornehmen, ein Überfall sei geplant. Ob das stimmte, ist bis heute offen. Cortés ließ zuschlagen, auch die Tlaxcalteken drängten darauf. Er selbst schrieb dem König von 3.000 Toten, andere nennen 6.000 und mehr. Nach aztekischen Berichten waren die Menschen unbewaffnet.\n\nDie Nachricht lief durch das ganze Land. Danach stellte sich dem Zug nach Tenochtitlan kaum noch jemand in den Weg.",
+        "en": "Cholula was a holy city, with the largest pyramid in the world. It did not have a large army. The city opened its gates to the Spaniards and their allies from Tlaxcala.\n\nMalinche heard from the wife of a nobleman that an attack was planned. Whether that was true is still open. Cortés gave the order to strike, and the Tlaxcalans urged it too. He himself wrote to the king of 3,000 dead, others name 6,000 and more. According to Aztec accounts the people were unarmed.\n\nThe news ran through the whole country. After that hardly anyone stood in the way of the march to Tenochtitlan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Matanza de Cholula por conquistadores españoles Lienzo de Tlaxcala.jpg",
+        "caption": {
+          "de": "Das Massaker von Cholula. Kopie von 1773 nach einem Bild von Künstlern aus Tlaxcala. Rechts steht Malinche.",
+          "en": "The massacre of Cholula. Copy of 1773 after a picture by artists from Tlaxcala. Malinche stands on the right."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3000,
+        "high": 6000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Cortés nennt 3.000, der Chronist López de Gómara 6.000. Ein Zeuge sprach von 30.000.",
+          "en": "Cortés names 3,000, the chronicler López de Gómara 6,000. One witness spoke of 30,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

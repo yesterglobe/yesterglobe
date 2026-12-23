@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cortes-meets-moctezuma",
+  "kind": "event.politics",
+  "title": {
+    "de": "Cortés und Moctezuma stehen sich gegenüber",
+    "en": "Cortés and Moctezuma face each other"
+  },
+  "summary": {
+    "de": "Auf einem Damm im See begrüßt der Herrscher der Azteken die Fremden und führt sie in seine Stadt. Sie staunen, und sie bleiben.",
+    "en": "On a causeway in the lake the ruler of the Aztecs welcomes the strangers and leads them into his city. They are amazed, and they stay."
+  },
+  "time": "1519-11-08",
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/32474",
+      "title": "Bernal Díaz del Castillo: Memoirs, vol. 1 (Project Gutenberg)",
+      "locator": "ch. 88"
+    },
+    {
+      "url": "https://sourcebooks.fordham.edu/mod/1520cortes.asp",
+      "title": "Hernán Cortés: Second Letter to Charles V, 1520 (Fordham University)",
+      "locator": "Description of the city; the markets"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+      "title": "Wikipedia (en): Spanish conquest of the Aztec Empire",
+      "locator": "Entry into Tenochtitlan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.133, 19.425],
+      "name": {
+        "de": "Tenochtitlan",
+        "en": "Tenochtitlan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:aztec-triple-alliance",
+        "role": "participant"
+      },
+      {
+        "actor": "state:tlaxcala",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Moctezuma kam in einer Sänfte unter einem Dach aus grünen Federn. Cortés wollte ihn umarmen, aber Moctezumas Begleiter hielten ihn zurück. Malinche übersetzte.\n\nDie Spanier sahen eine Stadt, so groß wie Sevilla oder Córdoba, schrieb Cortés. Auf dem Markt kauften und verkauften täglich mehr als 60.000 Menschen: Gold, Federn, Steine, Gemüse, Stoffe. Boote fuhren durch die Straßen und brachten Trinkwasser.\n\nWenige Tage später nahmen die Gäste ihren Gastgeber gefangen, so stellt es Cortés dar. Von nun an regierte Moctezuma unter ihrer Aufsicht.",
+        "en": "Moctezuma came in a litter under a canopy of green feathers. Cortés wanted to embrace him, but Moctezuma’s companions held him back. Malinche translated.\n\nThe Spaniards saw a city as large as Seville or Córdoba, wrote Cortés. On the market more than 60,000 people bought and sold every day: gold, feathers, stones, vegetables, cloth. Boats went through the streets and brought drinking water.\n\nA few days later the guests took their host prisoner, as Cortés tells it. From then on Moctezuma ruled under their supervision."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cortez & La Malinche.jpg",
+        "caption": {
+          "de": "Links Moctezuma mit seinem Gefolge, rechts Cortés und Malinche. Nach einem Bild von Künstlern aus Tlaxcala, 16. Jahrhundert.",
+          "en": "Moctezuma and his companions on the left, Cortés and Malinche on the right. After a picture by artists from Tlaxcala, 16th century."
+        },
+        "credit": "Artists from Tlaxcala",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

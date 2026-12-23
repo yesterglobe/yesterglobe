@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:noche-triste",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Nacht der Flucht aus Tenochtitlan",
+    "en": "The night of the escape from Tenochtitlan"
+  },
+  "summary": {
+    "de": "Im Regen schleichen die Spanier über den Damm. Eine Frau beim Wasserholen schlägt Alarm, dann greifen Hunderte Kanus an.",
+    "en": "In the rain the Spaniards steal across the causeway. A woman fetching water raises the alarm, then hundreds of canoes attack."
+  },
+  "time": {
+    "start": "1520-06-30",
+    "end": "1520-07-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1308854",
+    "wikipedia": {
+      "de": "Noche Triste",
+      "en": "La Noche Triste"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/La_Noche_Triste",
+      "title": "Wikipedia (en): La Noche Triste"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.185, 19.458],
+      "name": {
+        "de": "Damm nach Tlacopan",
+        "en": "Causeway to Tlacopan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:aztec-triple-alliance",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:tlaxcala",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Massaker im Tempel belagerten die Azteken den Palast. Moctezuma sollte sie beruhigen und kam dabei um. Die Spanier sagten, Steine aus der Menge hätten ihn getroffen. Die Azteken sagten, die Spanier hätten ihn getötet.\n\nOhne Wasser und Essen brachen die Eingeschlossenen nachts aus. Viele hatten so viel Gold eingesteckt, dass sie im See ertranken. Cortés meldete 154 tote Spanier und 2.000 tote Verbündete. Andere Quellen nennen 800 bis 1.200 Spanier und rund 4.000 Tlaxcalteken.\n\nIn Spanien hieß sie die traurige Nacht. In Mexiko heißt sie heute die siegreiche Nacht.",
+        "en": "After the massacre in the temple the Aztecs besieged the palace. Moctezuma was to calm them and died in the process. The Spaniards said that stones from the crowd had hit him. The Aztecs said that the Spaniards had killed him.\n\nWithout water and food the besieged broke out at night. Many had taken so much gold that they drowned in the lake. Cortés reported 154 dead Spaniards and 2,000 dead allies. Other sources name 800 to 1,200 Spaniards and about 4,000 Tlaxcalans.\n\nIn Spain it was called the sad night. In Mexico it is called the victorious night today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Sad Night (Noche Triste) (Conquest of Mexico) Painting.jpg",
+        "caption": {
+          "de": "Die Flucht über den Damm, gemalt über hundert Jahre später.",
+          "en": "The flight across the causeway, painted more than a hundred years later."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:spanish-empire",
+        "low": 154,
+        "high": 1200,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "killed",
+        "of": "state:tlaxcala",
+        "low": 2000,
+        "high": 4000,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

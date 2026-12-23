@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:retreat-to-tlaxcala",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flucht nach Tlaxcala",
+    "en": "The flight to Tlaxcala"
+  },
+  "summary": {
+    "de": "Nach der Nacht auf dem Damm ziehen die Überlebenden nördlich um die Seen. Bei Otumba schlagen sie ein Heer, das sie aufhalten soll.",
+    "en": "After the night on the causeway the survivors march around the lakes to the north. Near Otumba they beat an army that is to stop them."
+  },
+  "time": {
+    "start": "1520-06-30",
+    "end": "1520-07-11"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/La_Noche_Triste",
+      "title": "Wikipedia (en): La Noche Triste"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+      "title": "Wikipedia (en): Hernán Cortés"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+      "title": "Wikipedia (en): Spanish conquest of the Aztec Empire",
+      "locator": "Timeline"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:spanish-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1520-06-30",
+          "at": [-99.13, 19.43],
+          "place": "Tenochtitlan"
+        },
+        {
+          "t": "1520-07-01",
+          "at": [-99.19, 19.46],
+          "place": "Tlacopan"
+        },
+        {
+          "t": "1520-07-04",
+          "at": [-99.15, 19.75],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1520-07-07",
+          "at": [-98.75, 19.7],
+          "place": "Otumba"
+        },
+        {
+          "t": "1520-07-11",
+          "at": [-98.24, 19.32],
+          "place": "Tlaxcala",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

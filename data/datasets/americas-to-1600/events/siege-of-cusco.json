@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:siege-of-cusco",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Manco Inca belagert die Spanier in Cusco",
+    "en": "Manco Inca besieges the Spaniards in Cusco"
+  },
+  "summary": {
+    "de": "Der Herrscher, den die Spanier selbst eingesetzt haben, erhebt sich. Glühende Steine setzen die Dächer von Cusco in Brand.",
+    "en": "The ruler whom the Spaniards themselves installed rises up. Red-hot stones set the roofs of Cusco on fire."
+  },
+  "time": {
+    "start": "1536-05-06",
+    "end": "1537-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2398589",
+    "wikipedia": {
+      "de": "Belagerung von Cusco",
+      "en": "Siege of Cusco"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Cusco",
+      "title": "Wikipedia (en): Siege of Cusco"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Manco_Inca_Yupanqui",
+      "title": "Wikipedia (en): Manco Inca Yupanqui"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1209",
+      "title": "William H. Prescott: History of the Conquest of Peru, 1847 (Project Gutenberg)",
+      "locator": "Book 3, ch. 10"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.9822, -13.5078],
+      "name": {
+        "de": "Sacsayhuamán, über Cusco",
+        "en": "Sacsayhuamán, above Cusco"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:inca-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Manco Inca war von den Spaniern gedemütigt und eingesperrt worden. Er entkam und sammelte ein Heer, mindestens 40.000 Mann. In der Stadt saßen 190 Spanier und Tausende einheimische Verbündete.\n\nDie Inka eroberten die Festung über der Stadt und fast alle Straßen. Gegen die Pferde spannten sie Hindernisse und warfen Schnüre mit Steinen, die sich um die Beine wickelten.\n\nNach zehn Monaten musste Manco abziehen, auch weil Felder bestellt werden mussten und Verstärkung für die Spanier kam. In Vilcabamba gründete er einen neuen Staat.",
+        "en": "Manco Inca had been humiliated and locked up by the Spaniards. He escaped and gathered an army of at least 40,000 men. In the city were 190 Spaniards and thousands of local allies.\n\nThe Inca took the fortress above the city and almost all the streets. Against the horses they built obstacles and threw cords with stones that wrapped around the legs.\n\nAfter ten months Manco had to withdraw, also because fields had to be planted and help for the Spaniards arrived. In Vilcabamba he founded a new state."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "POMA0402v.jpg",
+        "caption": {
+          "de": "Manco Inca setzt in Cusco ein Haus in Brand. Gezeichnet um 1615 von Guaman Poma.",
+          "en": "Manco Inca sets a house in Cusco on fire. Drawn around 1615 by Guaman Poma."
+        },
+        "credit": "Felipe Guaman Poma de Ayala",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-peru"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:smallpox-in-mexico",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Pocken erreichen Mexiko",
+    "en": "Smallpox reaches Mexico"
+  },
+  "summary": {
+    "de": "Ein Virus aus Europa trifft auf Menschen, die es nicht kennen. In sechzig Tagen stirbt in Tenochtitlan ein großer Teil der Stadt, auch der neue Herrscher.",
+    "en": "A virus from Europe meets people who do not know it. In sixty days a large part of Tenochtitlan dies, the new ruler among them."
+  },
+  "time": {
+    "start": "1520-10",
+    "end": "1520-12"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+      "title": "Wikipedia (en): Fall of Tenochtitlan",
+      "locator": "Smallpox reduces the local population"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/History_of_smallpox_in_Mexico",
+      "title": "Wikipedia (en): History of smallpox in Mexico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cocoliztli_epidemics",
+      "title": "Wikipedia (en): Cocoliztli epidemics"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.128, 19.44],
+      "name": {
+        "de": "Tenochtitlan",
+        "en": "Tenochtitlan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:aztec-triple-alliance",
+        "role": "victim"
+      },
+      {
+        "actor": "state:tlaxcala",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Krankheit kam mit einem Schiff aus Kuba an die Küste und wanderte von Dorf zu Dorf. In Europa steckten sich die meisten schon als Kinder an, und wer überlebte, war geschützt. In Mexiko erkrankten alle zugleich.\n\nNiemand konnte mehr Wasser holen, kochen oder ernten. Viele verhungerten im Bett, erzählen aztekische Zeugen. Herrscher Cuitláhuac starb nach achtzig Tagen im Amt.\n\nWie viele es waren, weiß niemand genau. Schätzungen reichen bis zur Hälfte der Bevölkerung. Es war die erste von vielen Seuchen. 1545 und 1576 folgten noch schlimmere.",
+        "en": "The disease came to the coast on a ship from Cuba and moved from village to village. In Europe most people caught it as children, and whoever survived was protected. In Mexico everyone fell ill at once.\n\nNobody could fetch water, cook or harvest any more. Many starved in their beds, Aztec witnesses report. The ruler Cuitláhuac died after eighty days in office.\n\nHow many there were nobody knows exactly. Estimates go up to half of the population. It was the first of many epidemics. In 1545 and 1576 even worse ones followed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aztec smallpox victims.jpg",
+        "caption": {
+          "de": "Pockenkranke in Mexiko, gezeichnet von Nahua-Künstlern für den Codex Florentinus.",
+          "en": "People ill with smallpox in Mexico, drawn by Nahua artists for the Florentine Codex."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

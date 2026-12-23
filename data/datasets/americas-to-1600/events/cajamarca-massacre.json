@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cajamarca-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Cajamarca",
+    "en": "The massacre of Cajamarca"
+  },
+  "summary": {
+    "de": "Atahualpa kommt mit Tausenden unbewaffneter Begleiter auf den Platz. Aus den Häusern ringsum schießen die Spanier und nehmen ihn gefangen.",
+    "en": "Atahualpa comes into the square with thousands of unarmed attendants. From the houses around it the Spaniards open fire and take him prisoner."
+  },
+  "time": "1532-11-16",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1425362",
+    "wikipedia": {
+      "de": "Schlacht von Cajamarca",
+      "en": "Battle of Cajamarca"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cajamarca",
+      "title": "Wikipedia (en): Battle of Cajamarca"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1209",
+      "title": "William H. Prescott: History of the Conquest of Peru, 1847 (Project Gutenberg)",
+      "locator": "Book 3, ch. 5"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-78.5175, -7.1575],
+      "name": {
+        "de": "Cajamarca",
+        "en": "Cajamarca"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:inca-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Inka lagerte mit einem großen Heer vor der Stadt. Pizarro lud ihn zu einem Treffen ein und versteckte seine Leute. Ein Mönch reichte Atahualpa ein Gebetbuch und verlangte, dass er sich taufen lasse. Atahualpa warf das Buch auf den Boden.\n\nDann feuerten Kanonen, und Reiter ritten in die Menge. Die Träger hielten die Sänfte ihres Herrschers hoch, bis sie selbst tot waren. 2.000 bis 3.000 Menschen starben. Von den Spaniern wurde nur Pizarro verletzt, an der Hand.\n\nDas bewaffnete Heer vor der Stadt lief auseinander, ohne zu kämpfen. Es war den Spaniern mehr als vierzigfach überlegen.",
+        "en": "The Inca was camped outside the town with a large army. Pizarro invited him to a meeting and hid his men. A friar handed Atahualpa a prayer book and demanded that he be baptised. Atahualpa threw the book on the ground.\n\nThen cannon fired and horsemen rode into the crowd. The bearers held up the litter of their ruler until they themselves were dead. 2,000 to 3,000 people died. Of the Spaniards only Pizarro was injured, on the hand.\n\nThe armed forces outside the town scattered without a fight. They outnumbered the Spaniards by more than forty to one."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Inca-Spanish confrontation.JPG",
+        "caption": {
+          "de": "Die Begegnung in Cajamarca, wie man sie sich in Europa vorstellte. Stich aus der Werkstatt von Theodor de Bry.",
+          "en": "The meeting at Cajamarca as people in Europe imagined it. Engraving from the workshop of Theodor de Bry."
+        },
+        "credit": "Girolamo Benzoni / Theodor de Bry",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:inca-empire",
+        "low": 2000,
+        "high": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-peru"
+      }
+    ]
+  }
+}
