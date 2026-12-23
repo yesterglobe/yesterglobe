@@ -143,6 +143,43 @@ describe('fronts', () => {
     expect(front.at([13.9, 51.5])).toBeGreaterThan(parseDate('1939-10-15').earliest);
   });
 
+  it('knows its side of a limit that winds past the middle of all places', () => {
+    const anchors = [
+      { place: 'A', at: [10.4, 50.2], t: '1939-09-04' },
+      { place: 'B', at: [10.4, 52.8], t: '1939-09-04' },
+      { place: 'C', at: [12, 50.2], t: '1939-09-09' },
+      { place: 'D', at: [12, 52.8], t: '1939-09-09' },
+    ];
+    const limit = [
+      [12.5, 49],
+      [12.5, 50.6],
+      [10.6, 51.2],
+      [10.6, 51.8],
+      [12.5, 52.4],
+      [12.5, 54],
+    ];
+    const front = reader(buildFront(campaign({ anchors, limit }), [square], '#fff'));
+    expect(front.at([12, 50.2])).toBeLessThan(parseDate('1939-09-11').earliest);
+    expect(front.at([12, 51.5])).toBeGreaterThan(parseDate('1939-10-15').earliest);
+  });
+
+  it('rests when its campaign is over, though its result stays on the map', () => {
+    const { meta } = reader(buildFront(campaign({ heldUntil: '1940-03-15' }), [square], '#fff'));
+    expect(meta.rest).toBe(parseDate('1939-09-20').latest);
+    expect(meta.end).toBeGreaterThan(meta.rest);
+  });
+
+  it('gets more columns in a wide theatre, so that the line stays as fine', () => {
+    const cell = (bbox: number[]) => {
+      const theatre = { dataset: 'test', entities: ['land'], at: '1939-09-01', bbox };
+      const { meta } = reader(buildFront(campaign({ theatre }), [square], '#fff'));
+      return { columns: meta.width, km: (((bbox[2] ?? 0) - (bbox[0] ?? 0)) * 69) / meta.width };
+    };
+    expect(cell([9, 50, 15, 53]).columns).toBe(384);
+    expect(cell([0, 40, 40, 62]).columns).toBeGreaterThan(384);
+    expect(cell([0, 40, 40, 62]).km).toBeLessThan(4.5);
+  });
+
   it('stands still on a line and then moves on', () => {
     const halts = [
       {
@@ -340,11 +377,21 @@ describe('the campaigns of 1939 to 1942', () => {
     expect(within(all, 0.5)).toBeGreaterThan(0.85);
   });
 
-  // Half a year and a thousand kilometres on one raster, so single places come out days apart.
-  it('meets nearly all documented places of 1941 in the east', { timeout: 60_000 }, () => {
-    const all = misses('ww2-east-1941/operations/front-in-the-east-1941');
-    expect(all.length).toBeGreaterThan(400);
-    expect(within(all, 1)).toBeGreaterThan(0.85);
-    expect(within(all, 4)).toBeGreaterThan(0.95);
-  });
+  // Half a year and a thousand kilometres on one raster, so single places come out days apart. Where
+  // a front hardly moved for months, a few kilometres are weeks.
+  it.each([
+    ['ww2-east-1941/operations/front-in-the-east-1941', 400, 0.85, 0.95],
+    ['ww2-east-1941/operations/soviet-counteroffensive-1941', 40, 0.8, 0.9],
+    ['ww2-east-1942/operations/german-offensives-1942', 80, 0.8, 0.9],
+    ['ww2-east-1942/operations/soviet-offensives-1942', 80, 0.85, 0.95],
+  ])(
+    '%s meets nearly all of its documented places',
+    { timeout: 60_000 },
+    (name, places, oneDay, fourDays) => {
+      const all = misses(name);
+      expect(all.length).toBeGreaterThan(places);
+      expect(within(all, 1)).toBeGreaterThan(oneDay);
+      expect(within(all, 4)).toBeGreaterThan(fourDays);
+    },
+  );
 });

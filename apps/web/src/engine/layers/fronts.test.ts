@@ -1,22 +1,45 @@
 import { describe, expect, it } from 'vitest';
 import { largest, settle } from './fronts.ts';
 
-const attack = { regains: false };
-const counterattack = { regains: true };
+const attack = { actor: 'state:german-reich', regains: false, start: 0, rest: 100 };
+const ally = { ...attack, actor: 'state:italy' };
+const counterattack = { actor: 'state:soviet-union', regains: true, start: 5, rest: 100 };
+const never = expect.closeTo(1e6);
 
 describe('fronts in the same theatre', () => {
   it('win back only what an opponent had taken before', () => {
-    const fronts = [attack, counterattack];
-    expect(settle([4, 9], fronts)).toEqual([4, 9]);
-    expect(settle([20, 9], fronts)[1]).toBeGreaterThan(1e5);
+    expect(settle([4, 9], [attack, counterattack])).toEqual([4, 9]);
+    expect(settle([20, 9], [attack, { ...counterattack, rest: 15 }])).toEqual([20, never]);
   });
 
   it('leave two attackers of the same country alone', () => {
-    expect(settle([20, 9], [attack, attack])).toEqual([20, 9]);
+    expect(settle([20, 9], [attack, ally])).toEqual([20, 9]);
   });
 
   it('win back land no matter which attacker took it', () => {
-    expect(settle([20, 3, 9], [attack, attack, counterattack])).toEqual([20, 3, 9]);
+    expect(settle([20, 3, 25], [attack, ally, counterattack])).toEqual([20, 3, 25]);
+  });
+
+  it('do not take again what their own side already holds', () => {
+    const again = [
+      { ...attack, start: 20 },
+      { ...counterattack, start: 50 },
+    ];
+    const fronts = [attack, counterattack, ...again];
+    expect(settle([4, 60, 30, 70], fronts)).toEqual([4, never, never, 70]);
+    expect(settle([4, 9, 30, 70], fronts)).toEqual([4, 9, 30, 70]);
+  });
+
+  it('take nothing where a later campaign of the opponent has been before', () => {
+    const relief = { ...attack, start: 20 };
+    expect(settle([9.3, 9.1], [attack, counterattack])).toEqual([never, never]);
+    expect(settle([4, 40, 30], [attack, counterattack, relief])).toEqual([4, never, never]);
+    expect(settle([4, 30, 40], [attack, counterattack, relief])).toEqual([4, 30, 40]);
+  });
+
+  it('take nothing after their campaign has ended', () => {
+    expect(settle([120, 130], [attack, counterattack])).toEqual([never, never]);
+    expect(settle([4, 120], [attack, counterattack])).toEqual([4, never]);
   });
 });
 

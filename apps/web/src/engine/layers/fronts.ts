@@ -36,9 +36,9 @@ const FIELD = `
   bool outside() {
     return any(lessThan(v_mercator, u_bounds.xy)) || any(greaterThan(v_mercator, u_bounds.zw));
   }
-  float arrival(int layer) {
+  float arrival(int layer, vec2 at) {
     ivec2 size = textureSize(u_field, 0).xy;
-    vec2 p = (v_mercator - u_bounds.xy) / (u_bounds.zw - u_bounds.xy) * vec2(size) - 0.5;
+    vec2 p = (at - u_bounds.xy) / (u_bounds.zw - u_bounds.xy) * vec2(size) - 0.5;
     ivec2 i = ivec2(floor(p));
     vec4 wx = spline(fract(p.x)), wy = spline(fract(p.y));
     float sum = 0.0;
@@ -54,12 +54,28 @@ const FIELD = `
 
 /** The same as `settle` below, for the graphics card. Land not lost yet shows no line either. */
 const SETTLE = `
-  uniform float u_regains[${MOST}];
+  uniform float u_side[${MOST}];
+  uniform float u_rest[${MOST}];
+  float clock(int i) { return min(u_now, u_rest[i]); }
   void settle(inout float times[${MOST}]) {
-    float lost = 1e6;
-    for (int i = 0; i < u_count; i++) if (u_regains[i] < 0.5) lost = min(lost, times[i]);
-    for (int i = 0; i < u_count; i++) {
-      if (u_regains[i] > 0.5 && lost > min(times[i], u_now)) times[i] = 1e6;
+    bool seen[${MOST}];
+    bool passed[${MOST}];
+    for (int i = 0; i < u_count; i++) { seen[i] = false; passed[i] = false; }
+    float holder = 0.0;
+    for (int n = 0; n < u_count; n++) {
+      int next = -1;
+      for (int i = 0; i < u_count; i++) {
+        if (!seen[i] && (next < 0 || times[i] < times[next])) next = i;
+      }
+      seen[next] = true;
+      bool late = u_side[next] == holder;
+      for (int i = 0; i < u_count; i++) {
+        bool against = (u_side[i] == 0.0) != (u_side[next] == 0.0);
+        late = late || (passed[i] && against && u_offset[i] > u_offset[next] && times[next] <= u_rest[i]);
+      }
+      passed[next] = times[next] <= clock(next);
+      if (late) times[next] = 1e6;
+      else if (passed[next]) holder = u_side[next];
     }
   }`;
 
@@ -67,13 +83,13 @@ const PAINT = `${FIELD}${SETTLE}
   void main() {
     if (outside()) discard;
     float times[${MOST}];
-    for (int i = 0; i < u_count; i++) times[i] = arrival(i);
+    for (int i = 0; i < u_count; i++) times[i] = arrival(i, v_mercator);
     settle(times);
     float latest = -1e6;
     vec3 color = vec3(0.0);
     for (int i = 0; i < u_count; i++) {
       float t = times[i];
-      if (u_now >= u_offset[i] && t <= u_now && t > latest) { latest = t; color = u_color[i]; }
+      if (u_now >= u_offset[i] && t <= clock(i) && t > latest) { latest = t; color = u_color[i]; }
     }
     if (latest < -1e5) discard;
     o_color = vec4(color, 1.0) * u_fade;
@@ -89,22 +105,39 @@ const EFFECTS = `${FIELD}${SETTLE}
     float w = fwidth(m.x + m.y);
     return 1.0 - smoothstep(0.10 - w, 0.10 + w, a);
   }
-  void main() {
-    if (outside()) discard;
-    float times[${MOST}];
-    float slopes[${MOST}];
+  /** The front that took a place last, or -1 where nothing was ever taken. */
+  int ownerOf(float times[${MOST}]) {
     int owner = -1;
     float latest = -1e6;
     for (int i = 0; i < u_count; i++) {
-      times[i] = arrival(i);
-      slopes[i] = max(length(vec2(dFdx(times[i]), dFdy(times[i]))), 1e-5);
+      if (u_now >= u_offset[i] && times[i] <= clock(i) && times[i] > latest) { latest = times[i]; owner = i; }
+    }
+    return owner;
+  }
+  float sideAt(vec2 at) {
+    float times[${MOST}];
+    for (int i = 0; i < u_count; i++) times[i] = arrival(i, at);
+    settle(times);
+    int owner = ownerOf(times);
+    return owner < 0 ? 0.0 : u_side[owner];
+  }
+  void main() {
+    if (outside()) discard;
+    float times[${MOST}];
+    vec2 rise[${MOST}];
+    float slopes[${MOST}];
+    vec2 right = dFdx(v_mercator), up = dFdy(v_mercator);
+    for (int i = 0; i < u_count; i++) {
+      times[i] = arrival(i, v_mercator);
+      rise[i] = vec2(dFdx(times[i]), dFdy(times[i]));
+      slopes[i] = max(length(rise[i]), 1e-5);
     }
     settle(times);
-    for (int i = 0; i < u_count; i++) {
-      if (u_now >= u_offset[i] && times[i] <= u_now && times[i] > latest) { latest = times[i]; owner = i; }
-    }
+    int owner = ownerOf(times);
+    float side = owner < 0 ? 0.0 : u_side[owner];
     vec4 sum = vec4(0.0);
     if (owner >= 0) {
+      float latest = times[owner];
       float age = u_now - latest;
       // Two densities blend over one zoom step, so the hatching neither grows nor jumps.
       float lines = mix(hatch(70.0), hatch(140.0), smoothstep(0.0, 1.0, fract(u_zoom)));
@@ -120,8 +153,13 @@ const EFFECTS = `${FIELD}${SETTLE}
       sum += vec4(vec3(1.0, 0.86, 0.72), 1.0) * ring * 0.34 * (1.0 - sum.a);
     }
     for (int i = 0; i < u_count; i++) {
-      float d = (u_now - times[i]) / slopes[i] / u_ratio;
-      if (u_now < u_offset[i] || (owner >= 0 && owner != i)) continue;
+      float d = (clock(i) - times[i]) / slopes[i] / u_ratio;
+      if (u_now < u_offset[i] || (owner >= 0 && owner != i) || abs(d) > 24.0) continue;
+      // Where an advance ended the times rise like a wall, and that looks like a line even when the
+      // land on both sides is in the same hands. A front is only where the other side begins.
+      float reach = (d < 0.0 ? -1.0 : 1.0) * (abs(d) * 1.25 + 1.5) * u_ratio;
+      vec2 way = rise[i] / slopes[i] * reach;
+      if (sideAt(v_mercator + right * way.x + up * way.y) == side) continue;
       float core = 1.0 - smoothstep(0.9, 1.9, abs(d));
       float glow = exp(-abs(d) * (d > 0.0 ? 0.16 : 0.34));
       float pulse = 0.86 + 0.14 * sin(u_wall * 2.4 + v_mercator.x * 900.0);
@@ -132,11 +170,37 @@ const EFFECTS = `${FIELD}${SETTLE}
     o_color = sum * u_fade;
   }`;
 
-/** Which arrivals count at one place: land is won back only where an opponent had come before. */
-export function settle(times: number[], fronts: Pick<FrontMeta, 'regains'>[]): number[] {
-  const lost = Math.min(...times.filter((_, i) => !fronts[i]?.regains));
-  return times.map((t, i) => (fronts[i]?.regains && lost > t ? NEVER : t));
+/**
+ * Which arrivals count at one place. A front takes land only from the other side: a state wins back
+ * what it had lost, and an attacker does not conquer again what is already his. After its campaign
+ * a front takes nothing more, and neither where a later campaign of the opponent has been before and
+ * is not over yet. Without that the map would keep slivers of fronts that are long gone.
+ */
+export function settle(
+  times: number[],
+  fronts: Pick<FrontMeta, 'actor' | 'regains' | 'start' | 'rest'>[],
+): number[] {
+  const settled = times.map((t, i) => (t > (fronts[i]?.rest ?? 0) ? NEVER : t));
+  const order = settled.map((_, i) => i).sort((a, b) => (times[a] ?? 0) - (times[b] ?? 0));
+  const passed: typeof fronts = [];
+  let holder: string | null = null;
+  for (const i of order) {
+    const front = fronts[i];
+    const t = settled[i] ?? NEVER;
+    if (!front || t === NEVER) continue;
+    const late = passed.some(
+      (p) => p.regains !== front.regains && p.start > front.start && t <= p.rest,
+    );
+    passed.push(front);
+    if (late || sideOf(front) === holder) settled[i] = NEVER;
+    else holder = sideOf(front);
+  }
+  return settled;
 }
+
+/** Who gets the land. Null is the state whose country it is. */
+const sideOf = (front?: Pick<FrontMeta, 'actor' | 'regains'>) =>
+  !front || front.regains ? null : front.actor;
 
 interface Theatre {
   fronts: FrontMeta[];
@@ -314,8 +378,13 @@ export class FrontLayer implements Layer {
         theatre.fronts.map((f) => f.start - theatre.start),
       );
       gl.uniform1fv(
-        program.at('u_regains'),
-        theatre.fronts.map((f) => (f.regains ? 1 : 0)),
+        program.at('u_rest'),
+        theatre.fronts.map((f) => f.rest - theatre.start),
+      );
+      const sides = [null, ...new Set(theatre.fronts.map(sideOf).filter((s) => s !== null))];
+      gl.uniform1fv(
+        program.at('u_side'),
+        theatre.fronts.map((f) => sides.indexOf(sideOf(f))),
       );
       gl.uniform3fv(
         program.at('u_color'),
