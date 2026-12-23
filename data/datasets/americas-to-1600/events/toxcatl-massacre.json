@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:toxcatl-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker beim Fest im Großen Tempel",
+    "en": "The massacre at the feast in the Great Temple"
+  },
+  "summary": {
+    "de": "Die Azteken tanzen für ihre Götter, mit Erlaubnis und ohne Waffen. Alvarado lässt die Tore schließen und die Tänzer töten.",
+    "en": "The Aztecs dance for their gods, with permission and without weapons. Alvarado has the gates closed and the dancers killed."
+  },
+  "time": "1520-05-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1131442",
+    "wikipedia": {
+      "en": "Massacre in the Great Temple of Tenochtitlan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sourcebooks.fordham.edu/mod/aztecs1.asp",
+      "title": "An Aztec Account of the Conquest of Mexico (Fordham University)",
+      "locator": "Massacre in the Main Temple"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_in_the_Great_Temple_of_Tenochtitlan",
+      "title": "Wikipedia (en): Massacre in the Great Temple of Tenochtitlan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.131, 19.435],
+      "name": {
+        "de": "Großer Tempel, Tenochtitlan",
+        "en": "Great Temple, Tenochtitlan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:aztec-triple-alliance",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Cortés war an die Küste gezogen, um eine Truppe aufzuhalten, die ihn verhaften sollte. In der Stadt befahl Pedro de Alvarado. Er fürchtete einen Aufstand.\n\nEin aztekischer Bericht erzählt, was dann geschah. Die Spanier schlugen zuerst auf die Trommler ein, danach auf Sänger und Zuschauer. Drei Stunden dauerte das Töten. Moctezuma rief, die Menschen trügen doch keine Schilde.\n\nVor allem Vornehme und Krieger starben, wohl einige Tausend. Danach erhob sich die Stadt gegen die Spanier.",
+        "en": "Cortés had gone to the coast to stop a force that was to arrest him. In the city Pedro de Alvarado was in command. He feared an uprising.\n\nAn Aztec account tells what happened then. The Spaniards first struck at the drummers, then at singers and spectators. The killing lasted three hours. Moctezuma called out that these people were not carrying shields.\n\nMostly nobles and warriors died, probably some thousands. After that the city rose up against the Spaniards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Matanza templo2.jpg",
+        "caption": {
+          "de": "Spanier versperren den Hof und töten die Tänzer. Bild aus dem Codex Durán, 16. Jahrhundert.",
+          "en": "Spaniards block the courtyard and kill the dancers. Picture from the Codex Durán, 16th century."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

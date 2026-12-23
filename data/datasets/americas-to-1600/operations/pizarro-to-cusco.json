@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:pizarro-to-cusco",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pizarros Zug nach Cusco",
+    "en": "Pizarro’s march to Cusco"
+  },
+  "summary": {
+    "de": "168 Mann steigen von der Küste in die Anden, auf den Straßen der Inka. Ein Jahr nach Cajamarca stehen sie in der Hauptstadt.",
+    "en": "168 men climb from the coast into the Andes, on the roads of the Inca. A year after Cajamarca they stand in the capital."
+  },
+  "time": {
+    "start": "1532-05-16",
+    "end": "1533-11-15"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Francisco_Pizarro",
+      "title": "Wikipedia (en): Francisco Pizarro"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire",
+      "title": "Wikipedia (en): Spanish conquest of the Inca Empire"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1209",
+      "title": "William H. Prescott: History of the Conquest of Peru, 1847 (Project Gutenberg)",
+      "locator": "Book 3, ch. 1–8"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:spanish-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1532-05-16",
+          "at": [-80.46, -3.57],
+          "place": "Tumbes",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1532-07-15",
+          "at": [-80.63, -5.2],
+          "place": "San Miguel de Piura",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1532-09-24",
+          "at": [-80.63, -5.21],
+          "place": "San Miguel de Piura"
+        },
+        {
+          "t": "1532-10-25",
+          "at": [-79.6, -6.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1532-11-15",
+          "at": [-78.52, -7.16],
+          "place": "Cajamarca"
+        },
+        {
+          "t": "1533-08-11",
+          "at": [-78.5, -7.17],
+          "place": "Cajamarca",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1533-10-12",
+          "at": [-75.5, -11.78],
+          "place": "Jauja",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1533-11-15",
+          "at": [-71.98, -13.52],
+          "place": "Cusco"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-peru"
+      }
+    ]
+  }
+}

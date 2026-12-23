@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cabot-to-north-america",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Cabots Fahrt nach Nordamerika",
+    "en": "Cabot’s voyage to North America"
+  },
+  "summary": {
+    "de": "Ein einziges kleines Schiff fährt von Bristol nach Westen und ist nach elf Wochen wieder zu Hause. Der Weg ist nicht überliefert.",
+    "en": "A single small ship sails west from Bristol and is home again after eleven weeks. The route has not been recorded."
+  },
+  "time": {
+    "start": "1497-05-20",
+    "end": "1497-08-06"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Cabot",
+      "title": "Wikipedia (en): John Cabot",
+      "locator": "1497 voyage"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:england",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1497-05-20",
+          "at": [-3.2, 51.4],
+          "place": "Bristol",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1497-05-28",
+          "at": [-11, 51.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1497-06-24",
+          "at": [-52.9, 48.75],
+          "place": "Kap Bonavista",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1497-07-20",
+          "at": [-52.3, 47.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1497-08-04",
+          "at": [-6.2, 49.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1497-08-06",
+          "at": [-3.2, 51.4],
+          "place": "Bristol"
+        }
+      ]
+    }
+  }
+}

@@ -119,6 +119,12 @@ const PACIFIC: Scene = {
   zoom: 4.2,
   pitch: 25,
 };
+const ATLANTIC: Scene = {
+  t: fromCivil(1492, 10, 12),
+  span: 300,
+  center: [-52, 21],
+  zoom: 2.9,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -126,6 +132,11 @@ const STORIES = {
     scene: ROME,
     de: ['Rom, vom Dorf zum Weltreich', '753 v. Chr. bis 476'],
     en: ['Rome, from village to empire', '753 BCE to 476'],
+  },
+  'americas-before-and-after-columbus': {
+    scene: ATLANTIC,
+    de: ['Amerika vor und nach Kolumbus', '1050–1600'],
+    en: ['The Americas before and after Columbus', '1050–1600'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -216,6 +227,11 @@ function cards(): Map<string, Card> {
     scene: ROME,
     title: l === 'de' ? 'Das alte Rom' : 'Ancient Rome',
     line: l === 'de' ? '753 v. Chr. bis 476' : '753 BCE to 476',
+  }));
+  both('topic-americas-to-1600', (l) => ({
+    scene: ATLANTIC,
+    title: l === 'de' ? 'Amerika bis 1600' : 'The Americas to 1600',
+    line: l === 'de' ? 'Von Caral bis Potosí' : 'From Caral to Potosí',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

@@ -133,11 +133,7 @@ function article(
   description: string,
 ) {
   const { links } = record;
-  const wikipedia = links?.wikipedia?.[locale];
-  const same = [
-    links?.wikidata && `https://www.wikidata.org/wiki/${links.wikidata}`,
-    wikipedia && wikipediaLink(locale, wikipedia),
-  ].filter(Boolean);
+  const same = sameThing(links, locale);
   const start = toIso(time.start.earliest);
   const end = time.end ? toIso(time.end.latest - 1) : '..';
   return {
@@ -173,6 +169,19 @@ function article(
       return name ? [{ '@type': 'CreativeWork', name, ...(url ? { url } : {}) }] : [];
     }),
   };
+}
+
+/**
+ * Addresses of the same thing elsewhere. Without a Wikidata id the article is only about something close,
+ * such as the person who gave a speech, and saying more would be wrong.
+ */
+export function sameThing(links: RecordDetail['record']['links'], locale: Locale): string[] {
+  if (!links?.wikidata) return [];
+  const article = links.wikipedia?.[locale];
+  return [
+    `https://www.wikidata.org/wiki/${links.wikidata}`,
+    ...(article ? [wikipediaLink(locale, article)] : []),
+  ];
 }
 
 export const wikipediaLink = (locale: Locale, title: string) =>

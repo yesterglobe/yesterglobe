@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cocoliztli-epidemic",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Cocoliztli, die große Seuche in Mexiko",
+    "en": "Cocoliztli, the great plague in Mexico"
+  },
+  "summary": {
+    "de": "Fieber und Blutungen töten Millionen. Welche Krankheit es war, ist bis heute nicht sicher. Eine Spur fand man in alten Zähnen.",
+    "en": "Fever and bleeding kill millions. Which disease it was is still not certain. A trace was found in ancient teeth."
+  },
+  "time": {
+    "start": "1545",
+    "end": "1548"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q63472138",
+    "wikipedia": {
+      "de": "Cocoliztli",
+      "en": "Cocoliztli epidemics"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cocoliztli_epidemics",
+      "title": "Wikipedia (en): Cocoliztli epidemics"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-97.3, 17.5],
+      "name": {
+        "de": "Hochland von Mexiko",
+        "en": "Highlands of Mexico"
+      },
+      "radiusKm": 400
+    },
+    "narrative": {
+      "body": {
+        "de": "Die Menschen nannten sie auf Nahuatl einfach Cocoliztli, das heißt Seuche. Wer erkrankte, blutete aus Nase und Augen und starb nach wenigen Tagen. 1576 kam sie noch einmal zurück.\n\nIn einem Friedhof in Südmexiko fanden Forschende in den Zähnen der Toten Erbgut von Salmonellen. Ob sie allein schuld waren, ist umstritten. Andere vermuten ein Virus aus Amerika. Dürre, Hunger und Zwangsumsiedlung machten alles schlimmer.\n\nSchätzungen für alle Ausbrüche des Jahrhunderts reichen von 5 bis 15 Millionen Toten.",
+        "en": "In Nahuatl people simply called it cocoliztli, which means plague. Those who fell ill bled from nose and eyes and died within a few days. In 1576 it came back once more.\n\nIn a cemetery in southern Mexico researchers found DNA of salmonella in the teeth of the dead. Whether they alone were to blame is disputed. Others suspect a virus from the Americas. Drought, hunger and forced resettlement made everything worse.\n\nEstimates for all outbreaks of the century range from 5 to 15 million dead."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 5000000,
+        "high": 15000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Alle Ausbrüche des 16. Jahrhunderts zusammen.",
+          "en": "All outbreaks of the 16th century together."
+        }
+      }
+    ]
+  }
+}

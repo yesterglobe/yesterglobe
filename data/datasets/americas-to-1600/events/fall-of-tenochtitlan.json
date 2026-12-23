@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fall-of-tenochtitlan",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Tenochtitlan fällt",
+    "en": "Tenochtitlan falls"
+  },
+  "summary": {
+    "de": "Elf Wochen lang sperren Spanier und Zehntausende Verbündete der Stadt Wasser und Essen ab. Haus für Haus wird sie zerstört.",
+    "en": "For eleven weeks Spaniards and tens of thousands of allies cut the city off from water and food. House by house it is destroyed."
+  },
+  "time": {
+    "start": "1521-05-26",
+    "end": "1521-08-13"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q593267",
+    "wikipedia": {
+      "en": "Fall of Tenochtitlan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan",
+      "title": "Wikipedia (en): Fall of Tenochtitlan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.1375, 19.4511],
+      "name": {
+        "de": "Tlatelolco, Tenochtitlan",
+        "en": "Tlatelolco, Tenochtitlan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:tlaxcala",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:aztec-triple-alliance",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Cortés ließ in Tlaxcala 13 Schiffe bauen, in Teilen über die Berge tragen und auf dem See zusammensetzen. Damit beherrschte er das Wasser. Die Leitung mit Trinkwasser ließ er zerstören.\n\nDie Azteken kämpften unter ihrem letzten Herrscher Cuauhtémoc. Sie tranken Salzwasser und aßen Leder und Holz. Am 13. August 1521 wurde er auf dem See gefangen.\n\nWie viele starben, ist unsicher. Schätzungen reichen von 100.000 bis 240.000, die meisten an Hunger und Krankheit. Die Spanier folterten Cuauhtémoc, um Gold zu finden. Es gab kaum noch welches.",
+        "en": "Cortés had 13 ships built in Tlaxcala, carried over the mountains in parts and put together on the lake. With them he controlled the water. He had the aqueduct with drinking water destroyed.\n\nThe Aztecs fought under their last ruler, Cuauhtémoc. They drank salt water and ate leather and wood. On 13 August 1521 he was captured on the lake.\n\nHow many died is uncertain. Estimates range from 100,000 to 240,000, most of them from hunger and disease. The Spaniards tortured Cuauhtémoc to find gold. There was hardly any left."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Brigantines in the Siege of Tenochtitlan.jpg",
+        "caption": {
+          "de": "Die Schiffe des Cortés auf dem See. Codex Florentinus, um 1579.",
+          "en": "The ships of Cortés on the lake. Florentine Codex, around 1579."
+        },
+        "credit": "Bernardino de Sahagún",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The capture of Cuauhtémoc (Conquest of Mexico) Painting.jpg",
+        "caption": {
+          "de": "Cuauhtémoc wird gefangen genommen, gemalt im 17. Jahrhundert.",
+          "en": "Cuauhtémoc is captured, painted in the 17th century."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:aztec-triple-alliance",
+        "low": 100000,
+        "high": 240000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Kämpfer und Zivilisten zusammen.",
+          "en": "Fighters and civilians together."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:spanish-empire",
+        "low": 450,
+        "high": 860,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

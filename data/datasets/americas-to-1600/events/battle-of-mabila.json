@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:battle-of-mabila",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Falle von Mabila",
+    "en": "The trap of Mabila"
+  },
+  "summary": {
+    "de": "Häuptling Tuskaloosa lockt Hernando de Soto in eine befestigte Stadt. Als die Falle zuschnappt, brennen die Spanier sie nieder.",
+    "en": "Chief Tuskaloosa lures Hernando de Soto into a fortified town. When the trap closes, the Spaniards burn it down."
+  },
+  "time": "1540-10-18",
+  "salience": 3,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q6721586",
+    "wikipedia": {
+      "de": "Schlacht von Mauvilla",
+      "en": "Mabila"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mabila",
+      "title": "Wikipedia (en): Battle of Mabila"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hernando_de_Soto",
+      "title": "Wikipedia (en): Hernando de Soto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-87.5, 32.3],
+      "name": {
+        "de": "Alabama, genauer Ort unbekannt",
+        "en": "Alabama, exact place unknown"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "De Soto zog mit über 600 Bewaffneten, Pferden und Schweinen durch den Südosten der heutigen USA. Er suchte Gold. Unterwegs forderte er Vorräte von den Städten und zwang Gefangene zur Arbeit.\n\nTuskaloosa versprach Vorräte in der Stadt Mabila. In den Häusern warteten mehr als 2.500 Krieger. Der Kampf dauerte Stunden, dann brannte die Stadt. Etwa 2.500 bis 3.000 Verteidiger starben, bei den Spaniern 18 bis 200.\n\nDe Soto fand kein Gold. Er starb 1542 am Mississippi. Seine Männer versenkten den Toten heimlich im Fluss, weil er sich als Gott ausgegeben hatte.",
+        "en": "De Soto marched through the southeast of what is the USA today with more than 600 armed men, horses and pigs. He was looking for gold. On the way he demanded supplies from the towns and forced captives to work.\n\nTuskaloosa promised supplies in the town of Mabila. In the houses more than 2,500 warriors were waiting. The fight lasted hours, then the town burned. About 2,500 to 3,000 defenders died, and 18 to 200 Spaniards.\n\nDe Soto found no gold. He died on the Mississippi in 1542. His men secretly sank the body in the river, because he had passed himself off as a god."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "De Soto burns Mabila HRoe 2008.jpg",
+        "caption": {
+          "de": "Mabila brennt. Zeichnung von Herb Roe, 2008.",
+          "en": "Mabila burns. Drawing by Herb Roe, 2008."
+        },
+        "credit": "Herb Roe",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2500,
+        "high": 3000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Verteidiger von Mabila, nach spanischen Berichten.",
+          "en": "Defenders of Mabila, according to Spanish reports."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:spanish-empire",
+        "low": 18,
+        "high": 200,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cortes-to-tenochtitlan",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Zug des Cortés nach Tenochtitlan",
+    "en": "The march of Cortés to Tenochtitlan"
+  },
+  "summary": {
+    "de": "Von der heißen Küste geht es über hohe Pässe in das Tal von Mexiko. Unterwegs wächst das Heer um Tausende Verbündete.",
+    "en": "From the hot coast the way leads over high passes into the valley of Mexico. On the way the army grows by thousands of allies."
+  },
+  "time": {
+    "start": "1519-08-16",
+    "end": "1519-11-08"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire",
+      "title": "Wikipedia (en): Spanish conquest of the Aztec Empire",
+      "locator": "Timeline"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/32474",
+      "title": "Bernal Díaz del Castillo: Memoirs, vol. 1 (Project Gutenberg)",
+      "locator": "ch. 59–88"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+      "title": "Wikipedia (en): Hernán Cortés"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:spanish-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1519-08-16",
+          "at": [-96.41, 19.45],
+          "place": "Cempoala"
+        },
+        {
+          "t": "1519-08-19",
+          "at": [-96.93, 19.54],
+          "place": "Xalapa",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1519-08-31",
+          "at": [-97.9, 19.45],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1519-09-05",
+          "at": [-98.05, 19.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1519-09-23",
+          "at": [-98.24, 19.32],
+          "place": "Tlaxcala"
+        },
+        {
+          "t": "1519-10-12",
+          "at": [-98.24, 19.31],
+          "place": "Tlaxcala",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1519-10-14",
+          "at": [-98.31, 19.06],
+          "place": "Cholula",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1519-11-01",
+          "at": [-98.31, 19.06],
+          "place": "Cholula",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1519-11-03",
+          "at": [-98.65, 19.09],
+          "place": "Paso de Cortés",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1519-11-07",
+          "at": [-99.09, 19.36],
+          "place": "Iztapalapa"
+        },
+        {
+          "t": "1519-11-08",
+          "at": [-99.13, 19.43],
+          "place": "Tenochtitlan"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:spanish-conquest-of-mexico"
+      }
+    ]
+  }
+}

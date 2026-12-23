@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cabral-to-india-by-way-of-brazil",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Cabrals Umweg über Brasilien",
+    "en": "Cabral’s detour by way of Brazil"
+  },
+  "summary": {
+    "de": "Die Flotte nutzt die Winde im Westen des Atlantiks und trifft auf Land. Vier Schiffe gehen auf dem Weg zum Kap der Guten Hoffnung unter.",
+    "en": "The fleet uses the winds in the west of the Atlantic and meets land. Four ships sink on the way to the Cape of Good Hope."
+  },
+  "time": {
+    "start": "1500-03-09",
+    "end": "1500-05-23"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+      "title": "Wikipedia (en): Pedro Álvares Cabral"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:portuguese-empire",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1500-03-09",
+          "at": [-9.35, 38.65],
+          "place": "Lissabon"
+        },
+        {
+          "t": "1500-03-14",
+          "at": [-15.9, 27.6],
+          "place": "Kanarische Inseln"
+        },
+        {
+          "t": "1500-03-22",
+          "at": [-24.5, 16.3],
+          "place": "Kapverdische Inseln"
+        },
+        {
+          "t": "1500-04-09",
+          "at": [-29, 0],
+          "place": "Äquator"
+        },
+        {
+          "t": "1500-04-22",
+          "at": [-39.0, -16.9],
+          "place": "Monte Pascoal"
+        },
+        {
+          "t": "1500-04-25",
+          "at": [-38.98, -16.35],
+          "place": "Porto Seguro",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1500-05-02",
+          "at": [-38.95, -16.3],
+          "place": "Porto Seguro"
+        },
+        {
+          "t": "1500-05-23",
+          "at": [-8, -32],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        }
+      ]
+    }
+  }
+}
