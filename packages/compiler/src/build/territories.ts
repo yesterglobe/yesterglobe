@@ -14,7 +14,19 @@ import {
 import polylabel from 'polylabel';
 import { topology } from 'topojson-server';
 import { z } from 'zod';
-import { type Polygon, pointInPolygon, type Ring, ringArea, samePoint } from '../geo/rings.ts';
+import {
+  type Box,
+  bounds,
+  insideOf,
+  overlap,
+  type Polygon,
+  pointInPolygon,
+  pointsIn,
+  type Ring,
+  ringArea,
+  ringsOf,
+  samePoint,
+} from '../geo/rings.ts';
 import type { Atlas } from '../load.ts';
 import { download } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
@@ -35,6 +47,8 @@ export interface TerritoryRow {
   polygons: Polygon[];
   /** A part of a state that is divided into parts with names of their own, such as Virginia. */
   part?: true;
+  /** The land of a people, which lies across the borders of states and replaces none. */
+  people?: true;
 }
 
 export interface TerritoryBuild {
@@ -247,14 +261,6 @@ function wholes(
   });
 }
 
-const ringsOf = (rings: number[][], arcs: [number, number][][]): Polygon =>
-  rings.map((refs) =>
-    refs.flatMap((ref, i) => {
-      const line = arcs[ref < 0 ? ~ref : ref] ?? [];
-      return (ref < 0 ? [...line].reverse() : line).slice(i === 0 ? 0 : 1);
-    }),
-  );
-
 /** Names, links and rough importance (area × time) of all states in a dataset. */
 export async function readStates(atlas: Atlas, dataset: string) {
   const own = { ...atlas, datasets: atlas.datasets.filter((d) => d.id === dataset) };
@@ -332,6 +338,7 @@ function fromAtlas(feature: GeoJSON.Feature): RowHead {
   return {
     entity: p.entity,
     name: p.name,
+    ...(p.entity.startsWith('people:') ? { people: true } : {}),
     ...(p.wikidata ? { wikidata: p.wikidata } : {}),
     from: parseDate(p.from).earliest,
     to: p.to ? parseDate(p.to).earliest : FUTURE,
@@ -396,10 +403,11 @@ const isIsland = (polygon: Polygon) => Math.abs(ringArea(polygon[0] ?? [])) * ST
  * polygon: a colony outside the scope keeps its old row while the motherland is
  * replaced. A polygon that is only touched stays, and the precise one lies on top. Not so an
  * island: drawn roughly, it covers less than half of itself and would show around the precise one.
+ * The land of peoples lies across all states. It takes nothing from them and loses nothing.
  */
 /** Exported for its test. */
 export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRow[] {
-  let result = rows;
+  let result = rows.filter((r) => !r.people);
   for (const better of [...datasets].sort((a, b) => a.priority - b.priority)) {
     const scope = parseSpan(better.scope.time);
     const start = scope.start.earliest;
@@ -433,43 +441,15 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
     const others = result.flatMap((row): TerritoryRow[] => {
       if (row.dataset === better.id) return [];
       if (!weaker.has(row.dataset) || row.to <= start || row.from >= end) return [row];
-      const pieces = row.polygons.map((polygon) => {
-        const box = bounds(polygon[0] ?? []);
-        const near = cover.filter((c) => c.from < row.to && c.to > row.from && overlap(c.box, box));
-        return {
-          near,
-          limit: isIsland(polygon) ? 0.1 : 0.5,
-          points: near.length > 0 ? pointsIn(polygon) : [],
-        };
-      });
-      const turns = pieces
-        .flatMap(({ near }) => near.flatMap(({ from, to }) => [from, to]))
-        .filter((day) => day > row.from && day < row.to);
-      const days = [row.from, ...[...new Set(turns)].sort((a, b) => a - b)];
-      // From one day to the next most points stay where they were, so ask the last answer first.
-      const watched = pieces.map(({ near, limit, points }) => {
-        const holders = points.map((): Cover | undefined => undefined);
-        const outside = points.map(() => new Set<Cover>());
-        return (day: Instant) => {
-          const alive = near.filter((c) => c.from <= day && c.to > day);
-          points.forEach((p, i) => {
-            const last = holders[i];
-            if (last && last.from <= day && last.to > day) return;
-            holders[i] = alive.find((c) => {
-              if (outside[i]?.has(c)) return false;
-              const holds = inBounds(p, c.box) && pointInPolygon(p, c.polygon);
-              if (!holds) outside[i]?.add(c);
-              return holds;
-            });
-          });
-          return points.length > 0 && holders.filter(Boolean).length / points.length > limit;
-        };
-      });
-      const spans: { from: Instant; covered: boolean[] }[] = [];
-      for (const from of days) {
-        const covered = watched.map((isCovered) => isCovered(from));
-        if (spans.at(-1)?.covered.join() !== covered.join()) spans.push({ from, covered });
-      }
+      const turns = row.polygons.map((polygon) => turnsOf(polygon, cover, row));
+      const days = [...new Set([row.from, ...turns.flat()])].sort((a, b) => a - b);
+      const spans = days
+        .filter((day) => day < row.to)
+        .map((from) => ({
+          from,
+          // Nothing is covered at first, and each turn is the end of what was.
+          covered: turns.map((own) => own.filter((day) => day <= from).length % 2 === 1),
+        }));
       return spans.flatMap(({ from, covered }, i) =>
         uncovered({ ...row, from, to: spans[i + 1]?.from ?? row.to }, covered),
       );
@@ -498,7 +478,7 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
     }
     result = [...others, ...own];
   }
-  return result;
+  return [...result, ...rows.filter((r) => r.people)];
 }
 
 /** About how much of a polygon fulfils a condition, measured on a grid of points. */
@@ -507,32 +487,45 @@ function share(polygon: Polygon, condition: (p: LonLat) => boolean): number {
   return points.filter(condition).length / points.length;
 }
 
-/** A grid of points inside a polygon, or its first corner if it is too thin for any. */
-function pointsIn(polygon: Polygon): LonLat[] {
-  const [west, south, east, north] = bounds(polygon[0] ?? []);
-  const steps = 14;
-  const inside: LonLat[] = [];
-  for (let i = 0; i < steps; i++) {
-    for (let j = 0; j < steps; j++) {
-      const p: LonLat = [
-        west + ((i + 0.5) / steps) * (east - west),
-        south + ((j + 0.5) / steps) * (north - south),
-      ];
-      if (pointInPolygon(p, polygon)) inside.push(p);
+type Cover = { polygon: Polygon; box: Box; from: Instant; to: Instant };
+
+/** The days from which a polygon lies on the land of others, and those from which it no longer does. */
+function turnsOf(
+  polygon: Polygon,
+  cover: Cover[],
+  { from, to }: { from: Instant; to: Instant },
+): Instant[] {
+  const box = bounds(polygon[0] ?? []);
+  const near = cover
+    .filter((c) => c.from < to && c.to > from && overlap(c.box, box))
+    .map((c) => ({ ...c, holds: insideOf(c.polygon) }));
+  if (near.length === 0) return [];
+  const points = pointsIn(polygon);
+  const changes = new Map<Instant, number>();
+  const change = (day: Instant, by: number) => changes.set(day, (changes.get(day) ?? 0) + by);
+  for (const p of points) {
+    const spans = near
+      .filter((c) => inBounds(p, c.box) && c.holds(p))
+      .sort((a, b) => a.from - b.from);
+    // A point counts once, however many hold it.
+    let end = from;
+    for (const span of spans) {
+      const until = Math.min(span.to, to);
+      if (until <= end) continue;
+      change(Math.max(span.from, end), 1);
+      change(until, -1);
+      end = until;
     }
   }
-  return inside.length > 0 ? inside : [polygon[0]?.[0] ?? [0, 0]];
+  const limit = points.length * (isIsland(polygon) ? 0.1 : 0.5);
+  const turns: Instant[] = [];
+  let count = 0;
+  for (const [day, by] of [...changes].sort((a, b) => a[0] - b[0])) {
+    count += by;
+    if (count > limit !== (turns.length % 2 === 1)) turns.push(day);
+  }
+  return turns;
 }
-
-function bounds(ring: Ring): Box {
-  let box: Box = [Infinity, Infinity, -Infinity, -Infinity];
-  for (const [x, y] of ring)
-    box = [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)];
-  return box;
-}
-type Box = [number, number, number, number];
-type Cover = { polygon: Polygon; box: Box; from: Instant; to: Instant };
-const overlap = (a: Box, b: Box) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
 const inBounds = (p: LonLat, b: Box) =>
   p[0] >= b[0] && p[1] >= b[1] && p[0] <= b[2] && p[1] <= b[3];
 
@@ -589,14 +582,14 @@ function mergeUnchanged(held: Held[]): Held[] {
 /** Neighbours never share a colour: a greedy colouring over everyone who ever had a common border. */
 function describeEntities(
   held: Held[],
-  parts: { rings: number[][]; area: number }[],
+  parts: { rings: number[][]; area: number; pole: [number, number] }[],
   atlas: Atlas,
 ): TerritoriesMeta['entities'] {
   const { actors, territoryPalette: palette } = atlas.presentation;
   interface Draft {
     key: string;
     dataset: string;
-    names: Map<string, { name: I18nText; wikidata?: string; part?: true }>;
+    names: Map<string, { name: I18nText; wikidata?: string; part?: true; people?: true }>;
     weight: number;
   }
   const drafts = new Map<string, Draft>();
@@ -615,6 +608,7 @@ function describeEntities(
       name: row.name,
       ...(row.wikidata ? { wikidata: row.wikidata } : {}),
       ...(row.part ? { part: true } : {}),
+      ...(row.people ? { people: true } : {}),
     });
     drafts.set(id, draft);
     for (const p of ids) {
@@ -643,19 +637,30 @@ function describeEntities(
     }
   }
   const chosen = new Map<string, number>();
-  for (const [id, draft] of [...drafts].sort((a, b) => b[1].weight - a[1].weight)) {
+  const colorOf = (id: string) =>
+    actors[drafts.get(id)?.key ?? ''] ?? palette[chosen.get(id) ?? 0] ?? '#888888';
+  const grounds = groundsOf(held, parts);
+  // Peoples come last, because their stripes lie on the colours of the states.
+  const inOrder = [...drafts].sort(
+    ([a, x], [b, y]) => Number(grounds.has(a)) - Number(grounds.has(b)) || y.weight - x.weight,
+  );
+  for (const [id, draft] of inOrder) {
     const cost = palette.map((_, i) => ((hash(draft.key) + i * 7) % palette.length) * 0.01);
     for (const [other, shared] of neighbours.get(id) ?? []) {
       const color = chosen.get(other);
       if (color !== undefined) cost[color] = (cost[color] ?? 0) + 1 + shared;
     }
+    for (const [ground, share] of grounds.get(id) ?? [])
+      palette.forEach((color, i) => {
+        cost[i] = (cost[i] ?? 0) + 20 * share * likeness(color, colorOf(ground));
+      });
     chosen.set(id, cost.indexOf(Math.min(...cost)));
   }
   const priorities = new Map(atlas.datasets.map((d) => [d.id, d.priority]));
   const tones = tonesOf(held, parts);
   return [...drafts].flatMap(([id, { key, dataset, names }]) =>
     [...names.values()].map((named) => {
-      const color = actors[key] ?? palette[chosen.get(id) ?? 0] ?? '#888888';
+      const color = colorOf(id);
       const tone = tones.get(`${id}/${named.name.en}`);
       return {
         ...named,
@@ -701,8 +706,47 @@ function tonesOf(held: Held[], parts: { rings: number[][] }[]): Map<string, numb
   return tones;
 }
 
+/** For each people the states that counted its land as theirs, with their share of the time. */
+function groundsOf(
+  held: Held[],
+  parts: { pole: [number, number] }[],
+): Map<string, Map<string, number>> {
+  const states = held
+    .filter(({ row }) => !row.people && row.polygons.length > 0)
+    .flatMap(({ row }) => row.polygons.map((p) => ({ row, p, box: bounds(p[0] ?? []) })));
+  const grounds = new Map<string, Map<string, number>>();
+  for (const { row, parts: ids } of held) {
+    if (!row.people) continue;
+    const id = `${row.dataset}/${row.entity}`;
+    const own = grounds.get(id) ?? new Map<string, number>();
+    grounds.set(id, own);
+    const pole = parts[ids[0] ?? -1]?.pole;
+    if (!pole) continue;
+    for (const { row: state, p, box } of states) {
+      const days = Math.min(state.to, row.to) - Math.max(state.from, row.from);
+      if (days <= 0 || !inBounds(pole, box) || !pointInPolygon(pole, p)) continue;
+      const ground = `${state.dataset}/${state.entity}`;
+      own.set(ground, (own.get(ground) ?? 0) + days);
+    }
+  }
+  for (const own of grounds.values()) {
+    const sum = [...own.values()].reduce((a, b) => a + b, 0);
+    for (const [ground, days] of own) own.set(ground, days / sum);
+  }
+  return grounds;
+}
+
+const channelsOf = (color: string) =>
+  [1, 3, 5].map((i) => Number.parseInt(color.slice(i, i + 2), 16));
+
+/** 1 for the same colour, 0 for one that nobody confuses with it. */
+function likeness(a: string, b: string): number {
+  const other = channelsOf(b);
+  return Math.max(0, 1 - Math.hypot(...channelsOf(a).map((c, i) => c - (other[i] ?? 0))) / 80);
+}
+
 function shade(color: string, tone: number): string {
-  const channels = [1, 3, 5].map((i) => Number.parseInt(color.slice(i, i + 2), 16));
+  const channels = channelsOf(color);
   const goal = tone > 0 ? 255 : 0;
   const mixed = channels.map((c) => Math.round(c + (goal - c) * Math.abs(tone)));
   return `#${mixed.map((c) => c.toString(16).padStart(2, '0')).join('')}`;

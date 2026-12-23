@@ -73,6 +73,8 @@ export class Atlas {
   readonly time: Observable<Instant>;
   readonly window: Observable<TimeWindow>;
   readonly happenings = new Observable<Happening[]>([]);
+  /** Whether land of peoples can be seen, which needs a word of explanation. */
+  readonly peopled = new Observable(false);
   readonly selection = new Observable<string | null>(null);
   readonly hover = new Observable<{ x: number; y: number; title: string; detail: string } | null>(
     null,
@@ -620,7 +622,7 @@ export class Atlas {
     for (const name of Object.keys(on) as LayerName[]) this[name].visible = on[name];
     // A story can arrive before the map, which refuses every change until it has loaded.
     if (!this.ready.get()) return;
-    for (const id of ['label-state']) this.#show(id, on.territories);
+    for (const id of ['label-people', 'label-state']) this.#show(id, on.territories);
     for (const id of ['mark', 'mark-room']) this.#show(id, on.marks);
     for (const id of ['unit']) this.#show(id, on.movements);
     for (const id of ['town', 'town-dot']) this.#show(id, on.fronts);
@@ -696,6 +698,16 @@ export class Atlas {
 
   // Labels and pointing -------------------------------------------------------
 
+  #showsPeoples(): boolean {
+    if (!this.territories.visible) return false;
+    const view = this.map.getBounds();
+    return this.territories.active.some(({ entity, labels: [label] }) => {
+      if (!entity.people || !label) return false;
+      const at: [number, number] = [label[0], label[1]];
+      return this.marks.facing(at) && view.contains(fromMercator(...at));
+    });
+  }
+
   #updateLabels(): void {
     const locale = this.locale.get();
     const quick = this.clock.speed > 365 * 5;
@@ -704,6 +716,7 @@ export class Atlas {
       this.#stale.states = false;
       this.#setPoints('states', stateLabels(this.territories.active, locale));
     }
+    this.peopled.set(this.#showsPeoples());
     if (this.#stale.marks || this.happenings.get().length > 0) {
       if (this.#stale.marks && (!quick || this.#frame.wall % 0.3 < 0.05)) {
         this.#stale.marks = false;

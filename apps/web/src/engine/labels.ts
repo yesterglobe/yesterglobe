@@ -18,6 +18,8 @@ export interface StateLabel {
     /** On the map from one whole level to below the other. Names fade in, but parts do not wait half visible. */
     from: number;
     until: number;
+    /** The name of a people, on land that a state may count as its own. */
+    people: boolean;
   };
 }
 
@@ -54,7 +56,11 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
     return all && Math.max(2, Math.round(all[all.length >> 1] ?? 0));
   };
 
-  return labels.slice(0, 320).map(({ entity, at, name, part, s, spacing, min }, order) => {
+  // Peoples come on top, so that they do not take the place of the small states.
+  const shown = [false, true].flatMap((people) =>
+    labels.filter(({ entity }) => Boolean(entity.people) === people).slice(0, 320),
+  );
+  return shown.map(({ entity, at, name, part, s, spacing, min }, order) => {
     const turn = turnOf(entity);
     return {
       at,
@@ -62,12 +68,13 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
         id: `${id(entity)} ${entity.part ? `${entity.name.en} ` : ''}${part}`,
         name,
         s,
-        cap: entity.part ? 17 : 30,
-        spacing,
+        cap: entity.people ? 15 : entity.part ? 17 : 30,
+        spacing: entity.people ? 0.02 : spacing,
         order,
         min,
         from: entity.part && turn !== undefined ? Math.max(min - 1, turn) : min - 1,
         until: !entity.part && turn !== undefined ? turn : 99,
+        people: Boolean(entity.people),
       },
     };
   });

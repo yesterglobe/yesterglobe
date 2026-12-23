@@ -87,6 +87,8 @@ export interface TerritoriesMeta {
     priority: number;
     /** Only a part of the state with this key, such as Virginia. The state has rows of its own. */
     part?: true;
+    /** The land of a people. It lies across the borders of states and is no state itself. */
+    people?: true;
   }[];
 }
 

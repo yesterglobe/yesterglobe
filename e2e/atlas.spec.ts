@@ -130,6 +130,30 @@ test('names on the map give way to the list of events', async ({ page }) => {
   await expect.poll(async () => (await names()).filter((n) => n.endsWith('false'))).toEqual([]);
 });
 
+test('the land of peoples lies across the states until it was ceded', async ({ page }) => {
+  await open(page, '#t=1851-01-01&s=30&at=40.00,-104.00,4.00');
+  const legend = page.getByText('Land indigener Völker');
+  await expect(legend).toBeVisible();
+  const names = (layer: string) =>
+    page.evaluate(
+      (id) =>
+        (window.atlas?.map.queryRenderedFeatures({ layers: [id] }) ?? []).map(
+          (f) => `${f.properties.name}`,
+        ),
+      layer,
+    );
+  await expect.poll(() => names('label-people')).toContain('Shoshone');
+  await expect.poll(() => names('label-state')).not.toContain('Shoshone');
+
+  const states = page.getByRole('button', { name: 'Staaten' });
+  await states.click();
+  await expect(legend).toBeHidden();
+  await states.click();
+  await expect(legend).toBeVisible();
+  await page.evaluate(() => window.atlas?.clock.seek(Date.UTC(1900, 0, 1) / 864e5));
+  await expect(legend).toBeHidden();
+});
+
 test('a link plays a story in the language it was read in', async ({ page }) => {
   await open(page, '#lang=en&story=rome:rise-and-fall');
   await expect(page.getByRole('heading', { name: 'A few huts by the Tiber' })).toBeVisible();

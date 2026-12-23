@@ -134,7 +134,8 @@ The store, the API and the search need no change, because they pass components t
 `data/presentation/presentation.json`.
 
 **A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler. A state can
-consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md).
+consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md). The land of a people lies
+across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
 
 **Another database**: implement `AtlasStore` (seven methods).
 

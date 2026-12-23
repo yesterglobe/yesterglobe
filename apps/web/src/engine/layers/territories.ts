@@ -14,12 +14,14 @@ const VERTEX = `
   uniform sampler2D u_order;
   flat out vec4 v_color;
   flat out float v_depth;
+  out float v_across;
   void main() {
     int id = int(a_part);
     ivec2 cell = ivec2(id % ${STATE_WIDTH}, id / ${STATE_WIDTH});
     vec4 state = texelFetch(u_state, cell, 0);
     v_color = vec4(state.rgb * state.a, state.a);
     v_depth = texelFetch(u_order, cell, 0).r;
+    v_across = a_position.x + a_position.y;
     gl_Position = projectTile(a_position);
   }`;
 const FRAGMENT = `
@@ -29,6 +31,32 @@ const FRAGMENT = `
   // Thin triangles can fold over on the curved globe. With one depth per part no pixel
   // is painted twice by the same part, which would show while it fades.
   void main() { o_color = v_color; gl_FragDepth = v_depth; }`;
+
+/**
+ * The land of peoples lies as stripes over the states. They hang on the ground, not on the
+ * screen, so they stay in place when the map moves. From one zoom level to the next each of them
+ * splits in two. The second picture keeps them apart from the colours, in which borders are found.
+ */
+const STRIPES = `
+  flat in vec4 v_color;
+  flat in float v_depth;
+  in float v_across;
+  uniform float u_zoom;
+  layout(location = 0) out vec4 o_color;
+  layout(location = 1) out vec4 o_stripe;
+  float stripe(float at) {
+    float soft = fwidth(at);
+    float d = abs(fract(at) - 0.5);
+    return smoothstep(0.25 - soft, 0.25 + soft, d);
+  }
+  void main() {
+    float level = floor(u_zoom);
+    float at = v_across * exp2(level) * 40.0;
+    float next = smoothstep(0.3, 0.7, u_zoom - level);
+    o_color = v_color;
+    o_stripe = vec4(mix(stripe(at), stripe(at * 2.0), next));
+    gl_FragDepth = v_depth;
+  }`;
 
 /**
  * Finds borders in the finished picture instead of drawing them as lines: a pixel is
@@ -68,6 +96,27 @@ const COMPOSITE = `
     o_color = vec4(color * alpha, alpha);
   }`;
 
+/** The same way of finding borders, but between the borders there are stripes. */
+const LANDS = `
+  in vec2 v_uv;
+  out vec4 o_color;
+  uniform sampler2D u_picture;
+  uniform sampler2D u_stripes;
+  uniform vec2 u_pixel;
+  void main() {
+    vec4 c = texture(u_picture, v_uv);
+    if (c.a < 0.01) discard;
+    float line = 0.0;
+    for (int i = 0; i < 8; i++) {
+      float a = float(i) * 0.7853982;
+      vec4 b = texture(u_picture, v_uv + vec2(cos(a), sin(a)) * u_pixel * 0.9);
+      line += clamp(length(c.rgb - b.rgb) * 5.0 + abs(c.a - b.a) * 1.4, 0.0, 1.0);
+    }
+    line = smoothstep(0.6, 3.6, line);
+    float alpha = c.a * max(texture(u_stripes, v_uv).r * 0.6, line * 0.75);
+    o_color = vec4(c.rgb / c.a * alpha, alpha);
+  }`;
+
 interface PartMesh {
   indices: Uint32Array;
 }
@@ -92,13 +141,17 @@ export class TerritoryLayer implements Layer {
   #gl: Gl | null = null;
   #program: Program | null = null;
   #composite: Program | null = null;
+  #stripes: Program | null = null;
+  #lands: Program | null = null;
   #vao: WebGLVertexArrayObject | null = null;
   #vertices: WebGLBuffer | null = null;
   #indices: WebGLBuffer | null = null;
   #capacity = 0;
   #used = 0;
-  #count = 0;
+  /** The land of peoples follows that of states in the list of indices. */
+  #counts: [states: number, lands: number] = [0, 0];
   #order: number[] = [];
+  #peopled = new Set<number>();
   #stale = true;
 
   #state: Uint8Array;
@@ -111,9 +164,8 @@ export class TerritoryLayer implements Layer {
   #to: Float32Array;
   #live = new Set<number>();
 
-  #target: WebGLFramebuffer | null = null;
-  #picture: WebGLTexture | null = null;
-  #size: [number, number] = [0, 0];
+  #states: Picture | null = null;
+  #striped: Picture | null = null;
 
   constructor(model: TerritoryModel) {
     this.#model = model;
@@ -133,6 +185,8 @@ export class TerritoryLayer implements Layer {
     this.#gl = gl;
     this.#program = new Program(gl, VERTEX, FRAGMENT);
     this.#composite = new Program(gl, SCREEN_VERTEX, COMPOSITE);
+    this.#stripes = new Program(gl, VERTEX, STRIPES);
+    this.#lands = new Program(gl, SCREEN_VERTEX, LANDS);
     this.#indices = gl.createBuffer();
     this.#stateTexture = texture(gl, gl.TEXTURE_2D, gl.NEAREST);
     gl.texImage2D(
@@ -147,9 +201,9 @@ export class TerritoryLayer implements Layer {
       this.#state,
     );
     this.#orderTexture = texture(gl, gl.TEXTURE_2D, gl.NEAREST);
-    this.#picture = texture(gl, gl.TEXTURE_2D, gl.LINEAR);
     this.#depth = gl.createRenderbuffer();
-    this.#target = gl.createFramebuffer();
+    this.#states = new Picture(gl, this.#depth, 1);
+    this.#striped = new Picture(gl, this.#depth, 2);
     this.#reserve(600_000);
   }
 
@@ -202,13 +256,14 @@ export class TerritoryLayer implements Layer {
   #retarget(): void {
     const seen = new Set<number>();
     const order: number[] = [];
-    for (const { entityIndex, parts } of this.active) {
+    for (const { entity, entityIndex, parts } of this.active) {
       const color = this.#colors[entityIndex] ?? [0.5, 0.5, 0.5];
       for (const id of parts) {
         // A part that appears fades in with its own colour, one that changes hands blends.
         if ((this.#from[id * 4 + 3] ?? 0) === 0) this.#from.set(color, id * 4);
         this.#to.set([...color, 1], id * 4);
         this.#live.add(id);
+        if (entity.people) this.#peopled.add(id);
         if (seen.has(id)) order.splice(order.indexOf(id), 1);
         seen.add(id);
         order.push(id);
@@ -221,7 +276,11 @@ export class TerritoryLayer implements Layer {
       leaving.push(id);
     }
     // What leaves lies below what comes, so a successor covers its predecessor.
-    this.#order = [...leaving, ...order];
+    const all = [...leaving, ...order];
+    this.#order = [
+      ...all.filter((id) => !this.#peopled.has(id)),
+      ...all.filter((id) => this.#peopled.has(id)),
+    ];
     this.#stale = true;
   }
 
@@ -244,16 +303,20 @@ export class TerritoryLayer implements Layer {
       }
     }
     if (this.#stale) {
-      const list = join(
+      const indicesOf = (peopled: boolean) =>
         this.#order.flatMap((id) =>
-          this.#live.has(id) ? (this.#meshes.get(id)?.indices ?? []) : [],
-        ),
-      );
+          this.#live.has(id) && this.#peopled.has(id) === peopled
+            ? (this.#meshes.get(id)?.indices ?? [])
+            : [],
+        );
+      const states = join(indicesOf(false));
+      const lands = join(indicesOf(true));
+      const list = join([states, lands]);
       gl.bindVertexArray(this.#vao);
       gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.#indices);
       gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, list, gl.DYNAMIC_DRAW);
       gl.bindVertexArray(null);
-      this.#count = list.length;
+      this.#counts = [states.length, lands.length];
       this.#order.forEach((id, i) => {
         this.#depths[id] = 1 - (i + 1) / (this.#order.length + 2);
       });
@@ -309,27 +372,93 @@ export class TerritoryLayer implements Layer {
     gl.bindVertexArray(null);
   }
 
-  prerender(gl: Gl, args: CustomRenderMethodInput): void {
-    if (!this.visible || !this.#program) return;
+  prerender(gl: Gl, args: CustomRenderMethodInput, { zoom }: Frame): void {
+    if (!this.visible || !this.#program || !this.#stripes) return;
     this.#upload(gl);
+    const [states, lands] = this.#counts;
+    this.#states?.open();
+    this.#draw(gl, args, this.#program, 0, states);
+    this.overpaint?.(gl, args);
+    if (lands > 0) {
+      this.#striped?.open();
+      this.#stripes.use(args).float('u_zoom', zoom);
+      this.#draw(gl, args, this.#stripes, states, lands);
+    }
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+
+  #draw(gl: Gl, args: CustomRenderMethodInput, program: Program, first: number, n: number): void {
+    if (n === 0) return;
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthFunc(gl.LESS);
+    gl.depthRange(0, 1);
+    program
+      .use(args)
+      .texture('u_state', 0, gl.TEXTURE_2D, this.#stateTexture)
+      .texture('u_order', 1, gl.TEXTURE_2D, this.#orderTexture);
+    gl.bindVertexArray(this.#vao);
+    gl.drawElements(gl.TRIANGLES, n, gl.UNSIGNED_INT, first * 4);
+    gl.bindVertexArray(null);
+    flat(gl);
+  }
+
+  render(gl: Gl, _args: CustomRenderMethodInput, { ratio }: Frame): void {
+    const { width, height, colors } = this.#states ?? {};
+    if (!this.visible || !this.#composite || !this.#lands || !width || !height) return;
+    flat(gl);
+    this.#composite
+      .use()
+      .texture('u_picture', 0, gl.TEXTURE_2D, colors?.[0] ?? null)
+      .float('u_pixel', ratio / width, ratio / height)
+      .float('u_ink', ...this.ink)
+      .float('u_fill', this.fill);
+    gl.bindVertexArray(null);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+    if (this.#counts[1] === 0) return;
+    this.#lands
+      .use()
+      .texture('u_picture', 0, gl.TEXTURE_2D, this.#striped?.colors[0] ?? null)
+      .texture('u_stripes', 1, gl.TEXTURE_2D, this.#striped?.colors[1] ?? null)
+      .float('u_pixel', ratio / width, ratio / height);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+}
+
+/** Something to draw on that is as large as the screen. Takes no memory before it is needed. */
+class Picture {
+  readonly colors: WebGLTexture[];
+  width = 0;
+  height = 0;
+  #gl: Gl;
+  #depth: WebGLRenderbuffer | null;
+  #target: WebGLFramebuffer | null;
+
+  constructor(gl: Gl, depth: WebGLRenderbuffer | null, colors: number) {
+    this.#gl = gl;
+    this.#depth = depth;
+    this.#target = gl.createFramebuffer();
+    this.colors = Array.from({ length: colors }, () => texture(gl, gl.TEXTURE_2D, gl.LINEAR));
+  }
+
+  /** From here on everything is drawn on this picture. It starts empty. */
+  open(): void {
+    const gl = this.#gl;
     const [w, h] = [gl.drawingBufferWidth, gl.drawingBufferHeight];
-    if (this.#size[0] !== w || this.#size[1] !== h) {
-      this.#size = [w, h];
-      gl.bindTexture(gl.TEXTURE_2D, this.#picture);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-      gl.bindFramebuffer(gl.FRAMEBUFFER, this.#target);
-      gl.framebufferTexture2D(
-        gl.FRAMEBUFFER,
-        gl.COLOR_ATTACHMENT0,
-        gl.TEXTURE_2D,
-        this.#picture,
-        0,
-      );
+    gl.bindFramebuffer(gl.FRAMEBUFFER, this.#target);
+    if (this.width !== w || this.height !== h) {
+      [this.width, this.height] = [w, h];
+      const places = this.colors.map((color, i) => {
+        const place = gl.COLOR_ATTACHMENT0 + i;
+        gl.bindTexture(gl.TEXTURE_2D, color);
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, w, h, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+        gl.framebufferTexture2D(gl.FRAMEBUFFER, place, gl.TEXTURE_2D, color, 0);
+        return place;
+      });
+      gl.drawBuffers(places);
       gl.bindRenderbuffer(gl.RENDERBUFFER, this.#depth);
       gl.renderbufferStorage(gl.RENDERBUFFER, gl.DEPTH_COMPONENT24, w, h);
       gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, this.#depth);
     }
-    gl.bindFramebuffer(gl.FRAMEBUFFER, this.#target);
     gl.viewport(0, 0, w, h);
     flat(gl);
     gl.disable(gl.SCISSOR_TEST);
@@ -337,34 +466,6 @@ export class TerritoryLayer implements Layer {
     gl.clearDepth(1);
     gl.depthMask(true);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    if (this.#count > 0) {
-      gl.enable(gl.DEPTH_TEST);
-      gl.depthFunc(gl.LESS);
-      gl.depthRange(0, 1);
-      this.#program
-        .use(args)
-        .texture('u_state', 0, gl.TEXTURE_2D, this.#stateTexture)
-        .texture('u_order', 1, gl.TEXTURE_2D, this.#orderTexture);
-      gl.bindVertexArray(this.#vao);
-      gl.drawElements(gl.TRIANGLES, this.#count, gl.UNSIGNED_INT, 0);
-      gl.bindVertexArray(null);
-      flat(gl);
-    }
-    this.overpaint?.(gl, args);
-    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-  }
-
-  render(gl: Gl, _args: CustomRenderMethodInput, { ratio }: Frame): void {
-    if (!this.visible || !this.#composite) return;
-    flat(gl);
-    this.#composite
-      .use()
-      .texture('u_picture', 0, gl.TEXTURE_2D, this.#picture)
-      .float('u_pixel', ratio / this.#size[0], ratio / this.#size[1])
-      .float('u_ink', ...this.ink)
-      .float('u_fill', this.fill);
-    gl.bindVertexArray(null);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
 }
 

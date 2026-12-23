@@ -67,7 +67,7 @@ export function createStyle(
 const SPLIT = 4.4;
 
 /** Layers with names that step back where the interface has text of its own. */
-export const NAMES = ['label-state', 'town', 'unit', 'mark'];
+export const NAMES = ['label-people', 'label-state', 'town', 'unit', 'mark'];
 const COVERED: ExpressionSpecification = ['boolean', ['feature-state', 'covered'], false];
 const unlessCovered = (opacity: number): ExpressionSpecification => ['case', COVERED, 0, opacity];
 
@@ -183,11 +183,40 @@ function layers(c: Colors): LayerSpecification[] {
       paint: { 'text-color': c.river, 'text-halo-width': 0, 'text-opacity': 0.9 },
     },
     {
+      // Lower case and leaning, as maps write what is not a state. States go first where both want a place.
+      id: 'label-people',
+      type: 'symbol',
+      source: 'states',
+      filter: ['all', ['get', 'people'], ['<=', ['get', 'from'], ['zoom']]],
+      layout: {
+        'text-field': ['get', 'name'],
+        'text-font': [`${SANS} Medium Italic`, SANS],
+        'text-size': stateSize(),
+        'text-letter-spacing': ['get', 'spacing'],
+        'text-max-width': 9,
+        'text-line-height': 1.15,
+        'text-padding': 6,
+        'symbol-sort-key': ['get', 'order'],
+      },
+      paint: {
+        'text-color': c.ink,
+        'text-opacity': stateOpacity(),
+        'text-halo-color': 'rgba(8, 11, 15, 0.7)',
+        'text-halo-width': 1.5,
+        'text-halo-blur': 1,
+      },
+    },
+    {
       id: 'label-state',
       type: 'symbol',
       source: 'states',
       // Filters only see whole zoom levels, so `from` lets in what may appear before the next one.
-      filter: ['all', ['<=', ['get', 'from'], ['zoom']], ['>', ['get', 'until'], ['zoom']]],
+      filter: [
+        'all',
+        ['!', ['get', 'people']],
+        ['<=', ['get', 'from'], ['zoom']],
+        ['>', ['get', 'until'], ['zoom']],
+      ],
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [`${SANS} SemiBold`, SANS],
@@ -377,5 +406,6 @@ export function paintEra(map: MapLibre, c: Colors): void {
   for (const id of ['river', 'river-high']) map.setPaintProperty(id, 'line-color', c.river);
   for (const id of ['coast-low', 'coast-high']) map.setPaintProperty(id, 'line-color', c.coast);
   map.setPaintProperty('label-sea', 'text-color', mixCss(c.river, c.coast, 0.45));
-  for (const id of ['label-state', 'town']) map.setPaintProperty(id, 'text-color', c.ink);
+  for (const id of ['label-people', 'label-state', 'town'])
+    map.setPaintProperty(id, 'text-color', c.ink);
 }

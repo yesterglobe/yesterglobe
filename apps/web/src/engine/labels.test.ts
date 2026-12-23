@@ -44,6 +44,17 @@ describe('names of states', () => {
     expect(label('Mexico')?.until).toBe(99);
   });
 
+  it('are written in another way than those of peoples', () => {
+    const sauk = row('people:sauk', 'Sauk', 90_000);
+    const labels = stateLabels(
+      [...union, { ...sauk, entity: { ...sauk.entity, people: true } }],
+      'en',
+    );
+    expect(labels.filter((l) => l.properties.people).map((l) => l.properties.name)).toEqual([
+      'Sauk',
+    ]);
+  });
+
   it('stand for the whole when somebody asks who holds the land', () => {
     expect(holderOf(union, 'state:united-states')?.name.en).toBe('United States');
   });
