@@ -69,6 +69,24 @@ export function pointInRing(p: LonLat, ring: Ring): boolean {
 export const pointInPolygon = (p: LonLat, polygon: Polygon) =>
   pointInRing(p, polygon[0] ?? []) && !polygon.slice(1).some((hole) => pointInRing(p, hole));
 
+/** The same for many points of a grid: what a polygon looks like at one latitude is worked out only once. */
+export function insideOf(polygon: Polygon): (p: LonLat) => boolean {
+  const crossings = new Map<number, number[]>();
+  const at = (y: number) =>
+    polygon.flatMap((ring) =>
+      ring.flatMap((b, i): number[] => {
+        const a = ring[i === 0 ? ring.length - 1 : i - 1] ?? b;
+        if (b[1] > y === a[1] > y) return [];
+        return [((a[0] - b[0]) * (y - b[1])) / (a[1] - b[1]) + b[0]];
+      }),
+    );
+  return ([x, y]) => {
+    const line = crossings.get(y) ?? at(y);
+    crossings.set(y, line);
+    return line.filter((crossing) => x < crossing).length % 2 === 1;
+  };
+}
+
 /** Groups holes with the smallest outer ring that contains them. */
 export function toPolygons(outer: Ring[], inner: Ring[]): Polygon[] {
   const polygons: Polygon[] = outer.map((ring) => [ring]);

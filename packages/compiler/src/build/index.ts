@@ -215,7 +215,7 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
   const hash = createHash('sha256');
   const { actors, territoryPalette } = atlas.presentation;
   hash.update(JSON.stringify([actors, territoryPalette, atlas.datasets]));
-  for (const file of ['territories.ts', 'union.ts'])
+  for (const file of ['territories.ts', 'union.ts', '../geo/rings.ts'])
     hash.update(await readFile(path.join(import.meta.dirname, file)));
   // A divided state is named after its record.
   const states = atlas.records.filter(({ record }) => record.kind === 'actor.state');
