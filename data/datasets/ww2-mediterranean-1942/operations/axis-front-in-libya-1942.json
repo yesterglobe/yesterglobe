@@ -1,0 +1,371 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:axis-front-in-libya-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Rommels zweiter Vorstoß durch Libyen",
+    "en": "Rommel’s second advance through Libya"
+  },
+  "summary": {
+    "de": "Im Januar 1942 greift Rommel wieder an. Im Juni fallen Gazala, Bir Hakeim und nach einem einzigen Tag auch Tobruk.",
+    "en": "In January 1942 Rommel attacks again. In June Gazala, Bir Hakeim and, after a single day, Tobruk fall."
+  },
+  "time": {
+    "start": "1942-01-21",
+    "end": "1942-06-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+      "title": "Wikipedia (en): Battle of Gazala"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk",
+      "title": "Wikipedia (en): Axis capture of Tobruk"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 9"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      },
+      {
+        "actor": "state:free-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:german-reich",
+      "against": ["state:united-kingdom"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["italian-libya"],
+        "at": "1940-12-01",
+        "bbox": [9.3, 28.4, 25.31, 33.3]
+      },
+      "origin": [
+        {
+          "t": "1942-01-21",
+          "line": [[19.55, 30.5], [19.6, 30.3], [19.6, 30.0], [19.6, 29.6]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-01-22",
+          "at": [20.225, 30.756],
+          "place": "Agedabia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 184"
+            },
+            {
+              "url": "https://de.wikipedia.org/wiki/Unternehmen_Theseus",
+              "title": "Wikipedia (de): Unternehmen Theseus"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-25",
+          "at": [21.017, 31.583],
+          "place": "Msus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-01-28",
+          "at": [20.067, 32.117],
+          "place": "Bengasi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 186"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-02-02",
+          "at": [22.636, 32.764],
+          "place": "Derna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-02-02",
+          "at": [22.283, 32.167],
+          "place": "Mechili",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 186"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-02-03",
+          "at": [23.05, 32.333],
+          "place": "Tmimi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-06-11",
+          "at": [23.48, 31.594],
+          "place": "Bir Hakeim",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+              "title": "Wikipedia (en): Battle of Gazala"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Bir_Hakeim",
+              "title": "Wikipedia (en): Battle of Bir Hakeim"
+            }
+          ]
+        },
+        {
+          "t": "1942-06-15",
+          "at": [23.36, 32.14],
+          "place": "Gazala",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+              "title": "Wikipedia (en): Battle of Gazala"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt. Der Rückzug begann am 14. Juni.",
+            "en": "The day is estimated. The retreat began on 14 June."
+          }
+        },
+        {
+          "t": "1942-06-17",
+          "at": [23.92, 31.86],
+          "place": "El Adem",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+              "title": "Wikipedia (en): Battle of Gazala"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1942-06-18",
+          "at": [24.481, 31.905],
+          "place": "Gambut",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk",
+              "title": "Wikipedia (en): Axis capture of Tobruk"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-06-20",
+          "at": [25.075, 31.76],
+          "place": "Bardia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt, in der Mitte zwischen Gambut am 18. und der Grenze am 23. Juni.",
+            "en": "The day is estimated, halfway between Gambut on 18 June and the border on 23 June."
+          }
+        },
+        {
+          "t": "1942-06-20",
+          "at": [25.052, 31.581],
+          "place": "Fort Capuzzo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt, in der Mitte zwischen Gambut am 18. und der Grenze am 23. Juni.",
+            "en": "The day is estimated, halfway between Gambut on 18 June and the border on 23 June."
+          }
+        },
+        {
+          "t": "1942-06-21",
+          "at": [23.961, 32.076],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk",
+              "title": "Wikipedia (en): Axis capture of Tobruk"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+              "title": "Wikipedia (en): Battle of Gazala"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-02-06",
+          "until": "1942-06-13",
+          "line": [
+            [23.33, 32.2],
+            [23.33, 32.05],
+            [23.35, 31.9],
+            [23.4, 31.75],
+            [23.45, 31.6],
+            [23.47, 31.5],
+            [23.5, 31.2],
+            [23.55, 30.8],
+            [23.6, 30.4],
+            [23.6, 30.0]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+              "title": "Wikipedia (en): Battle of Gazala"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "note": {
+            "de": "Die Gazala-Linie: Minenfelder und einzelne befestigte Stützpunkte von der Küste bis Bir Hakeim. Fast vier Monate lang bewegte sich hier nichts.",
+            "en": "The Gazala line: minefields and single fortified strongpoints from the coast to Bir Hakeim. For almost four months nothing moved here."
+          }
+        }
+      ],
+      "limit": [
+        [9.4, 31.15],
+        [11.5, 31.35],
+        [13.5, 31.25],
+        [15.2, 30.55],
+        [16.8, 30.05],
+        [18.4, 29.6],
+        [19.8, 29.55],
+        [21.0, 30.05],
+        [22.0, 30.55],
+        [23.2, 30.75],
+        [24.4, 30.75],
+        [25.3, 30.65]
+      ],
+      "heldUntil": "1943-02-04",
+      "pockets": [
+        {
+          "place": "Tobruk",
+          "at": [23.961, 32.076],
+          "radiusKm": 16,
+          "encircled": "1942-06-18",
+          "fell": "1942-06-21",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk",
+              "title": "Wikipedia (en): Axis capture of Tobruk"
+            }
+          ],
+          "note": {
+            "de": "Am Morgen des 18. Juni war die Stadt eingeschlossen. Der Umriss ist geschätzt.",
+            "en": "On the morning of 18 June the town was surrounded. The outline is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-gazala"
+      }
+    ]
+  }
+}

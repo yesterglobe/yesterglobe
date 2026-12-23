@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rommel-strikes-back",
+  "kind": "event.battle",
+  "title": {
+    "de": "Rommel schlägt zurück",
+    "en": "Rommel strikes back"
+  },
+  "summary": {
+    "de": "Drei Wochen nach dem Rückzug greift Rommel überraschend wieder an. In zwei Wochen verlieren die Briten den Westen der Kyrenaika.",
+    "en": "Three weeks after his retreat Rommel attacks again by surprise. In two weeks the British lose the west of Cyrenaica."
+  },
+  "time": {
+    "start": "1942-01-21",
+    "end": "1942-02-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+      "title": "Wikipedia (en): Operation Crusader"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.0667, 32.1167],
+      "name": {
+        "de": "Bengasi",
+        "en": "Benghazi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rommels Truppen waren Tripolis nun wieder näher. Anfang Januar 1942 brachten Schiffe Nachschub, und in der Stadt fand sich Treibstoff.\n\nDie britischen Einheiten vorn an der Front waren müde und weit verstreut. Am 21. Januar griff Rommel an, zuerst nur, um zu sehen, was vor ihm lag. Dann nutzte er die Gelegenheit. Am 28. Januar nahmen seine Truppen Bengasi, am 3. Februar Timimi.\n\nZwischen Gazala und Bir Hakeim gruben sich die Briten ein. Vier Monate lang blieb die Front dort stehen.",
+        "en": "Rommel’s troops were now closer to Tripoli again. At the beginning of January 1942 ships brought supplies, and fuel was found in the city.\n\nThe British units at the front were tired and widely scattered. On 21 January Rommel attacked, at first only to see what lay ahead of him. Then he seized the chance. On 28 January his troops took Benghazi, on 3 February Timimi.\n\nBetween Gazala and Bir Hakeim the British dug in. For four months the front stayed there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1982-0927-503, Bei El Agheila, Rommel bei italienischer Division.jpg",
+        "caption": {
+          "de": "Rommel bei italienischen Soldaten nahe El Agheila, Januar 1942. Das Bild diente der deutschen Propaganda.",
+          "en": "Rommel with Italian soldiers near El Agheila, January 1942. The picture served German propaganda."
+        },
+        "credit": "Ernst A. Zwilling, Bundesarchiv, Bild 183-1982-0927-503",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

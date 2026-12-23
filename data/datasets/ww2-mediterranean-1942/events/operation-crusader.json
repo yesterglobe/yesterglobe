@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-crusader",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Crusader: Tobruk ist wieder frei",
+    "en": "Operation Crusader: Tobruk is free again"
+  },
+  "summary": {
+    "de": "Seit sieben Monaten ist Tobruk eingeschlossen. Eine britische Armee kommt aus Ägypten und zwingt Rommel zum ersten Mal zum Rückzug.",
+    "en": "Tobruk has been surrounded for seven months. A British army comes from Egypt and forces Rommel to retreat for the first time."
+  },
+  "time": {
+    "start": "1941-11-18",
+    "end": "1941-12-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327085",
+    "wikipedia": {
+      "de": "Operation Crusader",
+      "en": "Operation Crusader"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+      "title": "Wikipedia (en): Operation Crusader"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 9, p. 168"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.1, 31.85],
+      "name": {
+        "de": "Sidi Rezegh bei Tobruk",
+        "en": "Sidi Rezegh near Tobruk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 18. November 1941 griff die britische 8. Armee aus Ägypten an. In ihr kämpften Soldaten aus Großbritannien, Indien, Neuseeland, Südafrika und Polen.\n\nSüdöstlich von Tobruk trafen die Panzer aufeinander. In fünf Tagen verloren die Briten 530 Panzer. Eine Brigade aus Südafrika wurde aufgerieben. Dann fuhr Rommel mit seinen Panzern zur Grenze, in den Rücken des Gegners. Dort stiftete er Verwirrung, aber die Briten konnten sich neu ordnen.\n\nAm 27. November erreichten Neuseeländer die Verteidiger von Tobruk. Am 7. Dezember begann Rommel den Rückzug, weil der Nachschub fehlte. An der Grenze hielten sich noch Truppen der Achsenmächte. Bis zum 17. Januar ergaben sich dort etwa 13.800 Mann.",
+        "en": "On 18 November 1941 the British Eighth Army attacked from Egypt. Soldiers from Britain, India, New Zealand, South Africa and Poland fought in it.\n\nSouth-east of Tobruk the tanks met. In five days the British lost 530 tanks. A brigade from South Africa was wiped out. Then Rommel drove with his tanks to the border, into the rear of his opponent. There he caused confusion, but the British were able to regroup.\n\nOn 27 November New Zealanders reached the defenders of Tobruk. On 7 December Rommel began to retreat because supplies were missing. Axis troops still held out at the border. By 17 January about 13,800 men had surrendered there."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Infantry of the 2nd New Zealand Division link up with Matilda tanks of the Tobruk garrison during Operation 'Crusader', Libya, 2 December 1941. E6918.jpg",
+        "caption": {
+          "de": "Neuseeländer treffen auf Panzer aus Tobruk, 2. Dezember 1941.",
+          "en": "New Zealanders meet tanks from Tobruk, 2 December 1941."
+        },
+        "credit": "Geoffrey Keating",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 13800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nur an der Grenze zu Ägypten, bis Januar 1942.",
+          "en": "Only at the border with Egypt, until January 1942."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

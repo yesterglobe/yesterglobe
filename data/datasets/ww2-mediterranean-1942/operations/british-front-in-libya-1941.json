@@ -1,0 +1,342 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-front-in-libya-1941",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der zweite britische Vorstoß durch Libyen",
+    "en": "The second British advance through Libya"
+  },
+  "summary": {
+    "de": "Im Winter 1941/42 befreit die 8. Armee Tobruk und drängt Rommel zurück bis El Agheila.",
+    "en": "In the winter of 1941–42 the Eighth Army relieves Tobruk and pushes Rommel back to El Agheila."
+  },
+  "time": {
+    "start": "1941-11-18",
+    "end": "1942-01-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+      "title": "Wikipedia (en): Operation Crusader"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 9"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:united-kingdom",
+      "against": ["state:german-reich", "state:italy"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["italian-libya"],
+        "at": "1940-12-01",
+        "bbox": [9.3, 28.4, 25.31, 33.3]
+      },
+      "origin": [
+        {
+          "t": "1941-11-18",
+          "line": [[24.99, 31.35], [24.88, 31.0], [24.95, 30.7], [24.86, 30.4]]
+        },
+        {
+          "t": "1941-11-18",
+          "line": [
+            [23.801, 32.0],
+            [23.822, 31.932],
+            [23.88, 31.883],
+            [23.96, 31.865],
+            [24.04, 31.883],
+            [24.098, 31.932],
+            [24.119, 32.0]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1941-11-18",
+          "at": [23.961, 32.076],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Tobruk",
+              "title": "Wikipedia (en): Siege of Tobruk"
+            }
+          ],
+          "note": {
+            "de": "Die Stadt war nie gefallen.",
+            "en": "The town had never fallen."
+          }
+        },
+        {
+          "t": "1941-11-22",
+          "at": [25.052, 31.581],
+          "place": "Fort Capuzzo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            }
+          ]
+        },
+        {
+          "t": "1941-11-27",
+          "at": [24.13, 31.83],
+          "place": "Sidi Rezegh",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Ort wechselte mehrmals den Besitzer. Der Punkt ist geschätzt.",
+            "en": "The place changed hands several times. The point is estimated."
+          }
+        },
+        {
+          "t": "1941-12-07",
+          "at": [24.0, 31.55],
+          "place": "Bir el Gubi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1941-12-08",
+          "at": [23.92, 31.86],
+          "place": "El Adem",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1941-12-16",
+          "at": [23.36, 32.14],
+          "place": "Gazala",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 178"
+            }
+          ]
+        },
+        {
+          "t": "1941-12-19",
+          "at": [22.636, 32.764],
+          "place": "Derna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 179"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt. Belegt ist der Rückzug zwischen dem 16. und 24. Dezember.",
+            "en": "The day is estimated. The retreat between 16 and 24 December is documented."
+          }
+        },
+        {
+          "t": "1941-12-24",
+          "at": [20.067, 32.117],
+          "place": "Bengasi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 179"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-06",
+          "at": [20.225, 30.756],
+          "place": "Agedabia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1941-12-08",
+          "until": "1941-12-16",
+          "line": [[23.33, 32.2], [23.33, 32.05], [23.35, 31.9], [23.4, 31.75]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 178"
+            }
+          ],
+          "note": {
+            "de": "Die Stellung bei Gazala. Nach drei Tagen Kampf gab Rommel sie auf, weil sie von Süden umgangen werden konnte.",
+            "en": "The position at Gazala. After three days of fighting Rommel gave it up because it could be bypassed from the south."
+          }
+        },
+        {
+          "from": "1941-12-25",
+          "until": "1942-01-06",
+          "line": [[20.1, 30.85], [20.2, 30.65], [20.25, 30.4], [20.3, 30.1], [20.3, 29.7]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9, p. 179"
+            }
+          ],
+          "note": {
+            "de": "Bei Agedabia hielt Rommel die Verfolger auf und schlug sie Ende Dezember zurück.",
+            "en": "At Agedabia Rommel held up his pursuers and beat them back at the end of December."
+          }
+        },
+        {
+          "from": "1942-01-08",
+          "until": "1942-06-01",
+          "line": [[19.55, 30.6], [19.6, 30.4], [19.6, 30.2], [19.6, 29.9], [19.6, 29.4]],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-9.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 9"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "note": {
+            "de": "Zwischen Marsa Brega und El Agheila blieb die Front stehen. Hier begann am 21. Januar Rommels Gegenangriff.",
+            "en": "Between Marsa Brega and El Agheila the front came to a halt. Rommel’s counter-attack began here on 21 January."
+          }
+        }
+      ],
+      "limit": [
+        [9.4, 31.2],
+        [11.5, 31.4],
+        [13.5, 31.3],
+        [15.2, 30.6],
+        [16.8, 30.1],
+        [18.4, 29.65],
+        [19.8, 29.6],
+        [21.0, 30.1],
+        [22.0, 30.6],
+        [23.2, 30.8],
+        [24.4, 30.8],
+        [25.3, 30.7]
+      ],
+      "heldUntil": "1943-02-04",
+      "pockets": [
+        {
+          "place": "Bardia",
+          "at": [25.075, 31.76],
+          "radiusKm": 11,
+          "encircled": "1941-11-28",
+          "fell": "1942-01-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Crusader",
+              "title": "Wikipedia (en): Operation Crusader"
+            }
+          ],
+          "note": {
+            "de": "Eine eingeschlossene Besatzung der Achsenmächte.",
+            "en": "A surrounded garrison of the Axis."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-crusader"
+      }
+    ]
+  }
+}

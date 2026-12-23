@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-malta",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung von Malta",
+    "en": "Siege of Malta"
+  },
+  "summary": {
+    "de": "Von der kleinen Insel aus versenken die Briten den Nachschub für Rommel. Zwei Jahre lang soll sie dafür mit Bomben und Hunger bezwungen werden.",
+    "en": "From the small island the British sink the supplies meant for Rommel. For two years bombs and hunger are meant to break it."
+  },
+  "time": {
+    "start": "1940-06-11",
+    "end": "1942-11-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q682452",
+    "wikipedia": {
+      "de": "Belagerung von Malta (Zweiter Weltkrieg)",
+      "en": "Siege of Malta (World War II)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Malta_(World_War_II)",
+      "title": "Wikipedia (en): Siege of Malta (World War II)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Belagerung_von_Malta_(Zweiter_Weltkrieg)",
+      "title": "Wikipedia (de): Belagerung von Malta (Zweiter Weltkrieg)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_Cross",
+      "title": "Wikipedia (en): George Cross"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.5125, 35.8983],
+      "name": {
+        "de": "Valletta, Malta",
+        "en": "Valletta, Malta"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Malta gehörte zum britischen Weltreich und liegt mitten auf dem Weg von Italien nach Libyen. Flugzeuge und U-Boote von der Insel versenkten Schiffe mit Panzern und Treibstoff für Rommel.\n\nItalien und Deutschland wollten Malta zur Aufgabe zwingen. In zwei Jahren flogen sie 3.000 Angriffe. Allein auf die Gegend um den Hafen fielen 6.700 Tonnen Bomben. Dort lebten die Menschen besonders eng. Mehr als 1.000 Einwohner starben. Schiffe mit Lebensmitteln kamen nur selten durch, und der Hunger wuchs.\n\nIm April 1942 verlieh König Georg VI. der ganzen Insel das Georgs-Kreuz. Es steht bis heute auf der Flagge von Malta. Erst als die Alliierten im November 1942 in Nordafrika gesiegt hatten, endete die Belagerung.",
+        "en": "Malta belonged to the British Empire and lies right on the way from Italy to Libya. Aircraft and submarines from the island sank ships carrying tanks and fuel for Rommel.\n\nItaly and Germany wanted to force Malta to give up. In two years they flew 3,000 raids. On the area around the harbour alone 6,700 tonnes of bombs fell. People lived especially close together there. More than 1,000 residents died. Ships with food rarely got through, and hunger grew.\n\nIn April 1942 King George VI awarded the George Cross to the whole island. It is on the flag of Malta to this day. The siege ended only when the Allies had won in North Africa in November 1942."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "BombDamageMalta.jpg",
+        "caption": {
+          "de": "Die Hauptstraße von Valletta nach den Bomben, April 1942.",
+          "en": "The main street of Valletta after the bombs, April 1942."
+        },
+        "credit": "J. E. Russell, Royal Navy official photographer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Einwohner von Malta.",
+          "en": "Residents of Malta."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

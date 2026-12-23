@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-front-in-egypt-1940",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Italiener werden aus Ägypten vertrieben",
+    "en": "The Italians are driven out of Egypt"
+  },
+  "summary": {
+    "de": "In einer Woche im Dezember 1940 drängen britische und indische Truppen die italienische Armee zurück an die Grenze.",
+    "en": "In one week in December 1940 British and Indian troops push the Italian army back to the border."
+  },
+  "time": {
+    "start": "1940-12-09",
+    "end": "1940-12-16"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+      "title": "Wikipedia (en): Operation Compass"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:united-kingdom",
+      "against": ["state:italy"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["egypt"],
+        "at": "1940-09-01",
+        "bbox": [24.5, 28.8, 31.2, 31.9]
+      },
+      "origin": [
+        {
+          "t": "1940-12-09",
+          "line": [[26.05, 31.6], [25.98, 31.45], [25.92, 31.3], [25.85, 31.15], [25.75, 31.0]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1940-12-09",
+          "at": [25.883, 31.383],
+          "place": "Nibeiwa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1940-12-10",
+          "at": [25.926, 31.611],
+          "place": "Sidi Barrani",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1940-12-11",
+          "at": [25.534, 31.511],
+          "place": "Buq Buq",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1940-12-15",
+          "at": [25.188, 31.505],
+          "place": "Halfaya-Pass",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1940-12-15",
+          "at": [25.16, 31.55],
+          "place": "Sollum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "limit": [
+        [24.5, 30.55],
+        [25.6, 30.45],
+        [26.4, 30.3],
+        [27.0, 30.25],
+        [27.6, 30.35],
+        [28.2, 30.35],
+        [28.7, 30.3],
+        [28.88, 30.33],
+        [31.2, 29.8]
+      ],
+      "heldUntil": "1940-12-17",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-battle-of-el-alamein",
+  "kind": "event.battle",
+  "title": {
+    "de": "Erste Schlacht von El Alamein",
+    "en": "First Battle of El Alamein"
+  },
+  "summary": {
+    "de": "100 Kilometer vor Alexandria wird Rommel aufgehalten. In Kairo verbrennen die Briten schon ihre Akten.",
+    "en": "100 kilometres from Alexandria Rommel is stopped. In Cairo the British are already burning their files."
+  },
+  "time": {
+    "start": "1942-07-01",
+    "end": "1942-07-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162250",
+    "wikipedia": {
+      "de": "Erste Schlacht von El Alamein",
+      "en": "First Battle of El Alamein"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_El_Alamein",
+      "title": "Wikipedia (en): First Battle of El Alamein"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+      "title": "Wikipedia (en): Battle of Mersa Matruh"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 11, p. 217–218"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.95, 30.8333],
+      "name": {
+        "de": "El Alamein, Ägypten",
+        "en": "El Alamein, Egypt"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Fall von Tobruk jagte Rommel den Briten nach Ägypten hinterher. In Kairo brach Panik aus. Am sogenannten Aschermittwoch stieg Rauch von verbrannten Papieren über der Stadt auf. Mussolini flog nach Libyen, um beim Einzug in Kairo dabei zu sein.\n\nBei dem kleinen Bahnhof El Alamein ist das Land schmal. Im Norden liegt das Meer, 60 Kilometer südlich die Kattara-Senke, durch die kein Panzer kommt. Hier konnte man die Stellung nicht umgehen.\n\nAm 1. Juli griff Rommel an. Seine Männer waren erschöpft, und der Nachschub hatte weite Wege. Nach drei Tagen musste er sich eingraben. Den ganzen Juli griffen die Briten ihrerseits an, ohne ihn zu vertreiben.",
+        "en": "After the fall of Tobruk Rommel chased the British into Egypt. Panic broke out in Cairo. On what people called Ash Wednesday, smoke from burnt papers rose above the city. Mussolini flew to Libya to be there for the entry into Cairo.\n\nAt the small railway station of El Alamein the land is narrow. The sea lies in the north, and 60 kilometres to the south is the Qattara Depression, which no tank can cross. Here the position could not be bypassed.\n\nOn 1 July Rommel attacked. His men were exhausted, and supplies had a long way to come. After three days he had to dig in. All through July the British attacked in their turn, without driving him away."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "1stAlameinBritDefense.jpg",
+        "caption": {
+          "de": "Britische Soldaten in ihrer Stellung bei El Alamein, 17. Juli 1942.",
+          "en": "British soldiers in their position near El Alamein, 17 July 1942."
+        },
+        "credit": "Sgt Fox, No 1 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 13000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mehr als 13.000 Tote, Verwundete und Gefangene im Juli.",
+          "en": "More than 13,000 killed, wounded and captured in July."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

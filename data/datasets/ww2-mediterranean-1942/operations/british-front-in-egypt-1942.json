@@ -1,0 +1,251 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-front-in-egypt-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Von El Alamein zurück an die Grenze",
+    "en": "From El Alamein back to the border"
+  },
+  "summary": {
+    "de": "Zwölf Tage lang kämpft sich die 8. Armee durch die Minenfelder. Dann ist Ägypten in einer Woche frei.",
+    "en": "For twelve days the Eighth Army fights its way through the minefields. Then Egypt is free within a week."
+  },
+  "time": {
+    "start": "1942-10-23",
+    "end": "1942-11-11"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+      "title": "Wikipedia (en): Second Battle of El Alamein"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+      "title": "Wikipedia (en): Battle of El Agheila"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-1.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "ch. 1"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:united-kingdom",
+      "against": ["state:german-reich", "state:italy"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["egypt"],
+        "at": "1940-09-01",
+        "bbox": [24.5, 28.8, 31.21, 31.9]
+      },
+      "origin": [
+        {
+          "t": "1942-10-23T21:40+03:00",
+          "line": [
+            [28.91, 30.93],
+            [28.87, 30.83],
+            [28.82, 30.72],
+            [28.82, 30.6],
+            [28.86, 30.5],
+            [28.92, 30.4]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-11-04",
+          "at": [28.62, 30.83],
+          "place": "Tell el-Aqqaqir",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1942-11-05",
+          "at": [28.43, 31.03],
+          "place": "El Daba",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-1.html",
+              "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+              "locator": "ch. 1, p. 39"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1942-11-06",
+          "at": [27.9, 31.07],
+          "place": "Fuka",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-1.html",
+              "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+              "locator": "ch. 1, p. 39"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1942-11-08",
+          "at": [27.233, 31.35],
+          "place": "Marsa Matruh",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-11-09",
+          "at": [25.926, 31.611],
+          "place": "Sidi Barrani",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-11",
+          "at": [25.188, 31.505],
+          "place": "Halfaya-Pass",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-11",
+          "at": [25.16, 31.55],
+          "place": "Sollum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-10-25",
+          "until": "1942-11-03",
+          "line": [
+            [28.74, 30.97],
+            [28.72, 30.87],
+            [28.72, 30.78],
+            [28.76, 30.68],
+            [28.8, 30.58],
+            [28.85, 30.48],
+            [28.9, 30.4]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            }
+          ],
+          "note": {
+            "de": "Zehn Tage lang kam der Angriff nur wenige Kilometer weit. Der Verlauf der Linie ist geschätzt.",
+            "en": "For ten days the attack gained only a few kilometres. The course of the line is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [24.5, 30.55],
+        [25.6, 30.45],
+        [26.4, 30.3],
+        [27.0, 30.25],
+        [27.6, 30.35],
+        [28.2, 30.35],
+        [28.7, 30.3],
+        [28.88, 30.33],
+        [31.2, 29.8]
+      ],
+      "heldUntil": "1942-11-12",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-battle-of-el-alamein"
+      }
+    ]
+  }
+}

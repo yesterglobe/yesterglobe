@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:giado-concentration-camp",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Lager Giado in Libyen",
+    "en": "The camp at Giado in Libya"
+  },
+  "summary": {
+    "de": "Italien verschleppt etwa 2.600 Juden aus Libyen in ein Lager in den Bergen. 562 von ihnen sterben an Hunger und Fleckfieber.",
+    "en": "Italy deports about 2,600 Jews from Libya to a camp in the mountains. 562 of them die of hunger and typhus."
+  },
+  "time": {
+    "start": "1942-05",
+    "end": "1943-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q28498799",
+    "wikipedia": {
+      "de": "Konzentrationslager Giado",
+      "en": "Giado concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Giado_concentration_camp",
+      "title": "Wikipedia (en): Giado concentration camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.0194, 31.9689],
+      "name": {
+        "de": "Giado (Dschadu), Libyen",
+        "en": "Giado (Jadu), Libya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit der Antike lebten Juden in Libyen. Viele hatten die britischen Soldaten als Befreier begrüßt, denn in der italienischen Kolonie galten Rassengesetze. Am 7. Februar 1942 befahl Mussolini, die Juden der Kyrenaika wegzubringen.\n\nVon Mai an fuhren Lastwagen aus Bengasi, Derna und anderen Orten nach Westen. Die Fahrt dauerte fünf Tage. In Giado standen zehn lange Baracken hinter Stacheldraht. Am Tag gab es 100 bis 150 Gramm Brot. Im Dezember brach Fleckfieber aus. Über 500 Menschen starben in drei Monaten. Kein anderes Lager in Nordafrika forderte so viele Opfer.\n\nIm Januar 1943 liefen die Wachen davon. Britische Truppen befreiten das Lager.",
+        "en": "Jews had lived in Libya since ancient times. Many had welcomed the British soldiers as liberators, because there were racial laws in the Italian colony. On 7 February 1942 Mussolini ordered that the Jews of Cyrenaica be taken away.\n\nFrom May lorries drove west from Benghazi, Derna and other places. The journey took five days. At Giado ten long barracks stood behind barbed wire. There were 100 to 150 grams of bread a day. In December typhus broke out. More than 500 people died in three months. No other camp in North Africa claimed so many victims.\n\nIn January 1943 the guards ran away. British troops liberated the camp."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Giado concentration camp.jpg",
+        "caption": {
+          "de": "Das Lager Giado, aufgenommen 1942 oder 1943.",
+          "en": "The Giado camp, photographed in 1942 or 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 562,
+        "confidence": "documented"
+      },
+      {
+        "measure": "displaced",
+        "best": 2600,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

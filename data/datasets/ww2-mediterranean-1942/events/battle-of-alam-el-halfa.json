@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-alam-el-halfa",
+  "kind": "event.battle",
+  "title": {
+    "de": "Alam Halfa: Rommels letzter Angriff auf Ägypten",
+    "en": "Alam el Halfa: Rommel’s last attack on Egypt"
+  },
+  "summary": {
+    "de": "Die Briten haben Rommels Funksprüche entziffert und warten auf ihn. Nach wenigen Tagen kehrt er um.",
+    "en": "The British have deciphered Rommel’s radio messages and are waiting for him. After a few days he turns back."
+  },
+  "time": {
+    "start": "1942-08-30",
+    "end": "1942-09-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q541997",
+    "wikipedia": {
+      "de": "Schlacht von Alam Halfa",
+      "en": "Battle of Alam el Halfa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alam_el_Halfa",
+      "title": "Wikipedia (en): Battle of Alam el Halfa"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 11, p. 225"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.0, 30.62],
+      "name": {
+        "de": "Höhenzug Alam Halfa, Ägypten",
+        "en": "Alam el Halfa ridge, Egypt"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im August 1942 wechselte Churchill die Führung aus. General Bernard Montgomery übernahm die 8. Armee.\n\nRommel musste bald angreifen, denn der Gegner bekam jeden Monat mehr Panzer. Montgomery kannte den Plan aus entzifferten Funksprüchen. Er ließ im Süden absichtlich eine Lücke und stellte seine Panzer auf einem Höhenzug dahinter in Deckung.\n\nIn der Nacht zum 31. August fuhr Rommel in die Lücke. In den Minenfeldern kam er nur langsam voran. Flugzeuge griffen Tag und Nacht an, und der Treibstoff ging aus. Nach wenigen Tagen befahl er den Rückzug.",
+        "en": "In August 1942 Churchill changed the command. General Bernard Montgomery took over the Eighth Army.\n\nRommel had to attack soon, because his opponent received more tanks every month. Montgomery knew the plan from deciphered radio messages. He deliberately left a gap in the south and placed his tanks under cover on a ridge behind it.\n\nIn the night before 31 August Rommel drove into the gap. In the minefields he made slow progress. Aircraft attacked day and night, and fuel ran out. After a few days he ordered the retreat."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Italian column moving towards Alam el Halfa.jpg",
+        "caption": {
+          "de": "Italienische Fahrzeuge auf dem Weg nach Alam Halfa, 31. August 1942.",
+          "en": "Italian vehicles on the way to Alam el Halfa, 31 August 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 2930,
+        "confidence": "approximate",
+        "note": {
+          "de": "Achsenmächte.",
+          "en": "Axis powers."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 1750,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

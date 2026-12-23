@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:deportation-from-drancy-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Ein Zug von Drancy nach Auschwitz",
+    "en": "A train from Drancy to Auschwitz"
+  },
+  "summary": {
+    "de": "Zwei Tage nach der Razzia fährt ein Zug mit 999 Menschen ab. 375 von ihnen werden gleich nach der Ankunft ermordet. 17 leben 1945 noch.",
+    "en": "Two days after the roundup a train leaves with 999 people. 375 of them are murdered right after arrival. 17 are still alive in 1945."
+  },
+  "time": {
+    "start": "1942-07-19",
+    "end": "1942-07-21"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_deportations_of_French_Jews_to_death_camps",
+      "title": "Wikipedia (en): Timeline of deportations of French Jews to death camps"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Drancy_internment_camp",
+      "title": "Wikipedia (en): Drancy internment camp"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1942-07-19T09:00+02:00",
+          "at": [2.455, 48.92],
+          "place": "Drancy",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Timeline_of_deportations_of_French_Jews_to_death_camps",
+              "title": "Wikipedia (en): Timeline of deportations of French Jews to death camps"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-07-19T14:00+02:00",
+          "at": [4.035, 49.263],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-07-20T12:00+02:00",
+          "at": [10.5, 50.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-07-21T12:00+02:00",
+          "at": [19.1783, 50.0358],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Timeline_of_deportations_of_French_Jews_to_death_camps",
+              "title": "Wikipedia (en): Timeline of deportations of French Jews to death camps"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:vel-dhiv-roundup"
+      }
+    ]
+  }
+}

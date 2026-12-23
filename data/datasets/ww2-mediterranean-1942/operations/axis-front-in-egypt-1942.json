@@ -1,0 +1,221 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:axis-front-in-egypt-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Rommels Vorstoß bis El Alamein",
+    "en": "Rommel’s advance to El Alamein"
+  },
+  "summary": {
+    "de": "In einer Woche im Juni 1942 stehen deutsche und italienische Truppen hundert Kilometer vor Alexandria. Dort kommen sie nicht weiter.",
+    "en": "In one week in June 1942 German and Italian troops stand a hundred kilometres from Alexandria. There they get no further."
+  },
+  "time": {
+    "start": "1942-06-23",
+    "end": "1942-07-27"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+      "title": "Wikipedia (en): Battle of Mersa Matruh"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_El_Alamein",
+      "title": "Wikipedia (en): First Battle of El Alamein"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:german-reich",
+      "against": ["state:united-kingdom"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["egypt"],
+        "at": "1940-09-01",
+        "bbox": [24.5, 28.8, 31.21, 31.9]
+      },
+      "origin": [
+        {
+          "t": "1942-06-23",
+          "line": [
+            [25.12, 31.62],
+            [25.02, 31.5],
+            [24.98, 31.3],
+            [24.88, 31.0],
+            [24.95, 30.7],
+            [24.86, 30.4]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-06-23",
+          "at": [25.16, 31.55],
+          "place": "Sollum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ]
+        },
+        {
+          "t": "1942-06-24",
+          "at": [25.926, 31.611],
+          "place": "Sidi Barrani",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-06-28T20:00+03:00",
+          "at": [27.9, 31.07],
+          "place": "Fuka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1942-06-29",
+          "at": [27.233, 31.35],
+          "place": "Marsa Matruh",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mersa_Matruh",
+              "title": "Wikipedia (en): Battle of Mersa Matruh"
+            }
+          ]
+        },
+        {
+          "t": "1942-06-30",
+          "at": [28.8, 30.88],
+          "place": "Tell el-Eisa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): First Battle of El Alamein"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-07-01",
+          "until": "1942-11-12",
+          "line": [
+            [28.87, 30.93],
+            [28.83, 30.83],
+            [28.78, 30.72],
+            [28.78, 30.6],
+            [28.82, 30.5],
+            [28.88, 30.4]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): First Battle of El Alamein"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein",
+              "title": "Wikipedia (en): Second Battle of El Alamein"
+            }
+          ],
+          "note": {
+            "de": "Die Front bei El Alamein: rund 60 Kilometer vom Meer bis zum Steilhang der Kattara-Senke, die kein Panzer durchqueren konnte. Ihr Verlauf ist geschätzt.",
+            "en": "The front at El Alamein: about 60 kilometres from the sea to the steep edge of the Qattara Depression, which no tank could cross. Its course is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [24.5, 30.6],
+        [25.6, 30.5],
+        [26.4, 30.35],
+        [27.0, 30.3],
+        [27.6, 30.4],
+        [28.2, 30.4],
+        [28.7, 30.35],
+        [28.88, 30.38],
+        [28.86, 30.5],
+        [28.82, 30.6],
+        [28.82, 30.72],
+        [28.87, 30.83],
+        [28.91, 30.93],
+        [28.95, 31.3]
+      ],
+      "heldUntil": "1942-11-12",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:first-battle-of-el-alamein"
+      }
+    ]
+  }
+}

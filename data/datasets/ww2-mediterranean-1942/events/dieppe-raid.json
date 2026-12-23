@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:dieppe-raid",
+  "kind": "event.battle",
+  "title": {
+    "de": "Landung bei Dieppe",
+    "en": "Dieppe Raid"
+  },
+  "summary": {
+    "de": "6.000 Soldaten, die meisten aus Kanada, sollen einen Hafen für einen Tag besetzen. Nach zehn Stunden sind mehr als die Hälfte tot, verwundet oder gefangen.",
+    "en": "6,000 soldiers, most of them from Canada, are to hold a port for a day. After ten hours more than half are dead, wounded or captured."
+  },
+  "time": "1942-08-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q270517",
+    "wikipedia": {
+      "de": "Operation Jubilee",
+      "en": "Dieppe Raid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dieppe_Raid",
+      "title": "Wikipedia (en): Dieppe Raid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.075, 49.925],
+      "name": {
+        "de": "Dieppe, Normandie",
+        "en": "Dieppe, Normandy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalin drängte auf eine zweite Front im Westen. Die Alliierten waren dafür noch nicht bereit. Sie wollten aber erproben, ob man einen Hafen vom Meer aus nehmen kann.\n\nAm Morgen des 19. August 1942 landeten etwa 6.000 Mann bei Dieppe. Fast 5.000 kamen aus Kanada. Die Hilfe aus der Luft und von See war zu schwach. Die Panzer blieben am Strand stecken, und von den Klippen schossen die Verteidiger. Nach weniger als sechs Stunden kam der Befehl zum Rückzug.\n\nVon den Kanadiern waren 3.367 tot, verwundet oder gefangen.",
+        "en": "Stalin was pressing for a second front in the west. The Allies were not ready for that yet. But they wanted to find out whether a port can be taken from the sea.\n\nOn the morning of 19 August 1942 about 6,000 men landed at Dieppe. Almost 5,000 came from Canada. Support from the air and the sea was too weak. The tanks got stuck on the beach, and the defenders fired from the cliffs. After less than six hours the order to retreat came.\n\n3,367 of the Canadians were dead, wounded or captured."
+      },
+      "significance": {
+        "de": "Die Alliierten zogen Lehren daraus. Zwei Jahre später landeten sie in der Normandie nicht in einem Hafen, sondern am offenen Strand, und brachten künstliche Häfen mit.",
+        "en": "The Allies learnt from it. Two years later in Normandy they did not land in a port but on open beaches, and brought artificial harbours with them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dieppe Raid c029878.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten untersuchen einen zurückgelassenen kanadischen Panzer, 19. August 1942.",
+          "en": "German soldiers examine an abandoned Canadian tank, 19 August 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Canadian POWs, Dieppe.jpg",
+        "caption": {
+          "de": "Gefangene Kanadier werden durch Dieppe geführt, 19. August 1942.",
+          "en": "Captured Canadians are led through Dieppe, 19 August 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:canada",
+        "best": 3367,
+        "confidence": "documented",
+        "note": {
+          "de": "Tote, Verwundete und Gefangene.",
+          "en": "Killed, wounded and captured."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 591,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:naval-battle-of-casablanca",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Seeschlacht vor Casablanca",
+    "en": "Naval Battle of Casablanca"
+  },
+  "summary": {
+    "de": "Französische Schiffe laufen gegen eine übermächtige amerikanische Flotte aus. Fast alle gehen verloren, und 462 Menschen sterben.",
+    "en": "French ships sail out against a far stronger American fleet. Almost all are lost, and 462 people die."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "end": "1942-11-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3273519",
+    "wikipedia": {
+      "en": "Naval Battle of Casablanca"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Casablanca",
+      "title": "Wikipedia (en): Naval Battle of Casablanca"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-9.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 9, p. 173"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-7.55, 33.65],
+      "name": {
+        "de": "Vor Casablanca, Marokko",
+        "en": "Off Casablanca, Morocco"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mehr als 100 amerikanische Schiffe standen am Morgen des 8. November 1942 vor der Küste von Marokko. An Bord waren 35.000 Soldaten. Die Kommandeure in Casablanca hielten es zuerst für ein Ablenkungsmanöver und ließen schießen.\n\nIm Hafen lag das unfertige Schlachtschiff Jean Bart. Nur ein Geschützturm war einsatzbereit, und bald klemmte er. Um neun Uhr liefen Zerstörer unter einer Wand aus Rauch aus, um die Transporter anzugreifen. Fast alle wurden versenkt oder auf Strand gesetzt.\n\nAuf 24 französischen Schiffen starben 462 Menschen. Am 11. November schwiegen die Waffen.",
+        "en": "On the morning of 8 November 1942 more than 100 American ships lay off the coast of Morocco. On board were 35,000 soldiers. The commanders in Casablanca first took it for a diversion and had their guns open fire.\n\nIn the harbour lay the unfinished battleship Jean Bart. Only one gun turret was working, and soon it jammed. At nine o’clock destroyers sailed out behind a wall of smoke to attack the transports. Almost all were sunk or run aground.\n\n462 people died on 24 French ships. On 11 November the guns fell silent."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aerial view of Casablanca harbour in 1942.jpg",
+        "caption": {
+          "de": "Der Hafen von Casablanca nach den Kämpfen, November 1942.",
+          "en": "The harbour of Casablanca after the fighting, November 1942."
+        },
+        "credit": "Office of War Information",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:vichy-france",
+        "best": 462,
+        "confidence": "documented"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-torch"
+      }
+    ]
+  }
+}

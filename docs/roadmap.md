@@ -20,12 +20,11 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       storage link events better, help people search and even support research with AI? Needs deep research
       first: what exists, what historians need, what it would bring to everyone else
 - [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, for 1940 Norway, the
-      west, the air war over Britain and Italy in Africa and Greece, and for 1941 the Balkans, Crete, Africa
-      until June, the war in the Pacific from Pearl Harbor to Midway and the war in the East from June 1941
-      until Stalingrad. Next: North Africa and the Solomon Islands in 1942, then 1943, with borders by day in
-      Europe after 3 February. The yearly ones
-      show Northern Transylvania as Romanian although it was Hungarian until 1944, and from May 1941 the coast
-      of Libya as German, Tobruk included. China needs fronts of its own: the yearly borders show the land that
+      west, the air war over Britain and Italy in Africa and Greece, and for 1941 the Balkans and Crete, the
+      war in North Africa until its end in May 1943, the war in the Pacific from Pearl Harbor to Midway and the
+      war in the East from June 1941 until Stalingrad. Next: New Guinea and the Solomon Islands in 1942, then
+      1943, with borders by day in Europe after 3 February. The yearly ones show Northern Transylvania as
+      Romanian although it was Hungarian until 1944. China needs fronts of its own: the yearly borders show the land that
       Japan held there only roughly
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet

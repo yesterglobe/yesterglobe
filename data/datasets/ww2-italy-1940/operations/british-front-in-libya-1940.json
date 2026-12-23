@@ -1,0 +1,227 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-front-in-libya-1940",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der erste britische Vorstoß durch Libyen",
+    "en": "The first British advance through Libya"
+  },
+  "summary": {
+    "de": "Von Dezember 1940 bis Februar 1941 nehmen britische und australische Truppen die ganze Cyrenaika ein.",
+    "en": "From December 1940 to February 1941 British and Australian troops take all of Cyrenaica."
+  },
+  "time": {
+    "start": "1940-12-15",
+    "end": "1941-02-09"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+      "title": "Wikipedia (en): Operation Compass"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:united-kingdom",
+      "against": ["state:italy"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["italian-libya"],
+        "at": "1940-12-01",
+        "bbox": [9.3, 28.4, 25.3, 33.3]
+      },
+      "origin": [
+        {
+          "t": "1940-12-15",
+          "line": [
+            [25.12, 31.62],
+            [25.02, 31.5],
+            [24.98, 31.3],
+            [24.88, 31.0],
+            [24.95, 30.7],
+            [24.86, 30.4]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1940-12-16",
+          "at": [25.052, 31.581],
+          "place": "Fort Capuzzo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-05",
+          "at": [25.075, 31.76],
+          "place": "Bardia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-22",
+          "at": [23.961, 32.076],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-27",
+          "at": [22.283, 32.167],
+          "place": "Mechili",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-01-30",
+          "at": [22.636, 32.764],
+          "place": "Derna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-04",
+          "at": [21.017, 31.583],
+          "place": "Msus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-05",
+          "at": [20.834, 32.487],
+          "place": "Barce",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-05",
+          "at": [20.309, 31.241],
+          "place": "Beda Fomm",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-06",
+          "at": [20.067, 32.117],
+          "place": "Bengasi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-07",
+          "at": [20.225, 30.756],
+          "place": "Agedabia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        },
+        {
+          "t": "1941-02-09",
+          "at": [19.199, 30.256],
+          "place": "El Agheila",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "limit": [
+        [9.4, 31.2],
+        [11.5, 31.4],
+        [13.5, 31.3],
+        [15.2, 30.6],
+        [16.8, 30.1],
+        [18.4, 29.65],
+        [19.8, 29.6],
+        [21.0, 30.1],
+        [22.0, 30.6],
+        [23.2, 30.8],
+        [24.4, 30.8],
+        [25.3, 30.7]
+      ],
+      "heldUntil": "1941-11-18",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-compass"
+      }
+    ]
+  }
+}

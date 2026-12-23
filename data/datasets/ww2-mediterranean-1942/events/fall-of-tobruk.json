@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fall-of-tobruk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Tobruk fällt an einem Tag",
+    "en": "Tobruk falls in one day"
+  },
+  "summary": {
+    "de": "1941 hielt die Stadt mehr als sieben Monate stand. Jetzt nimmt Rommel sie an einem Tag und 33.000 Menschen gefangen.",
+    "en": "In 1941 the city held out for more than seven months. Now Rommel takes it in one day, and 33,000 prisoners with it."
+  },
+  "time": {
+    "start": "1942-06-20",
+    "end": "1942-06-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q85744444",
+    "wikipedia": {
+      "en": "Axis capture of Tobruk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Axis_capture_of_Tobruk",
+      "title": "Wikipedia (en): Axis capture of Tobruk"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-1.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "ch. 1"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.9614, 32.0761],
+      "name": {
+        "de": "Tobruk, Libyen",
+        "en": "Tobruk, Libya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die britischen Befehlshaber hatten nicht vor, Tobruk noch einmal belagern zu lassen. Aber Churchill hing an der Stadt, und die Befehle blieben unklar. So stand dort eine Besatzung, die auf eine Belagerung nicht vorbereitet war. Ein Drittel war eine Division aus Südafrika unter General Hendrik Klopper.\n\nAm Morgen des 20. Juni 1942 griffen Flugzeuge und Panzer im Osten der Festung an. Noch am selben Tag waren sie im Hafen. Am nächsten Tag ergab sich die Besatzung.\n\nChurchill saß bei Roosevelt in Washington, als die Nachricht kam. Der Präsident fragte, wie er helfen könne. Kurz darauf gingen 300 neue Panzer vom Typ Sherman auf die Reise nach Ägypten.",
+        "en": "The British commanders did not plan to let Tobruk be besieged a second time. But the city was dear to Churchill, and the orders remained unclear. So there was a garrison that was not prepared for a siege. One third was a division from South Africa under General Hendrik Klopper.\n\nOn the morning of 20 June 1942 aircraft and tanks attacked in the east of the fortress. The same day they were in the harbour. The next day the garrison surrendered.\n\nChurchill was with Roosevelt in Washington when the news came. The president asked how he could help. Shortly afterwards 300 new Sherman tanks were on their way to Egypt."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-786-0301-32, Tobruk, Straße zum Hafen.jpg",
+        "caption": {
+          "de": "Die Straße zum Hafen von Tobruk, Juni 1942.",
+          "en": "The road to the harbour of Tobruk, June 1942."
+        },
+        "credit": "Dörner, Bundesarchiv, Bild 101I-786-0301-32",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-B21459, Bei Tobruk, britische Kriegsgefangene.jpg",
+        "caption": {
+          "de": "Britische Gefangene bei Tobruk, Juni 1942.",
+          "en": "British prisoners near Tobruk, June 1942."
+        },
+        "credit": "Lutz Koch, Bundesarchiv, Bild 183-B21459",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 33000,
+        "low": 32200,
+        "high": 35000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die Angaben gehen auseinander.",
+          "en": "The figures differ."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-gazala"
+      }
+    ]
+  }
+}

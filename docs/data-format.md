@@ -82,12 +82,13 @@ A story that `follows` another one is offered when that one ends.
 
 To correct a front, correct the date of one place. `halts` are lines on which the front stood still, in
 this example the Somme in 1940. A town on such a line belongs to one bank, and its own date decides to
-which. `limit` is a line the advance never crossed. A `theatre` may cover several
+which. A town that falls with the pocket around it does not hold back the front, which passed it days
+before. `limit` is a line the advance never crossed. A `theatre` may cover several
 countries; a `bbox` leaves out their overseas territories.
 
-A counterattack is a second record with the same `theatre`. If the `actor` is the state whose country it is, the
-front wins back only what was lost before. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
-[ADR 11](adr/0011-land-that-is-won-back.md).
+A counterattack is a second record with the same `theatre`. If the `actor` is the state whose country it is, or
+fights the one who invaded it first, the front wins back only what was lost before. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
+[ADR 11](adr/0011-land-that-is-won-back.md) and [ADR 12](adr/0012-allies-who-win-a-country-back.md).
 
 ### A story
 

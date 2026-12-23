@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-pedestal",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Operation Pedestal: der Tanker Ohio",
+    "en": "Operation Pedestal: the tanker Ohio"
+  },
+  "summary": {
+    "de": "14 Frachter sollen Malta retten, fünf kommen an. Der wichtigste hängt halb gesunken zwischen zwei Kriegsschiffen.",
+    "en": "14 merchant ships are to save Malta, five arrive. The most important one hangs half sunk between two warships."
+  },
+  "time": {
+    "start": "1942-08-03",
+    "end": "1942-08-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1927362",
+    "wikipedia": {
+      "de": "Operation Pedestal",
+      "en": "Operation Pedestal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Pedestal",
+      "title": "Wikipedia (en): Operation Pedestal"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 11, p. 223"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.6, 36.7],
+      "name": {
+        "de": "Meerenge von Sizilien",
+        "en": "Strait of Sicily"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Sommer 1942 fehlte es auf Malta an Lebensmitteln und an Treibstoff für die Flugzeuge. Am 3. August brach ein großer Geleitzug aus Großbritannien auf. 14 Frachter wurden von Schlachtschiffen, Flugzeugträgern und Zerstörern begleitet.\n\nVom 11. August an griffen U-Boote, Flugzeuge und Schnellboote an. Der Flugzeugträger Eagle sank in acht Minuten. Mehr als 500 Menschen kamen um.\n\nFünf Frachter erreichten den Hafen. Der letzte war der Tanker Ohio mit dem Treibstoff. Er war so oft getroffen, dass Zerstörer ihn stützen mussten. Die Menge am Ufer jubelte erst. Dann wurde es still, und die Männer nahmen den Hut ab. Auf Malta heißt der Geleitzug bis heute nach dem Festtag der heiligen Maria.",
+        "en": "In the summer of 1942 Malta was short of food and of fuel for aircraft. On 3 August a large convoy left Britain. 14 merchant ships were escorted by battleships, aircraft carriers and destroyers.\n\nFrom 11 August submarines, aircraft and motor boats attacked. The aircraft carrier Eagle sank in eight minutes. More than 500 people were killed.\n\nFive merchant ships reached the harbour. The last was the tanker Ohio with the fuel. It had been hit so often that destroyers had to hold it up. At first the crowd on the shore cheered. Then it fell silent, and the men took off their hats. In Malta the convoy is still named after the feast day of Saint Mary."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SS-Ohio supported.jpg",
+        "caption": {
+          "de": "Zwei Zerstörer stützen den Tanker Ohio auf dem Weg in den Hafen, 15. August 1942.",
+          "en": "Two destroyers support the tanker Ohio on the way into the harbour, 15 August 1942."
+        },
+        "credit": "H. E. Cook, War Office official photographer",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "MV Waimarama explodes.jpg",
+        "caption": {
+          "de": "Der Frachter Waimarama explodiert, 13. August 1942.",
+          "en": "The freighter Waimarama explodes, 13 August 1942."
+        },
+        "credit": "Royal Navy photographer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "low": 500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:siege-of-malta"
+      }
+    ]
+  }
+}

@@ -37,7 +37,7 @@ interface Sample extends Point {
  * documented place at the documented time and changes when a single date is corrected.
  * Where it stood still, the days it waited are added behind the line.
  *
- * An advance through the country of its own actor wins it back. Its places were in the
+ * An advance that `regains` drives out an occupier, see `winsBack`. Its places were in the
  * hands of the opponent before, whose colour is `foe`.
  */
 export function buildFront(
@@ -46,12 +46,12 @@ export function buildFront(
   color: string,
   colorOf: (row: TerritoryRow) => string = () => '#ffffff',
   foe = '#ffffff',
+  regains = winsBack(record, [record]),
 ): Uint8Array {
   const advance = record.components.advance;
   if (!advance) throw new Error(`${record.id} has no advance component`);
   const when = parseDate(advance.theatre.at).earliest;
   const { dataset, entities, bbox } = advance.theatre;
-  const regains = entities.some((entity) => advance.actor === `state:${entity}`);
   const theatre = entities.map((entity) => {
     const row = rows.find(
       (r) => r.dataset === dataset && r.entity === entity && r.from <= when && when < r.to,
@@ -86,7 +86,19 @@ export function buildFront(
     const before = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
     return { name: place, at, t, before: regains ? foe : colorOf(before) };
   });
-  const towns = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
+  const pockets = advance.pockets.map((p) => ({
+    ...project(p.at),
+    r: p.radiusKm,
+    encircled: parseDate(p.encircled).earliest - start,
+    fell: parseDate(p.fell).latest - start,
+    falling: parseDate(p.fell).earliest - start,
+  }));
+  // A town that falls together with its pocket says nothing about the front, which passed it
+  // days before. As a sample it would hold back the land around.
+  const passed = ({ x, y, t }: Sample) =>
+    pockets.some((p) => t >= p.falling && Math.hypot(x - p.x, y - p.y) < p.r);
+  const taken = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
+  const towns = taken.filter((town) => !passed(town));
   samples.push(...towns);
   const halts = restingLines(advance.halts, project, start, towns, () => interpolate(samples));
   // The surface describes a front that never rests. The days it did are added behind each line,
@@ -109,16 +121,9 @@ export function buildFront(
   const sign = limit
     ? Math.sign(samples.reduce((n, s) => n + Math.sign(signedDistance(s, limit)), 0))
     : 0;
-  const pockets = advance.pockets.map((p) => ({
-    ...project(p.at),
-    r: p.radiusKm,
-    encircled: parseDate(p.encircled).earliest - start,
-    fell: parseDate(p.fell).latest - start,
-  }));
-
   // The field counts to 65,535. A campaign of half a year is stored in steps of a few minutes.
   const last = Math.max(
-    ...towns.map((town) => town.t),
+    ...taken.map((town) => town.t),
     ...halts.map((halt) => halt.from + halt.days),
     advance.heldUntil ? parseDate(advance.heldUntil).earliest - start : 0,
   );
@@ -184,6 +189,31 @@ export function buildFront(
     (v, i) => (v - (i % width === 0 ? (out[i - width] ?? 0) : (out[i - 1] ?? 0))) & 0xffff,
   );
   return encodePack(meta, { field: delta });
+}
+
+/**
+ * Whether an advance frees a country instead of occupying it. A state does so in its own country.
+ * Elsewhere it is whoever fights the first to have invaded it: the Germans who drove the British
+ * out of Libya gave it back to Italy, and the British who drove Rommel out of Egypt gave it back
+ * to Egypt.
+ */
+export function winsBack(record: AtlasRecord, all: AtlasRecord[]): boolean {
+  const advance = record.components.advance;
+  if (!advance) return false;
+  const { dataset, entities } = advance.theatre;
+  if (entities.some((entity) => advance.actor === `state:${entity}`)) return true;
+  const [first] = all
+    .flatMap(({ components }) => components.advance ?? [])
+    .filter((a) => a.theatre.dataset === dataset)
+    .filter((a) => a.theatre.entities.some((entity) => entities.includes(entity)))
+    .map((a) => ({
+      actor: a.actor,
+      start: Math.min(...a.origin.map((o) => parseDate(o.t).earliest)),
+    }))
+    .sort((a, b) => a.start - b.start);
+  return (
+    first !== undefined && first.actor !== advance.actor && advance.against.includes(first.actor)
+  );
 }
 
 /**

@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-torch",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Torch: Landung in Nordafrika",
+    "en": "Operation Torch: landing in North Africa"
+  },
+  "summary": {
+    "de": "Amerikaner und Briten landen in Marokko und Algerien. Zuerst schießen Franzosen auf sie, drei Tage später sind sie Verbündete.",
+    "en": "Americans and British land in Morocco and Algeria. At first the French fire at them, three days later they are allies."
+  },
+  "time": {
+    "start": "1942-11-08",
+    "end": "1942-11-11"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q194132",
+    "wikipedia": {
+      "de": "Operation Torch",
+      "en": "Operation Torch"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-12.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 12, p. 228"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-13.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 13, p. 252"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-14.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 14, p. 262"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "title": "Wikipedia (en): Operation Torch"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-C-Algeria/index.html",
+      "title": "U.S. Army Center of Military History: Algeria-French Morocco, 8–11 November 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.0872, 36.7325],
+      "name": {
+        "de": "Algier, Algerien",
+        "en": "Algiers, Algeria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Marokko, Algerien und Tunesien gehörten zu Frankreich und unterstanden der Regierung in Vichy. Die Alliierten wollten dort landen und Rommel in den Rücken kommen. Sie hofften, dass die Franzosen nicht schießen.\n\nAm 8. November 1942 gingen Truppen an drei Stellen an Land: bei Casablanca, bei Oran und bei Algier. Eine Flotte kam direkt aus Amerika, die anderen aus Großbritannien. Den Oberbefehl hatte General Dwight D. Eisenhower.\n\nIn Algier endeten die Kämpfe am selben Abend, in Oran nach zwei Tagen. Am 10. November befahl Admiral François Darlan allen französischen Truppen, das Feuer einzustellen. Am Tag danach war es auch in Marokko vorbei. Darlan war ein führender Mann von Vichy und blieb dafür an der Macht. Viele in London und Washington waren empört.",
+        "en": "Morocco, Algeria and Tunisia belonged to France and were under the government in Vichy. The Allies wanted to land there and get behind Rommel. They hoped that the French would not shoot.\n\nOn 8 November 1942 troops went ashore in three places: near Casablanca, Oran and Algiers. One fleet came straight from America, the others from Britain. General Dwight D. Eisenhower was in command.\n\nIn Algiers the fighting ended the same evening, in Oran after two days. On 10 November Admiral François Darlan ordered all French troops to cease fire. A day later it was over in Morocco too. Darlan was a leading man of Vichy and in return stayed in power. Many people in London and Washington were outraged."
+      },
+      "significance": {
+        "de": "Zum ersten Mal kämpften Amerikaner in großer Zahl gegen Deutschland und Italien. Hitler ließ sofort den Süden Frankreichs besetzen und schickte Truppen nach Tunesien.",
+        "en": "For the first time Americans fought in large numbers against Germany and Italy. Hitler at once had the south of France occupied and sent troops to Tunisia."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Near Algiers, \"Torch\" troops hit the beaches behind a large American flag \"Left\" hoping for the French Army not fire... - NARA - 195516.jpg",
+        "caption": {
+          "de": "Amerikaner landen bei Algier, 8. November 1942. Die große Fahne sollte die Franzosen vom Schießen abhalten.",
+          "en": "Americans land near Algiers, 8 November 1942. The large flag was meant to keep the French from shooting."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "best": 651,
+        "confidence": "approximate",
+        "note": {
+          "de": "Franzosen in Casablanca, Oran und Algier.",
+          "en": "French dead at Casablanca, Oran and Algiers."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

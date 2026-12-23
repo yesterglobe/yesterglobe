@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:torch-convoys-from-britain",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Schottland nach Algier",
+    "en": "From Scotland to Algiers"
+  },
+  "summary": {
+    "de": "In einem weiten Bogen fahren die Schiffe um Frankreich und Spanien. In Berlin hält man sie zuerst für einen weiteren Geleitzug nach Malta.",
+    "en": "In a wide arc the ships sail around France and Spain. In Berlin they are at first taken for another convoy to Malta."
+  },
+  "time": {
+    "start": "1942-10-26",
+    "end": "1942-11-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-12.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 12, p. 246"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-10.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 10, p. 185"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "title": "Wikipedia (en): Operation Torch"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-10-26T12:00+00:00",
+          "at": [-4.965, 55.7],
+          "place": "Clyde",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-4.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 4, p. 62"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-27T06:00+00:00",
+          "at": [-8.5, 56.0],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-10-29T12:00+00:00",
+          "at": [-20, 51],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-02T12:00+00:00",
+          "at": [-20, 41],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-04T18:00+00:00",
+          "at": [-11, 35.8],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-05T23:00+00:00",
+          "at": [-5.6, 35.95],
+          "place": "Gibraltar",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-10.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 10, p. 185"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-11-07T18:00+00:00",
+          "at": [1.8, 37.4],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-08T01:00+00:00",
+          "at": [2.75, 36.82],
+          "place": "Algier",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-10.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 10"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-torch"
+      }
+    ]
+  }
+}
