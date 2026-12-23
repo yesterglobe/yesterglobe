@@ -59,4 +59,13 @@ describe('a dataset about a part of the world', () => {
     const rows = [row('soviet-union', [32, 45, 180, 75]), row('algeria', [-8, 19, 11, 36.5])];
     expect(applyPriorities(rows, [europe]).map((r) => r.entity)).toEqual(['soviet-union']);
   });
+
+  it('replaces an island that was drawn beside its true place, but not the coast next to it', () => {
+    const rough = { ...row('empire', [20, 40, 20.6, 40.6]), dataset: 'world' };
+    const coast = { ...row('kingdom', [20.8, 38, 24, 42]), dataset: 'world' };
+    const rows = [rough, coast, row('colony', [20.4, 40.3, 21, 40.9])];
+    const world = { ...europe, id: 'world', priority: 0 } as Dataset;
+    const found = applyPriorities(rows, [world, europe]).map((r) => r.entity);
+    expect(found).toEqual(['kingdom', 'colony']);
+  });
 });
