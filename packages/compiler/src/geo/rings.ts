@@ -76,8 +76,12 @@ export function toPolygons(outer: Ring[], inner: Ring[]): Polygon[] {
     (a, b) => Math.abs(ringArea(a[0] ?? [])) - Math.abs(ringArea(b[0] ?? [])),
   );
   for (const hole of inner) {
-    const home = byArea.find((polygon) => pointInRing(hole[0] as LonLat, polygon[0] ?? []));
-    home?.push(hole);
+    // A hole may touch the outline, and a point on a line is neither inside nor outside. Then the next one tells.
+    for (const point of hole) {
+      const home = byArea.find((polygon) => pointInRing(point, polygon[0] ?? []));
+      home?.push(hole);
+      if (home) break;
+    }
   }
   return polygons;
 }

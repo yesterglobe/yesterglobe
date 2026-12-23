@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import type { LonLat } from '@atlas/format';
 import polylabel from 'polylabel';
+import { splitPolygon } from '../geo/cut.ts';
 import { type Polygon, ringArea } from '../geo/rings.ts';
 import { download } from '../net.ts';
 
@@ -18,19 +19,27 @@ const LAYERS = [
   { file: 'ne_10m_geography_marine_polys', out: 'seas', digits: 1 },
 ] as const;
 
+/**
+ * The ocean is one polygon with thousands of islands. Cut at the edge of a map tile it gets lines that lie on each
+ * other, and the browser then fills land with water. Small pieces do not have that problem.
+ */
+const PIECE = 500;
+
 export async function buildBasemap(): Promise<{ id: string; bytes: Uint8Array }[]> {
   return Promise.all(
     LAYERS.map(async ({ file, out, digits }) => {
       const text = await readFile(await download(`${BASE}/${file}.geojson`), 'utf8');
       const source = JSON.parse(text) as GeoJSON.FeatureCollection;
-      const features = source.features.map((feature) => {
+      const features = source.features.flatMap((feature) => {
         const p = feature.properties ?? {};
         const rank = p.scalerank ?? 0;
         if (out === 'seas') {
           const properties = { rank, de: p.name_de ?? p.name, en: p.name_en ?? p.name };
           return { type: 'Feature', properties, geometry: centre(feature.geometry) };
         }
-        return { type: 'Feature', properties: { rank }, geometry: trim(feature.geometry, digits) };
+        const geometry = trim(feature.geometry, digits);
+        const parts = out.startsWith('ocean') ? pieces(geometry) : [geometry];
+        return parts.map((part) => ({ type: 'Feature', properties: { rank }, geometry: part }));
       });
       const bytes = new TextEncoder().encode(
         JSON.stringify({ type: 'FeatureCollection', features }),
@@ -59,13 +68,22 @@ function trim(geometry: GeoJSON.Geometry, digits: number): GeoJSON.Geometry {
   return { ...geometry, coordinates: visit(geometry.coordinates as Nested) } as GeoJSON.Geometry;
 }
 
+function pieces(geometry: GeoJSON.Geometry): GeoJSON.Polygon[] {
+  return polygonsOf(geometry).flatMap((polygon) =>
+    splitPolygon(polygon, PIECE).map((coordinates) => ({ type: 'Polygon' as const, coordinates })),
+  );
+}
+
+function polygonsOf(geometry: GeoJSON.Geometry): Polygon[] {
+  if (geometry.type === 'Polygon') return [geometry.coordinates as Polygon];
+  if (geometry.type === 'MultiPolygon') return geometry.coordinates as Polygon[];
+  throw new Error('Seas have to be polygons');
+}
+
 /** Seas are only labelled, so the innermost point of their largest part is all we need. */
 function centre(geometry: GeoJSON.Geometry): GeoJSON.Point {
-  if (geometry.type !== 'Polygon' && geometry.type !== 'MultiPolygon')
-    throw new Error('Seas have to be polygons');
-  const polygons = geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates;
   const size = (p: Polygon) => Math.abs(ringArea(p[0] ?? []));
-  const largest = (polygons as Polygon[]).reduce((a, b) => (size(b) > size(a) ? b : a));
+  const largest = polygonsOf(geometry).reduce((a, b) => (size(b) > size(a) ? b : a));
   const [lon = 0, lat = 0] = polylabel(largest as number[][][], 0.1);
   return { type: 'Point', coordinates: [Math.round(lon * 10) / 10, Math.round(lat * 10) / 10] };
 }
