@@ -90,9 +90,14 @@ export function buildFront(
   // so that a wait of weeks does not make the surface swing next to it.
   const moving = interpolate([
     ...samples.map((s) => ({ ...s, t: s.t - delay(s, halts) })),
-    ...halts.flatMap(({ line, from }) =>
-      line.filter((_, i) => i % 2 === 0).map((p) => ({ ...p, t: from })),
-    ),
+    // A line can lie behind another one and still feel the longer wait there. Its own dates
+    // include that already, so what exceeds its own wait is taken off.
+    ...halts.flatMap((halt) => {
+      const others = halts.filter((other) => other !== halt);
+      return halt.line
+        .filter((_, i) => i % 2 === 0)
+        .map((p) => ({ ...p, t: halt.from - Math.max(0, delay(p, others) - halt.days) }));
+    }),
   ]);
   const field = (x: number, y: number) => moving(x, y) + delay({ x, y }, halts);
 

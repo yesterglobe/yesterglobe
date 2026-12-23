@@ -166,6 +166,37 @@ describe('fronts', () => {
     }
   });
 
+  it('leaves a line behind another one on its day, not after waiting twice', () => {
+    const halts = [
+      {
+        from: '1939-09-05',
+        until: '1939-09-19',
+        line: [
+          [11.2, 50],
+          [11.2, 53],
+        ],
+      },
+      {
+        from: '1939-09-22',
+        until: '1939-09-24',
+        line: [
+          [11.9, 50],
+          [11.9, 53],
+        ],
+      },
+    ];
+    const anchors = [
+      { place: 'A', at: [10.6, 51.5], t: '1939-09-03' },
+      { place: 'B', at: [12.6, 51.5], t: '1939-09-27' },
+      { place: 'C', at: [13.4, 51.5], t: '1939-09-30' },
+    ];
+    const front = reader(buildFront(campaign({ halts, anchors }), [square], '#fff'));
+    for (const lat of [50.5, 51.5, 52.5]) {
+      expect(front.at([11.98, lat])).toBeGreaterThan(parseDate('1939-09-23').earliest);
+      expect(front.at([11.98, lat])).toBeLessThan(parseDate('1939-09-26').earliest);
+    }
+  });
+
   it('bends a line around the towns on it, to the side their date says', () => {
     const halts = [
       {
