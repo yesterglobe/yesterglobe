@@ -64,7 +64,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
       items: [
         [
           'Grenzen in jedem Jahr',
-          `Über ${n.states} Staaten und Reiche seit 3400 v. Chr. Für Europa von 1936 bis Juni 1941 sogar an jedem Tag.`,
+          `Über ${n.states} Staaten und Reiche seit 3400 v. Chr. Für Europa von 1936 bis Januar 1942 sogar an jedem Tag.`,
         ],
         [
           'Fronten, die sich bewegen',
@@ -127,7 +127,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
         ],
         [
           'Wie genau sind die Grenzen?',
-          'Für Europa von 1936 bis Juni 1941 sind sie auf den Tag genau. Für alle anderen Zeiten sind sie auf das Jahr genau und für einen Atlas im Maßstab der Welt gezeichnet. Grenzen vor der Neuzeit sind Rekonstruktionen. [Mehr dazu](/de/docs/sources).',
+          'Für Europa von 1936 bis Januar 1942 sind sie auf den Tag genau. Für alle anderen Zeiten sind sie auf das Jahr genau und für einen Atlas im Maßstab der Welt gezeichnet. Grenzen vor der Neuzeit sind Rekonstruktionen. [Mehr dazu](/de/docs/sources).',
         ],
         [
           'Darf ich den Atlas im Unterricht zeigen?',
@@ -172,7 +172,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
       items: [
         [
           'Borders in every year',
-          `More than ${n.states} states and empires since 3400 BCE. For Europe from 1936 to June 1941 even on every day.`,
+          `More than ${n.states} states and empires since 3400 BCE. For Europe from 1936 to January 1942 even on every day.`,
         ],
         [
           'Front lines that move',
@@ -231,7 +231,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
         ],
         [
           'How exact are the borders?',
-          'For Europe from 1936 to June 1941 they are exact to the day. For all other times they are exact to the year and drawn for an atlas at the scale of the world. Borders before the modern era are reconstructions. [Read more](/en/docs/sources).',
+          'For Europe from 1936 to January 1942 they are exact to the day. For all other times they are exact to the year and drawn for an atlas at the scale of the world. Borders before the modern era are reconstructions. [Read more](/en/docs/sources).',
         ],
         [
           'May I show the atlas in class?',

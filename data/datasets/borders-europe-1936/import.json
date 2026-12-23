@@ -1,9 +1,9 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1941-06-22",
-  "include": [2704750],
-  "exclude": [2694422, 2694430, 2839234, 2862597],
+  "to": "1942-01-08",
+  "include": [2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264],
+  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479],
   "toleranceDegrees": 0.004,
   "dates": {
     "2692357": {
@@ -35,7 +35,7 @@
       "because": "The source already shows northern Slovenia as German while Yugoslavia was still fighting."
     },
     "2747831": {
-      "to": "1941-06-22",
+      "to": "1941-10-03",
       "because": "The source ends the kingdom with the attack on 6 April. It surrendered on 18 April 1941, from then on the handovers below say who held which part."
     },
     "2848250": {
@@ -53,12 +53,41 @@
     "2920398": {
       "from": "1941-04-20",
       "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+    },
+    "2693109": {
+      "from": "1941-07-25",
+      "because": "Civil administration began on 25 July 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ostland. The source gives only 1942."
+    },
+    "2693110": {
+      "from": "1941-09-01",
+      "because": "All of Latvia belonged to the Reichskommissariat from 1 September 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ostland."
+    },
+    "2693108": {
+      "from": "1941-09-01",
+      "because": "White Ruthenia was added on 1 September 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ostland. The source gives only 1942."
+    },
+    "2693262": {
+      "from": "1941-10-20",
+      "because": "The district of Zhytomyr was added on 20 October 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine."
+    },
+    "2693264": {
+      "from": "1941-11-15",
+      "because": "The area up to the Dnieper was added on 15 November 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The districts of Kyiv and Dnipropetrovsk are missing, because the source has them only as they were from September 1942."
     }
   },
   "overlaps": {
     "2695478": {
-      "with": "greece",
+      "with": ["greece"],
       "because": "The source draws central Macedonia with Salonika as Greek and as Bulgarian at the same time. It was the German zone."
+    },
+    "2851156": {
+      "with": [
+        "german-reich",
+        "romania",
+        "reichskommissariat-ostland",
+        "reichskommissariat-ukraine"
+      ],
+      "because": "The source keeps the Soviet Union as it was in law and draws the areas under German and Romanian administration on top of it."
     }
   },
   "handovers": [
@@ -90,7 +119,7 @@
         "en": "German-occupied Denmark"
       },
       "from": "1940-04-09",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
     },
     {
@@ -113,7 +142,7 @@
         "en": "German-occupied Netherlands"
       },
       "from": "1940-05-15",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://de.wikipedia.org/wiki/Reichskommissariat_Niederlande"
     },
     {
@@ -125,7 +154,7 @@
         "en": "German-occupied Norway"
       },
       "from": "1940-06-10",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://de.wikipedia.org/wiki/Norwegen_unter_deutscher_Besatzung"
     },
     {
@@ -150,7 +179,7 @@
         "en": "German-occupied France"
       },
       "from": "1940-06-25",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://www.data.gouv.fr/datasets/ligne-de-demarcation"
     },
     {
@@ -161,7 +190,7 @@
         "en": "German-occupied Guernsey"
       },
       "from": "1940-06-30",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -172,7 +201,7 @@
         "en": "German-occupied Jersey"
       },
       "from": "1940-07-01",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -185,7 +214,7 @@
         "en": "Hungarian-occupied Yugoslavia"
       },
       "from": "1941-04-18",
-      "until": "1941-06-22",
+      "until": "1941-12-14",
       "source": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
     },
     {
@@ -198,7 +227,7 @@
         "en": "Hungarian-occupied Yugoslavia"
       },
       "from": "1941-04-18",
-      "until": "1941-06-22",
+      "until": "1941-12-14",
       "source": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
     },
     {
@@ -241,7 +270,7 @@
         "en": "Italian-occupied Montenegro"
       },
       "from": "1941-06-07",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
     },
     {
@@ -253,7 +282,7 @@
         "en": "Occupied Greece"
       },
       "from": "1941-04-30",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -265,7 +294,7 @@
         "en": "Occupied Crete"
       },
       "from": "1941-06-01",
-      "until": "1941-06-22",
+      "until": "1942-01-08",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     }
   ],
@@ -584,6 +613,41 @@
       "key": "serbia-occupied",
       "de": "Deutsch besetztes Serbien",
       "en": "German-occupied Serbia"
+    },
+    "Q614559": {
+      "key": "reichskommissariat-ostland",
+      "de": "Reichskommissariat Ostland",
+      "en": "Reichskommissariat Ostland"
+    },
+    "Q627353": {
+      "key": "reichskommissariat-ostland",
+      "de": "Reichskommissariat Ostland",
+      "en": "Reichskommissariat Ostland"
+    },
+    "Q2331803": {
+      "key": "reichskommissariat-ostland",
+      "de": "Reichskommissariat Ostland",
+      "en": "Reichskommissariat Ostland"
+    },
+    "Q9101280": {
+      "key": "reichskommissariat-ostland",
+      "de": "Reichskommissariat Ostland",
+      "en": "Reichskommissariat Ostland"
+    },
+    "Q12094658": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2693262": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2693264": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
     }
   }
 }

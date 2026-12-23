@@ -26,16 +26,17 @@ const box = (
   },
 });
 
+const extent = (f: ReturnType<typeof box> | undefined) => {
+  const xs = f?.geometry.coordinates.flat(2).map(([x]) => x ?? 0) ?? [];
+  return [Math.min(...xs), Math.max(...xs)];
+};
+
 describe('handing over an area', () => {
   const features = [
     box('small', [0, 4], '1930', '1939-10-06'),
     box('west', [-4, 0], '1930', null),
     box('east', [3, 9], '1939-10-06', null),
   ];
-  const extent = (f: (typeof features)[number] | undefined) => {
-    const xs = f?.geometry.coordinates.flat(2).map(([x]) => x ?? 0) ?? [];
-    return [Math.min(...xs), Math.max(...xs)];
-  };
   const order = { area: 'small', to: 'west', from: '1939-10-06', until: '1939-10-26', source: 'x' };
 
   it('gives the new owner what nobody else holds', () => {
@@ -84,8 +85,29 @@ describe('two states drawn over each other', () => {
       box('east', [2, 9], '1930', '1941-04-20'),
     ];
     for (const [i, f] of features.entries()) f.properties.source = `https://example.org/${i}`;
-    giveWay(features, '1', 'east');
+    giveWay(features, '1', ['east']);
     const xs = features[1]?.geometry.coordinates.flat(2).map(([x]) => x ?? 0) ?? [];
     expect([Math.min(...xs), Math.max(...xs)]).toEqual([0, 3]);
+  });
+
+  it('gives way anew whenever a neighbour changes', () => {
+    const own = box('own', [0, 9], '1940', '1944');
+    own.properties.source = 'https://www.openhistoricalmap.org/relation/1';
+    const features = [
+      own,
+      box('east', [7, 12], '1941', '1943'),
+      box('west', [-3, 2], '1942', null),
+      box('far', [20, 22], '1939', null),
+    ];
+    giveWay(features, '1', ['east', 'west']);
+    const slices = features
+      .filter((f) => f.properties.entity === 'own')
+      .map((f) => [f.properties.from, f.properties.to, ...extent(f)]);
+    expect(slices).toEqual([
+      ['1940', '1941', 0, 9],
+      ['1941', '1942', 0, 7],
+      ['1942', '1943', 2, 7],
+      ['1943', '1944', 2, 9],
+    ]);
   });
 });
