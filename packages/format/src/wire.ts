@@ -95,6 +95,8 @@ export interface FrontMeta {
   bounds: [number, number, number, number];
   width: number;
   height: number;
+  /** How finely the field counts time. */
+  unitsPerDay: number;
   start: Instant;
   end: Instant;
   theatre: { dataset: string; entities: string[] };

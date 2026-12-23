@@ -103,8 +103,13 @@ export async function build(): Promise<boolean> {
   const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
   for (const { record } of atlas.records) {
     if (!record.components.advance) continue;
-    const { actor, against } = record.components.advance;
-    const colorOf = (id = '') => atlas.presentation.actors[id.replace('state:', '')] ?? '#c0392b';
+    const { actor, against, theatre } = record.components.advance;
+    // An army has the colour of its state on the map.
+    const colorOf = (id = '') => {
+      const key = id.replace('state:', '');
+      const { actors } = atlas.presentation;
+      return actors[key] ?? colors.get(`${theatre.dataset}/${key}`) ?? '#c0392b';
+    };
     const pack = buildFront(
       record,
       territories.rows,

@@ -10,7 +10,7 @@ import {
 } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
-import { buildFront, mercator, reachInOrder, signedDistance, UNITS_PER_DAY } from './front.ts';
+import { buildFront, mercator, reachInOrder, signedDistance } from './front.ts';
 import type { TerritoryRow } from './territories.ts';
 
 const STEP = 360 / 2 ** 22;
@@ -34,7 +34,7 @@ function reader(bytes: Uint8Array) {
       const [x, y] = mercator(place);
       const i = Math.floor(((x - bounds[0]) / (bounds[2] - bounds[0])) * width);
       const j = Math.floor(((y - bounds[1]) / (bounds[3] - bounds[1])) * height);
-      return pack.meta.start + (field[j * width + i] ?? 0) / UNITS_PER_DAY;
+      return pack.meta.start + (field[j * width + i] ?? 0) / pack.meta.unitsPerDay;
     },
   };
 }
@@ -112,6 +112,19 @@ describe('fronts', () => {
     const front = reader(buildFront(campaign({ pockets }), [square], '#fff'));
     expect(front.at([11.5, 51.5])).toBeGreaterThan(parseDate('1939-09-18').earliest);
     expect(front.at([11.5, 51.9])).toBeLessThan(parseDate('1939-09-10').earliest);
+  });
+
+  it('keeps the dates of a campaign that lasts for months', () => {
+    const anchors = [
+      { place: 'A', at: [11, 51.5], t: '1939-09-20' },
+      { place: 'B', at: [12, 51.5], t: '1939-11-20' },
+      { place: 'C', at: [13, 51.5], t: '1940-02-20' },
+    ];
+    const front = reader(
+      buildFront(campaign({ anchors, heldUntil: '1940-03-15' }), [square], '#fff'),
+    );
+    for (const { at, t } of anchors)
+      expect(Math.abs(front.at(at as [number, number]) - parseDate(t).earliest)).toBeLessThan(2);
   });
 
   it('does not cross the limit of advance', () => {
