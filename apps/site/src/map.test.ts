@@ -4,6 +4,7 @@ import {
   alongTheDateLine,
   clip,
   equalEarth,
+  isBeside,
   type Point,
   simplify,
   standalone,
@@ -68,6 +69,27 @@ describe('maps', () => {
       expect(y).toBeLessThanOrEqual(100);
     }
     expect(cut.length).toBeGreaterThanOrEqual(4);
+  });
+
+  it('leaves out only lines of which no part can be seen', () => {
+    const across: Point[] = [
+      [-50, 50],
+      [150, 50],
+    ];
+    const beside: Point[] = [
+      [-50, 50],
+      [-20, 400],
+      [-90, -300],
+    ];
+    // Both ends lie outside, but on different sides. The way between them may cross a corner.
+    const corner: Point[] = [
+      [-50, 50],
+      [50, -50],
+    ];
+    expect(isBeside(across, 100, 100)).toBe(false);
+    expect(isBeside(corner, 100, 100)).toBe(false);
+    expect(isBeside(beside, 100, 100)).toBe(true);
+    expect(clip(beside, 100, 100)).toEqual([]);
   });
 
   it('knows where the sea ends only because the map does', () => {

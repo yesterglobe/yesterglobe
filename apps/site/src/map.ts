@@ -13,6 +13,8 @@ const RAD = Math.PI / 180;
 
 export type Point = [x: number, y: number];
 type Project = (lon: number, lat: number) => Point;
+/** A border on the sheet, by its number. A negative one runs backwards. */
+type Lines = (ref: number) => Point[];
 
 export interface MapExtras {
   /** What the map is about. */
@@ -109,19 +111,7 @@ export class Cartographer {
   #draw(sheet: Sheet, t: Instant, locale: Locale, label: string, extras: MapExtras): string {
     const { width, height, project } = sheet;
     const id = `states-${slug(label)}-${Math.round(t)}`;
-    const arcs = new Map<number, Point[]>();
-    const line = (ref: number): Point[] => {
-      const id = ref < 0 ? ~ref : ref;
-      let points = arcs.get(id);
-      if (!points) {
-        const raw = this.#borders.arc(id);
-        points = [];
-        for (let i = 0; i < raw.length; i += 2) points.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
-        points = simplify(points, 0.45);
-        arcs.set(id, points);
-      }
-      return ref < 0 ? points.toReversed() : points;
-    };
+    const lines = this.#lines(sheet);
     const visible = (points: readonly LonLat[]) => points.some(([x, y]) => !sheet.far(x, y));
 
     const held = this.#borders.at(t);
@@ -131,7 +121,7 @@ export class Cartographer {
       const shape = state.parts
         .filter((part) => visible([this.#borders.pole(part)]))
         .flatMap((part) => this.#borders.rings(part))
-        .map((refs) => path(clip([...refs].flatMap(line), width, height)))
+        .map((refs) => path(clip([...refs].flatMap(lines), width, height)))
         .join('');
       if (!shape) continue;
       const name = escapeHtml(state.entity.name[locale] ?? state.entity.name.en);
@@ -142,13 +132,14 @@ export class Cartographer {
 
     const outline = (ring: LonLat[], fineness: number) =>
       path(
-        clip(
-          simplify(
+        // Cut first: the sea is one long line around the world, and a sheet shows little of it.
+        simplify(
+          clip(
             ring.map(([lon, lat]) => project(lon, lat)),
-            fineness,
+            width,
+            height,
           ),
-          width,
-          height,
+          fineness,
         ),
       );
     const coasts = this.#sea.filter(visible);
@@ -199,9 +190,29 @@ export class Cartographer {
       seam ? `<path class="seam" d="${seam}"/>` : '',
       lakes ? `<path class="sea" d="${lakes}"/>` : '',
       this.#marks(sheet, extras),
-      `<g class="names" aria-hidden="true">${this.#names(sheet, held, locale, extras)}</g>`,
+      `<g class="names" aria-hidden="true">${this.#names(sheet, lines, held, locale, extras)}</g>`,
       '</svg>',
     ].join('');
+  }
+
+  /**
+   * The borders as lines on this sheet. Neighbours share them, so each is made once. Of a line
+   * that lies beside the sheet only the ends count, and most of the world lies beside it.
+   */
+  #lines({ width, height, project }: Sheet): Lines {
+    const drawn = new Map<number, Point[]>();
+    return (ref) => {
+      const id = ref < 0 ? ~ref : ref;
+      let points = drawn.get(id);
+      if (!points) {
+        const raw = this.#borders.arc(id);
+        const all: Point[] = [];
+        for (let i = 0; i < raw.length; i += 2) all.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
+        points = isBeside(all, width, height) ? ends(all) : simplify(all, 0.45);
+        drawn.set(id, points);
+      }
+      return ref < 0 ? points.toReversed() : points;
+    };
   }
 
   /** The outline of the whole world. Outside of it is nothing, not even sea. */
@@ -232,7 +243,7 @@ export class Cartographer {
    * Names where they fit, the largest states first. On a phone the map shrinks and the names
    * have to grow, so only those are kept there that still fit then.
    */
-  #names(sheet: Sheet, held: Holding[], locale: Locale, { at }: MapExtras): string {
+  #names(sheet: Sheet, lines: Lines, held: Holding[], locale: Locale, { at }: MapExtras): string {
     const { width, height, project, far, labels } = sheet;
     const taken: Box[] = [];
     const takenLarge: Box[] = [];
@@ -256,7 +267,7 @@ export class Cartographer {
       const part = seats[Math.max(0, best)];
       if (part === undefined) continue;
       // The middle of a large state may lie outside of the sheet while half of it is on it.
-      const seat = poles[best] ?? this.#middle(part, sheet);
+      const seat = poles[best] ?? this.#middle(part, sheet, lines);
       if (!seat) continue;
       const [x, y] = seat;
       const room = this.#room(part, sheet);
@@ -286,21 +297,18 @@ export class Cartographer {
   }
 
   /** The spot farthest from the borders and from the edges, among those on the sheet. */
-  #middle(part: number, { width, height, project }: Sheet): Point | null {
-    const outline = (this.#borders.rings(part)[0] ?? new Int32Array()).reduce<Point[]>(
-      (points, ref) => {
-        const raw = this.#borders.arc(ref);
-        const line: Point[] = [];
-        for (let i = 0; i < raw.length; i += 2) line.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
-        return points.concat(simplify(ref < 0 ? line.reverse() : line, 3));
-      },
-      [],
+  #middle(part: number, { width, height }: Sheet, lines: Lines): Point | null {
+    const outline = [...(this.#borders.rings(part)[0] ?? [])].flatMap((ref) =>
+      simplify(lines(ref), 3),
     );
     const ring = clip(outline, width, height, 0);
+    if (ring.length < 3) return null;
     let [best, room]: [Point | null, number] = [null, 18];
     for (let x = 20; x < width; x += 20) {
       for (let y = 20; y < height; y += 20) {
-        const space = Math.min(distanceInside(ring, x, y), x / 3, (width - x) / 3);
+        const beside = Math.min(x, width - x) / 3;
+        if (beside <= room) continue;
+        const space = Math.min(distanceInside(ring, x, y), beside);
         if (space > room) [best, room] = [[x, y], space];
       }
     }
@@ -419,6 +427,20 @@ export function simplify(points: Point[], tolerance: number): Point[] {
   }
   return points.filter((_, i) => keep[i]);
 }
+
+/** Whether a line lies completely on one side of the sheet, so that no part of it can be seen. */
+export function isBeside(points: Point[], width: number, height: number, margin = 6): boolean {
+  return (
+    points.every(([x]) => x < -margin) ||
+    points.every(([x]) => x > width + margin) ||
+    points.every(([, y]) => y < -margin) ||
+    points.every(([, y]) => y > height + margin)
+  );
+}
+
+/** First and last point, where other lines go on. */
+const ends = (points: Point[]): Point[] =>
+  points.filter((_, i) => i === 0 || i === points.length - 1);
 
 /** Sutherland and Hodgman: cuts a ring at a frame that lies a little outside of the sheet. */
 export function clip(ring: Point[], width: number, height: number, margin = 6): Point[] {
