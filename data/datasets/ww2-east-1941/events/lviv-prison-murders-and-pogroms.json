@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:lviv-prison-murders-and-pogroms",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Morde und Pogrome in Lwiw",
+    "en": "Murders and pogroms in Lviv"
+  },
+  "summary": {
+    "de": "Der sowjetische Geheimdienst ermordet Tausende Gefangene. Nach dem Einmarsch der Deutschen gibt man den Juden der Stadt die Schuld.",
+    "en": "The Soviet secret police murders thousands of prisoners. After the Germans march in, the Jews of the city are blamed for it."
+  },
+  "time": {
+    "start": "1941-06-30",
+    "end": "1941-07-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q667890",
+    "wikipedia": {
+      "de": "Lemberger Pogrome 1941",
+      "en": "Lviv pogroms (1941)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lviv_pogroms_(1941)",
+      "title": "Wikipedia (en): Lviv pogroms (1941)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/NKVD_prisoner_massacres",
+      "title": "Wikipedia (en): NKVD prisoner massacres"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.0297, 49.8397],
+      "name": {
+        "de": "Lwiw, Ukraine (damals Lwów, deutsch Lemberg)",
+        "en": "Lviv, Ukraine (then Lwów)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vor ihrem Rückzug erschossen Männer des NKWD in den besetzten Gebieten im Westen Tausende politische Gefangene, auch in drei Gefängnissen von Lwiw. Am 30. Juni 1941 kamen deutsche Truppen in die Stadt, und die Leichen wurden gefunden.\n\nDie Deutschen und ukrainische Nationalisten behaupteten, die Juden seien schuld. Jüdische Männer und Frauen wurden durch die Straßen getrieben, geschlagen und gezwungen, die Toten zu bergen. Viele wurden dabei ermordet. An den Pogromen beteiligten sich ukrainische Milizen und Bewohner der Stadt. Ende Juli gab es ein zweites Pogrom.\n\nEinsatzgruppe C, eine deutsche Mordeinheit, erschoss dazu 2.500 bis 3.000 Juden.",
+        "en": "Before they retreated, men of the NKVD shot thousands of political prisoners in the occupied areas in the west, also in three prisons of Lviv. On 30 June 1941 German troops entered the city, and the bodies were found.\n\nThe Germans and Ukrainian nationalists claimed that the Jews were to blame. Jewish men and women were driven through the streets, beaten and forced to recover the dead. Many were murdered in the process. Ukrainian militia and people from the city took part in the pogroms. At the end of July there was a second pogrom.\n\nEinsatzgruppe C, a German murder unit, shot another 2,500 to 3,000 Jews."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2000,
+        "high": 7000,
+        "best": 4000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Bei den Pogromen im Juli ermordete Juden. Die Schätzungen gehen weit auseinander.",
+          "en": "Jews murdered in the pogroms of July. Estimates differ widely."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

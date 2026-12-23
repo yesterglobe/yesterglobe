@@ -299,7 +299,8 @@ const unsnap = (p: readonly number[]): LonLat => [
  * polygon: a colony outside the scope keeps its old row while the motherland is
  * replaced. A polygon that is only touched stays, and the precise one lies on top.
  */
-function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRow[] {
+/** Exported for its test. */
+export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRow[] {
   let result = rows;
   for (const better of [...datasets].sort((a, b) => a.priority - b.priority)) {
     const scope = parseSpan(better.scope.time);
@@ -312,14 +313,19 @@ function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRo
       const [lon, lat] = unsnap(p);
       return lon >= box[0] && lat >= box[1] && lon <= box[2] && lat <= box[3];
     };
+    // Overseas parts of a state are no concern of a dataset about Europe. The Soviet Union is:
+    // most of it lies in Asia, and yet it fills half of the map.
+    const concerns = (p: Polygon) => {
+      const here = share(p, inScope);
+      return here > 0.1 || here * Math.abs(ringArea(p[0] ?? [])) * STEP ** 2 > 100;
+    };
     const own = result
       .filter((r) => r.dataset === better.id)
       .map((r) => ({
         ...r,
         from: Math.max(r.from, start),
         to: Math.min(r.to, end),
-        // Overseas parts of a state are no concern of a dataset about Europe.
-        polygons: r.polygons.filter((p) => share(p, inScope) > 0.1),
+        polygons: r.polygons.filter(concerns),
       }))
       .filter((r) => r.from < r.to && r.polygons.length > 0);
     const weaker = new Set(datasets.filter((d) => d.priority < better.priority).map((d) => d.id));

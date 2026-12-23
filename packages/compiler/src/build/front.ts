@@ -13,8 +13,8 @@ const BANK = 5;
 const FADE = 100;
 /** How far off the line one looks to see from which side the front came, in km. */
 const JUDGE = 22;
-/** One unit of the stored field is a thousandth of a day, about a minute and a half. */
-export const UNITS_PER_DAY = 1000;
+/** At best one unit of the stored field is a thousandth of a day, about a minute and a half. */
+const FINEST = 1000;
 
 interface Point {
   x: number;
@@ -106,6 +106,14 @@ export function buildFront(
     fell: parseDate(p.fell).latest - start,
   }));
 
+  // The field counts to 65,535. A campaign of half a year is stored in steps of a few minutes.
+  const last = Math.max(
+    ...towns.map((town) => town.t),
+    ...halts.map((halt) => halt.from + halt.days),
+    advance.heldUntil ? parseDate(advance.heldUntil).earliest - start : 0,
+  );
+  const unitsPerDay = Math.min(FINEST, Math.floor((NEVER - 1) / (last * 1.1)));
+
   const cellKm = ((east - west) * kmPerUnit) / WIDTH;
   const arrivals = new Float64Array(WIDTH * height);
   for (let j = 0; j < height; j++) {
@@ -114,8 +122,9 @@ export function buildFront(
       let t = Math.max(0, field(x, y));
       if (limit) {
         const beyond = -sign * signedDistance({ x, y }, limit);
-        // A steep ramp instead of a step keeps the line smooth when it is filtered.
-        if (beyond > 0) t += beyond * 2;
+        // A steep ramp instead of a step keeps the line smooth when it is filtered. The longer the
+        // campaign, the steeper, or a front that rests for months would creep across the limit.
+        if (beyond > 0) t += beyond * Math.max(2, last / 10);
       }
       arrivals[j * WIDTH + i] = t;
     }
@@ -138,8 +147,8 @@ export function buildFront(
         // The ring gives way slowly at first and collapses at the end.
         if (d < 1) t = Math.max(t, pocket.fell + (pocket.encircled - pocket.fell) * d ** 4);
       }
-      out[j * WIDTH + i] = Math.min(NEVER - 1, Math.round(t * UNITS_PER_DAY));
-      if (t < 60) end = Math.max(end, t);
+      out[j * WIDTH + i] = Math.min(NEVER - 1, Math.round(t * unitsPerDay));
+      if (t < Math.max(60, last)) end = Math.max(end, t);
     }
   }
 
@@ -150,6 +159,7 @@ export function buildFront(
     bounds,
     width: WIDTH,
     height,
+    unitsPerDay,
     start,
     end: held,
     theatre: { dataset, entities },

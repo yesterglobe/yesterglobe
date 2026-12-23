@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-leningrad",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung von Leningrad",
+    "en": "Siege of Leningrad"
+  },
+  "summary": {
+    "de": "872 Tage lang ist die Stadt eingeschlossen. Die Deutschen wollen sie nicht erobern, sondern aushungern.",
+    "en": "For 872 days the city is cut off. The Germans do not want to conquer it but to starve it."
+  },
+  "time": {
+    "start": "1941-09-08",
+    "end": "1944-01-27"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151860",
+    "wikipedia": {
+      "de": "Leningrader Blockade",
+      "en": "Siege of Leningrad"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+      "title": "Wikipedia (en): Siege of Leningrad"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+      "title": "Wikipedia (en): Road of Life"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Шлиссельбург"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.3158, 59.9391],
+      "name": {
+        "de": "Leningrad (heute Sankt Petersburg), Russland",
+        "en": "Leningrad (now Saint Petersburg), Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 8. September 1941 nahmen die Deutschen Schlisselburg am Ladogasee. Damit war Leningrad auf dem Landweg abgeschnitten. Vor dem Krieg lebten hier mehr als drei Millionen Menschen. Von Norden sperrten finnische Truppen den Weg.\n\nEin deutscher Befehl vom 29. September legte fest, dass man eine Übergabe ablehnen werde. Die Stadt sollte verschwinden. Sie wurde beschossen und ausgehungert.\n\nIm Winter bekamen viele nur noch 125 Gramm Brot am Tag, gestreckt mit Sägemehl. Straßenbahnen fuhren nicht mehr, und es wurde bis zu minus 30 Grad kalt. Im Januar und Februar 1942 starben je etwa 100.000 Menschen. Was an Lebensmitteln kam, kam über den Ladogasee, im Winter über das Eis. Erst im Januar 1944 war die Belagerung zu Ende.",
+        "en": "On 8 September 1941 the Germans took Shlisselburg on Lake Ladoga. That cut Leningrad off by land. Before the war more than three million people lived here. From the north Finnish troops blocked the way.\n\nA German order of 29 September laid down that a surrender would be refused. The city was to disappear. It was shelled and starved.\n\nIn winter many were given only 125 grams of bread a day, stretched with sawdust. The trams no longer ran, and it got as cold as minus 30 degrees Celsius. In January and February 1942 about 100,000 people died each month. What food arrived came across Lake Ladoga, in winter over the ice. The siege did not end until January 1944."
+      },
+      "significance": {
+        "de": "Keine Belagerung der neueren Geschichte forderte so viele Opfer. Manche Historiker nennen sie einen Völkermord.",
+        "en": "No siege in modern history claimed so many lives. Some historians call it a genocide."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 907 Leningradians queueing up for water.jpg",
+        "caption": {
+          "de": "Menschen holen Wasser aus Granattrichtern auf dem Newski-Prospekt, Dezember 1941.",
+          "en": "People fetch water from shell holes on Nevsky Prospect, December 1941."
+        },
+        "credit": "Boris Kudoyarov, RIA Novosti archive, image #907",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "RIAN archive 2153 After bombing.jpg",
+        "caption": {
+          "de": "Menschen verlassen ihre Häuser nach einem Angriff, Dezember 1942.",
+          "en": "People leave their houses after an attack, December 1942."
+        },
+        "credit": "Boris Kudoyarov, RIA Novosti archive, image #2153",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 1500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzung für alle Toten der Belagerung. Andere Angaben sprechen von mehr als einer Million.",
+          "en": "Estimate of all deaths of the siege. Other figures speak of more than one million."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

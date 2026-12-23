@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-lorries-on-the-road-of-life",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die ersten Lastwagen auf der Straße des Lebens",
+    "en": "The first lorries on the Road of Life"
+  },
+  "summary": {
+    "de": "60 Lastwagen fahren im November 1941 über das dünne Eis des Ladogasees. Sie bringen Lebensmittel für das belagerte Leningrad.",
+    "en": "In November 1941 60 lorries drive across the thin ice of Lake Ladoga. They bring food for besieged Leningrad."
+  },
+  "time": {
+    "start": "1941-11-22",
+    "end": "1941-11-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+      "title": "Wikipedia (en): Road of Life"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "trade",
+      "path": [
+        {
+          "t": "1941-11-22T08:00+03:00",
+          "at": [31.6, 60.02],
+          "place": "Kobona",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+              "title": "Wikipedia (en): Road of Life"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-11-22T14:00+03:00",
+          "at": [31.35, 60.03],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+              "title": "Wikipedia (en): Road of Life"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-11-22T20:00+03:00",
+          "at": [31.1, 60.05],
+          "place": "Kokkorewo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+              "title": "Wikipedia (en): Road of Life"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-11-23T06:00+03:00",
+          "at": [30.4, 59.95],
+          "place": "Leningrad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+              "title": "Wikipedia (en): Road of Life"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Weiterfahrt in die Stadt ist geschätzt.",
+            "en": "The onward journey into the city is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:siege-of-leningrad"
+      }
+    ]
+  }
+}

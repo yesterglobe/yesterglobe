@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tikhvin",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Tichwin",
+    "en": "Battle of Tikhvin"
+  },
+  "summary": {
+    "de": "Die Deutschen unterbrechen die letzte Bahnlinie zum Ladogasee. Als die Rote Armee sie zurückerobert, kann Leningrad weiterleben.",
+    "en": "The Germans cut the last railway line to Lake Ladoga. When the Red Army wins it back, Leningrad can live on."
+  },
+  "time": {
+    "start": "1941-10-16",
+    "end": "1941-12-28"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1657889",
+    "wikipedia": {
+      "de": "Schlacht um Tichwin",
+      "en": "Tikhvin Offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tikhvin_Offensive",
+      "title": "Wikipedia (en): Tikhvin Offensive"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Road_of_Life",
+      "title": "Wikipedia (en): Road of Life"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Тихвин"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [33.5117, 59.6442],
+      "name": {
+        "de": "Tichwin, Russland",
+        "en": "Tikhvin, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Alles, was Leningrad noch erreichte, kam mit der Bahn über Tichwin und dann über den Ladogasee. Im Oktober 1941 griff die Heeresgruppe Nord dort an. Sie wollte sich weiter östlich mit den Finnen treffen und den Ring um die Stadt ganz schließen.\n\nIm November fiel Tichwin. In Leningrad wurde das Brot noch knapper. Eilig baute man eine Straße durch die Wälder, um den Ort herum.\n\nDoch die deutschen Divisionen waren zu schwach für die lange Front. Am 9. Dezember nahm die Rote Armee Tichwin zurück. Bis Ende des Monats standen die Deutschen wieder hinter dem Fluss Wolchow.",
+        "en": "Everything that still reached Leningrad came by rail through Tikhvin and then across Lake Ladoga. In October 1941 Army Group North attacked there. It wanted to meet the Finns further east and close the ring around the city completely.\n\nIn November Tikhvin fell. In Leningrad bread became even scarcer. A road through the forests around the town was built in haste.\n\nBut the German divisions were too weak for the long front. On 9 December the Red Army took Tikhvin back. By the end of the month the Germans were behind the river Volkhov again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Volkhov Front Road.JPG",
+        "caption": {
+          "de": "Eine Straße der sowjetischen Wolchow-Front durch Wald und Sumpf.",
+          "en": "A road of the Soviet Volkhov Front through forest and swamp."
+        },
+        "credit": "Kirill Meretskov",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

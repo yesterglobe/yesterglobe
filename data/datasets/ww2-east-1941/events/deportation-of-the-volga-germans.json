@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:deportation-of-the-volga-germans",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Deportation der Wolgadeutschen",
+    "en": "Deportation of the Volga Germans"
+  },
+  "summary": {
+    "de": "Stalin lässt alle Deutschen von der Wolga nach Sibirien und Kasachstan bringen. Ihre Schuld ist allein ihre Herkunft.",
+    "en": "Stalin has all Germans from the Volga taken to Siberia and Kazakhstan. Their only guilt is their origin."
+  },
+  "time": {
+    "start": "1941-08-28",
+    "end": "1941-09-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Volga_Germans",
+      "title": "Wikipedia (en): Volga Germans"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [46.1167, 51.4833],
+      "name": {
+        "de": "Engels an der Wolga, Russland",
+        "en": "Engels on the Volga, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem 18. Jahrhundert lebten Nachkommen deutscher Siedler an der Wolga. Seit 1924 hatten sie eine eigene Republik in der Sowjetunion.\n\nAm 28. August 1941 befahl ein Erlass ihre Umsiedlung. Man unterstellte ihnen, sie könnten den Deutschen helfen. Geheimpolizei und Soldaten holten die Familien ab. Bis Ende September fuhren 151 Züge nach Sibirien und Kasachstan. Aller Besitz blieb zurück, die Republik wurde aufgelöst.\n\nMänner und später auch Frauen mussten in der „Arbeitsarmee“ im Wald und in Bergwerken arbeiten, unter ähnlichen Bedingungen wie in den Straflagern. Sehr viele starben. Ihre Republik bekamen die Überlebenden nie zurück.",
+        "en": "Descendants of German settlers had lived on the Volga since the 18th century. Since 1924 they had had a republic of their own within the Soviet Union.\n\nOn 28 August 1941 a decree ordered their resettlement. They were accused of being ready to help the Germans. Secret police and soldiers came for the families. By the end of September 151 trains had left for Siberia and Kazakhstan. All possessions stayed behind, the republic was dissolved.\n\nMen and later women too had to work in the “labour army” in forests and mines, under conditions like those in the penal camps. Very many died. The survivors never got their republic back."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 950000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Alle Deutschen in der Sowjetunion, die in die Verbannung geschickt wurden, nach sowjetischen Angaben. Die wirkliche Zahl kann höher sein.",
+          "en": "All Germans in the Soviet Union who were sent into exile, according to Soviet figures. The real number may be higher."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

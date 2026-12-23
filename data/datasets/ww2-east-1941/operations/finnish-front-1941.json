@@ -1,0 +1,278 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:finnish-front-1941",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Finnlands Angriff in Karelien",
+    "en": "Finland’s attack in Karelia"
+  },
+  "summary": {
+    "de": "Der finnische Vormarsch in Karelien vom 10. Juli bis zum 6. Dezember 1941, dargestellt als Front aus datierten Orten.",
+    "en": "The Finnish advance in Karelia from 10 July to 6 December 1941, shown as a front derived from dated places."
+  },
+  "time": {
+    "start": "1941-07-10",
+    "end": "1941-12-06"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-16.jpg",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987, map 16: Northern Theater, Winter 1942",
+      "locator": "front line"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/maps/USA-EF-Decision-5.jpg",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987, map 5: Army Group North",
+      "locator": "front line, 1 December"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Continuation_War",
+      "title": "Wikipedia (en): Continuation War"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:finland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:finland",
+      "against": ["state:soviet-union"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["soviet-union"],
+        "at": "1941-06-21",
+        "bbox": [26.5, 59.9, 38.5, 64.3]
+      },
+      "origin": [
+        {
+          "t": "1941-07-10",
+          "line": [
+            [30.482, 64.262],
+            [30.553, 64.132],
+            [30.26, 63.822],
+            [29.972, 63.757],
+            [30.484, 63.467],
+            [31.239, 63.219],
+            [31.587, 62.909],
+            [30.943, 62.306]
+          ]
+        },
+        {
+          "t": "1941-07-31",
+          "line": [[29.245, 61.271], [27.838, 60.578], [27.82, 60.39]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1941-07-17",
+          "at": [31.4833, 61.5667],
+          "place": "Pitkyaranta",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПИТКЯРАНТА"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-14",
+          "at": [29.1308, 60.9508],
+          "place": "Kamennogorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "АНТРЕА (КАМЕННОГОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-15",
+          "at": [30.6667, 61.7],
+          "place": "Sortavala",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СОРТАВАЛА"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-21",
+          "at": [30.1291, 61.0393],
+          "place": "Priozersk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КЕКСГОЛЬМ (ПРИОЗЕРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-21",
+          "at": [32.3667, 62.0833],
+          "place": "Suoyarvi",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СУОЯРВИ"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-21",
+          "at": [28.8583, 61.1083],
+          "place": "Svetogorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЭНСО (СВЕТОГОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-26",
+          "at": [28.5683, 60.6256],
+          "place": "Vysotsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "УУРАС (ВЫСОЦК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-30",
+          "at": [28.7497, 60.7106],
+          "place": "Vyborg",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ВИИПУРИ (ВЫБОРГ)"
+            }
+          ]
+        },
+        {
+          "t": "1941-08-31",
+          "at": [29.7, 60.2],
+          "place": "Zelenogorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ТЕРИОКИ (ЗЕЛЕНОГОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-09-02",
+          "at": [28.6167, 60.3667],
+          "place": "Primorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КОЙВИСТО (ПРИМОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1941-09-06",
+          "at": [32.9667, 60.9833],
+          "place": "Olonets",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ОЛОНЕЦ"
+            }
+          ]
+        },
+        {
+          "t": "1941-10-02",
+          "at": [34.35, 61.7833],
+          "place": "Petrozavodsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПЕТРОЗАВОДСК"
+            }
+          ]
+        },
+        {
+          "t": "1941-11-03",
+          "at": [34.2667, 62.2],
+          "place": "Kondopoga",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КОНДОПОГА"
+            }
+          ]
+        },
+        {
+          "t": "1941-12-06",
+          "at": [34.4569, 62.9171],
+          "place": "Medvezhyegorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МЕДВЕЖЬЕГОРСК"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [31.126, 64.909],
+        [32.628, 64.152],
+        [33.165, 63.828],
+        [34.314, 63.552],
+        [34.65, 63.279],
+        [34.842, 63.008],
+        [34.756, 62.692],
+        [34.825, 62.289],
+        [34.567, 62.108],
+        [34.657, 61.886],
+        [35.152, 61.627],
+        [35.6, 62.6],
+        [35.6, 61.6],
+        [34.576, 61.213],
+        [33.85, 61.085],
+        [33.372, 60.812],
+        [32.819, 60.623],
+        [32.0, 60.6],
+        [31.2, 60.25],
+        [30.8, 60.498],
+        [30.467, 60.425],
+        [30.234, 60.325],
+        [30.1, 60.225],
+        [29.935, 60.131],
+        [29.0, 60.02],
+        [27.0, 59.9]
+      ],
+      "heldUntil": "1942-01-08"
+    }
+  }
+}

@@ -26,8 +26,10 @@ const Config = z.object({
       z.object({ from: z.string().optional(), to: z.string().optional(), because: z.string() }),
     )
     .default({}),
-  /** Relations that reach into a neighbour, by relation id. They give way to it. */
-  overlaps: z.record(z.string(), z.object({ with: z.string(), because: z.string() })).default({}),
+  /** Relations that reach into neighbours, by relation id. They give way to them. */
+  overlaps: z
+    .record(z.string(), z.object({ with: z.array(z.string()), because: z.string() }))
+    .default({}),
   /**
    * Areas that changed hands before the source says who got them, or that were occupied
    * while the source keeps showing the state as it was in law. The new owner gets the
@@ -127,15 +129,17 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
       geometry: { type: 'MultiPolygon', coordinates: polygons },
     });
   }
-  for (const [id, { with: neighbour }] of Object.entries(config.overlaps))
-    giveWay(features, id, neighbour);
+  for (const [id, { with: neighbours }] of Object.entries(config.overlaps))
+    giveWay(features, id, neighbours);
   const outlines = new Map<string, Geom>();
   for (const { within } of config.handovers) {
     if (typeof within !== 'string') continue;
     const { geometry } = JSON.parse(await readFile(path.join(folder, within), 'utf8'));
     outlines.set(within, geometry.coordinates);
   }
-  const result = handOver(features, config.handovers, outlines);
+  const result = handOver(features, config.handovers, outlines).filter(
+    (f) => f.properties.from < config.to,
+  );
   result.sort((a, b) =>
     `${a.properties.entity} ${a.properties.from}`.localeCompare(
       `${b.properties.entity} ${b.properties.from}`,
@@ -154,20 +158,39 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
 
 type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
 
-/** Cuts a relation back to where the neighbour of the same days begins. */
-export function giveWay(features: Shape[], id: string, neighbour: string): void {
+/**
+ * Cuts a relation back to where its neighbours begin. Whenever one of them changes, the
+ * relation gets a new shape from that day on.
+ */
+export function giveWay(features: Shape[], id: string, neighbours: string[]): void {
   const own = features.find((f) => f.properties.source?.endsWith(`/${id}`));
-  const other = features.find(
+  if (!own) throw new Error(`There is no ${id} to give way`);
+  const { from, to } = own.properties;
+  const others = features.filter(
     ({ properties: p }) =>
-      p.entity === neighbour &&
-      own &&
-      p.from <= own.properties.from &&
-      (p.to === null || p.to > own.properties.from),
+      p.entity !== own.properties.entity &&
+      neighbours.includes(p.entity) &&
+      (to === null || p.from < to) &&
+      (p.to === null || p.to > from),
   );
-  if (!own || !other) throw new Error(`${id} has no neighbour ${neighbour}`);
-  own.geometry = shape(
-    difference(own.geometry.coordinates as Geom, other.geometry.coordinates as Geom),
-  );
+  for (const neighbour of neighbours)
+    if (!others.some((f) => f.properties.entity === neighbour))
+      throw new Error(`${id} has no neighbour ${neighbour}`);
+
+  const days = others.flatMap(({ properties: p }) => [p.from, p.to]);
+  const turns = [...new Set([from, ...days.filter((d) => d !== null && d > from)])]
+    .filter((d): d is string => d !== null && (to === null || d < to))
+    .sort();
+  const slices = turns.map((day, i): Shape => {
+    const alive = others.filter(
+      ({ properties: p }) => p.from <= day && (p.to === null || p.to > day),
+    );
+    let rest = own.geometry.coordinates as Geom;
+    for (const other of alive) rest = difference(rest, other.geometry.coordinates as Geom);
+    const properties = { ...own.properties, from: day, to: turns[i + 1] ?? to };
+    return { ...own, properties, geometry: shape(rest) };
+  });
+  features.splice(features.indexOf(own), 1, ...slices);
 }
 
 /** Works through the handovers in order, so that a later one sees the result of those before. */

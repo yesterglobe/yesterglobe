@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:odesa-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Odesa",
+    "en": "Odesa massacre"
+  },
+  "summary": {
+    "de": "Nach einem Anschlag auf ihr Hauptquartier ermorden rumänische Truppen Zehntausende Juden aus Odesa.",
+    "en": "After an attack on their headquarters Romanian troops murder tens of thousands of Jews from Odesa."
+  },
+  "time": {
+    "start": "1941-10-22",
+    "end": "1941-10-24"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q707508",
+    "wikipedia": {
+      "de": "Massaker von Odessa",
+      "en": "1941 Odessa massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1941_Odessa_massacre",
+      "title": "Wikipedia (en): 1941 Odessa massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.6, 46.46],
+      "name": {
+        "de": "Odesa und Dalnyk, Ukraine",
+        "en": "Odesa and Dalnyk, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:romania",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 22. Oktober 1941 zerstörte eine Mine das rumänische Hauptquartier in Odesa. Die Rote Armee hatte sie vor dem Abzug gelegt. 67 Menschen starben, darunter der Kommandant. Die Besatzer gaben Juden und Kommunisten die Schuld.\n\nNoch in der Nacht begannen sie, Menschen zu erschießen und zu erhängen. Am nächsten Tag trieben sie Tausende in den Vorort Dalnyk. Dort sperrten sie sie in Baracken, schossen hinein und zündeten sie an. Beteiligt waren auch deutsche SS und Volksdeutsche aus der Gegend.\n\nIn drei Tagen starben 25.000 bis 34.000 Menschen. Viele der Überlebenden wurden im Winter in Lagern wie Bohdaniwka ermordet.",
+        "en": "On 22 October 1941 a mine destroyed the Romanian headquarters in Odesa. The Red Army had laid it before leaving. 67 people died, among them the commander. The occupiers blamed Jews and Communists.\n\nThat same night they began to shoot and hang people. The next day they drove thousands to the suburb of Dalnyk. There they locked them into barracks, fired into them and set them on fire. German SS and ethnic Germans from the area took part too.\n\nIn three days 25,000 to 34,000 people died. Many of the survivors were murdered during the winter in camps such as Bohdanivka."
+      },
+      "significance": {
+        "de": "In Odesa und im rumänischen Besatzungsgebiet Transnistrien wurden insgesamt weit mehr als 100.000 Juden ermordet.",
+        "en": "In Odesa and in Transnistria, the territory occupied by Romania, well over 100,000 Jews were murdered in all."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Odessa holocaust monument 02.JPG",
+        "caption": {
+          "de": "Mahnmal für die Opfer des Holocaust in Odesa.",
+          "en": "Memorial to the victims of the Holocaust in Odesa."
+        },
+        "credit": "HOBOPOCC",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 25000,
+        "high": 34000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

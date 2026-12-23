@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-odesa-1941",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung von Odesa",
+    "en": "Siege of Odesa"
+  },
+  "summary": {
+    "de": "73 Tage lang hält die Hafenstadt gegen die rumänische Armee stand. Dann räumt die Schwarzmeerflotte sie in der Nacht.",
+    "en": "For 73 days the port holds out against the Romanian army. Then the Black Sea Fleet evacuates it at night."
+  },
+  "time": {
+    "start": "1941-08-08",
+    "end": "1941-10-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q682409",
+    "wikipedia": {
+      "de": "Schlacht um Odessa",
+      "en": "Siege of Odessa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Odessa",
+      "title": "Wikipedia (en): Siege of Odessa"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1941_Odessa_massacre",
+      "title": "Wikipedia (en): 1941 Odessa massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.7233, 46.4825],
+      "name": {
+        "de": "Odesa, Ukraine",
+        "en": "Odesa, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im August 1941 schloss die 4. rumänische Armee Odesa von der Landseite ein. Über das Meer kamen weiter Nachschub und Verstärkung. Vier große Angriffe scheiterten.\n\nRumänien verlor rund 93.000 Mann durch Tod, Verwundung und Krankheit. Die Verluste der Roten Armee werden auf 41.000 bis 60.000 geschätzt.\n\nAls deutsche Truppen auf die Krim vorstießen, brauchte die Sowjetunion die Verteidiger dort. In der Nacht zum 15. Oktober fuhren Schiffe die letzten von ihnen nach Sewastopol. Insgesamt brachte die Flotte 350.000 Soldaten und Zivilisten fort. Am 16. Oktober zogen die Rumänen ein. Zehntausende Juden waren in der Stadt geblieben.",
+        "en": "In August 1941 the Romanian 4th Army closed off Odesa on the landward side. Supplies and reinforcements still came by sea. Four large attacks failed.\n\nRomania lost about 93,000 men killed, wounded and sick. The losses of the Red Army are estimated at 41,000 to 60,000.\n\nWhen German troops pushed towards the Crimea, the Soviet Union needed the defenders there. In the night to 15 October ships took the last of them to Sevastopol. In all the fleet carried away 350,000 soldiers and civilians. On 16 October the Romanians marched in. Tens of thousands of Jews had stayed in the city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Odessa Soviet artillery, 1941.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten an einem Geschütz bei Odesa, 1941.",
+          "en": "Soviet soldiers at a gun near Odesa, 1941."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:romania",
+        "best": 93000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "low": 41000,
+        "high": 60000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

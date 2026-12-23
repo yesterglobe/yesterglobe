@@ -150,6 +150,19 @@ interface Theatre {
   count: number;
 }
 
+/** Of several campaigns at the same time, the one over the largest area counts the days. */
+export function largest<
+  T extends { start: number; end: number; fronts: Pick<FrontMeta, 'bounds'>[] },
+>(theatres: T[], now: number): T | undefined {
+  const size = ({ fronts }: T) => {
+    const [west, north, east, south] = fronts[0]?.bounds ?? [0, 0, 0, 0];
+    return (east - west) * (south - north);
+  };
+  return theatres
+    .filter((t) => now >= t.start && now <= t.end)
+    .sort((a, b) => size(b) - size(a))[0];
+}
+
 /** Moving fronts: where the stored time of arrival equals the current time. */
 export class FrontLayer implements Layer {
   readonly id = 'fronts';
@@ -190,7 +203,8 @@ export class FrontLayer implements Layer {
               : (data[base + i - 1] ?? 0);
           data[base + i] = (before + (delta[i] ?? 0)) & 0xffff;
         }
-        for (let i = 0; i < delta.length; i++) data[base + i] = (data[base + i] ?? 0) / 1000;
+        for (let i = 0; i < delta.length; i++)
+          data[base + i] = (data[base + i] ?? 0) / pack.meta.unitsPerDay;
       });
       return {
         fronts,
@@ -326,7 +340,7 @@ export class FrontLayer implements Layer {
 
   /** "Day 9" of the campaign running now. */
   campaignDay(now: number): number | null {
-    const theatre = this.#theatres.find((t) => now >= t.start && now <= t.end);
+    const theatre = largest(this.#theatres, now);
     if (!theatre) return null;
     const local = (t: number) => {
       const { year, month, day } = toGregorian(t + 1 / 24);

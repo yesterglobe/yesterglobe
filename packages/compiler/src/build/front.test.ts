@@ -10,7 +10,7 @@ import {
 } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
-import { buildFront, mercator, reachInOrder, signedDistance, UNITS_PER_DAY } from './front.ts';
+import { buildFront, mercator, reachInOrder, signedDistance } from './front.ts';
 import type { TerritoryRow } from './territories.ts';
 
 const STEP = 360 / 2 ** 22;
@@ -34,7 +34,7 @@ function reader(bytes: Uint8Array) {
       const [x, y] = mercator(place);
       const i = Math.floor(((x - bounds[0]) / (bounds[2] - bounds[0])) * width);
       const j = Math.floor(((y - bounds[1]) / (bounds[3] - bounds[1])) * height);
-      return pack.meta.start + (field[j * width + i] ?? 0) / UNITS_PER_DAY;
+      return pack.meta.start + (field[j * width + i] ?? 0) / pack.meta.unitsPerDay;
     },
   };
 }
@@ -112,6 +112,19 @@ describe('fronts', () => {
     const front = reader(buildFront(campaign({ pockets }), [square], '#fff'));
     expect(front.at([11.5, 51.5])).toBeGreaterThan(parseDate('1939-09-18').earliest);
     expect(front.at([11.5, 51.9])).toBeLessThan(parseDate('1939-09-10').earliest);
+  });
+
+  it('keeps the dates of a campaign that lasts for months', () => {
+    const anchors = [
+      { place: 'A', at: [11, 51.5], t: '1939-09-20' },
+      { place: 'B', at: [12, 51.5], t: '1939-11-20' },
+      { place: 'C', at: [13, 51.5], t: '1940-02-20' },
+    ];
+    const front = reader(
+      buildFront(campaign({ anchors, heldUntil: '1940-03-15' }), [square], '#fff'),
+    );
+    for (const { at, t } of anchors)
+      expect(Math.abs(front.at(at as [number, number]) - parseDate(t).earliest)).toBeLessThan(2);
   });
 
   it('does not cross the limit of advance', () => {
@@ -245,7 +258,7 @@ describe('fronts', () => {
   });
 });
 
-describe('the campaigns of 1939 and 1940', () => {
+describe('the campaigns of 1939 to 1941', () => {
   const read = (file: string) => JSON.parse(readFileSync(path.join(DATASETS_DIR, file), 'utf8'));
   const borders = read('borders-europe-1936/borders.geojson') as GeoJSON.FeatureCollection<
     GeoJSON.MultiPolygon,
@@ -262,11 +275,8 @@ describe('the campaigns of 1939 and 1940', () => {
     }),
   );
 
-  it.each([
-    'ww2-1939/operations/fall-weiss',
-    'ww2-1939/operations/soviet-invasion-front',
-    'ww2-1940/operations/front-in-the-west-1940',
-  ])('%s meets its documented places', (name) => {
+  /** How many days the front is early or late at each place outside the pockets. */
+  const misses = (name: string) => {
     const record = RecordSchema.parse(read(`${name}.json`)) as AtlasRecord;
     const front = reader(buildFront(record, rows, '#fff'));
     const { anchors = [], pockets = [] } = record.components.advance ?? {};
@@ -275,13 +285,30 @@ describe('the campaigns of 1939 and 1940', () => {
         (p) => Math.hypot((at[0] - p.at[0]) * 69, (at[1] - p.at[1]) * 111) > p.radiusKm,
       ),
     );
-    const misses = free.map(({ place, at, t }) => {
+    return free.map(({ place, at, t }) => {
       const { earliest, latest } = parseDate(t);
       const arrival = front.at(at);
       return { place, days: Math.max(0, earliest - arrival, arrival - latest) };
     });
-    expect(misses.filter((m) => m.days > 1.5)).toEqual([]);
-    const exact = misses.filter((m) => m.days < 0.5).length / misses.length;
-    expect(exact).toBeGreaterThan(0.85);
+  };
+  const within = (all: { days: number }[], days: number) =>
+    all.filter((m) => m.days < days).length / all.length;
+
+  it.each([
+    'ww2-1939/operations/fall-weiss',
+    'ww2-1939/operations/soviet-invasion-front',
+    'ww2-1940/operations/front-in-the-west-1940',
+  ])('%s meets its documented places', { timeout: 60_000 }, (name) => {
+    const all = misses(name);
+    expect(all.filter((m) => m.days > 1.5)).toEqual([]);
+    expect(within(all, 0.5)).toBeGreaterThan(0.85);
+  });
+
+  // Half a year and a thousand kilometres on one raster, so single places come out days apart.
+  it('meets nearly all documented places of 1941 in the east', { timeout: 60_000 }, () => {
+    const all = misses('ww2-east-1941/operations/front-in-the-east-1941');
+    expect(all.length).toBeGreaterThan(400);
+    expect(within(all, 1)).toBeGreaterThan(0.85);
+    expect(within(all, 4)).toBeGreaterThan(0.95);
   });
 });

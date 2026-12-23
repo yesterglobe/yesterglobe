@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-moscow",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Moskau",
+    "en": "Battle of Moscow"
+  },
+  "summary": {
+    "de": "Deutsche Panzer stehen kurz vor der Hauptstadt, es herrscht strenger Frost. Am 5. Dezember greift die Rote Armee an.",
+    "en": "German tanks stand close to the capital, in severe frost. On 5 December the Red Army attacks."
+  },
+  "time": {
+    "start": "1941-10-02",
+    "end": "1942-01-07"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151290",
+    "wikipedia": {
+      "de": "Schlacht um Moskau",
+      "en": "Battle of Moscow"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-3.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 3, p. 66"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+      "title": "Wikipedia (en): Battle of Moscow"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.6173, 55.7558],
+      "name": {
+        "de": "Moskau, Russland",
+        "en": "Moscow, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mitte November 1941 fror der Schlamm, und die Panzer fuhren wieder. Sie kamen bis auf etwa 30 Kilometer an Moskau heran. Aber ihre Truppen waren erschöpft, und warme Kleidung fehlte.\n\nStalin war in der Stadt geblieben. Am 7. November nahm er auf dem Roten Platz eine Parade ab, von der die Soldaten gleich an die Front marschierten. Rund 250.000 Frauen und Jugendliche hoben Gräben aus. Aus Sibirien kamen frische Divisionen.\n\nAm 5. Dezember begann die Gegenoffensive unter General Georgi Schukow. Nach einem Monat waren die Deutschen 100 bis 250 Kilometer zurückgeworfen. Am 19. Dezember machte sich Hitler selbst zum Oberbefehlshaber des Heeres.",
+        "en": "In mid-November 1941 the mud froze, and the tanks drove again. They came to within about 20 miles of Moscow. But their troops were exhausted, and warm clothing was missing.\n\nStalin had stayed in the city. On 7 November he took a parade on Red Square, from which the soldiers marched straight to the front. About 250,000 women and teenagers dug trenches. Fresh divisions came from Siberia.\n\nOn 5 December the counteroffensive began under General Georgy Zhukov. After a month the Germans had been thrown back 60 to 150 miles. On 19 December Hitler made himself commander-in-chief of the army."
+      },
+      "significance": {
+        "de": "Die Schlacht beendete Hitlers Hoffnung auf einen schnellen Sieg. Es wurde ein langer Krieg.",
+        "en": "The battle ended Hitler’s hope of a quick victory. It became a long war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Moscow.jpg",
+        "caption": {
+          "de": "Frauen und ältere Männer graben bei Moskau eine Sperre gegen Panzer, 1941.",
+          "en": "Women and elderly men dig an anti-tank ditch near Moscow, 1941."
+        },
+        "credit": "United States Information Agency",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "RIAN archive 604273 Barricades on city streets.jpg",
+        "caption": {
+          "de": "Barrikaden in Moskau, Oktober 1941.",
+          "en": "Barricades in Moscow, October 1941."
+        },
+        "credit": "Arkady Shaikhet, RIA Novosti archive, image #604273",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

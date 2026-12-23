@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-vyazma-and-bryansk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Doppelschlacht bei Wjasma und Brjansk",
+    "en": "Battle of Vyazma and Bryansk"
+  },
+  "summary": {
+    "de": "Der Angriff auf Moskau beginnt mit zwei riesigen Kesseln. Dann kommt der Regen, und die Wege versinken im Schlamm.",
+    "en": "The attack on Moscow begins with two huge pockets. Then the rain comes, and the roads sink into mud."
+  },
+  "time": {
+    "start": "1941-09-30",
+    "end": "1941-10-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q319488",
+    "wikipedia": {
+      "de": "Doppelschlacht bei Wjasma und Brjansk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-2.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 2, p. 36–40"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Doppelschlacht_bei_Wjasma_und_Brjansk",
+      "title": "Wikipedia (de): Doppelschlacht bei Wjasma und Brjansk"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+      "title": "Wikipedia (en): Battle of Moscow"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.2986, 55.2103],
+      "name": {
+        "de": "Wjasma, Russland",
+        "en": "Vyazma, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende September 1941 begann das „Unternehmen Taifun“, der Angriff auf Moskau. Drei Panzergruppen fuhren um die sowjetischen Armeen herum und trafen sich hinter ihnen, bei Wjasma und bei Brjansk. Die Deutschen meldeten mehr als 660.000 Gefangene, neuere Forschung kommt auf rund 514.000.\n\nHitlers Pressechef verkündete, der Krieg im Osten sei entschieden. In Moskau brach Mitte Oktober Panik aus. Behörden zogen ab, und Tausende flohen.\n\nAm 7. Oktober fiel der erste Schnee und taute wieder. Die Straßen wurden zu Schlamm. Panzer, Lastwagen und Pferde blieben stecken, und die eingeschlossenen Truppen kämpften weiter. Ende Oktober stand der Angriff still.",
+        "en": "At the end of September 1941 Operation Typhoon began, the attack on Moscow. Three panzer groups drove around the Soviet armies and met behind them, near Vyazma and near Bryansk. The Germans reported more than 660,000 prisoners, recent research arrives at about 514,000.\n\nHitler’s press chief announced that the war in the east had been decided. In Moscow panic broke out in mid-October. Government offices left, and thousands fled.\n\nOn 7 October the first snow fell and thawed again. The roads turned to mud. Tanks, lorries and horses got stuck, and the encircled troops fought on. By the end of October the attack had come to a standstill."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1981-149-34A, Russland, Herausziehen eines Autos.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten ziehen ein Auto aus dem Schlamm, November 1941.",
+          "en": "German soldiers pull a car out of the mud, November 1941."
+        },
+        "credit": "Bundesarchiv, Bild 146-1981-149-34A",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "low": 514000,
+        "high": 763000,
+        "best": 514000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Deutsche Zählung: 663.000 bei Wjasma und etwa 100.000 bei Brjansk",
+          "en": "German count: 663,000 near Vyazma and about 100,000 near Bryansk"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

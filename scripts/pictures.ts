@@ -85,6 +85,13 @@ const BALKANS: Scene = {
   zoom: 4.8,
   pitch: 25,
 };
+const EAST: Scene = {
+  t: fromCivil(1941, 11, 30),
+  span: 60,
+  center: [32.5, 54.6],
+  zoom: 4.5,
+  pitch: 25,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -122,6 +129,11 @@ const STORIES = {
     scene: BALKANS,
     de: ['Der Umweg nach Süden', '1941'],
     en: ['The detour to the south', '1941'],
+  },
+  'ww2-to-the-gates-of-moscow': {
+    scene: EAST,
+    de: ['Bis vor Moskau', '1941–1942'],
+    en: ['To the gates of Moscow', '1941–1942'],
   },
 } as const;
 
@@ -189,6 +201,11 @@ function cards(): Map<string, Card> {
     title: l === 'de' ? 'Frühjahr 1941' : 'Spring 1941',
     line: l === 'de' ? 'Balkan, Kreta und Afrika' : 'The Balkans, Crete and Africa',
   }));
+  both('topic-ww2-east-1941', (l) => ({
+    scene: EAST,
+    title: l === 'de' ? 'Überfall auf die Sowjetunion' : 'The invasion of the Soviet Union',
+    line: l === 'de' ? 'Juni 1941 bis Januar 1942' : 'June 1941 to January 1942',
+  }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },
     title: l === 'de' ? 'Die Welt in jedem Jahr' : 'The world in every year',
@@ -252,8 +269,9 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
     },
     { scene, layers },
   );
-  // The shapes are cut in the background, and the relief comes from far away.
-  await page.waitForTimeout(1500);
+  // The shapes are cut in the background, and the relief comes from far away. A front of many
+  // months takes longest.
+  await page.waitForTimeout(scene.span ? 5000 : 1500);
   await page
     .waitForFunction(
       () => (window as unknown as { atlas: Handle }).atlas.map.areTilesLoaded(),
