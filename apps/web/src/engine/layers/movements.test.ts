@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cutAtTheEdge, theShortWay } from './movements.ts';
+import { cutAtTheEdge, paceOf, theShortWay } from './movements.ts';
 
 const way = (...xs: number[]) =>
   theShortWay(xs.map((x, t) => ({ t, m: [x, 0.4] }))).map(({ m }) => Number(m[0].toFixed(3)));
@@ -37,5 +37,18 @@ describe('ways across the date line', () => {
 
   it('stay in one piece everywhere else', () => {
     expect(cutAtTheEdge([1.2, 0.4], [1.3, 0.4])).toHaveLength(1);
+  });
+});
+
+describe('the trail behind a march', () => {
+  it('fades at the same pace for every march of some weeks', () => {
+    expect(paceOf([100, 104, 110])).toBe(1);
+    expect(paceOf([])).toBe(1);
+  });
+
+  it('stays longer when the way took months or years', () => {
+    const [months, years] = [paceOf([-174_000, -173_776]), paceOf([-173_600, -172_610])];
+    expect(months).toBeGreaterThan(5);
+    expect(years).toBeGreaterThan(months);
   });
 });

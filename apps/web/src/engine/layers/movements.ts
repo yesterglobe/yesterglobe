@@ -5,8 +5,8 @@ import { flat, Program, type Rgb, rgb, toMercator } from '../gl.ts';
 import type { Frame, Layer } from '../layer.ts';
 
 type Gl = WebGL2RenderingContext;
-const STRIDE = 14;
-/** Days after which a finished march has left the map. */
+const STRIDE = 15;
+/** Days after which a finished march has left the map. A long voyage takes its time with this too. */
 const LINGER = 5;
 
 const VERTEX = `
@@ -15,7 +15,7 @@ const VERTEX = `
   layout(location = 1) in vec2 a_times;
   layout(location = 2) in vec2 a_lengths;   // along the path, in mercator units
   layout(location = 3) in vec4 a_color;     // rgb, width
-  layout(location = 4) in vec2 a_style;     // dashed, end of the march
+  layout(location = 4) in vec3 a_style;     // dashed, end of the march, its pace
   uniform vec2 u_viewport;
   uniform float u_ratio;
   uniform float u_zoom;
@@ -26,6 +26,7 @@ const VERTEX = `
   flat out vec4 v_color;
   flat out float v_dashed;
   flat out float v_gone;
+  flat out float v_pace;
   void main() {
     vec4 a = projectTile(a_ends.xy);
     vec4 b = projectTile(a_ends.zw);
@@ -36,7 +37,9 @@ const VERTEX = `
     vec4 p = mix(a, b, along);
     // The trail tapers off towards the past.
     float age = max(0.0, u_now - mix(a_times.x, a_times.y, along));
-    float width = a_color.w * u_ratio * clamp(0.55 + (u_zoom - 3.0) * 0.16, 0.35, 1.5) * mix(0.3, 1.0, exp(-age * 0.3));
+    // Dashes are thin already and would be lost on a globe seen from far away.
+    float least = mix(0.35, 0.9, a_style.x);
+    float width = a_color.w * u_ratio * clamp(0.55 + (u_zoom - 3.0) * 0.16, least, 1.5) * mix(0.3, 1.0, exp(-age * 0.3 / a_style.z));
     // A little overlap hides the joints of a bend.
     vec2 offset = vec2(-direction.y, direction.x) * side * width + direction * (along * 2.0 - 1.0) * 0.7;
     p.xy += offset / u_viewport * 2.0 * p.w;
@@ -45,7 +48,8 @@ const VERTEX = `
     v_length = mix(a_lengths.x, a_lengths.y, along);
     v_color = a_color;
     v_dashed = a_style.x;
-    v_gone = smoothstep(1.0, LINGER, u_now - a_style.y);
+    v_pace = a_style.z;
+    v_gone = smoothstep(1.0, LINGER, (u_now - a_style.y) / v_pace);
     gl_Position = p;
   }`;
 
@@ -56,6 +60,7 @@ const FRAGMENT = `
   flat in vec4 v_color;
   flat in float v_dashed;
   flat in float v_gone;
+  flat in float v_pace;
   out vec4 o_color;
   uniform float u_now;
   uniform float u_wall;
@@ -66,7 +71,7 @@ const FRAGMENT = `
     if (age < 0.0 || v_gone >= 1.0) discard;
     float edge = 1.0 - smoothstep(0.86, 1.0, abs(v_side));
     float casing = smoothstep(0.52, 0.68, abs(v_side));
-    float fresh = exp(-age * u_fade);
+    float fresh = exp(-age * u_fade / v_pace);
     float scale = exp2(floor(u_zoom)) * 34.0;
     // Chevrons that travel in the direction of march.
     float wave = fract(v_length * scale - abs(v_side) * 0.35 - u_wall * 0.55);
@@ -126,6 +131,8 @@ interface Track {
   color: Rgb;
   width: number;
   dashed: boolean;
+  /** How slowly the trail fades: 1 for a march of some weeks, more for a voyage of years. */
+  pace: number;
   times: number[];
   points: [number, number][];
   lengths: number[];
@@ -190,6 +197,7 @@ export class MovementLayer implements Layer {
           color: rgb(colors[actor] ?? '#e8e2d2'),
           width: WIDTHS[track.means] ?? 5,
           dashed: track.means === 'naval' || track.means === 'air',
+          pace: paceOf(times),
           points,
           times,
           lengths,
@@ -219,14 +227,14 @@ export class MovementLayer implements Layer {
       gl.bindVertexArray(null);
       return { vao, buffer };
     };
-    ({ vao: this.#ribbonVao, buffer: this.#ribbonBuffer } = layout([4, 2, 2, 4, 2]));
+    ({ vao: this.#ribbonVao, buffer: this.#ribbonBuffer } = layout([4, 2, 2, 4, 3]));
     ({ vao: this.#headVao, buffer: this.#headBuffer } = layout([4, 4]));
   }
 
   update({ now }: Frame): boolean {
-    this.#active = this.#tracks.filter(({ times }) => {
+    this.#active = this.#tracks.filter(({ times, pace }) => {
       const [first = 0, last = 0] = [times[0], times.at(-1)];
-      return now >= first && now <= last + LINGER;
+      return now >= first && now <= last + LINGER * pace;
     });
     this.heads = this.#active.map((t) => ({
       id: t.id,
@@ -256,7 +264,7 @@ export class MovementLayer implements Layer {
     const heads = this.#active.flatMap((t) => {
       const { at, before } = position(t, now);
       const turns = Math.floor(at[0]);
-      const left = Math.min(1, (LINGER - (now - (t.times.at(-1) ?? now))) / (LINGER - 1));
+      const left = Math.min(1, (LINGER - (now - (t.times.at(-1) ?? now)) / t.pace) / (LINGER - 1));
       return [at[0] - turns, at[1], before[0] - turns, before[1], ...t.color, t.width * left];
     });
     common(this.#head);
@@ -269,7 +277,7 @@ export class MovementLayer implements Layer {
 
   #upload(gl: Gl): void {
     const data: number[] = [];
-    for (const { points, times, lengths, color, width, dashed } of this.#tracks) {
+    for (const { points, times, lengths, color, width, dashed, pace } of this.#tracks) {
       const end = (times.at(-1) ?? 0) - this.#base;
       for (let i = 0; i < points.length - 1; i++) {
         const [a, b] = [points[i] as [number, number], points[i + 1] as [number, number]];
@@ -279,7 +287,7 @@ export class MovementLayer implements Layer {
           data.push(...from, ...to);
           data.push(between(times, start) - this.#base, between(times, stop) - this.#base);
           data.push(between(lengths, start), between(lengths, stop));
-          data.push(...color, width, dashed ? 1 : 0, end);
+          data.push(...color, width, dashed ? 1 : 0, end, pace);
         }
       }
     }
@@ -288,6 +296,11 @@ export class MovementLayer implements Layer {
     this.#segments = data.length / STRIDE;
     this.#dirty = false;
   }
+}
+
+/** A trail that fades within days shows a campaign well, but nothing of three years at sea. */
+export function paceOf(times: number[]): number {
+  return Math.max(1, ((times.at(-1) ?? 0) - (times[0] ?? 0)) / 30);
 }
 
 /** Without the part in brackets that tells namesakes apart. */
