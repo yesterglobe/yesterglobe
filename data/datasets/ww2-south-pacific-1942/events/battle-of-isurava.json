@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-isurava",
+  "kind": "event.battle",
+  "title": {
+    "de": "Isurava: vier Tage auf dem Bergpfad",
+    "en": "Isurava: four days on the mountain track"
+  },
+  "summary": {
+    "de": "Müde junge Soldaten halten auf dem Pfad stand, bis Hilfe kommt. Dann müssen alle zurück ins Gebirge.",
+    "en": "Tired young soldiers hold out on the track until help comes. Then everyone has to go back into the mountains."
+  },
+  "time": {
+    "start": "1942-08-26",
+    "end": "1942-08-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q27548777",
+    "wikipedia": {
+      "de": "Gefecht von Isurava",
+      "en": "Battle of Isurava"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Isurava",
+      "title": "Wikipedia (en): Battle of Isurava"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 5, p. 65"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.7356, -8.9862],
+      "name": {
+        "de": "Isurava, Papua",
+        "en": "Isurava, Papua"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das 39. Bataillon war im Juli mit unerfahrenen Männern ins Gebirge gegangen. Ende August stand es bei Isurava, krank und ohne genug Essen. Zwei frische Bataillone kamen gerade noch rechtzeitig, Mann für Mann über den schmalen Pfad.\n\nAm 26. August 1942 griffen die Japaner an. Sie besetzten die Höhen auf beiden Seiten des Tals. Am 29. August brachen sie durch. Bruce Kingsbury lief ihnen mit einem Maschinengewehr entgegen und hielt sie auf, bis ein Schütze ihn tötete. Er bekam nach seinem Tod das Viktoriakreuz.\n\nIn der folgenden Nacht wichen die Australier zurück, erst nur einen Kilometer, dann immer weiter ins Gebirge. 99 von ihnen waren tot, auf der japanischen Seite etwa 140.",
+        "en": "The 39th Battalion had gone into the mountains in July with inexperienced men. At the end of August it stood at Isurava, sick and without enough food. Two fresh battalions came just in time, man by man along the narrow track.\n\nOn 26 August 1942 the Japanese attacked. They took the heights on both sides of the valley. On 29 August they broke through. Bruce Kingsbury ran at them with a machine gun and stopped them until a marksman killed him. After his death he was given the Victoria Cross.\n\nIn the following night the Australians fell back, at first only a kilometre, then further and further into the mountains. 99 of them were dead, on the Japanese side about 140."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kokoda retreat (AWM 013288).jpg",
+        "caption": {
+          "de": "Männer des 39. Bataillons kommen vom Kampf bei Isurava zurück, um September 1942.",
+          "en": "Men of the 39th Battalion return from the fighting at Isurava, around September 1942."
+        },
+        "credit": "Damien Parer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 99,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 140,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:kokoda-track-campaign"
+      }
+    ]
+  }
+}

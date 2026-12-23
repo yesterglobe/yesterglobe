@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-savo-island",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Nacht vor Savo: vier Kreuzer sinken",
+    "en": "The night off Savo: four cruisers sink"
+  },
+  "summary": {
+    "de": "In weniger als einer Stunde zerstören japanische Schiffe vier Kreuzer der Verbündeten. Danach stehen die Soldaten auf Guadalcanal allein.",
+    "en": "In less than an hour Japanese ships destroy four Allied cruisers. After that the soldiers on Guadalcanal are on their own."
+  },
+  "time": "1942-08-09",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700032",
+    "wikipedia": {
+      "de": "Schlacht vor Savo Island",
+      "en": "Battle of Savo Island"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Savo_Island",
+      "title": "Wikipedia (en): Battle of Savo Island"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 3, p. 78–79"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [159.8167, -9.2],
+      "name": {
+        "de": "Meerenge bei Savo",
+        "en": "Strait near Savo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 9. August 1942 fuhr Admiral Mikawa mit sieben Kreuzern und einem Zerstörer in die Meerenge. Flugzeuge hatten ihn am Tag gesehen, aber die Meldungen kamen zu spät oder wurden falsch verstanden. Die Wachen waren müde und die Schiffe geteilt.\n\nSeine Besatzungen hatten den Kampf bei Nacht jahrelang geübt. Die Quincy, die Vincennes, die Astoria und die australische Canberra gingen verloren. 1.077 Menschen starben, auf der japanischen Seite 58.\n\nDann drehte Mikawa um, weil er bei Tag Flugzeuge fürchtete. Die Frachter mit den Vorräten ließ er liegen. Trotzdem fuhren sie noch am selben Tag ab, mit mehr als der Hälfte der Ladung an Bord. Es war eine der schwersten Niederlagen der amerikanischen Marine.",
+        "en": "In the night to 9 August 1942 Admiral Mikawa sailed into the strait with seven cruisers and one destroyer. Aircraft had seen him during the day, but the reports came too late or were misunderstood. The watches were tired and the ships divided.\n\nHis crews had practised fighting at night for years. The Quincy, the Vincennes, the Astoria and the Australian Canberra were lost. 1,077 people died, on the Japanese side 58.\n\nThen Mikawa turned back because he feared aircraft in daylight. He left the freighters with the supplies untouched. Even so they left on the same day, with more than half of the cargo on board. It was one of the worst defeats of the American navy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "USS Quincy (CA-39) under fire during the Battle of Savo Island on 9 August 1942 (NH 50346).jpg",
+        "caption": {
+          "de": "Der Kreuzer Quincy brennt im Licht japanischer Scheinwerfer, 9. August 1942. Aufgenommen von einem japanischen Schiff.",
+          "en": "The cruiser Quincy burns in the light of Japanese searchlights, 9 August 1942. Taken from a Japanese ship."
+        },
+        "credit": "Imperial Japanese Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sinking HMAS Canberra (D33) with US destroyers on 9 August 1942.jpg",
+        "caption": {
+          "de": "Zerstörer holen die Besatzung vom sinkenden australischen Kreuzer Canberra, 9. August 1942.",
+          "en": "Destroyers take the crew off the sinking Australian cruiser Canberra, 9 August 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1077,
+        "confidence": "documented",
+        "note": {
+          "de": "Auf den Schiffen der Verbündeten.",
+          "en": "On the Allied ships."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 58,
+        "confidence": "documented"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

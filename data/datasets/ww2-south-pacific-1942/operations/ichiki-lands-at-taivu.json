@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ichiki-lands-at-taivu",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der erste „Tokyo Express“",
+    "en": "The first “Tokyo Express”"
+  },
+  "summary": {
+    "de": "Sechs Zerstörer bringen Oberst Ichiki und 916 Mann von Truk nach Guadalcanal. Auf den Rest seines Regiments wartet er nicht.",
+    "en": "Six destroyers take Colonel Ichiki and 916 men from Truk to Guadalcanal. He does not wait for the rest of his regiment."
+  },
+  "time": {
+    "start": "1942-08-16",
+    "end": "1942-08-19"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Tenaru",
+      "title": "Wikipedia (en): Battle of the Tenaru"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-4.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 4, p. 95"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-08-16T05:00+10:00",
+          "at": [151.735, 7.3],
+          "place": "Truk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_Tenaru",
+              "title": "Wikipedia (en): Battle of the Tenaru"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-08-17T12:00+10:00",
+          "at": [154.8, 0.5],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-18T10:00+11:00",
+          "at": [158.6, -6.2],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-18T20:00+11:00",
+          "at": [160.45, -8.0],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-19T01:00+11:00",
+          "at": [160.41, -9.39],
+          "place": "Taivu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_Tenaru",
+              "title": "Wikipedia (en): Battle of the Tenaru"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-tenaru"
+      }
+    ]
+  }
+}

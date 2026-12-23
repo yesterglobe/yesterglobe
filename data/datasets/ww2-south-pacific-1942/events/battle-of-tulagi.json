@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tulagi",
+  "kind": "event.battle",
+  "title": {
+    "de": "Tulagi und die kleinen Inseln daneben",
+    "en": "Tulagi and the small islands next to it"
+  },
+  "summary": {
+    "de": "Auf der anderen Seite der Meerenge wird vom ersten Tag an gekämpft. In Höhlen wehren sich die Japaner fast bis zum letzten Mann.",
+    "en": "On the other side of the strait there is fighting from the first day. In caves the Japanese resist almost to the last man."
+  },
+  "time": {
+    "start": "1942-08-07",
+    "end": "1942-08-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1497996",
+    "wikipedia": {
+      "de": "Gefechte um Tulagi und Gavutu-Tanambogo",
+      "en": "Battle of Tulagi and Gavutu–Tanambogo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 3, p. 67–75"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tulagi_and_Gavutu–Tanambogo",
+      "title": "Wikipedia (en): Battle of Tulagi and Gavutu–Tanambogo"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.1489, -9.1072],
+      "name": {
+        "de": "Tulagi, Salomonen",
+        "en": "Tulagi, Solomon Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf der kleinen Insel Tulagi saß die britische Verwaltung der Salomonen, bis die Japaner im Mai 1942 kamen. Daneben, auf Gavutu und Tanambogo, lagen ihre Wasserflugzeuge.\n\nWährend auf Guadalcanal niemand schoss, trafen die Marineinfanteristen hier auf Soldaten in Höhlen und Erdlöchern. In der ersten Nacht griffen die Japaner fünfmal an. Auf Tanambogo scheiterte die erste Landung. Erst am 8. August war die Insel genommen, am 9. August war es überall ruhig.\n\nEtwa 1.500 Menschen waren auf der japanischen Seite, nur 23 wurden gefangen. Die Amerikaner verloren mehr als hundert Mann. Hier lernten sie, wie teuer jede weitere Insel werden würde.",
+        "en": "The British administration of the Solomon Islands sat on the small island of Tulagi until the Japanese came in May 1942. Next to it, on Gavutu and Tanambogo, lay their seaplanes.\n\nWhile nobody fired on Guadalcanal, here the marines met soldiers in caves and dugouts. In the first night the Japanese attacked five times. On Tanambogo the first landing failed. Only on 8 August was the island taken, on 9 August all was quiet.\n\nAbout 1,500 people were on the Japanese side, only 23 were captured. The Americans lost more than a hundred men. Here they learned how costly every further island would be."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "TulagiBeachBlue.jpg",
+        "caption": {
+          "de": "Landung auf Tulagi, 7. August 1942.",
+          "en": "Landing on Tulagi, 7 August 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 144,
+        "high": 248,
+        "confidence": "disputed",
+        "note": {
+          "de": "144 nach der Geschichte der Armee, 248 nach Wikipedia.",
+          "en": "144 according to the army history, 248 according to Wikipedia."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 1500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

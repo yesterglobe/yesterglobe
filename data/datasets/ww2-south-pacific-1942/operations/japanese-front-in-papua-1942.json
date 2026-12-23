@@ -1,0 +1,300 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-front-in-papua-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der japanische Vorstoß auf dem Kokoda-Pfad",
+    "en": "The Japanese advance on the Kokoda Track"
+  },
+  "summary": {
+    "de": "Von der Nordküste Papuas steigen japanische Truppen ins Gebirge. Nach acht Wochen stehen sie 50 Kilometer vor Port Moresby.",
+    "en": "From the north coast of Papua Japanese troops climb into the mountains. After eight weeks they stand 50 kilometres from Port Moresby."
+  },
+  "time": {
+    "start": "1942-07-21",
+    "end": "1942-09-16"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 5"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 6"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+      "title": "Wikipedia (en): Kokoda Track campaign"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+      "title": "Natural Earth, 1:10m Ocean, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Kokoda-Pfad war an den meisten Stellen so schmal, dass Soldaten hintereinander gehen mussten. Links und rechts davon stand niemand. Die gezeigte Fläche ist deshalb nur ein grober Streifen um den Weg.",
+        "en": "In most places the Kokoda Track was so narrow that soldiers had to walk one behind the other. Nobody stood to the left or right of it. The area shown is therefore only a rough strip around the path."
+      }
+    },
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:australia"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["australian-new-guinea"],
+        "at": "1942-01-01",
+        "bbox": [147.05, -9.75, 148.9, -8.3]
+      },
+      "origin": [
+        {
+          "t": "1942-07-21T18:00+10:00",
+          "line": [[148.24, -8.59], [148.3, -8.61], [148.36, -8.63]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-07-22",
+          "at": [148.4, -8.6667],
+          "place": "Buna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 5, p. 56"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-07-22",
+          "at": [148.2667, -8.6],
+          "place": "Gona",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 5, p. 56"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-07-23",
+          "at": [148.0616, -8.8301],
+          "place": "Awala",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 5, p. 63"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-07-24",
+          "at": [147.9817, -8.9058],
+          "place": "Wairopi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-07-29",
+          "at": [147.7375, -8.8778],
+          "place": "Kokoda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "note": {
+            "de": "Am 8. August nahm eine australische Kompanie Kokoda noch einmal für einen Tag.",
+            "en": "On 8 August an Australian company took Kokoda again for one day."
+          }
+        },
+        {
+          "t": "1942-08-30",
+          "at": [147.7333, -9.0],
+          "place": "Isurava",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Isurava",
+              "title": "Wikipedia (en): Battle of Isurava"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-08-31",
+          "at": [147.7376, -9.0057],
+          "place": "Alola",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Isurava",
+              "title": "Wikipedia (en): Battle of Isurava"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-09-06",
+          "at": [147.6693, -9.1359],
+          "place": "Kagi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 6, p. 89"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-09-08",
+          "at": [147.66, -9.1557],
+          "place": "Efogi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 6, p. 95"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-09-16",
+          "at": [147.5167, -9.2833],
+          "place": "Ioribaiwa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 6, p. 96"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-07-30",
+          "until": "1942-08-26",
+          "line": [[147.6, -8.96], [147.7, -8.95], [147.78, -8.95], [147.88, -8.97]],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 5"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "note": {
+            "de": "Vier Wochen lang hielten australische Milizsoldaten den Weg südlich von Kokoda. Der Verlauf der Linie ist geschätzt.",
+            "en": "For four weeks Australian militia soldiers held the way south of Kokoda. The course of the line is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [148.36, -8.36],
+        [148.17, -8.5],
+        [148.07, -8.7],
+        [147.9, -8.78],
+        [147.7, -8.8],
+        [147.62, -8.9],
+        [147.6, -9.02],
+        [147.52, -9.12],
+        [147.42, -9.22],
+        [147.4, -9.33],
+        [147.5, -9.37],
+        [147.6, -9.34],
+        [147.7, -9.24],
+        [147.79, -9.12],
+        [147.86, -9.0],
+        [148.0, -9.0],
+        [148.15, -8.92],
+        [148.3, -8.83],
+        [148.42, -8.77],
+        [148.5, -8.7],
+        [148.6, -8.6]
+      ],
+      "heldUntil": "1943-01-23",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:kokoda-track-campaign"
+      }
+    ]
+  }
+}

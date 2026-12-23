@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:naval-battle-of-guadalcanal",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Drei Nächte entscheiden über Guadalcanal",
+    "en": "Three nights decide over Guadalcanal"
+  },
+  "summary": {
+    "de": "In völliger Dunkelheit schießen Schiffe aus nächster Nähe aufeinander. Danach kommt Japans großer Geleitzug nicht mehr durch.",
+    "en": "In complete darkness ships fire at each other at close range. After that Japan’s great convoy no longer gets through."
+  },
+  "time": {
+    "start": "1942-11-12",
+    "end": "1942-11-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696438",
+    "wikipedia": {
+      "de": "Seeschlacht von Guadalcanal",
+      "en": "Naval Battle of Guadalcanal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+      "title": "Wikipedia (en): Naval Battle of Guadalcanal"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 7, p. 186–188"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sullivan_brothers",
+      "title": "Wikipedia (en): Sullivan brothers"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [159.895, -9.1861],
+      "name": {
+        "de": "Meerenge bei Savo",
+        "en": "Strait near Savo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Elf Transporter sollten 10.000 Soldaten bringen. Vorher sollten zwei Schlachtschiffe den Flugplatz zerstören. In der Nacht zum 13. November 1942 stießen sie auf viel kleinere amerikanische Schiffe. Jemand verglich es mit einer Schlägerei in einer Kneipe, in der das Licht ausgeschossen wurde. Zwei amerikanische Admirale fielen. Das Schlachtschiff Hiei konnte nicht mehr steuern und sank am Abend darauf.\n\nAuf der Rückfahrt traf ein Torpedo die Juneau. Etwa hundert Mann trieben im Wasser. Eine Meldung ging unter, und erst nach acht Tagen kam Hilfe. Zehn lebten noch. Unter den Toten waren fünf Brüder aus Iowa, die Sullivans.\n\nFlugzeuge versenkten sieben der Transporter. In der letzten Nacht sank auch die Kirishima. Etwa 4.000 Soldaten erreichten die Insel, fast ohne Essen.",
+        "en": "Eleven transports were to bring 10,000 soldiers. Before that two battleships were to destroy the airfield. In the night to 13 November 1942 they ran into much smaller American ships. Someone compared it to a brawl in a bar where the lights had been shot out. Two American admirals were killed. The battleship Hiei could no longer steer and sank the following evening.\n\nOn the way back a torpedo hit the Juneau. About a hundred men drifted in the water. A message got lost, and help came only after eight days. Ten were still alive. Among the dead were five brothers from Iowa, the Sullivans.\n\nAircraft sank seven of the transports. In the last night the Kirishima sank as well. About 4,000 soldiers reached the island, almost without food."
+      },
+      "significance": {
+        "de": "Es war Japans letzter großer Versuch, Guadalcanal zurückzuholen. Einen Monat später beschloss es den Rückzug.",
+        "en": "It was Japan’s last great attempt to win Guadalcanal back. A month later it decided to withdraw."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hirokawa Maru and Kinugawa Maru burning Guadalcanal 15 Nov 1942.jpg",
+        "caption": {
+          "de": "Zwei japanische Transporter brennen am Strand von Guadalcanal, 15. November 1942.",
+          "en": "Two Japanese transports burn on the beach of Guadalcanal, 15 November 1942."
+        },
+        "credit": "Australian armed forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sullivanbrothers.jpg",
+        "caption": {
+          "de": "Die Brüder Joseph, Francis, Albert, Madison und George Sullivan auf der Juneau, 14. Februar 1942.",
+          "en": "The brothers Joseph, Francis, Albert, Madison and George Sullivan on the Juneau, 14 February 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1732,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 1900,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ohne die Toten auf den Transportern.",
+          "en": "Without the dead on the transports."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

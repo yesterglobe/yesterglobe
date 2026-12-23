@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:destroyers-evacuate-guadalcanal",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die letzte Fahrt des „Tokyo Express“",
+    "en": "The last run of the “Tokyo Express”"
+  },
+  "summary": {
+    "de": "In der dritten Nacht holen Zerstörer noch einmal 1.972 Mann. Am Morgen sind sie wieder bei Bougainville.",
+    "en": "In the third night destroyers fetch another 1,972 men. In the morning they are back at Bougainville."
+  },
+  "time": {
+    "start": "1943-02-07",
+    "end": "1943-02-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+      "title": "Wikipedia (en): Operation Ke"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1943-02-07T12:00+11:00",
+          "at": [155.9, -7.05],
+          "place": "Shortland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+              "title": "Wikipedia (en): Operation Ke"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-02-07T18:00+11:00",
+          "at": [157.6, -8.75],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1943-02-07T22:30+11:00",
+          "at": [159.62, -9.25],
+          "place": "Cape Esperance",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+              "title": "Wikipedia (en): Operation Ke"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-02-08T01:32+11:00",
+          "at": [159.62, -9.25],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+              "title": "Wikipedia (en): Operation Ke"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-08T06:00+11:00",
+          "at": [157.6, -8.75],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1943-02-08T10:00+11:00",
+          "at": [155.9, -7.05],
+          "place": "Shortland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+              "title": "Wikipedia (en): Operation Ke"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:evacuation-of-guadalcanal"
+      }
+    ]
+  }
+}

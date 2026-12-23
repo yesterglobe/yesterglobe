@@ -1,0 +1,241 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-front-on-guadalcanal-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Japaner an der Nordküste von Guadalcanal",
+    "en": "The Japanese on the north coast of Guadalcanal"
+  },
+  "summary": {
+    "de": "Im Juli 1942 beginnt Japan auf Guadalcanal einen Flugplatz zu bauen. Nach der amerikanischen Landung kommen Truppen nachts per Schiff.",
+    "en": "In July 1942 Japan starts to build an airfield on Guadalcanal. After the American landing troops arrive at night by ship."
+  },
+  "time": {
+    "start": "1942-07-06",
+    "end": "1942-10-15"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 1"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-5.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 5"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+      "title": "Wikipedia (en): Guadalcanal campaign"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+      "title": "Natural Earth, 1:10m Ocean, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan hielt nur einen Streifen an der Nordküste. Auf dem Rest der Insel blieben die Bewohner, und Beobachter der Briten meldeten jede Bewegung. Die Grenze der Fläche ist geschätzt.",
+        "en": "Japan held only a strip on the north coast. The islanders remained on the rest of the island, and British observers reported every movement. The border of the area is estimated."
+      }
+    },
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:united-kingdom"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["solomon-islands"],
+        "at": "1942-01-01",
+        "bbox": [159.45, -9.8, 160.65, -9.215]
+      },
+      "origin": [
+        {
+          "t": "1942-07-06",
+          "line": [[160.02, -9.42], [160.02, -9.49]]
+        },
+        {
+          "t": "1942-07-06",
+          "line": [[160.055, -9.42], [160.055, -9.485]]
+        },
+        {
+          "t": "1942-08-09",
+          "line": [[159.914, -9.425], [159.888, -9.465]]
+        },
+        {
+          "t": "1942-08-18T22:00+11:00",
+          "line": [[160.3, -9.42], [160.3, -9.468]]
+        },
+        {
+          "t": "1942-08-19",
+          "line": [[160.36, -9.42], [160.36, -9.465]]
+        },
+        {
+          "t": "1942-08-19",
+          "line": [[160.2, -9.42], [160.2, -9.465]]
+        },
+        {
+          "t": "1942-09-05",
+          "line": [[159.865, -9.367], [159.822, -9.392]]
+        },
+        {
+          "t": "1942-10-05",
+          "line": [[159.7, -9.25], [159.72, -9.305]]
+        },
+        {
+          "t": "1942-10-10",
+          "line": [[159.6, -9.34], [159.63, -9.375]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-07-06",
+          "at": [160.0333, -9.4167],
+          "place": "Lunga",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+              "title": "Wikipedia (en): Guadalcanal campaign"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 1"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-07-08",
+          "at": [160.0547, -9.4281],
+          "place": "Henderson Field",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+              "title": "Wikipedia (en): Guadalcanal campaign"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 1"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-08-09",
+          "at": [159.9144, -9.4272],
+          "place": "Kokumbona",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+              "title": "Wikipedia (en): Guadalcanal campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-08-19",
+          "at": [160.215, -9.4206],
+          "place": "Tetere",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-4.html",
+              "title": "Frank O. Hough et al.: Pearl Harbor to Guadalcanal, History of U.S. Marine Corps Operations in World War II, vol. 1, 1958",
+              "locator": "part VI, ch. 4"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-09-05",
+          "at": [159.8642, -9.3681],
+          "place": "Tassafaronga",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-5.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 5"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-05",
+          "at": [159.7, -9.25],
+          "place": "Cape Esperance",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+              "title": "Wikipedia (en): Guadalcanal campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ],
+      "halts": [],
+      "limit": [
+        [159.53, -9.375],
+        [159.62, -9.38],
+        [159.68, -9.335],
+        [159.72, -9.305],
+        [159.77, -9.335],
+        [159.82, -9.39],
+        [159.855, -9.43],
+        [159.89, -9.465],
+        [159.935, -9.487],
+        [159.98, -9.502],
+        [160.05, -9.49],
+        [160.15, -9.465],
+        [160.25, -9.465],
+        [160.35, -9.47],
+        [160.43, -9.44],
+        [160.47, -9.38]
+      ],
+      "heldUntil": "1943-02-09",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-santa-cruz-islands",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Santa Cruz: ein Sieg, der zu viel kostet",
+    "en": "Santa Cruz: a victory that costs too much"
+  },
+  "summary": {
+    "de": "Japan versenkt den Träger Hornet. Aber es verliert viele erfahrene Flieger, die es nicht ersetzen kann.",
+    "en": "Japan sinks the carrier Hornet. But it loses many experienced airmen whom it cannot replace."
+  },
+  "time": "1942-10-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q699669",
+    "wikipedia": {
+      "de": "Schlacht bei den Santa-Cruz-Inseln",
+      "en": "Battle of the Santa Cruz Islands"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Santa_Cruz_Islands",
+      "title": "Wikipedia (en): Battle of the Santa Cruz Islands"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [166.7167, -8.6333],
+      "name": {
+        "de": "Wo die Hornet sank",
+        "en": "Where the Hornet sank"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Während an Land noch gekämpft wurde, suchte die japanische Flotte die amerikanischen Träger. Am Morgen des 26. Oktober 1942 fanden sich beide fast zur selben Zeit.\n\nDie Hornet wurde von Bomben und Torpedos getroffen und sank in der Nacht. Mit ihr hatten im April die Flugzeuge Tokio angegriffen. Die Enterprise war schwer beschädigt. An ihrem Deck hing danach ein Schild: „Enterprise gegen Japan“.\n\nAuch zwei japanische Träger waren beschädigt. Schlimmer war etwas anderes: 148 Flieger kamen nicht zurück, viele von ihnen mit jahrelanger Erfahrung. Auf der amerikanischen Seite waren es 22.",
+        "en": "While fighting was still going on ashore, the Japanese fleet was looking for the American carriers. On the morning of 26 October 1942 both found each other at almost the same time.\n\nThe Hornet was hit by bombs and torpedoes and sank in the night. In April aircraft from her had attacked Tokyo. The Enterprise was badly damaged. Afterwards a sign hung on her deck: “Enterprise vs Japan”.\n\nTwo Japanese carriers were damaged as well. Something else was worse: 148 airmen did not come back, many of them with years of experience. On the American side it was 22."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese aircraft attack USS Hornet (CV-8) during the Battle of the Santa Cruz Islands on 26 October 1942 (80-G-33947).jpg",
+        "caption": {
+          "de": "Ein japanisches Flugzeug stürzt auf den Flugzeugträger Hornet zu, 26. Oktober 1942.",
+          "en": "A Japanese aircraft dives towards the aircraft carrier Hornet, 26 October 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 266,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 400,
+        "high": 500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

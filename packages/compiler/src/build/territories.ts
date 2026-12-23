@@ -294,10 +294,14 @@ const unsnap = (p: readonly number[]): LonLat => [
   (p[1] ?? 0) * STEP - 90,
 ];
 
+/** What counts as an island next to a more precise one, in square degrees. */
+const ISLAND = 1;
+
 /**
  * Inside the scope of a more precise dataset, coarser ones give way. Work goes by
  * polygon: a colony outside the scope keeps its old row while the motherland is
- * replaced. A polygon that is only touched stays, and the precise one lies on top.
+ * replaced. A polygon that is only touched stays, and the precise one lies on top. Not so an
+ * island: drawn roughly, it covers less than half of itself and would show around the precise one.
  */
 /** Exported for its test. */
 export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRow[] {
@@ -338,7 +342,10 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
     const others = result.flatMap((row): TerritoryRow[] => {
       if (row.dataset === better.id) return [];
       if (!weaker.has(row.dataset) || row.to <= start || row.from >= end) return [row];
-      const covered = row.polygons.map((polygon) => share(polygon, isCovered) > 0.5);
+      const covered = row.polygons.map((polygon) => {
+        const small = Math.abs(ringArea(polygon[0] ?? [])) * STEP ** 2 < ISLAND;
+        return share(polygon, isCovered) > (small ? 0.1 : 0.5);
+      });
       if (!covered.includes(true)) return [row];
       const area = (keep: boolean) =>
         row.polygons.reduce(

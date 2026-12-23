@@ -98,6 +98,13 @@ const STALINGRAD: Scene = {
   center: [40.2, 48.7],
   zoom: 5.9,
 };
+const SOLOMONS: Scene = {
+  t: fromCivil(1942, 9, 8),
+  span: 60,
+  center: [153.6, -8.2],
+  zoom: 5.6,
+  pitch: 20,
+};
 const DESERT: Scene = {
   t: fromCivil(1942, 7, 2),
   span: 60,
@@ -169,6 +176,11 @@ const STORIES = {
     scene: DESERT,
     de: ['Krieg in der Wüste', '1941–1943'],
     en: ['War in the desert', '1941–1943'],
+  },
+  'ww2-turn-in-the-south-pacific': {
+    scene: SOLOMONS,
+    de: ['Die Wende im Südpazifik', '1942–1943'],
+    en: ['The turn in the South Pacific', '1942–1943'],
   },
 } as const;
 
@@ -255,6 +267,11 @@ function cards(): Map<string, Card> {
     scene: DESERT,
     title: l === 'de' ? 'Krieg am Mittelmeer' : 'War on the Mediterranean',
     line: l === 'de' ? 'Von Tobruk bis Tunis, 1941–1943' : 'From Tobruk to Tunis, 1941–1943',
+  }));
+  both('topic-ww2-south-pacific-1942', (l) => ({
+    scene: SOLOMONS,
+    title: l === 'de' ? 'Guadalcanal und Neuguinea' : 'Guadalcanal and New Guinea',
+    line: '1942–1943',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

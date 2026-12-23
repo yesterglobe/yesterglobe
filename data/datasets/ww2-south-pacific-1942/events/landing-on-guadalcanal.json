@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-on-guadalcanal",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Landung auf Guadalcanal",
+    "en": "The landing on Guadalcanal"
+  },
+  "summary": {
+    "de": "Am Strand wartet niemand. Am Tag darauf gehört den Amerikanern der Flugplatz, samt Reis, Lastwagen und Baumaschinen der Japaner.",
+    "en": "Nobody is waiting on the beach. The next day the Americans own the airfield, with the rice, trucks and machines of the Japanese."
+  },
+  "time": {
+    "start": "1942-08-07",
+    "end": "1942-08-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 3, p. 60–75"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+      "title": "Wikipedia (en): Guadalcanal campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.09, -9.4167],
+      "name": {
+        "de": "Strand östlich des Lunga",
+        "en": "Beach east of the Lunga"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 7. August 1942 fuhr eine Flotte unbemerkt um die Insel herum. Wolken und Dunst hatten sie vor Suchflugzeugen versteckt. Um 9:10 Uhr gingen die ersten Marineinfanteristen an Land. Es fiel kein Schuss.\n\nIm Lager am Fluss Lunga lebten 430 japanische Matrosen und 1.700 Arbeiter. Viele der Arbeiter kamen aus Korea und waren zu diesem Dienst gezwungen worden. Als die Schiffe schossen, flohen alle nach Westen. Am 8. August um 16 Uhr stand das erste Bataillon auf der fast fertigen Landebahn.\n\nBis zum 9. August waren 10.900 Mann an Land. Doch die Schiffe fuhren früher ab als geplant, und mit ihnen ein großer Teil der Vorräte.",
+        "en": "In the night to 7 August 1942 a fleet sailed around the island unnoticed. Cloud and haze had hidden it from search aircraft. At 9:10 the first marines went ashore. Not a shot was fired.\n\nIn the camp at the Lunga river lived 430 Japanese sailors and 1,700 labourers. Many of the labourers came from Korea and had been forced into this service. When the ships opened fire, everyone fled to the west. On 8 August at 16:00 the first battalion stood on the almost finished runway.\n\nBy 9 August 10,900 men were ashore. But the ships left earlier than planned, and with them a large part of the supplies."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "U.S. Marines storm ashore on Guadalcanal, 7 August 1942 (80-CF-112-5-3).jpg",
+        "caption": {
+          "de": "Amerikaner laufen an den Strand von Guadalcanal, 7. August 1942. Niemand schießt auf sie.",
+          "en": "Americans run onto the beach of Guadalcanal, 7 August 1942. Nobody fires at them."
+        },
+        "credit": "U.S. Marine Corps",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

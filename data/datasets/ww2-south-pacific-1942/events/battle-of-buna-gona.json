@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-buna-gona",
+  "kind": "event.battle",
+  "title": {
+    "de": "Buna und Gona: Kampf in den Sümpfen",
+    "en": "Buna and Gona: fighting in the swamps"
+  },
+  "summary": {
+    "de": "An der Küste haben sich die Japaner eingegraben. Zwei Monate lang laufen Australier und Amerikaner gegen Bunker aus Palmholz an.",
+    "en": "The Japanese have dug in on the coast. For two months Australians and Americans run at bunkers made of palm logs."
+  },
+  "time": {
+    "start": "1942-11-16",
+    "end": "1943-01-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2917077",
+    "wikipedia": {
+      "de": "Schlacht um Buna-Gona-Sanananda",
+      "en": "Battle of Buna–Gona"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+      "title": "Wikipedia (en): Battle of Buna–Gona"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-11.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 11, p. 204"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-19.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 19, p. 370"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [148.35, -8.65],
+      "name": {
+        "de": "Buna, Gona und Sanananda, Papua",
+        "en": "Buna, Gona and Sanananda, Papua"
+      },
+      "radiusKm": 20
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Stäbe erwarteten einen schnellen Sieg gegen einen schwachen Gegner. In Wahrheit saßen Tausende in Bunkern aus Palmstämmen, zwischen Meer und Sumpf. Man sah sie oft erst aus wenigen Metern.\n\nGeneral MacArthur drängte aus der Ferne. Er schickte einen neuen Kommandeur mit den Worten, er solle Buna nehmen oder nicht lebend zurückkommen. Die Amerikaner waren für den Dschungel kaum vorbereitet, viele hatten Fieber. Am 9. Dezember 1942 fiel Gona, am 2. Januar Buna, am 22. Januar der letzte Teil bei Sanananda.\n\nVon den Japanern starben etwa 7.000, viele an Hunger und Krankheit. Auf der anderen Seite waren es fast 2.000. Gemessen an der Zahl der Soldaten war das ein höherer Preis als auf Guadalcanal.",
+        "en": "The staffs expected a quick victory over a weak opponent. In truth thousands sat in bunkers made of palm trunks, between sea and swamp. Often they were only seen from a few metres away.\n\nGeneral MacArthur pushed from afar. He sent a new commander with the words that he should take Buna or not come back alive. The Americans were hardly prepared for the jungle, many had fever. On 9 December 1942 Gona fell, on 2 January Buna, on 22 January the last part near Sanananda.\n\nAbout 7,000 of the Japanese died, many of hunger and disease. On the other side it was almost 2,000. Measured by the number of soldiers that was a higher price than on Guadalcanal."
+      },
+      "significance": {
+        "de": "Bei Dobodura entstand danach ein großer Flugplatz für die nächsten Angriffe.",
+        "en": "After that a large airfield for the next attacks was built at Dobodura."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Wounded Australian soldier led by a Papuan orderly at Buna.jpg",
+        "caption": {
+          "de": "Raphael Oimbari führt den verwundeten George Whittington, Buna, 25. Dezember 1942. Whittington starb wenige Wochen später an Fleckfieber.",
+          "en": "Raphael Oimbari leads the wounded George Whittington, Buna, 25 December 1942. Whittington died of typhus a few weeks later."
+        },
+        "credit": "George Silk",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Australian assault on pillbox, January 1943, Papua, Giropa Point.jpg",
+        "caption": {
+          "de": "Australische Soldaten und ein Panzer greifen einen Bunker bei Buna an, 2. Januar 1943.",
+          "en": "Australian soldiers and a tank attack a bunker near Buna, 2 January 1943."
+        },
+        "credit": "George Silk",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 1204,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 671,
+        "high": 787,
+        "confidence": "documented",
+        "note": {
+          "de": "671 Gefallene, dazu 116 andere Todesfälle.",
+          "en": "671 killed in action, plus 116 other deaths."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 7000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

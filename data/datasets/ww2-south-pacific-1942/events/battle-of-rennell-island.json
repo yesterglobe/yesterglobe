@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-rennell-island",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht vor Rennell",
+    "en": "The battle off Rennell Island"
+  },
+  "summary": {
+    "de": "Flugzeuge versenken den Kreuzer Chicago. Die amerikanische Flotte erwartet einen Angriff und übersieht den Rückzug.",
+    "en": "Aircraft sink the cruiser Chicago. The American fleet expects an attack and misses the withdrawal."
+  },
+  "time": {
+    "start": "1943-01-29",
+    "end": "1943-01-30"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q610242",
+    "wikipedia": {
+      "de": "Schlacht bei Rennell Island",
+      "en": "Battle of Rennell Island"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rennell_Island",
+      "title": "Wikipedia (en): Battle of Rennell Island"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ke",
+      "title": "Wikipedia (en): Operation Ke"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.9333, -11.4167],
+      "name": {
+        "de": "Vor Rennell, Salomonen",
+        "en": "Off Rennell Island, Solomon Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Januar 1943 sahen Flieger viele japanische Schiffe im Norden. Die Amerikaner glaubten, ein neuer Angriff stehe bevor. In Wahrheit sollten diese Schiffe die eigenen Soldaten abholen.\n\nAm Abend des 29. Januar griffen 31 Flugzeuge aus Rabaul mit Torpedos an. Die Chicago wurde getroffen und abgeschleppt. Am nächsten Tag kamen weitere Flugzeuge, und sie sank. 1.049 Mann wurden gerettet, 62 starben. Auf einem Zerstörer starben 22.\n\nDie übrigen Schiffe zogen sich nach Süden zurück. Damit war der Weg für den japanischen Rückzug frei.",
+        "en": "At the end of January 1943 airmen saw many Japanese ships in the north. The Americans believed that a new attack was coming. In truth these ships were to pick up their own soldiers.\n\nOn the evening of 29 January 31 aircraft from Rabaul attacked with torpedoes. The Chicago was hit and taken in tow. The next day more aircraft came, and she sank. 1,049 men were rescued, 62 died. On a destroyer 22 died.\n\nThe other ships withdrew to the south. That cleared the way for the Japanese withdrawal."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Torpedoed cruiser USS Chicago (CA-29) low in the water on 30 January 1943.jpg",
+        "caption": {
+          "de": "Der getroffene Kreuzer Chicago am 30. Januar 1943.",
+          "en": "The damaged cruiser Chicago on 30 January 1943."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 85,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 60,
+        "high": 84,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

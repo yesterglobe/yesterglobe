@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-convoy-to-gona",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Rabaul an die Küste von Papua",
+    "en": "From Rabaul to the coast of Papua"
+  },
+  "summary": {
+    "de": "An Bord sind Soldaten, Pioniere und 1.200 Menschen aus der Gegend von Rabaul, die zum Tragen gezwungen werden.",
+    "en": "On board are soldiers, engineers and 1,200 people from the area of Rabaul who are being forced to carry loads."
+  },
+  "time": {
+    "start": "1942-07-20",
+    "end": "1942-07-22"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Buna–Gona",
+      "title": "Wikipedia (en): Invasion of Buna–Gona"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-4.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 4, p. 54"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-07-20T12:00+10:00",
+          "at": [152.1833, -4.24],
+          "place": "Rabaul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Buna–Gona",
+              "title": "Wikipedia (en): Invasion of Buna–Gona"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-07-20T20:00+10:00",
+          "at": [152.7, -5.2],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-07-21T06:00+10:00",
+          "at": [150.4, -7.0],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-07-21T16:00+10:00",
+          "at": [148.6, -8.2],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-4.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 4, p. 54"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-07-21T21:00+10:00",
+          "at": [148.29, -8.585],
+          "place": "Basabua",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-4.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 4, p. 55"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-at-gona"
+      }
+    ]
+  }
+}

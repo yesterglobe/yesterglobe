@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-eastern-solomons",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht bei den Ost-Salomonen",
+    "en": "The Battle of the Eastern Solomons"
+  },
+  "summary": {
+    "de": "Zum dritten Mal in diesem Jahr kämpfen Flugzeugträger. Japan verliert einen und schickt seine Soldaten nun nur noch nachts.",
+    "en": "For the third time this year aircraft carriers fight. Japan loses one and from now on sends its soldiers only at night."
+  },
+  "time": {
+    "start": "1942-08-24",
+    "end": "1942-08-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696479",
+    "wikipedia": {
+      "de": "Schlacht bei den Ost-Salomonen",
+      "en": "Battle of the Eastern Solomons"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Eastern_Solomons",
+      "title": "Wikipedia (en): Battle of the Eastern Solomons"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edson's_Ridge",
+      "title": "Wikipedia (en): Battle of Edson's Ridge"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [162.5, -7.6],
+      "name": {
+        "de": "Nordöstlich der Salomonen",
+        "en": "North-east of the Solomon Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Geleitzug sollte weitere Soldaten nach Guadalcanal bringen. Davor fuhr eine große japanische Flotte. Am 24. August 1942 fanden sich die Träger beider Seiten. Die Schiffe sahen einander nie.\n\nAmerikanische Flugzeuge versenkten die Ryūjō. Drei Bomben trafen die Enterprise, aber sie blieb schwimmfähig. Am nächsten Morgen griffen Flugzeuge aus Guadalcanal den Geleitzug an. Ein Transporter und ein Zerstörer sanken, der Rest drehte um.\n\nDas war die eigentliche Folge: Langsame Schiffe kamen bei Tag nicht mehr durch. Von nun an brachten Zerstörer die Soldaten bei Nacht. Die Amerikaner nannten das den „Tokyo Express“. Schwere Waffen und genug Essen konnten diese Schiffe nicht mitnehmen.",
+        "en": "A convoy was to bring more soldiers to Guadalcanal. A large Japanese fleet sailed ahead of it. On 24 August 1942 the carriers of both sides found each other. The ships never saw one another.\n\nAmerican aircraft sank the Ryūjō. Three bombs hit the Enterprise, but she stayed afloat. The next morning aircraft from Guadalcanal attacked the convoy. A transport and a destroyer sank, the rest turned back.\n\nThat was the real result: slow ships no longer got through by day. From now on destroyers brought the soldiers at night. The Americans called it the “Tokyo Express”. These ships could not carry heavy weapons and enough food."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese bomb hits USS Enterprise (CV-6) flight deck during Battle of the Eastern Solomons, 24 August 1942 (80-G-17489).jpg",
+        "caption": {
+          "de": "Eine japanische Bombe explodiert auf dem Deck der Enterprise, 24. August 1942.",
+          "en": "A Japanese bomb explodes on the deck of the Enterprise, 24 August 1942."
+        },
+        "credit": "Marion Riley, U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 90,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 290,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}
