@@ -14,7 +14,14 @@ import {
 import polylabel from 'polylabel';
 import { topology } from 'topojson-server';
 import { z } from 'zod';
-import { type Polygon, pointInPolygon, type Ring, ringArea, samePoint } from '../geo/rings.ts';
+import {
+  insideOf,
+  type Polygon,
+  pointInPolygon,
+  type Ring,
+  ringArea,
+  samePoint,
+} from '../geo/rings.ts';
 import type { Atlas } from '../load.ts';
 import { download } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
@@ -433,43 +440,15 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
     const others = result.flatMap((row): TerritoryRow[] => {
       if (row.dataset === better.id) return [];
       if (!weaker.has(row.dataset) || row.to <= start || row.from >= end) return [row];
-      const pieces = row.polygons.map((polygon) => {
-        const box = bounds(polygon[0] ?? []);
-        const near = cover.filter((c) => c.from < row.to && c.to > row.from && overlap(c.box, box));
-        return {
-          near,
-          limit: isIsland(polygon) ? 0.1 : 0.5,
-          points: near.length > 0 ? pointsIn(polygon) : [],
-        };
-      });
-      const turns = pieces
-        .flatMap(({ near }) => near.flatMap(({ from, to }) => [from, to]))
-        .filter((day) => day > row.from && day < row.to);
-      const days = [row.from, ...[...new Set(turns)].sort((a, b) => a - b)];
-      // From one day to the next most points stay where they were, so ask the last answer first.
-      const watched = pieces.map(({ near, limit, points }) => {
-        const holders = points.map((): Cover | undefined => undefined);
-        const outside = points.map(() => new Set<Cover>());
-        return (day: Instant) => {
-          const alive = near.filter((c) => c.from <= day && c.to > day);
-          points.forEach((p, i) => {
-            const last = holders[i];
-            if (last && last.from <= day && last.to > day) return;
-            holders[i] = alive.find((c) => {
-              if (outside[i]?.has(c)) return false;
-              const holds = inBounds(p, c.box) && pointInPolygon(p, c.polygon);
-              if (!holds) outside[i]?.add(c);
-              return holds;
-            });
-          });
-          return points.length > 0 && holders.filter(Boolean).length / points.length > limit;
-        };
-      });
-      const spans: { from: Instant; covered: boolean[] }[] = [];
-      for (const from of days) {
-        const covered = watched.map((isCovered) => isCovered(from));
-        if (spans.at(-1)?.covered.join() !== covered.join()) spans.push({ from, covered });
-      }
+      const turns = row.polygons.map((polygon) => turnsOf(polygon, cover, row));
+      const days = [...new Set([row.from, ...turns.flat()])].sort((a, b) => a - b);
+      const spans = days
+        .filter((day) => day < row.to)
+        .map((from) => ({
+          from,
+          // Nothing is covered at first, and each turn is the end of what was.
+          covered: turns.map((own) => own.filter((day) => day <= from).length % 2 === 1),
+        }));
       return spans.flatMap(({ from, covered }, i) =>
         uncovered({ ...row, from, to: spans[i + 1]?.from ?? row.to }, covered),
       );
@@ -532,6 +511,44 @@ function bounds(ring: Ring): Box {
 }
 type Box = [number, number, number, number];
 type Cover = { polygon: Polygon; box: Box; from: Instant; to: Instant };
+
+/** The days from which a polygon lies on the land of others, and those from which it no longer does. */
+function turnsOf(
+  polygon: Polygon,
+  cover: Cover[],
+  { from, to }: { from: Instant; to: Instant },
+): Instant[] {
+  const box = bounds(polygon[0] ?? []);
+  const near = cover
+    .filter((c) => c.from < to && c.to > from && overlap(c.box, box))
+    .map((c) => ({ ...c, holds: insideOf(c.polygon) }));
+  if (near.length === 0) return [];
+  const points = pointsIn(polygon);
+  const changes = new Map<Instant, number>();
+  const change = (day: Instant, by: number) => changes.set(day, (changes.get(day) ?? 0) + by);
+  for (const p of points) {
+    const spans = near
+      .filter((c) => inBounds(p, c.box) && c.holds(p))
+      .sort((a, b) => a.from - b.from);
+    // A point counts once, however many hold it.
+    let end = from;
+    for (const span of spans) {
+      const until = Math.min(span.to, to);
+      if (until <= end) continue;
+      change(Math.max(span.from, end), 1);
+      change(until, -1);
+      end = until;
+    }
+  }
+  const limit = points.length * (isIsland(polygon) ? 0.1 : 0.5);
+  const turns: Instant[] = [];
+  let count = 0;
+  for (const [day, by] of [...changes].sort((a, b) => a[0] - b[0])) {
+    count += by;
+    if (count > limit !== (turns.length % 2 === 1)) turns.push(day);
+  }
+  return turns;
+}
 const overlap = (a: Box, b: Box) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
 const inBounds = (p: LonLat, b: Box) =>
   p[0] >= b[0] && p[1] >= b[1] && p[0] <= b[2] && p[1] <= b[3];
