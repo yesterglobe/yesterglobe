@@ -1,5 +1,5 @@
 import type { Manifest } from '@atlas/format';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { Component, type ReactNode, useCallback, useEffect, useRef, useState } from 'react';
 import { Atlas, permalink } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
 import { around, spanOf } from '../engine/window.ts';
@@ -54,15 +54,12 @@ export function App() {
     <>
       <div className="stage" ref={stage} />
       {problem ? (
-        <div className="splash">
-          <p>{problem}</p>
-          <button type="button" className="solid" onClick={() => location.reload()}>
-            {t.retry}
-          </button>
-        </div>
+        <Problem text={problem} />
       ) : atlas ? (
         <AtlasContext value={atlas}>
-          <Interface />
+          <Guard otherwise={<Problem text={t.broken} />}>
+            <Interface />
+          </Guard>
         </AtlasContext>
       ) : (
         <div className="splash">
@@ -71,6 +68,31 @@ export function App() {
       )}
     </>
   );
+}
+
+function Problem({ text }: { text: string }) {
+  const t = dictionaries[preferredLocale()];
+  return (
+    <div className="splash">
+      <p>{text}</p>
+      <button type="button" className="solid" onClick={() => location.reload()}>
+        {t.retry}
+      </button>
+    </div>
+  );
+}
+
+/** Without it one mistake in the interface takes everything away and leaves a black page. */
+class Guard extends Component<{ children: ReactNode; otherwise: ReactNode }> {
+  override state = { failed: false };
+
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+
+  override render() {
+    return this.state.failed ? this.props.otherwise : this.props.children;
+  }
 }
 
 type Mode = { type: 'intro' } | { type: 'explore' } | { type: 'story'; id: string };

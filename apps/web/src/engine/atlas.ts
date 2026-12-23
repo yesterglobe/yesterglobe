@@ -202,8 +202,11 @@ export class Atlas {
     this.map.on('load', () => {
       for (const layer of this.#order) this.#mount(layer);
       this.#applyEra(true);
-      this.#translate();
       this.ready.set(true);
+      // Language, layers and projection may have been chosen while the map was still loading.
+      this.#translate();
+      this.#showLayers();
+      if (this.flat.get()) this.map.setProjection({ type: 'mercator' });
     });
     this.map.on('moveend', () => {
       this.#stale.marks = true;
@@ -214,15 +217,7 @@ export class Atlas {
       const mark = this.#markAt(event.point.x, event.point.y);
       this.select(mark?.record.id ?? null);
     });
-    this.layers.subscribe(() => {
-      const on = this.layers.get();
-      for (const name of Object.keys(on) as LayerName[]) this[name].visible = on[name];
-      for (const id of ['label-state']) this.#show(id, on.territories);
-      for (const id of ['mark', 'mark-room']) this.#show(id, on.marks);
-      for (const id of ['unit']) this.#show(id, on.movements);
-      for (const id of ['town', 'town-dot']) this.#show(id, on.fronts);
-      this.map.triggerRepaint();
-    });
+    this.layers.subscribe(() => this.#showLayers());
     this.locale.subscribe(() => this.#translate());
     requestAnimationFrame(this.#tick);
   }
@@ -480,6 +475,7 @@ export class Atlas {
   setFlat(flat: boolean): void {
     if (flat === this.flat.get()) return;
     this.flat.set(flat);
+    if (!this.ready.get()) return;
     const settle = (): void => {
       this.map.setProjection({ type: flat ? 'mercator' : 'globe' });
     };
@@ -613,8 +609,21 @@ export class Atlas {
   }
 
   #translate(): void {
+    if (!this.ready.get()) return;
     this.map.setLayoutProperty('label-sea', 'text-field', ['get', this.locale.get()]);
     this.#stale = { states: true, marks: true };
+  }
+
+  #showLayers(): void {
+    const on = this.layers.get();
+    for (const name of Object.keys(on) as LayerName[]) this[name].visible = on[name];
+    // A story can arrive before the map, which refuses every change until it has loaded.
+    if (!this.ready.get()) return;
+    for (const id of ['label-state']) this.#show(id, on.territories);
+    for (const id of ['mark', 'mark-room']) this.#show(id, on.marks);
+    for (const id of ['unit']) this.#show(id, on.movements);
+    for (const id of ['town', 'town-dot']) this.#show(id, on.fronts);
+    this.map.triggerRepaint();
   }
 
   #show(id: string, visible: boolean): void {
