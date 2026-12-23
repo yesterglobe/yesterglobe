@@ -1,19 +1,29 @@
 import { formatYear, monthName, toCivil } from '@atlas/chronology';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { spanOf } from '../engine/window.ts';
 import { useAtlas, useLocale } from './context.ts';
-import { resolutionFor, ZONE_MINUTES } from './time.ts';
+import { travel } from './periods.ts';
+import { format, resolutionFor, ZONE_MINUTES } from './time.ts';
 
 const WEEKDAYS = {
   de: ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'],
   en: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
 };
 
-/** The date as the centrepiece. Written straight into the page, because it changes every frame. */
-export function DateReadout() {
+/**
+ * The date as the centrepiece. Written straight into the page, because it changes every frame.
+ * With `onType` a click on it lets you write another one in its place.
+ */
+export function DateReadout({ typing, onType }: { typing: boolean; onType?: Typing | undefined }) {
+  return typing && onType ? <DateField onType={onType} /> : <Readout onType={onType} />;
+}
+type Typing = (typing: boolean) => void;
+
+function Readout({ onType }: { onType: Typing | undefined }) {
   const atlas = useAtlas();
   const { locale, t } = useLocale();
   const above = useRef<HTMLParagraphElement>(null);
-  const main = useRef<HTMLParagraphElement>(null);
+  const main = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     let last = '';
@@ -47,15 +57,76 @@ export function DateReadout() {
       if (key === last || !main.current || !above.current) return;
       last = key;
       main.current.textContent = big;
-      main.current.dataset.length = big.length > 11 ? 'long' : 'short';
+      const box = main.current.parentElement;
+      if (box)
+        box.dataset.length = big.length > 19 ? 'longest' : big.length > 11 ? 'long' : 'short';
       above.current.textContent = small;
     });
   }, [atlas, locale, t]);
 
   return (
-    <div className="date" aria-hidden="true">
-      <p className="date-above" ref={above} />
-      <p className="date-main" ref={main} />
+    <div className="date" aria-hidden={onType ? undefined : true}>
+      <p className="date-above" ref={above} aria-hidden="true" />
+      {onType ? (
+        <button
+          type="button"
+          className="date-main"
+          title={t.typeDate}
+          aria-label={t.typeDate}
+          onClick={() => onType(true)}
+        >
+          <span ref={main} />
+        </button>
+      ) : (
+        <p className="date-main">
+          <span ref={main} />
+        </p>
+      )}
     </div>
+  );
+}
+
+function DateField({ onType }: { onType: Typing }) {
+  const atlas = useAtlas();
+  const { locale, t } = useLocale();
+  const field = useRef<HTMLInputElement>(null);
+  const [wrong, setWrong] = useState(false);
+  const [present] = useState(() => {
+    const resolution = resolutionFor(Math.max(10, spanOf(atlas.window.get())), 0);
+    return format(atlas.clock.now, resolution, locale);
+  });
+  useEffect(() => field.current?.select(), []);
+
+  const { start, end } = atlas.manifest.extent;
+  const range = t.dateWrong
+    .replace('{from}', format(start + 1, 'year', locale))
+    .replace('{to}', format(end - 1, 'year', locale));
+  return (
+    <form
+      className="date"
+      onSubmit={(event) => {
+        event.preventDefault();
+        if (travel(atlas, field.current?.value ?? '')) onType(false);
+        else setWrong(true);
+      }}
+    >
+      <label className="date-above" htmlFor="date" role={wrong ? 'alert' : undefined}>
+        {wrong ? range : t.dateHint}
+      </label>
+      <input
+        ref={field}
+        id="date"
+        className="date-main"
+        type="text"
+        autoComplete="off"
+        spellCheck={false}
+        enterKeyHint="go"
+        aria-invalid={wrong}
+        defaultValue={present}
+        onChange={() => setWrong(false)}
+        onBlur={() => onType(false)}
+        onKeyDown={(event) => event.key === 'Escape' && onType(false)}
+      />
+    </form>
   );
 }

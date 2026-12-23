@@ -6,6 +6,7 @@ interface AtlasHandle {
   flat: { get(): boolean };
   selection: { get(): string | null };
   clock: { now: number; playing: { get(): boolean } };
+  window: { get(): { start: number; end: number } };
   map: {
     getZoom(): number;
     getCenter(): { lng: number; lat: number };
@@ -278,6 +279,102 @@ test('a voice of the device steps in where nothing has been recorded', async ({ 
   await page.unrouteAll({ behavior: 'ignoreErrors' });
 });
 
+/** The dates between which the timeline is showing, both inclusive. */
+const shown = (page: Page) =>
+  page.evaluate(() => {
+    const { start, end } = window.atlas?.window.get() ?? { start: 0, end: 0 };
+    const iso = (t: number) => new Date(t * 86_400_000).toISOString().slice(0, 10);
+    return `${iso(start)} ${iso(end - 0.01)}`;
+  });
+
+test('the time window can be chosen with buttons, in words and by date', async ({ page }) => {
+  await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
+  const label = page.getByRole('button', { name: /^Zeitfenster: / });
+  await expect(label).toHaveText('2 Monate');
+  await page.getByRole('button', { name: 'Längeres Zeitfenster' }).click();
+  await expect(label).toHaveText('3 Monate');
+  await page.getByRole('button', { name: 'Kürzeres Zeitfenster' }).click();
+  await expect(label).toHaveText('1 Monat');
+
+  await label.click();
+  await page.getByRole('button', { name: 'Jahrzehnt', exact: true }).click();
+  await expect.poll(() => shown(page)).toBe('1930-01-01 1939-12-31');
+  await expect(page.getByLabel('Bis')).toHaveValue('Dez. 1939');
+  await page.getByRole('button', { name: 'Zeitfenster danach' }).click();
+  await expect.poll(() => shown(page)).toBe('1940-01-01 1949-12-31');
+  // Whoever writes both dates into one field gets both.
+  await page.getByLabel('Von').fill('1914–1918');
+  await page.getByLabel('Von').press('Enter');
+  await expect.poll(() => shown(page)).toBe('1914-01-01 1918-12-31');
+  await page.getByLabel('Bis').fill('Mai 1915');
+  await page.getByLabel('Bis').press('Enter');
+  await expect.poll(() => shown(page)).toBe('1914-01-01 1915-05-31');
+  // The needle stays inside of what can be seen.
+  expect(await now(page)).toBeGreaterThan(day(1914, 1, 1));
+  expect(await now(page)).toBeLessThan(day(1915, 6, 1));
+  await page.keyboard.press('Escape');
+  await expect(page.getByLabel('Von')).toBeHidden();
+});
+
+test('the frame on the strip changes the time window by hand', async ({ page }) => {
+  await open(page, '#t=1648-10-24&s=3000000&at=50.00,15.00,3.00');
+  const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();
+  if (!box) throw new Error('There is no timeline');
+  const drag = async (from: number, to: number, y: number) => {
+    await page.mouse.move(from, y);
+    await page.mouse.down();
+    await page.mouse.move((from + to) / 2, y);
+    await page.mouse.move(to, y);
+    await page.mouse.up();
+  };
+  const strip = box.y + box.height - 15;
+  const years = async () => (await shown(page)).split(' ').map((date) => Number.parseInt(date, 10));
+  // The left handle: later beginning, same end.
+  await drag(34, 800, strip);
+  const [start = 0, end = 0] = await years();
+  expect(start).toBeGreaterThan(800);
+  expect(end).toBeGreaterThan(2020);
+  expect(await now(page)).toBeCloseTo(day(1648, 10, 24), 0);
+  // The frame itself: the needle moves through time together with it.
+  await drag(950, 750, strip);
+  expect((await years())[1]).toBeLessThan(1950);
+  expect(await now(page)).toBeLessThan(day(1500, 1, 1));
+  // The scale is pulled like paper.
+  const before = await now(page);
+  await drag(300, 700, box.y + box.height - 45);
+  expect(await now(page)).toBeLessThan(before);
+});
+
+test('a click on the date lets you type another one', async ({ page }) => {
+  await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
+  const type = async (text: string) => {
+    await page.getByRole('button', { name: 'Datum eingeben' }).click();
+    await page.locator('input.date-main').fill(text);
+    await page.keyboard.press('Enter');
+  };
+  await type('Napoleon');
+  await expect(page.getByRole('alert')).toContainText('zwischen 3400\u00a0v. Chr. und 2026');
+  await page.keyboard.press('Escape');
+  await type('15. März 44 v. Chr.');
+  await expect(page.locator('.date-main')).toContainText('15. März 44\u00a0v. Chr.');
+  await type('1618–1648');
+  await expect.poll(() => shown(page)).toBe('1618-01-01 1648-12-31');
+  // One step with an arrow leads to the next month that can be seen.
+  await page.keyboard.press('ArrowRight');
+  await expect(page.locator('.date-main')).toContainText('Februar 1618');
+});
+
+test('whoever takes hold of the timeline on the start page explores', async ({ page }) => {
+  await open(page);
+  const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();
+  if (!box) throw new Error('There is no timeline');
+  await page.mouse.click(box.x + box.width * 0.9, box.y + box.height - 40);
+  await expect(page.locator('.intro')).toHaveCount(0);
+  await expect(page.locator('.date-main')).toContainText(/^14\d\d$/);
+  await page.getByRole('button', { name: 'Kürzeres Zeitfenster' }).click();
+  await expect(page.getByRole('button', { name: 'Zeitfenster: 3.000 Jahre' })).toBeVisible();
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();
@@ -326,5 +423,28 @@ test.describe('on a phone', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
       390,
     );
+  });
+  test('two fingers change the time window, and the panel fits', async ({ page }) => {
+    await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
+    const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();
+    if (!box) throw new Error('There is no timeline');
+    const touch = await page.context().newCDPSession(page);
+    const fingers = (type: 'touchStart' | 'touchMove' | 'touchEnd', ...xs: number[]) =>
+      touch.send('Input.dispatchTouchEvent', {
+        type,
+        touchPoints: xs.map((x, id) => ({ x, y: box.y + 30, id })),
+      });
+    await fingers('touchStart', 170);
+    await fingers('touchStart', 170, 220);
+    await fingers('touchMove', 145, 245);
+    await fingers('touchEnd');
+    await expect(page.getByRole('button', { name: 'Zeitfenster: 1 Monat' })).toBeVisible();
+    expect(await now(page)).toBeCloseTo(day(1939, 9, 3), 0);
+    await page.getByRole('button', { name: /^Zeitfenster: / }).click();
+    const panel = await page.locator('.panel').boundingBox();
+    expect(panel?.x).toBeGreaterThanOrEqual(0);
+    expect((panel?.x ?? 0) + (panel?.width ?? 999)).toBeLessThanOrEqual(390);
+    await page.locator('.panel').getByLabel('Tempo').selectOption('7');
+    await expect(page.locator('.panel').getByLabel('Tempo')).toHaveValue('7');
   });
 });

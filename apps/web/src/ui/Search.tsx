@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { api } from '../engine/data/api.ts';
 import { useAtlas, useLocale } from './context.ts';
 import { Icon } from './icons.tsx';
+import { parsePeriod, travel } from './periods.ts';
 import { format, parseMoment, when } from './time.ts';
 
 interface Choice {
@@ -52,19 +53,15 @@ export function Search({ onClose }: { onClose: () => void }) {
 
   const choices: Choice[] = [];
   const moment = parseMoment(text);
-  if (moment) {
+  const period = moment ? null : parsePeriod(text);
+  if (moment || period) {
     choices.push({
       key: 'moment',
       icon: 'right',
       color: 'var(--red)',
-      title: `${t.goTo} ${format(moment.t, moment.resolution, locale)}`,
+      title: `${t.goTo} ${moment ? format(moment.t, moment.resolution, locale) : text.trim()}`,
       detail: '',
-      go: () => {
-        const span = { year: 365 * 60, month: 365 * 2, day: 60, minute: 10 }[moment.resolution];
-        atlas.clock.pause();
-        atlas.focusTime(moment.t, span);
-        atlas.clock.seek(moment.t + 0.5);
-      },
+      go: () => travel(atlas, text),
     });
   }
   if (text.trim().length < 2) {

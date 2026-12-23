@@ -24,6 +24,18 @@ export function resolutionFor(span: number, speed: number): Resolution {
 export const format = (t: Instant, resolution: Resolution, locale: Locale) =>
   formatInstant(t, resolution, locale, resolution === 'minute' ? ZONE_MINUTES : 0);
 
+/** The same with short names of months, for places with little room. */
+export function short(t: Instant, resolution: Resolution, locale: Locale): string {
+  const { year, month, day } = toCivil(t);
+  if (resolution === 'year') return formatYear(year, locale);
+  const text = `${monthName(month, locale, true)} ${formatYear(year, locale)}`;
+  if (resolution === 'month') return text;
+  const date = `${day}${locale === 'de' ? '.' : ''} ${text}`;
+  if (resolution === 'day') return date;
+  const hour = toCivil(t + ZONE_MINUTES / 1440).hour;
+  return `${date}, ${String(hour).padStart(2, '0')}:00`;
+}
+
 const FINENESS: Resolution[] = ['year', 'month', 'day', 'minute'];
 
 /** When something began, never more precise than the source is. */
@@ -161,24 +173,32 @@ export const RATES: Rate[] = [
   { days: YEAR * 200, label: unit(200, { de: 'Jahr', en: 'year' }, { de: 'Jahre', en: 'years' }) },
 ];
 
-/** Reads "1648", "44 v. Chr.", "3.9.1939", "1939-09-03", "September 1939". */
+/** Marks a year before our era. */
+export const BEFORE = /\s*(v\.?\s*chr\.?|v\.?\s*u\.?\s*z\.?|bce?)$/i;
+const AFTER = /\s*(n\.?\s*chr\.?|n\.?\s*u\.?\s*z\.?|ad|ce)$/;
+
+/** Reads "1648", "44 v. Chr.", "3.9.1939", "1939-09-03", "September 1939", "15. März 44 v. Chr.". */
 export function parseMoment(text: string): { t: Instant; resolution: Resolution } | null {
   const s = text.trim().toLowerCase();
-  let m = /^(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{1,4})$/.exec(s);
-  if (m) return valid(Number(m[3]), Number(m[2]), Number(m[1]));
+  const before = BEFORE.test(s);
+  const rest = s.replace(before ? BEFORE : AFTER, '');
+  // There is no year 0 in writing. 1 BCE is the year 0 of our count.
+  const yearOf = (digits = '') => (before ? 1 - Number(digits) : Number(digits));
+  let m = /^(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{1,4})$/.exec(rest);
+  if (m) return valid(yearOf(m[3]), Number(m[2]), Number(m[1]));
+  m = /^(\d{1,4})$/.exec(rest);
+  if (m) return Number(m[1]) === 0 ? null : valid(yearOf(m[1]));
   m = /^(-?\d{4})-(\d{1,2})(?:-(\d{1,2}))?$/.exec(s);
   if (m) return valid(Number(m[1]), Number(m[2]), m[3] ? Number(m[3]) : undefined);
-  m = /^(\d{1,4})\s*(v\.?\s*chr\.?|v\.?\s*u\.?\s*z\.?|bce?|bc)$/.exec(s);
-  if (m) return valid(1 - Number(m[1]));
-  m = /^(-?\d{1,4})(\s*(n\.?\s*chr\.?|ad|ce))?$/.exec(s);
-  if (m && Number(m[1]) !== 0) return valid(Number(m[1]));
-  m = /^(?:(\d{1,2})\.?\s+)?([a-zä]+)\.?\s+(\d{1,4})$/.exec(s);
+  m = /^(-\d{1,4})$/.exec(s);
+  if (m) return valid(Number(m[1]));
+  m = /^(?:(\d{1,2})\.?\s+)?([a-zä]+)\.?\s+(\d{1,4})$/.exec(rest);
   if (m) {
     for (const locale of ['de', 'en'] as const) {
       for (let month = 1; month <= 12; month++) {
         const name = monthName(month, locale).toLowerCase();
         if ((m[2]?.length ?? 0) >= 3 && name.startsWith(m[2] ?? '')) {
-          return valid(Number(m[3]), month, m[1] ? Number(m[1]) : undefined);
+          return valid(yearOf(m[3]), month, m[1] ? Number(m[1]) : undefined);
         }
       }
     }
@@ -192,7 +212,8 @@ function valid(
   day?: number,
 ): { t: Instant; resolution: Resolution } | null {
   if (month !== undefined && (month < 1 || month > 12)) return null;
-  if (day !== undefined && (day < 1 || day > 31)) return null;
   const t = fromCivil(year, month ?? 1, day ?? 1);
-  return Number.isFinite(t) ? { t, resolution: day ? 'day' : month ? 'month' : 'year' } : null;
+  // A day that did not exist, 30 February or 10 October 1582, would end up as another one.
+  if (day !== undefined && toCivil(t).day !== day) return null;
+  return { t, resolution: day ? 'day' : month ? 'month' : 'year' };
 }

@@ -1,32 +1,25 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { useAtlas, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
-import { format, RATES, resolutionFor } from './time.ts';
+import { format, resolutionFor } from './time.ts';
 import { TimelineView } from './timeline-view.ts';
+import { Speed, WindowControl } from './WindowControl.tsx';
 
 export function Timeline() {
   const atlas = useAtlas();
   const { t, locale } = useLocale();
   const canvas = useRef<HTMLCanvasElement>(null);
-  const view = useRef<TimelineView | null>(null);
-  const [selecting, setSelecting] = useState(false);
   const { playing, loop } = useValue(atlas.clock.state);
   const { start, end } = useValue(atlas.window);
   const now = useValue(atlas.time);
 
   useEffect(() => {
     if (!canvas.current) return;
-    const created = new TimelineView(canvas.current, atlas);
-    created.onSelected = () => setSelecting(false);
-    view.current = created;
-    return () => created.dispose();
+    const view = new TimelineView(canvas.current, atlas);
+    return () => view.dispose();
   }, [atlas]);
-  useEffect(() => {
-    if (view.current) view.current.selecting = selecting;
-  }, [selecting]);
 
   const { extent } = atlas.manifest;
-  const zoomedIn = end - start < (extent.end - extent.start) * 0.9;
   const text = format(now, resolutionFor(end - start, 0), locale);
   return (
     <div className="timeline">
@@ -61,35 +54,15 @@ export function Timeline() {
         <Speed />
         <button
           type="button"
-          className="text"
-          aria-pressed={loop !== null || selecting}
-          onClick={() => {
-            if (loop) atlas.clock.setLoop(null);
-            else setSelecting(!selecting);
-          }}
-          title={loop ? t.clearLoop : t.loop}
-          aria-label={loop ? t.clearLoop : t.loop}
+          className="icon repeat"
+          aria-pressed={loop !== null}
+          onClick={() => atlas.repeat(loop ? null : atlas.aim)}
+          title={t.loop}
+          aria-label={t.loop}
         >
-          <Icon name="loop" size={18} />
-          <span className="wide">
-            {selecting
-              ? t.loopHint
-              : loop
-                ? `${format(loop.start, spanResolution(loop), locale)} – ${format(loop.end, spanResolution(loop), locale)}`
-                : t.loop}
-          </span>
+          <Icon name="loop" />
         </button>
-        {zoomedIn && (
-          <button
-            type="button"
-            className="text whole"
-            onClick={() => atlas.setWindow(extent)}
-            title={t.wholeHistory}
-          >
-            <Icon name="expand" size={18} />
-            <span className="wide">{t.wholeHistory}</span>
-          </button>
-        )}
+        <WindowControl />
       </div>
       <canvas
         ref={canvas}
@@ -102,38 +75,5 @@ export function Timeline() {
         aria-valuetext={text}
       />
     </div>
-  );
-}
-
-const spanResolution = ({ start, end }: { start: number; end: number }) =>
-  resolutionFor((end - start) * 1.5 + 10, 0);
-
-function Speed() {
-  const atlas = useAtlas();
-  const { t, locale } = useLocale();
-  const automatic = useValue(atlas.autoRate);
-  const { rate } = useValue(atlas.clock.state);
-  const nearest = RATES.reduce((a, b) =>
-    Math.abs(Math.log(b.days / rate)) < Math.abs(Math.log(a.days / rate)) ? b : a,
-  );
-  return (
-    <label className="speed" title={t.speed}>
-      <span className="hidden">{t.speed}</span>
-      <select
-        value={automatic ? 'auto' : String(nearest.days)}
-        onChange={(event) => {
-          const { value } = event.target;
-          atlas.autoRate.set(value === 'auto');
-          if (value !== 'auto') atlas.clock.setRate(Number(value));
-        }}
-      >
-        <option value="auto">{t.automatic}</option>
-        {RATES.map((r) => (
-          <option key={r.days} value={r.days}>
-            {r.label(locale)} / s
-          </option>
-        ))}
-      </select>
-    </label>
   );
 }
