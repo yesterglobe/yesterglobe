@@ -1,8 +1,11 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1942-01-08",
-  "include": [2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264],
+  "to": "1943-02-03",
+  "include": [
+    2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264, 2693263, 2696481,
+    2696482, 2693265, 2693266
+  ],
   "exclude": [2694422, 2694430, 2839234, 2862597, 2695479],
   "toleranceDegrees": 0.004,
   "dates": {
@@ -72,7 +75,25 @@
     },
     "2693264": {
       "from": "1941-11-15",
-      "because": "The area up to the Dnieper was added on 15 November 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The districts of Kyiv and Dnipropetrovsk are missing, because the source has them only as they were from September 1942."
+      "because": "The area up to the Dnieper was added on 15 November 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine."
+    },
+    "2693263": {
+      "from": "1941-10-20",
+      "to": "1942-09-01",
+      "because": "Kyiv was added on 20 October 1941 and the district grew across the Dnieper on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only years."
+    },
+    "2696482": {
+      "from": "1942-09-01",
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year."
+    },
+    "2696481": {
+      "from": "1941-11-15",
+      "to": "1942-09-01",
+      "because": "The area up to the Dnieper was added on 15 November 1941, the part beyond it on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only years."
+    },
+    "2693265": {
+      "from": "1942-09-01",
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year."
     }
   },
   "overlaps": {
@@ -119,7 +140,7 @@
         "en": "German-occupied Denmark"
       },
       "from": "1940-04-09",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
     },
     {
@@ -142,7 +163,7 @@
         "en": "German-occupied Netherlands"
       },
       "from": "1940-05-15",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://de.wikipedia.org/wiki/Reichskommissariat_Niederlande"
     },
     {
@@ -154,7 +175,7 @@
         "en": "German-occupied Norway"
       },
       "from": "1940-06-10",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://de.wikipedia.org/wiki/Norwegen_unter_deutscher_Besatzung"
     },
     {
@@ -179,7 +200,7 @@
         "en": "German-occupied France"
       },
       "from": "1940-06-25",
-      "until": "1942-01-08",
+      "until": "1942-11-11",
       "source": "https://www.data.gouv.fr/datasets/ligne-de-demarcation"
     },
     {
@@ -190,7 +211,7 @@
         "en": "German-occupied Guernsey"
       },
       "from": "1940-06-30",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -201,7 +222,7 @@
         "en": "German-occupied Jersey"
       },
       "from": "1940-07-01",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -270,7 +291,7 @@
         "en": "Italian-occupied Montenegro"
       },
       "from": "1941-06-07",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
     },
     {
@@ -282,7 +303,7 @@
         "en": "Occupied Greece"
       },
       "from": "1941-04-30",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -294,8 +315,32 @@
         "en": "Occupied Crete"
       },
       "from": "1941-06-01",
-      "until": "1942-01-08",
+      "until": "1943-02-03",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+    },
+    {
+      "area": "france-vichy",
+      "within": "italian-zone-france.geojson",
+      "to": "italy",
+      "name": {
+        "de": "Italienisch besetztes Frankreich",
+        "en": "Italian-occupied France"
+      },
+      "from": "1942-11-11",
+      "until": "1943-02-03",
+      "source": "https://fr.wikipedia.org/wiki/Zone_d%27occupation_italienne_en_France"
+    },
+    {
+      "area": "france-vichy",
+      "within": [-5.5, 42.2, 8.4, 51.2],
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Frankreich",
+        "en": "German-occupied France"
+      },
+      "from": "1942-11-11",
+      "until": "1943-02-03",
+      "source": "https://en.wikipedia.org/wiki/Case_Anton"
     }
   ],
   "entities": {
@@ -645,6 +690,31 @@
       "en": "Reichskommissariat Ukraine"
     },
     "2693264": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2693263": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2696481": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2696482": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2693265": {
+      "key": "reichskommissariat-ukraine",
+      "de": "Reichskommissariat Ukraine",
+      "en": "Reichskommissariat Ukraine"
+    },
+    "2693266": {
       "key": "reichskommissariat-ukraine",
       "de": "Reichskommissariat Ukraine",
       "en": "Reichskommissariat Ukraine"
