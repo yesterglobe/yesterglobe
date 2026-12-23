@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kharkiv-1941",
+  "kind": "event.battle",
+  "title": {
+    "de": "Besetzung von Charkiw",
+    "en": "Occupation of Kharkiv"
+  },
+  "summary": {
+    "de": "Die Rote Armee hält die Industriestadt nur so lange, bis die Fabriken abgebaut sind. Dann beginnt für die Bewohner der Terror.",
+    "en": "The Red Army holds the industrial city only until its factories have been dismantled. Then terror begins for the people."
+  },
+  "time": {
+    "start": "1941-10-20",
+    "end": "1941-10-24"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q697658",
+    "wikipedia": {
+      "de": "Schlacht bei Charkow (1941)",
+      "en": "First Battle of Kharkov"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Kharkov",
+      "title": "Wikipedia (en): First Battle of Kharkov"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.2304, 49.9935],
+      "name": {
+        "de": "Charkiw, Ukraine",
+        "en": "Kharkiv, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Charkiw war ein Knotenpunkt der Eisenbahn und eine Stadt der Panzer- und Traktorenwerke. Die sowjetische 38. Armee sollte Zeit gewinnen, während die Maschinen nach Osten rollten. Am 24. Oktober 1941 nahm die deutsche 6. Armee die Stadt ein.\n\nAls im November Minen mit Zeitzündern explodierten, nahmen die Deutschen etwa 200 Zivilisten fest, die meisten Juden, und erhängten sie an Balkonen. Weitere 1.000 Menschen wurden als Geiseln eingesperrt. Die Befehle dazu gaben Offiziere der Wehrmacht, nicht der SS.\n\nIm Dezember mussten rund 20.000 Juden in Baracken am Traktorenwerk ziehen. Bis Januar ermordete das Sonderkommando 4a sie durch Erschießen und in einem Gaswagen.",
+        "en": "Kharkiv was a railway junction and a city of tank and tractor works. The Soviet 38th Army was to gain time while the machines rolled east. On 24 October 1941 the German 6th Army took the city.\n\nWhen mines with timers exploded in November, the Germans arrested about 200 civilians, most of them Jews, and hanged them from balconies. Another 1,000 people were locked up as hostages. The orders came from officers of the Wehrmacht, not of the SS.\n\nIn December about 20,000 Jews had to move into barracks near the tractor works. By January Sonderkommando 4a had murdered them by shooting and in a gas van."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-L20582, Charkow, Strassenkämpfe.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten in Charkiw, 25. Oktober 1941.",
+          "en": "German soldiers in Kharkiv, 25 October 1941."
+        },
+        "credit": "Schmidt, Bundesarchiv, Bild 183-L20582",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kerch-feodosia-landing",
+  "kind": "event.battle",
+  "title": {
+    "de": "Landung bei Kertsch und Feodossija",
+    "en": "Kerch and Feodosia landings"
+  },
+  "summary": {
+    "de": "Bei Sturm und Frost setzen Fischkutter sowjetische Soldaten auf der Krim ab. Sewastopol ist fürs Erste gerettet.",
+    "en": "In storm and frost fishing boats land Soviet soldiers in the Crimea. For the time being Sevastopol is saved."
+  },
+  "time": {
+    "start": "1941-12-26",
+    "end": "1942-01-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q119625147",
+    "wikipedia": {
+      "en": "Battle of the Kerch Peninsula"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kerch_Peninsula",
+      "title": "Wikipedia (en): Battle of the Kerch Peninsula"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Керчь, Феодосия"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.38, 45.03],
+      "name": {
+        "de": "Feodossija, Krim",
+        "en": "Feodosia, Crimea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 26. Dezember 1941 fuhren sowjetische Soldaten über die Meerenge von Kertsch. Es gab kaum richtige Landungsboote, also nahm man Fischkutter und Walboote. Manche Männer kämpften bis zur Hüfte im Wasser.\n\nDrei Tage später liefen Kriegsschiffe direkt in den Hafen von Feodossija ein, im Rücken der Deutschen. General Hans von Sponeck befahl gegen den Willen seiner Vorgesetzten den Rückzug, damit seine Division nicht eingeschlossen wurde. Er wurde dafür vor ein Gericht gestellt.\n\nDie Halbinsel Kertsch war wieder sowjetisch, aber nur bis Mai 1942. Dann eroberten die Deutschen sie zurück.",
+        "en": "On 26 December 1941 Soviet soldiers crossed the Kerch Strait. There were hardly any proper landing craft, so fishing trawlers and whaleboats were used. Some men fought standing up to their waists in the water.\n\nThree days later warships sailed straight into the harbour of Feodosia, behind the Germans. General Hans von Sponeck ordered a retreat against the will of his superiors, so that his division would not be encircled. For this he was put on trial.\n\nThe Kerch peninsula was Soviet again, but only until May 1942. Then the Germans took it back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KrasnyyKavkaz1930s3.jpg",
+        "caption": {
+          "de": "Der Kreuzer Krasny Kawkas in den 1930er-Jahren. Er lief am 29. Dezember 1941 in den Hafen von Feodossija ein.",
+          "en": "The cruiser Krasny Kavkaz in the 1930s. On 29 December 1941 it sailed into the harbour of Feodosia."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:siege-of-sevastopol"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-smolensk-1941",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kesselschlacht bei Smolensk",
+    "en": "Battle of Smolensk"
+  },
+  "summary": {
+    "de": "Auf halbem Weg nach Moskau siegt die Wehrmacht erneut. Aber sie verliert Zeit, Menschen und Material, die sie nicht ersetzen kann.",
+    "en": "Halfway to Moscow the Wehrmacht wins again. But it loses time, men and equipment that it cannot replace."
+  },
+  "time": {
+    "start": "1941-07-10",
+    "end": "1941-09-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162357",
+    "wikipedia": {
+      "de": "Kesselschlacht bei Smolensk",
+      "en": "Battle of Smolensk (1941)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-2.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 2, p. 30"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)",
+      "title": "Wikipedia (en): Battle of Smolensk (1941)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.0453, 54.7826],
+      "name": {
+        "de": "Smolensk, Russland",
+        "en": "Smolensk, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 16. Juli 1941 nahmen deutsche Truppen Smolensk. Östlich davon entstand ein Kessel um zwei sowjetische Armeen. Anfang August meldete die Heeresgruppe Mitte mehr als 300.000 Gefangene.\n\nAnders als erwartet war der Widerstand damit nicht gebrochen. Die Rote Armee griff mit immer neuen Divisionen an. Am Bogen von Jelnja drängte sie die Deutschen Anfang September zurück, es war einer ihrer ersten Erfolge.\n\nDie Panzergruppen hatten viele Fahrzeuge verloren, und der Nachschub kam kaum hinterher. Hitler ließ sie nicht nach Moskau weiterfahren, sondern nach Leningrad und Kyjiw.",
+        "en": "On 16 July 1941 German troops took Smolensk. East of the city a pocket formed around two Soviet armies. In early August Army Group Centre reported more than 300,000 prisoners.\n\nContrary to what was expected, this did not break the resistance. The Red Army attacked with ever new divisions. At the Yelnya salient it pushed the Germans back in early September, one of its first successes.\n\nThe panzer groups had lost many vehicles, and supplies could hardly keep up. Hitler did not let them drive on to Moscow, but sent them towards Leningrad and Kyiv."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Колхозник С.Т. Степанченко с внуком в своем укрытии в деревне под Дорогобужем.jpg",
+        "caption": {
+          "de": "Saweli Stepantschenko und sein Enkel Schura in einem Unterstand bei Dorogobusch, östlich von Smolensk, August 1941.",
+          "en": "Savely Stepanchenko and his grandson Shura in a shelter near Dorogobuzh, east of Smolensk, August 1941."
+        },
+        "credit": "Pavel Troshkin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "low": 309000,
+        "high": 350000,
+        "best": 309000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Deutsche Meldung vom 5. August",
+          "en": "German report of 5 August"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

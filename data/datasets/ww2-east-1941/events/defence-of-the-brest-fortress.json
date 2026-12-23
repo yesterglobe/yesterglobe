@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:defence-of-the-brest-fortress",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Verteidigung der Festung Brest",
+    "en": "Defence of the Brest Fortress"
+  },
+  "summary": {
+    "de": "Die alte Festung am Bug soll am ersten Tag fallen. Eingeschlossene Rotarmisten halten sich mehr als eine Woche.",
+    "en": "The old fortress on the Bug is supposed to fall on the first day. Encircled Red Army soldiers hold out for more than a week."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-06-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q611789",
+    "wikipedia": {
+      "en": "Defense of Brest Fortress"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Defense_of_Brest_Fortress",
+      "title": "Wikipedia (en): Defense of Brest Fortress"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.6583, 52.0833],
+      "name": {
+        "de": "Brest, Belarus",
+        "en": "Brest, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Festung am Grenzfluss lagen rund 9.000 sowjetische Soldaten und 300 Familien. Am 22. Juni 1941 schlugen ohne Warnung Granaten ein. Vier Minuten später setzten die ersten Deutschen über den Bug.\n\nDie Verteidiger hatten keine gemeinsame Führung mehr. Sie kämpften in einzelnen Gebäuden weiter, abgeschnitten voneinander und von der eigenen Armee. Am 29. Juni warfen Flugzeuge schwere Bomben auf das Ostfort, danach ergaben sich dort die letzten rund 360 Mann. Einzelne hielten sich noch bis in den Juli versteckt.\n\nEtwa 2.000 sowjetische Soldaten starben, rund 6.800 wurden gefangen genommen. Auf deutscher Seite starben 429.",
+        "en": "About 9,000 Soviet soldiers and 300 families were in the fortress on the border river. On 22 June 1941 shells came down without warning. Four minutes later the first Germans crossed the Bug.\n\nThe defenders no longer had a common command. They fought on in single buildings, cut off from each other and from their own army. On 29 June aircraft dropped heavy bombs on the East Fort, after which the last 360 or so men there surrendered. Some individuals stayed in hiding until July.\n\nAbout 2,000 Soviet soldiers died, around 6,800 were captured. On the German side 429 died."
+      },
+      "significance": {
+        "de": "Seit den 1950er Jahren galten die Verteidiger in der Sowjetunion als Helden. Vorher hatte man vielen misstraut, weil sie in deutscher Gefangenschaft gewesen waren.",
+        "en": "From the 1950s the defenders were seen as heroes in the Soviet Union. Before that many had been distrusted, because they had been in German captivity."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "I'm dying, but do not give up! Farewell to Motherland.JPG",
+        "caption": {
+          "de": "Kopie einer Inschrift aus der Festung: „Ich sterbe, aber ich ergebe mich nicht! Leb wohl, Heimat. 20. Juli 1941“.",
+          "en": "Copy of an inscription from the fortress: “I am dying, but I do not surrender! Farewell, homeland. 20 July 1941”."
+        },
+        "credit": "Sergey Semyonov",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 2000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "best": 6800,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 429
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

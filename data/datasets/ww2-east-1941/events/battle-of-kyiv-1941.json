@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kyiv-1941",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Kyjiw",
+    "en": "Battle of Kyiv"
+  },
+  "summary": {
+    "de": "Stalin will die Stadt nicht aufgeben. Östlich davon schließen zwei deutsche Panzergruppen fünf sowjetische Armeen ein.",
+    "en": "Stalin does not want to give up the city. East of it two German panzer groups encircle five Soviet armies."
+  },
+  "time": {
+    "start": "1941-07-07",
+    "end": "1941-09-26"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162284",
+    "wikipedia": {
+      "de": "Schlacht um Kiew (1941)",
+      "en": "Battle of Kiev (1941)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-2.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 2, p. 33–34"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
+      "title": "Wikipedia (en): Battle of Kiev (1941)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.5234, 50.4501],
+      "name": {
+        "de": "Kyjiw, Ukraine",
+        "en": "Kyiv, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Juli standen deutsche Truppen vor Kyjiw. General Georgi Schukow riet, die Stadt zu räumen. Stalin lehnte ab und nahm ihm sein Amt.\n\nIm August befahl Hitler den Panzern vor Moskau, nach Süden zu fahren. Mitte September trafen sich Heinz Guderian und Ewald von Kleist bei Lochwyzja, weit östlich der Stadt. Die ganze sowjetische Südwestfront war eingeschlossen. Am 19. September fiel Kyjiw. Der Befehlshaber Michail Kirponos starb beim Versuch auszubrechen.\n\nDie Deutschen zählten 665.000 Gefangene, sowjetische Angaben sind niedriger. Es war die größte Einkesselung der Kriegsgeschichte.",
+        "en": "German troops had stood before Kyiv since July. General Georgy Zhukov advised giving up the city. Stalin refused and removed him from his post.\n\nIn August Hitler ordered the panzers before Moscow to drive south. In mid-September Heinz Guderian and Ewald von Kleist met near Lokhvytsia, far to the east of the city. The whole Soviet Southwestern Front was trapped. On 19 September Kyiv fell. The commander, Mikhail Kirponos, died trying to break out.\n\nThe Germans counted 665,000 prisoners, Soviet figures are lower. It was the largest encirclement in the history of war."
+      },
+      "significance": {
+        "de": "Der Sieg kostete die Wehrmacht Zeit. Als der Angriff auf Moskau begann, war es Herbst.",
+        "en": "The victory cost the Wehrmacht time. When the attack on Moscow began, it was autumn."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-B12190, Kiew, Brand in der Hauptstraße.jpg",
+        "caption": {
+          "de": "Brände im Zentrum von Kyjiw nach den Explosionen, Ende September 1941.",
+          "en": "Fires in the centre of Kyiv after the explosions, late September 1941."
+        },
+        "credit": "Bundesarchiv, Bild 183-B12190",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "low": 452700,
+        "high": 665000,
+        "best": 665000,
+        "confidence": "disputed",
+        "note": {
+          "de": "665.000 ist die deutsche Zählung. Nach sowjetischen Angaben waren 452.700 Soldaten im Kessel.",
+          "en": "665,000 is the German count. According to Soviet figures 452,700 soldiers were in the pocket."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-gassings-at-auschwitz",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Erste Morde mit Giftgas in Auschwitz",
+    "en": "First murders with poison gas in Auschwitz"
+  },
+  "summary": {
+    "de": "In einem Keller des Lagers probt die SS das Töten mit Zyklon B. Die ersten Opfer sind sowjetische Gefangene und kranke Polen.",
+    "en": "In a cellar of the camp the SS tries out killing with Zyklon B. The first victims are Soviet prisoners and sick Poles."
+  },
+  "time": "1941-09-03",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
+      "title": "Wikipedia (en): Auschwitz concentration camp"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
+      "title": "Wikipedia (en): German atrocities committed against Soviet prisoners of war"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.2036, 50.0266],
+      "name": {
+        "de": "Auschwitz I, Oświęcim, Polen",
+        "en": "Auschwitz I, Oświęcim, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auschwitz war seit 1940 ein Konzentrationslager, zuerst vor allem für Polen. Im Sommer 1941 kamen auch sowjetische Kriegsgefangene hierher.\n\nIm Keller von Block 11 ließ die SS Zyklon B ausströmen, ein Gift gegen Ungeziefer. Um den 3. September 1941 ermordete sie dort etwa 850 Menschen, sowjetische Gefangene und kranke polnische Häftlinge. Danach nutzte sie einen Raum im Krematorium, in den mehr als 700 Menschen passten.\n\nAb 1942 wurde Auschwitz zum größten Vernichtungslager. Etwa 1,1 Millionen Menschen wurden dort ermordet, fast eine Million von ihnen waren Juden.",
+        "en": "Auschwitz had been a concentration camp since 1940, at first mainly for Poles. In the summer of 1941 Soviet prisoners of war were brought here too.\n\nIn the cellar of Block 11 the SS released Zyklon B, a poison against vermin. Around 3 September 1941 it murdered about 850 people there, Soviet prisoners and sick Polish inmates. After that it used a room in the crematorium that held more than 700 people.\n\nFrom 1942 Auschwitz became the largest extermination camp. About 1.1 million people were murdered there, almost a million of them Jews."
+      },
+      "note": {
+        "de": "Der genaue Tag ist unsicher. Einen ersten Versuch gab es wohl schon Ende August.",
+        "en": "The exact day is uncertain. There was probably a first trial as early as the end of August."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Auschwitz - Blok Smierci and The Execution Wall Sk06 C P.jpg",
+        "caption": {
+          "de": "Block 11, links das Tor zum Hof mit der Erschießungswand. Im Keller ermordete die SS erstmals in Auschwitz Menschen mit Giftgas.",
+          "en": "Block 11, on the left the gate to the yard with the execution wall. In the cellar the SS for the first time in Auschwitz murdered people with poison gas."
+        },
+        "credit": "Anneli Salo",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 850,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

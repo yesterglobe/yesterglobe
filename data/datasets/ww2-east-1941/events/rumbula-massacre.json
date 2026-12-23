@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rumbula-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Rumbula",
+    "en": "Rumbula massacre"
+  },
+  "summary": {
+    "de": "An zwei Tagen werden die Juden aus dem Ghetto von Riga in einen Wald geführt und erschossen.",
+    "en": "On two days the Jews from the Riga ghetto are led into a forest and shot."
+  },
+  "time": {
+    "start": "1941-11-30",
+    "end": "1941-12-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2350607",
+    "wikipedia": {
+      "de": "Massaker von Rumbula",
+      "en": "Rumbula massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rumbula_massacre",
+      "title": "Wikipedia (en): Rumbula massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.245, 56.885],
+      "name": {
+        "de": "Wald von Rumbula bei Riga, Lettland",
+        "en": "Rumbula forest near Riga, Latvia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1941 hatten die Deutschen die Juden von Riga in ein Ghetto gesperrt. Am 30. November, einem frostigen Sonntag, trieben Polizisten um sechs Uhr früh die erste Kolonne hinaus. Zehn Kilometer mussten die Menschen gehen, bis zum Wald von Rumbula.\n\nDort erschossen SS-Männer sie in Gruben. Lettische Hilfspolizisten bewachten den Weg. Am 8. Dezember geschah das Gleiche noch einmal. An beiden Tagen starben etwa 25.000 Menschen. Rund 1.000 von ihnen waren Juden aus Deutschland, die mit dem Zug gebracht worden waren.\n\nUnter den Toten war der Historiker Simon Dubnow. Er war 1933 aus Berlin nach Riga geflohen, um vor den Nazis sicher zu sein.",
+        "en": "In the autumn of 1941 the Germans had locked the Jews of Riga in a ghetto. On 30 November, a frosty Sunday, policemen drove out the first column at six in the morning. The people had to walk six miles, to the forest of Rumbula.\n\nThere SS men shot them in pits. Latvian auxiliary policemen guarded the way. On 8 December the same thing happened again. About 25,000 people died on the two days. Around 1,000 of them were Jews from Germany who had been brought by train.\n\nAmong the dead was the historian Simon Dubnow. In 1933 he had fled from Berlin to Riga to be safe from the Nazis."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rumbula forest memorial.JPG",
+        "caption": {
+          "de": "Die Gedenkstätte im Wald von Rumbula.",
+          "en": "The memorial in Rumbula forest."
+        },
+        "credit": "Avishai Teicher",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 25000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

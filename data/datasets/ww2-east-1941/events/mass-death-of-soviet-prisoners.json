@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:mass-death-of-soviet-prisoners",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massensterben der sowjetischen Gefangenen",
+    "en": "Mass death of Soviet prisoners"
+  },
+  "summary": {
+    "de": "Hinter Stacheldraht, ohne Dach und fast ohne Essen sterben im ersten Kriegswinter etwa zwei Millionen Gefangene der Wehrmacht.",
+    "en": "Behind barbed wire, without a roof and with hardly any food, about two million prisoners of the Wehrmacht die in the first winter of the war."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1942-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2715064",
+    "wikipedia": {
+      "en": "German atrocities committed against Soviet prisoners of war"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
+      "title": "Wikipedia (en): German atrocities committed against Soviet prisoners of war"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/imt/judwarcr.asp",
+      "title": "International Military Tribunal, Judgment: War Crimes and Crimes against Humanity, 1946"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hunger_Plan",
+      "title": "Wikipedia (en): Hunger Plan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2214, 53.1384],
+      "name": {
+        "de": "Babrujsk, Belarus, eines der größten Lager",
+        "en": "Babruysk, Belarus, one of the largest camps"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis Ende 1941 nahm die Wehrmacht mehr als drei Millionen sowjetische Soldaten gefangen. Sie war für sie verantwortlich und ließ sie absichtlich hungern. Ein Schutz durch das Völkerrecht wurde ihnen ausdrücklich verweigert.\n\nViele Lager waren nur Felder mit einem Zaun. Die Menschen gruben sich Löcher gegen die Kälte. Von Oktober bis Januar starben jeden Monat 300.000 bis 500.000 von ihnen. Wer auf den Märschen nicht mitkam, wurde erschossen. Juden und politische Offiziere wurden ausgesondert und ermordet.\n\nBis 1945 starben rund drei Millionen. Nach den Juden waren sie die größte Gruppe von Opfern. Die Bundesrepublik zahlte den letzten Überlebenden erst ab 2015 eine Entschädigung.",
+        "en": "By the end of 1941 the Wehrmacht had captured more than three million Soviet soldiers. It was responsible for them and let them starve on purpose. They were expressly denied the protection of international law.\n\nMany camps were only fields with a fence. People dug holes against the cold. From October to January 300,000 to 500,000 of them died every month. Those who could not keep up on the marches were shot. Jews and political officers were singled out and murdered.\n\nBy 1945 about three million had died. After the Jews they were the largest group of victims. Only from 2015 did Germany pay compensation to the last survivors."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1979-113-04, Lager Winnica, gefangene Russen.jpg",
+        "caption": {
+          "de": "Gefangene strecken die Hände nach Brot aus. Lager in Winnyzja, 28. Juli 1941.",
+          "en": "Prisoners reach out for bread. Camp in Vinnytsia, 28 July 1941."
+        },
+        "credit": "Hübner, Bundesarchiv, Bild 146-1979-113-04",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:soviet-union",
+        "best": 2000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis Anfang 1942 gestorben. Bis 1945 waren es 2,8 bis 3,3 Millionen.",
+          "en": "Died by early 1942. By 1945 there were 2.8 to 3.3 million."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

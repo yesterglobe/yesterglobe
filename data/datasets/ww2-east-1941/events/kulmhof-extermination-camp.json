@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kulmhof-extermination-camp",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Vernichtungslager Kulmhof",
+    "en": "Chełmno extermination camp"
+  },
+  "summary": {
+    "de": "In einem Dorf bei Łódź beginnt der Betrieb des ersten Lagers, das nur zum Morden gebaut ist.",
+    "en": "In a village near Łódź the first camp built for nothing but murder begins to operate."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1945-01-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q160152",
+    "wikipedia": {
+      "de": "Vernichtungslager Kulmhof",
+      "en": "Chełmno extermination camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chełmno_extermination_camp",
+      "title": "Wikipedia (en): Chełmno extermination camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.7189, 52.1539],
+      "name": {
+        "de": "Chełmno nad Nerem (Kulmhof), Polen",
+        "en": "Chełmno nad Nerem (Kulmhof), Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Chełmno, von den Deutschen Kulmhof genannt, liegt im Teil Polens, den das Deutsche Reich 1939 zu seinem Gebiet erklärt hatte. Am 8. Dezember 1941 kamen die ersten Juden aus der Umgebung in ein altes Gutshaus.\n\nMan sagte ihnen, sie sollten sich waschen. Dann sperrte man sie in Lastwagen und leitete die Abgase hinein. Die Toten wurden im Wald vergraben, später verbrannt. Die meisten kamen aus Łódź und den Orten ringsum, auch viele Roma waren darunter.\n\nMindestens 152.000 Menschen wurden hier ermordet. Szlama Ber Winer konnte fliehen und schrieb einen Bericht über das Lager. Später wurde er in Bełżec ermordet.",
+        "en": "Chełmno, called Kulmhof by the Germans, lies in the part of Poland that the German Reich had declared its own territory in 1939. On 8 December 1941 the first Jews from the area arrived at an old manor house.\n\nThey were told that they should wash. Then they were locked into lorries and the exhaust fumes were piped in. The dead were buried in the forest, later burned. Most of them came from Łódź and the places around it, and many Roma were among them.\n\nAt least 152,000 people were murdered here. Szlama Ber Winer managed to escape and wrote a report about the camp. Later he was murdered in Bełżec."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Przeładunek Żydów do wagonów kolejki wąskotorowej do Chełmna.jpg",
+        "caption": {
+          "de": "Menschen müssen in Koło in eine Schmalspurbahn umsteigen, die sie nach Kulmhof bringt.",
+          "en": "In Koło people have to change to a narrow-gauge railway that takes them to Kulmhof."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 152000,
+        "high": 200000,
+        "best": 152000,
+        "confidence": "approximate",
+        "note": {
+          "de": "152.000 ist die Mindestzahl. Die Gedenkstätte nennt rund 200.000.",
+          "en": "152,000 is the minimum. The memorial gives about 200,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

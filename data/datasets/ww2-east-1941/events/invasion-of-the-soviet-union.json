@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:invasion-of-the-soviet-union",
+  "kind": "event.war",
+  "title": {
+    "de": "Überfall auf die Sowjetunion",
+    "en": "Invasion of the Soviet Union"
+  },
+  "summary": {
+    "de": "Im Morgengrauen greifen mehr als drei Millionen deutsche Soldaten die Sowjetunion an. Es beginnt ein Krieg, der auf Vernichtung angelegt ist.",
+    "en": "At dawn more than three million German soldiers attack the Soviet Union. A war begins that is meant to annihilate."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-12-05"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q83055",
+    "wikipedia": {
+      "de": "Unternehmen Barbarossa",
+      "en": "Operation Barbarossa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-1.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 1, p. 3–7"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/imt/judsov.asp",
+      "title": "International Military Tribunal, Judgment: The Aggressive War against the Union of Soviet Socialist Republics, 1946"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
+      "title": "Wikipedia (en): Operation Barbarossa"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.65, 52.09],
+      "name": {
+        "de": "Grenze am Bug, bei Brest",
+        "en": "Border on the Bug, near Brest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:slovakia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 22. Juni 1941 gegen 3:15 Uhr begann der deutsche Angriff, ohne Kriegserklärung und trotz des Nichtangriffspakts von 1939. Rumänien und Finnland zogen mit, später auch Ungarn, Italien und die Slowakei. Stalin hatte viele Warnungen bekommen und ihnen nicht geglaubt. Seine Truppen wurden zum Teil in den Kasernen gefangen genommen.\n\nDie deutsche Führung wollte Land, Getreide und Öl erobern. Sie plante, dass dabei Millionen Menschen verhungern. Hinter der Front ermordeten Einsatzgruppen von Anfang an Juden.\n\nBis zum Winter eroberten die Deutschen ein Gebiet mit vielen großen Städten. Doch die Sowjetunion brach nicht zusammen, und vor Moskau blieb der Angriff stehen.",
+        "en": "On 22 June 1941 at about 3:15 the German attack began, without a declaration of war and in spite of the non-aggression pact of 1939. Romania and Finland joined in, later also Hungary, Italy and Slovakia. Stalin had received many warnings and had not believed them. Some of his troops were captured in their barracks.\n\nThe German leadership wanted to conquer land, grain and oil. It planned that millions of people would starve in the process. Behind the front task forces, the Einsatzgruppen, murdered Jews from the very start.\n\nBy winter the Germans had conquered an area with many large cities. But the Soviet Union did not collapse, and before Moscow the attack came to a halt."
+      },
+      "significance": {
+        "de": "Der Krieg in Osteuropa wurde der größte und tödlichste der Geschichte. Hier wurde aus der Verfolgung der Juden der Mord an allen, und hier wurde auch die Wehrmacht zuerst aufgehalten.",
+        "en": "The war in eastern Europe became the largest and deadliest in history. Here the persecution of the Jews turned into the murder of all of them, and here the Wehrmacht was first brought to a halt."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German troops crossing the Soviet border.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten mit einem Geschütz an der sowjetischen Grenze, 22. Juni 1941.",
+          "en": "German soldiers with a gun at the Soviet border, 22 June 1941."
+        },
+        "credit": "Johannes Hähle",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 3050000,
+        "note": {
+          "de": "Soldaten des Heeres",
+          "en": "Soldiers of the army"
+        }
+      },
+      {
+        "measure": "strength",
+        "of": "state:soviet-union",
+        "best": 2900000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten in den westlichen Militärbezirken",
+          "en": "Soldiers in the western military districts"
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

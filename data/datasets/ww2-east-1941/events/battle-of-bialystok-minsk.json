@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-bialystok-minsk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kesselschlacht bei Białystok und Minsk",
+    "en": "Battle of Białystok and Minsk"
+  },
+  "summary": {
+    "de": "Zwei deutsche Panzergruppen treffen sich hinter der sowjetischen Front. Hunderttausende Rotarmisten sind eingeschlossen.",
+    "en": "Two German panzer groups meet behind the Soviet front. Hundreds of thousands of Red Army soldiers are trapped."
+  },
+  "time": {
+    "start": "1941-06-22",
+    "end": "1941-07-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327061",
+    "wikipedia": {
+      "de": "Kesselschlacht bei Białystok und Minsk",
+      "en": "Battle of Białystok–Minsk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-2.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer, Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 2, p. 27"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Минск"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Białystok–Minsk",
+      "title": "Wikipedia (en): Battle of Białystok–Minsk"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dmitry_Pavlov_(general)",
+      "title": "Wikipedia (en): Dmitry Pavlov (general)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_atrocities_committed_against_Soviet_prisoners_of_war",
+      "title": "Wikipedia (en): German atrocities committed against Soviet prisoners of war"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.5667, 53.9],
+      "name": {
+        "de": "Minsk, Belarus",
+        "en": "Minsk, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die sowjetischen Armeen standen dicht an der Grenze, in einem Bogen um Białystok. Links und rechts davon brachen die Panzergruppen von Heinz Guderian und Hermann Hoth durch. Nach sechs Tagen waren sie in Minsk, mehr als 300 Kilometer hinter der Grenze.\n\nZwischen ihnen und der deutschen Infanterie lagen vier sowjetische Armeen in zwei großen Kesseln. Bis zum 9. Juli 1941 wurden sie zerschlagen. Mehr als 300.000 Soldaten kamen in Gefangenschaft. Von den sowjetischen Gefangenen des Jahres 1941 überlebten die meisten den Winter nicht.\n\nStalin ließ den Befehlshaber der Front, Dmitri Pawlow, verhaften und erschießen.",
+        "en": "The Soviet armies stood close to the border, in a bulge around Białystok. To the left and right of it the panzer groups of Heinz Guderian and Hermann Hoth broke through. After six days they were in Minsk, about 200 miles behind the border.\n\nBetween them and the German infantry lay four Soviet armies in two large pockets. By 9 July 1941 they had been destroyed. More than 300,000 soldiers were taken prisoner. Most of the Soviet prisoners of 1941 did not survive the winter.\n\nStalin had the commander of the front, Dmitry Pavlov, arrested and shot."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1982-077-11, Russland, Minsk, gefangene sowjetische Soldaten.jpg",
+        "caption": {
+          "de": "Gefangene sowjetische Soldaten bei Minsk, 2. Juli 1941.",
+          "en": "Captured Soviet soldiers near Minsk, 2 July 1941."
+        },
+        "credit": "Bundesarchiv, Bild 146-1982-077-11",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "low": 300000,
+        "best": 300000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

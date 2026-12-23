@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-rostov-1941",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Rostow",
+    "en": "Battle of Rostov"
+  },
+  "summary": {
+    "de": "Die Deutschen nehmen das Tor zum Kaukasus und müssen es nach einer Woche wieder räumen. Es ist der erste große Erfolg der Roten Armee.",
+    "en": "The Germans take the gateway to the Caucasus and have to give it up after a week. It is the first major success of the Red Army."
+  },
+  "time": {
+    "start": "1941-11-17",
+    "end": "1941-12-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q169436",
+    "wikipedia": {
+      "de": "Schlacht um Rostow",
+      "en": "Battle of Rostov (1941)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rostov_(1941)",
+      "title": "Wikipedia (en): Battle of Rostov (1941)"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Ростов-на-Дону"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.7015, 47.2357],
+      "name": {
+        "de": "Rostow am Don, Russland",
+        "en": "Rostov-on-Don, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rostow am Don liegt am Weg zu den Ölfeldern des Kaukasus. Am 21. November 1941 eroberte die 1. Panzerarmee die Stadt. Ihre Front war aber lang und dünn besetzt.\n\nSechs Tage später griff die Rote Armee aus dem Norden an und drohte die Deutschen einzuschließen. Feldmarschall Gerd von Rundstedt ließ sie bis zum Fluss Mius zurückgehen. Ende November war Rostow wieder sowjetisch.\n\nHitler entließ Rundstedt am 1. Dezember. Der Rückzug ließ sich trotzdem nicht aufhalten, auch der Nachfolger bestätigte ihn.",
+        "en": "Rostov-on-Don lies on the way to the oil fields of the Caucasus. On 21 November 1941 the 1st Panzer Army captured the city. But its front was long and thinly held.\n\nSix days later the Red Army attacked from the north and threatened to encircle the Germans. Field Marshal Gerd von Rundstedt had them withdraw to the river Mius. By the end of November Rostov was Soviet again.\n\nHitler dismissed Rundstedt on 1 December. Even so the retreat could not be stopped, his successor confirmed it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Wkroczenie wojsk niemieckich do Rostowa (2-914).jpg",
+        "caption": {
+          "de": "Deutsche Panzer in Rostow, November 1941.",
+          "en": "German tanks in Rostov, November 1941."
+        },
+        "credit": "Gehrmann, Narodowe Archiwum Cyfrowe",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

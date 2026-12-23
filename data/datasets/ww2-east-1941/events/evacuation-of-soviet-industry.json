@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:evacuation-of-soviet-industry",
+  "kind": "event",
+  "title": {
+    "de": "Fabriken ziehen nach Osten",
+    "en": "Factories move east"
+  },
+  "summary": {
+    "de": "Mehr als 1.500 große Betriebe werden abgebaut und mit der Bahn nach Osten gebracht. Mit ihnen fliehen Millionen Menschen.",
+    "en": "More than 1,500 large plants are taken apart and carried east by rail. Millions of people flee with them."
+  },
+  "time": {
+    "start": "1941-06-24",
+    "end": "1941-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2892635",
+    "wikipedia": {
+      "en": "Evacuation in the Soviet Union"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Evacuation_in_the_Soviet_Union",
+      "title": "Wikipedia (en): Evacuation in the Soviet Union"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
+      "title": "Wikipedia (en): Operation Barbarossa"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [61.4028, 55.1599],
+      "name": {
+        "de": "Tscheljabinsk, Ural, Russland",
+        "en": "Chelyabinsk, Urals, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwei Tage nach dem Überfall gründete die sowjetische Führung einen Rat für die Evakuierung. Maschinen wurden abgebaut und mit der Bahn verschickt, und Fachkräfte kamen mit. Ziele waren Städte an der Wolga, im Ural, in Sibirien und in Zentralasien.\n\nBis Ende 1941 kamen so mehr als 1.500 große Fabriken in Sicherheit. Rund 16 Millionen Menschen flohen oder wurden nach Osten gebracht. Allein Taschkent nahm Zehntausende auf. Auch die Kunstwerke der Eremitage reisten in den Ural, und Lenins Leichnam nach Tjumen.\n\nViele andere kamen nicht mehr weg. Von den Juden in den besetzten Gebieten wurden die meisten ermordet.",
+        "en": "Two days after the invasion the Soviet leadership set up a council for evacuation. Machines were taken apart and sent by rail, and skilled workers came with them. They went to cities on the Volga, in the Urals, in Siberia and in Central Asia.\n\nBy the end of 1941 more than 1,500 large factories had been brought to safety. About 16 million people fled or were taken east. Tashkent alone took in tens of thousands. The works of art of the Hermitage travelled to the Urals too, and Lenin’s body to Tyumen.\n\nMany others could no longer get away. Most of the Jews in the occupied areas were murdered."
+      },
+      "significance": {
+        "de": "1943 stellte die sowjetische Rüstungsindustrie mehr her als die deutsche.",
+        "en": "In 1943 the Soviet arms industry produced more than the German one."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "state:soviet-union",
+        "best": 16000000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:evacuation-of-tallinn",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Flucht der Baltischen Flotte aus Tallinn",
+    "en": "Flight of the Baltic Fleet from Tallinn"
+  },
+  "summary": {
+    "de": "Überfüllte Schiffe fahren durch Minenfelder nach Kronstadt. Mehr als 12.000 Menschen sterben in zwei Tagen.",
+    "en": "Overcrowded ships sail through minefields to Kronstadt. More than 12,000 people die in two days."
+  },
+  "time": {
+    "start": "1941-08-27",
+    "end": "1941-08-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q836124",
+    "wikipedia": {
+      "de": "Sowjetische Evakuierung von Tallinn",
+      "en": "Soviet evacuation of Tallinn"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_evacuation_of_Tallinn",
+      "title": "Wikipedia (en): Soviet evacuation of Tallinn"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.7, 59.78],
+      "name": {
+        "de": "Vor Juminda, Finnischer Meerbusen",
+        "en": "Off Juminda, Gulf of Finland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende August 1941 standen deutsche Truppen in Tallinn. In der Nacht zum 28. August gingen Soldaten, Matrosen und Zivilisten im Hafen an Bord. Granaten schlugen ein, und manche Schiffe waren völlig überladen.\n\nVor der Halbinsel Juminda hatten Deutsche und Finnen Tausende Minen gelegt. Die Flotte kam erst bei Dunkelheit dort an. Fünf Zerstörer und viele Transporter sanken. Um Mitternacht hielten die Schiffe mitten im Minenfeld an. Am Morgen griffen deutsche Bomber an.\n\nDie meisten Kriegsschiffe erreichten Kronstadt und halfen später, Leningrad zu verteidigen. Von den großen Transportern kamen nur zwei an.",
+        "en": "At the end of August 1941 German troops stood in Tallinn. In the night to 28 August soldiers, sailors and civilians boarded in the harbour. Shells came down, and some ships were badly overloaded.\n\nOff the Juminda peninsula Germans and Finns had laid thousands of mines. The fleet did not get there until dark. Five destroyers and many transports sank. At midnight the ships stopped in the middle of the minefield. In the morning German bombers attacked.\n\nMost of the warships reached Kronstadt and later helped to defend Leningrad. Of the large transports only two arrived."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kirov 1941.jpg",
+        "caption": {
+          "de": "Der Kreuzer Kirow im künstlichen Nebel vor Tallinn, August 1941.",
+          "en": "The cruiser Kirov behind a smoke screen off Tallinn, August 1941."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "low": 12400,
+        "high": 25000,
+        "best": 15000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Angaben gehen weit auseinander. 15.000 nennen meist russische Quellen.",
+          "en": "Figures differ widely. 15,000 is what Russian sources mostly give."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:jedwabne-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Pogrom von Jedwabne",
+    "en": "Jedwabne pogrom"
+  },
+  "summary": {
+    "de": "In einer Kleinstadt im besetzten Polen ermorden polnische Einwohner ihre jüdischen Nachbarn. Deutsche Polizei ist dabei.",
+    "en": "In a small town in occupied Poland Polish residents murder their Jewish neighbours. German police are present."
+  },
+  "time": "1941-07-10",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q707547",
+    "wikipedia": {
+      "de": "Massaker von Jedwabne",
+      "en": "Jedwabne pogrom"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jedwabne_pogrom",
+      "title": "Wikipedia (en): Jedwabne pogrom"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.3022, 53.2886],
+      "name": {
+        "de": "Jedwabne, Polen",
+        "en": "Jedwabne, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 10. Juli 1941 trieben Männer aus Jedwabne die Juden der Stadt auf den Marktplatz. Etwa 40 bis 50 von ihnen mussten ein Lenin-Denkmal zu einer Scheune tragen und wurden dort getötet. Danach sperrte man rund 300 Menschen in die Scheune und zündete sie an, auch Frauen, Kinder und Säuglinge.\n\nMindestens 40 Polen waren die Täter. Sie hatten sich vorher mit der deutschen Polizei abgesprochen.\n\nJahrzehntelang hieß es auf einem Gedenkstein, Deutsche hätten die Menschen ermordet. Erst das Buch „Nachbarn“ von Jan Tomasz Gross und eine staatliche Untersuchung klärten ab 2000 auf, was geschehen war.",
+        "en": "On 10 July 1941 men from Jedwabne drove the Jews of the town to the market square. About 40 to 50 of them had to carry a statue of Lenin to a barn and were killed there. After that around 300 people were locked in the barn and it was set on fire, women, children and infants among them.\n\nAt least 40 Poles were the perpetrators. They had come to an agreement with the German police beforehand.\n\nFor decades a memorial stone said that Germans had murdered the people. Only the book “Neighbors” by Jan Tomasz Gross and a state investigation brought to light from 2000 on what had happened."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "School children and their teachers, Jedwabne, 1933.jpg",
+        "caption": {
+          "de": "Jüdische und christliche Schulkinder in Jedwabne, 1933, acht Jahre vor dem Mord.",
+          "en": "Jewish and Christian schoolchildren in Jedwabne in 1933, eight years before the murder."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 340,
+        "high": 1600,
+        "best": 340,
+        "confidence": "disputed",
+        "note": {
+          "de": "340 ist die Mindestzahl der polnischen Untersuchung von 2002, 1.600 die Zahl von Jan Tomasz Gross.",
+          "en": "340 is the minimum found by the Polish investigation of 2002, 1,600 the figure given by Jan Tomasz Gross."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ponary-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massenmord von Ponary",
+    "en": "Ponary massacre"
+  },
+  "summary": {
+    "de": "In einem Wald bei Vilnius erschießen SS und litauische Helfer drei Jahre lang Menschen, die meisten von ihnen Juden.",
+    "en": "In a forest near Vilnius the SS and Lithuanian helpers shoot people for three years, most of them Jews."
+  },
+  "time": {
+    "start": "1941-07",
+    "end": "1944-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2005090",
+    "wikipedia": {
+      "de": "Massaker von Ponary",
+      "en": "Ponary massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ponary_massacre",
+      "title": "Wikipedia (en): Ponary massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.1617, 54.6264],
+      "name": {
+        "de": "Paneriai (Ponary) bei Vilnius, Litauen",
+        "en": "Paneriai (Ponary) near Vilnius, Lithuania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vilnius war ein Zentrum jüdischer Kultur. Zehntausende Juden lebten in der Stadt. Am 2. Juli 1941 kam das deutsche Einsatzkommando 9.\n\nIm Wald von Ponary gab es große Gruben. Dort hatte die Sowjetunion Öltanks bauen wollen. Jetzt brachten die Mörder ihre Opfer dorthin, Männer, Frauen und Kinder. Geschossen haben meist litauische Freiwillige unter deutschem Befehl. Bis Ende 1941 waren mehr als zwei Drittel der Juden von Vilnius tot.\n\nInsgesamt starben hier etwa 70.000 Juden, dazu polnische Zivilisten und sowjetische Gefangene. Der Journalist Kazimierz Sakowicz wohnte nebenan und schrieb heimlich auf, was er sah.",
+        "en": "Vilnius was a centre of Jewish culture. Tens of thousands of Jews lived in the city. On 2 July 1941 the German Einsatzkommando 9 arrived.\n\nIn the forest of Ponary there were large pits. The Soviet Union had wanted to build oil tanks there. Now the murderers brought their victims to them, men, women and children. Most of the shooting was done by Lithuanian volunteers under German orders. By the end of 1941 more than two thirds of the Jews of Vilnius were dead.\n\nIn all about 70,000 Jews died here, as well as Polish civilians and Soviet prisoners. The journalist Kazimierz Sakowicz lived next to it and secretly wrote down what he saw."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Paneriai Pit.jpg",
+        "caption": {
+          "de": "Eine Grube im Wald von Paneriai heute. 1944 mussten Gefangene hier die Leichen verbrennen.",
+          "en": "A pit in the forest of Paneriai today. In 1944 prisoners had to burn the bodies here."
+        },
+        "credit": "Juliux",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 70000,
+        "high": 100000,
+        "best": 70000,
+        "confidence": "approximate",
+        "note": {
+          "de": "70.000 ist die Zahl der ermordeten Juden, 100.000 die höchste Angabe für alle Opfer.",
+          "en": "70,000 is the number of Jews murdered, 100,000 the highest figure for all victims."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

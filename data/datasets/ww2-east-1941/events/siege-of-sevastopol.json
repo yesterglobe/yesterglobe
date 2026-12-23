@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-sevastopol",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Belagerung von Sewastopol",
+    "en": "Siege of Sevastopol"
+  },
+  "summary": {
+    "de": "Die Festung am Schwarzen Meer ist der letzte Ort auf der Krim, den die Rote Armee hält. Sie hält ihn 250 Tage.",
+    "en": "The fortress on the Black Sea is the last place in the Crimea held by the Red Army. It holds it for 250 days."
+  },
+  "time": {
+    "start": "1941-10-30",
+    "end": "1942-07-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154860",
+    "wikipedia": {
+      "de": "Schlacht um Sewastopol 1941–1942",
+      "en": "Siege of Sevastopol (1941–1942)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Sevastopol_(1941–1942)",
+      "title": "Wikipedia (en): Siege of Sevastopol (1941–1942)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [33.5254, 44.6167],
+      "name": {
+        "de": "Sewastopol, Krim",
+        "en": "Sevastopol, Crimea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Oktober 1941 brachen die Deutschen in die Krim ein und besetzten sie in wenigen Wochen fast ganz. Nur Sewastopol fiel nicht, der Hafen der Schwarzmeerflotte. Schwere Geschütze in Betonbunkern hielten die Angreifer auf. Schiffe brachten Soldaten, unter ihnen die Verteidiger von Odesa.\n\nAm 17. Dezember griff General Erich von Manstein mit ganzer Kraft an. Dann landeten sowjetische Truppen im Osten der Krim, und er musste abbrechen.\n\nIm Juni 1942 warf die Luftwaffe mehr als 20.000 Tonnen Bomben auf die Stadt. Anfang Juli war sie erobert. Zehntausende kamen in Gefangenschaft.",
+        "en": "At the end of October 1941 the Germans broke into the Crimea and occupied almost all of it in a few weeks. Only Sevastopol did not fall, the port of the Black Sea Fleet. Heavy guns in concrete bunkers held up the attackers. Ships brought soldiers, among them the defenders of Odesa.\n\nOn 17 December General Erich von Manstein attacked in full strength. Then Soviet troops landed in the east of the Crimea, and he had to break off.\n\nIn June 1942 the Luftwaffe dropped more than 20,000 tons of bombs on the city. In early July it was captured. Tens of thousands were taken prisoner."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv N 1603 Bild-121, Russland, Sewastopol, zerstörter Hafen.jpg",
+        "caption": {
+          "de": "Der zerstörte Hafen von Sewastopol, Juli 1942.",
+          "en": "The destroyed port of Sevastopol, July 1942."
+        },
+        "credit": "Horst Grund, Bundesarchiv, N 1603 Bild-121",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kaunas-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Pogrom in Kaunas",
+    "en": "Kaunas pogrom"
+  },
+  "summary": {
+    "de": "In den ersten Tagen der Besatzung ermorden litauische Milizen, von der SS angestiftet, Tausende Juden auf offener Straße.",
+    "en": "In the first days of the occupation Lithuanian militias, incited by the SS, murder thousands of Jews in the open street."
+  },
+  "time": {
+    "start": "1941-06-25",
+    "end": "1941-06-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2669609",
+    "wikipedia": {
+      "en": "Kaunas pogrom"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kaunas_pogrom",
+      "title": "Wikipedia (en): Kaunas pogrom"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/imt/judwarcr.asp",
+      "title": "International Military Tribunal, Judgment: War Crimes and Crimes against Humanity, 1946"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.9036, 54.8985],
+      "name": {
+        "de": "Kaunas, Litauen",
+        "en": "Kaunas, Lithuania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 25. Juni 1941 kam Franz Walter Stahlecker nach Kaunas, der Chef der Einsatzgruppe A. Er wollte, dass Litauer die Juden töten und es so aussieht, als wäre es ihr eigener Wille. Eine Gruppe von etwa 600 Bewaffneten war dazu bereit.\n\nSie überfielen zuerst den Vorort Vilijampolė, in dem viele Juden lebten. Am 27. Juni wurden auf dem Hof einer Garage Dutzende Männer zu Tode geprügelt. Eine Menschenmenge sah zu. Ein deutscher Soldat fotografierte es.\n\nStahlecker meldete 3.800 Tote in der Stadt. Danach begannen Erschießungen in den alten Forts, befohlen und geleitet von Deutschen.",
+        "en": "On 25 June 1941 Franz Walter Stahlecker came to Kaunas, the head of Einsatzgruppe A. He wanted Lithuanians to kill the Jews and to make it look as if it were their own will. A group of about 600 armed men was ready to do so.\n\nFirst they attacked the suburb of Vilijampolė, where many Jews lived. On 27 June dozens of men were beaten to death in the yard of a garage. A crowd watched. A German soldier took photographs.\n\nStahlecker reported 3,800 dead in the city. After that shootings began in the old forts, ordered and led by Germans."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Paminklas holokausto aukoms prie Lietūkio garažų.JPG",
+        "caption": {
+          "de": "Denkmal für die Opfer an der Stelle der Lietūkis-Garage in Kaunas.",
+          "en": "Memorial to the victims at the site of the Lietūkis garage in Kaunas."
+        },
+        "credit": "Vilensija",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 3800,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zahl aus dem Bericht des Täters Stahlecker. Sie kann übertrieben sein.",
+          "en": "Figure from the report of the perpetrator Stahlecker. It may be exaggerated."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

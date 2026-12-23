@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:tank-factory-to-nizhny-tagil",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Eine Panzerfabrik zieht in den Ural",
+    "en": "A tank factory moves to the Urals"
+  },
+  "summary": {
+    "de": "Das Werk Nr. 183 in Charkiw baut den Panzer T-34. Im Herbst 1941 fahren Maschinen und Arbeiter mit der Bahn nach Nischni Tagil.",
+    "en": "Factory No. 183 in Kharkiv builds the T-34 tank. In autumn 1941 machines and workers travel by rail to Nizhny Tagil."
+  },
+  "time": {
+    "start": "1941-09",
+    "end": "1941-10"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+      "title": "Wikipedia (en): Uralvagonzavod"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Malyshev_Factory",
+      "title": "Wikipedia (en): Malyshev Factory"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Kharkov",
+      "title": "Wikipedia (en): First Battle of Kharkov"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "trade",
+      "path": [
+        {
+          "t": "1941-09-19",
+          "at": [36.23, 49.99],
+          "place": "Charkiw",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Malyshev_Factory",
+              "title": "Wikipedia (en): Malyshev Factory"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag und der Weg sind geschätzt. Belegt sind Anfang und Ziel und dass die Fabrik mit der Bahn umzog.",
+            "en": "The day and the route are estimated. The start, the destination and the move by rail are documented."
+          }
+        },
+        {
+          "t": "1941-09-24",
+          "at": [39.2, 51.67],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-09-29",
+          "at": [45.02, 53.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-10-04",
+          "at": [50.15, 53.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-10-09",
+          "at": [55.97, 54.74],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-10-14",
+          "at": [60.6, 56.84],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-10-17",
+          "at": [59.97, 57.92],
+          "place": "Nischni Tagil",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Uralvagonzavod",
+              "title": "Wikipedia (en): Uralvagonzavod"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Malyshev_Factory",
+              "title": "Wikipedia (en): Malyshev Factory"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:evacuation-of-soviet-industry"
+      }
+    ]
+  }
+}
