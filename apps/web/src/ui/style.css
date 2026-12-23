@@ -642,16 +642,28 @@ a:hover {
   gap: 10px 18px;
   margin-top: 28px;
 }
-/* Three columns keep the list short, or it would push the last line into the date. */
+/* Always three rows, or the list would push the last line into the date. More stories make it wider,
+   and what does not fit can be pushed aside. */
 .tales {
   display: grid;
-  grid-template-columns: repeat(3, auto);
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, auto);
+  grid-auto-columns: max-content;
   gap: 10px;
   flex: none;
   width: max-content;
+  max-width: calc(100vw - var(--edge));
+  /* The ring around a button in focus needs room, because everything outside is cut off. */
+  margin: -4px 0 -4px -4px;
+  padding: 4px var(--edge) 4px 4px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-left: 4px;
+  scrollbar-width: none;
 }
 .tales > * {
   justify-content: space-between;
+  scroll-snap-align: start;
 }
 .enter .text {
   height: 48px;
@@ -1000,7 +1012,8 @@ dialog::backdrop {
   .tales {
     display: flex;
     width: 100vw;
-    margin-left: calc(-1 * var(--edge));
+    max-width: none;
+    margin: 0 0 0 calc(-1 * var(--edge));
     padding: 0 var(--edge);
     overflow-x: auto;
     scroll-snap-type: x proximity;
