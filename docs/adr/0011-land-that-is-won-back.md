@@ -1,6 +1,7 @@
 # 11. Land that is won back
 
-**Status:** accepted, extends [0008](0008-campaigns-across-borders-and-halts.md)
+**Status:** accepted, extends [0008](0008-campaigns-across-borders-and-halts.md), extended by
+[0012](0012-allies-who-win-a-country-back.md)
 
 ## Context
 

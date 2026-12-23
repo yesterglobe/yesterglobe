@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-tanks-to-the-mediterranean",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Deutsche Panzer fahren ans Mittelmeer",
+    "en": "German tanks drive to the Mediterranean"
+  },
+  "summary": {
+    "de": "Am Morgen überschreiten sie die Grenze zum freien Teil Frankreichs, am Abend sind sie an der Küste. Nach Toulon kommen sie erst später.",
+    "en": "In the morning they cross the border to the free part of France, in the evening they are at the coast. They only come to Toulon later."
+  },
+  "time": {
+    "start": "1942-11-11",
+    "end": "1942-11-27"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Case_Anton",
+      "title": "Wikipedia (en): Case Anton"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Opération_Anton",
+      "title": "Wikipedia (fr): Opération Anton"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scuttling_of_the_French_fleet_at_Toulon",
+      "title": "Wikipedia (en): Scuttling of the French fleet at Toulon"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1942-11-11T07:00+01:00",
+          "at": [4.8528, 46.7806],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Case_Anton",
+              "title": "Wikipedia (en): Case Anton"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-11T12:00+01:00",
+          "at": [4.835, 45.7675],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Case_Anton",
+              "title": "Wikipedia (en): Case Anton"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-11T20:00+01:00",
+          "at": [4.75, 43.55],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Case_Anton",
+              "title": "Wikipedia (en): Case Anton"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-12T12:00+01:00",
+          "at": [5.37, 43.2964],
+          "place": "Marseille",
+          "sources": [
+            {
+              "url": "https://fr.wikipedia.org/wiki/Opération_Anton",
+              "title": "Wikipedia (fr): Opération Anton"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-26T18:00+01:00",
+          "at": [5.6, 43.25],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-27T04:00+01:00",
+          "at": [5.9069, 43.1125],
+          "place": "Toulon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scuttling_of_the_French_fleet_at_Toulon",
+              "title": "Wikipedia (en): Scuttling of the French fleet at Toulon"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:case-anton"
+      }
+    ]
+  }
+}

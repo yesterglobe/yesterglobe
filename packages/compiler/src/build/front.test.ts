@@ -10,7 +10,7 @@ import {
 } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
-import { buildFront, mercator, reachInOrder, signedDistance } from './front.ts';
+import { buildFront, mercator, reachInOrder, signedDistance, winsBack } from './front.ts';
 import type { TerritoryRow } from './territories.ts';
 
 const STEP = 360 / 2 ** 22;
@@ -112,6 +112,21 @@ describe('fronts', () => {
     const front = reader(buildFront(campaign({ pockets }), [square], '#fff'));
     expect(front.at([11.5, 51.5])).toBeGreaterThan(parseDate('1939-09-18').earliest);
     expect(front.at([11.5, 51.9])).toBeLessThan(parseDate('1939-09-10').earliest);
+  });
+
+  it('is not held back by a town that falls with its pocket', () => {
+    const pockets = [
+      { place: 'P', at: [11.5, 51.5], radiusKm: 15, encircled: '1939-09-07', fell: '1939-09-18' },
+    ];
+    const anchors = [
+      { place: 'A', at: [11, 51.5], t: '1939-09-05' },
+      { place: 'P', at: [11.5, 51.5], t: '1939-09-18' },
+      { place: 'B', at: [12, 51.5], t: '1939-09-09' },
+    ];
+    const front = reader(buildFront(campaign({ pockets, anchors }), [square], '#fff'));
+    expect(front.at([11.5, 51.5])).toBeGreaterThan(parseDate('1939-09-18').earliest);
+    expect(front.at([11.5, 51.9])).toBeLessThan(parseDate('1939-09-10').earliest);
+    expect(front.meta.places.map((place) => place.name)).toEqual(['A', 'P', 'B']);
   });
 
   it('keeps the dates of a campaign that lasts for months', () => {
@@ -306,6 +321,30 @@ describe('fronts', () => {
     expect(attack.meta.places[0]?.before).toBe('#111111');
   });
 
+  it('knows allies who drive an invader out of a country that is not theirs', () => {
+    const land = (actor: string, against: string[], t: string, entity = 'land') =>
+      campaign({
+        actor,
+        against,
+        theatre: { dataset: 'test', entities: [entity], at: '1939-09-01' },
+        origin: [
+          {
+            t,
+            line: [
+              [10, 50],
+              [10, 53],
+            ],
+          },
+        ],
+      });
+    const invasion = land('state:invader', ['state:ally'], '1939-09-01');
+    const back = land('state:ally', ['state:invader'], '1939-09-02');
+    const again = land('state:invader', ['state:ally'], '1939-09-03');
+    const elsewhere = land('state:ally', ['state:invader'], '1939-09-02', 'other');
+    const all = [again, back, elsewhere, invasion];
+    expect(all.map((record) => winsBack(record, all))).toEqual([false, true, false, false]);
+  });
+
   it('leaves no island ahead of the line', () => {
     // From the left, one day per cell; the dip in the middle row would fall on day 1.
     const days = Float64Array.from([0, 1, 2, 3, 4, 0, 1, 2, 1, 4, 0, 1, 2, 3, 4]);
@@ -326,24 +365,26 @@ describe('fronts', () => {
   });
 });
 
-describe('the campaigns of 1939 to 1942', () => {
+describe('the campaigns of 1939 to 1943', () => {
   const read = (file: string) => JSON.parse(readFileSync(path.join(DATASETS_DIR, file), 'utf8'));
-  const rows = ['borders-europe-1936', 'borders-pacific-1937'].flatMap((dataset) => {
-    const borders = read(`${dataset}/borders.geojson`) as GeoJSON.FeatureCollection<
-      GeoJSON.MultiPolygon,
-      { entity: string; name: { de: string; en: string }; from: string; to: string | null }
-    >;
-    return borders.features.map(
-      ({ properties: p, geometry }): TerritoryRow => ({
-        entity: p.entity,
-        name: p.name,
-        dataset,
-        from: parseDate(p.from).earliest,
-        to: parseDate(p.to ?? '2000').earliest,
-        polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
-      }),
-    );
-  });
+  const rows = ['borders-europe-1936', 'borders-pacific-1937', 'borders-africa-1936'].flatMap(
+    (dataset) => {
+      const borders = read(`${dataset}/borders.geojson`) as GeoJSON.FeatureCollection<
+        GeoJSON.MultiPolygon,
+        { entity: string; name: { de: string; en: string }; from: string; to: string | null }
+      >;
+      return borders.features.map(
+        ({ properties: p, geometry }): TerritoryRow => ({
+          entity: p.entity,
+          name: p.name,
+          dataset,
+          from: parseDate(p.from).earliest,
+          to: parseDate(p.to ?? '2000').earliest,
+          polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
+        }),
+      );
+    },
+  );
 
   /** How many days the front is early or late at each place outside the pockets. */
   const misses = (name: string) => {
@@ -384,6 +425,15 @@ describe('the campaigns of 1939 to 1942', () => {
     ['ww2-east-1941/operations/soviet-counteroffensive-1941', 40, 0.8, 0.9],
     ['ww2-east-1942/operations/german-offensives-1942', 80, 0.8, 0.9],
     ['ww2-east-1942/operations/soviet-offensives-1942', 80, 0.85, 0.95],
+    ['ww2-italy-1940/operations/british-front-in-libya-1940', 8, 0.8, 0.85],
+    ['ww2-spring-1941/operations/axis-front-in-libya-1941', 8, 0.8, 0.85],
+    ['ww2-mediterranean-1942/operations/british-front-in-libya-1941', 8, 0.8, 0.85],
+    ['ww2-mediterranean-1942/operations/axis-front-in-libya-1942', 8, 0.8, 0.85],
+    ['ww2-mediterranean-1942/operations/axis-front-in-egypt-1942', 4, 0.99, 0.99],
+    ['ww2-mediterranean-1942/operations/british-front-in-egypt-1942', 4, 0.99, 0.99],
+    ['ww2-mediterranean-1942/operations/british-front-in-libya-1942', 8, 0.8, 0.85],
+    ['ww2-mediterranean-1942/operations/axis-front-in-tunisia-1942', 8, 0.8, 0.85],
+    ['ww2-mediterranean-1942/operations/allied-front-in-tunisia-1943', 8, 0.8, 0.85],
   ])(
     '%s meets nearly all of its documented places',
     { timeout: 60_000 },

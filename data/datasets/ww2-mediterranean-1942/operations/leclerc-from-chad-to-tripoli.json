@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:leclerc-from-chad-to-tripoli",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Leclercs Weg vom Tschad nach Tripolis",
+    "en": "Leclerc’s way from Chad to Tripoli"
+  },
+  "summary": {
+    "de": "In sechs Wochen fahren 350 Fahrzeuge durch die Sahara, von Fort Lamy bis ans Mittelmeer.",
+    "en": "In six weeks 350 vehicles drive through the Sahara, from Fort Lamy to the Mediterranean."
+  },
+  "time": {
+    "start": "1942-12-16",
+    "end": "1943-01-26"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+      "title": "Wikipedia (en): Philippe Leclerc de Hauteclocque"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:free-france",
+      "means": "army",
+      "path": [
+        {
+          "t": "1942-12-16T08:00+01:00",
+          "at": [15.0447, 12.1053],
+          "place": "Fort Lamy",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+              "title": "Wikipedia (en): Philippe Leclerc de Hauteclocque"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-12-24T12:00+01:00",
+          "at": [16.5, 20.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-01-04T12:00+01:00",
+          "at": [14.9, 24.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-01-12T12:00+01:00",
+          "at": [14.4264, 27.0389],
+          "place": "Sabha",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+              "title": "Wikipedia (en): Philippe Leclerc de Hauteclocque"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-22T12:00+01:00",
+          "at": [12.9831, 31.445],
+          "place": "Mizda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+              "title": "Wikipedia (en): Philippe Leclerc de Hauteclocque"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-26T12:00+01:00",
+          "at": [13.1875, 32.8875],
+          "place": "Tripolis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Philippe_Leclerc_de_Hauteclocque",
+              "title": "Wikipedia (en): Philippe Leclerc de Hauteclocque"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:conquest-of-the-fezzan"
+      }
+    ]
+  }
+}

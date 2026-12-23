@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-bir-hakeim",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Bir Hakeim: die Freien Franzosen halten stand",
+    "en": "Bir Hakeim: the Free French hold out"
+  },
+  "summary": {
+    "de": "Etwa 3.000 Soldaten des Freien Frankreich halten ein Wüstenfort zwei Wochen lang. Nachts brechen sie durch die Minenfelder aus.",
+    "en": "About 3,000 soldiers of Free France hold a fort in the desert for two weeks. At night they break out through the minefields."
+  },
+  "time": {
+    "start": "1942-05-26",
+    "end": "1942-06-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q836128",
+    "wikipedia": {
+      "de": "Schlacht von Bir Hakeim",
+      "en": "Battle of Bir Hakeim"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bir_Hakeim",
+      "title": "Wikipedia (en): Battle of Bir Hakeim"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.48, 31.5939],
+      "name": {
+        "de": "Bir Hakeim, Libyen",
+        "en": "Bir Hakeim, Libya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:free-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am südlichen Ende der britischen Linie lag ein alter Posten mit ausgetrockneten Brunnen. Dort stand eine Brigade des Freien Frankreich unter General Marie-Pierre Kœnig. Zu ihr gehörten Fremdenlegionäre und Männer aus Zentralafrika, Nordafrika und von den Inseln im Pazifik.\n\nRommel wollte den Posten schnell nehmen, denn er störte seinen Nachschub. Zwei italienische Offiziere verlangten, dass die Franzosen aufgeben. Kœnig lehnte ab. Mehr als zwanzigmal kamen die Sturzkampfbomber.\n\nAls Wasser und Munition zu Ende gingen, brachen sie in der Nacht zum 11. Juni aus. An der Spitze fuhr der Wagen des Generals. Am Steuer saß Susan Travers, eine Engländerin. Die meisten kamen durch.",
+        "en": "At the southern end of the British line lay an old post with dried-up wells. A brigade of Free France under General Marie-Pierre Kœnig stood there. In it were Foreign Legionnaires and men from Central Africa, North Africa and the islands of the Pacific.\n\nRommel wanted to take the post quickly because it was in the way of his supplies. Two Italian officers demanded that the French give up. Kœnig refused. Dive bombers came more than twenty times.\n\nWhen water and ammunition ran out, they broke out in the night before 11 June. The general’s car drove at the head. At the wheel sat Susan Travers, an Englishwoman. Most of them got through."
+      },
+      "significance": {
+        "de": "Zum ersten Mal kämpften die Freien Franzosen im Nahen Osten als eigener Verband gegen deutsche und italienische Truppen. Nach der Niederlage von 1940 zeigten sie der Welt, dass Frankreich noch da war.",
+        "en": "For the first time in the Middle East the Free French fought German and Italian troops as a formation of their own. After the defeat of 1940 they showed the world that France was still there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Free French Foreign Legionnairs.jpg",
+        "caption": {
+          "de": "Fremdenlegionäre stürmen für die Kamera, Juni 1942.",
+          "en": "Foreign Legionnaires charge for the camera, June 1942."
+        },
+        "credit": "Len Chetwyn",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:free-france",
+        "best": 141,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 3300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verwundete der Achsenmächte.",
+          "en": "Killed and wounded of the Axis powers."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-gazala"
+      }
+    ]
+  }
+}

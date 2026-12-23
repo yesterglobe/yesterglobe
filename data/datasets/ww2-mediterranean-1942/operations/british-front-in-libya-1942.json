@@ -1,0 +1,329 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:british-front-in-libya-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Von Tobruk bis Tripolis",
+    "en": "From Tobruk to Tripoli"
+  },
+  "summary": {
+    "de": "Zum dritten Mal in zwei Jahren ziehen britische Truppen nach Westen. Diesmal erreichen sie Tripolis.",
+    "en": "For the third time in two years British troops move west. This time they reach Tripoli."
+  },
+  "time": {
+    "start": "1942-11-11",
+    "end": "1943-02-04"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+      "title": "Wikipedia (en): Battle of El Agheila"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 11"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-19.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 19"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:united-kingdom",
+      "against": ["state:german-reich", "state:italy"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["italian-libya"],
+        "at": "1940-12-01",
+        "bbox": [9.3, 28.4, 25.31, 33.3]
+      },
+      "origin": [
+        {
+          "t": "1942-11-11",
+          "line": [
+            [25.12, 31.62],
+            [25.02, 31.5],
+            [24.98, 31.3],
+            [24.88, 31.0],
+            [24.95, 30.7],
+            [24.86, 30.4]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-11-11",
+          "at": [25.052, 31.581],
+          "place": "Fort Capuzzo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-13",
+          "at": [23.961, 32.076],
+          "place": "Tobruk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 11, p. 242"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-15",
+          "at": [22.636, 32.764],
+          "place": "Derna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-15",
+          "at": [22.764, 32.595],
+          "place": "Martuba",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-1.html",
+              "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+              "locator": "ch. 1, p. 40"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-20",
+          "at": [20.067, 32.117],
+          "place": "Bengasi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-23",
+          "at": [20.225, 30.756],
+          "place": "Agedabia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1942-12-15",
+          "at": [19.199, 30.256],
+          "place": "El Agheila",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-12-18",
+          "at": [17.833, 30.783],
+          "place": "Nofilia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-15",
+          "at": [15.733, 31.4],
+          "place": "Buerat",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-20",
+          "at": [14.264, 32.65],
+          "place": "Homs",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-19.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 19, p. 364"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-20",
+          "at": [13.634, 32.434],
+          "place": "Tarhuna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-19.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 19, p. 364"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-23T05:00+02:00",
+          "at": [13.188, 32.888],
+          "place": "Tripolis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-11.html",
+              "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+              "locator": "ch. 11, p. 242"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-31",
+          "at": [12.083, 32.933],
+          "place": "Zuara",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-5.html",
+              "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+              "locator": "ch. 5, p. 144"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt. Belegt ist, dass Spähtrupps Ende Januar die Grenze zu Tunesien erreichten.",
+            "en": "The day is estimated. It is documented that patrols reached the border of Tunisia at the end of January."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-11-24",
+          "until": "1942-12-13",
+          "line": [[19.75, 30.55], [19.75, 30.35], [19.7, 30.1], [19.7, 29.8], [19.7, 29.5]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            }
+          ],
+          "note": {
+            "de": "Die Stellung bei Marsa Brega. Drei Wochen lang sammelte die 8. Armee Vorräte, dann umging sie die Linie im Süden.",
+            "en": "The position at Marsa Brega. For three weeks the Eighth Army gathered supplies, then it went around the line in the south."
+          }
+        },
+        {
+          "from": "1942-12-29",
+          "until": "1943-01-15",
+          "line": [[15.95, 31.45], [15.95, 31.25], [15.9, 31.0], [15.8, 30.7], [15.7, 30.4]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_El_Agheila",
+              "title": "Wikipedia (en): Battle of El Agheila"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+              "title": "Wikipedia (en): Western Desert campaign"
+            }
+          ],
+          "note": {
+            "de": "Die Stellung bei Buerat. Hier wartete Montgomery, bis der Nachschub für den Weg nach Tripolis reichte.",
+            "en": "The position at Buerat. Here Montgomery waited until the supplies were enough for the way to Tripoli."
+          }
+        }
+      ],
+      "limit": [
+        [9.4, 31.2],
+        [11.5, 31.4],
+        [13.5, 31.3],
+        [15.2, 30.6],
+        [16.8, 30.1],
+        [18.4, 29.65],
+        [19.8, 29.6],
+        [21.0, 30.1],
+        [22.0, 30.6],
+        [23.2, 30.8],
+        [24.4, 30.8],
+        [25.3, 30.7]
+      ],
+      "heldUntil": "1943-02-04",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:capture-of-tripoli"
+      }
+    ]
+  }
+}

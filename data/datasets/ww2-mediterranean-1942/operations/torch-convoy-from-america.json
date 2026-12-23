@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:torch-convoy-from-america",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Amerika nach Marokko",
+    "en": "From America to Morocco"
+  },
+  "summary": {
+    "de": "35.000 Soldaten fahren in mehr als 100 Schiffen über den Atlantik. Niemand entdeckt sie, bis sie vor der Küste stehen.",
+    "en": "35,000 soldiers cross the Atlantic in more than 100 ships. Nobody discovers them until they are off the coast."
+  },
+  "time": {
+    "start": "1942-10-23",
+    "end": "1942-11-08"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-4.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 4, p. 69"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-5.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 5"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-7.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 7, p. 123"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Torch",
+      "title": "Wikipedia (en): Operation Torch"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-10-23T15:00-04:00",
+          "at": [-76.2853, 36.9469],
+          "place": "Hampton Roads",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-4.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 4, p. 69"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-10-26T12:00+00:00",
+          "at": [-62, 37.5],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-10-28T12:00+00:00",
+          "at": [-51, 38.5],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-4.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 4, p. 69"
+            }
+          ],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-02T12:00+00:00",
+          "at": [-33, 33.5],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-06T12:00+00:00",
+          "at": [-14, 33.3],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-11-07T23:45+00:00",
+          "at": [-7.45, 33.78],
+          "place": "Fedala",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-7.html",
+              "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+              "locator": "ch. 7, p. 123"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-torch"
+      }
+    ]
+  }
+}

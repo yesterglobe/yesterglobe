@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-gazala",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht von Gazala",
+    "en": "Battle of Gazala"
+  },
+  "summary": {
+    "de": "Rommel umgeht nachts die britischen Minenfelder und sitzt selbst in der Falle. Drei Wochen später hat er die Schlacht gewonnen.",
+    "en": "At night Rommel goes around the British minefields and is trapped himself. Three weeks later he has won the battle."
+  },
+  "time": {
+    "start": "1942-05-26",
+    "end": "1942-06-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327035",
+    "wikipedia": {
+      "de": "Unternehmen Theseus",
+      "en": "Battle of Gazala"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gazala",
+      "title": "Wikipedia (en): Battle of Gazala"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-10.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "ch. 10, p. 198"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.45, 31.95],
+      "name": {
+        "de": "Gazala, westlich von Tobruk",
+        "en": "Gazala, west of Tobruk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:south-africa",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      },
+      {
+        "actor": "state:free-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Westlich von Tobruk hatten sich die Briten hinter Minenfeldern eingegraben. Sie hatten mehr Soldaten und mehr Panzer als Rommel.\n\nIn der Nacht zum 27. Mai 1942 führte er seine Panzer im Süden um die ganze Linie herum. Bald fehlten Wasser und Treibstoff, denn der Weg für den Nachschub war lang und gefährlich. Rommel zog sich mitten zwischen die britischen Minenfelder zurück. Die britischen Angriffe auf dieses Lager waren schlecht abgestimmt und scheiterten.\n\nAm 12. und 13. Juni verloren die Briten auch noch die entscheidenden Panzerkämpfe. Sie zogen sich zur Grenze zurück und ließen in Tobruk eine Besatzung zurück.",
+        "en": "West of Tobruk the British had dug in behind minefields. They had more soldiers and more tanks than Rommel.\n\nIn the night before 27 May 1942 he led his tanks around the whole line in the south. Soon water and fuel ran short, because the way for supplies was long and dangerous. Rommel withdrew into the middle of the British minefields. The British attacks on this camp were badly coordinated and failed.\n\nOn 12 and 13 June the British also lost the decisive tank battles. They withdrew to the border and left a garrison behind in Tobruk."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "M3 Grant with knocked out Panzer I 1942.jpg",
+        "caption": {
+          "de": "Ein britischer Panzer aus amerikanischer Fabrik neben einem zerstörten deutschen, 6. Juni 1942.",
+          "en": "A British tank from an American factory next to a destroyed German one, 6 June 1942."
+        },
+        "credit": "Geoffrey Keating",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 50000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote, Verwundete und Gefangene, mit den Gefangenen von Tobruk.",
+          "en": "Killed, wounded and captured, including the prisoners of Tobruk."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 3360,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:italy",
+        "best": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

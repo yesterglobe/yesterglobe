@@ -1,0 +1,152 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:italian-front-in-egypt-1940",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die italienische Front in Ägypten 1940",
+    "en": "The Italian front in Egypt in 1940"
+  },
+  "summary": {
+    "de": "Im September 1940 rücken italienische Truppen hundert Kilometer weit nach Ägypten vor. Bei Sidi Barrani bleiben sie drei Monate stehen.",
+    "en": "In September 1940 Italian troops advance a hundred kilometres into Egypt. At Sidi Barrani they stop for three months."
+  },
+  "time": {
+    "start": "1940-09-13",
+    "end": "1940-09-16"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt",
+      "title": "Wikipedia (en): Italian invasion of Egypt"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign",
+      "title": "Wikipedia (en): Western Desert campaign"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-africa-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front ist aus Orten berechnet, deren Datum belegt ist. Gezeigt ist nur ein Streifen an der Küste. Tiefer in der Wüste gab es keine Front, nur Spähtrupps.",
+        "en": "The front is computed from places whose date is documented. Only a strip along the coast is shown. Deeper in the desert there was no front, only patrols."
+      }
+    },
+    "advance": {
+      "actor": "state:italy",
+      "against": ["state:united-kingdom"],
+      "theatre": {
+        "dataset": "borders-africa-1936",
+        "entities": ["egypt"],
+        "at": "1940-09-01",
+        "bbox": [24.5, 28.8, 31.2, 31.9]
+      },
+      "origin": [
+        {
+          "t": "1940-09-13",
+          "line": [
+            [25.12, 31.62],
+            [25.02, 31.5],
+            [24.98, 31.3],
+            [24.88, 31.0],
+            [24.95, 30.7],
+            [24.86, 30.4]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1940-09-13",
+          "at": [25.16, 31.55],
+          "place": "Sollum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt",
+              "title": "Wikipedia (en): Italian invasion of Egypt"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-14",
+          "at": [25.534, 31.511],
+          "place": "Buq Buq",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt",
+              "title": "Wikipedia (en): Italian invasion of Egypt"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-16",
+          "at": [25.926, 31.611],
+          "place": "Sidi Barrani",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt",
+              "title": "Wikipedia (en): Italian invasion of Egypt"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1940-09-16",
+          "until": "1940-12-09",
+          "line": [[25.98, 31.62], [25.95, 31.5], [25.9, 31.35], [25.85, 31.2], [25.7, 31.05]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_Egypt",
+              "title": "Wikipedia (en): Italian invasion of Egypt"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Compass",
+              "title": "Wikipedia (en): Operation Compass"
+            }
+          ],
+          "note": {
+            "de": "Befestigte Lager im Halbkreis südlich von Sidi Barrani. Die Linie dazwischen ist geschätzt.",
+            "en": "Fortified camps in a half circle south of Sidi Barrani. The line between them is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [24.5, 30.6],
+        [25.2, 30.55],
+        [25.6, 30.8],
+        [25.7, 31.05],
+        [25.85, 31.2],
+        [25.9, 31.35],
+        [25.95, 31.5],
+        [25.98, 31.62],
+        [26.02, 31.8]
+      ],
+      "heldUntil": "1940-12-16",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:italian-invasion-of-egypt"
+      }
+    ]
+  }
+}

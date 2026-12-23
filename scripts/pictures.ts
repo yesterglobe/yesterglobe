@@ -98,6 +98,13 @@ const STALINGRAD: Scene = {
   center: [40.2, 48.7],
   zoom: 5.9,
 };
+const DESERT: Scene = {
+  t: fromCivil(1942, 7, 2),
+  span: 60,
+  center: [25.8, 32.4],
+  zoom: 5.9,
+  pitch: 25,
+};
 const PACIFIC: Scene = {
   t: fromCivil(1942, 2, 9),
   span: 60,
@@ -157,6 +164,11 @@ const STORIES = {
     scene: STALINGRAD,
     de: ['Die Wende bei Stalingrad', '1942–1943'],
     en: ['The turning point at Stalingrad', '1942–1943'],
+  },
+  'ww2-war-in-the-desert': {
+    scene: DESERT,
+    de: ['Krieg in der Wüste', '1941–1943'],
+    en: ['War in the desert', '1941–1943'],
   },
 } as const;
 
@@ -238,6 +250,11 @@ function cards(): Map<string, Card> {
     scene: STALINGRAD,
     title: l === 'de' ? 'Krieg im Osten 1942' : 'The war in the East, 1942',
     line: l === 'de' ? 'Von Charkiw bis Stalingrad' : 'From Kharkiv to Stalingrad',
+  }));
+  both('topic-ww2-mediterranean-1942', (l) => ({
+    scene: DESERT,
+    title: l === 'de' ? 'Krieg am Mittelmeer' : 'War on the Mediterranean',
+    line: l === 'de' ? 'Von Tobruk bis Tunis, 1941–1943' : 'From Tobruk to Tunis, 1941–1943',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

@@ -856,7 +856,8 @@ export class Atlas {
     const front = this.layers.get().fronts
       ? this.fronts.controllerAt(mx, my, this.clock.now)
       : null;
-    if (!front) {
+    // Land that was won back is not occupied.
+    if (!front || front.regains) {
       this.hover.set(null);
       return;
     }

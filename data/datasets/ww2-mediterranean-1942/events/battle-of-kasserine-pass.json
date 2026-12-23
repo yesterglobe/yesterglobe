@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kasserine-pass",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht am Kasserine-Pass",
+    "en": "Battle of Kasserine Pass"
+  },
+  "summary": {
+    "de": "Rommel überrennt die unerfahrenen Amerikaner in den Bergen von Tunesien. Dann fehlen ihm Treibstoff und Männer.",
+    "en": "Rommel overruns the inexperienced Americans in the mountains of Tunisia. Then he runs short of fuel and men."
+  },
+  "time": {
+    "start": "1943-02-19",
+    "end": "1943-02-24"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327099",
+    "wikipedia": {
+      "de": "Schlacht am Kasserinpass",
+      "en": "Battle of Kasserine Pass"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-21.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 21, p. 410"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-NWA/USA-MTO-NWA-23.html",
+      "title": "George F. Howe: Northwest Africa: Seizing the Initiative in the West, 1957",
+      "locator": "ch. 23, p. 453"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kasserine_Pass",
+      "title": "Wikipedia (en): Battle of Kasserine Pass"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.7424, 35.2596],
+      "name": {
+        "de": "Kasserine-Pass, Tunesien",
+        "en": "Kasserine Pass, Tunisia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rommel war nun in Tunesien. Bevor Montgomery ihn von Süden einholte, wollte er die Amerikaner im Westen schlagen. Am 14. Februar 1943 brachen deutsche Panzer bei Sidi Bou Zid durch. Die Alliierten zogen sich auf die nächste Bergkette zurück.\n\nAm 20. Februar nahm Rommel den Pass von Kasserine. Dahinter lagen die Straßen nach Algerien. Vor Thala und auf den Höhen hielten ihn Briten und Amerikaner mit Artillerie auf. Er kehrte um.\n\nDie Amerikaner verloren mehr als 6.000 Mann, die Hälfte davon als Gefangene. Sie wechselten ihren General aus und lernten schnell.",
+        "en": "Rommel was now in Tunisia. Before Montgomery caught up with him from the south, he wanted to beat the Americans in the west. On 14 February 1943 German tanks broke through at Sidi Bou Zid. The Allies withdrew to the next range of mountains.\n\nOn 20 February Rommel took the pass of Kasserine. Beyond it lay the roads to Algeria. Before Thala and on the heights British and Americans stopped him with artillery. He turned back.\n\nThe Americans lost more than 6,000 men, half of them captured. They replaced their general and learnt quickly."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SC 170121 - 2nd Bn. 16th Inf., marching through the Kasserine Pass, on to Kasserine and Farriana. Visa looking out east toward Kasserine through the pass. (52232229304).jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten ziehen durch den zurückgewonnenen Pass, Februar 1943.",
+          "en": "American soldiers march through the regained pass, February 1943."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 300,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:united-states",
+        "best": 3000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 201,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

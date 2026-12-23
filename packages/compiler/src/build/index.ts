@@ -31,7 +31,7 @@ import { type Atlas, type LoadedRecord, loadAtlas } from '../load.ts';
 import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
 import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
-import { buildFront } from './front.ts';
+import { buildFront, winsBack } from './front.ts';
 import { buildTerritories, type TerritoryBuild } from './territories.ts';
 
 interface AssetFile {
@@ -101,9 +101,11 @@ export async function build(): Promise<boolean> {
     territories.pack.slice().buffer as ArrayBuffer,
   ).meta;
   const colors = new Map(entities.map((e) => [`${e.dataset}/${e.key}`, e.color]));
-  for (const { record } of atlas.records) {
+  const records = atlas.records.map(({ record }) => record);
+  for (const record of records) {
     if (!record.components.advance) continue;
     const { actor, against, theatre } = record.components.advance;
+    const regains = winsBack(record, records);
     // An army has the colour of its state on the map.
     const colorOf = (id = '') => {
       const key = id.replace('state:', '');
@@ -113,9 +115,11 @@ export async function build(): Promise<boolean> {
     const pack = buildFront(
       record,
       territories.rows,
-      colorOf(actor),
+      // Land that is won back gets the colour of the country, whoever won it.
+      (regains && colors.get(`${theatre.dataset}/${theatre.entities[0]}`)) || colorOf(actor),
       (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff',
       colorOf(against[0]),
+      regains,
     );
     const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
     jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));
