@@ -99,12 +99,15 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
   }
 
   function send(c: Context, page: Page, status: 200 | 404 = 200) {
-    const { html, tag } = written(c, page);
-    const headers = {
+    const common = {
       'Cache-Control': status === 200 ? SHORT : 'no-cache',
-      ETag: tag,
       Link: `<${originOf(c)}${markdownPath(page.path)}>; rel="alternate"; type="text/markdown"`,
     };
+    // Whoever only asks whether a page exists gets no text, so no map is drawn for it.
+    if (c.req.method === 'HEAD')
+      return c.body(null, status, { ...common, 'Content-Type': 'text/html; charset=UTF-8' });
+    const { html, tag } = written(c, page);
+    const headers = { ...common, ETag: tag };
     if (status === 200 && c.req.header('If-None-Match')?.replace(/^W\//, '') === tag)
       return c.body(null, 304, headers);
     return c.html(html, status, headers);
