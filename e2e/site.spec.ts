@@ -195,6 +195,18 @@ test('assistants can ask the atlas, in the current protocol and in older ones', 
   expect((await request.get('/mcp')).status()).toBe(405);
 });
 
+test('whoever only asks whether a page exists gets a short answer', async ({ request }) => {
+  const story = '/de/stories/ww2/how-the-war-began';
+  const [head, page] = [await request.head(story), await request.get(story)];
+  expect(head.status()).toBe(200);
+  for (const name of ['content-type', 'cache-control', 'link'])
+    expect(head.headers()[name]).toBe(page.headers()[name]);
+  // A tag is made from the finished page, and that one was not written.
+  expect(page.headers().etag).toBeTruthy();
+  expect(head.headers().etag).toBeUndefined();
+  expect((await request.head('/de/stories/ww2/nothing-like-this')).status()).toBe(404);
+});
+
 test('an unknown address says so and leads on', async ({ request }) => {
   const answer = await request.get('/de/events/ww2/never-happened');
   expect(answer.status()).toBe(404);
