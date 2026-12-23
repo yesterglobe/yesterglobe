@@ -184,7 +184,7 @@ export class Atlas {
       minZoom: 0.6,
       maxZoom: 10.5,
       maxPitch: 70,
-      pixelRatio: this.#quality.best,
+      pixelRatio: this.#quality.ratio,
       attributionControl: false,
       renderWorldCopies: false,
       fadeDuration: 250,
@@ -549,10 +549,10 @@ export class Atlas {
       this.#applyEra(false);
       this.#updateLabels();
     }
-    if (!animating) return;
-    const ratio = this.#quality.measure(elapsed);
-    if (ratio !== null) this.map.setPixelRatio(ratio);
-    this.map.triggerRepaint();
+    const moving = this.clock.moving || this.map.isMoving();
+    const ratio = this.#quality.measure(elapsed, moving, window.devicePixelRatio);
+    if (ratio !== this.map.getPixelRatio()) this.map.setPixelRatio(ratio);
+    if (animating) this.map.triggerRepaint();
   };
 
   #turn(dt: number): void {
