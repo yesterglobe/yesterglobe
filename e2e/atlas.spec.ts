@@ -161,7 +161,8 @@ test('time plays and stops', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,5.00');
   const before = await now(page);
   await page.keyboard.press('Space');
-  await expect.poll(() => now(page), { timeout: 15_000 }).toBeGreaterThan(before + 0.2);
+  // Time moves with the frames, and a machine without a graphics card needs seconds for one.
+  await expect.poll(() => now(page), { timeout: 60_000 }).toBeGreaterThan(before + 0.2);
   await page.keyboard.press('Space');
   const stopped = await now(page);
   await page.waitForTimeout(400);
