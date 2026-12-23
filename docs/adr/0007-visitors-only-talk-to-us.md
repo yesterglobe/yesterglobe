@@ -16,4 +16,4 @@ that a record names, so it cannot be used as an open proxy. Fonts are part of th
 
 - No consent banner is needed for third parties.
 - The server needs outgoing access and some disk space.
-- If an upstream is down, the atlas works without that picture.
+- If an upstream is down, the atlas works without that picture. If it asks for a pause, we keep it.
