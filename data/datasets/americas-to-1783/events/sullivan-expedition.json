@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:sullivan-expedition",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die verbrannten Dörfer der Haudenosaunee",
+    "en": "The burned villages of the Haudenosaunee"
+  },
+  "summary": {
+    "de": "Washington befiehlt die völlige Zerstörung. Seine Soldaten verbrennen vierzig Dörfer und die Ernte. Mehr als 5.000 Menschen fliehen vor dem Winter.",
+    "en": "Washington orders total destruction. His soldiers burn forty villages and the harvest. More than 5,000 people flee before the winter."
+  },
+  "time": {
+    "start": "1779-06-18",
+    "end": "1779-10-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1426614",
+    "wikipedia": {
+      "de": "Sullivan-Expedition",
+      "en": "Sullivan Expedition"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sullivan_Expedition",
+      "title": "Wikipedia (en): Sullivan Expedition"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Haudenosaunee",
+      "title": "Wikipedia (en): Haudenosaunee"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.8136, 42.7958],
+      "name": {
+        "de": "Finger Lakes, New York",
+        "en": "Finger Lakes, New York"
+      },
+      "radiusKm": 90
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:haudenosaunee",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Krieg hatte den Bund der Haudenosaunee zerrissen. Oneida und Tuscarora hielten zu den Amerikanern, Mohawk, Seneca, Cayuga und Onondaga zu den Briten. 1778 hatten Loyalisten und Krieger die Siedlungen im Wyoming-Tal und in Cherry Valley überfallen.\n\nGeneral Sullivan antwortete mit 3.200 Soldaten. Sie fällten Obstbäume und verbrannten Mais und Bohnen auf den Feldern. Der Winter danach war schlimmer als jede Schlacht: Hunderte Geflüchtete starben am Fort Niagara an Hunger, Kälte und Krankheiten.\n\nBei den Seneca hieß Washington von da an Stadtzerstörer.",
+        "en": "The war had torn the league of the Haudenosaunee apart. Oneida and Tuscarora stood by the Americans, Mohawk, Seneca, Cayuga and Onondaga by the British. In 1778 Loyalists and warriors had raided the settlements in the Wyoming Valley and Cherry Valley.\n\nGeneral Sullivan answered with 3,200 soldiers. They cut down orchards and burned corn and beans in the fields. The winter that followed was worse than any battle: hundreds of refugees died at Fort Niagara of hunger, cold and disease.\n\nFrom then on the Seneca called Washington the Town Destroyer."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Newtown Battlefield Monument August 2023.jpg",
+        "caption": {
+          "de": "Denkmal für die Schlacht bei Newtown, errichtet 1912. Aufnahme von 2023.",
+          "en": "Monument to the battle of Newtown, put up in 1912. Photograph of 2023."
+        },
+        "credit": "Griffin's Sword",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "people:haudenosaunee",
+        "best": 5000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

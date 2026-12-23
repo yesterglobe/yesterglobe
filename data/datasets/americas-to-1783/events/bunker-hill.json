@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:bunker-hill",
+  "kind": "event.battle",
+  "title": {
+    "de": "Bunker Hill",
+    "en": "Bunker Hill"
+  },
+  "summary": {
+    "de": "Dreimal stürmen die Briten einen Hügel über Boston. Dann haben die Kolonisten keine Munition mehr. Der Sieg kostet London über tausend Mann.",
+    "en": "Three times the British storm a hill above Boston. Then the colonists have no ammunition left. The victory costs London over a thousand men."
+  },
+  "time": "1775-06-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q334029",
+    "wikipedia": {
+      "de": "Schlacht von Bunker Hill",
+      "en": "Battle of Bunker Hill"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bunker_Hill",
+      "title": "Wikipedia (en): Battle of Bunker Hill"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.0608, 42.3764],
+      "name": {
+        "de": "Charlestown, Massachusetts",
+        "en": "Charlestown, Massachusetts"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gekämpft wurde meist auf dem Nachbarhügel, Breed’s Hill. In einer Nacht hatten die Kolonisten dort eine Schanze gebaut. Von den Angreifern starben 226, und 828 wurden verwundet. So hohe Verluste hatte niemand erwartet.\n\nBerühmt ist der Befehl, erst zu schießen, wenn man das Weiße in den Augen sieht. Ob ihn jemand gegeben hat, ist nicht sicher.\n\nDie Schlacht zeigte beiden Seiten, dass es kein kurzer Krieg wird.",
+        "en": "Most of the fighting took place on the neighbouring hill, Breed’s Hill. In one night the colonists had built a redoubt there. Of the attackers 226 died and 828 were wounded. Nobody had expected such losses.\n\nFamous is the order not to shoot until you see the whites of their eyes. Whether anyone gave it is not certain.\n\nThe battle showed both sides that this would not be a short war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Battle of Bunker's Hill Bridgeman Images.jpg",
+        "caption": {
+          "de": "Der Tod von General Warren am Bunker Hill, gemalt 1786 von John Trumbull.",
+          "en": "The death of General Warren at Bunker Hill, painted in 1786 by John Trumbull."
+        },
+        "credit": "John Trumbull",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 226
+      },
+      {
+        "measure": "killed",
+        "of": "state:thirteen-colonies",
+        "best": 138
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

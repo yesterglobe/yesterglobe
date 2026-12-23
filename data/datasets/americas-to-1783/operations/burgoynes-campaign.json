@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:burgoynes-campaign",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Burgoynes Feldzug",
+    "en": "Burgoyne’s campaign"
+  },
+  "summary": {
+    "de": "Von Kanada geht es mit Booten nach Ticonderoga, dann zu Fuß durch den Wald. Je weiter südlich, desto langsamer wird die Armee.",
+    "en": "From Canada it goes by boat to Ticonderoga, then on foot through the forest. The further south, the slower the army becomes."
+  },
+  "time": {
+    "start": "1777-06-14",
+    "end": "1777-10-17"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q126876"
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Saratoga_campaign",
+      "title": "Wikipedia (en): Saratoga campaign"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:great-britain",
+      "means": "army",
+      "path": [
+        {
+          "t": "1777-06-14",
+          "at": [-73.26, 45.31],
+          "place": "Saint-Jean"
+        },
+        {
+          "t": "1777-06-25",
+          "at": [-73.35, 44.6],
+          "place": "Champlainsee",
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1777-06-30",
+          "at": [-73.43, 44.03],
+          "place": "Crown Point"
+        },
+        {
+          "t": "1777-07-06",
+          "at": [-73.39, 43.84],
+          "place": "Fort Ticonderoga"
+        },
+        {
+          "t": "1777-07-08",
+          "at": [-73.4, 43.55],
+          "place": "Skenesboro",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1777-07-24",
+          "at": [-73.4, 43.55],
+          "place": "Skenesboro"
+        },
+        {
+          "t": "1777-07-29",
+          "at": [-73.58, 43.27],
+          "place": "Fort Edward"
+        },
+        {
+          "t": "1777-09-11",
+          "at": [-73.58, 43.2],
+          "place": "Fort Edward",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1777-09-15",
+          "at": [-73.59, 43.1],
+          "place": "Saratoga"
+        },
+        {
+          "t": "1777-09-19",
+          "at": [-73.64, 43.01],
+          "place": "Freeman’s Farm"
+        },
+        {
+          "t": "1777-10-07",
+          "at": [-73.64, 43.0],
+          "place": "Bemis Heights"
+        },
+        {
+          "t": "1777-10-10",
+          "at": [-73.59, 43.1],
+          "place": "Saratoga",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1777-10-17",
+          "at": [-73.58, 43.1],
+          "place": "Saratoga"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:saratoga"
+      }
+    ]
+  }
+}

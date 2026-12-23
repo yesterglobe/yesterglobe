@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:voyage-of-the-zong",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der Zong",
+    "en": "The voyage of the Zong"
+  },
+  "summary": {
+    "de": "442 Menschen sind an Bord, als die Zong Accra verlässt. Vier Monate später kommt sie in Jamaika an. Dazwischen liegt ein Massenmord.",
+    "en": "442 people are on board when the Zong leaves Accra. Four months later she arrives in Jamaica. In between lies a mass murder."
+  },
+  "time": {
+    "start": "1781-08-18",
+    "end": "1781-12-22"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zong_massacre",
+      "title": "Wikipedia (en): Zong massacre"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:great-britain",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1781-08-18",
+          "at": [-0.2, 5.5],
+          "place": "Accra"
+        },
+        {
+          "t": "1781-09-02",
+          "at": [6.75, 0.4],
+          "place": "São Tomé",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1781-09-06",
+          "at": [6.7, 0.3],
+          "place": "São Tomé"
+        },
+        {
+          "t": "1781-10-10",
+          "at": [-20, 3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-11-18",
+          "at": [-60.4, 11.4],
+          "place": "Tobago"
+        },
+        {
+          "t": "1781-11-27",
+          "at": [-76.5, 17.6],
+          "place": "Jamaika",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1781-11-29",
+          "at": [-79.0, 17.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-12-05",
+          "at": [-79.8, 17.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-12-22",
+          "at": [-77.85, 18.0],
+          "place": "Black River"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:zong-massacre"
+      }
+    ]
+  }
+}

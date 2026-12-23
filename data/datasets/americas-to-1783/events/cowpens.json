@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cowpens",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Falle von Cowpens",
+    "en": "The trap at Cowpens"
+  },
+  "summary": {
+    "de": "Daniel Morgan lässt seine Milizen zweimal schießen und dann weglaufen. Die Briten stürmen hinterher, genau in seine Falle.",
+    "en": "Daniel Morgan has his militia shoot twice and then run. The British storm after them, straight into his trap."
+  },
+  "time": "1781-01-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1326527",
+    "wikipedia": {
+      "de": "Schlacht von Cowpens",
+      "en": "Battle of Cowpens"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cowpens",
+      "title": "Wikipedia (en): Battle of Cowpens"
+    },
+    {
+      "url": "https://www.nps.gov/cowp/learn/historyculture/the-battle-of-cowpens.htm",
+      "title": "The Battle of Cowpens (U.S. National Park Service)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Southern_theater_of_the_American_Revolutionary_War",
+      "title": "Wikipedia (en): Southern theater of the American Revolutionary War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-81.816, 35.1368],
+      "name": {
+        "de": "Cowpens, South Carolina",
+        "en": "Cowpens, South Carolina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hinter dem Hügel warteten erfahrene Soldaten. In etwa einer Stunde verlor Banastre Tarleton mehr als 800 seiner etwa 1.100 Leute, die meisten als Gefangene.\n\nGeneral Cornwallis jagte die Amerikaner danach durch ganz North Carolina. Er gewann die nächste Schlacht, aber sie kostete ihn so viele Männer, dass er an die Küste zurückmusste. Von dort zog er nach Virginia, nach Yorktown.",
+        "en": "Behind the hill experienced soldiers were waiting. In about an hour Banastre Tarleton lost more than 800 of his roughly 1,100 men, most of them as prisoners.\n\nAfter that General Cornwallis chased the Americans right across North Carolina. He won the next battle, but it cost him so many men that he had to go back to the coast. From there he moved to Virginia, to Yorktown."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cowpens.jpg",
+        "caption": {
+          "de": "Ein schwarzer Soldat, links, rettet einen Offizier. Gemalt 1845 von William Ranney.",
+          "en": "A Black soldier, on the left, saves an officer. Painted in 1845 by William Ranney."
+        },
+        "credit": "William Ranney",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 110
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 25
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

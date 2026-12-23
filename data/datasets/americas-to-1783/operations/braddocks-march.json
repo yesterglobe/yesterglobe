@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:braddocks-march",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Braddocks Straße durch den Wald",
+    "en": "Braddock’s road through the forest"
+  },
+  "summary": {
+    "de": "Durch Wald, über Berge und Flüsse: Männer mit Äxten bahnen den Weg für Kanonen und Wagen. Oft kommen sie kaum voran.",
+    "en": "Through forest, over mountains and rivers: men with axes clear the way for cannon and wagons. Often they hardly make progress."
+  },
+  "time": {
+    "start": "1755-05-29",
+    "end": "1755-07-20"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Braddock_Expedition",
+      "title": "Wikipedia (en): Braddock Expedition"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Monongahela",
+      "title": "Wikipedia (en): Battle of the Monongahela"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:great-britain",
+      "means": "army",
+      "path": [
+        {
+          "t": "1755-05-29",
+          "at": [-78.76, 39.65],
+          "place": "Fort Cumberland"
+        },
+        {
+          "t": "1755-06-16",
+          "at": [-79.1, 39.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1755-06-25",
+          "at": [-79.59, 39.81],
+          "place": "Great Meadows",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1755-07-02",
+          "at": [-79.6, 40.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1755-07-08",
+          "at": [-79.8, 40.35],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1755-07-09",
+          "at": [-79.87, 40.4],
+          "place": "Monongahela"
+        },
+        {
+          "t": "1755-07-13",
+          "at": [-79.6, 39.84],
+          "place": "Great Meadows",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1755-07-20",
+          "at": [-78.76, 39.65],
+          "place": "Fort Cumberland",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:monongahela"
+      }
+    ]
+  }
+}

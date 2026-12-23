@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:trenton",
+  "kind": "event.battle",
+  "title": {
+    "de": "Weihnachten über den Delaware",
+    "en": "Across the Delaware at Christmas"
+  },
+  "summary": {
+    "de": "Washington setzt nachts mit 2.400 Mann über den vereisten Fluss und überrascht hessische Soldaten in Trenton. Der Aufstand lebt noch.",
+    "en": "By night Washington crosses the icy river with 2,400 men and surprises Hessian soldiers in Trenton. The uprising is still alive."
+  },
+  "time": "1776-12-26",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q653664",
+    "wikipedia": {
+      "de": "Schlacht von Trenton",
+      "en": "Battle of Trenton"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Trenton",
+      "title": "Wikipedia (en): Battle of Trenton"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/George_Washington's_crossing_of_the_Delaware_River",
+      "title": "Wikipedia (en): George Washington's crossing of the Delaware River"
+    },
+    {
+      "url": "https://www.mountvernon.org/george-washington/the-revolutionary-war/washingtons-revolutionary-war-battles/the-trenton-princeton-campaign/10-facts-about-washingtons-crossing-of-the-delaware-river",
+      "title": "Mount Vernon: 10 Facts about Washington’s Crossing of the Delaware River"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-74.7647, 40.2258],
+      "name": {
+        "de": "Trenton, New Jersey",
+        "en": "Trenton, New Jersey"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Dezember war fast alles verloren. Viele Dienstzeiten endeten mit dem Jahr. Washington brauchte einen Sieg.\n\nEis trieb auf dem Fluss, Regen wurde zu Schnee. Zwei andere Trupps schafften es nicht hinüber. Manche Soldaten hatten Lappen statt Schuhen und ließen Blut im Schnee. Zwei erfroren auf dem Marsch.\n\nNach kurzem Kampf ergaben sich fast 900 Hessen. Von Washingtons Leuten fiel keiner. Danach meldeten sich viele neu zum Dienst. Das berühmte Gemälde von der Überfahrt malte ein Deutscher 75 Jahre später.",
+        "en": "At the end of December almost everything was lost. Many terms of service ended with the year. Washington needed a victory.\n\nIce drifted on the river, rain turned to snow. Two other parties did not make it across. Some soldiers had rags instead of shoes and left blood in the snow. Two froze to death on the march.\n\nAfter a short fight almost 900 Hessians surrendered. None of Washington’s men fell. Afterwards many signed up again. The famous painting of the crossing was made by a German 75 years later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg",
+        "caption": {
+          "de": "Washington überquert den Delaware, gemalt 1851 von Emanuel Leutze.",
+          "en": "Washington crosses the Delaware, painted in 1851 by Emanuel Leutze."
+        },
+        "credit": "Emanuel Leutze",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 22
+      },
+      {
+        "measure": "captured",
+        "of": "state:great-britain",
+        "low": 800,
+        "high": 900,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

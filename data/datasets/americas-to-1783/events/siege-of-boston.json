@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:siege-of-boston",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Boston ist eingeschlossen",
+    "en": "Boston is surrounded"
+  },
+  "summary": {
+    "de": "Elf Monate sitzt die britische Armee in Boston fest. Dann stehen über Nacht Kanonen auf den Hügeln. Sie kamen auf Schlitten durch den Schnee.",
+    "en": "For eleven months the British army is stuck in Boston. Then overnight there are cannon on the hills. They came through the snow on sledges."
+  },
+  "time": {
+    "start": "1775-04-19",
+    "end": "1776-03-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815128",
+    "wikipedia": {
+      "de": "Belagerung von Boston",
+      "en": "Siege of Boston"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Boston",
+      "title": "Wikipedia (en): Siege of Boston"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Noble_train_of_artillery",
+      "title": "Wikipedia (en): Noble train of artillery"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.0578, 42.3603],
+      "name": {
+        "de": "Boston, Massachusetts",
+        "en": "Boston, Massachusetts"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Juni machte der Kongress George Washington zum Oberbefehlshaber. In der Stadt und im Lager gingen die Pocken um.\n\nHenry Knox holte 60 Tonnen Geschütze aus dem eroberten Fort Ticonderoga, 59 Stück, mit Booten und auf Schlitten, die Pferde und Ochsen zogen. Im März 1776 standen sie auf den Dorchester Heights über dem Hafen.\n\nDie Briten räumten die Stadt am 17. März. Mit ihnen gingen viele Loyalisten.",
+        "en": "In June Congress made George Washington commander in chief. Smallpox was going round in the city and in the camp.\n\nHenry Knox brought 60 tons of guns from the captured Fort Ticonderoga, 59 pieces, with boats and on sledges drawn by horses and oxen. In March 1776 they stood on Dorchester Heights above the harbour.\n\nThe British left the city on 17 March. With them went many Loyalists."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Henry Knox entering camp with artillery cph.3g09060.jpg",
+        "caption": {
+          "de": "Knox kommt mit den Kanonen an. Bild um 1855.",
+          "en": "Knox arrives with the cannon. Picture from about 1855."
+        },
+        "credit": "William H. van Ingen",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

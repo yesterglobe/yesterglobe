@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:boston-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Schüsse in der King Street",
+    "en": "Shots in King Street"
+  },
+  "summary": {
+    "de": "Eine Menge bewirft Soldaten mit Schneebällen und Steinen. Dann fallen Schüsse. Fünf Menschen sterben, als Erster der Seemann Crispus Attucks.",
+    "en": "A crowd pelts soldiers with snowballs and stones. Then shots are fired. Five people die, the sailor Crispus Attucks first."
+  },
+  "time": "1770-03-05",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q215687",
+    "wikipedia": {
+      "de": "Massaker von Boston",
+      "en": "Boston Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boston_Massacre",
+      "title": "Wikipedia (en): Boston Massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crispus_Attucks",
+      "title": "Wikipedia (en): Crispus Attucks"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.0572, 42.3588],
+      "name": {
+        "de": "King Street, Boston",
+        "en": "King Street, Boston"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1768 standen britische Soldaten in Boston, um unbeliebte Gesetze durchzusetzen. An diesem Abend bedrängte eine Menge einen Wachposten. Weitere Soldaten kamen ihm zu Hilfe. Einen Befehl zu schießen gab es nicht.\n\nCrispus Attucks hatte afrikanische und indigene Vorfahren. Ob er der Sklaverei entkommen war, ist nicht sicher.\n\nVor Gericht verteidigte John Adams die Soldaten, der spätere Präsident. Sechs wurden freigesprochen, zwei bekamen ein Brandmal auf den Daumen. Bekannt wurde der Abend durch ein Bild von Paul Revere. Darauf schießen die Soldaten auf Befehl, was nicht stimmt.",
+        "en": "Since 1768 British soldiers had been in Boston to enforce unpopular laws. On this evening a crowd pressed around a sentry. More soldiers came to his aid. There was no order to shoot.\n\nCrispus Attucks had African and Indigenous ancestors. Whether he had escaped slavery is not certain.\n\nIn court John Adams, the later president, defended the soldiers. Six were acquitted, two were branded on the thumb. The evening became known through a picture by Paul Revere. In it the soldiers fire on command, which is not true."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Boston Massacre MET DT2086.jpg",
+        "caption": {
+          "de": "Der Stich von Paul Revere, 1770. Er zeigt einen Schießbefehl, den es nicht gab.",
+          "en": "The engraving by Paul Revere, 1770. It shows an order to fire that was never given."
+        },
+        "credit": "Paul Revere",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:thirteen-colonies",
+        "best": 5
+      }
+    ]
+  }
+}

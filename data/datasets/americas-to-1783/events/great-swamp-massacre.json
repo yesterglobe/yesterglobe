@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:great-swamp-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker im Großen Sumpf",
+    "en": "The Great Swamp massacre"
+  },
+  "summary": {
+    "de": "Der Sumpf ist gefroren, die Festung der Narragansett erreichbar. Tausend Kolonisten stürmen sie und verbrennen die Hütten mit den Menschen darin.",
+    "en": "The swamp is frozen, the fort of the Narragansett within reach. A thousand colonists storm it and burn the huts with the people inside."
+  },
+  "time": {
+    "start": "1675-12-19",
+    "end": "1675-12-19",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5600061",
+    "wikipedia": {
+      "en": "Great Swamp Fight"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/King_Philip's_War",
+      "title": "Wikipedia (en): King Philip's War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Swamp_Fight",
+      "title": "Wikipedia (en): Great Swamp Fight"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.5956, 41.4686],
+      "name": {
+        "de": "South Kingstown, Rhode Island",
+        "en": "South Kingstown, Rhode Island"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Narragansett waren in dem Krieg offiziell neutral. Sie hatten aber Frauen, Kinder und Alte der Wampanoag bei sich aufgenommen. Die Kolonien fürchteten, dass sie sich im Frühjahr anschließen würden, und griffen zuerst an.\n\n300 bis 1.000 Menschen starben, die nicht kämpften, viele Hundert davon Frauen und Kinder. Dazu kamen etwa 100 Krieger. Wer entkam, stand ohne Vorräte im Winter.",
+        "en": "Officially the Narragansett were neutral in the war. But they had taken in women, children and old people of the Wampanoag. The colonies feared that they would join in the spring, and attacked first.\n\n300 to 1,000 people died who were not fighting, many hundreds of them women and children. About 100 warriors died as well. Those who escaped stood in the winter without supplies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Great Swamp Fight Monument 2013.jpg",
+        "caption": {
+          "de": "Gedenkstein im Sumpf von Rhode Island, 2013.",
+          "en": "Memorial in the swamp in Rhode Island, 2013."
+        },
+        "credit": "Innapoy",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 400,
+        "high": 1100,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 97 Krieger und 300 bis 1.000 Menschen, die nicht kämpften.",
+          "en": "About 97 warriors and 300 to 1,000 people who were not fighting."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:king-philips-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:battle-of-quebec-1775",
+  "kind": "event.battle",
+  "title": {
+    "de": "Angriff auf Québec im Schneesturm",
+    "en": "Attack on Quebec in a snowstorm"
+  },
+  "summary": {
+    "de": "Benedict Arnold führt 1.100 Mann durch die Wildnis von Maine. 600 kommen an, halb verhungert. An Silvester greifen sie Québec an und verlieren.",
+    "en": "Benedict Arnold leads 1,100 men through the wilderness of Maine. 600 arrive, half starved. On New Year’s Eve they attack Quebec and lose."
+  },
+  "time": "1775-12-31",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1840117",
+    "wikipedia": {
+      "de": "Schlacht von Québec (1775)",
+      "en": "Battle of Quebec (1775)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Quebec_(1775)",
+      "title": "Wikipedia (en): Battle of Quebec (1775)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Benedict_Arnold's_expedition_to_Quebec",
+      "title": "Wikipedia (en): Benedict Arnold's expedition to Quebec"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Quebec_(1775)",
+      "title": "Wikipedia (en): Invasion of Quebec (1775)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.2022, 46.815],
+      "name": {
+        "de": "Québec",
+        "en": "Quebec"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Kongress hoffte, Kanada als vierzehnte Kolonie zu gewinnen. General Montgomery nahm Montreal und traf sich vor Québec mit Arnold. Am Jahresende liefen viele Dienstzeiten ab. Also griffen sie im Schneesturm an.\n\nMontgomery starb gleich zu Beginn, Arnold wurde verwundet, mehr als 400 Männer gerieten in Gefangenschaft. Im Frühjahr kam britischer Nachschub. Die Reste der Armee zogen ab, von den Pocken geschwächt. Kanada blieb britisch.",
+        "en": "Congress hoped to win Canada as a fourteenth colony. General Montgomery took Montreal and met Arnold outside Quebec. At the end of the year many terms of service ran out. So they attacked in a snowstorm.\n\nMontgomery died right at the start, Arnold was wounded, more than 400 men were taken prisoner. In spring British supplies arrived. What was left of the army withdrew, weakened by smallpox. Canada remained British."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Death of General Montgomery in the Attack on Quebec December 31 1775.jpeg",
+        "caption": {
+          "de": "Der Tod von General Montgomery, gemalt 1786 von John Trumbull.",
+          "en": "The death of General Montgomery, painted in 1786 by John Trumbull."
+        },
+        "credit": "John Trumbull",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:thirteen-colonies",
+        "best": 50,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:thirteen-colonies",
+        "best": 431,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 5
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

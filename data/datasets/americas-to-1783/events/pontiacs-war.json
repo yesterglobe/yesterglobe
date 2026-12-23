@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:pontiacs-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Pontiacs Krieg",
+    "en": "Pontiac’s War"
+  },
+  "summary": {
+    "de": "Völker von den Großen Seen bis zum Ohio erheben sich gegen die neuen Herren. Neun britische Forts werden zerstört.",
+    "en": "Peoples from the Great Lakes to the Ohio rise against the new masters. Nine British forts are destroyed."
+  },
+  "time": {
+    "start": "1763-04-27",
+    "end": "1766-07-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q179077",
+    "wikipedia": {
+      "de": "Pontiac-Aufstand",
+      "en": "Pontiac's War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pontiac's_War",
+      "title": "Wikipedia (en): Pontiac's War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-83.0478, 42.3281],
+      "name": {
+        "de": "Detroit und das Land der Großen Seen",
+        "en": "Detroit and the country of the Great Lakes"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "people:lenape",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mit den Franzosen hatten sie gehandelt und Geschenke getauscht. Der britische General Amherst hielt Geschenke für Bestechung und ließ kaum noch Pulver verkaufen. Der Prophet Neolin rief dazu auf, wieder ohne die Waren und den Alkohol der Fremden zu leben.\n\nPontiac, ein Anführer der Odawa, belagerte Detroit. Detroit, Fort Pitt und Niagara hielten stand. Auf beiden Seiten wurden Gefangene getötet. Keine Seite gewann. Aber London lernte daraus, dass es das Land nicht ohne die Menschen dort regieren konnte.",
+        "en": "With the French they had traded and exchanged gifts. The British general Amherst regarded gifts as bribes and allowed hardly any gunpowder to be sold. The prophet Neolin called on people to live again without the goods and the alcohol of the strangers.\n\nPontiac, a leader of the Odawa, besieged Detroit. Detroit, Fort Pitt and Niagara held out. Both sides killed prisoners. Neither side won. But London learned that it could not rule the land without the people there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Indians giving a talk to Bouquet.jpg",
+        "caption": {
+          "de": "Verhandlung mit dem britischen Oberst Bouquet, 1764. Stich von 1766 nach Benjamin West.",
+          "en": "Talks with the British colonel Bouquet, 1764. Engraving of 1766 after Benjamin West."
+        },
+        "credit": "Charles Grignion, after Benjamin West",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 900,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 450 Soldaten und 450 Siedler.",
+          "en": "About 450 soldiers and 450 settlers."
+        }
+      },
+      {
+        "measure": "killed",
+        "best": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Krieger. Wie viele andere Menschen starben, ist nicht bekannt.",
+          "en": "Warriors. How many others died is not known."
+        }
+      }
+    ]
+  }
+}

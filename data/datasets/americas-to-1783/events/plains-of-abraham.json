@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:plains-of-abraham",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Québec",
+    "en": "The battle for Quebec"
+  },
+  "summary": {
+    "de": "Nachts klettern britische Soldaten eine 53 Meter hohe Klippe hinauf. Am Morgen stehen sie vor der Stadt. Beide Feldherren sterben an den Wunden.",
+    "en": "By night British soldiers climb a cliff 53 metres high. In the morning they stand before the city. Both commanders die of their wounds."
+  },
+  "time": "1759-09-13",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q311726",
+    "wikipedia": {
+      "de": "Schlacht auf der Abraham-Ebene",
+      "en": "Battle of the Plains of Abraham"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham",
+      "title": "Wikipedia (en): Battle of the Plains of Abraham"
+    },
+    {
+      "url": "http://www.biographi.ca/en/bio/wolfe_james_3E.html",
+      "title": "Dictionary of Canadian Biography: Wolfe, James",
+      "locator": "Quebec, 1759"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.2201, 46.8015],
+      "name": {
+        "de": "Abraham-Ebene, Québec",
+        "en": "Plains of Abraham, Quebec"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Juni lag eine große britische Flotte vor Québec. James Wolfe ließ die Stadt beschießen und Hunderte Höfe am Fluss niederbrennen. Die Franzosen unter Montcalm kamen nicht aus ihren Stellungen.\n\nDann fand Wolfe den Pfad bei Anse au Foulon. Montcalm griff sofort an. Die Briten warteten, bis die Gegner nah waren, jede Muskete mit zwei Kugeln geladen. Nach kurzer Zeit war alles vorbei. Am 18. September ergab sich die Stadt.",
+        "en": "Since June a large British fleet had been lying off Quebec. James Wolfe had the city bombarded and hundreds of farms along the river burned. The French under Montcalm did not leave their positions.\n\nThen Wolfe found the path at Anse au Foulon. Montcalm attacked at once. The British waited until the enemy was close, every musket loaded with two balls. After a short time it was all over. On 18 September the city surrendered."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PlainsOfAbraham2007.jpg",
+        "caption": {
+          "de": "Die Landung und die Schlacht. Stich von 1797 nach der Skizze eines Offiziers von General Wolfe.",
+          "en": "The landing and the battle. Engraving of 1797 after a sketch by an officer of General Wolfe."
+        },
+        "credit": "Hervey Smyth",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Benjamin West 005.jpg",
+        "caption": {
+          "de": "Der Tod von General Wolfe, gemalt 1770 von Benjamin West.",
+          "en": "The death of General Wolfe, painted in 1770 by Benjamin West."
+        },
+        "credit": "Benjamin West",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 58
+      },
+      {
+        "measure": "killed",
+        "of": "state:kingdom-of-france",
+        "best": 116,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:french-and-indian-war"
+      }
+    ]
+  }
+}

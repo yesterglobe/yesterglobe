@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:monongahela",
+  "kind": "event.battle",
+  "title": {
+    "de": "Braddocks Marsch in den Wald",
+    "en": "Braddock’s march into the forest"
+  },
+  "summary": {
+    "de": "1.300 britische Soldaten ziehen auf einer Straße, die sie selbst schlagen, zum Ohio. Kurz vor dem Ziel werden zwei von drei getötet oder verwundet.",
+    "en": "1,300 British soldiers march to the Ohio on a road they cut themselves. Just before the goal two out of three are killed or wounded."
+  },
+  "time": "1755-07-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q524828",
+    "wikipedia": {
+      "de": "Schlacht am Monongahela",
+      "en": "Battle of the Monongahela"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Monongahela",
+      "title": "Wikipedia (en): Battle of the Monongahela"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Braddock_Expedition",
+      "title": "Wikipedia (en): Braddock Expedition"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.8686, 40.4036],
+      "name": {
+        "de": "Monongahela, Pennsylvania",
+        "en": "Monongahela, Pennsylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Braddock wollte Fort Duquesne erobern, das heutige Pittsburgh. Weniger als 900 Männer traten ihm entgegen, die meisten waren Krieger der Odawa, Ojibwe, Potawatomi und anderer Völker. Sie kannten den Wald und schossen aus der Deckung.\n\nDie britischen Offiziere stellten ihre Leute immer wieder in Reihen auf, wie auf einem Feld in Europa. 456 starben, 422 wurden verwundet. Von etwa 50 Frauen, die als Köchinnen und Mägde mitgezogen waren, kamen vier zurück.\n\nBraddock starb auf dem Rückzug. Washington, der ihn begleitete, ließ ihn begraben.",
+        "en": "General Braddock wanted to capture Fort Duquesne, today’s Pittsburgh. Fewer than 900 men met him, most of them warriors of the Odawa, Ojibwe, Potawatomi and other peoples. They knew the forest and shot from cover.\n\nAgain and again the British officers drew up their men in lines, as on a field in Europe. 456 died, 422 were wounded. Of about 50 women who had come along as cooks and maids, four came back.\n\nBraddock died on the retreat. Washington, who was with him, had him buried."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Washington the soldier.jpg",
+        "caption": {
+          "de": "So stellte man sich 1834 Washington in dieser Schlacht vor.",
+          "en": "This is how people in 1834 imagined Washington in this battle."
+        },
+        "credit": "Jacques Auguste Regnier",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 456
+      },
+      {
+        "measure": "killed",
+        "of": "state:kingdom-of-france",
+        "best": 39
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:french-and-indian-war"
+      }
+    ]
+  }
+}

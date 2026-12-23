@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:mystic-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker am Mystic",
+    "en": "The Mystic massacre"
+  },
+  "summary": {
+    "de": "Vor Tagesanbruch zünden Kolonisten ein Dorf der Pequot an und besetzen die beiden Ausgänge. In einer halben Stunde sterben Hunderte.",
+    "en": "Before daybreak colonists set fire to a village of the Pequot and hold the two exits. Within half an hour hundreds die."
+  },
+  "time": {
+    "start": "1637-05-26",
+    "end": "1637-05-26",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6948987",
+    "wikipedia": {
+      "en": "Mystic massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mystic_massacre",
+      "title": "Wikipedia (en): Mystic massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pequot_War",
+      "title": "Wikipedia (en): Pequot War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pequot",
+      "title": "Wikipedia (en): Pequot"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.9767, 41.3597],
+      "name": {
+        "de": "Mystic, Connecticut",
+        "en": "Mystic, Connecticut"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:pequot",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ging um den Handel mit Pelzen und Muschelgeld und um Land. Im April hatten Krieger der Pequot im Ort Wethersfield neun Menschen getötet. Kapitän John Mason zog mit 90 Mann aus Connecticut und Hunderten Verbündeten los, Mohegan und Narragansett.\n\nDie Krieger der Pequot waren fort. Im Dorf hinter dem Zaun lagen Frauen, Kinder und Alte. Wer aus dem Feuer rannte, wurde erschossen. 400 bis 700 Menschen starben.\n\nÜberlebende verkaufte man als Sklaven bis in die Karibik. Ein Vertrag verbot den Pequot 1638 sogar ihren Namen. Es gibt sie trotzdem noch.",
+        "en": "It was about the trade in furs and shell money and about land. In April warriors of the Pequot had killed nine people in the town of Wethersfield. Captain John Mason set out with 90 men from Connecticut and hundreds of allies, Mohegan and Narragansett.\n\nThe warriors of the Pequot were away. In the village behind the fence were women, children and old people. Those who ran from the fire were shot. 400 to 700 people died.\n\nSurvivors were sold as slaves as far away as the Caribbean. In 1638 a treaty forbade the Pequot even their name. They still exist all the same."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mystic Massacre in New England 1638 Photo Facsimile.png",
+        "caption": {
+          "de": "Das Dorf und seine Belagerer. Aus dem Buch von John Underhill, der den Angriff mit anführte, 1638.",
+          "en": "The village and its besiegers. From the book by John Underhill, who helped to lead the attack, 1638."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:pequot",
+        "low": 400,
+        "high": 700,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}
