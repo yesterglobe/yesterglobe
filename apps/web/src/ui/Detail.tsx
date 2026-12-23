@@ -26,20 +26,39 @@ export function Detail() {
     };
   }, [id]);
   if (!id) return null;
+  const shown = detail?.record.id === id ? detail : null;
   return (
     <aside className="detail" key={id}>
-      <button
-        type="button"
-        className="icon close"
-        onClick={() => atlas.select(null)}
-        aria-label={t.close}
-        title={t.close}
-      >
-        <Icon name="close" />
-      </button>
-      {failed && <p className="problem">{t.failed}</p>}
-      {detail && detail.record.id === id && <Body detail={detail} />}
+      {/* Stays where it is, so that nothing scrolls below the button or the menu above it. */}
+      <div className="bar">
+        {shown && <Kind id={shown.record.kind} />}
+        <button
+          type="button"
+          className="icon close"
+          onClick={() => atlas.select(null)}
+          aria-label={t.close}
+          title={t.close}
+        >
+          <Icon name="close" />
+        </button>
+      </div>
+      <div className="content">
+        {failed && <p className="problem">{t.failed}</p>}
+        {shown && <Body detail={shown} />}
+      </div>
     </aside>
+  );
+}
+
+function Kind({ id }: { id: string }) {
+  const atlas = useAtlas();
+  const { tr } = useLocale();
+  const { color, glyph } = atlas.marks.styleOf(id);
+  return (
+    <p className="kind" style={{ color }}>
+      <Icon name={glyph} size={18} />
+      {tr(atlas.manifest.kinds[id]?.label)}
+    </p>
   );
 }
 
@@ -59,8 +78,6 @@ function Body({ detail }: { detail: RecordDetail }) {
     return () => stop.abort();
   }, [record.id, locale, hasArticle]);
 
-  const style = atlas.marks.styleOf(record.kind);
-  const kind = atlas.manifest.kinds[record.kind]?.label;
   const picture = media?.find((m) => m.type === 'image');
   const from = formatDate(time.start, locale);
   const to = time.end ? formatDate(time.end, locale) : '';
@@ -104,10 +121,6 @@ function Body({ detail }: { detail: RecordDetail }) {
         )}
       </figure>
       <header>
-        <p className="kind" style={{ color: style.color }}>
-          <Icon name={style.glyph} size={18} />
-          {tr(kind)}
-        </p>
         <h2>{tr(record.title)}</h2>
         <p className="when">
           {to && to !== from ? `${from} – ${to}` : from}

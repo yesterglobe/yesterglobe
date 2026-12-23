@@ -603,13 +603,11 @@ label.date-above[role="alert"] {
   top: 0;
   right: 0;
   bottom: calc(var(--axis) + 54px);
+  display: flex;
+  flex-direction: column;
   width: min(480px, 36vw);
-  padding: 76px var(--edge) 60px 56px;
-  mask-image: linear-gradient(to bottom, #000 calc(100% - 60px), transparent);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-color: var(--line) transparent;
+  /* The menu lies above the note and keeps its place. */
+  padding-top: calc(env(safe-area-inset-top) + 62px);
   background: linear-gradient(to left, #070b10 78%, rgb(7 11 16 / 0.86) 90%, transparent);
   animation: enter 0.5s var(--ease);
 }
@@ -619,14 +617,30 @@ label.date-above[role="alert"] {
     transform: translateX(28px);
   }
 }
+.detail .bar {
+  display: flex;
+  align-items: center;
+  flex: none;
+  padding: 0 calc(var(--edge) - 10px) 0 56px;
+}
 .detail .close {
-  position: sticky;
-  top: 0;
-  float: right;
-  margin: -6px -8px 0 0;
-  background: rgb(7 11 16 / 0.8);
-  border-radius: 50%;
-  z-index: 1;
+  margin-left: auto;
+}
+.detail .content {
+  flex: 1;
+  min-height: 0;
+  padding: 14px var(--edge) 60px 56px;
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 14px,
+    #000 calc(100% - 60px),
+    transparent
+  );
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
 }
 .detail header {
   margin-bottom: 18px;
@@ -638,7 +652,7 @@ label.date-above[role="alert"] {
   font-weight: 600;
 }
 .detail h2 {
-  margin: 6px 0 8px;
+  margin: 0 0 8px;
   font-size: 30px;
   font-weight: 700;
   font-stretch: 106%;
@@ -652,7 +666,6 @@ label.date-above[role="alert"] {
   font-variant-numeric: tabular-nums;
 }
 .picture:not(:empty) {
-  clear: both;
   margin-bottom: 20px;
 }
 .picture img {
@@ -1168,12 +1181,18 @@ dialog::backdrop {
     bottom: 0;
     width: 100%;
     height: 56%;
-    padding: 20px var(--edge) 32px;
-    mask-image: none;
+    padding-top: 8px;
     z-index: 4;
     background: var(--ground);
     border-radius: 12px 12px 0 0;
     animation-name: rise;
+  }
+  .detail .bar {
+    padding-left: var(--edge);
+  }
+  .detail .content {
+    padding: 14px var(--edge) 32px;
+    mask-image: linear-gradient(to bottom, transparent, #000 14px);
   }
   .shade::before {
     display: none;

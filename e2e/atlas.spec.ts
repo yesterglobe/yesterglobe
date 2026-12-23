@@ -86,6 +86,19 @@ test('a record leads to its page and to the form for corrections', async ({ page
   );
 });
 
+test('a note scrolls below the menu and the button that closes it', async ({ page }) => {
+  await open(page, '#r=milestone:columbus-landfall');
+  const content = page.locator('.detail .content');
+  await expect(content.getByRole('heading', { name: /Kolumbus/ })).toBeVisible();
+  await content.evaluate((e) => e.scrollTo(0, 200));
+  expect(await content.evaluate((e) => e.scrollTop)).toBeGreaterThan(100);
+  const top = (await content.boundingBox())?.y ?? 0;
+  for (const above of [page.locator('.tools'), page.getByRole('button', { name: 'Schließen' })]) {
+    const box = await above.boundingBox();
+    expect((box?.y ?? 999) + (box?.height ?? 0)).toBeLessThanOrEqual(top);
+  }
+});
+
 test('a link stays in the address while the atlas is loading', async ({ page }) => {
   // On a slow line the relief takes a while, and someone may reload in the meantime.
   await page.route(/\/v1\/relief\//, () => {});
