@@ -6,7 +6,7 @@ const HELP = `atlas <command>
   build                 compile data/ into build/atlas
   voice                 record the sentences of stories that have no recording yet
   schema                write JSON Schemas to data/schema (editor completion)
-  import borders        refresh data/datasets/borders-europe-1936
+  import borders <id>   refresh borders-europe-1936 or borders-united-states
   import weather <id>   refresh one of data/datasets/weather-*
   import events         refresh data/datasets/world-events
   import names          refresh German state names in data/datasets/borders-world
@@ -16,8 +16,10 @@ const { positionals } = parseArgs({ allowPositionals: true });
 const [command, target, dataset] = positionals;
 
 const imports: Record<string, () => Promise<string>> = {
-  borders: async () =>
-    (await import('./import/openhistoricalmap.ts')).importOpenHistoricalMap('borders-europe-1936'),
+  borders: async () => {
+    if (!dataset) throw new Error('Which one? Name a dataset, e.g. borders-united-states');
+    return (await import('./import/openhistoricalmap.ts')).importOpenHistoricalMap(dataset);
+  },
   weather: async () => {
     if (!dataset) throw new Error('Which one? Name a dataset, e.g. weather-1940-05');
     return (await import('./import/weather.ts')).importWeather(dataset);

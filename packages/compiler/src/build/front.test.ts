@@ -105,6 +105,33 @@ describe('fronts', () => {
     }
   });
 
+  it('runs through all parts of a divided state', () => {
+    const half = (name: string, west: number, east: number): TerritoryRow => ({
+      ...square,
+      name: { de: name, en: name },
+      part: true,
+      polygons: [
+        [
+          (
+            [
+              [west, 50],
+              [east, 50],
+              [east, 53],
+              [west, 53],
+              [west, 50],
+            ] as LonLat[]
+          ).map(grid),
+        ],
+      ],
+    });
+    const whole = reader(buildFront(campaign({}), [square], '#fff'));
+    const parts = reader(
+      buildFront(campaign({}), [half('West', 10, 12), half('East', 12, 14)], '#fff'),
+    );
+    expect(parts.meta.bounds).toEqual(whole.meta.bounds);
+    expect(parts.at([13, 51.5])).toBeCloseTo(whole.at([13, 51.5]), 1);
+  });
+
   it('keeps a pocket open until it falls', () => {
     const pockets = [
       { place: 'P', at: [11.5, 51.5], radiusKm: 15, encircled: '1939-09-07', fell: '1939-09-18' },

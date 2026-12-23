@@ -186,8 +186,8 @@ function layers(c: Colors): LayerSpecification[] {
       id: 'label-state',
       type: 'symbol',
       source: 'states',
-      // Filters only see whole zoom levels, so this lets in what may appear before the next one.
-      filter: ['<=', ['get', 'min'], ['+', ['zoom'], 1]],
+      // Filters only see whole zoom levels, so `from` lets in what may appear before the next one.
+      filter: ['all', ['<=', ['get', 'from'], ['zoom']], ['>', ['get', 'until'], ['zoom']]],
       layout: {
         'text-field': ['get', 'name'],
         'text-font': [`${SANS} SemiBold`, SANS],
@@ -299,7 +299,7 @@ function layers(c: Colors): LayerSpecification[] {
 function stateSize(): ExpressionSpecification {
   const stops = Array.from({ length: 12 }, (_, z) => [
     z,
-    ['max', 9, ['min', 30, ['*', ['get', 's'], 2 ** z]]],
+    ['max', 9, ['min', ['get', 'cap'], ['*', ['get', 's'], 2 ** z]]],
   ]);
   return [
     'interpolate',

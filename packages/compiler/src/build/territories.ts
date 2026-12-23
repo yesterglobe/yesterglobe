@@ -19,6 +19,7 @@ import type { Atlas } from '../load.ts';
 import { download } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
 import { readFirstZipEntry } from '../zip.ts';
+import { unite } from './union.ts';
 
 /** Coordinates are snapped to a grid of 2^22 steps around the globe, about 10 m. */
 const BITS = 22;
@@ -32,6 +33,8 @@ export interface TerritoryRow {
   from: Instant;
   to: Instant;
   polygons: Polygon[];
+  /** A part of a state that is divided into parts with names of their own, such as Virginia. */
+  part?: true;
 }
 
 export interface TerritoryBuild {
@@ -57,11 +60,21 @@ export interface TerritoryBuild {
  * rowEntity, rowFrom, rowTo (days).
  */
 export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
-  const rows = applyPriorities(await readRows(atlas), atlas.datasets);
+  const rows = markParts(applyPriorities(await readRows(atlas), atlas.datasets), atlas);
   const arcs: [number, number][][] = [];
   const parts: { rings: number[][]; area: number; pole: [number, number] }[] = [];
   const partIds = new Map<string, number>();
-  const held: { row: TerritoryRow; parts: number[] }[] = [];
+  const held: Held[] = [];
+  const idOf = (rings: number[][], polygon: Polygon) => {
+    const key = JSON.stringify(rings);
+    let id = partIds.get(key);
+    if (id === undefined) {
+      id = parts.length;
+      partIds.set(key, id);
+      parts.push({ rings, ...measure(polygon) });
+    }
+    return id;
+  };
 
   // Borders of different datasets were drawn independently and share no lines.
   for (const dataset of new Set(rows.map((r) => r.dataset))) {
@@ -74,17 +87,11 @@ export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
       const row = own[i] as TerritoryRow;
       const ids = geometry.arcs.map((rings, j) => {
         const shifted = rings.map((ring) => ring.map((a) => (a < 0 ? ~(~a + offset) : a + offset)));
-        const key = JSON.stringify(shifted);
-        let id = partIds.get(key);
-        if (id === undefined) {
-          id = parts.length;
-          partIds.set(key, id);
-          parts.push({ rings: shifted, ...measure(row.polygons[j] as Polygon) });
-        }
-        return id;
+        return idOf(shifted, row.polygons[j] as Polygon);
       });
       held.push({ row, parts: [...new Set(ids)].sort((a, b) => a - b) });
     });
+    for (const whole of wholes(held, dataset, atlas, parts, arcs, idOf)) held.push(whole);
   }
 
   const merged = mergeUnchanged(held);
@@ -161,6 +168,92 @@ export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     report: `${merged.length} rows, ${entities.length} states, ${before} points reduced to ${after} shared`,
   };
 }
+
+const TITLE = (atlas: Atlas, entity: string) =>
+  atlas.records.find(({ record }) => record.id === `state:${entity}`)?.record;
+
+/**
+ * `entity` says who holds the land, `name` what it is called. Where every piece a state holds
+ * has a name of its own, and none that of the state, the pieces are its parts. Occupied land
+ * with another name next to the state itself is not: the state is on the map already.
+ */
+export function markParts(rows: TerritoryRow[], atlas: Atlas): TerritoryRow[] {
+  const states = new Map<string, TerritoryRow[]>();
+  for (const row of rows) {
+    const id = `${row.dataset}/${row.entity}`;
+    states.set(id, [...(states.get(id) ?? []), row]);
+  }
+  const divided = new Set<TerritoryRow>();
+  for (const own of states.values()) {
+    if (new Set(own.map((r) => r.name.en)).size < 2) continue;
+    const title = TITLE(atlas, own[0]?.entity ?? '')?.title;
+    if (!title || own.some((r) => r.name.en === title.en)) continue;
+    const together = own.some((a) =>
+      own.some((b) => a.name.en !== b.name.en && a.from < b.to && b.from < a.to),
+    );
+    if (together) for (const row of own) divided.add(row);
+  }
+  return rows.map((row) => (divided.has(row) ? { ...row, part: true } : row));
+}
+
+/** A row for the whole of each divided state, for every time in which its parts stayed the same. */
+function wholes(
+  held: Held[],
+  dataset: string,
+  atlas: Atlas,
+  parts: { rings: number[][] }[],
+  arcs: [number, number][][],
+  idOf: (rings: number[][], polygon: Polygon) => number,
+): Held[] {
+  const divided = held.filter(({ row }) => row.dataset === dataset && row.part);
+  const known = new Map<string, number[]>();
+  const shapes = new Map<number, Polygon>();
+  for (const { parts: ids } of divided)
+    for (const id of ids)
+      if (!shapes.has(id)) shapes.set(id, ringsOf(parts[id]?.rings ?? [], arcs));
+
+  return [...new Set(divided.map(({ row }) => row.entity))].flatMap((entity) => {
+    const own = divided.filter(({ row }) => row.entity === entity);
+    const state = TITLE(atlas, entity);
+    const days = [...new Set(own.flatMap(({ row }) => [row.from, row.to]))].sort((a, b) => a - b);
+    return days.slice(0, -1).flatMap((from, i): Held[] => {
+      const alive = own.filter(({ row }) => row.from <= from && row.to > from);
+      const ids = [...new Set(alive.flatMap((h) => h.parts))].sort((a, b) => a - b);
+      const sample = alive[0]?.row;
+      if (!sample || !state) return [];
+      const key = ids.join();
+      let whole = known.get(key);
+      if (!whole) {
+        const pieces = ids.map((id) => ({
+          rings: parts[id]?.rings ?? [],
+          polygon: shapes.get(id) ?? [],
+        }));
+        const middle = (polygon: Polygon) => polylabel(polygon as number[][][], 20) as LonLat;
+        whole = unite(pieces, arcs, middle).map(({ rings, polygon }) => idOf(rings, polygon));
+        known.set(key, whole);
+      }
+      const { wikidata } = state.links ?? {};
+      const row: TerritoryRow = {
+        entity,
+        name: state.title,
+        ...(wikidata ? { wikidata } : {}),
+        dataset,
+        from,
+        to: days[i + 1] ?? from,
+        polygons: [],
+      };
+      return [{ row, parts: whole.sort((a, b) => a - b) }];
+    });
+  });
+}
+
+const ringsOf = (rings: number[][], arcs: [number, number][][]): Polygon =>
+  rings.map((refs) =>
+    refs.flatMap((ref, i) => {
+      const line = arcs[ref < 0 ? ~ref : ref] ?? [];
+      return (ref < 0 ? [...line].reverse() : line).slice(i === 0 ? 0 : 1);
+    }),
+  );
 
 /** Names, links and rough importance (area × time) of all states in a dataset. */
 export async function readStates(atlas: Atlas, dataset: string) {
@@ -296,6 +389,7 @@ const unsnap = (p: readonly number[]): LonLat => [
 
 /** What counts as an island next to a more precise one, in square degrees. */
 const ISLAND = 1;
+const isIsland = (polygon: Polygon) => Math.abs(ringArea(polygon[0] ?? [])) * STEP ** 2 < ISLAND;
 
 /**
  * Inside the scope of a more precise dataset, coarser ones give way. Work goes by
@@ -333,19 +427,55 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
       }))
       .filter((r) => r.from < r.to && r.polygons.length > 0);
     const weaker = new Set(datasets.filter((d) => d.priority < better.priority).map((d) => d.id));
-    const cover = own.flatMap((r) =>
-      r.polygons.map((polygon) => ({ polygon, box: bounds(polygon[0] ?? []) })),
+    const cover = own.flatMap(({ from, to, polygons }) =>
+      polygons.map((polygon) => ({ polygon, box: bounds(polygon[0] ?? []), from, to })),
     );
-    const isCovered = (p: LonLat) =>
-      cover.some((c) => inBounds(p, c.box) && pointInPolygon(p, c.polygon));
-
     const others = result.flatMap((row): TerritoryRow[] => {
       if (row.dataset === better.id) return [];
       if (!weaker.has(row.dataset) || row.to <= start || row.from >= end) return [row];
-      const covered = row.polygons.map((polygon) => {
-        const small = Math.abs(ringArea(polygon[0] ?? [])) * STEP ** 2 < ISLAND;
-        return share(polygon, isCovered) > (small ? 0.1 : 0.5);
+      const pieces = row.polygons.map((polygon) => {
+        const box = bounds(polygon[0] ?? []);
+        const near = cover.filter((c) => c.from < row.to && c.to > row.from && overlap(c.box, box));
+        return {
+          near,
+          limit: isIsland(polygon) ? 0.1 : 0.5,
+          points: near.length > 0 ? pointsIn(polygon) : [],
+        };
       });
+      const turns = pieces
+        .flatMap(({ near }) => near.flatMap(({ from, to }) => [from, to]))
+        .filter((day) => day > row.from && day < row.to);
+      const days = [row.from, ...[...new Set(turns)].sort((a, b) => a - b)];
+      // From one day to the next most points stay where they were, so ask the last answer first.
+      const watched = pieces.map(({ near, limit, points }) => {
+        const holders = points.map((): Cover | undefined => undefined);
+        const outside = points.map(() => new Set<Cover>());
+        return (day: Instant) => {
+          const alive = near.filter((c) => c.from <= day && c.to > day);
+          points.forEach((p, i) => {
+            const last = holders[i];
+            if (last && last.from <= day && last.to > day) return;
+            holders[i] = alive.find((c) => {
+              if (outside[i]?.has(c)) return false;
+              const holds = inBounds(p, c.box) && pointInPolygon(p, c.polygon);
+              if (!holds) outside[i]?.add(c);
+              return holds;
+            });
+          });
+          return points.length > 0 && holders.filter(Boolean).length / points.length > limit;
+        };
+      });
+      const spans: { from: Instant; covered: boolean[] }[] = [];
+      for (const from of days) {
+        const covered = watched.map((isCovered) => isCovered(from));
+        if (spans.at(-1)?.covered.join() !== covered.join()) spans.push({ from, covered });
+      }
+      return spans.flatMap(({ from, covered }, i) =>
+        uncovered({ ...row, from, to: spans[i + 1]?.from ?? row.to }, covered),
+      );
+    });
+    // What the better dataset does not show on some day stays as it was, on that day.
+    function uncovered(row: TerritoryRow, covered: boolean[]): TerritoryRow[] {
       if (!covered.includes(true)) return [row];
       const area = (keep: boolean) =>
         row.polygons.reduce(
@@ -355,14 +485,17 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
       const mostlyCovered = area(true) > area(false);
       const remaining = row.polygons.filter(
         // Small islands of a replaced state would otherwise stay behind in its old colour.
-        (polygon, i) => !covered[i] && !(mostlyCovered && inScope(polygon[0]?.[0] ?? [0, 0])),
+        // Cuba is none: the United States held it for years, and only the old picture knows.
+        (polygon, i) =>
+          !covered[i] &&
+          !(mostlyCovered && isIsland(polygon) && inScope(polygon[0]?.[0] ?? [0, 0])),
       );
       return [
         { ...row, to: Math.min(row.to, start) },
         { ...row, from: Math.max(row.from, start), to: Math.min(row.to, end), polygons: remaining },
         { ...row, from: Math.max(row.from, end) },
       ].filter((r) => r.from < r.to && r.polygons.length > 0);
-    });
+    }
     result = [...others, ...own];
   }
   return result;
@@ -370,31 +503,37 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
 
 /** About how much of a polygon fulfils a condition, measured on a grid of points. */
 function share(polygon: Polygon, condition: (p: LonLat) => boolean): number {
+  const points = pointsIn(polygon);
+  return points.filter(condition).length / points.length;
+}
+
+/** A grid of points inside a polygon, or its first corner if it is too thin for any. */
+function pointsIn(polygon: Polygon): LonLat[] {
   const [west, south, east, north] = bounds(polygon[0] ?? []);
   const steps = 14;
-  let [inside, fulfilled] = [0, 0];
+  const inside: LonLat[] = [];
   for (let i = 0; i < steps; i++) {
     for (let j = 0; j < steps; j++) {
       const p: LonLat = [
         west + ((i + 0.5) / steps) * (east - west),
         south + ((j + 0.5) / steps) * (north - south),
       ];
-      if (!pointInPolygon(p, polygon)) continue;
-      inside++;
-      if (condition(p)) fulfilled++;
+      if (pointInPolygon(p, polygon)) inside.push(p);
     }
   }
-  if (inside > 0) return fulfilled / inside;
-  return condition(polygon[0]?.[0] ?? [0, 0]) ? 1 : 0;
+  return inside.length > 0 ? inside : [polygon[0]?.[0] ?? [0, 0]];
 }
 
-function bounds(ring: Ring): [number, number, number, number] {
-  let box: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
+function bounds(ring: Ring): Box {
+  let box: Box = [Infinity, Infinity, -Infinity, -Infinity];
   for (const [x, y] of ring)
     box = [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)];
   return box;
 }
-const inBounds = (p: LonLat, b: [number, number, number, number]) =>
+type Box = [number, number, number, number];
+type Cover = { polygon: Polygon; box: Box; from: Instant; to: Instant };
+const overlap = (a: Box, b: Box) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
+const inBounds = (p: LonLat, b: Box) =>
   p[0] >= b[0] && p[1] >= b[1] && p[0] <= b[2] && p[1] <= b[3];
 
 const collection = (rows: TerritoryRow[]): GeoJSON.FeatureCollection => ({
@@ -427,6 +566,7 @@ function mergeUnchanged(held: Held[]): Held[] {
     (a, b) =>
       a.row.dataset.localeCompare(b.row.dataset) ||
       a.row.entity.localeCompare(b.row.entity) ||
+      a.row.name.en.localeCompare(b.row.name.en) ||
       a.row.from - b.row.from,
   );
   const out: Held[] = [];
@@ -456,7 +596,7 @@ function describeEntities(
   interface Draft {
     key: string;
     dataset: string;
-    names: Map<string, { name: I18nText; wikidata?: string }>;
+    names: Map<string, { name: I18nText; wikidata?: string; part?: true }>;
     weight: number;
   }
   const drafts = new Map<string, Draft>();
@@ -474,6 +614,7 @@ function describeEntities(
     draft.names.set(row.name.en, {
       name: row.name,
       ...(row.wikidata ? { wikidata: row.wikidata } : {}),
+      ...(row.part ? { part: true } : {}),
     });
     drafts.set(id, draft);
     for (const p of ids) {
@@ -511,15 +652,60 @@ function describeEntities(
     chosen.set(id, cost.indexOf(Math.min(...cost)));
   }
   const priorities = new Map(atlas.datasets.map((d) => [d.id, d.priority]));
+  const tones = tonesOf(held, parts);
   return [...drafts].flatMap(([id, { key, dataset, names }]) =>
-    [...names.values()].map((named) => ({
-      ...named,
-      key,
-      dataset,
-      priority: priorities.get(dataset) ?? 0,
-      color: actors[key] ?? palette[chosen.get(id) ?? 0] ?? '#888888',
-    })),
+    [...names.values()].map((named) => {
+      const color = actors[key] ?? palette[chosen.get(id) ?? 0] ?? '#888888';
+      const tone = tones.get(`${id}/${named.name.en}`);
+      return {
+        ...named,
+        key,
+        dataset,
+        priority: priorities.get(dataset) ?? 0,
+        color: tone === undefined ? color : shade(color, tone),
+      };
+    }),
   );
+}
+
+/** How much lighter or darker the parts of a state are than the state. */
+const TONES = [0, 0.09, -0.09, 0.18, -0.18];
+
+/**
+ * Parts of one state have its colour in different tones. The map draws a border where two
+ * colours meet, so a small difference makes a thin line, and the state stays one thing.
+ */
+function tonesOf(held: Held[], parts: { rings: number[][] }[]): Map<string, number> {
+  const own = held.filter(({ row }) => row.part);
+  const names = new Map<string, Set<number>>();
+  for (const { row, parts: ids } of own) {
+    const id = `${row.dataset}/${row.entity}/${row.name.en}`;
+    const arcs = names.get(id) ?? new Set();
+    for (const ref of ids.flatMap((p) => parts[p]?.rings.flat() ?? []))
+      arcs.add(ref < 0 ? ~ref : ref);
+    names.set(id, arcs);
+  }
+  const users = new Map<number, string[]>();
+  for (const [id, arcs] of names)
+    for (const arc of arcs) users.set(arc, [...(users.get(arc) ?? []), id]);
+  const tones = new Map<string, number>();
+  for (const [id, arcs] of [...names].sort((a, b) => b[1].size - a[1].size)) {
+    const cost = TONES.map((_, i) => i * 0.01);
+    for (const arc of arcs)
+      for (const other of users.get(arc) ?? []) {
+        const tone = tones.get(other);
+        if (tone !== undefined) cost[TONES.indexOf(tone)] = (cost[TONES.indexOf(tone)] ?? 0) + 1;
+      }
+    tones.set(id, TONES[cost.indexOf(Math.min(...cost))] ?? 0);
+  }
+  return tones;
+}
+
+function shade(color: string, tone: number): string {
+  const channels = [1, 3, 5].map((i) => Number.parseInt(color.slice(i, i + 2), 16));
+  const goal = tone > 0 ? 255 : 0;
+  const mixed = channels.map((c) => Math.round(c + (goal - c) * Math.abs(tone)));
+  return `#${mixed.map((c) => c.toString(16).padStart(2, '0')).join('')}`;
 }
 
 function hash(text: string): number {

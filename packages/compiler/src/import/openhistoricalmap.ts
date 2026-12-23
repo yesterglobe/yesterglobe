@@ -12,12 +12,18 @@ const ENDPOINT = 'https://overpass-api.openhistoricalmap.org/api/interpreter';
 
 /** import.json next to dataset.json says what to take over and how to name it. */
 const Config = z.object({
-  bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+  /** Takes over every country in this box. Without it only what is included below. */
+  bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   from: z.string(),
   to: z.string(),
-  /** Relations of a lower level that act as states of their own on the map. */
+  /** Relations of a lower level that act as states of their own on the map, or as parts of one. */
   include: z.array(z.number()),
-  exclude: z.array(z.number()),
+  exclude: z.array(z.number()).default([]),
+  /**
+   * Some of the relations give their last day as the end, others the first day of what came
+   * next. With this the beginning of a successor tells which of the two is meant.
+   */
+  lastDays: z.boolean().default(false),
   toleranceDegrees: z.number(),
   /** Dates of single relations that the source has wrong or leaves open, by relation id. */
   dates: z
@@ -52,6 +58,20 @@ const Config = z.object({
       }),
     )
     .default([]),
+  /** Areas that belonged to another state for a while, by their English name. Their shape stays. */
+  under: z
+    .array(
+      z.object({
+        areas: z.array(z.string()),
+        entity: z.string(),
+        name: z.object({ de: z.string(), en: z.string() }).optional(),
+        from: z.string(),
+        until: z.string(),
+        source: z.string(),
+      }),
+    )
+    .default([]),
+  /** By Wikidata id, relation id or name, whichever is found first. */
   entities: z.record(z.string(), z.object({ key: z.string(), de: z.string(), en: z.string() })),
 });
 
@@ -69,11 +89,12 @@ interface Relation {
 export async function importOpenHistoricalMap(dataset: string): Promise<string> {
   const folder = path.join(DATASETS_DIR, dataset);
   const config = Config.parse(JSON.parse(await readFile(path.join(folder, 'import.json'), 'utf8')));
-  const [west, south, east, north] = config.bbox;
-  const box = `${south},${west},${north},${east}`;
   const alive = `(if: t["start_date"] < "${config.to}" && (!is_tag("end_date") || t["end_date"] > "${config.from}"))`;
+  const countries = config.bbox
+    ? `relation["boundary"="administrative"]["admin_level"="2"](${around(config.bbox)})${alive};`
+    : '';
   const query = `[out:json][timeout:170];
-    (relation["boundary"="administrative"]["admin_level"="2"](${box})${alive};
+    (${countries}
      relation(id:${config.include.join(',')}););
     out geom;`;
   const body = new URLSearchParams({ data: query });
@@ -84,10 +105,14 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
   const lines = new Map<number, LonLat[]>();
   const features: GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>[] = [];
   const problems: string[] = [];
+  const starts = new Set(elements.map((e) => config.dates[e.id]?.from ?? e.tags.start_date));
   for (const { id, tags, members } of elements) {
     const label = `${tags['name:en'] ?? tags.name} (${id})`;
     if (config.exclude.includes(id)) continue;
-    const entity = config.entities[tags.wikidata ?? ''] ?? config.entities[String(id)];
+    const entity =
+      config.entities[tags.wikidata ?? ''] ??
+      config.entities[String(id)] ??
+      config.entities[tags.name ?? ''];
     if (!entity) {
       problems.push(`${label}: no entry for ${tags.wikidata ?? id} in import.json, skipped`);
       continue;
@@ -116,13 +141,14 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
     const visible = outer.rings.filter((ring) => Math.abs(ringArea(ring)) > 1e-4);
     const polygons = toPolygons(visible.length > 0 ? visible : outer.rings, inner.rings);
     const name: I18nText = { de: entity.de, en: entity.en };
+    const end = config.lastDays ? endOf(tags.end_date, starts) : tags.end_date;
     features.push({
       type: 'Feature',
       properties: {
         entity: entity.key,
         name,
         from: config.dates[id]?.from ?? tags.start_date ?? config.from,
-        to: config.dates[id]?.to ?? tags.end_date ?? null,
+        to: config.dates[id]?.to ?? end ?? null,
         ...(tags.wikidata ? { wikidata: tags.wikidata } : {}),
         source: `https://www.openhistoricalmap.org/relation/${id}`,
       },
@@ -137,7 +163,7 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
     const { geometry } = JSON.parse(await readFile(path.join(folder, within), 'utf8'));
     outlines.set(within, geometry.coordinates);
   }
-  const result = handOver(features, config.handovers, outlines).filter(
+  const result = change(handOver(features, config.handovers, outlines), config.under).filter(
     (f) => f.properties.from < config.to,
   );
   result.sort((a, b) =>
@@ -157,6 +183,49 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
 }
 
 type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
+
+const around = ([west, south, east, north]: [number, number, number, number]) =>
+  `${south},${west},${north},${east}`;
+
+/** The day after, if something begins then and nothing on the day itself. */
+export function endOf(
+  end: string | undefined,
+  starts: ReadonlySet<string | undefined>,
+): string | undefined {
+  if (!end || !/^\d{4}-\d{2}-\d{2}$/.test(end) || starts.has(end)) return end;
+  const next = new Date(Date.parse(end) + 86_400_000).toISOString().slice(0, 10);
+  return starts.has(next) ? next : end;
+}
+
+/** Lets areas belong to another state for a while. The shape stays, the name too if no other is given. */
+export function change(features: Shape[], orders: z.infer<typeof Config>['under']): Shape[] {
+  let result = features;
+  for (const { areas, entity, name, from, until, source } of orders) {
+    for (const area of areas) {
+      let found = false;
+      result = result.flatMap((f): Shape[] => {
+        const { properties: p } = f;
+        if (p.name.en !== area || p.from >= until || (p.to !== null && p.to <= from)) return [f];
+        found = true;
+        const during = {
+          ...p,
+          entity,
+          name: name ?? p.name,
+          source,
+          from: [p.from, from].sort().at(-1) ?? from,
+          to: p.to !== null && p.to < until ? p.to : until,
+        };
+        return [
+          { ...f, properties: { ...p, to: from } },
+          { ...f, properties: during },
+          { ...f, properties: { ...p, from: until } },
+        ].filter(({ properties: q }) => q.to === null || q.from < q.to);
+      });
+      if (!found) throw new Error(`There is no ${area} on ${from}`);
+    }
+  }
+  return result;
+}
 
 /**
  * Cuts a relation back to where its neighbours begin. Whenever one of them changes, the

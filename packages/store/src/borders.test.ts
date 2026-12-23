@@ -9,7 +9,7 @@ const grid = ([lon, lat]: [number, number]): [number, number] => [
 ];
 
 /** Two squares side by side. The line between them is stored once and used from both sides. */
-function pack(): ArrayBuffer {
+function pack(divided = false): ArrayBuffer {
   const lines: [number, number][][] = [
     [
       [10, 10],
@@ -74,7 +74,7 @@ function pack(): ArrayBuffer {
     arcs: 3,
     parts: 2,
     rows: 3,
-    entities: [entity('west'), entity('east')],
+    entities: [{ ...entity('west'), ...(divided ? { part: true } : {}) }, entity('east')],
   };
   return encodePack(meta, {
     arcs: arcs.finish(),
@@ -99,6 +99,11 @@ describe('borders', () => {
     // The end is exclusive: on day 100 the east has taken everything.
     expect(borders.at(100).map((h) => [h.entity.key, h.area])).toEqual([['east', 300]]);
     expect(borders.at(200)).toEqual([]);
+  });
+
+  it('leaves out the parts of a divided state', () => {
+    const states = new Borders(pack(true));
+    expect(states.at(50).map((h) => h.entity.key)).toEqual(['east']);
   });
 
   it('builds closed shapes, also from a border that runs backwards', () => {

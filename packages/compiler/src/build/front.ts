@@ -55,12 +55,14 @@ export function buildFront(
   if (!advance) throw new Error(`${record.id} has no advance component`);
   const when = parseDate(advance.theatre.at).earliest;
   const { dataset, entities, bbox } = advance.theatre;
-  const theatre = entities.map((entity) => {
-    const row = rows.find(
+  const theatre = entities.flatMap((entity) => {
+    const found = rows.filter(
       (r) => r.dataset === dataset && r.entity === entity && r.from <= when && when < r.to,
     );
+    const [row] = found;
     if (!row) throw new Error(`${record.id}: ${entity} not found at ${advance.theatre.at}`);
-    return row;
+    // Only the parts of a state together are its land.
+    return row.part ? found : [row];
   });
 
   const bounds = bbox ? boxBounds(bbox) : mercatorBounds(theatre);

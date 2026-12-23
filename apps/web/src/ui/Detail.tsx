@@ -2,6 +2,7 @@ import { formatDate } from '@atlas/chronology';
 import type { I18nText, RecordDetail } from '@atlas/format';
 import { useEffect, useState } from 'react';
 import { type Article, api } from '../engine/data/api.ts';
+import { holderOf } from '../engine/labels.ts';
 import { useAtlas, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
 import { articleOf, correctionForm } from './links.ts';
@@ -83,10 +84,7 @@ function Body({ detail }: { detail: RecordDetail }) {
   const to = time.end ? formatDate(time.end, locale) : '';
   const names = new Map(related.map((r) => [r.record.id, r.record.title]));
   const actorName = (id: string) =>
-    tr(
-      names.get(id) ??
-        atlas.territories.active.find((r) => `state:${r.entity.key}` === id)?.entity.name,
-    ) || id;
+    tr(names.get(id) ?? holderOf(atlas.territories.active, id)?.name) || id;
   const links = related.filter((r) =>
     ['part-of', 'caused-by', 'follows', 'about'].includes(r.type),
   );
