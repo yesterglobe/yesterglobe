@@ -1,0 +1,407 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:american-front-on-guadalcanal-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Amerikaner auf Guadalcanal",
+    "en": "The Americans on Guadalcanal"
+  },
+  "summary": {
+    "de": "Vier Monate lang halten amerikanische Truppen kaum mehr als den Flugplatz. Erst im Januar 1943 rücken sie die Küste entlang vor.",
+    "en": "For four months American troops hold little more than the airfield. Only in January 1943 do they advance along the coast."
+  },
+  "time": {
+    "start": "1942-08-07",
+    "end": "1943-02-09"
+  },
+  "salience": 5,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 3"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 6"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-8.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 8"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-14.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 14"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 15"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+      "title": "Wikipedia (en): Guadalcanal campaign"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+      "title": "Natural Earth, 1:10m Ocean, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Linie zeigt den Ring um den Flugplatz und wie er wuchs. Sie folgt der Beschreibung in den Quellen und ist nur ungefähr. Kurze Vorstöße, nach denen die Truppen zurückkehrten, sind nicht gezeigt.",
+        "en": "The line shows the ring around the airfield and how it grew. It follows the description in the sources and is only approximate. Short raids after which the troops returned are not shown."
+      }
+    },
+    "advance": {
+      "actor": "state:united-states",
+      "against": ["state:japan"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["solomon-islands"],
+        "at": "1942-01-01",
+        "bbox": [159.45, -9.8, 160.65, -9.215]
+      },
+      "origin": [
+        {
+          "t": "1942-08-07T09:10+11:00",
+          "line": [[160.085, -9.421], [160.105, -9.424]]
+        },
+        {
+          "t": "1942-08-08T10:00+11:00",
+          "line": [[160.07, -9.422], [160.068, -9.432]]
+        },
+        {
+          "t": "1942-08-08T16:00+11:00",
+          "line": [[160.047, -9.423], [160.0547, -9.4281], [160.056, -9.437]]
+        },
+        {
+          "t": "1942-08-09",
+          "line": [
+            [160.002, -9.427],
+            [160.008, -9.434],
+            [160.025, -9.4395],
+            [160.045, -9.4415],
+            [160.062, -9.439],
+            [160.072, -9.431],
+            [160.072, -9.42]
+          ]
+        },
+        {
+          "t": "1942-10-07",
+          "line": [
+            [159.9921, -9.4274],
+            [159.9979, -9.4417],
+            [160.0176, -9.4547],
+            [160.0466, -9.4638],
+            [160.071, -9.4521],
+            [160.0802, -9.4352],
+            [160.0802, -9.417]
+          ]
+        },
+        {
+          "t": "1942-10-09",
+          "line": [[159.968, -9.43], [159.967, -9.445], [159.975, -9.46], [159.995, -9.468]]
+        },
+        {
+          "t": "1942-10-31",
+          "line": [[159.965, -9.43], [159.964, -9.446], [159.973, -9.462], [159.993, -9.471]]
+        },
+        {
+          "t": "1942-11-23",
+          "line": [[159.944, -9.43], [159.944, -9.445], [159.955, -9.46], [159.97, -9.472]]
+        },
+        {
+          "t": "1943-01-10",
+          "line": [[159.941, -9.428], [159.941, -9.446], [159.952, -9.462], [159.965, -9.49]]
+        },
+        {
+          "t": "1943-01-13",
+          "line": [[159.932, -9.427], [159.93, -9.445], [159.935, -9.465], [159.95, -9.495]]
+        },
+        {
+          "t": "1943-01-23",
+          "line": [[159.912, -9.425], [159.884, -9.478]]
+        },
+        {
+          "t": "1943-01-25",
+          "line": [[159.895, -9.408], [159.858, -9.45]]
+        },
+        {
+          "t": "1943-02-02",
+          "line": [[159.866, -9.37], [159.818, -9.405]]
+        },
+        {
+          "t": "1943-02-06",
+          "line": [[159.81, -9.325], [159.768, -9.355]]
+        },
+        {
+          "t": "1943-02-08",
+          "line": [[159.765, -9.285], [159.73, -9.32]]
+        },
+        {
+          "t": "1943-02-01T15:00+11:00",
+          "line": [[159.598, -9.345], [159.615, -9.39]]
+        },
+        {
+          "t": "1943-02-07",
+          "line": [[159.63, -9.29], [159.69, -9.34]]
+        },
+        {
+          "t": "1943-02-09",
+          "line": [[159.7, -9.25], [159.715, -9.31]]
+        },
+        {
+          "t": "1942-11-02",
+          "line": [[160.13, -9.42], [160.13, -9.47]]
+        },
+        {
+          "t": "1942-11-04",
+          "line": [[160.178, -9.41], [160.178, -9.475]]
+        },
+        {
+          "t": "1942-11-12",
+          "line": [[160.215, -9.42], [160.215, -9.48]]
+        },
+        {
+          "t": "1942-12-20",
+          "line": [[159.974, -9.4745], [159.99, -9.4755]]
+        },
+        {
+          "t": "1943-01-02",
+          "line": [[159.976, -9.4805], [159.9842, -9.4808], [159.994, -9.482]]
+        },
+        {
+          "t": "1943-01-08",
+          "line": [[159.974, -9.4875], [159.995, -9.489]]
+        },
+        {
+          "t": "1942-11-20",
+          "line": [[160.33, -9.42], [160.33, -9.48]]
+        },
+        {
+          "t": "1942-11-25",
+          "line": [[160.42, -9.41], [160.42, -9.46]]
+        },
+        {
+          "t": "1942-11-22",
+          "line": [[160.0, -9.51], [160.05, -9.5], [160.15, -9.475], [160.25, -9.475]]
+        },
+        {
+          "t": "1943-01-20",
+          "line": [[159.985, -9.515], [159.93, -9.502]]
+        },
+        {
+          "t": "1943-01-26",
+          "line": [[159.885, -9.48], [159.85, -9.442]]
+        },
+        {
+          "t": "1943-02-04",
+          "line": [[159.815, -9.403], [159.788, -9.37]]
+        },
+        {
+          "t": "1943-02-07",
+          "line": [[159.765, -9.348], [159.735, -9.325]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-08-08T16:00+11:00",
+          "at": [160.0547, -9.4281],
+          "place": "Henderson Field",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 3"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+              "title": "Wikipedia (en): Guadalcanal campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-04",
+          "at": [160.1781, -9.4086],
+          "place": "Koli Point",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-8.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 8, p. 195"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-11-12",
+          "at": [160.215, -9.4206],
+          "place": "Tetere",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-8.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 8, p. 195"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-11-20",
+          "at": [160.33, -9.43],
+          "place": "Taivu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carlson's_patrol",
+              "title": "Wikipedia (en): Carlson's patrol"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Punkt sind geschätzt.",
+            "en": "Day and point are estimated."
+          }
+        },
+        {
+          "t": "1942-11-21",
+          "at": [159.95, -9.4333],
+          "place": "Point Cruz",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-8.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 8, p. 206"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-02",
+          "at": [159.9842, -9.4808],
+          "place": "Mount Austen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-10.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 10"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1943-01-23",
+          "at": [159.9144, -9.4272],
+          "place": "Kokumbona",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-14.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 14"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-25",
+          "at": [159.8964, -9.4106],
+          "place": "Poha",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 15, p. 340"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-02",
+          "at": [159.8678, -9.3736],
+          "place": "Bonegi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 15, p. 342"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-03",
+          "at": [159.8642, -9.3681],
+          "place": "Tassafaronga",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 15, p. 342"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-09",
+          "at": [159.7, -9.25],
+          "place": "Cape Esperance",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 15, p. 348"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "limit": [
+        [159.53, -9.425],
+        [159.62, -9.43],
+        [159.68, -9.385],
+        [159.72, -9.355],
+        [159.77, -9.385],
+        [159.82, -9.44],
+        [159.855, -9.48],
+        [159.89, -9.515],
+        [159.935, -9.537],
+        [159.98, -9.552],
+        [160.05, -9.54],
+        [160.15, -9.515],
+        [160.25, -9.515],
+        [160.35, -9.52],
+        [160.43, -9.49],
+        [160.47, -9.43]
+      ],
+      "heldUntil": "1943-02-09T18:00+11:00",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

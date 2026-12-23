@@ -1,0 +1,380 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:allied-front-in-papua-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Zurück über den Kokoda-Pfad bis Buna",
+    "en": "Back along the Kokoda Track to Buna"
+  },
+  "summary": {
+    "de": "Australische Truppen folgen den Japanern über das Gebirge. An der Küste kämpfen sie mit amerikanischen Truppen noch zwei Monate.",
+    "en": "Australian troops follow the Japanese across the mountains. On the coast they fight for two more months, together with American troops."
+  },
+  "time": {
+    "start": "1942-09-28",
+    "end": "1943-01-22"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 7"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-12.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 12"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-16.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 16"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-17.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 17"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+      "title": "Wikipedia (en): Kokoda Track campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+      "title": "Wikipedia (en): Battle of Buna–Gona"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+      "title": "Natural Earth, 1:10m Ocean, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gezeigt ist nur ein grober Streifen um den Weg und die Küste. Bei Buna, Gona und Sanananda bestand die Front aus vielen kleinen Abschnitten im Sumpf, die sich über Wochen kaum bewegten.",
+        "en": "Only a rough strip around the path and the coast is shown. At Buna, Gona and Sanananda the front was made of many small sections in the swamp that hardly moved for weeks."
+      }
+    },
+    "advance": {
+      "actor": "state:australia",
+      "against": ["state:japan"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["australian-new-guinea"],
+        "at": "1942-01-01",
+        "bbox": [147.05, -9.75, 148.9, -8.3]
+      },
+      "origin": [
+        {
+          "t": "1942-09-28",
+          "line": [[147.44, -9.31], [147.52, -9.3], [147.6, -9.27]]
+        },
+        {
+          "t": "1942-11-18",
+          "line": [[148.5, -8.74], [148.47, -8.7], [148.46, -8.66]]
+        },
+        {
+          "t": "1942-12-09",
+          "line": [[148.258, -8.602], [148.2667, -8.6], [148.275, -8.605]]
+        },
+        {
+          "t": "1942-12-18",
+          "line": [[148.43, -8.688], [148.4369, -8.6803]]
+        },
+        {
+          "t": "1943-01-02",
+          "line": [[148.394, -8.662], [148.4, -8.6667], [148.407, -8.671]]
+        },
+        {
+          "t": "1943-01-21",
+          "line": [[148.355, -8.628], [148.3667, -8.6333], [148.378, -8.638]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-09-28",
+          "at": [147.5167, -9.2833],
+          "place": "Ioribaiwa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 6, p. 100"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-05",
+          "at": [147.66, -9.1557],
+          "place": "Efogi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-08",
+          "at": [147.6693, -9.1359],
+          "place": "Kagi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 7, p. 104"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-30",
+          "at": [147.7376, -9.0057],
+          "place": "Alola",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 7, p. 104"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-10-31",
+          "at": [147.7333, -9.0],
+          "place": "Isurava",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-11-02",
+          "at": [147.7375, -8.8778],
+          "place": "Kokoda",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 7, p. 104"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-13",
+          "at": [147.9817, -8.9058],
+          "place": "Wairopi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Oivi–Gorari",
+              "title": "Wikipedia (en): Battle of Oivi–Gorari"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 7"
+            }
+          ]
+        },
+        {
+          "t": "1942-11-16",
+          "at": [148.0616, -8.8301],
+          "place": "Awala",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+              "title": "Wikipedia (en): Battle of Buna–Gona"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-11-19",
+          "at": [148.2347, -8.7656],
+          "place": "Popondetta",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-9.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 9, p. 153"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1942-12-09",
+          "at": [148.2667, -8.6],
+          "place": "Gona",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-12.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 12, p. 217"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+              "title": "Wikipedia (en): Battle of Buna–Gona"
+            }
+          ]
+        },
+        {
+          "t": "1942-12-18",
+          "at": [148.4369, -8.6803],
+          "place": "Cape Endaiadere",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+              "title": "Wikipedia (en): Battle of Buna–Gona"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-02",
+          "at": [148.4, -8.6667],
+          "place": "Buna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-17.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 17, p. 330"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+              "title": "Wikipedia (en): Battle of Buna–Gona"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-21",
+          "at": [148.3667, -8.6333],
+          "place": "Sanananda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Buna–Gona",
+              "title": "Wikipedia (en): Battle of Buna–Gona"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-10-10",
+          "until": "1942-10-27",
+          "line": [[147.6, -9.09], [147.7, -9.07], [147.76, -9.07], [147.88, -9.05]],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 7, p. 104"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+              "title": "Wikipedia (en): Kokoda Track campaign"
+            }
+          ],
+          "note": {
+            "de": "Bei Templeton’s Crossing und am Eora Creek hielten die Japaner die Höhen über dem Pfad. Der Verlauf der Linie ist geschätzt.",
+            "en": "At Templeton’s Crossing and Eora Creek the Japanese held the heights above the track. The course of the line is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [148.33, -8.36],
+        [148.14, -8.5],
+        [148.04, -8.67],
+        [147.9, -8.75],
+        [147.67, -8.77],
+        [147.59, -8.9],
+        [147.57, -9.02],
+        [147.49, -9.12],
+        [147.39, -9.22],
+        [147.37, -9.36],
+        [147.5, -9.4],
+        [147.63, -9.37],
+        [147.73, -9.27],
+        [147.82, -9.15],
+        [147.89, -9.03],
+        [148.0, -9.03],
+        [148.15, -8.95],
+        [148.33, -8.86],
+        [148.45, -8.8],
+        [148.53, -8.7],
+        [148.63, -8.6]
+      ],
+      "heldUntil": "1943-01-23",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-buna-gona"
+      }
+    ]
+  }
+}

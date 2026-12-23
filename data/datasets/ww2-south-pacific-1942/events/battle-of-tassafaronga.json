@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tassafaronga",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Tassafaronga: Reis in Benzinfässern",
+    "en": "Tassafaronga: rice in petrol drums"
+  },
+  "summary": {
+    "de": "Acht Zerstörer sollen Fässer mit Essen an die Küste treiben lassen. Sie treffen vier Kreuzer, aber der Reis kommt nicht an.",
+    "en": "Eight destroyers are to let drums of food drift ashore. They hit four cruisers, but the rice does not arrive."
+  },
+  "time": "1942-11-30",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1475679",
+    "wikipedia": {
+      "de": "Schlacht bei Tassafaronga",
+      "en": "Battle of Tassafaronga"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tassafaronga",
+      "title": "Wikipedia (en): Battle of Tassafaronga"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-9.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 9, p. 230"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [159.8333, -9.2],
+      "name": {
+        "de": "Vor Tassafaronga, Guadalcanal",
+        "en": "Off Tassafaronga, Guadalcanal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende November 1942 bekamen japanische Soldaten auf Guadalcanal noch ein Drittel ihrer Ration, manche seit sechs Tagen gar nichts. Darum füllte die Marine leere Fässer mit Reis und Medizin und band sie zusammen. Vom fahrenden Schiff aus sollten sie ins Wasser fallen und an Land gezogen werden.\n\nAdmiral Tanaka kam in der Nacht zum 1. Dezember mit acht Zerstörern. Eine stärkere amerikanische Gruppe entdeckte ihn mit Radar und schoss zuerst. Tanaka verlor ein Schiff. Seine Torpedos trafen vier Kreuzer. Die Northampton sank, etwa 400 Amerikaner starben.\n\nEs war ein klarer Sieg auf See. Für die Hungernden an Land änderte er nichts: Der Nachschub kam in dieser Nacht nicht an.",
+        "en": "At the end of November 1942 Japanese soldiers on Guadalcanal were still getting a third of their ration, some had got nothing at all for six days. So the navy filled empty drums with rice and medicine and tied them together. They were to be dropped from the moving ship and pulled ashore.\n\nAdmiral Tanaka came in the night to 1 December with eight destroyers. A stronger American group found him with radar and fired first. Tanaka lost one ship. His torpedoes hit four cruisers. The Northampton sank, about 400 Americans died.\n\nIt was a clear victory at sea. For the hungry on land it changed nothing: the supplies did not arrive that night."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Damaged USS New Orleans (CA-32) reaching Tulagi on 1 December 1942.jpg",
+        "caption": {
+          "de": "Dem Kreuzer New Orleans fehlt nach einem Torpedo der ganze Bug, 1. Dezember 1942.",
+          "en": "After a torpedo the whole bow of the cruiser New Orleans is missing, 1 December 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 395,
+        "high": 417,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 197,
+        "high": 211,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

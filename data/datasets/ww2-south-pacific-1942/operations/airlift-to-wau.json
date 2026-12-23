@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:airlift-to-wau",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Luftbrücke nach Wau",
+    "en": "The airlift to Wau"
+  },
+  "summary": {
+    "de": "Von Port Moresby über das Gebirge auf eine Piste am Hang. Wer sie verfehlt, hat keinen zweiten Versuch.",
+    "en": "From Port Moresby over the mountains onto a runway on a slope. Whoever misses it does not get a second try."
+  },
+  "time": {
+    "start": "1943-01-29",
+    "end": "1943-01-29"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wau",
+      "title": "Wikipedia (en): Battle of Wau"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:australia",
+      "means": "air",
+      "path": [
+        {
+          "t": "1943-01-29T08:00+10:00",
+          "at": [147.2197, -9.4431],
+          "place": "Port Moresby",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Wau",
+              "title": "Wikipedia (en): Battle of Wau"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-01-29T08:40+10:00",
+          "at": [146.9, -8.3],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1943-01-29T09:10+10:00",
+          "at": [146.7167, -7.3389],
+          "place": "Wau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Wau",
+              "title": "Wikipedia (en): Battle of Wau"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-wau"
+      }
+    ]
+  }
+}

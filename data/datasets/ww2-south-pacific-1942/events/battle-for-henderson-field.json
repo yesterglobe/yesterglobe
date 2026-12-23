@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-for-henderson-field",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der letzte große Angriff auf den Flugplatz",
+    "en": "The last great attack on the airfield"
+  },
+  "summary": {
+    "de": "7.000 Soldaten schlagen sich durch den Dschungel. Sie kommen zu spät, erschöpft und ohne ihre Kanonen an.",
+    "en": "7,000 soldiers cut their way through the jungle. They arrive late, exhausted and without their guns."
+  },
+  "time": {
+    "start": "1942-10-23",
+    "end": "1942-10-26"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2277035",
+    "wikipedia": {
+      "en": "Battle for Henderson Field"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_for_Henderson_Field",
+      "title": "Wikipedia (en): Battle for Henderson Field"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 6, p. 157"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.049, -9.4475],
+      "name": {
+        "de": "Südlich von Henderson Field",
+        "en": "South of Henderson Field"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Maruyama führte 7.000 Mann in einem weiten Bogen durch den Wald. Der Weg war so schwer, dass er den Angriff zweimal verschob und die Rationen halbierte. Die meisten Kanonen blieben unterwegs liegen.\n\nEine andere Gruppe erfuhr davon nichts. Sie griff schon am 23. Oktober 1942 mit neun Panzern am Fluss Matanikau an. Alle Panzer wurden zerstört. In den beiden folgenden Nächten liefen Maruyamas Soldaten im Regen gegen den Stacheldraht. Dahinter lagen Marineinfanteristen und frisch gelandete Soldaten der Armee mit Maschinengewehren und Kanonen.\n\nNach der Schlacht begruben die Amerikaner 1.500 Tote vor ihren Linien. Es war der letzte große Angriff an Land auf den Flugplatz.",
+        "en": "General Maruyama led 7,000 men through the forest in a wide arc. The way was so hard that he postponed the attack twice and halved the rations. Most of the guns were left behind on the way.\n\nAnother group did not hear of this. It attacked on 23 October 1942 at the Matanikau river with nine tanks. All tanks were destroyed. In the two following nights Maruyama’s soldiers ran at the barbed wire in the rain. Behind it lay marines and newly landed soldiers of the army with machine guns and cannons.\n\nAfter the battle the Americans buried 1,500 dead in front of their lines. It was the last great attack on land against the airfield."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PackHowitzer.jpg",
+        "caption": {
+          "de": "Eine amerikanische Kanone und ihre mager gewordene Mannschaft, September oder Oktober 1942.",
+          "en": "An American gun and its crew, grown thin, September or October 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Lieutenant General Harukichi Hyakutake in front of HQ Rabaul.jpg",
+        "caption": {
+          "de": "Harukichi Hyakutake, der japanische Befehlshaber, vor seinem Hauptquartier in Rabaul.",
+          "en": "Harukichi Hyakutake, the Japanese commander, in front of his headquarters in Rabaul."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 61,
+        "high": 86,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 2200,
+        "high": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

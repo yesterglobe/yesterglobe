@@ -198,7 +198,7 @@ function Body({ detail }: { detail: RecordDetail }) {
             const title = s.title ?? source?.title ?? s.url;
             const url = s.url ?? source?.url;
             return (
-              <li key={`${s.source}${s.url}${s.title}`}>
+              <li key={`${s.source}${s.url}${s.title}${s.locator}`}>
                 {url ? (
                   <a href={url} target="_blank" rel="noreferrer">
                     {title}

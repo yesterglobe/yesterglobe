@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-oivi-gorari",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kokoda ist wieder frei",
+    "en": "Kokoda is free again"
+  },
+  "summary": {
+    "de": "Die Australier ziehen in Kokoda ein und schließen die Japaner bei Gorari ein. Auf der Flucht ertrinkt General Horii.",
+    "en": "The Australians enter Kokoda and surround the Japanese at Gorari. While fleeing, General Horii drowns."
+  },
+  "time": {
+    "start": "1942-11-02",
+    "end": "1942-11-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q24884194",
+    "wikipedia": {
+      "en": "Battle of Oivi–Gorari"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Oivi–Gorari",
+      "title": "Wikipedia (en): Battle of Oivi–Gorari"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 7, p. 104–120"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-12.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 12, p. 213"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.8726, -8.9231],
+      "name": {
+        "de": "Oivi und Gorari, Papua",
+        "en": "Oivi and Gorari, Papua"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 2. November 1942 kamen die Australier nach Kokoda und fanden es verlassen. Nun konnten Flugzeuge dort landen und Essen bringen. Die Träger mussten nicht mehr über das ganze Gebirge.\n\nBei Oivi und Gorari hatten sich etwa 2.800 Japaner eingegraben. Ein Teil der Australier griff von vorn an, ein anderer ging durch den Wald um sie herum. Nach einer Woche waren die Japaner fast eingeschlossen. Hunderte starben, der Rest floh nachts zum Fluss Kumusi. Die Hängebrücke dort war zerstört.\n\nTomitarō Horii, der General, der seine Männer über das Gebirge geführt hatte, ertrank bei dem Versuch, auf dem Fluss zur Küste zu kommen.",
+        "en": "On 2 November 1942 the Australians came to Kokoda and found it abandoned. Now aircraft could land there and bring food. The carriers no longer had to cross the whole range.\n\nAt Oivi and Gorari about 2,800 Japanese had dug in. One part of the Australians attacked from the front, another went around them through the forest. After a week the Japanese were almost surrounded. Hundreds died, the rest fled to the Kumusi river at night. The hanging bridge there was destroyed.\n\nTomitarō Horii, the general who had led his men over the mountains, drowned while trying to reach the coast on the river."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KumusiRiverWairopi.jpg",
+        "caption": {
+          "de": "Soldaten und Träger auf einer Notbrücke über den Kumusi, um den 17. November 1942.",
+          "en": "Soldiers and carriers on a makeshift bridge over the Kumusi, around 17 November 1942."
+        },
+        "credit": "A. F. Hobson",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 121,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 430,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:kokoda-track-campaign"
+      }
+    ]
+  }
+}

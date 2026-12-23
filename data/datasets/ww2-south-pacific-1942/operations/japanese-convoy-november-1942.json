@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-convoy-november-1942",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Elf Transporter, vier kommen an",
+    "en": "Eleven transports, four arrive"
+  },
+  "summary": {
+    "de": "Einen ganzen Tag lang greifen Flugzeuge an. Sieben Schiffe sinken. Die letzten vier laufen bei Tassafaronga auf den Strand.",
+    "en": "Aircraft attack for a whole day. Seven ships sink. The last four run onto the beach at Tassafaronga."
+  },
+  "time": {
+    "start": "1942-11-13",
+    "end": "1942-11-15"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+      "title": "Wikipedia (en): Naval Battle of Guadalcanal"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 7, p. 186"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-11-13T18:00+11:00",
+          "at": [155.9, -7.05],
+          "place": "Shortland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+              "title": "Wikipedia (en): Naval Battle of Guadalcanal"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-11-14T08:30+11:00",
+          "at": [157.6, -7.6],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+              "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+              "locator": "ch. 7, p. 186"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-14T15:00+11:00",
+          "at": [158.6, -8.3],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+              "title": "Wikipedia (en): Naval Battle of Guadalcanal"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-11-15T04:00+11:00",
+          "at": [159.8642, -9.36],
+          "place": "Tassafaronga",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Guadalcanal",
+              "title": "Wikipedia (en): Naval Battle of Guadalcanal"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:naval-battle-of-guadalcanal"
+      }
+    ]
+  }
+}

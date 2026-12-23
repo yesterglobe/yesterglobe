@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombardment-of-henderson-field",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Nacht der Schlachtschiffe",
+    "en": "The night of the battleships"
+  },
+  "summary": {
+    "de": "80 Minuten lang fallen Granaten auf den Flugplatz. Am Morgen kann weniger als die Hälfte der Flugzeuge noch starten.",
+    "en": "For 80 minutes shells fall on the airfield. In the morning less than half of the aircraft can still take off."
+  },
+  "time": {
+    "start": "1942-10-13",
+    "end": "1942-10-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 6, p. 149"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign",
+      "title": "Wikipedia (en): Guadalcanal campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.0547, -9.4281],
+      "name": {
+        "de": "Henderson Field, Guadalcanal",
+        "en": "Henderson Field, Guadalcanal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurz vor Mitternacht am 13. Oktober 1942 fuhren die Schlachtschiffe Kongō und Haruna in die Meerenge. Ein Flugzeug warf Leuchtbomben ab. Dann schossen sie 918 Granaten auf den Platz, jede 36 Zentimeter dick.\n\nDas Benzin brannte. In einem japanischen Bericht heißt es, der ganze Platz sei ein Flammenmeer gewesen. 41 Männer starben in ihren Erdlöchern und Zelten. Von 90 Flugzeugen waren 48 zerstört, und es gab kaum noch Treibstoff.\n\nIm Schutz dieses Angriffs brachte Japan in der folgenden Nacht Tausende Soldaten an Land. Doch eine Landebahn war nach wenigen Stunden wieder frei. Schon am 15. Oktober griffen Flugzeuge die Schiffe an der Küste an.",
+        "en": "Shortly before midnight on 13 October 1942 the battleships Kongō and Haruna sailed into the strait. An aircraft dropped flares. Then they fired 918 shells at the field, each 36 centimetres thick.\n\nThe petrol burned. A Japanese report says that the whole field was a sea of flame. 41 men died in their dugouts and tents. Of 90 aircraft 48 were destroyed, and there was hardly any fuel left.\n\nCovered by this attack Japan landed thousands of soldiers in the following night. But one runway was usable again after a few hours. On 15 October aircraft were already attacking the ships on the coast."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Haruna 1934.jpg",
+        "caption": {
+          "de": "Das Schlachtschiff Haruna auf einer Probefahrt, 1934.",
+          "en": "The battleship Haruna on a trial run, 1934."
+        },
+        "credit": "Kure Naval Arsenal Shipbuilding unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 41,
+        "confidence": "documented"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

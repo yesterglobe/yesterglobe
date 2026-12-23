@@ -15,6 +15,9 @@ const BANK = 5;
 const FADE = 100;
 /** How far off the line one looks to see from which side the front came, in km. */
 const JUDGE = 22;
+/** How much contradicting neighbours may give way, in km. On an island it has to be less. */
+const SLACK = 1.5;
+const SLACK_PER_KM = 1 / 260;
 /** At best one unit of the stored field is a thousandth of a day, about a minute and a half. */
 const FINEST = 1000;
 
@@ -69,6 +72,7 @@ export function buildFront(
   const kmPerUnit = 40075 * Math.cos((middle * Math.PI) / 180);
   const width = Math.max(LEAST, Math.round(((east - west) * kmPerUnit) / CELL));
   const height = Math.round((width * (south - north)) / (east - west));
+  const slack = Math.min(SLACK, (east - west) * kmPerUnit * SLACK_PER_KM);
   const project = (p: LonLat) => {
     const [x, y] = mercator(p);
     return { x: (x - west) * kmPerUnit, y: (y - north) * kmPerUnit };
@@ -100,20 +104,25 @@ export function buildFront(
   const taken = places.map(({ at, t }): Sample => ({ ...project(at), t: t - start }));
   const towns = taken.filter((town) => !passed(town));
   samples.push(...towns);
-  const halts = restingLines(advance.halts, project, start, towns, () => interpolate(samples));
+  const halts = restingLines(advance.halts, project, start, towns, () =>
+    interpolate(samples, slack),
+  );
   // The surface describes a front that never rests. The days it did are added behind each line,
   // so that a wait of weeks does not make the surface swing next to it.
-  const moving = interpolate([
-    ...samples.map((s) => ({ ...s, t: s.t - delay(s, halts) })),
-    // A line can lie behind another one and still feel the longer wait there. Its own dates
-    // include that already, so what exceeds its own wait is taken off.
-    ...halts.flatMap((halt) => {
-      const others = halts.filter((other) => other !== halt);
-      return halt.line
-        .filter((_, i) => i % 2 === 0)
-        .map((p) => ({ ...p, t: halt.from - Math.max(0, delay(p, others) - halt.days) }));
-    }),
-  ]);
+  const moving = interpolate(
+    [
+      ...samples.map((s) => ({ ...s, t: s.t - delay(s, halts) })),
+      // A line can lie behind another one and still feel the longer wait there. Its own dates
+      // include that already, so what exceeds its own wait is taken off.
+      ...halts.flatMap((halt) => {
+        const others = halts.filter((other) => other !== halt);
+        return halt.line
+          .filter((_, i) => i % 2 === 0)
+          .map((p) => ({ ...p, t: halt.from - Math.max(0, delay(p, others) - halt.days) }));
+      }),
+    ],
+    slack,
+  );
   const field = (x: number, y: number) => moving(x, y) + delay({ x, y }, halts);
 
   const limit = advance.limit?.map(project);
@@ -456,7 +465,7 @@ function offsetFrom(p: Point, line: Point[]): { distance: number; across: number
  * The small term on the diagonal lets contradicting neighbours average out instead of
  * folding the front.
  */
-export function interpolate(samples: Sample[]): (x: number, y: number) => number {
+export function interpolate(samples: Sample[], slack = SLACK): (x: number, y: number) => number {
   const n = samples.length;
   const size = n + 3;
   const m = Array.from({ length: size }, () => new Float64Array(size + 1));
@@ -467,7 +476,7 @@ export function interpolate(samples: Sample[]): (x: number, y: number) => number
       const b = samples[j] as Sample;
       row[j] = -length(a.x - b.x, a.y - b.y);
     }
-    row[i] = 1.5;
+    row[i] = slack;
     row.set([1, a.x, a.y, a.t], n);
     (m[n] as Float64Array)[i] = 1;
     (m[n + 1] as Float64Array)[i] = a.x;

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:invasion-of-lae-and-salamaua",
+  "kind": "event.battle",
+  "title": {
+    "de": "Japan landet in Lae und Salamaua",
+    "en": "Japan lands at Lae and Salamaua"
+  },
+  "summary": {
+    "de": "Zwei Häfen auf Neuguinea fallen ohne Kampf. Zwei Tage später kommen amerikanische Flugzeuge über das Gebirge und treffen die Flotte.",
+    "en": "Two ports on New Guinea fall without a fight. Two days later American aircraft come over the mountains and hit the fleet."
+  },
+  "time": {
+    "start": "1942-03-08",
+    "end": "1942-03-13"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q797939",
+    "wikipedia": {
+      "de": "Operation SR",
+      "en": "Invasion of Salamaua–Lae"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Salamaua–Lae",
+      "title": "Wikipedia (en): Invasion of Salamaua–Lae"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.0008, -6.7303],
+      "name": {
+        "de": "Lae, Neuguinea",
+        "en": "Lae, New Guinea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rabaul war seit Januar 1942 in japanischer Hand. Nun wollte Japan Flugplätze auf Neuguinea, um Port Moresby anzugreifen. Am 8. März landeten seine Soldaten in Lae und Salamaua. Die wenigen Australier dort zogen sich zurück.\n\nAm 10. März starteten Flugzeuge von den Trägern Lexington und Yorktown. Die Schiffe lagen auf der anderen Seite der Insel, im Golf von Papua. Von dort rechnete niemand mit einem Angriff, denn dazwischen liegt das Owen-Stanley-Gebirge. Drei Transporter und ein weiteres Schiff sanken, 130 Japaner starben.\n\nIn Lae bauten die Japaner einen großen Stützpunkt mit Flugplatz. Von hier unterstützten sie später ihre Soldaten auf dem Kokoda-Pfad.",
+        "en": "Rabaul had been in Japanese hands since January 1942. Now Japan wanted airfields on New Guinea to attack Port Moresby. On 8 March its soldiers landed at Lae and Salamaua. The few Australians there withdrew.\n\nOn 10 March aircraft took off from the carriers Lexington and Yorktown. The ships lay on the other side of the island, in the Gulf of Papua. Nobody expected an attack from there, because the Owen Stanley Range lies in between. Three transports and one other ship sank, 130 Japanese died.\n\nAt Lae the Japanese built a large base with an airfield. From here they later supported their soldiers on the Kokoda Track."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kongo Maru sinks at Lae.jpg",
+        "caption": {
+          "de": "Der japanische Transporter Kongo Maru brennt vor Lae, 10. März 1942.",
+          "en": "The Japanese transport Kongo Maru burns off Lae, 10 March 1942."
+        },
+        "credit": "Walter C. Goldie, U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 130,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 2,
+        "confidence": "documented"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

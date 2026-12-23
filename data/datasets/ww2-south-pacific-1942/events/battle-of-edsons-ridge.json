@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-edsons-ridge",
+  "kind": "event.battle",
+  "title": {
+    "de": "Bloody Ridge: der Hügel vor dem Flugplatz",
+    "en": "Bloody Ridge: the hill before the airfield"
+  },
+  "summary": {
+    "de": "Tausende Japaner kommen nachts aus dem Dschungel. Ein paar hundert Mann halten den letzten Hügel vor der Landebahn.",
+    "en": "Thousands of Japanese come out of the jungle at night. A few hundred men hold the last hill before the runway."
+  },
+  "time": {
+    "start": "1942-09-12",
+    "end": "1942-09-14"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1754443",
+    "wikipedia": {
+      "de": "Schlacht am Bloody Ridge",
+      "en": "Battle of Edson's Ridge"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Edson's_Ridge",
+      "title": "Wikipedia (en): Battle of Edson's Ridge"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-5.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 5, p. 117–119"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-5.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 5, p. 111"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.0511, -9.4456],
+      "name": {
+        "de": "Hügel südlich des Flugplatzes",
+        "en": "Ridge south of the airfield"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Kawaguchi führte 3.000 Mann im Bogen durch den Dschungel, um von hinten anzugreifen. Kundschafter von der Insel hatten seine Soldaten gezählt und die Amerikaner gewarnt. Einige Tage zuvor hatten diese sein Lager bei Tasimboko überfallen und dort seinen Proviant vernichtet.\n\nIn der Nacht zum 13. und noch einmal zum 14. September liefen die Japaner gegen einen kahlen Hügel an. Oberst Merritt Edson hielt ihn mit 840 Mann. Die Front wich zurück, aber sie riss nicht. Kanonen schossen bis auf 200 Meter an die eigenen Leute heran.\n\nGleich dahinter lag der Flugplatz. Am Morgen zog Kawaguchi ab. Fünf Tage brauchten seine Leute durch den Wald, mit den Verwundeten auf den Schultern und ohne Essen.",
+        "en": "General Kawaguchi led 3,000 men through the jungle in an arc to attack from behind. Scouts from the island had counted his soldiers and warned the Americans. A few days before, these had raided his camp near Tasimboko and destroyed his provisions there.\n\nIn the nights to 13 and again to 14 September the Japanese ran at a bare hill. Colonel Merritt Edson held it with 840 men. The line gave way, but it did not break. Guns fired to within 200 metres of their own men.\n\nThe airfield lay right behind it. In the morning Kawaguchi withdrew. His men needed five days through the forest, with the wounded on their shoulders and without food."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "EdsonsRidge.jpg",
+        "caption": {
+          "de": "Ein Amerikaner blickt auf die Stellungen am Hügel, September 1942.",
+          "en": "An American looks at the positions on the ridge, September 1942."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 104,
+        "high": 111,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Vermisste.",
+          "en": "Killed and missing."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 700,
+        "high": 850,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

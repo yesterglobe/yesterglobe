@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-mount-austen",
+  "kind": "event.battle",
+  "title": {
+    "de": "Mount Austen und das Galoppierende Pferd",
+    "en": "Mount Austen and the Galloping Horse"
+  },
+  "summary": {
+    "de": "In den Hügeln über dem Flugplatz harren hungernde Japaner in Bunkern aus. Ihre Stellung nennen sie Gifu, nach der Heimat.",
+    "en": "In the hills above the airfield starving Japanese hold out in bunkers. They call their position Gifu, after home."
+  },
+  "time": {
+    "start": "1942-12-17",
+    "end": "1943-01-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2394315",
+    "wikipedia": {
+      "en": "Battle of Mount Austen, the Galloping Horse, and the Sea Horse"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-10.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 10, p. 243"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-11.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 11, p. 261"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-12.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 12, p. 296–304"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [159.9578, -9.4642],
+      "name": {
+        "de": "Mount Austen, Guadalcanal",
+        "en": "Mount Austen, Guadalcanal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vom Mount Austen aus sah man auf den Flugplatz hinunter. Dort saßen etwa 500 Japaner in 45 kleinen Bunkern aus Baumstämmen. Viele waren krank und bekamen kaum noch zu essen.\n\nIm Dezember 1942 kamen die Amerikaner nicht durch. Im Januar griffen sie die Hügel daneben an. Einer sah auf dem Luftbild aus wie ein galoppierendes Pferd, ein anderer wie ein Seepferd. So bekamen sie ihre Namen. Über Lautsprecher riefen die Amerikaner die Eingeschlossenen auf, sich zu ergeben. Sie blieben. Ihre Kranken und Verwundeten wollten sie nicht zurücklassen.\n\nAm 22. Januar brach ein einziger Panzer die Linie auf. In der Nacht liefen etwa hundert Japaner in das Feuer, geführt von ihrem Major Inagaki. Am Morgen lagen 85 Tote vor den Stellungen.",
+        "en": "From Mount Austen one looked down on the airfield. About 500 Japanese sat there in 45 small bunkers made of logs. Many were sick and got hardly anything to eat.\n\nIn December 1942 the Americans did not get through. In January they attacked the hills next to it. One looked like a galloping horse on the aerial photograph, another like a sea horse. That is how they got their names. Through loudspeakers the Americans called on the trapped men to surrender. They stayed. They did not want to leave their sick and wounded behind.\n\nOn 22 January a single tank broke the line open. In the night about a hundred Japanese ran into the fire, led by their major Inagaki. In the morning 85 dead lay in front of the positions."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Guad25thWouded.jpg",
+        "caption": {
+          "de": "Ein verwundeter Amerikaner wird auf eine Trage gehoben, 15. Januar 1943.",
+          "en": "A wounded American is lifted onto a stretcher, 15 January 1943."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 250,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 2700,
+        "high": 3300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle Kämpfe in diesen Hügeln.",
+          "en": "All fighting in these hills."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

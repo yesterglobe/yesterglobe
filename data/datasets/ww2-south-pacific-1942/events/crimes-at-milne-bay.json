@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:crimes-at-milne-bay",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde in der Milne-Bucht",
+    "en": "The murders at Milne Bay"
+  },
+  "summary": {
+    "de": "In wenigen Tagen töten japanische Soldaten Gefangene und Dorfbewohner. Von 36 gefangenen Australiern überlebt keiner.",
+    "en": "In a few days Japanese soldiers kill prisoners and villagers. None of the 36 captured Australians survives."
+  },
+  "time": {
+    "start": "1942-08-26",
+    "end": "1942-09-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.awm.gov.au/articles/blog/1942-milne-bay",
+      "title": "Australian War Memorial, Peter Londey: Remembering 1942: Milne Bay"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+      "title": "Wikipedia (en): Battle of Milne Bay"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [150.48, -10.32],
+      "name": {
+        "de": "Nordufer der Milne-Bucht, Papua",
+        "en": "North shore of Milne Bay, Papua"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:australia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als die Australier das Nordufer der Bucht zurückeroberten, fanden sie die Toten. Eine Untersuchung unter dem Richter William Webb hielt später fest, was geschehen war.\n\n59 Menschen aus den Dörfern waren ermordet worden, viele mit dem Bajonett, während sie gefangen waren. Einige hatte man gefoltert oder verstümmelt. Auch die 36 Australier, die in Gefangenschaft gerieten, wurden alle getötet.\n\nAuch die Australier nahmen in diesen Tagen kaum jemanden gefangen. Ein Feldwebel erzählte später, beide Seiten hätten keine Gnade gekannt und sie hätten jeden erschossen, der sich noch rührte.",
+        "en": "When the Australians recaptured the north shore of the bay, they found the dead. An inquiry under the judge William Webb later recorded what had happened.\n\n59 people from the villages had been murdered, many with the bayonet while they were captive. Some had been tortured or mutilated. The 36 Australians who were taken prisoner were all killed too.\n\nThe Australians too hardly took anyone prisoner in these days. A sergeant later said that neither side had shown mercy and that they had shot everyone who still moved."
+      },
+      "note": {
+        "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+        "en": "The point is estimated from the description."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 95,
+        "confidence": "documented",
+        "note": {
+          "de": "59 Menschen aus den Dörfern und 36 australische Gefangene.",
+          "en": "59 people from the villages and 36 Australian prisoners."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-milne-bay"
+      }
+    ]
+  }
+}

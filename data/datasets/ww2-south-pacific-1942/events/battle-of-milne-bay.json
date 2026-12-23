@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-milne-bay",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht in der Milne-Bucht",
+    "en": "The Battle of Milne Bay"
+  },
+  "summary": {
+    "de": "Die Japaner erwarten wenige Gegner und treffen auf fast 9.000. Nach zwei Wochen im Schlamm fahren sie wieder ab.",
+    "en": "The Japanese expect few opponents and meet almost 9,000. After two weeks in the mud they leave again."
+  },
+  "time": {
+    "start": "1942-08-25",
+    "end": "1942-09-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q113621",
+    "wikipedia": {
+      "de": "Schlacht um die Milne-Bucht",
+      "en": "Battle of Milne Bay"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+      "title": "Wikipedia (en): Battle of Milne Bay"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 6, p. 84"
+    },
+    {
+      "url": "https://www.awm.gov.au/articles/blog/1942-milne-bay",
+      "title": "Australian War Memorial, Peter Londey: Remembering 1942: Milne Bay"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [150.35, -10.3],
+      "name": {
+        "de": "Milne-Bucht, Papua",
+        "en": "Milne Bay, Papua"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Ostende von Papua bauten Australier und Amerikaner drei Flugplätze. Wer sie besaß, konnte Port Moresby vom Meer her schützen oder angreifen. In der Nacht zum 26. August 1942 landete Japan mit knapp 2.000 Mann und zwei leichten Panzern, drei Kilometer neben dem Ziel und ohne zu wissen, wie viele Verteidiger warteten.\n\nEs regnete fast ohne Pause. Die Panzer blieben im Schlamm stecken. Australische Jagdflugzeuge starteten dicht hinter der Front und schossen auf Boote und Vorräte. Am 31. August scheiterte der Angriff auf die dritte Landebahn. Bis zum 7. September holte die Marine die Überlebenden ab.\n\nOft gilt sie als die erste große Schlacht im Pazifik, in der die Verbündeten japanische Truppen an Land klar besiegten.",
+        "en": "At the eastern end of Papua Australians and Americans were building three airfields. Whoever held them could protect or attack Port Moresby from the sea. In the night to 26 August 1942 Japan landed with just under 2,000 men and two light tanks, three kilometres off the target and without knowing how many defenders were waiting.\n\nIt rained almost without a break. The tanks got stuck in the mud. Australian fighters took off close behind the front and fired at boats and supplies. On 31 August the attack on the third runway failed. By 7 September the navy took the survivors away.\n\nIt is often called the first major battle in the Pacific in which the Allies clearly defeated Japanese troops on land."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Australian troops at Milne Bay.jpg",
+        "caption": {
+          "de": "Australische Soldaten im Schlamm der Milne-Bucht, Oktober 1942.",
+          "en": "Australian soldiers in the mud of Milne Bay, October 1942."
+        },
+        "credit": "Frank N. Bagnall",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Milne Bay 026639.jpg",
+        "caption": {
+          "de": "Ein japanisches Landungsboot, das nun die Australier benutzen, September 1942.",
+          "en": "A Japanese landing craft now used by the Australians, September 1942."
+        },
+        "credit": "Thomas Fisher",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 167,
+        "confidence": "documented",
+        "note": {
+          "de": "Tote und Vermisste.",
+          "en": "Killed and missing."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 14,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 600,
+        "high": 625,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kokoda-track-campaign",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kokoda-Pfad: Krieg im Gebirge",
+    "en": "The Kokoda Track: war in the mountains"
+  },
+  "summary": {
+    "de": "Ein schmaler Fußweg führt über das Gebirge nach Port Moresby. Die Japaner kommen bis auf 32 Kilometer heran, dann fehlt ihnen der Reis.",
+    "en": "A narrow footpath leads over the mountains to Port Moresby. The Japanese come within 32 kilometres, then they run out of rice."
+  },
+  "time": {
+    "start": "1942-07-21",
+    "end": "1942-11-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2299343",
+    "wikipedia": {
+      "de": "Kokoda-Track-Kampagne",
+      "en": "Kokoda Track campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign",
+      "title": "Wikipedia (en): Kokoda Track campaign"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-5.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 5, p. 58"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-6.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 6, p. 98"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-7.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 7, p. 104"
+    },
+    {
+      "url": "https://www.awm.gov.au/articles/blog/the-fuzzy-wuzzy-angels",
+      "title": "Australian War Memorial, Emma Rogerson: The “Fuzzy Wuzzy Angels”: looking beyond the myth"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.7372, -8.8778],
+      "name": {
+        "de": "Kokoda, Papua",
+        "en": "Kokoda, Papua"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Von der Nordküste nach Port Moresby gab es keine Straße. Nur ein Pfad führte über das Owen-Stanley-Gebirge, durch Schlamm und Regenwald, auf mehr als 2.000 Meter Höhe. Er war so schmal, dass Soldaten hintereinander gehen mussten.\n\nIm August griffen die Japaner mit voller Kraft an. Die Australier waren zuerst wenige, unerfahren und schlecht ausgerüstet. Sie wichen Kilometer um Kilometer zurück und hielten dabei auf. Am 16. September sahen die Japaner vom letzten Kamm aus die Lichter von Port Moresby. Aber am nächsten Tag war kein Reis mehr da. Bald darauf kam der Befehl zum Rückzug.\n\nBeide Seiten lebten davon, was Menschen auf dem Rücken trugen. Tausende Papua mussten es tun. Krankheiten trafen mehr Soldaten als Kugeln. Am Ende hungerten die Japaner so sehr, dass manche Menschenfleisch aßen.",
+        "en": "There was no road from the north coast to Port Moresby. Only a track led over the Owen Stanley Range, through mud and rainforest, to a height of more than 2,000 metres. It was so narrow that soldiers had to walk one behind the other.\n\nIn August the Japanese attacked with full force. At first the Australians were few, inexperienced and badly equipped. They gave way kilometre by kilometre and slowed the enemy down. On 16 September the Japanese saw the lights of Port Moresby from the last ridge. But the next day there was no rice left. Soon after came the order to withdraw.\n\nBoth sides lived on what people carried on their backs. Thousands of Papuans had to do it. Diseases struck more soldiers than bullets. In the end the Japanese were so hungry that some ate human flesh."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Australian soldiers and Papuan carriers crossing the Brown River in October 1942.JPG",
+        "caption": {
+          "de": "Soldaten und Träger überqueren den Brown River auf einem Baumstamm, Oktober 1942.",
+          "en": "Soldiers and carriers cross the Brown River on a tree trunk, October 1942."
+        },
+        "credit": "Australian War Memorial",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 625,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 2050,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

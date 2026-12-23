@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-convoy-to-milne-bay",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Rabaul in die Milne-Bucht",
+    "en": "From Rabaul to Milne Bay"
+  },
+  "summary": {
+    "de": "Zwei Kreuzer, drei Zerstörer und zwei Transporter fahren in den Regen. Im Dunkeln landen sie drei Kilometer neben dem Ziel.",
+    "en": "Two cruisers, three destroyers and two transports sail into the rain. In the dark they land three kilometres off the target."
+  },
+  "time": {
+    "start": "1942-08-24",
+    "end": "1942-08-25"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+      "title": "Wikipedia (en): Battle of Milne Bay"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-08-24T07:00+10:00",
+          "at": [152.1833, -4.24],
+          "place": "Rabaul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+              "title": "Wikipedia (en): Battle of Milne Bay"
+            }
+          ]
+        },
+        {
+          "t": "1942-08-24T14:00+10:00",
+          "at": [152.75, -5.3],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-25T06:00+10:00",
+          "at": [152.2, -8.4],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-25T17:00+10:00",
+          "at": [151.3, -10.25],
+          "note": {
+            "de": "Der Kurs ist geschätzt. Beschrieben sind nur Abfahrt und Ankunft.",
+            "en": "The course is estimated. Only departure and arrival are described."
+          },
+          "confidence": "approximate"
+        },
+        {
+          "t": "1942-08-25T22:30+10:00",
+          "at": [150.5, -10.325],
+          "place": "Waga Waga",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Milne_Bay",
+              "title": "Wikipedia (en): Battle of Milne Bay"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-milne-bay"
+      }
+    ]
+  }
+}

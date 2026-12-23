@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-cape-esperance",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Kap Esperance: Radar gegen Nachtaugen",
+    "en": "Cape Esperance: radar against night eyes"
+  },
+  "summary": {
+    "de": "Dieses Mal überraschen amerikanische Schiffe die Japaner bei Nacht. Der Nachschub an Land kommt trotzdem durch.",
+    "en": "This time American ships surprise the Japanese at night. The supplies for the shore get through all the same."
+  },
+  "time": {
+    "start": "1942-10-11",
+    "end": "1942-10-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1475243",
+    "wikipedia": {
+      "de": "Schlacht von Cape Esperance",
+      "en": "Battle of Cape Esperance"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cape_Esperance",
+      "title": "Wikipedia (en): Battle of Cape Esperance"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "title": "John Miller, Jr.: Guadalcanal: The First Offensive, 1949",
+      "locator": "ch. 6, p. 146–149"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [159.65, -9.1],
+      "name": {
+        "de": "Vor Kap Esperance",
+        "en": "Off Cape Esperance"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 11. Oktober 1942 fuhren drei japanische Kreuzer nach Guadalcanal, um den Flugplatz zu beschießen. Admiral Norman Scott wartete mit vier Kreuzern und fünf Zerstörern. Zwei seiner Schiffe hatten neues Radar.\n\nDie Japaner rechneten mit niemandem. Kurz zuvor hatte man ihnen gemeldet, das Meer sei frei. Ein Kreuzer und ein Zerstörer sanken, ihr Admiral Gotō wurde tödlich verletzt. Die Amerikaner verloren den Zerstörer Duncan, der zwischen die Fronten geraten war. 163 Amerikaner und mehrere hundert Japaner starben.\n\nZur selben Zeit luden andere japanische Schiffe an der Küste ungestört Kanonen und Soldaten aus. Zwei Nächte später kamen Schlachtschiffe, und niemand hielt sie auf.",
+        "en": "On the evening of 11 October 1942 three Japanese cruisers sailed to Guadalcanal to shell the airfield. Admiral Norman Scott was waiting with four cruisers and five destroyers. Two of his ships had new radar.\n\nThe Japanese expected nobody. Shortly before they had been told that the sea was clear. A cruiser and a destroyer sank, their admiral Gotō was mortally wounded. The Americans lost the destroyer Duncan, which had got between the lines. 163 Americans and several hundred Japanese died.\n\nAt the same time other Japanese ships unloaded guns and soldiers on the coast undisturbed. Two nights later battleships came, and nobody stopped them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "AobaEsperance.jpg",
+        "caption": {
+          "de": "Der schwer beschädigte japanische Kreuzer Aoba vor Bougainville, 13. Oktober 1942.",
+          "en": "The heavily damaged Japanese cruiser Aoba off Bougainville, 13 October 1942."
+        },
+        "credit": "Imperial Japanese Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "USS Boise (CL-47) Battle of Cape Esperance scoreboard, in November 1942 (80-G-36299).jpg",
+        "caption": {
+          "de": "Ein Matrose der Boise zeigt sechs Schiffe, die sie versenkt haben will. In Wahrheit verlor Japan weniger. November 1942.",
+          "en": "A sailor of the Boise shows six ships she claimed to have sunk. In truth Japan lost fewer. November 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 163,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 341,
+        "high": 454,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

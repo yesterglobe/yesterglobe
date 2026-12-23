@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-wau",
+  "kind": "event.battle",
+  "title": {
+    "de": "Wau: Verstärkung landet unter Beschuss",
+    "en": "Wau: reinforcements land under fire"
+  },
+  "summary": {
+    "de": "Die Japaner sind schon fast am Flugplatz. Da öffnet sich das Wetter, und Flugzeug um Flugzeug bringt Soldaten.",
+    "en": "The Japanese have almost reached the airfield. Then the weather opens and plane after plane brings soldiers."
+  },
+  "time": {
+    "start": "1943-01-29",
+    "end": "1943-02-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q743889",
+    "wikipedia": {
+      "de": "Schlacht um Wau",
+      "en": "Battle of Wau"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wau",
+      "title": "Wikipedia (en): Battle of Wau"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [146.7167, -7.3389],
+      "name": {
+        "de": "Wau, Neuguinea",
+        "en": "Wau, New Guinea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wau liegt in einem Tal in den Bergen von Neuguinea. In den zwanziger Jahren hatte man dort Gold gefunden. Eine kleine australische Truppe hielt das Tal und störte die Japaner an der Küste.\n\nIm Januar 1943 landete Japan Verstärkung in Lae und schickte sie auf einem alten, fast vergessenen Pfad nach Wau. Die Australier konnten nur mit Flugzeugen kommen. Tagelang verdeckten Wolken die Piste, ein kurzes Grasfeld am Hang. Erst am 29. Januar kamen 57 Ladungen an. Am Tag darauf landeten die Maschinen unter Beschuss. Zwei Kanonen brachten sie in Teilen, und noch vor Mittag schossen sie.\n\nAm 4. Februar mussten die Japaner umkehren.",
+        "en": "Wau lies in a valley in the mountains of New Guinea. In the twenties gold had been found there. A small Australian force held the valley and harassed the Japanese on the coast.\n\nIn January 1943 Japan landed reinforcements at Lae and sent them to Wau along an old, almost forgotten track. The Australians could only come by air. For days clouds covered the runway, a short field of grass on a slope. Only on 29 January did 57 loads arrive. The next day the aircraft landed under fire. They brought two guns in parts, and before noon these were firing.\n\nOn 4 February the Japanese had to turn back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Wau 25 pounders.jpeg",
+        "caption": {
+          "de": "Kanonen werden auf dem Flugplatz von Wau ausgeladen, 30. Januar 1943.",
+          "en": "Guns are unloaded at the airfield of Wau, 30 January 1943."
+        },
+        "credit": "Frank N. Bagnall",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Dakotas fly into Wau.jpg",
+        "caption": {
+          "de": "Transportflugzeuge auf dem Weg über die Berge nach Wau, März 1943.",
+          "en": "Transport aircraft on their way over the mountains to Wau, March 1943."
+        },
+        "credit": "Frank N. Bagnall",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:australia",
+        "best": 349,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote, Verwundete und Vermisste der Verbündeten.",
+          "en": "Allied killed, wounded and missing."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 1200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Geschätzt, mit 361 Toten auf einem versenkten Transporter.",
+          "en": "Estimated, including 361 dead on a sunken transport."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

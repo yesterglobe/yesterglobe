@@ -1,0 +1,145 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-front-on-the-huon-gulf-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Japan setzt sich in Lae und Salamaua fest",
+    "en": "Japan takes hold of Lae and Salamaua"
+  },
+  "summary": {
+    "de": "Am 8. März 1942 landen japanische Truppen an der Nordküste Neuguineas. Im Hinterland bleiben kleine australische Trupps.",
+    "en": "On 8 March 1942 Japanese troops land on the north coast of New Guinea. Small Australian parties remain in the hinterland."
+  },
+  "time": {
+    "start": "1942-03-08",
+    "end": "1942-03-10"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-1.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 1"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Salamaua–Lae",
+      "title": "Wikipedia (en): Invasion of Salamaua–Lae"
+    },
+    {
+      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-ocean/",
+      "title": "Natural Earth, 1:10m Ocean, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan hielt hier nur die Küste. In den Bergen um Wau beobachteten australische Trupps die Stützpunkte und griffen sie an. Die Grenze der gezeigten Fläche ist geschätzt.",
+        "en": "Japan held only the coast here. In the mountains around Wau Australian parties watched the bases and attacked them. The border of the area shown is estimated."
+      }
+    },
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:australia"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["australian-new-guinea"],
+        "at": "1942-01-01",
+        "bbox": [146.2, -7.75, 148.2, -6.2]
+      },
+      "origin": [
+        {
+          "t": "1942-03-08",
+          "line": [[146.98, -6.735], [147.02, -6.735]]
+        },
+        {
+          "t": "1942-03-08",
+          "line": [[147.04, -7.06], [147.07, -7.04]]
+        },
+        {
+          "t": "1942-03-10",
+          "line": [[147.84, -6.62], [147.86, -6.58]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-03-08",
+          "at": [147.0008, -6.7303],
+          "place": "Lae",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-1.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 1"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Salamaua–Lae",
+              "title": "Wikipedia (en): Invasion of Salamaua–Lae"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-08",
+          "at": [147.0667, -7.0333],
+          "place": "Salamaua",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-1.html",
+              "title": "Samuel Milner: Victory in Papua, 1957",
+              "locator": "ch. 1"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Salamaua–Lae",
+              "title": "Wikipedia (en): Invasion of Salamaua–Lae"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-10",
+          "at": [147.85, -6.6],
+          "place": "Finschhafen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-1.html",
+              "title": "Frank O. Hough et al.: Pearl Harbor to Guadalcanal, History of U.S. Marine Corps Operations in World War II, vol. 1, 1958",
+              "locator": "part VI, ch. 1, p. 237"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Salamaua–Lae",
+              "title": "Wikipedia (en): Invasion of Salamaua–Lae"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ],
+      "halts": [],
+      "limit": [
+        [147.75, -6.1],
+        [147.7, -6.5],
+        [147.45, -6.62],
+        [147.2, -6.63],
+        [147.0, -6.6],
+        [146.88, -6.68],
+        [146.86, -6.85],
+        [146.93, -7.05],
+        [147.02, -7.15],
+        [147.3, -7.2]
+      ],
+      "heldUntil": "1943-02-09",
+      "pockets": []
+    }
+  }
+}

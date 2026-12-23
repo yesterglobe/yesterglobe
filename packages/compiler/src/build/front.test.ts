@@ -434,6 +434,11 @@ describe('the campaigns of 1939 to 1943', () => {
     ['ww2-mediterranean-1942/operations/british-front-in-libya-1942', 8, 0.8, 0.85],
     ['ww2-mediterranean-1942/operations/axis-front-in-tunisia-1942', 8, 0.8, 0.85],
     ['ww2-mediterranean-1942/operations/allied-front-in-tunisia-1943', 8, 0.8, 0.85],
+    ['ww2-south-pacific-1942/operations/japanese-front-on-the-huon-gulf-1942', 2, 0.8, 0.85],
+    ['ww2-south-pacific-1942/operations/japanese-front-in-papua-1942', 8, 0.8, 0.85],
+    ['ww2-south-pacific-1942/operations/allied-front-in-papua-1942', 10, 0.8, 0.85],
+    ['ww2-south-pacific-1942/operations/japanese-front-on-guadalcanal-1942', 5, 0.8, 0.85],
+    ['ww2-south-pacific-1942/operations/american-front-on-guadalcanal-1942', 9, 0.8, 0.85],
   ])(
     '%s meets nearly all of its documented places',
     { timeout: 60_000 },

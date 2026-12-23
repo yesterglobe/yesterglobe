@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-tenaru",
+  "kind": "event.battle",
+  "title": {
+    "de": "Am Tenaru: Vouza warnt die Amerikaner",
+    "en": "At the Tenaru: Vouza warns the Americans"
+  },
+  "summary": {
+    "de": "Oberst Ichiki greift mit 900 Mann eine Stellung an, die er für schwach hält. Am Abend lebt fast keiner von ihnen mehr.",
+    "en": "Colonel Ichiki attacks a position with 900 men that he believes to be weak. In the evening almost none of them is alive."
+  },
+  "time": "1942-08-21",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1414998",
+    "wikipedia": {
+      "de": "Schlacht am Tenaru",
+      "en": "Battle of the Tenaru"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Tenaru",
+      "title": "Wikipedia (en): Battle of the Tenaru"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-4.html",
+      "title": "Frank O. Hough et al.: Pearl Harbor to Guadalcanal, History of U.S. Marine Corps Operations in World War II, vol. 1, 1958",
+      "locator": "part VI, ch. 4, p. 285"
+    },
+    {
+      "url": "https://press-files.anu.edu.au/downloads/press/n4039/html/ch02.xhtml",
+      "title": "Solomon Islanders in World War II, ANU Press",
+      "locator": "The scouting network"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [160.0674, -9.4227],
+      "name": {
+        "de": "Alligator Creek, Guadalcanal",
+        "en": "Alligator Creek, Guadalcanal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Jacob Vouza war Polizist gewesen und stammte von der Insel. Nun führte er Kundschafter für die Briten. Am 20. August 1942 fingen ihn japanische Soldaten, verhörten ihn und stachen ihn mit Bajonetten nieder. Schwer verletzt erreichte er die amerikanischen Linien und warnte vor dem Angriff. Ob er selbst entkam oder die Japaner zu den Linien führte, erzählen die Quellen verschieden.\n\nIn der Nacht liefen Ichikis Männer über eine Sandbank in das Feuer der Maschinengewehre. Bei Tag schnitten die Amerikaner ihnen den Weg ab. Etwa 800 Japaner starben. Als Verwundete auf Helfer schossen, töteten die Amerikaner alle, die sich noch rührten. Nur etwa 15 wurden gefangen.\n\nDie Amerikaner hatten auf ihren Karten zwei Flüsse verwechselt. Darum heißt die Schlacht bis heute nach dem Tenaru.",
+        "en": "Jacob Vouza had been a policeman and came from the island. Now he led scouts for the British. On 20 August 1942 Japanese soldiers caught him, questioned him and stabbed him with bayonets. Badly wounded, he reached the American lines and warned of the attack. Whether he got away by himself or led the Japanese to the lines is told differently in the sources.\n\nIn the night Ichiki’s men ran across a sandbank into the fire of the machine guns. By day the Americans cut off their way. About 800 Japanese died. When wounded men fired at helpers, the Americans killed everyone who still moved. Only about 15 were captured.\n\nThe Americans had confused two rivers on their maps. That is why the battle is still named after the Tenaru."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sir Jacob Vouza memorial at Rove, Honiara Solomon Islands.jpg",
+        "caption": {
+          "de": "Denkmal für Jacob Vouza in Honiara, der heutigen Hauptstadt der Salomonen.",
+          "en": "Memorial to Jacob Vouza in Honiara, today the capital of Solomon Islands."
+        },
+        "credit": "Phenss",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 41,
+        "high": 44,
+        "confidence": "documented"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 774,
+        "high": 800,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:guadalcanal-campaign"
+      }
+    ]
+  }
+}

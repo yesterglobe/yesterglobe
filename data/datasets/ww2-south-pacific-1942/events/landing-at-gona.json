@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-at-gona",
+  "kind": "event.battle",
+  "title": {
+    "de": "Japan landet an der Nordküste von Papua",
+    "en": "Japan lands on the north coast of Papua"
+  },
+  "summary": {
+    "de": "Über das Meer kam Japan nicht nach Port Moresby. Jetzt sollen Soldaten zu Fuß über das Gebirge.",
+    "en": "Japan did not get to Port Moresby by sea. Now soldiers are to go over the mountains on foot."
+  },
+  "time": {
+    "start": "1942-07-21",
+    "end": "1942-07-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12406889",
+    "wikipedia": {
+      "de": "Operation RI",
+      "en": "Invasion of Buna–Gona"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Papua/USA-P-Papua-4.html",
+      "title": "Samuel Milner: Victory in Papua, 1957",
+      "locator": "ch. 4, p. 54–55"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Buna–Gona",
+      "title": "Wikipedia (en): Invasion of Buna–Gona"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [148.2667, -8.61],
+      "name": {
+        "de": "Basabua bei Gona, Papua",
+        "en": "Basabua near Gona, Papua"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Mai 1942 hatte die Schlacht im Korallenmeer die Flotte nach Port Moresby aufgehalten. Nun wollte Japan die Stadt über Land nehmen. In der Nacht zum 22. Juli gingen bei Gona die ersten Truppen an Land.\n\nMit etwa 1.800 Soldaten kamen 100 Arbeiter aus Formosa und 1.200 Menschen aus der Gegend von Rabaul. Sie waren gezwungen worden, Lasten zu tragen. Flugzeuge der Verbündeten trafen einen Frachter, aber die Landung war fast vorbei.\n\nDie Verbündeten hatten selbst vor, im August an dieser Küste einen Flugplatz zu bauen. Die Japaner waren drei Wochen schneller. Am nächsten Tag kämpften sie schon mit den ersten papuanischen und australischen Soldaten am Weg nach Kokoda.",
+        "en": "In May 1942 the Battle of the Coral Sea had stopped the fleet bound for Port Moresby. Now Japan wanted to take the town over land. In the night to 22 July the first troops went ashore near Gona.\n\nWith about 1,800 soldiers came 100 labourers from Formosa and 1,200 people from the area of Rabaul. They had been forced to carry loads. Allied aircraft hit a freighter, but the landing was almost over.\n\nThe Allies themselves had planned to build an airfield on this coast in August. The Japanese were three weeks faster. On the next day they were already fighting the first Papuan and Australian soldiers on the way to Kokoda."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "GONA, BUNA AREA. 1942-07-31 AWM128399.jpg",
+        "caption": {
+          "de": "Die Missionsstation von Gona zehn Tage nach der Landung, 31. Juli 1942.",
+          "en": "The mission station of Gona ten days after the landing, 31 July 1942."
+        },
+        "credit": "Australian War Memorial collection",
+        "license": "CC0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:kokoda-track-campaign"
+      }
+    ]
+  }
+}
