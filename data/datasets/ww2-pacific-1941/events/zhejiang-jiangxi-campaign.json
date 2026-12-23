@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:zhejiang-jiangxi-campaign",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Rache für die Bomben auf Tokio",
+    "en": "Revenge for the bombs on Tokyo"
+  },
+  "summary": {
+    "de": "Weil Chinesen den Fliegern Doolittles geholfen haben, verwüstet Japans Armee zwei Provinzen. Bis zu 250.000 Menschen sterben.",
+    "en": "Because Chinese people helped Doolittle’s airmen, the army of Japan lays waste to two provinces. Up to 250,000 people die."
+  },
+  "time": {
+    "start": "1942-05-15",
+    "end": "1942-09-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700499",
+    "wikipedia": {
+      "en": "Zhejiang-Jiangxi campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zhejiang-Jiangxi_campaign",
+      "title": "Wikipedia (en): Zhejiang-Jiangxi campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+      "title": "Wikipedia (en): Doolittle Raid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.8593, 28.9702],
+      "name": {
+        "de": "Quzhou, Zhejiang",
+        "en": "Quzhou, Zhejiang"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Bomber aus Tokio hätten in Zhejiang landen sollen. Vier Wochen später marschierte die japanische Armee dort ein. Sie sollte die Flugplätze zerstören und nahm Rache. Dörfer und Städte, die unter Verdacht standen, den Fliegern geholfen zu haben, wurden niedergebrannt und ihre Bewohner ermordet.\n\nBeim Rückzug vergiftete die Einheit 731 Brunnen und Essen mit Paratyphus und Milzbrand. Daran starben auch mehr als 1.700 der eigenen Soldaten.",
+        "en": "The bombers from Tokyo were to have landed in Zhejiang. Four weeks later the Japanese army marched in there. It was to destroy the airfields, and it took revenge. Villages and towns suspected of having helped the airmen were burned down and their people murdered.\n\nDuring the retreat Unit 731 poisoned wells and food with paratyphoid and anthrax. More than 1,700 of its own side’s soldiers died of it too."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 20000,
+        "high": 250000,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

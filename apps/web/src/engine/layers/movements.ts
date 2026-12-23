@@ -173,7 +173,7 @@ export class MovementLayer implements Layer {
         const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
         return { t, m: toMercator(p.at[0], p.at[1]) };
       });
-      const { points, times } = smooth(stops);
+      const { points, times } = smooth(theShortWay(stops));
       const lengths = [0];
       for (let i = 1; i < points.length; i++) {
         const [a, b] = [points[i - 1] as [number, number], points[i] as [number, number]];
@@ -231,7 +231,7 @@ export class MovementLayer implements Layer {
     this.heads = this.#active.map((t) => ({
       id: t.id,
       title: t.title,
-      mercator: position(t, now).at,
+      mercator: onTheMap(position(t, now).at),
     }));
     return this.visible && this.#active.length > 0;
   }
@@ -255,8 +255,9 @@ export class MovementLayer implements Layer {
 
     const heads = this.#active.flatMap((t) => {
       const { at, before } = position(t, now);
+      const turns = Math.floor(at[0]);
       const left = Math.min(1, (LINGER - (now - (t.times.at(-1) ?? now))) / (LINGER - 1));
-      return [...at, ...before, ...t.color, t.width * left];
+      return [at[0] - turns, at[1], before[0] - turns, before[1], ...t.color, t.width * left];
     });
     common(this.#head);
     gl.bindVertexArray(this.#headVao);
@@ -271,9 +272,15 @@ export class MovementLayer implements Layer {
     for (const { points, times, lengths, color, width, dashed } of this.#tracks) {
       const end = (times.at(-1) ?? 0) - this.#base;
       for (let i = 0; i < points.length - 1; i++) {
-        data.push(...(points[i] as [number, number]), ...(points[i + 1] as [number, number]));
-        data.push((times[i] ?? 0) - this.#base, (times[i + 1] ?? 0) - this.#base);
-        data.push(lengths[i] ?? 0, lengths[i + 1] ?? 0, ...color, width, dashed ? 1 : 0, end);
+        const [a, b] = [points[i] as [number, number], points[i + 1] as [number, number]];
+        const between = (values: number[], u: number) =>
+          (values[i] ?? 0) + ((values[i + 1] ?? 0) - (values[i] ?? 0)) * u;
+        for (const { from, to, start, stop } of cutAtTheEdge(a, b)) {
+          data.push(...from, ...to);
+          data.push(between(times, start) - this.#base, between(times, stop) - this.#base);
+          data.push(between(lengths, start), between(lengths, stop));
+          data.push(...color, width, dashed ? 1 : 0, end);
+        }
       }
     }
     gl.bindBuffer(gl.ARRAY_BUFFER, this.#ribbonBuffer);
@@ -289,8 +296,40 @@ const shortName = (name: I18nText): I18nText =>
     Object.entries(name).map(([k, v]) => [k, v?.replace(/ \(.*\)$/, '')]),
   ) as I18nText;
 
+type Stop = { t: number; m: [number, number] };
+
+/**
+ * From Japan to Hawaii one sails across the date line, not around the other side of the world.
+ * Behind the line the way simply counts on, beyond the edge of the map.
+ */
+export function theShortWay(stops: Stop[]): Stop[] {
+  let turns = 0;
+  return stops.map(({ t, m }, i) => {
+    const before = stops[i - 1];
+    if (before) turns -= Math.round(m[0] - before.m[0]);
+    return { t, m: [m[0] + turns, m[1]] };
+  });
+}
+
+const onTheMap = ([x, y]: [number, number]): [number, number] => [x - Math.floor(x), y];
+
+/** A piece of the way that crosses the edge of the map ends there and goes on at the other edge. */
+export function cutAtTheEdge(a: [number, number], b: [number, number]) {
+  const [first, last] = [Math.floor(a[0]), Math.floor(b[0])];
+  const piece = (turns: number, start: number, stop: number) => {
+    const at = (u: number): [number, number] => [
+      a[0] + (b[0] - a[0]) * u - turns,
+      a[1] + (b[1] - a[1]) * u,
+    ];
+    return { from: at(start), to: at(stop), start, stop };
+  };
+  if (first === last) return [piece(first, 0, 1)];
+  const edge = (Math.max(first, last) - a[0]) / (b[0] - a[0]);
+  return [piece(first, 0, edge), piece(last, edge, 1)];
+}
+
 /** Centripetal Catmull-Rom: passes every documented stop and does not overshoot. */
-function smooth(stops: { t: number; m: [number, number] }[]): {
+function smooth(stops: Stop[]): {
   points: [number, number][];
   times: number[];
 } {

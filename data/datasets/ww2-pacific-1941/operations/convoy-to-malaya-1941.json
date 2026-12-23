@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoy-to-malaya-1941",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Landungsflotte nach Malaya",
+    "en": "The landing fleet to Malaya"
+  },
+  "summary": {
+    "de": "Im Süden der Insel Hainan liegen die Schiffe der 25. Armee. Sie fahren um Indochina herum in den Golf von Thailand.",
+    "en": "The ships of the 25th Army lie in the south of the island of Hainan. They sail around Indochina into the Gulf of Thailand."
+  },
+  "time": {
+    "start": "1941-12-04",
+    "end": "1941-12-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kota_Bharu",
+      "title": "Wikipedia (en): Battle of Kota Bharu"
+    },
+    {
+      "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+      "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+      "locator": "§ 120–126"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1941-12-04T06:00+09:00",
+          "at": [109.5036, 18.2533],
+          "place": "Samah",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Kota_Bharu",
+              "title": "Wikipedia (en): Battle of Kota Bharu"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-12-05T18:00+09:00",
+          "at": [110.2, 12.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-06T11:30+07:30",
+          "at": [106.2, 8.0],
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 120"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Entdeckt südöstlich der Spitze von Indochina. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Sighted south-east of the tip of Indochina. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-07T12:00+07:30",
+          "at": [102.9, 8.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-08T00:25+07:30",
+          "at": [102.38, 6.3],
+          "place": "Kota Bharu",
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 125"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-at-kota-bharu"
+      }
+    ]
+  }
+}

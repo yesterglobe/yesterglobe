@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-midway",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Schlacht um Midway",
+    "en": "Battle of Midway"
+  },
+  "summary": {
+    "de": "In wenigen Minuten verliert Japan drei Flugzeugträger, am Abend den vierten. Ein halbes Jahr nach Pearl Harbor wendet sich der Krieg.",
+    "en": "Within minutes Japan loses three aircraft carriers, and the fourth by evening. Half a year after Pearl Harbor the war turns."
+  },
+  "time": {
+    "start": "1942-06-04",
+    "end": "1942-06-07"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q173034",
+    "wikipedia": {
+      "de": "Schlacht um Midway",
+      "en": "Battle of Midway"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+      "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+      "locator": "ch. 5, p. 59"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "title": "Wikipedia (en): Battle of Midway"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-178, 30],
+      "name": {
+        "de": "Nördlich von Midway",
+        "en": "North of Midway"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Yamamoto wollte Midway besetzen und die Träger der USA dabei vernichten. Doch die Amerikaner hatten seinen Funk entziffert. Sie kannten Tag und Ziel und legten sich mit drei Trägern auf die Lauer. Die beschädigte Yorktown hatte man in Pearl Harbor in 72 Stunden geflickt.\n\nAm Morgen des 4. Juni griffen amerikanische Torpedoflieger an und wurden fast alle abgeschossen. Gegen 10:20 Uhr stürzten sich dann die Bomber von oben auf Akagi, Kaga und Soryu, während unter Deck Flugzeuge neu bewaffnet wurden. Alle drei brannten. Am Nachmittag traf es die Hiryu, die vorher noch die Yorktown getroffen hatte.\n\nMehr als 3.000 Japaner starben. In Japan meldeten die Zeitungen einen großen Sieg.",
+        "en": "Yamamoto wanted to occupy Midway and destroy the American carriers in the process. But the Americans had deciphered his radio traffic. They knew the day and the target and lay in wait with three carriers. The damaged Yorktown had been patched up at Pearl Harbor in 72 hours.\n\nOn the morning of 4 June American torpedo aircraft attacked, and almost all were shot down. Then, at about 10:20, the dive bombers fell from above on Akagi, Kaga and Soryu, while aircraft below deck were being rearmed. All three burned. In the afternoon it was the turn of the Hiryu, which had hit the Yorktown before.\n\nMore than 3,000 Japanese died. In Japan the news announced a great victory."
+      },
+      "significance": {
+        "de": "Japan konnte die verlorenen Träger und Piloten nicht ersetzen. Von nun an bestimmten die USA, wo gekämpft wurde.",
+        "en": "Japan could not replace the lost carriers and pilots. From now on the USA decided where the fighting took place."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese aircraft carrier Hiryu adrift and burning on 5 June 1942 (NH 73065).jpg",
+        "caption": {
+          "de": "Die Hiryu treibt brennend im Meer, 5. Juni 1942. Ein japanisches Flugzeug nahm das Bild auf.",
+          "en": "The Hiryu adrift and burning, 5 June 1942. A Japanese aircraft took the picture."
+        },
+        "credit": "Kiyoshi Oniwa, Imperial Japanese Navy, NH 73065",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Douglas TBD-1 Devastators of VT-6 are spotted for launch aboard USS Enterprise (CV-6) on 4 June 1942 (80-G-41686).jpg",
+        "caption": {
+          "de": "Torpedoflugzeuge auf der Enterprise am Morgen des 4. Juni 1942.",
+          "en": "Torpedo aircraft on the Enterprise on the morning of 4 June 1942."
+        },
+        "credit": "U.S. Navy, 80-G-41686",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 3057
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:front-on-sumatra-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Fallschirme über Palembang: Sumatra",
+    "en": "Parachutes over Palembang: Sumatra"
+  },
+  "summary": {
+    "de": "Mit einem Sprung auf die Ölraffinerien begann im Februar 1942 die Eroberung Sumatras. Ende März gaben die letzten Truppen auf.",
+    "en": "The conquest of Sumatra began in February 1942 with a drop on the oil refineries. The last troops gave up at the end of March."
+  },
+  "time": {
+    "start": "1942-02-14",
+    "end": "1942-03-28"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Sumatra",
+      "title": "Wikipedia (en): Invasion of Sumatra"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Palembang",
+      "title": "Wikipedia (en): Battle of Palembang"
+    },
+    {
+      "url": "http://www.ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-79A_SumatraInvasionSWNaval-Jan-May42/JM-79a.htm",
+      "title": "Japanese Monograph No. 79A: Sumatra Invasion and Southwest Area Naval Mopping-Up Operations"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:netherlands", "state:united-kingdom"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["dutch-east-indies"],
+        "at": "1941-12-07",
+        "bbox": [94.9, -5.87, 107.1, 6]
+      },
+      "origin": [
+        {
+          "t": "1942-02-14",
+          "line": [[104.702, -2.986], [104.81, -2.986]]
+        },
+        {
+          "t": "1942-02-15",
+          "line": [[105.047, -2.0], [105.119, -2.0]]
+        },
+        {
+          "t": "1942-03-12",
+          "line": [[95.263, 5.55], [95.371, 5.55]]
+        },
+        {
+          "t": "1942-03-12",
+          "line": [[99.522, 3.238], [99.604, 3.168]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-02-15",
+          "at": [105.083, -2],
+          "place": "Muntok",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Sumatra",
+              "title": "Wikipedia (en): Invasion of Sumatra"
+            }
+          ]
+        },
+        {
+          "t": "1942-02-15",
+          "at": [104.756, -2.986],
+          "place": "Palembang",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+              "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+              "locator": "ch. 7, p. 175"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Palembang",
+              "title": "Wikipedia (en): Battle of Palembang"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-02",
+          "at": [102.445, -1.491],
+          "place": "Muara Tebo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Sumatra",
+              "title": "Wikipedia (en): Invasion of Sumatra"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-12",
+          "at": [95.317, 5.55],
+          "place": "Kutaraja",
+          "sources": [
+            {
+              "url": "http://www.ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-79A_SumatraInvasionSWNaval-Jan-May42/JM-79a.htm",
+              "title": "Japanese Monograph No. 79A: Sumatra Invasion and Southwest Area Naval Mopping-Up Operations",
+              "locator": "p. 3"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-13",
+          "at": [98.674, 3.589],
+          "place": "Medan",
+          "sources": [
+            {
+              "url": "http://www.ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-79A_SumatraInvasionSWNaval-Jan-May42/JM-79a.htm",
+              "title": "Japanese Monograph No. 79A: Sumatra Invasion and Southwest Area Naval Mopping-Up Operations",
+              "locator": "p. 2"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-17",
+          "at": [100.353, -0.95],
+          "place": "Padang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_West_Sumatra",
+              "title": "Wikipedia (en): Japanese occupation of West Sumatra"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-28",
+          "at": [97.8, 3.5],
+          "place": "Kutacane",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Invasion_of_Sumatra",
+              "title": "Wikipedia (en): Invasion of Sumatra"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "heldUntil": "1942-04-20",
+      "pockets": []
+    }
+  }
+}

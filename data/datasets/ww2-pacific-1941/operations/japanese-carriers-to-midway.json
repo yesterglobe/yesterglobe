@@ -1,0 +1,154 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-carriers-to-midway",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Vier Träger auf dem Weg nach Midway",
+    "en": "Four carriers on the way to Midway"
+  },
+  "summary": {
+    "de": "Akagi, Kaga, Hiryu und Soryu verlassen Japan am 27. Mai. Keiner der vier kehrt zurück.",
+    "en": "Akagi, Kaga, Hiryu and Soryu leave Japan on 27 May. None of the four comes back."
+  },
+  "time": {
+    "start": "1942-05-27",
+    "end": "1942-06-05"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+      "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+      "locator": "ch. 5, p. 60"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Akagi",
+      "title": "Wikipedia (en): Japanese aircraft carrier Akagi"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "title": "Wikipedia (en): Battle of Midway"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-05-27T06:00+09:00",
+          "at": [132.5658, 34.2492],
+          "place": "Hashirajima",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+              "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+              "locator": "ch. 5"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-05-27T15:00+09:00",
+          "at": [132.25, 32.909],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-05-31T12:00+10:00",
+          "at": [158, 36.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-03T12:00+12:00",
+          "at": [178.5, 35.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-04T04:45-12:00",
+          "at": [-179.6, 31.3],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_aircraft_carrier_Akagi",
+              "title": "Wikipedia (en): Japanese aircraft carrier Akagi"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Start der Flugzeuge gegen Midway. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Launch of the aircraft against Midway. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-04T10:20-12:00",
+          "at": [-178.9, 30.6],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+              "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+              "locator": "ch. 5, p. 59"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Drei Träger werden getroffen. Gemittelt aus den Orten, an denen die Schiffe sanken.",
+            "en": "Three carriers are hit. Averaged from the places where the ships sank."
+          }
+        },
+        {
+          "t": "1942-06-04T17:00-12:00",
+          "at": [-179.2, 31.4],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+              "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+              "locator": "ch. 5"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Hiryu wird getroffen. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The Hiryu is hit. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-05T09:00-12:00",
+          "at": [179.39, 31.46],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+              "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+              "locator": "ch. 5"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Hiryu sinkt. Die Uhrzeit ist geschätzt.",
+            "en": "The Hiryu sinks. The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-midway"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:force-z-december-1941",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Force Z: die letzte Fahrt der Prince of Wales",
+    "en": "Force Z: the last voyage of the Prince of Wales"
+  },
+  "summary": {
+    "de": "Admiral Phillips sucht mit zwei großen Schiffen und vier Zerstörern die Landungsflotte. Ein U-Boot und Flugzeuge finden ihn zuerst.",
+    "en": "With two big ships and four destroyers Admiral Phillips looks for the landing fleet. A submarine and aircraft find him first."
+  },
+  "time": {
+    "start": "1941-12-08",
+    "end": "1941-12-10"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+      "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+      "locator": "§ 151"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
+      "title": "Wikipedia (en): Sinking of Prince of Wales and Repulse"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1941-12-08T18:00+07:30",
+          "at": [103.98, 1.42],
+          "place": "Singapur",
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 151"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1941-12-09T07:13+07:30",
+          "at": [107.0, 3.3],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
+              "title": "Wikipedia (en): Sinking of Prince of Wales and Repulse"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Östlich der Anambas-Inseln. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "East of the Anambas Islands. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-09T14:00+07:30",
+          "at": [105.9, 5.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_Prince_of_Wales_and_Repulse",
+              "title": "Wikipedia (en): Sinking of Prince of Wales and Repulse"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Von einem U-Boot entdeckt. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Sighted by a submarine. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-09T20:00+07:30",
+          "at": [104.9, 7.2],
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 151"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Phillips kehrt um. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Phillips turns back. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-10T08:00+07:30",
+          "at": [103.75, 3.9],
+          "place": "Kuantan",
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 151"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1941-12-10T13:20+07:30",
+          "at": [104.4783, 3.56],
+          "sources": [
+            {
+              "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+              "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)",
+              "locator": "§ 151"
+            }
+          ],
+          "note": {
+            "de": "Beide Schiffe sinken.",
+            "en": "Both ships sink."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-prince-of-wales-and-repulse"
+      }
+    ]
+  }
+}

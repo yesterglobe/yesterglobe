@@ -1,0 +1,436 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:front-in-burma-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Vormarsch durch Birma",
+    "en": "The advance through Burma"
+  },
+  "summary": {
+    "de": "Von Tenasserim bis an die Grenzen Indiens und Chinas: der japanische Vormarsch in Birma bis Mai 1942, dargestellt aus datierten Orten.",
+    "en": "From Tenasserim to the borders of India and China: the Japanese advance in Burma until May 1942, shown from dated places."
+  },
+  "time": {
+    "start": "1942-01-16",
+    "end": "1942-05-30"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+      "title": "Wikipedia (en): Japanese invasion of Burma"
+    },
+    {
+      "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+      "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+      "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+      "locator": "ch. 4"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      },
+      {
+        "actor": "state:china",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:united-kingdom", "state:china"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["british-burma"],
+        "at": "1941-12-07",
+        "bbox": [92, 9.7, 101.3, 28.6]
+      },
+      "origin": [
+        {
+          "t": "1942-01-16",
+          "line": [[98.6, 9.95], [98.75, 10.3]]
+        },
+        {
+          "t": "1942-01-19",
+          "line": [[98.75, 13.6], [98.6, 14.1], [98.35, 14.5]]
+        },
+        {
+          "t": "1942-01-22",
+          "line": [[98.75, 16.1], [98.6, 16.45], [98.55, 16.75]]
+        },
+        {
+          "t": "1942-05-04",
+          "line": [[92.885, 20.101], [92.885, 20.173]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-01-16",
+          "at": [98.55, 9.983],
+          "place": "Victoria Point",
+          "sources": [
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-19",
+          "at": [98.2, 14.083],
+          "place": "Tavoy",
+          "sources": [
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-22",
+          "at": [98.24, 16.556],
+          "place": "Kawkareik",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-22",
+          "at": [98.6, 12.433],
+          "place": "Mergui",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-31",
+          "at": [97.626, 16.485],
+          "place": "Moulmein",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        },
+        {
+          "t": "1942-02-20",
+          "at": [97.25, 17.233],
+          "place": "Bilin",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Bilin_River",
+              "title": "Wikipedia (en): Battle of Bilin River"
+            }
+          ]
+        },
+        {
+          "t": "1942-02-23",
+          "at": [96.987, 16.965],
+          "place": "Sittang Bridge",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Sittang_Bridge",
+              "title": "Wikipedia (en): Battle of Sittang Bridge"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-07",
+          "at": [96.483, 17.333],
+          "place": "Pegu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-08",
+          "at": [96.16, 16.795],
+          "place": "Rangoon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            },
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-30",
+          "at": [96.433, 18.933],
+          "place": "Toungoo",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-3.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 3, p. 108"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-02",
+          "at": [95.217, 18.817],
+          "place": "Prome",
+          "sources": [
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 123"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-08",
+          "at": [95.217, 19.367],
+          "place": "Allanmyo",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 123"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-16",
+          "at": [94.95, 20.15],
+          "place": "Magwe",
+          "sources": [
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-19",
+          "at": [97.209, 19.674],
+          "place": "Loikaw",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 131"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-19",
+          "at": [94.874, 20.46],
+          "place": "Yenangyaung",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 126"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Yenangyaung",
+              "title": "Wikipedia (en): Battle of Yenangyaung"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-20",
+          "at": [96.2, 19.75],
+          "place": "Pyinmana",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 133"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-23",
+          "at": [97.035, 20.784],
+          "place": "Taunggyi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 133"
+            }
+          ]
+        },
+        {
+          "t": "1942-04-29",
+          "at": [97.75, 22.933],
+          "place": "Lashio",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 135"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-01",
+          "at": [96.084, 21.983],
+          "place": "Mandalay",
+          "sources": [
+            {
+              "url": "https://www.historyofwar.org/articles/campaign_burma.html",
+              "title": "J. Rickard: Japanese conquest of Burma, December 1941-May 1942, historyofwar.org"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-01",
+          "at": [95.142, 22.108],
+          "place": "Monywa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 139"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-04",
+          "at": [92.885, 20.137],
+          "place": "Akyab",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 143"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-05",
+          "at": [97.233, 24.267],
+          "place": "Bhamo",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 138"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-08",
+          "at": [97.4, 25.383],
+          "place": "Myitkyina",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 138"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-12",
+          "at": [94.318, 23.213],
+          "place": "Kalewa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        },
+        {
+          "t": "1942-05-27",
+          "at": [99.608, 21.292],
+          "place": "Kengtung",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1942-02-23",
+          "until": "1942-03-02",
+          "line": [[96.75, 18.2], [96.8, 17.75], [96.93, 17.4], [96.95, 17.0], [97.05, 16.75]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Sittang_Bridge",
+              "title": "Wikipedia (en): Battle of Sittang Bridge"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            }
+          ],
+          "note": {
+            "de": "Der Sittang. Die Verteidiger sprengten die Brücke, als ein großer Teil ihrer Truppen noch auf der anderen Seite stand.",
+            "en": "The Sittang. The defenders blew up the bridge while a large part of their troops was still on the other side."
+          }
+        },
+        {
+          "from": "1942-04-24",
+          "until": "1942-05-10",
+          "line": [
+            [97.6, 18.9],
+            [97.9, 19.8],
+            [98.3, 20.6],
+            [98.7, 21.4],
+            [98.75, 22.3],
+            [99.1, 23.2]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Burma",
+              "title": "Wikipedia (en): Japanese invasion of Burma"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-CBI-Mission/USA-CBI-Mission-4.html",
+              "title": "Charles F. Romanus, Riley Sunderland: Stilwell’s Mission to China, 1953",
+              "locator": "ch. 4, p. 147"
+            }
+          ],
+          "note": {
+            "de": "Der Salween. Östlich des Flusses standen chinesische Truppen, bis im Mai die thailändische Armee einrückte.",
+            "en": "The Salween. Chinese troops stood east of the river until the army of Thailand moved in in May."
+          }
+        }
+      ],
+      "heldUntil": "1942-05-31",
+      "pockets": []
+    }
+  }
+}

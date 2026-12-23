@@ -42,6 +42,7 @@ export const MAP_STYLE = `
 .shapes path { fill: var(--only-lines, var(--own)); stroke: var(--line, var(--own)); stroke-width: var(--line-width, 5); stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .map .lines { --only-lines: none; --line: var(--map-border, #3c4c5790); --line-width: 0.8; }
 .map .sea { fill: var(--map-sea, #cfdde6); fill-rule: evenodd; stroke: var(--map-coast, #6f8796); stroke-width: 0.7; vector-effect: non-scaling-stroke; }
+.map .seam { fill: none; stroke: var(--map-sea, #cfdde6); stroke-width: 4; vector-effect: non-scaling-stroke; }
 .map text { font: 600 115px var(--sans, system-ui, sans-serif); fill: var(--map-ink, #14212b); text-anchor: middle; dominant-baseline: central; paint-order: stroke; stroke: var(--map-halo, #ffffffb0); stroke-width: 26px; stroke-linejoin: round; }
 .map .way { fill: none; stroke: var(--map-mark, #d43a1c); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .map .dot { fill: var(--map-mark, #d43a1c); }
@@ -163,6 +164,27 @@ export class Cartographer {
     const swaps = pole ? coasts.filter((ring) => contains(ring, pole)).length : 0;
     const frame = `M${-UNIT} ${-UNIT}H${(width + 1) * UNIT}V${(height + 1) * UNIT}H${-UNIT}z`;
     const sea = `${swaps % 2 === 1 ? frame : ''}${seas}`;
+    // The sea ends at the date line only on paper, so its outline is painted over there.
+    const within = (values: number[], size: number) =>
+      Math.max(...values) > 0 && Math.min(...values) < size;
+    const seam = coasts
+      .flatMap((ring) => (pole ? alongTheDateLine(ring) : []))
+      .map((run) => run.filter(([lon, lat]) => !sheet.far(lon, lat)))
+      .map((run) => run.map(([lon, lat]) => project(lon, lat)))
+      .filter(
+        (run) =>
+          within(
+            run.map(([x]) => x),
+            width,
+          ) &&
+          within(
+            run.map(([, y]) => y),
+            height,
+          ),
+      )
+      .map((run) => simplify(run, 0.35).map(([x, y]): Point => [x * UNIT, y * UNIT]))
+      .map((run) => path(run, false))
+      .join('');
 
     return [
       `<svg class="map${pole ? '' : ' world'}" viewBox="0 0 ${width * UNIT} ${height * UNIT}" width="${width}" height="${height}" role="img" aria-label="${escapeHtml(label)}">`,
@@ -174,6 +196,7 @@ export class Cartographer {
       `<g class="states"><g id="${id}" class="shapes">${states.join('')}</g></g>`,
       `<use href="#${id}" class="lines"/>`,
       `<path class="sea" d="${sea}"/>`,
+      seam ? `<path class="seam" d="${seam}"/>` : '',
       lakes ? `<path class="sea" d="${lakes}"/>` : '',
       this.#marks(sheet, extras),
       `<g class="names" aria-hidden="true">${this.#names(sheet, held, locale, extras)}</g>`,
@@ -353,6 +376,20 @@ function refine(ring: LonLat[]): LonLat[] {
       return [p[0] + (next[0] - p[0]) * f, p[1] + (next[1] - p[1]) * f];
     });
   });
+}
+
+/** The pieces of an outline that run along the edge of the world and not along a coast. */
+export function alongTheDateLine(ring: LonLat[]): LonLat[][] {
+  const runs: LonLat[][] = [];
+  let run: LonLat[] = [];
+  for (const p of ring) {
+    if (Math.abs(p[0]) > 179.999 && (!run[0] || run[0][0] === p[0])) run.push(p);
+    else {
+      runs.push(run);
+      run = Math.abs(p[0]) > 179.999 ? [p] : [];
+    }
+  }
+  return [...runs, run].filter((points) => points.length > 1);
 }
 
 /** Douglas and Peucker: leaves out what nobody would see. First and last point always stay. */

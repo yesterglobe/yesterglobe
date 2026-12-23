@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fall-of-singapore",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Der Fall von Singapur",
+    "en": "The fall of Singapore"
+  },
+  "summary": {
+    "de": "Die Festung, die als uneinnehmbar galt, kapituliert nach acht Tagen. Rund 80.000 Soldaten gehen in Gefangenschaft.",
+    "en": "The fortress that was thought impregnable surrenders after eight days. About 80,000 soldiers become prisoners of war."
+  },
+  "time": {
+    "start": "1942-02-08",
+    "end": "1942-02-15"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q296754",
+    "wikipedia": {
+      "de": "Schlacht um Singapur",
+      "en": "Fall of Singapore"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://erenow.org/ww/disaster-in-the-far-east-1940-1942/4.php",
+      "title": "A. E. Percival: Operations of Malaya Command, from 8th December 1941 to 15th February 1942 (Despatch, London Gazette 38215, 1948)"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "title": "International Military Tribunal for the Far East: Judgment, 1948",
+      "locator": "ch. 8, p. 1038"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Singapore",
+      "title": "Wikipedia (en): Fall of Singapore"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [103.7689, 1.3528],
+      "name": {
+        "de": "Ford-Fabrik, Singapur",
+        "en": "Ford factory, Singapore"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Singapur war Großbritanniens größter Stützpunkt in Asien. Am 31. Januar sprengten die letzten Truppen aus Malaya den Damm zum Festland hinter sich. In der Nacht zum 9. Februar setzten die Japaner in Booten über, dort, wo General Percival sie nicht erwartete.\n\nEine Million Menschen drängte sich in der Stadt, unter ständigen Bomben. Tausende Einwohner starben. Das Wasser drohte auszugehen. Im Alexandra-Hospital ermordeten japanische Soldaten Ärzte und Patienten, einen auf dem Operationstisch.\n\nAm Nachmittag des 15. Februar ging Percival zur Ford-Fabrik, neben ihm ein Offizier mit weißer Fahne. General Yamashita verlangte die bedingungslose Kapitulation. Auch seine eigenen Vorräte waren fast am Ende.",
+        "en": "Singapore was Britain’s biggest base in Asia. On 31 January the last troops from Malaya blew up the causeway to the mainland behind them. In the night before 9 February the Japanese crossed in boats, where General Percival did not expect them.\n\nA million people were crowded into the city, under constant bombs. Thousands of residents died. The water threatened to run out. In the Alexandra Hospital Japanese soldiers murdered doctors and patients, one of them on the operating table.\n\nOn the afternoon of 15 February Percival walked to the Ford factory, beside him an officer with a white flag. General Yamashita demanded unconditional surrender. His own supplies were almost at an end too."
+      },
+      "significance": {
+        "de": "Es war die größte Kapitulation der britischen Geschichte. In Asien glaubte danach niemand mehr, dass Kolonialreiche unbesiegbar sind.",
+        "en": "It was the largest surrender in British history. After it nobody in Asia believed any longer that colonial empires could not be beaten."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Surrender Singapore.jpg",
+        "caption": {
+          "de": "General Percival, ganz rechts, auf dem Weg zur Kapitulation, 15. Februar 1942.",
+          "en": "General Percival, far right, on the way to surrender, 15 February 1942."
+        },
+        "credit": "Unknown Japanese photographer, Imperial War Museums, HU 2781",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bosbritsurrendergroup.jpg",
+        "caption": {
+          "de": "Britische Soldaten in Gefangenschaft, Singapur, Februar 1942.",
+          "en": "British soldiers in captivity, Singapore, February 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:united-kingdom",
+        "best": 80000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Briten, Inder, Australier und Einheimische in Singapur. In Malaya waren schon 50.000 gefangen worden.",
+          "en": "British, Indians, Australians and local troops in Singapore. 50,000 had already been captured in Malaya."
+        }
+      }
+    ]
+  }
+}

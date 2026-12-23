@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:macarthur-leaves-corregidor",
+  "kind": "operation.movement",
+  "title": {
+    "de": "MacArthur verlässt Corregidor",
+    "en": "MacArthur leaves Corregidor"
+  },
+  "summary": {
+    "de": "Auf Befehl Roosevelts fährt der General nachts im Schnellboot durch die japanischen Linien, mit Frau und Kind.",
+    "en": "On Roosevelt’s orders the general passes through the Japanese lines at night in a torpedo boat, with his wife and child."
+  },
+  "time": {
+    "start": "1942-03-11",
+    "end": "1942-03-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+      "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-03-11T19:45+09:00",
+          "at": [120.5731, 14.3856],
+          "place": "Corregidor"
+        },
+        {
+          "t": "1942-03-12T09:30+09:00",
+          "at": [121.2, 10.97],
+          "place": "Tagauayan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+              "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-12T18:00+09:00",
+          "at": [121.2, 10.97],
+          "place": "Tagauayan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+              "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-13T06:30+09:00",
+          "at": [124.65, 8.48],
+          "place": "Cagayan"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:fall-of-bataan"
+      }
+    ]
+  }
+}

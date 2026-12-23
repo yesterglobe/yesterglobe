@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bataan-death-march",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Todesmarsch von Bataan",
+    "en": "Bataan Death March"
+  },
+  "summary": {
+    "de": "Die Gefangenen müssen in glühender Hitze über hundert Kilometer marschieren. Wer fällt, wird erstochen oder erschossen.",
+    "en": "The prisoners have to march more than a hundred kilometres in burning heat. Those who fall are stabbed or shot."
+  },
+  "time": {
+    "start": "1942-04-09",
+    "end": "1942-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q555797",
+    "wikipedia": {
+      "de": "Todesmarsch von Bataan",
+      "en": "Bataan Death March"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "title": "International Military Tribunal for the Far East: Judgment, 1948",
+      "locator": "ch. 8, p. 1044–1045"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bataan_Death_March",
+      "title": "Wikipedia (en): Bataan Death March"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.68, 15.03],
+      "name": {
+        "de": "Von Mariveles nach San Fernando",
+        "en": "From Mariveles to San Fernando"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General King hatte genug Lastwagen aufgespart, um seine Leute ins Lager zu fahren. Er durfte sie nicht benutzen. Die Gefangenen waren krank und halb verhungert. In den ersten fünf Tagen bekamen sie kaum Essen und Wasser. Drängten sie sich um einen Brunnen, schossen die Wachen. Wer nicht mehr weiterkonnte, wurde getötet. Tote lagen am Straßenrand.\n\nAb San Fernando pferchte man sie in Güterwagen ohne Luft, mindestens hundert in jeden. Im Lager O’Donnell ging das Sterben weiter: Bis Dezember kamen dort nach dem Urteil von Tokio über 27.000 Menschen um.",
+        "en": "General King had saved enough lorries to drive his men to the camp. He was not allowed to use them. The prisoners were ill and half starved. In the first five days they got hardly any food and water. When they crowded around a well, the guards fired. Those who could not go on were killed. Dead bodies lay by the roadside.\n\nFrom San Fernando they were crammed into goods wagons without air, at least a hundred in each. In Camp O’Donnell the dying went on: by December more than 27,000 people had died there according to the Tokyo judgment."
+      },
+      "significance": {
+        "de": "Der japanische Befehlshaber Homma wurde 1946 dafür hingerichtet.",
+        "en": "The Japanese commander, Homma, was executed for it in 1946."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Photograph of American Prisoners Using Improvised Litters to Carry Comrades, 05-1942 - NARA - 535564.jpg",
+        "caption": {
+          "de": "Gefangene tragen Tote zum Begräbnis im Lager O’Donnell. So deutete ein Überlebender das Bild, das lange als Foto des Marsches galt.",
+          "en": "Prisoners carry the dead to burial in Camp O’Donnell. This is how a survivor explained the picture, which was long taken for a photo of the march."
+        },
+        "credit": "U.S. National Archives, 535564",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 5500,
+        "best": 8000,
+        "high": 18650,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote auf dem Marsch, ohne das Lager. Bester Wert: Urteil des Tribunals von Tokio.",
+          "en": "Deaths on the march, not counting the camp. Best value: judgment of the Tokyo Tribunal."
+        }
+      }
+    ]
+  }
+}

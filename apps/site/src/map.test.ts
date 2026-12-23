@@ -1,5 +1,14 @@
+import type { LonLat } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { clip, equalEarth, type Point, simplify, standalone, stereographic } from './map.ts';
+import {
+  alongTheDateLine,
+  clip,
+  equalEarth,
+  type Point,
+  simplify,
+  standalone,
+  stereographic,
+} from './map.ts';
 
 describe('maps', () => {
   it('puts the centre of the view into the middle and keeps north up', () => {
@@ -59,6 +68,29 @@ describe('maps', () => {
       expect(y).toBeLessThanOrEqual(100);
     }
     expect(cut.length).toBeGreaterThanOrEqual(4);
+  });
+
+  it('knows where the sea ends only because the map does', () => {
+    const sea: LonLat[] = [
+      [180, 40],
+      [180, 10],
+      [150, 5],
+      [160, 45],
+      [180, 40],
+      [-180, 30],
+      [-180, -5],
+      [-120, 0],
+    ];
+    expect(alongTheDateLine(sea)).toEqual([
+      [
+        [180, 40],
+        [180, 10],
+      ],
+      [
+        [-180, 30],
+        [-180, -5],
+      ],
+    ]);
   });
 
   it('carries its own style when it stands alone', () => {

@@ -289,22 +289,24 @@ describe('fronts', () => {
   });
 });
 
-describe('the campaigns of 1939 to 1941', () => {
+describe('the campaigns of 1939 to 1942', () => {
   const read = (file: string) => JSON.parse(readFileSync(path.join(DATASETS_DIR, file), 'utf8'));
-  const borders = read('borders-europe-1936/borders.geojson') as GeoJSON.FeatureCollection<
-    GeoJSON.MultiPolygon,
-    { entity: string; name: { de: string; en: string }; from: string; to: string | null }
-  >;
-  const rows = borders.features.map(
-    ({ properties: p, geometry }): TerritoryRow => ({
-      entity: p.entity,
-      name: p.name,
-      dataset: 'borders-europe-1936',
-      from: parseDate(p.from).earliest,
-      to: parseDate(p.to ?? '2000').earliest,
-      polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
-    }),
-  );
+  const rows = ['borders-europe-1936', 'borders-pacific-1937'].flatMap((dataset) => {
+    const borders = read(`${dataset}/borders.geojson`) as GeoJSON.FeatureCollection<
+      GeoJSON.MultiPolygon,
+      { entity: string; name: { de: string; en: string }; from: string; to: string | null }
+    >;
+    return borders.features.map(
+      ({ properties: p, geometry }): TerritoryRow => ({
+        entity: p.entity,
+        name: p.name,
+        dataset,
+        from: parseDate(p.from).earliest,
+        to: parseDate(p.to ?? '2000').earliest,
+        polygons: (geometry.coordinates as LonLat[][][]).map((p) => p.map((r) => r.map(grid))),
+      }),
+    );
+  });
 
   /** How many days the front is early or late at each place outside the pockets. */
   const misses = (name: string) => {
@@ -329,6 +331,9 @@ describe('the campaigns of 1939 to 1941', () => {
     'ww2-1939/operations/fall-weiss',
     'ww2-1939/operations/soviet-invasion-front',
     'ww2-1940/operations/front-in-the-west-1940',
+    'ww2-pacific-1941/operations/front-in-malaya-1941',
+    'ww2-pacific-1941/operations/front-in-burma-1942',
+    'ww2-pacific-1941/operations/front-on-java-1942',
   ])('%s meets its documented places', { timeout: 60_000 }, (name) => {
     const all = misses(name);
     expect(all.filter((m) => m.days > 1.5)).toEqual([]);

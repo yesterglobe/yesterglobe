@@ -17,10 +17,11 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 
 ## Wie genau die Grenzen sind
 
-| Zeit                         | Genauigkeit  | Herkunft                                                                               |
-| ---------------------------- | ------------ | -------------------------------------------------------------------------------------- |
-| Europa, 1936 bis Januar 1942 | auf den Tag  | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                 |
-| Welt, 3400 v. Chr. bis 2024  | auf das Jahr | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung |
+| Zeit                                   | Genauigkeit  | Herkunft                                                                               |
+| -------------------------------------- | ------------ | -------------------------------------------------------------------------------------- |
+| Europa, 1936 bis Januar 1942           | auf den Tag  | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                 |
+| Südostasien und Pazifik, 1937 bis 1942 | auf den Tag  | Umrisse aus Cliopatria, die Tage aus den Quellen im Datensatz                          |
+| Welt, 3400 v. Chr. bis 2024            | auf das Jahr | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung |
 
 Drei Dinge solltest du wissen:
 
