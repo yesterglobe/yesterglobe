@@ -1,0 +1,216 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:front-on-java-1942",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der Fall von Java und Bali",
+    "en": "The fall of Java and Bali"
+  },
+  "summary": {
+    "de": "In neun Tagen verloren die Niederlande die Hauptinsel ihres Kolonialreichs. Die Landungen vom 1. März 1942, dargestellt aus datierten Orten.",
+    "en": "In nine days the Netherlands lost the main island of its colonial empire. The landings of 1 March 1942, shown from dated places."
+  },
+  "time": {
+    "start": "1942-02-19",
+    "end": "1942-03-09"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+      "title": "Wikipedia (en): Battle of Java (1942)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign",
+      "title": "Wikipedia (en): Dutch East Indies campaign"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+      "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+      "locator": "ch. 7"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:netherlands"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["dutch-east-indies"],
+        "at": "1941-12-07",
+        "bbox": [105, -9, 115.75, -5.87]
+      },
+      "origin": [
+        {
+          "t": "1942-02-19",
+          "line": [[115.249, -8.729], [115.273, -8.661]]
+        },
+        {
+          "t": "1942-03-01",
+          "line": [[105.995, -5.985], [105.995, -5.877]]
+        },
+        {
+          "t": "1942-03-01",
+          "line": [[108.031, -6.329], [108.139, -6.329]]
+        },
+        {
+          "t": "1942-03-01",
+          "line": [[111.567, -6.697], [111.675, -6.697]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1942-02-19",
+          "at": [115.234, -8.672],
+          "place": "Denpasar",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+              "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+              "locator": "ch. 7, p. 176"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-01",
+          "at": [107.671, -6.524],
+          "place": "Kalijati",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-02",
+          "at": [111.583, -7.15],
+          "place": "Cepu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-02",
+          "at": [111.35, -6.717],
+          "place": "Rembang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-04",
+          "at": [107.447, -6.553],
+          "place": "Purwakarta",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-05",
+          "at": [106.83, -6.18],
+          "place": "Batavia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Batavia,_Dutch_East_Indies",
+              "title": "Wikipedia (en): Batavia, Dutch East Indies"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-05",
+          "at": [110.364, -7.801],
+          "place": "Yogyakarta",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-06",
+          "at": [106.797, -6.597],
+          "place": "Buitenzorg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bogor",
+              "title": "Wikipedia (en): Bogor"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-08",
+          "at": [109, -7.733],
+          "place": "Cilacap",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-08",
+          "at": [112.738, -7.246],
+          "place": "Surabaya",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-09",
+          "at": [107.607, -6.922],
+          "place": "Bandung",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)",
+              "title": "Wikipedia (en): Battle of Java (1942)"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "heldUntil": "1942-04-20",
+      "pockets": []
+    }
+  }
+}

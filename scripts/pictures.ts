@@ -92,6 +92,13 @@ const EAST: Scene = {
   zoom: 4.5,
   pitch: 25,
 };
+const PACIFIC: Scene = {
+  t: fromCivil(1942, 2, 9),
+  span: 60,
+  center: [113, 5],
+  zoom: 4.2,
+  pitch: 25,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -134,6 +141,11 @@ const STORIES = {
     scene: EAST,
     de: ['Bis vor Moskau', '1941–1942'],
     en: ['To the gates of Moscow', '1941–1942'],
+  },
+  'ww2-from-pearl-harbor-to-midway': {
+    scene: PACIFIC,
+    de: ['Von Pearl Harbor bis Midway', '1941–1942'],
+    en: ['From Pearl Harbor to Midway', '1941–1942'],
   },
 } as const;
 
@@ -205,6 +217,11 @@ function cards(): Map<string, Card> {
     scene: EAST,
     title: l === 'de' ? 'Überfall auf die Sowjetunion' : 'The invasion of the Soviet Union',
     line: l === 'de' ? 'Juni 1941 bis Januar 1942' : 'June 1941 to January 1942',
+  }));
+  both('topic-ww2-pacific-1941', (l) => ({
+    scene: PACIFIC,
+    title: l === 'de' ? 'Krieg im Pazifik' : 'War in the Pacific',
+    line: l === 'de' ? 'Von Pearl Harbor bis Midway' : 'From Pearl Harbor to Midway',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:uss-hornet-doolittle-raid",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Hornet bringt Bomber vor Japan",
+    "en": "The Hornet carries bombers to Japan"
+  },
+  "summary": {
+    "de": "Sechzehn Bomber stehen festgezurrt auf dem Deck. Nach dem Start am 18. April dreht der Träger sofort nach Hawaii ab.",
+    "en": "Sixteen bombers are lashed to the deck. After they take off on 18 April the carrier turns away to Hawaii at once."
+  },
+  "time": {
+    "start": "1942-04-02",
+    "end": "1942-04-25"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+      "title": "Wikipedia (en): Doolittle Raid"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+      "title": "Wikipedia (en): USS Hornet (CV-8)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-04-02T10:00-07:00",
+          "at": [-122.3186, 37.7861],
+          "place": "Alameda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+              "title": "Wikipedia (en): USS Hornet (CV-8)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-04-08T12:00-10:00",
+          "at": [-150, 38],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-13T06:00+12:00",
+          "at": [179.8, 38.5],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+              "title": "Wikipedia (en): USS Hornet (CV-8)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Treffen mit der Enterprise. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Meeting with the Enterprise. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-18T08:20+09:00",
+          "at": [153.6, 35.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+              "title": "Wikipedia (en): Doolittle Raid"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Start der Bomber. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Launch of the bombers. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-21T12:00+12:00",
+          "at": [178, 31],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-25T09:00-10:30",
+          "at": [-157.9771, 21.3679],
+          "place": "Pearl Harbor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+              "title": "Wikipedia (en): USS Hornet (CV-8)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:doolittle-raid"
+      }
+    ]
+  }
+}

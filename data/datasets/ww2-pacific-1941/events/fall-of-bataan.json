@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fall-of-bataan",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Der Fall von Bataan",
+    "en": "The fall of Bataan"
+  },
+  "summary": {
+    "de": "Nach drei Monaten Hunger ergeben sich 78.000 Soldaten auf den Philippinen. Es ist die größte Kapitulation in der Geschichte der USA.",
+    "en": "After three months of hunger 78,000 soldiers surrender in the Philippines. It is the largest surrender in the history of the USA."
+  },
+  "time": {
+    "start": "1942-01-07",
+    "end": "1942-04-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q703482",
+    "wikipedia": {
+      "en": "Battle of Bataan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-21.html",
+      "title": "Louis Morton: The Fall of the Philippines, 1953",
+      "locator": "ch. 21, p. 367"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-26.html",
+      "title": "Louis Morton: The Fall of the Philippines, 1953",
+      "locator": "ch. 26, p. 455"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bataan",
+      "title": "Wikipedia (en): Battle of Bataan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.45, 14.68],
+      "name": {
+        "de": "Halbinsel Bataan, Luzon",
+        "en": "Bataan peninsula, Luzon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General MacArthur hatte Manila zur offenen Stadt erklärt und seine Truppen auf die Halbinsel Bataan zurückgezogen. Dort drängten sich 80.000 Soldaten, die meisten von ihnen Filipinos, und 26.000 Zivilisten. Vorräte gab es kaum. Seit dem 6. Januar bekamen alle nur noch halbe Rationen. Sie schlachteten die Pferde der Kavallerie und aßen Hunde und Affen. Malaria und Ruhr taten das Übrige.\n\nIm März holte Roosevelt MacArthur nach Australien. Er versprach, zurückzukommen. Hilfe kam keine. Anfang April griffen die Japaner mit frischen Truppen an. Nach wenigen Tagen, am 9. April, ergab sich General Edward King gegen seinen Befehl, um das Leben seiner Leute zu retten.",
+        "en": "General MacArthur had declared Manila an open city and withdrawn his troops to the Bataan peninsula. 80,000 soldiers were crowded there, most of them Filipinos, and 26,000 civilians. There were hardly any supplies. From 6 January everyone got only half rations. They slaughtered the horses of the cavalry and ate dogs and monkeys. Malaria and dysentery did the rest.\n\nIn March Roosevelt ordered MacArthur to Australia. He promised to return. No help came. At the start of April the Japanese attacked with fresh troops. Within days, on 9 April, General Edward King surrendered against his orders, to save the lives of his men."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Surrender on Bataan 1.jpg",
+        "caption": {
+          "de": "Japanische Soldaten bewachen Gefangene auf Bataan, April 1942.",
+          "en": "Japanese soldiers guard prisoners on Bataan, April 1942."
+        },
+        "credit": "Unknown Japanese photographer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 78000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 66.000 Filipinos und 12.000 Amerikaner.",
+          "en": "About 66,000 Filipinos and 12,000 Americans."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:macarthur-flies-to-australia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "MacArthur fliegt nach Australien",
+    "en": "MacArthur flies to Australia"
+  },
+  "summary": {
+    "de": "Ein Bomber bringt den General nach Australien, ein Zug weiter nach Melbourne. „Ich werde zurückkehren“, verspricht er unterwegs.",
+    "en": "A bomber takes the general to Australia, and a train on to Melbourne. “I shall return”, he promises on the way."
+  },
+  "time": {
+    "start": "1942-03-17",
+    "end": "1942-03-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+      "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1942-03-17T01:30+09:00",
+          "at": [124.8333, 8.3617],
+          "place": "Del Monte"
+        },
+        {
+          "t": "1942-03-17T09:30+09:30",
+          "at": [131.0281, -13.0558],
+          "place": "Batchelor"
+        },
+        {
+          "t": "1942-03-17T11:30+09:30",
+          "at": [131.0281, -13.0558],
+          "place": "Batchelor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+              "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-03-17T16:00+09:30",
+          "at": [133.87, -23.7],
+          "place": "Alice Springs",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Douglas_MacArthur's_escape_from_the_Philippines",
+              "title": "Wikipedia (en): Douglas MacArthur's escape from the Philippines"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:fall-of-bataan"
+      }
+    ]
+  }
+}

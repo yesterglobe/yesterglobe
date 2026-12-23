@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-darwin",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Darwin",
+    "en": "The bombing of Darwin"
+  },
+  "summary": {
+    "de": "242 Flugzeuge greifen den Hafen im Norden Australiens an. Es ist der schwerste Angriff, den das Land je erlebt hat.",
+    "en": "242 aircraft attack the port in the north of Australia. It is the heaviest attack the country has ever suffered."
+  },
+  "time": "1942-02-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696557",
+    "wikipedia": {
+      "de": "Luftangriff auf Darwin",
+      "en": "Bombing of Darwin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Darwin",
+      "title": "Wikipedia (en): Bombing of Darwin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [130.8411, -12.4381],
+      "name": {
+        "de": "Darwin",
+        "en": "Darwin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vier Tage nach dem Fall Singapurs griffen Flugzeuge von vier Trägern an, die schon vor Pearl Harbor gelegen hatten. Der Hafen lag voller Schiffe mit Nachschub für Timor und Java. Die Neptuna explodierte am Kai, beladen mit Munition. Auch der amerikanische Zerstörer Peary sank.\n\nZwei Stunden später kamen 54 Bomber von Celebes und Ambon und trafen den Flugplatz. Rund 250 Menschen starben. Mehr als die Hälfte der Einwohner verließ die Stadt. Bis Ende 1943 folgten über hundert weitere Angriffe auf den Norden Australiens.",
+        "en": "Four days after the fall of Singapore aircraft attacked from four carriers that had already been off Pearl Harbor. The harbour was full of ships with supplies for Timor and Java. The Neptuna exploded at the wharf, loaded with ammunition. The American destroyer Peary sank too.\n\nTwo hours later 54 bombers came from Celebes and Ambon and hit the airfield. About 250 people died. More than half of the residents left the town. By the end of 1943 more than a hundred further raids on the north of Australia followed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Darwin 42.jpg",
+        "caption": {
+          "de": "Die Neptuna explodiert im Hafen von Darwin, 19. Februar 1942.",
+          "en": "The Neptuna explodes in the harbour of Darwin, 19 February 1942."
+        },
+        "credit": "Royal Australian Navy Historical Collection",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 235,
+        "best": 250,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

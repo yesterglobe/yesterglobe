@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:nanjing-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Nanjing",
+    "en": "Nanjing Massacre"
+  },
+  "summary": {
+    "de": "Japanische Soldaten erobern Chinas Hauptstadt und ermorden wochenlang Gefangene und Einwohner. Das Tribunal von Tokio zählt über 200.000 Tote.",
+    "en": "Japanese soldiers take the capital of China and murder prisoners and residents for weeks. The Tokyo Tribunal counts more than 200,000 dead."
+  },
+  "time": {
+    "start": "1937-12-13",
+    "end": "1938-01-31"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q192055",
+    "wikipedia": {
+      "de": "Massaker von Nanking",
+      "en": "Nanjing Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+      "title": "International Military Tribunal for the Far East: Judgment, 1948",
+      "locator": "ch. 8, p. 1012–1015"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre",
+      "title": "Wikipedia (en): Nanjing Massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.7435, 32.0355],
+      "name": {
+        "de": "Nanjing",
+        "en": "Nanjing"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 13. Dezember 1937 nahmen japanische Truppen Nanjing ein, damals die Hauptstadt Chinas. In den folgenden sechs Wochen erschossen und erstachen sie Tausende gefangene Soldaten und jeden Mann, den sie für einen hielten. Sie ermordeten Frauen, Kinder und alte Menschen. Allein im ersten Monat zählte das Tribunal von Tokio rund 20.000 Vergewaltigungen. Ein Drittel der Stadt brannte.\n\nEine kleine Gruppe von Ausländern richtete eine Sicherheitszone ein, geleitet von dem deutschen Kaufmann John Rabe, einem Mitglied der NSDAP. Dort überlebten Hunderttausende. Die Missionarin Minnie Vautrin nahm Tausende Frauen und Mädchen in ihrer Schule auf. Der Pfarrer John Magee filmte heimlich, was er sah.",
+        "en": "On 13 December 1937 Japanese troops took Nanjing, then the capital of China. In the following six weeks they shot and stabbed thousands of captured soldiers and every man they took for one. They murdered women, children and old people. For the first month alone the Tokyo Tribunal counted about 20,000 rapes. A third of the city burned.\n\nA small group of foreigners set up a safety zone, led by the German merchant John Rabe, a member of the Nazi party. Hundreds of thousands survived there. The missionary Minnie Vautrin took thousands of women and girls into her school. The minister John Magee secretly filmed what he saw."
+      },
+      "significance": {
+        "de": "Wie viele Menschen starben, ist umstritten: Schätzungen reichen von 40.000 bis über 300.000. Dass es geschah, ist vielfach belegt.",
+        "en": "How many people died is disputed: estimates range from 40,000 to more than 300,000. That it happened is documented many times over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Some members of the International Committee for Nanking Safety Zone on Dec 13, 1937.jpg",
+        "caption": {
+          "de": "Mitglieder des Komitees der Sicherheitszone am 13. Dezember 1937, in der Mitte John Rabe.",
+          "en": "Members of the Safety Zone committee on 13 December 1937, John Rabe in the middle."
+        },
+        "credit": "Memorial Hall of the Victims in Nanjing Massacre",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sindberg on inspection in the refugee camp, Nanjing Massacre.jpg",
+        "caption": {
+          "de": "Der Däne Bernhard Sindberg in einem Lager für Geflüchtete bei Nanjing, Winter 1937/38.",
+          "en": "The Dane Bernhard Sindberg in a camp for refugees near Nanjing, winter of 1937–38."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 40000,
+        "best": 200000,
+        "high": 340000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Bester Wert: Urteil des Tribunals von Tokio, 1948. Viele heutige Schätzungen liegen zwischen 100.000 und 200.000.",
+          "en": "Best value: judgment of the Tokyo Tribunal, 1948. Many present estimates lie between 100,000 and 200,000."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:doolittle-bombers-to-china",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Doolittles Flugzeug: über Tokio nach China",
+    "en": "Doolittle’s aircraft: over Tokyo to China"
+  },
+  "summary": {
+    "de": "Gezeigt ist der Flug des ersten Bombers. Nach dreizehn Stunden springt die Besatzung im Dunkeln über China ab.",
+    "en": "The flight of the first bomber is shown. After thirteen hours the crew bails out in the dark over China."
+  },
+  "time": {
+    "start": "1942-04-18",
+    "end": "1942-04-18"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+      "title": "Wikipedia (en): Doolittle Raid"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1942-04-18T08:20+09:00",
+          "at": [153.6, 35.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+              "title": "Wikipedia (en): Doolittle Raid"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Start von der Hornet. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Take-off from the Hornet. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-18T12:30+09:00",
+          "at": [139.7527, 35.6824],
+          "place": "Tokio",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+              "title": "Wikipedia (en): Doolittle Raid"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-04-18T16:30+09:00",
+          "at": [131.0, 30.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-04-18T21:20+09:00",
+          "at": [118.8593, 28.9702],
+          "place": "Quzhou",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doolittle_Raid",
+              "title": "Wikipedia (en): Doolittle Raid"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:doolittle-raid"
+      }
+    ]
+  }
+}

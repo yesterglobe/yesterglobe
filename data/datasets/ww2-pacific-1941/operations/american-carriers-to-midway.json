@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:american-carriers-to-midway",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Enterprise und Hornet lauern vor Midway",
+    "en": "Enterprise and Hornet lie in wait off Midway"
+  },
+  "summary": {
+    "de": "Admiral Spruance wartet mit zwei Trägern an einem Punkt, den die Amerikaner „Glück“ nennen. Die Yorktown kommt zwei Tage später nach.",
+    "en": "Admiral Spruance waits with two carriers at a spot that the Americans call “Luck”. The Yorktown follows two days later."
+  },
+  "time": {
+    "start": "1942-05-28",
+    "end": "1942-06-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+      "title": "Wikipedia (en): Battle of Midway"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+      "title": "Wikipedia (en): USS Hornet (CV-8)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CV-6)",
+      "title": "Wikipedia (en): USS Enterprise (CV-6)"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-5.html",
+      "title": "United States Strategic Bombing Survey: The Campaigns of the Pacific War, 1946",
+      "locator": "ch. 5"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-05-28T12:00-10:30",
+          "at": [-157.9771, 21.3679],
+          "place": "Pearl Harbor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CV-6)",
+              "title": "Wikipedia (en): USS Enterprise (CV-6)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-06-02T12:00-12:00",
+          "at": [-172.9, 32.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-8)",
+              "title": "Wikipedia (en): USS Hornet (CV-8)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "„Point Luck“, nordöstlich von Midway. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "“Point Luck”, north-east of Midway. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-04T07:00-12:00",
+          "at": [-176.6, 31.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+              "title": "Wikipedia (en): Battle of Midway"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Start der Flugzeuge. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Launch of the aircraft. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-06T12:00-12:00",
+          "at": [179.5, 30.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Midway",
+              "title": "Wikipedia (en): Battle of Midway"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Verfolgung nach Westen. Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "Pursuit to the west. The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-06-13T12:00-10:30",
+          "at": [-157.9771, 21.3679],
+          "place": "Pearl Harbor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CV-6)",
+              "title": "Wikipedia (en): USS Enterprise (CV-6)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-midway"
+      }
+    ]
+  }
+}

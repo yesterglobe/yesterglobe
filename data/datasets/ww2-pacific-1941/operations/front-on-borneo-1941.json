@@ -1,0 +1,211 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:front-on-borneo-1941",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Landungen auf Borneo",
+    "en": "The landings on Borneo"
+  },
+  "summary": {
+    "de": "Öl war das Ziel: Von Miri bis Banjarmasin nahm Japan zwischen Dezember 1941 und Februar 1942 die Küsten Borneos ein, dargestellt aus datierten Orten.",
+    "en": "Oil was the aim: from Miri to Banjarmasin Japan took the coasts of Borneo between December 1941 and February 1942, shown from dated places."
+  },
+  "time": {
+    "start": "1941-12-16",
+    "end": "1942-02-10"
+  },
+  "salience": 3,
+  "links": {
+    "wikidata": "Q339159",
+    "wikipedia": {
+      "de": "Japanische Invasion Borneos",
+      "en": "Battle of Borneo (1941–1942)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Borneo_campaign_(1941–1942)",
+      "title": "Wikipedia (en): Borneo campaign (1941–1942)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+      "title": "Wikipedia (en): Japanese occupation of British Borneo"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+      "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+      "locator": "ch. 7"
+    },
+    {
+      "url": "https://github.com/Seshat-Global-History-Databank/cliopatria",
+      "title": "Cliopatria, Seshat Global History Databank, dataset borders-pacific-1937"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:united-kingdom", "state:netherlands"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["british-borneo", "dutch-east-indies"],
+        "at": "1941-12-07",
+        "bbox": [108.4, -4.4, 119.4, 7.5]
+      },
+      "origin": [
+        {
+          "t": "1941-12-16",
+          "line": [[113.963, 4.354], [114.009, 4.432]]
+        },
+        {
+          "t": "1941-12-24",
+          "line": [[110.299, 1.558], [110.389, 1.558]]
+        },
+        {
+          "t": "1942-01-03",
+          "line": [[115.197, 5.272], [115.243, 5.328]]
+        },
+        {
+          "t": "1942-01-11",
+          "line": [[117.615, 3.331], [117.651, 3.269]]
+        },
+        {
+          "t": "1942-01-19",
+          "line": [[118.081, 5.833], [118.153, 5.833]]
+        },
+        {
+          "t": "1942-01-24",
+          "line": [[116.793, -1.306], [116.863, -1.248]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1941-12-16",
+          "at": [113.986, 4.393],
+          "place": "Miri",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+              "title": "Wikipedia (en): Japanese occupation of British Borneo"
+            }
+          ]
+        },
+        {
+          "t": "1941-12-22",
+          "at": [114.942, 4.89],
+          "place": "Brunei",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+              "title": "Wikipedia (en): Japanese occupation of British Borneo"
+            }
+          ]
+        },
+        {
+          "t": "1941-12-25",
+          "at": [110.344, 1.558],
+          "place": "Kuching",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Borneo_campaign_(1941–1942)",
+              "title": "Wikipedia (en): Borneo campaign (1941–1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-03",
+          "at": [115.22, 5.3],
+          "place": "Labuan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+              "title": "Wikipedia (en): Japanese occupation of British Borneo"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-06",
+          "at": [116.073, 5.975],
+          "place": "Jesselton",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+              "title": "Wikipedia (en): Japanese occupation of British Borneo"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-11",
+          "at": [117.633, 3.3],
+          "place": "Tarakan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+              "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+              "locator": "ch. 7, p. 167"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-19",
+          "at": [118.117, 5.833],
+          "place": "Sandakan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo",
+              "title": "Wikipedia (en): Japanese occupation of British Borneo"
+            }
+          ]
+        },
+        {
+          "t": "1942-01-25",
+          "at": [116.828, -1.277],
+          "place": "Balikpapan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+              "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+              "locator": "ch. 7, p. 175"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Balikpapan_(1942)",
+              "title": "Wikipedia (en): Battle of Balikpapan (1942)"
+            }
+          ]
+        },
+        {
+          "t": "1942-02-10",
+          "at": [114.593, -3.32],
+          "place": "Banjarmasin",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-7.html",
+              "title": "Louis Morton: Strategy and Command: The First Two Years, 1962",
+              "locator": "ch. 7, p. 175"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Banjarmasin",
+              "title": "Wikipedia (en): Battle of Banjarmasin"
+            }
+          ]
+        }
+      ],
+      "halts": [],
+      "heldUntil": "1942-04-20",
+      "pockets": []
+    }
+  }
+}
