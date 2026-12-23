@@ -182,6 +182,26 @@ test('one story leads to the next', async ({ page }) => {
   await expect.poll(() => now(page)).toBeGreaterThan(day(1940, 5, 26));
 });
 
+test('a story that arrives before the map does not leave a black page', async ({ page }) => {
+  // The map starts with the next frame of the browser, so without frames it has to wait.
+  await page.addInitScript(() => {
+    const frame = window.requestAnimationFrame.bind(window);
+    const held: FrameRequestCallback[] = [];
+    let waits = true;
+    window.requestAnimationFrame = (work) => (waits ? held.push(work) : frame(work));
+    const watch = setInterval(() => {
+      if (!document.querySelector('.story h2')) return;
+      clearInterval(watch);
+      waits = false;
+      for (const work of held) frame(work);
+    }, 20);
+  });
+  await open(page, '#story=ww2:how-the-war-began&lang=en');
+  await expect(page.locator('.story h2')).toBeVisible();
+  await expect(page.locator('.stage canvas').first()).toBeVisible();
+  expect(problems).toEqual([]);
+});
+
 test('a story without a sequel ends with the open globe', async ({ page }) => {
   await open(page);
   const rome = page.getByRole('button', { name: /Rom, vom Dorf zum Weltreich/ });
