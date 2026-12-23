@@ -14,6 +14,8 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${PORT}`,
     viewport: { width: 1100, height: 720 },
+    // Drawing without a graphics card takes seconds per frame, and half as many pixels are enough to test.
+    deviceScaleFactor: 0.5,
     // Without a graphics card every frame costs a lot, and stillness is a mode of its own.
     contextOptions: { reducedMotion: 'reduce' },
     locale: 'de-DE',
