@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-uranus",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Uranus",
+    "en": "Operation Uranus"
+  },
+  "summary": {
+    "de": "In vier Tagen schließt die Rote Armee mehr als 250.000 Soldaten bei Stalingrad ein. Sie greift dort an, wo die Verbündeten der Deutschen stehen.",
+    "en": "In four days the Red Army surrounds more than 250,000 soldiers at Stalingrad. It attacks where the allies of the Germans stand."
+  },
+  "time": {
+    "start": "1942-11-19",
+    "end": "1942-11-23"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155008",
+    "wikipedia": {
+      "de": "Operation Uranus",
+      "en": "Operation Uranus"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Uranus",
+      "title": "Wikipedia (en): Operation Uranus"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 22"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Stalingrad",
+      "title": "Wikipedia (de): Schlacht von Stalingrad"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [43.75, 48.6],
+      "name": {
+        "de": "Sowjetski bei Kalatsch",
+        "en": "Sovetsky near Kalach"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Während in Stalingrad um jedes Haus gekämpft wurde, sammelte die Rote Armee heimlich mehr als eine Million Soldaten in der Steppe. Links und rechts der Stadt hielten rumänische Truppen die Front. Gegen Panzer hatten sie fast nur kleine Kanonen, die von Pferden gezogen wurden.\n\nAm 19. November 1942 begann im Nebel das Feuer aus 3.500 Geschützen. Am Tag darauf griff auch die Südfront an. Am 22. November nahmen sowjetische Panzer die Brücke bei Kalatsch, am 23. trafen sich beide Seiten bei dem Dorf Sowjetski.\n\nDie 6. Armee saß fest, und mit ihr rumänische und kroatische Soldaten und Zehntausende sowjetische Helfer. Paulus bat zweimal, selbst entscheiden zu dürfen, ob er ausbricht. Hitler befahl ihm zu bleiben.",
+        "en": "While every house was fought over in Stalingrad, the Red Army secretly gathered more than a million soldiers in the steppe. To the left and right of the city Romanian troops held the front. Against tanks they had hardly more than small guns pulled by horses.\n\nOn 19 November 1942 the fire of 3,500 guns began in the fog. The next day the southern front attacked as well. On 22 November Soviet tanks took the bridge at Kalach, on the 23rd the two sides met at the village of Sovetsky.\n\nThe 6th Army was trapped, and with it Romanian and Croatian soldiers and tens of thousands of Soviet helpers. Twice Paulus asked to be allowed to decide for himself whether to break out. Hitler ordered him to stay."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-218-0501-27, Russland-Süd, rumänische Soldaten.jpg",
+        "caption": {
+          "de": "Rumänische Soldaten im Süden der Sowjetunion, 1942.",
+          "en": "Romanian soldiers in the south of the Soviet Union, 1942."
+        },
+        "credit": "Lechner, Bundesarchiv, Bild 101I-218-0501-27",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}

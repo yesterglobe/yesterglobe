@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:deportation-from-warsaw-to-treblinka",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der erste Zug von Warschau nach Treblinka",
+    "en": "The first train from Warsaw to Treblinka"
+  },
+  "summary": {
+    "de": "Etwa 6.000 Menschen werden am ersten Tag in Güterwagen gesperrt. Am nächsten Morgen beginnt in Treblinka das Morden.",
+    "en": "On the first day about 6,000 people are locked into goods wagons. The next morning the killing begins at Treblinka."
+  },
+  "time": {
+    "start": "1942-07-22",
+    "end": "1942-07-23"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Treblinka_extermination_camp",
+      "title": "Wikipedia (en): Treblinka extermination camp"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grossaktion_Warsaw",
+      "title": "Wikipedia (en): Grossaktion Warsaw"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:poland",
+      "means": "person",
+      "path": [
+        {
+          "t": "1942-07-22T18:00+02:00",
+          "at": [20.9891, 52.2523],
+          "place": "Umschlagplatz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Grossaktion_Warsaw",
+              "title": "Wikipedia (en): Grossaktion Warsaw"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-07-23T04:00+02:00",
+          "at": [22.0284, 52.6922],
+          "place": "Małkinia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Treblinka_extermination_camp",
+              "title": "Wikipedia (en): Treblinka extermination camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-07-23T07:00+02:00",
+          "at": [22.0531, 52.6311],
+          "place": "Treblinka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Treblinka_extermination_camp",
+              "title": "Wikipedia (en): Treblinka extermination camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportations-from-the-warsaw-ghetto"
+      }
+    ]
+  }
+}

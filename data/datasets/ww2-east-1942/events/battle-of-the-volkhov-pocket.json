@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-volkhov-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Untergang der 2. Stoßarmee am Wolchow",
+    "en": "End of the 2nd Shock Army on the Volkhov"
+  },
+  "summary": {
+    "de": "Eine sowjetische Armee soll Leningrad befreien und wird selbst eingeschlossen. Ihr General läuft später zu den Deutschen über.",
+    "en": "A Soviet army is meant to free Leningrad and is surrounded itself. Its general later goes over to the Germans."
+  },
+  "time": {
+    "start": "1942-01-07",
+    "end": "1942-06-28"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q478315",
+    "wikipedia": {
+      "de": "Schlacht am Wolchow",
+      "en": "Battle of Lyuban"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lyuban",
+      "title": "Wikipedia (en): Battle of Lyuban"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2nd_Shock_Army",
+      "title": "Wikipedia (en): 2nd Shock Army"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-12.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 12"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.4744, 58.8219],
+      "name": {
+        "de": "Mjasnoi Bor am Wolchow",
+        "en": "Myasnoi Bor on the Volkhov"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Leningrad hungerte. Im Januar 1942 griff die Rote Armee über den gefrorenen Wolchow an, um den Ring zu sprengen. Die 2. Stoßarmee kam tief in die Wälder und Sümpfe, aber nicht bis zur Stadt. Hinter ihr blieb nur ein schmaler Gang offen.\n\nIm März schlossen ihn deutsche Truppen zum ersten Mal, Ende Mai endgültig. Im Juni versuchten die Eingeschlossenen auszubrechen, fast ohne Essen und Munition. Etwa 33.000 kamen in Gefangenschaft.\n\nIhr General Andrei Wlassow wurde am 12. Juli in einem Schuppen gefunden. Später warb er für Deutschland Soldaten unter den Gefangenen.",
+        "en": "Leningrad was starving. In January 1942 the Red Army attacked across the frozen Volkhov to break the ring. The 2nd Shock Army got deep into the forests and swamps, but not as far as the city. Behind it only a narrow passage stayed open.\n\nIn March German troops closed it for the first time, at the end of May for good. In June those trapped tried to break out, almost without food and ammunition. About 33,000 were taken prisoner.\n\nTheir general, Andrey Vlasov, was found in a shed on 12 July. Later he recruited soldiers for Germany among the prisoners."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "best": 33000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

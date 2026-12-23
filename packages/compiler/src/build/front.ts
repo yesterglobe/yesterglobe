@@ -1,9 +1,11 @@
-import { type Instant, parseDate } from '@atlas/chronology';
+import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
 import { type AtlasRecord, encodePack, type FrontMeta, type LonLat } from '@atlas/format';
 import { distanceKm } from '../check.ts';
 import type { TerritoryRow } from './territories.ts';
 
-const WIDTH = 384;
+/** The raster has at least this many columns, and more where a cell would get larger than `CELL`, in km. */
+const LEAST = 384;
+const CELL = 3.9;
 export const NEVER = 65535;
 /** Half the width of the strip in which the front creeps while it stands still, in km. */
 const RAMP = 3;
@@ -60,12 +62,13 @@ export function buildFront(
 
   const bounds = bbox ? boxBounds(bbox) : mercatorBounds(theatre);
   const [west, north, east, south] = bounds;
-  const height = Math.round((WIDTH * (south - north)) / (east - west));
   const start = Math.min(...advance.origin.map((o) => parseDate(o.t).earliest));
 
   // Kilometres in a local plane keep the kernel isotropic.
   const middle = latitudeOf((north + south) / 2);
   const kmPerUnit = 40075 * Math.cos((middle * Math.PI) / 180);
+  const width = Math.max(LEAST, Math.round(((east - west) * kmPerUnit) / CELL));
+  const height = Math.round((width * (south - north)) / (east - west));
   const project = (p: LonLat) => {
     const [x, y] = mercator(p);
     return { x: (x - west) * kmPerUnit, y: (y - north) * kmPerUnit };
@@ -102,8 +105,10 @@ export function buildFront(
   const field = (x: number, y: number) => moving(x, y) + delay({ x, y }, halts);
 
   const limit = advance.limit?.map(project);
-  const inside = limit && centroid(samples);
-  const sign = limit && inside ? Math.sign(signedDistance(inside, limit)) : 0;
+  // A winding limit can run past the middle of all places, so every place has a vote on the side.
+  const sign = limit
+    ? Math.sign(samples.reduce((n, s) => n + Math.sign(signedDistance(s, limit)), 0))
+    : 0;
   const pockets = advance.pockets.map((p) => ({
     ...project(p.at),
     r: p.radiusKm,
@@ -119,10 +124,10 @@ export function buildFront(
   );
   const unitsPerDay = Math.min(FINEST, Math.floor((NEVER - 1) / (last * 1.1)));
 
-  const cellKm = ((east - west) * kmPerUnit) / WIDTH;
-  const arrivals = new Float64Array(WIDTH * height);
+  const cellKm = ((east - west) * kmPerUnit) / width;
+  const arrivals = new Float64Array(width * height);
   for (let j = 0; j < height; j++) {
-    for (let i = 0; i < WIDTH; i++) {
+    for (let i = 0; i < width; i++) {
       const [x, y] = [(i + 0.5) * cellKm, (j + 0.5) * cellKm];
       let t = Math.max(0, field(x, y));
       if (limit) {
@@ -131,41 +136,43 @@ export function buildFront(
         // campaign, the steeper, or a front that rests for months would creep across the limit.
         if (beyond > 0) t += beyond * Math.max(2, last / 10);
       }
-      arrivals[j * WIDTH + i] = t;
+      arrivals[j * width + i] = t;
     }
   }
   const departures = advance.origin
     .flatMap(({ line }) => densify(line, cellKm / 2).map(project))
     .map(({ x, y }) => ({ i: Math.floor(x / cellKm), j: Math.floor(y / cellKm) }))
-    .filter(({ i, j }) => i >= 0 && i < WIDTH && j >= 0 && j < height)
-    .map(({ i, j }) => j * WIDTH + i);
-  reachInOrder(arrivals, WIDTH, departures);
+    .filter(({ i, j }) => i >= 0 && i < width && j >= 0 && j < height)
+    .map(({ i, j }) => j * width + i);
+  reachInOrder(arrivals, width, departures);
 
-  const out = new Uint16Array(WIDTH * height);
+  const out = new Uint16Array(width * height);
   let end = 0;
   for (let j = 0; j < height; j++) {
-    for (let i = 0; i < WIDTH; i++) {
+    for (let i = 0; i < width; i++) {
       const [x, y] = [(i + 0.5) * cellKm, (j + 0.5) * cellKm];
-      let t = arrivals[j * WIDTH + i] ?? 0;
+      let t = arrivals[j * width + i] ?? 0;
       for (const pocket of pockets) {
         const d = Math.hypot(x - pocket.x, y - pocket.y) / pocket.r;
         // The ring gives way slowly at first and collapses at the end.
         if (d < 1) t = Math.max(t, pocket.fell + (pocket.encircled - pocket.fell) * d ** 4);
       }
-      out[j * WIDTH + i] = Math.min(NEVER - 1, Math.round(t * unitsPerDay));
+      out[j * width + i] = Math.min(NEVER - 1, Math.round(t * unitsPerDay));
       if (t < Math.max(60, last)) end = Math.max(end, t);
     }
   }
 
   const held = advance.heldUntil ? parseDate(advance.heldUntil).earliest : start + end;
+  const finish = parseSpan(record.time).end?.latest ?? held;
   const meta: FrontMeta = {
     record: record.id,
     actor: advance.actor,
     bounds,
-    width: WIDTH,
+    width,
     height,
     unitsPerDay,
     start,
+    rest: Math.min(held, Math.max(finish, ...advance.anchors.map((a) => parseDate(a.t).latest))),
     end: held,
     theatre: { dataset, entities },
     color,
@@ -174,7 +181,7 @@ export function buildFront(
   };
   // Neighbouring cells differ little: store differences, the client adds them up again.
   const delta = out.map(
-    (v, i) => (v - (i % WIDTH === 0 ? (out[i - WIDTH] ?? 0) : (out[i - 1] ?? 0))) & 0xffff,
+    (v, i) => (v - (i % width === 0 ? (out[i - width] ?? 0) : (out[i - 1] ?? 0))) & 0xffff,
   );
   return encodePack(meta, { field: delta });
 }
@@ -378,10 +385,8 @@ function densify(line: LonLat[], km: number): LonLat[] {
   });
 }
 
-const centroid = (points: { x: number; y: number }[]) => ({
-  x: points.reduce((n, p) => n + p.x, 0) / points.length,
-  y: points.reduce((n, p) => n + p.y, 0) / points.length,
-});
+/** `Math.hypot` guards against numbers that do not occur here, and that takes ten times as long. */
+const length = (x: number, y: number) => Math.sqrt(x * x + y * y);
 
 /** Distance to an open line; the sign tells the side. */
 export function signedDistance(p: Point, line: Point[]): number {
@@ -402,11 +407,11 @@ function offsetFrom(p: Point, line: Point[]): { distance: number; across: number
     const a = line[i] as Point;
     const b = line[i + 1] as Point;
     const [dx, dy] = [b.x - a.x, b.y - a.y];
-    const length = Math.hypot(dx, dy) || 1;
-    const t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / length ** 2;
+    const long = length(dx, dy) || 1;
+    const t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / long ** 2;
     const on = Math.max(0, Math.min(1, t));
-    const d = Math.hypot(p.x - a.x - on * dx, p.y - a.y - on * dy);
-    const side = (dx * (p.y - a.y) - dy * (p.x - a.x)) / length;
+    const d = length(p.x - a.x - on * dx, p.y - a.y - on * dy);
+    const side = (dx * (p.y - a.y) - dy * (p.x - a.x)) / long;
     if (d < distance - 1e-9 || (d < distance + 1e-9 && Math.abs(side) > Math.abs(across))) {
       distance = Math.min(distance, d);
       across = side;
@@ -430,7 +435,7 @@ export function interpolate(samples: Sample[]): (x: number, y: number) => number
     const row = m[i] as Float64Array;
     for (let j = 0; j < n; j++) {
       const b = samples[j] as Sample;
-      row[j] = -Math.hypot(a.x - b.x, a.y - b.y);
+      row[j] = -length(a.x - b.x, a.y - b.y);
     }
     row[i] = 1.5;
     row.set([1, a.x, a.y, a.t], n);
@@ -443,7 +448,7 @@ export function interpolate(samples: Sample[]): (x: number, y: number) => number
     let sum = (w[n] ?? 0) + (w[n + 1] ?? 0) * x + (w[n + 2] ?? 0) * y;
     for (let i = 0; i < n; i++) {
       const s = samples[i] as Sample;
-      sum -= (w[i] ?? 0) * Math.hypot(x - s.x, y - s.y);
+      sum -= (w[i] ?? 0) * length(x - s.x, y - s.y);
     }
     return sum;
   };

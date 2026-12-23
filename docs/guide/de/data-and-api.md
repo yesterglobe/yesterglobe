@@ -94,7 +94,7 @@ Texte und eigene Daten stehen unter [CC BY 4.0](https://creativecommons.org/lice
 
 > Yesterglobe (yesterglobe.org), CC BY 4.0
 
-Die Grenzen stammen von anderen. Nenne für die ganze Welt „Cliopatria, Seshat Global History Databank, CC BY 4.0“ und für Europa von 1936 bis Januar 1942 „OpenHistoricalMap contributors“. Jede Antwort zu Grenzen sagt unter `sources`, was gilt. Bilder kommen von Wikimedia Commons und haben eigene Lizenzen.
+Die Grenzen stammen von anderen. Nenne für die ganze Welt „Cliopatria, Seshat Global History Databank, CC BY 4.0“ und für Europa von 1936 bis Februar 1943 „OpenHistoricalMap contributors“. Jede Antwort zu Grenzen sagt unter `sources`, was gilt. Bilder kommen von Wikimedia Commons und haben eigene Lizenzen.
 
 ## Fair bleiben
 

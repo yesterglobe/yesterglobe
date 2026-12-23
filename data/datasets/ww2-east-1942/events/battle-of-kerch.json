@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kerch",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um Kertsch",
+    "en": "Battle of Kerch"
+  },
+  "summary": {
+    "de": "In elf Tagen verliert die Rote Armee den Osten der Krim und 170.000 Gefangene. Soldaten und Einwohner verstecken sich monatelang in Steinbrüchen.",
+    "en": "In eleven days the Red Army loses the east of the Crimea and 170,000 prisoners. Soldiers and residents hide in quarries for months."
+  },
+  "time": {
+    "start": "1942-05-08",
+    "end": "1942-05-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kerch_Peninsula",
+      "title": "Wikipedia (en): Battle of the Kerch Peninsula"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-13.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.5234, 45.381],
+      "name": {
+        "de": "Kertsch, Krim",
+        "en": "Kerch, Crimea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit der Landung im Winter hielten drei sowjetische Armeen den Osten der Krim. Stalins Vertrauter Lew Mechlis mischte sich in die Planung der Generäle ein.\n\nAm 8. Mai 1942 griff Erich von Manstein dort an, wo niemand ihn erwartete, im Süden, auch mit Booten über das Meer. Nach einer Woche standen seine Truppen in Kertsch. Er zählte 170.000 Gefangene. Mechlis wurde degradiert.\n\nWer nicht mehr über die Meerenge kam, floh in die Steinbrüche von Adschimuschkai. Dort unten hielten Soldaten und Bewohner der Stadt noch monatelang aus. Die Deutschen setzten Gas gegen sie ein.",
+        "en": "Since the landing in the winter three Soviet armies had held the east of the Crimea. Stalin’s confidant Lev Mekhlis interfered with the plans of the generals.\n\nOn 8 May 1942 Erich von Manstein attacked where nobody expected him, in the south, and also by boat across the sea. After a week his troops were in Kerch. He counted 170,000 prisoners. Mekhlis was demoted.\n\nThose who could no longer get across the strait fled into the quarries of Adzhimushkay. Down there soldiers and people from the city held out for months. The Germans used gas against them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv B 145 Bild-F016237-0022A, Krim, russische Soldaten bei Gefangennahme.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten ergeben sich auf der Krim, Mai 1942.",
+          "en": "Soviet soldiers surrender in the Crimea, May 1942."
+        },
+        "credit": "Bundesarchiv, B 145 Bild-F016237-0022A",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:soviet-union",
+        "best": 170000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:invasion-of-the-soviet-union"
+      }
+    ]
+  }
+}

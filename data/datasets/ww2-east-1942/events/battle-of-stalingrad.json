@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-stalingrad",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht von Stalingrad",
+    "en": "Battle of Stalingrad"
+  },
+  "summary": {
+    "de": "Ein halbes Jahr kämpfen zwei Armeen um eine Stadt an der Wolga. Hunderttausende sterben, und der Krieg wendet sich.",
+    "en": "For half a year two armies fight for a city on the Volga. Hundreds of thousands die, and the war turns."
+  },
+  "time": {
+    "start": "1942-07-17",
+    "end": "1943-02-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q38789",
+    "wikipedia": {
+      "de": "Schlacht von Stalingrad",
+      "en": "Battle of Stalingrad"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+      "title": "Wikipedia (en): Battle of Stalingrad"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Stalingrad",
+      "title": "Wikipedia (de): Schlacht von Stalingrad"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-19.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 19"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 22"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.5167, 48.7],
+      "name": {
+        "de": "Stalingrad",
+        "en": "Stalingrad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalingrad zog sich als schmales Band an der Wolga entlang. Hier wurden Traktoren und Panzer gebaut. Ab dem 13. September 1942 griff die 6. Armee unter General Friedrich Paulus die Stadt selbst an.\n\nWassili Tschuikow, der die Verteidiger führte, ließ seine Leute so nah an die Deutschen heranrücken, dass deren Flugzeuge kaum noch werfen konnten. Gekämpft wurde um Treppenhäuser, Keller und Werkhallen. Der Bahnhof wechselte in wenigen Tagen viele Male den Besitzer. Nachschub kam in Booten über den Fluss.\n\nMitte November hielten die Deutschen etwa neun Zehntel der Stadt. Dann schloss die Rote Armee sie von außen ein. Als alles vorbei war, lebten von einer halben Million Einwohnern noch weniger als 8.000 zwischen den Ruinen.",
+        "en": "Stalingrad stretched as a narrow strip along the Volga. Tractors and tanks were built here. From 13 September 1942 the 6th Army under General Friedrich Paulus attacked the city itself.\n\nVasily Chuikov, who led the defenders, had his men move so close to the Germans that their aircraft could hardly drop bombs. They fought over staircases, cellars and factory halls. The railway station changed hands many times in a few days. Supplies came across the river in boats.\n\nIn mid-November the Germans held about nine tenths of the city. Then the Red Army surrounded them from outside. When it was all over, fewer than 8,000 of half a million residents were still living among the ruins."
+      },
+      "significance": {
+        "de": "Viele sehen in Stalingrad den Wendepunkt des Krieges. Bis an die Wolga und an das Öl des Kaukasus kam Deutschland nie wieder.",
+        "en": "Many see Stalingrad as the turning point of the war. Germany never again reached the Volga or the oil of the Caucasus."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Soviet infantry in the Red October factory.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten in einer Halle des Werks Roter Oktober.",
+          "en": "Soviet soldiers in a hall of the Red October factory."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "RIAN archive 602161 Center of Stalingrad after liberation.jpg",
+        "caption": {
+          "de": "Die Mitte von Stalingrad nach der Schlacht, Februar 1943.",
+          "en": "The centre of Stalingrad after the battle, February 1943."
+        },
+        "credit": "Georgy Zelma, RIA Novosti archive, image 602161",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 478741,
+        "confidence": "approximate",
+        "note": {
+          "de": "Sowjetische Soldaten, tot oder vermisst, nach den Akten der Armee.",
+          "en": "Soviet soldiers, dead or missing, according to the files of the army."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:case-blue"
+      }
+    ]
+  }
+}

@@ -98,6 +98,9 @@ export interface FrontMeta {
   /** How finely the field counts time. */
   unitsPerDay: number;
   start: Instant;
+  /** When the front came to rest for good. What it had not reached by then it never takes. */
+  rest: Instant;
+  /** Until when its result stays on the map. */
   end: Instant;
   theatre: { dataset: string; entities: string[] };
   color: string;

@@ -53,7 +53,7 @@ Fronten zeichnet niemand von Hand. Der Atlas berechnet sie aus Orten und dem Tag
 
 ## Eine Grenze korrigieren
 
-- **Europa von 1936 bis Januar 1942** stammt aus [OpenHistoricalMap](https://www.openhistoricalmap.org). Am besten verbesserst du sie dort, dann haben alle etwas davon.
+- **Europa von 1936 bis Februar 1943** stammt aus [OpenHistoricalMap](https://www.openhistoricalmap.org). Am besten verbesserst du sie dort, dann haben alle etwas davon.
 - **Südostasien und der Pazifik von 1937 bis 1942** pflegen wir selbst, in `data/datasets/borders-pacific-1937/borders.geojson`. Jede Grenze nennt dort ihren Tag und ihre Quelle.
 - **Alle anderen Zeiten** stammen aus [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Auch dort sind Hinweise willkommen.
 - **Der Name eines Staates** ist falsch übersetzt? Das ändern wir hier, in `data/datasets/borders-world/names.json`.

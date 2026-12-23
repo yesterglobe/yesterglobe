@@ -53,7 +53,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 
 ## Correct a border
 
-- **Europe from 1936 to January 1942** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
+- **Europe from 1936 to February 1943** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
 - **Southeast Asia and the Pacific from 1937 to 1942** are kept by us, in `data/datasets/borders-pacific-1937/borders.geojson`. Every border there names its day and its source.
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.

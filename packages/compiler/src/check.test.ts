@@ -73,4 +73,39 @@ describe('checks', () => {
     expect(from('1940', 'army')).toContain('too fast');
     expect(from('0940', 'person')).toContain('too fast');
   });
+  it('takes places after the end of a front only as its direction', () => {
+    const until = (t: string) =>
+      inspect(
+        only({
+          ...record,
+          kind: 'operation.campaign',
+          time: { start: '1942-11-19', end: '1943-02-02' },
+          components: {
+            advance: {
+              actor: 'test:one',
+              against: ['test:one'],
+              theatre: { dataset: 'test', entities: ['test:one'], at: '1941-06-21' },
+              origin: [
+                {
+                  t: '1942-11-19',
+                  line: [
+                    [43, 49],
+                    [44, 49],
+                  ],
+                },
+              ],
+              anchors: [
+                { t: '1942-11-22', at: [43.5, 48.7], place: 'Kalach' },
+                { t: '1943-01-23', at: [44.4, 48.8], place: 'Gumrak' },
+                { t, at: [39.7, 47.2], place: 'Rostov' },
+              ],
+              heldUntil: '1943-02-03',
+            },
+          },
+        }),
+      ).warnings.join();
+    expect(until('1943-02-14')).not.toContain('outside the time');
+    expect(until('1953-02-14')).toContain('outside the time');
+    expect(until('1942-02-14')).toContain('outside the time');
+  });
 });

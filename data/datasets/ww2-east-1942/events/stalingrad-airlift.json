@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:stalingrad-airlift",
+  "kind": "event.battle",
+  "title": {
+    "de": "Luftbrücke nach Stalingrad",
+    "en": "Stalingrad airlift"
+  },
+  "summary": {
+    "de": "Göring verspricht, die eingeschlossene Armee aus der Luft zu versorgen. Es kommt nicht einmal ein Drittel dessen an, was sie braucht.",
+    "en": "Göring promises to supply the trapped army from the air. Not even a third of what it needs arrives."
+  },
+  "time": {
+    "start": "1942-11-24",
+    "end": "1943-02-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 23"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Stalingrad",
+      "title": "Wikipedia (de): Schlacht von Stalingrad"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+      "title": "Wikipedia (en): Battle of Stalingrad"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.25, 48.7425],
+      "name": {
+        "de": "Flugplatz Pitomnik",
+        "en": "Pitomnik airfield"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mindestens 300 Tonnen am Tag brauchte die 6. Armee, um zu überleben. Hermann Göring, der Chef der Luftwaffe, sagte sogar 600 zu. Der Generalstabschef des Heeres widersprach, aber Hitler glaubte Göring.\n\nIm Dezember waren es im Schnitt 90 Tonnen am Tag. Nebel, Eis und sowjetische Jäger hielten die Flugzeuge auf. Die tägliche Ration Brot sank auf 100, dann auf 60 Gramm. Die Soldaten aßen ihre Pferde. Viele verhungerten.\n\nWer verwundet war, hoffte auf einen Platz im Flugzeug. 25.000 bis 30.000 kamen heraus. Am 16. Januar ging der Flugplatz Pitomnik verloren, wenige Tage später auch Gumrak. Danach fielen nur noch Säcke vom Himmel. Die Luftwaffe verlor Hunderte Flugzeuge.",
+        "en": "The 6th Army needed at least 300 tonnes a day to survive. Hermann Göring, the head of the Luftwaffe, promised as many as 600. The chief of the army’s general staff objected, but Hitler believed Göring.\n\nIn December it was 90 tonnes a day on average. Fog, ice and Soviet fighters held the aircraft up. The daily ration of bread sank to 100 grams, then to 60. The soldiers ate their horses. Many starved to death.\n\nThe wounded hoped for a place on a plane. Between 25,000 and 30,000 got out. On 16 January Pitomnik airfield was lost, and a few days later Gumrak too. After that only sacks fell from the sky. The Luftwaffe lost hundreds of aircraft."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ju 52 approaching Stalingrad late 1942.jpg",
+        "caption": {
+          "de": "Ein Transportflugzeug im Anflug auf Stalingrad, Ende 1942.",
+          "en": "A transport aircraft approaches Stalingrad, late 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}

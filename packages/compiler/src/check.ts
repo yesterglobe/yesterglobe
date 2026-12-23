@@ -5,6 +5,8 @@ import { takes } from './voice/takes.ts';
 
 /** About 1840: from then on railways and steamships carry people. */
 const STEAM = parseDate('1840').earliest;
+/** A month, in days. */
+const HEADING = 30;
 
 export interface Report {
   errors: string[];
@@ -71,9 +73,12 @@ export function inspect(atlas: Atlas): Report {
     if (advance) {
       refer(advance.actor, 'advance.actor');
       for (const id of advance.against) refer(id, 'advance.against');
+      const held = advance.heldUntil && parseDate(advance.heldUntil).latest;
       for (const anchor of advance.anchors) {
         const t = parseDate(anchor.t).earliest;
-        if (t < span.start.earliest || (span.end && t > span.end.latest)) {
+        // Places taken soon after the map lets go of a front only show where it was heading.
+        const ahead = held && t > held && t < held + HEADING;
+        if (t < span.start.earliest || (span.end && t > span.end.latest && !ahead)) {
           warn(`${anchor.place} changes hands on ${anchor.t}, outside the time of the record`);
         }
       }

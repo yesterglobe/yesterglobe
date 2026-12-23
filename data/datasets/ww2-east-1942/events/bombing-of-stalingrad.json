@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-stalingrad",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bombardierung von Stalingrad",
+    "en": "Bombing of Stalingrad"
+  },
+  "summary": {
+    "de": "An einem Sonntag werfen Hunderte Flugzeuge rund 1.000 Tonnen Bomben auf die Stadt. Die Einwohner waren nicht in Sicherheit gebracht worden.",
+    "en": "On a Sunday hundreds of aircraft drop about 1,000 tonnes of bombs on the city. The residents had not been taken to safety."
+  },
+  "time": "1942-08-23",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+      "title": "Wikipedia (en): Battle of Stalingrad"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_von_Stalingrad",
+      "title": "Wikipedia (de): Schlacht von Stalingrad"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-19.html",
+      "title": "Earl F. Ziemke, Magna E. Bauer: Moscow to Stalingrad: Decision in the East, 1987",
+      "locator": "ch. 19"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.514, 48.7123],
+      "name": {
+        "de": "Stadtmitte, Stalingrad",
+        "en": "City centre, Stalingrad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 23. August 1942 überquerten deutsche Panzer am Morgen den Don. Am Nachmittag standen sie nördlich von Stalingrad an der Wolga. Zur selben Zeit kamen die Bomber.\n\nEs war der schwerste Luftangriff, den es bis dahin im Osten gegeben hatte. In der Stadt lebten noch Hunderttausende. Erst jetzt begannen die Behörden, sie über die Wolga zu bringen. Etwa 75.000 Menschen mussten bleiben. Viele hausten bald in Erdlöchern.\n\nIm Norden der Stadt schossen Flakgeschütze auf die Panzer, bis sie zerstört waren. Erst danach merkten die Deutschen, dass dort auch Frauen gekämpft hatten.",
+        "en": "On the morning of 23 August 1942 German tanks crossed the Don. In the afternoon they stood on the Volga north of Stalingrad. At the same time the bombers came.\n\nIt was the heaviest air raid there had been in the East until then. Hundreds of thousands of people were still living in the city. Only now did the authorities begin to take them across the Volga. About 75,000 people had to stay. Many soon lived in holes in the ground.\n\nIn the north of the city anti-aircraft guns fired at the tanks until they were destroyed. Only afterwards did the Germans notice that women had fought there too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-B22081, Russland, Kampf um Stalingrad, Luftangriff.jpg",
+        "caption": {
+          "de": "Ein Bahnhof in Stalingrad nach den Bomben, Ende August 1942. Deutsche Aufnahme.",
+          "en": "A railway station in Stalingrad after the bombs, late August 1942. German picture."
+        },
+        "credit": "Bundesarchiv, Bild 183-B22081",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 955,
+        "high": 40000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Behörden meldeten bis zum 26. August 955 Tote. Spätere Schätzungen reichen bis 40.000 und sind umstritten.",
+          "en": "The authorities reported 955 dead by 26 August. Later estimates go up to 40,000 and are disputed."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}

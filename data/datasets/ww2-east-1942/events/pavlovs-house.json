@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:pavlovs-house",
+  "kind": "event.battle",
+  "title": {
+    "de": "Das Pawlow-Haus",
+    "en": "Pavlov’s House"
+  },
+  "summary": {
+    "de": "Ein paar Dutzend Soldaten halten in Stalingrad zwei Monate lang ein einziges Wohnhaus. Im Keller verstecken sich Bewohner.",
+    "en": "In Stalingrad a few dozen soldiers hold a single block of flats for two months. Residents are hiding in the cellar."
+  },
+  "time": {
+    "start": "1942-09-27",
+    "end": "1942-11-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q203479",
+    "wikipedia": {
+      "de": "Pawlow-Haus",
+      "en": "Pavlov's House"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pavlov's_House",
+      "title": "Wikipedia (en): Pavlov's House"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stalingrad",
+      "title": "Wikipedia (en): Battle of Stalingrad"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.5315, 48.716],
+      "name": {
+        "de": "Pawlow-Haus, Stalingrad",
+        "en": "Pavlov’s House, Stalingrad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Haus hatte vier Stockwerke und stand an einem großen Platz nahe der Wolga. Von oben sah man weit nach Westen. Ende September 1942 nahm es Sergeant Jakow Pawlow mit drei Kameraden ein.\n\nNach einigen Tagen kam Verstärkung. Etwa 25 Männer legten Minen, stellten Maschinengewehre in die Fenster und brachen Wände im Keller durch. Dort unten fanden sie Bewohner, die sich versteckt hatten. Bis zum 25. November hielten sie das Haus.\n\nGeneral Tschuikow sagte später im Scherz, die Deutschen hätten hier mehr Männer verloren als bei der Einnahme von Paris. Das Haus wurde wieder aufgebaut. Heute wohnen dort Menschen, und ein Denkmal aus alten Ziegeln erinnert an die Schlacht.",
+        "en": "The house had four storeys and stood on a large square near the Volga. From the top you could see far to the west. At the end of September 1942 Sergeant Yakov Pavlov took it with three comrades.\n\nAfter a few days reinforcements came. About 25 men laid mines, put machine guns in the windows and broke through walls in the cellar. Down there they found residents who had been hiding. They held the house until 25 November.\n\nGeneral Chuikov later joked that the Germans had lost more men here than in taking Paris. The house was rebuilt. People live there today, and a memorial made of old bricks recalls the battle."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pavlov's House.jpg",
+        "caption": {
+          "de": "Das Haus nach der Schlacht, 1943.",
+          "en": "The house after the battle, 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Dom Pavlova Volgograd.jpg",
+        "caption": {
+          "de": "Das Denkmal am wieder aufgebauten Haus, 2006.",
+          "en": "The memorial at the rebuilt house, 2006."
+        },
+        "credit": "Andrey Volykhov",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-stalingrad"
+      }
+    ]
+  }
+}
