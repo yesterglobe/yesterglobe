@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:boston-tea-party",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Boston Tea Party",
+    "en": "The Boston Tea Party"
+  },
+  "summary": {
+    "de": "Dutzende Männer steigen nachts auf drei Schiffe und werfen die Ladung ins Wasser: gut 340 Kisten Tee. London schließt den Hafen.",
+    "en": "Dozens of men board three ships at night and throw the cargo into the water: some 340 chests of tea. London closes the port."
+  },
+  "time": "1773-12-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q19024",
+    "wikipedia": {
+      "de": "Boston Tea Party",
+      "en": "Boston Tea Party"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Boston_Tea_Party",
+      "title": "Wikipedia (en): Boston Tea Party"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.0524, 42.3536],
+      "name": {
+        "de": "Hafen von Boston",
+        "en": "Boston Harbor"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "participant"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Tee sollte nicht teurer werden, sondern billiger als die Ware der Schmuggler. Dafür bekam die Ostindien-Kompanie Vorrechte. Aber eine Steuer lag noch darauf, und die Kolonien hatten sie nicht beschlossen.\n\nEinige Männer hatten sich als Mohawk verkleidet, auch damit man sie nicht erkannte. Drei Stunden lang schlugen sie Kisten auf.\n\nDas Parlament schloss den Hafen und nahm Massachusetts die Selbstverwaltung. Es wollte eine Stadt bestrafen und brachte damit dreizehn Kolonien gegen sich auf.",
+        "en": "The tea was not to become dearer but cheaper than the goods of the smugglers. For that the East India Company was given privileges. But there was still a tax on it, and the colonies had not voted for it.\n\nSome of the men had dressed up as Mohawks, also so as not to be recognised. For three hours they broke open chests.\n\nParliament closed the port and took self-government away from Massachusetts. It wanted to punish one city and turned thirteen colonies against itself."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Boston Tea Party-Cooper.jpg",
+        "caption": {
+          "de": "Männer werfen Tee in den Hafen von Boston. Aus einem Buch von 1799.",
+          "en": "Men throw tea into Boston harbour. From a book of 1799."
+        },
+        "credit": "W.D. Cooper",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

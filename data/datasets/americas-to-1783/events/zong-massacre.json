@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:zong-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker auf der Zong",
+    "en": "The Zong massacre"
+  },
+  "summary": {
+    "de": "Die Besatzung eines britischen Sklavenschiffs wirft mehr als 130 lebende Menschen ins Meer. Für die Toten verlangen die Besitzer Geld von der Versicherung.",
+    "en": "The crew of a British slave ship throws more than 130 living people into the sea. For the dead the owners demand money from the insurance."
+  },
+  "time": {
+    "start": "1781-11-29",
+    "end": "1781-12-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q211582",
+    "wikipedia": {
+      "de": "Massaker auf der Zong",
+      "en": "Zong massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zong_massacre",
+      "title": "Wikipedia (en): Zong massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Olaudah_Equiano",
+      "title": "Wikipedia (en): Olaudah Equiano"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.5, 17.6],
+      "name": {
+        "de": "Vor Jamaika",
+        "en": "Off Jamaica"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Zong war mit 442 Menschen losgefahren, mehr als doppelt so viele, wie sie sicher tragen konnte. Die Besatzung hielt Jamaika für eine andere Insel und fuhr vorbei. Angeblich reichte das Wasser nicht. Bei der Ankunft waren aber noch 420 Gallonen an Bord.\n\nEin Versicherter bekam 30 Pfund für jeden, der über Bord ging. Wer an Krankheit starb, war nichts wert. Vor Gericht ging es nicht um Mord, sondern um Geld. Von der Besatzung wurde niemand angeklagt.\n\nOlaudah Equiano brachte den Fall zu Granville Sharp. Er wurde zu einem der Anstöße für die Bewegung gegen den Sklavenhandel.",
+        "en": "The Zong had set out with 442 people, more than twice as many as she could safely carry. The crew took Jamaica for another island and sailed past. Allegedly there was not enough water. But on arrival there were still 420 gallons on board.\n\nThe insured received 30 pounds for each person who went overboard. Those who died of disease were worth nothing. In court it was not about murder but about money. None of the crew was charged.\n\nOlaudah Equiano took the case to Granville Sharp. It became one of the sparks of the movement against the slave trade."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Slave-ship.jpg",
+        "caption": {
+          "de": "Das Sklavenschiff, gemalt 1840 von William Turner. Im Wasser treiben Menschen in Ketten.",
+          "en": "The Slave Ship, painted in 1840 by William Turner. People in chains drift in the water."
+        },
+        "credit": "J. M. W. Turner",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 130,
+        "high": 142,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

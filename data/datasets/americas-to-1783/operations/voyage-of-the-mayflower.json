@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:voyage-of-the-mayflower",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der Mayflower",
+    "en": "The voyage of the Mayflower"
+  },
+  "summary": {
+    "de": "Neun Wochen sind 102 Passagiere auf dem Schiff. Sie wollten nach Virginia und landen viel weiter nördlich, am Kap Cod.",
+    "en": "For nine weeks 102 passengers are on the ship. They wanted to go to Virginia and land much further north, at Cape Cod."
+  },
+  "time": {
+    "start": "1620-09-16",
+    "end": "1620-12-26"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q187093",
+    "wikipedia": {
+      "de": "Mayflower",
+      "en": "Mayflower"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mayflower",
+      "title": "Wikipedia (en): Mayflower"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/24950",
+      "title": "William Bradford: History of Plimoth Plantation, 1630–1651 (Project Gutenberg)",
+      "locator": "Book 1, ch. 9"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Colony",
+      "title": "Wikipedia (en): Plymouth Colony",
+      "locator": "Landings at Provincetown and Plymouth"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:england",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1620-09-16",
+          "at": [-4.14, 50.33],
+          "place": "Plymouth, England"
+        },
+        {
+          "t": "1620-09-20",
+          "at": [-10, 49.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1620-10-10",
+          "at": [-30, 47.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1620-11-01",
+          "at": [-52, 43.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1620-11-19",
+          "at": [-69.8, 41.9],
+          "place": "Kap Cod",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1620-11-21",
+          "at": [-70.19, 42.04],
+          "place": "Provincetown"
+        },
+        {
+          "t": "1620-12-25",
+          "at": [-70.2, 42.03],
+          "place": "Provincetown",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1620-12-26",
+          "at": [-70.64, 41.97],
+          "place": "Plymouth"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:pilgrims-at-plymouth"
+      }
+    ]
+  }
+}

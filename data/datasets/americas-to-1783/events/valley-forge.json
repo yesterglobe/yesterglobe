@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:valley-forge",
+  "kind": "event.society.daily-life",
+  "title": {
+    "de": "Der Winter in Valley Forge",
+    "en": "The winter at Valley Forge"
+  },
+  "summary": {
+    "de": "12.000 Menschen bauen sich Hütten aus Holz und hungern. Fast 2.000 sterben an Krankheiten. Im Frühjahr marschiert eine andere Armee hinaus.",
+    "en": "12,000 people build huts of wood and go hungry. Almost 2,000 die of disease. In spring a different army marches out."
+  },
+  "time": {
+    "start": "1777-12-19",
+    "end": "1778-06-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1855211",
+    "wikipedia": {
+      "de": "Valley Forge",
+      "en": "Valley Forge"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/vafo/learn/historyculture/valley-forge-history-and-significance.htm",
+      "title": "What Happened at Valley Forge (U.S. National Park Service)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Valley_Forge",
+      "title": "Wikipedia (en): Valley Forge"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-75.4389, 40.0969],
+      "name": {
+        "de": "Valley Forge, Pennsylvania",
+        "en": "Valley Forge, Pennsylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Briten saßen im nahen Philadelphia. Im Lager fehlten Schuhe, Decken und Brot, denn der Nachschub funktionierte nicht. Auch Frauen und Kinder lebten dort.\n\nDer Preuße Friedrich Wilhelm von Steuben brachte den Soldaten bei, gemeinsam zu laden, zu marschieren und mit dem Bajonett zu kämpfen. Washington ließ alle, die es noch nicht waren, gegen Pocken impfen. Man ritzte dafür echte Pocken in die Haut, das war gefährlich, aber weit weniger als die Krankheit.",
+        "en": "The British sat in nearby Philadelphia. The camp lacked shoes, blankets and bread, because the supply system had broken down. Women and children lived there too.\n\nThe Prussian Friedrich Wilhelm von Steuben taught the soldiers to load together, to march together and to fight with the bayonet. Washington had everyone inoculated against smallpox who was not yet protected. For this real smallpox was put into the skin, which was dangerous but far less so than the disease."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The March to Valley Forge, December 19, 1777, by William B. T. Trego.jpg",
+        "caption": {
+          "de": "Der Marsch nach Valley Forge, gemalt 1883 von William Trego.",
+          "en": "The march to Valley Forge, painted in 1883 by William Trego."
+        },
+        "credit": "William B. T. Trego",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Valley Forge PA Hut.JPG",
+        "caption": {
+          "de": "Nachgebaute Hütte in Valley Forge, 2014.",
+          "en": "Reconstructed hut at Valley Forge, 2014."
+        },
+        "credit": "Djmaschek",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "low": 1700,
+        "high": 2000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch Krankheiten.",
+          "en": "Deaths from disease."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

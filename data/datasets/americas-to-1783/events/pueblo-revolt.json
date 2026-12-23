@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:pueblo-revolt",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Pueblo-Völker vertreiben die Spanier",
+    "en": "The Pueblo peoples drive out the Spaniards"
+  },
+  "summary": {
+    "de": "Läufer bringen Schnüre mit Knoten in jedes Dorf. Jeden Tag wird ein Knoten gelöst. Beim letzten erheben sich alle zugleich.",
+    "en": "Runners bring cords with knots to every village. Each day one knot is untied. At the last one all rise at once."
+  },
+  "time": {
+    "start": "1680-08-10",
+    "end": "1680-08-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1547791",
+    "wikipedia": {
+      "de": "Pueblo-Aufstand",
+      "en": "Pueblo Revolt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pueblo_Revolt",
+      "title": "Wikipedia (en): Pueblo Revolt"
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/492/",
+      "title": "UNESCO World Heritage Centre: Taos Pueblo",
+      "locator": "Outstanding Universal Value"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-105.9386, 35.6875],
+      "name": {
+        "de": "Santa Fe, New Mexico",
+        "en": "Santa Fe, New Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:pueblo",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Spanier hatten den Pueblo-Völkern ihre Religion verboten. 1675 verhafteten sie 47 Heiler, hängten drei und peitschten die anderen aus. Einer von ihnen war Popé. In Taos plante er den Aufstand.\n\nEtwa 400 Spanier starben, darunter 21 von 33 Mönchen. Die Aufständischen belagerten Santa Fe und sperrten das Wasser ab. Am 21. August zogen die übrigen 2.000 Siedler nach Süden ab.\n\nErst 1692 kam Spanien zurück. Seine Herrschaft war danach milder: Die Pueblo-Völker konnten ihren Glauben behalten.",
+        "en": "The Spaniards had forbidden the Pueblo peoples their religion. In 1675 they arrested 47 healers, hanged three and whipped the others. One of them was Popé. In Taos he planned the uprising.\n\nAbout 400 Spaniards died, among them 21 of 33 friars. The rebels besieged Santa Fe and cut off the water. On 21 August the remaining 2,000 settlers left for the south.\n\nSpain did not come back until 1692. Its rule was milder after that: the Pueblo peoples could keep their faith."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "USA 09669 Taos Pueblo Luca Galuzzi 2007.jpg",
+        "caption": {
+          "de": "Taos Pueblo. Hier plante Popé den Aufstand, und hier leben bis heute Menschen.",
+          "en": "Taos Pueblo. Popé planned the revolt here, and people still live here today."
+        },
+        "credit": "Luca Galuzzi",
+        "license": "CC BY-SA 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:spanish-empire",
+        "best": 400,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "people:pueblo",
+        "best": 600,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

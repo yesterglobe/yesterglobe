@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:yorktown",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Yorktown entscheidet den Krieg",
+    "en": "Yorktown decides the war"
+  },
+  "summary": {
+    "de": "Auf See die Franzosen, an Land Washington und Rochambeau: Cornwallis kann nicht mehr fort. Nach drei Wochen gibt er mit seiner Armee auf.",
+    "en": "At sea the French, on land Washington and Rochambeau: Cornwallis can no longer get away. After three weeks he gives up with his army."
+  },
+  "time": {
+    "start": "1781-09-28",
+    "end": "1781-10-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q459447",
+    "wikipedia": {
+      "de": "Schlacht bei Yorktown",
+      "en": "Siege of Yorktown"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nps.gov/york/learn/historyculture/history-of-the-siege.htm",
+      "title": "History of the Siege (U.S. National Park Service)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown",
+      "title": "Wikipedia (en): Siege of Yorktown"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yorktown_campaign",
+      "title": "Wikipedia (en): Yorktown campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-76.5025, 37.2308],
+      "name": {
+        "de": "Yorktown, Virginia",
+        "en": "Yorktown, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Washington wollte eigentlich New York angreifen. Erst Mitte August erfuhr er, wohin de Grasse fuhr. Dann marschierten 7.000 Amerikaner und Franzosen heimlich nach Süden.\n\nEtwa die Hälfte der Belagerer waren Franzosen. Ihre Kanonen rückten immer näher. Zur Übergabe kam Cornwallis nicht und ließ sich krank melden.\n\nViele Versklavte waren zu den Briten geflohen, weil sie frei sein wollten. Nach dem Sieg ließ Washington sie einfangen und bewachen, damit ihre Besitzer sie zurückbekamen.",
+        "en": "Washington had really wanted to attack New York. Only in the middle of August did he learn where de Grasse was going. Then 7,000 Americans and French secretly marched south.\n\nAbout half of the besiegers were French. Their cannon moved closer and closer. Cornwallis did not come to the surrender and reported sick.\n\nMany enslaved people had fled to the British because they wanted to be free. After the victory Washington had them rounded up and guarded, so that their owners could have them back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Surrender of Lord Cornwallis.jpg",
+        "caption": {
+          "de": "Die Briten geben auf, links die Franzosen, rechts die Amerikaner. Gemalt 1820 von John Trumbull.",
+          "en": "The British surrender, on the left the French, on the right the Americans. Painted in 1820 by John Trumbull."
+        },
+        "credit": "John Trumbull",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "low": 142,
+        "high": 309,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:great-britain",
+        "low": 7416,
+        "high": 7685,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "best": 88,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amerikaner und Franzosen.",
+          "en": "Americans and French."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

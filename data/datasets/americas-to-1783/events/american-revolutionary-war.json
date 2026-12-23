@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:american-revolutionary-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Unabhängigkeitskrieg",
+    "en": "The War of Independence"
+  },
+  "summary": {
+    "de": "Dreizehn Kolonien kämpfen acht Jahre gegen das stärkste Reich der Zeit. Frankreich hilft ihnen. Am Ende stehen die Vereinigten Staaten.",
+    "en": "Thirteen colonies fight for eight years against the strongest empire of the time. France helps them. At the end stand the United States."
+  },
+  "time": {
+    "start": "1775-04-19",
+    "end": "1783-09-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q40949",
+    "wikipedia": {
+      "de": "Amerikanischer Unabhängigkeitskrieg",
+      "en": "American Revolutionary War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "title": "Wikipedia (en): American Revolutionary War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dunmore's_Proclamation",
+      "title": "Wikipedia (en): Dunmore's Proclamation"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.2308, 42.4494],
+      "name": {
+        "de": "Ostküste Nordamerikas",
+        "en": "East coast of North America"
+      },
+      "radiusKm": 700
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war auch ein Bürgerkrieg. Loyalisten wollten beim König bleiben, Patrioten wollten eine Republik. Etwa 30.000 Soldaten hatte London von deutschen Fürsten gemietet, viele aus Hessen.\n\nMehr Männer starben an Krankheiten als in Schlachten, viele von ihnen gefangen auf britischen Schiffen im Hafen von New York. Tausende Versklavte flohen zu den Briten, weil dort die Freiheit wartete. Andere kämpften für die Kolonien.\n\nDie Verlierer saßen nicht am Verhandlungstisch: die Völker zwischen den Bergen und dem Mississippi. Und die Sklaverei blieb.",
+        "en": "It was also a civil war. Loyalists wanted to stay with the king, Patriots wanted a republic. London had hired about 30,000 soldiers from German princes, many of them from Hesse.\n\nMore men died of disease than in battle, many of them as prisoners on British ships in the harbour of New York. Thousands of enslaved people fled to the British because freedom waited there. Others fought for the colonies.\n\nThe losers did not sit at the negotiating table: the peoples between the mountains and the Mississippi. And slavery remained."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Soldiers at the siege of Yorktown (1781), by Jean-Baptiste-Antoine DeVerger (cropped1).png",
+        "caption": {
+          "de": "Soldaten bei Yorktown, gemalt 1781. Links ein Schwarzer aus Rhode Island, rechts ein französischer Offizier.",
+          "en": "Soldiers at Yorktown, painted in 1781. On the left a Black man from Rhode Island, on the right a French officer."
+        },
+        "credit": "Jean-Baptiste-Antoine de Verger",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 6800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Gefallene. Dazu etwa 17.000 Tote durch Krankheit.",
+          "en": "Killed in action. In addition about 17,000 deaths from disease."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 8500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Gefallene, ohne deutsche und loyalistische Truppen.",
+          "en": "Killed in action, without German and Loyalist troops."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:powhatan-attack-of-1622",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Angriff der Powhatan",
+    "en": "The attack of the Powhatan"
+  },
+  "summary": {
+    "de": "An einem Morgen im März töten Krieger der Powhatan 347 Siedler, ein Viertel der Kolonie. Ein Jahr später vergiften Engländer 200 Powhatan.",
+    "en": "On a morning in March Powhatan warriors kill 347 settlers, a quarter of the colony. A year later Englishmen poison 200 Powhatan."
+  },
+  "time": {
+    "start": "1622-03-22",
+    "end": "1622-03-22",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q616307",
+    "wikipedia": {
+      "de": "Jamestown-Massaker",
+      "en": "Indian massacre of 1622"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Indian_massacre_of_1622",
+      "title": "Wikipedia (en): Indian massacre of 1622"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.0, 37.27],
+      "name": {
+        "de": "Siedlungen am James River",
+        "en": "Settlements on the James River"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "people:powhatan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:england",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Tabak brauchte immer neue Felder, und die lagen auf dem Land der Powhatan. Ihr Anführer Opechancanough plante einen Schlag gegen alle Siedlungen zugleich. Seine Leute kamen unbewaffnet, mit Wild und Früchten zum Verkauf. Dann griffen sie nach dem Werkzeug, das herumlag, und töteten Männer, Frauen und Kinder. Jamestown war gewarnt.\n\nIm Mai 1623 luden Engländer die Powhatan zu Verhandlungen ein und stießen mit ihnen an. Der Wein war vergiftet. Etwa 200 starben daran, 50 weitere wurden erschlagen.",
+        "en": "Tobacco needed ever new fields, and those lay on the land of the Powhatan. Their leader Opechancanough planned a blow against all settlements at once. His people came unarmed, with game and fruit to sell. Then they reached for the tools that lay about and killed men, women and children. Jamestown had been warned.\n\nIn May 1623 Englishmen invited the Powhatan to talks and drank a toast with them. The wine was poisoned. About 200 died of it, 50 more were killed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Matthäus Merian dÆ, Således blev også denne fred brudt på grund af bedrag, KKSgb10894-5, Statens Museum for Kunst.jpg",
+        "caption": {
+          "de": "So stellte sich Matthäus Merian den Angriff 1628 vor. Er war nie in Amerika und zeichnet die Angreifer als Wilde.",
+          "en": "This is how Matthäus Merian imagined the attack in 1628. He was never in America and draws the attackers as savages."
+        },
+        "credit": "Matthäus Merian",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:england",
+        "best": 347
+      },
+      {
+        "measure": "killed",
+        "of": "people:powhatan",
+        "best": 250,
+        "confidence": "approximate",
+        "note": {
+          "de": "Beim vergifteten Trinkspruch im Mai 1623.",
+          "en": "At the poisoned toast in May 1623."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:siege-of-charleston",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Charleston fällt",
+    "en": "Charleston falls"
+  },
+  "summary": {
+    "de": "Die Briten verlegen den Krieg in den Süden. In Charleston nehmen sie über 5.000 Mann gefangen. Es ist eine der schwersten Niederlagen der USA.",
+    "en": "The British move the war to the south. In Charleston they take over 5,000 men prisoner. It is one of the worst defeats of the USA."
+  },
+  "time": {
+    "start": "1780-03-29",
+    "end": "1780-05-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3235083",
+    "wikipedia": {
+      "en": "Siege of Charleston"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Charleston",
+      "title": "Wikipedia (en): Siege of Charleston"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kings_Mountain",
+      "title": "Wikipedia (en): Battle of Kings Mountain"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.9419, 32.7942],
+      "name": {
+        "de": "Charleston, South Carolina",
+        "en": "Charleston, South Carolina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Norden kam London nicht voran. Im Süden, so hoffte man, lebten mehr Loyalisten. 90 Transportschiffe brachten 8.500 Soldaten.\n\nNach sechs Wochen Belagerung gab General Lincoln auf. Danach zerfiel der Süden in einen Krieg der Nachbarn: Loyalisten gegen Patrioten, Überfall gegen Rache. Im Oktober schlugen Männer aus den Bergen am Kings Mountain eine loyalistische Truppe. Auf beiden Seiten kämpften fast nur Amerikaner.",
+        "en": "In the north London made no headway. In the south, it was hoped, more Loyalists lived. 90 transport ships brought 8,500 soldiers.\n\nAfter six weeks of siege General Lincoln gave up. Then the south fell into a war of neighbours: Loyalists against Patriots, raid against revenge. In October men from the mountains defeated a Loyalist force at Kings Mountain. On both sides almost only Americans fought."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sullivans-island-1050x777.jpg",
+        "caption": {
+          "de": "Die Belagerung von Charleston, gezeichnet 1862 von Alonzo Chappel.",
+          "en": "The siege of Charleston, drawn in 1862 by Alonzo Chappel."
+        },
+        "credit": "Alonzo Chappel",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:united-states",
+        "best": 5466,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 89
+      },
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 99,
+        "confidence": "approximate",
+        "note": {
+          "de": "76 an Land und 23 auf See.",
+          "en": "76 on land and 23 at sea."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

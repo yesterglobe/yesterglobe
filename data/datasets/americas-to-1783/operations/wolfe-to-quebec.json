@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:wolfe-to-quebec",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte nach Québec",
+    "en": "The fleet to Quebec"
+  },
+  "summary": {
+    "de": "Die britische Armee fährt den Sankt-Lorenz-Strom hinauf und liegt den ganzen Sommer vor der Stadt.",
+    "en": "The British army sails up the St. Lawrence and lies before the city all summer."
+  },
+  "time": {
+    "start": "1759-06-04",
+    "end": "1759-09-13"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "http://www.biographi.ca/en/bio/wolfe_james_3E.html",
+      "title": "Dictionary of Canadian Biography: Wolfe, James",
+      "locator": "Quebec, 1759"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham",
+      "title": "Wikipedia (en): Battle of the Plains of Abraham"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:great-britain",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1759-06-04",
+          "at": [-59.95, 45.9],
+          "place": "Louisbourg"
+        },
+        {
+          "t": "1759-06-08",
+          "at": [-60.2, 47.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1759-06-14",
+          "at": [-63.8, 49.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1759-06-19",
+          "at": [-67.4, 48.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1759-06-24",
+          "at": [-69.9, 47.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1759-06-27",
+          "at": [-70.97, 46.88],
+          "place": "Île d’Orléans"
+        },
+        {
+          "t": "1759-09-12",
+          "at": [-71.1, 46.83],
+          "place": "Québec",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1759-09-13",
+          "at": [-71.245, 46.79],
+          "place": "Anse au Foulon"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:plains-of-abraham"
+      }
+    ]
+  }
+}

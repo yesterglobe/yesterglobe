@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:knox-brings-the-guns",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Kanonen auf Schlitten",
+    "en": "Cannon on sledges"
+  },
+  "summary": {
+    "de": "60 Tonnen Geschütze reisen im Winter über Seen, Flüsse und Berge. Manche brechen durch das Eis und werden wieder herausgezogen.",
+    "en": "60 tons of guns travel over lakes, rivers and mountains in winter. Some break through the ice and are pulled out again."
+  },
+  "time": {
+    "start": "1775-12-05",
+    "end": "1776-01-27"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q6389258"
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Noble_train_of_artillery",
+      "title": "Wikipedia (en): Noble train of artillery"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:thirteen-colonies",
+      "means": "person",
+      "path": [
+        {
+          "t": "1775-12-05",
+          "at": [-73.39, 43.84],
+          "place": "Fort Ticonderoga"
+        },
+        {
+          "t": "1775-12-09",
+          "at": [-73.4, 43.8],
+          "place": "Fort Ticonderoga",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1775-12-15",
+          "at": [-73.71, 43.42],
+          "place": "Fort George",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1775-12-24",
+          "at": [-73.6, 43.1],
+          "place": "Saratoga",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1776-01-04",
+          "at": [-73.75, 42.65],
+          "place": "Albany"
+        },
+        {
+          "t": "1776-01-09",
+          "at": [-73.7, 42.25],
+          "place": "Claverack"
+        },
+        {
+          "t": "1776-01-11",
+          "at": [-72.93, 42.18],
+          "place": "Blandford"
+        },
+        {
+          "t": "1776-01-13",
+          "at": [-72.75, 42.12],
+          "place": "Westfield",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1776-01-15",
+          "at": [-72.59, 42.1],
+          "place": "Springfield",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1776-01-25",
+          "at": [-71.42, 42.28],
+          "place": "Framingham"
+        },
+        {
+          "t": "1776-01-27",
+          "at": [-71.11, 42.37],
+          "place": "Cambridge"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:siege-of-boston"
+      }
+    ]
+  }
+}

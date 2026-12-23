@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:expulsion-of-the-acadians",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Vertreibung der Akadier",
+    "en": "The expulsion of the Acadians"
+  },
+  "summary": {
+    "de": "Soldaten verbrennen Dörfer an der Bucht von Fundy und bringen die Bewohner auf Schiffe. Von 11.500 Verschleppten sterben mindestens 5.000.",
+    "en": "Soldiers burn villages on the Bay of Fundy and put the inhabitants on ships. Of 11,500 deported people at least 5,000 die."
+  },
+  "time": {
+    "start": "1755-08-11",
+    "end": "1764-07-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2723587",
+    "wikipedia": {
+      "de": "Deportation der Akadier",
+      "en": "Expulsion of the Acadians"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians",
+      "title": "Wikipedia (en): Expulsion of the Acadians"
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/1404/",
+      "title": "UNESCO World Heritage Centre: Landscape of Grand Pré",
+      "locator": "Outstanding Universal Value"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-64.2987, 45.105],
+      "name": {
+        "de": "Grand-Pré, Nova Scotia",
+        "en": "Grand-Pré, Nova Scotia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:acadians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Akadier waren Nachkommen französischer Siedler. Sie hatten Salzwiesen eingedeicht und lebten seit 1713 unter britischer Herrschaft. Einen Treueeid ohne Bedingungen wollten viele nicht schwören, denn sie wollten nicht gegen Franzosen kämpfen. Einige halfen den französischen Festungen.\n\nIm Juli 1755 beschloss der Rat von Halifax, alle fortzubringen. Man verteilte sie auf die britischen Kolonien, später auf England und Frankreich. Viele starben an Krankheiten, vor Hunger oder bei Schiffbrüchen. Ihr Land bekamen andere.\n\nEin Teil fand eine neue Heimat in Louisiana. Dort wurden aus Akadiern Cajuns.",
+        "en": "The Acadians were descendants of French settlers. They had dyked salt meadows and had lived under British rule since 1713. Many did not want to swear an oath of loyalty without conditions, because they did not want to fight against the French. Some helped the French fortresses.\n\nIn July 1755 the council in Halifax decided to remove them all. They were spread over the British colonies, later over England and France. Many died of disease, of hunger or in shipwrecks. Others were given their land.\n\nSome found a new home in Louisiana. There Acadians became Cajuns."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A View of the Plundering and Burning of the City of Grymross, by Thomas Davies, 1758.JPG",
+        "caption": {
+          "de": "Das Dorf Grimross brennt, gemalt 1758 von Thomas Davies. Es ist das einzige Bild der Vertreibung aus jener Zeit.",
+          "en": "The village of Grimross burns, painted in 1758 by Thomas Davies. It is the only picture of the expulsion from that time."
+        },
+        "credit": "Thomas Davies",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "people:acadians",
+        "best": 11500,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "people:acadians",
+        "best": 5000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch Krankheit, Hunger und Schiffbruch.",
+          "en": "Deaths from disease, hunger and shipwreck."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:french-and-indian-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:battle-of-long-island",
+  "kind": "event.battle",
+  "title": {
+    "de": "New York geht verloren",
+    "en": "New York is lost"
+  },
+  "summary": {
+    "de": "Über 400 Schiffe und 32.000 Soldaten liegen vor New York. Washington verliert die größte Schlacht des Krieges und entkommt im Nebel.",
+    "en": "Over 400 ships and 32,000 soldiers lie off New York. Washington loses the largest battle of the war and escapes in the fog."
+  },
+  "time": "1776-08-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q862751",
+    "wikipedia": {
+      "de": "Schlacht von Long Island",
+      "en": "Battle of Long Island"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Long_Island",
+      "title": "Wikipedia (en): Battle of Long Island"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/New_York_and_New_Jersey_campaign",
+      "title": "Wikipedia (en): New York and New Jersey campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-73.966, 40.666],
+      "name": {
+        "de": "Brooklyn, New York",
+        "en": "Brooklyn, New York"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Briten umgingen die Amerikaner auf einem unbewachten Weg. Washington verlor etwa 1.400 Mann und saß mit dem Rücken zum Fluss.\n\nIn der Nacht zum 30. August setzten Boote seine ganze Armee über den East River. Als es hell wurde, lag dichter Nebel. Die Briten fanden leere Gräben.\n\nTrotzdem blieb New York bis zum Ende des Krieges in britischer Hand. Washington zog sich durch New Jersey zurück, und seine Armee wurde jeden Tag kleiner.",
+        "en": "The British went round the Americans on an unguarded road. Washington lost about 1,400 men and stood with his back to the river.\n\nIn the night to 30 August boats carried his whole army across the East River. When it grew light there was thick fog. The British found empty trenches.\n\nStill, New York stayed in British hands until the end of the war. Washington withdrew through New Jersey, and his army grew smaller every day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Englishfleetrevolution.jpeg",
+        "caption": {
+          "de": "Die britische Flotte vor New York, gemalt um 1776 von Thomas Davies.",
+          "en": "The British fleet off New York, painted around 1776 by Thomas Davies."
+        },
+        "credit": "Thomas Davies",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 300,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:united-states",
+        "best": 1079,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 64
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:sullivans-march",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Sullivans Zug durch das Land der Haudenosaunee",
+    "en": "Sullivan’s march through Haudenosaunee country"
+  },
+  "summary": {
+    "de": "3.200 Soldaten ziehen von Dorf zu Dorf, bis an den Genesee. Hinter ihnen bleibt nichts stehen.",
+    "en": "3,200 soldiers move from village to village, as far as the Genesee. Behind them nothing is left standing."
+  },
+  "time": {
+    "start": "1779-06-18",
+    "end": "1779-10-03"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sullivan_Expedition",
+      "title": "Wikipedia (en): Sullivan Expedition"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1779-06-18",
+          "at": [-75.22, 40.69],
+          "place": "Easton"
+        },
+        {
+          "t": "1779-06-23",
+          "at": [-75.88, 41.25],
+          "place": "Wyoming"
+        },
+        {
+          "t": "1779-07-31",
+          "at": [-75.88, 41.26],
+          "place": "Wyoming"
+        },
+        {
+          "t": "1779-08-11",
+          "at": [-76.52, 41.96],
+          "place": "Tioga"
+        },
+        {
+          "t": "1779-08-26",
+          "at": [-76.53, 41.98],
+          "place": "Tioga"
+        },
+        {
+          "t": "1779-08-29",
+          "at": [-76.73, 42.04],
+          "place": "Newtown"
+        },
+        {
+          "t": "1779-09-01",
+          "at": [-76.85, 42.35],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1779-09-07",
+          "at": [-76.98, 42.87],
+          "place": "Kanadaseaga",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1779-09-12",
+          "at": [-77.65, 42.75],
+          "place": "Hemlock Lake"
+        },
+        {
+          "t": "1779-09-14",
+          "at": [-77.83, 42.77],
+          "place": "Chenussio"
+        },
+        {
+          "t": "1779-09-15",
+          "at": [-77.83, 42.77],
+          "place": "Chenussio",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1779-09-24",
+          "at": [-76.8, 42.09],
+          "place": "Chemung River"
+        },
+        {
+          "t": "1779-10-03",
+          "at": [-76.52, 41.96],
+          "place": "Tioga"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:sullivan-expedition"
+      }
+    ]
+  }
+}

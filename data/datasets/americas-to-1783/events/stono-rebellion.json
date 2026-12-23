@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:stono-rebellion",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der Aufstand am Stono",
+    "en": "The Stono Rebellion"
+  },
+  "summary": {
+    "de": "Rund zwanzig Männer aus dem Kongo brechen auf nach Florida, wo Freiheit wartet. Sie trommeln und rufen Freiheit. Am Abend holt sie die Miliz ein.",
+    "en": "Some twenty men from the Kongo set out for Florida, where freedom waits. They drum and shout Liberty. In the evening the militia catches up."
+  },
+  "time": {
+    "start": "1739-09-09",
+    "end": "1739-09-09",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1536983",
+    "wikipedia": {
+      "de": "Stono-Aufstand",
+      "en": "Stono Rebellion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stono_Rebellion",
+      "title": "Wikipedia (en): Stono Rebellion"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-80.17, 32.75],
+      "name": {
+        "de": "Stono River, South Carolina",
+        "en": "Stono River, South Carolina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Spanien versprach jedem die Freiheit, der aus den englischen Kolonien nach Florida floh. In South Carolina waren mehr als die Hälfte der Menschen versklavt. Ihr Anführer Jemmy konnte lesen und schreiben. Er wählte einen Sonntag, an dem die Pflanzer in der Kirche saßen.\n\nDie Männer nahmen Waffen aus einem Laden. Unterwegs schlossen sich Dutzende an. Sie töteten mehr als zwanzig Weiße, einige verschonten sie. 35 bis 50 Aufständische starben. Ihre Köpfe stellte man an der Straße auf.\n\nDanach verbot die Kolonie Versklavten fast alles, was ihnen noch geblieben war.",
+        "en": "Spain promised freedom to everyone who fled from the English colonies to Florida. In South Carolina more than half of the people were enslaved. Their leader Jemmy could read and write. He chose a Sunday, when the planters sat in church.\n\nThe men took weapons from a store. Along the way dozens joined them. They killed more than twenty whites, some they spared. 35 to 50 of the rebels died. Their heads were set up along the road.\n\nAfterwards the colony forbade the enslaved almost everything they had been left with."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Stono Rebellion site - Jan 23 2013.jpg",
+        "caption": {
+          "de": "Am Stono River begann der Aufstand. Aufnahme von 2013.",
+          "en": "The rebellion began by the Stono River. Photograph of 2013."
+        },
+        "credit": "ProfReader",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 25
+      },
+      {
+        "measure": "killed",
+        "low": 35,
+        "high": 50,
+        "confidence": "approximate",
+        "note": {
+          "de": "Aufständische.",
+          "en": "Rebels."
+        }
+      }
+    ]
+  }
+}

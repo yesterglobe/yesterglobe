@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:de-grasse-to-the-chesapeake",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die französische Flotte",
+    "en": "The French fleet"
+  },
+  "summary": {
+    "de": "Aus Brest in die Karibik und weiter nach Virginia: Admiral de Grasse kommt genau zur rechten Zeit in die Chesapeake Bay.",
+    "en": "From Brest to the Caribbean and on to Virginia: Admiral de Grasse arrives in Chesapeake Bay at just the right time."
+  },
+  "time": {
+    "start": "1781-03-22",
+    "end": "1781-09-11"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Yorktown_campaign",
+      "title": "Wikipedia (en): Yorktown campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Chesapeake",
+      "title": "Wikipedia (en): Battle of the Chesapeake"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:kingdom-of-france",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1781-03-22",
+          "at": [-4.6, 48.33],
+          "place": "Brest"
+        },
+        {
+          "t": "1781-04-05",
+          "at": [-22, 33],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-04-28",
+          "at": [-60.8, 14.35],
+          "place": "Martinique",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1781-05-30",
+          "at": [-60.85, 11.2],
+          "place": "Tobago",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1781-06-20",
+          "at": [-61.1, 14.6],
+          "place": "Martinique",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1781-07-09",
+          "at": [-66.5, 18.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-07-16",
+          "at": [-72.2, 19.8],
+          "place": "Cap-Français"
+        },
+        {
+          "t": "1781-08-05",
+          "at": [-72.2, 19.85],
+          "place": "Cap-Français"
+        },
+        {
+          "t": "1781-08-17",
+          "at": [-78.0, 23.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-08-24",
+          "at": [-79.3, 29],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs ist geschätzt. Bekannt sind nur die Orte davor und danach.",
+            "en": "The course is estimated. Only the places before and after are known."
+          }
+        },
+        {
+          "t": "1781-08-30",
+          "at": [-76.05, 36.95],
+          "place": "Chesapeake Bay"
+        },
+        {
+          "t": "1781-09-05",
+          "at": [-75.6, 36.95],
+          "place": "Virginia Capes"
+        },
+        {
+          "t": "1781-09-11",
+          "at": [-76.05, 36.96],
+          "place": "Chesapeake Bay",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:battle-of-the-chesapeake"
+      }
+    ]
+  }
+}

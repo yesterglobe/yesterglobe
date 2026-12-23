@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:battle-of-the-chesapeake",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht vor der Chesapeake Bay",
+    "en": "The sea battle off Chesapeake Bay"
+  },
+  "summary": {
+    "de": "24 französische Schiffe treffen auf 19 britische. Kein Schiff wird erobert. Aber die britische Flotte fährt weg, und Cornwallis ist gefangen.",
+    "en": "24 French ships meet 19 British. No ship is captured. But the British fleet sails away, and Cornwallis is trapped."
+  },
+  "time": "1781-09-05",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1419459",
+    "wikipedia": {
+      "de": "Seeschlacht vor der Chesapeake Bay",
+      "en": "Battle of the Chesapeake"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Chesapeake",
+      "title": "Wikipedia (en): Battle of the Chesapeake"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yorktown_campaign",
+      "title": "Wikipedia (en): Yorktown campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-75.5392, 36.9675],
+      "name": {
+        "de": "Mündung der Chesapeake Bay",
+        "en": "Mouth of Chesapeake Bay"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Admiral de Grasse war aus der Karibik gekommen, mit 3.200 Soldaten an Bord. Er konnte nur bis Mitte Oktober bleiben. Zwei Stunden lang beschossen sich die Flotten. Danach segelten die Briten nach New York zurück.\n\nIn Yorktown wartete Cornwallis auf Hilfe über das Meer. Die nächste Flotte lief erst am 19. Oktober aus. Zwei Tage vorher hatte er um die Übergabe gebeten.",
+        "en": "Admiral de Grasse had come from the Caribbean with 3,200 soldiers on board. He could stay only until the middle of October. For two hours the fleets fired at each other. After that the British sailed back to New York.\n\nIn Yorktown Cornwallis was waiting for help across the sea. The next fleet did not leave until 19 October. Two days earlier he had asked for terms of surrender."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "BattleOfVirginiaCapes.jpg",
+        "caption": {
+          "de": "Die beiden Flotten vor der Bucht, gemalt im 20. Jahrhundert für die amerikanische Marine.",
+          "en": "The two fleets off the bay, painted in the 20th century for the American navy."
+        },
+        "credit": "V. Zveg, U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 90,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:kingdom-of-france",
+        "best": 220,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

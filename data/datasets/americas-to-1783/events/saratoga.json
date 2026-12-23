@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:saratoga",
+  "kind": "event.battle",
+  "title": {
+    "de": "Eine ganze Armee ergibt sich",
+    "en": "A whole army surrenders"
+  },
+  "summary": {
+    "de": "General Burgoyne marschiert von Kanada zum Hudson. Der Wald hält ihn auf, dann eine Übermacht. Am 17. Oktober gibt er mit 6.000 Mann auf.",
+    "en": "General Burgoyne marches from Canada to the Hudson. The forest holds him up, then superior numbers. On 17 October he gives up with 6,000 men."
+  },
+  "time": {
+    "start": "1777-09-19",
+    "end": "1777-10-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q846674",
+    "wikipedia": {
+      "de": "Schlacht von Saratoga",
+      "en": "Battles of Saratoga"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battles_of_Saratoga",
+      "title": "Wikipedia (en): Battles of Saratoga"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saratoga_campaign",
+      "title": "Wikipedia (en): Saratoga campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-73.6375, 42.9989],
+      "name": {
+        "de": "Saratoga, New York",
+        "en": "Saratoga, New York"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Plan war, Neuengland vom Rest abzuschneiden. Doch die andere britische Armee zog nach Philadelphia statt nach Norden. Die Amerikaner fällten Bäume und zerstörten Brücken, Burgoyne kam kaum voran.\n\nBei Bemis Heights hatte der polnische Ingenieur Tadeusz Kościuszko die Stellungen ausgebaut. Zweimal griff Burgoyne an. Den zweiten Kampf entschied auch Benedict Arnold, der später die Seiten wechselte.\n\nDie Nachricht ging nach Paris. Frankreich glaubte nun, dass die Amerikaner gewinnen können.",
+        "en": "The plan was to cut New England off from the rest. But the other British army moved to Philadelphia instead of north. The Americans felled trees and destroyed bridges, Burgoyne hardly made progress.\n\nAt Bemis Heights the Polish engineer Tadeusz Kościuszko had built up the positions. Twice Burgoyne attacked. The second fight was also decided by Benedict Arnold, who later changed sides.\n\nThe news went to Paris. France now believed that the Americans could win."
+      },
+      "significance": {
+        "de": "Aus einem Aufstand in den Kolonien wurde ein Krieg der Großmächte.",
+        "en": "An uprising in the colonies became a war of the great powers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Surrender of General Burgoyne.jpg",
+        "caption": {
+          "de": "Burgoyne ergibt sich, gemalt 1821 von John Trumbull.",
+          "en": "Burgoyne surrenders, painted in 1821 by John Trumbull."
+        },
+        "credit": "John Trumbull",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 440,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 90,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "captured",
+        "of": "state:great-britain",
+        "best": 6222,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}

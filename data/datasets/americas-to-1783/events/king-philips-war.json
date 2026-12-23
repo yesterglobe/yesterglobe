@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:king-philips-war",
+  "kind": "event.war",
+  "title": {
+    "de": "König Philips Krieg",
+    "en": "King Philip’s War"
+  },
+  "summary": {
+    "de": "Metacom, von den Siedlern König Philip genannt, führt mehrere Völker gegen die Kolonien. Zwölf Städte brennen. Am Ende sind die Wampanoag fast vernichtet.",
+    "en": "Metacom, called King Philip by the settlers, leads several peoples against the colonies. Twelve towns burn. In the end the Wampanoag are almost destroyed."
+  },
+  "time": {
+    "start": "1675-06-20",
+    "end": "1678-04-12",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q862257",
+    "wikipedia": {
+      "de": "King Philip’s War",
+      "en": "King Philip's War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/King_Philip's_War",
+      "title": "Wikipedia (en): King Philip's War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Metacomet",
+      "title": "Wikipedia (en): Metacomet"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/851",
+      "title": "Mary Rowlandson: Narrative of the Captivity and Restoration, 1682 (Project Gutenberg)",
+      "locator": "Introduction and First Remove"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.24, 41.6739],
+      "name": {
+        "de": "Neuengland",
+        "en": "New England"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "people:wampanoag",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Metacoms Vater Massasoit hatte die Pilger gerettet. Fünfzig Jahre später drängten immer mehr Siedler auf das Land der Wampanoag. Sie verlangten ihre Waffen und hängten drei Männer. Da begann der Krieg.\n\nMehr als die Hälfte der Städte Neuenglands wurde in den Krieg hineingezogen. Viele halten ihn für den tödlichsten der Kolonialzeit: Mehr als 1.000 Kolonisten und etwa 3.000 Indigene starben.\n\nAm 12. August 1676 wurde Metacom erschossen. Sein Kopf steckte mehr als zwanzig Jahre auf einem Pfahl in Plymouth. Seine Frau und seinen neunjährigen Sohn verkaufte man als Sklaven.",
+        "en": "Metacom’s father Massasoit had saved the Pilgrims. Fifty years later ever more settlers pushed onto the land of the Wampanoag. They demanded their weapons and hanged three men. Then the war began.\n\nMore than half of New England’s towns were drawn into the war. Many regard it as the deadliest of the colonial era: more than 1,000 colonists and about 3,000 Indigenous people died.\n\nOn 12 August 1676 Metacom was shot. For more than twenty years his head was stuck on a pole in Plymouth. His wife and his nine-year-old son were sold as slaves."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Philip King of Mount Hope by Paul Revere (cropped).jpeg",
+        "caption": {
+          "de": "Metacom, gezeichnet 1772 von Paul Revere. Wie er wirklich aussah, weiß niemand.",
+          "en": "Metacom, drawn in 1772 by Paul Revere. Nobody knows what he really looked like."
+        },
+        "credit": "Paul Revere",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:england",
+        "best": 1000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "best": 3000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Indigene Tote. Schätzungen gehen auseinander.",
+          "en": "Indigenous dead. Estimates differ."
+        }
+      }
+    ]
+  }
+}

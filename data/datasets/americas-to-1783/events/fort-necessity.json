@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fort-necessity",
+  "kind": "event.battle",
+  "title": {
+    "de": "Washington verliert seine erste Schlacht",
+    "en": "Washington loses his first battle"
+  },
+  "summary": {
+    "de": "Ein 22-Jähriger überfällt mit seinen Männern ein französisches Lager. Fünf Wochen später muss er sich im Regen ergeben. Es ist George Washington.",
+    "en": "A 22-year-old and his men attack a French camp. Five weeks later he has to surrender in the rain. He is George Washington."
+  },
+  "time": "1754-07-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2449358",
+    "wikipedia": {
+      "en": "Battle of Fort Necessity"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Necessity",
+      "title": "Wikipedia (en): Battle of Fort Necessity"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jumonville_Glen",
+      "title": "Wikipedia (en): Battle of Jumonville Glen"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.5872, 39.8142],
+      "name": {
+        "de": "Fort Necessity, Pennsylvania",
+        "en": "Fort Necessity, Pennsylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Gouverneur von Virginia hatte ihn geschickt, um die Franzosen vom Ohio zu vertreiben. Am 28. Mai überraschte Washington mit Kriegern der Haudenosaunee eine Gruppe Franzosen. Deren Anführer Jumonville starb. Wie, darüber gibt es mehrere Berichte. Einer sagt: Der Häuptling Tanacharison erschlug ihn, als er schon gefangen war.\n\nAm 3. Juli umzingelten 600 Franzosen und 100 Verbündete das kleine Fort auf der Wiese. In der Urkunde, die Washington unterschrieb, stand, er habe Jumonville ermordet. Er konnte kein Französisch und sagte später, man habe es ihm falsch übersetzt.",
+        "en": "The governor of Virginia had sent him to drive the French from the Ohio. On 28 May Washington, together with warriors of the Haudenosaunee, surprised a group of Frenchmen. Their leader Jumonville died. How, there are several accounts. One says that the chief Tanacharison struck him dead when he was already a prisoner.\n\nOn 3 July 600 French and 100 allies surrounded the small fort in the meadow. The document that Washington signed said that he had assassinated Jumonville. He knew no French and later said that it had been wrongly translated to him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "FortNecessityWithCannon.jpg",
+        "caption": {
+          "de": "Das nachgebaute Fort Necessity, 2009.",
+          "en": "The reconstructed Fort Necessity, 2009."
+        },
+        "credit": "Ikcerog",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 31
+      },
+      {
+        "measure": "killed",
+        "of": "state:kingdom-of-france",
+        "best": 3
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:french-and-indian-war"
+      }
+    ]
+  }
+}

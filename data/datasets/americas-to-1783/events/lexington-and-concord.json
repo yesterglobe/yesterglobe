@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lexington-and-concord",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die ersten Schüsse in Lexington",
+    "en": "The first shots at Lexington"
+  },
+  "summary": {
+    "de": "700 britische Soldaten sollen ein Waffenlager ausheben. Reiter warnen in der Nacht die Dörfer. Am Morgen stehen 77 Männer auf der Wiese von Lexington.",
+    "en": "700 British soldiers are to seize a store of arms. Riders warn the villages in the night. In the morning 77 men stand on the green at Lexington."
+  },
+  "time": "1775-04-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q778010",
+    "wikipedia": {
+      "de": "Gefechte von Lexington und Concord",
+      "en": "Battles of Lexington and Concord"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battles_of_Lexington_and_Concord",
+      "title": "Wikipedia (en): Battles of Lexington and Concord"
+    },
+    {
+      "url": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm",
+      "title": "April 19, 1775 (U.S. National Park Service)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.2308, 42.4494],
+      "name": {
+        "de": "Lexington und Concord, Massachusetts",
+        "en": "Lexington and Concord, Massachusetts"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:thirteen-colonies",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wer zuerst schoss, weiß bis heute niemand. Beide Anführer hatten befohlen, nicht zu schießen. Acht Männer aus Lexington starben.\n\nIn Concord fanden die Soldaten wenig. An der Nordbrücke standen ihnen 400 Männer gegenüber und schossen zurück. Auf dem Rückweg nach Boston wurden die Briten von allen Seiten angegriffen, hinter Mauern und Bäumen hervor. Am Abend waren 73 von ihnen tot und 49 Kolonisten.\n\nIn den Tagen darauf schlossen Tausende bewaffnete Bauern Boston ein.",
+        "en": "Who shot first nobody knows to this day. Both leaders had ordered their men not to shoot. Eight men from Lexington died.\n\nIn Concord the soldiers found little. At the North Bridge 400 men faced them and shot back. On the way back to Boston the British were attacked from all sides, from behind walls and trees. In the evening 73 of them were dead and 49 colonists.\n\nIn the days that followed thousands of armed farmers closed in on Boston."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Lexington Detail.jpg",
+        "caption": {
+          "de": "Lexington, gestochen noch 1775 von Amos Doolittle.",
+          "en": "Lexington, engraved by Amos Doolittle in the same year, 1775."
+        },
+        "credit": "Amos Doolittle, Ralph Earl",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:great-britain",
+        "best": 73
+      },
+      {
+        "measure": "killed",
+        "of": "state:thirteen-colonies",
+        "best": 49
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:american-revolutionary-war"
+      }
+    ]
+  }
+}
