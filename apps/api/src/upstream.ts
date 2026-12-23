@@ -31,6 +31,8 @@ export class Upstream {
   #folder: string;
   #shelf: Shelf;
   #running = new Map<string, Promise<string | null>>();
+  /** Until when we leave a service alone, by the folder its files go to. */
+  #paused = new Map<string, number>();
 
   constructor(folder: string, limit = Number.POSITIVE_INFINITY) {
     this.#folder = folder;
@@ -119,12 +121,20 @@ export class Upstream {
     }
     const running = this.#running.get(file);
     if (running) return running;
-    const job = this.#download(file, url, type).finally(() => this.#running.delete(file));
+    const [service = name] = name.split(path.sep);
+    // Whoever keeps asking during a pause is locked out for longer.
+    if (Date.now() < (this.#paused.get(service) ?? 0)) return Promise.resolve(null);
+    const job = this.#download(service, file, url, type).finally(() => this.#running.delete(file));
     this.#running.set(file, job);
     return job;
   }
 
-  async #download(file: string, url: string, type: string): Promise<string | null> {
+  async #download(
+    service: string,
+    file: string,
+    url: string,
+    type: string,
+  ): Promise<string | null> {
     try {
       const response = await fetch(url, {
         headers: { 'User-Agent': USER_AGENT },
@@ -132,6 +142,9 @@ export class Upstream {
       });
       if (!response.ok || !response.headers.get('content-type')?.startsWith(type)) {
         console.warn(`upstream ${response.status} ${url}`);
+        if (response.status === 429 || response.status === 503) {
+          this.#paused.set(service, Date.now() + pauseOf(response.headers.get('retry-after')));
+        }
         return null;
       }
       const bytes = new Uint8Array(await response.arrayBuffer());
@@ -145,6 +158,15 @@ export class Upstream {
       return null;
     }
   }
+}
+
+/** How long a server wants to be left alone, in milliseconds. It names seconds or a date. */
+export function pauseOf(header: string | null): number {
+  const seconds = /^\d+$/.test(header ?? '')
+    ? Number(header)
+    : (Date.parse(header ?? '') - Date.now()) / 1000;
+  // Without a time we wait a minute. More than an hour would be a mistake on the other side.
+  return (seconds > 0 ? Math.min(seconds, 3600) : 60) * 1000;
 }
 
 /** The words of a snippet of HTML, short enough for a credit line. */
