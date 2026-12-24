@@ -110,6 +110,22 @@ describe('two states drawn over each other', () => {
       ['1943', '1944', 2, 9],
     ]);
   });
+
+  it('stays as it was when a neighbour changes far away', () => {
+    const own = box('own', [0, 9], '1940', '1944');
+    own.properties.source = 'https://www.openhistoricalmap.org/relation/1';
+    const features = [
+      own,
+      box('east', [7, 12], '1939', null),
+      box('east', [20, 22], '1939', '1941'),
+      box('east', [20, 23], '1941', null),
+    ];
+    giveWay(features, '1', ['east']);
+    const slices = features.filter((f) => f.properties.entity === 'own');
+    expect(slices.map((f) => [f.properties.from, f.properties.to, ...extent(f)])).toEqual([
+      ['1940', '1944', 0, 7],
+    ]);
+  });
 });
 
 describe('the end of a relation', () => {

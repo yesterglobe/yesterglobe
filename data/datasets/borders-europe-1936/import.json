@@ -1,12 +1,12 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1943-02-03",
+  "to": "1944-01-14",
   "include": [
     2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264, 2693263, 2696481,
     2696482, 2693265, 2693266
   ],
-  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479],
+  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2923084, 2956707, 2956734],
   "toleranceDegrees": 0.004,
   "dates": {
     "2692357": {
@@ -84,7 +84,8 @@
     },
     "2696482": {
       "from": "1942-09-01",
-      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year."
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left.",
+      "to": "1944-11-09"
     },
     "2696481": {
       "from": "1941-11-15",
@@ -93,7 +94,33 @@
     },
     "2693265": {
       "from": "1942-09-01",
-      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year."
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left.",
+      "to": "1944-11-09"
+    },
+    "2747832": {
+      "to": "1943-09-10",
+      "because": "The armistice was announced on the evening of 8 September 1943. The map changes on 10 September, when Rome fell to the German troops, see https://en.wikipedia.org/wiki/Operation_Achse."
+    },
+    "2794960": {
+      "from": "1943-09-10",
+      "to": "1944-08-25",
+      "because": "The armistice was announced on the evening of 8 September 1943. The map changes on 10 September, when Rome fell to the German troops, see https://en.wikipedia.org/wiki/Operation_Achse. Corsica is handed over below, so that the later versions of this relation are not needed."
+    },
+    "2794958": {
+      "from": "1943-09-10",
+      "because": "The armistice was announced on the evening of 8 September 1943. The map changes on 10 September, when Rome fell to the German troops, see https://en.wikipedia.org/wiki/Operation_Achse. Until the republic was proclaimed on 23 September the area is shown as occupied, see below."
+    },
+    "2800536": {
+      "from": "1943-08-17",
+      "because": "The fighting on Sicily ended on 17 August 1943, see https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily. The source begins a month later."
+    },
+    "2692359": {
+      "to": "1944-03-19",
+      "because": "German troops occupied Hungary on 19 March 1944, see https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944). The source gives only the year."
+    },
+    "2693266": {
+      "to": "1944-11-09",
+      "because": "The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left."
     }
   },
   "overlaps": {
@@ -109,6 +136,14 @@
         "reichskommissariat-ukraine"
       ],
       "because": "The source keeps the Soviet Union as it was in law and draws the areas under German and Romanian administration on top of it."
+    },
+    "2747832": {
+      "with": ["allied-military-government"],
+      "because": "The source draws Sicily under the military government of the Allies on top of the kingdom."
+    },
+    "2794960": {
+      "with": ["allied-military-government"],
+      "because": "The source draws Sicily under the military government of the Allies on top of the kingdom."
     }
   },
   "handovers": [
@@ -140,7 +175,7 @@
         "en": "German-occupied Denmark"
       },
       "from": "1940-04-09",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
     },
     {
@@ -163,7 +198,7 @@
         "en": "German-occupied Netherlands"
       },
       "from": "1940-05-15",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://de.wikipedia.org/wiki/Reichskommissariat_Niederlande"
     },
     {
@@ -175,7 +210,7 @@
         "en": "German-occupied Norway"
       },
       "from": "1940-06-10",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://de.wikipedia.org/wiki/Norwegen_unter_deutscher_Besatzung"
     },
     {
@@ -211,7 +246,7 @@
         "en": "German-occupied Guernsey"
       },
       "from": "1940-06-30",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -222,7 +257,7 @@
         "en": "German-occupied Jersey"
       },
       "from": "1940-07-01",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -291,7 +326,7 @@
         "en": "Italian-occupied Montenegro"
       },
       "from": "1941-06-07",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
     },
     {
@@ -303,7 +338,7 @@
         "en": "Occupied Greece"
       },
       "from": "1941-04-30",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -315,7 +350,7 @@
         "en": "Occupied Crete"
       },
       "from": "1941-06-01",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -327,7 +362,7 @@
         "en": "Italian-occupied France"
       },
       "from": "1942-11-11",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://fr.wikipedia.org/wiki/Zone_d%27occupation_italienne_en_France"
     },
     {
@@ -339,8 +374,88 @@
         "en": "German-occupied France"
       },
       "from": "1942-11-11",
-      "until": "1943-02-03",
+      "until": "1944-01-14",
       "source": "https://en.wikipedia.org/wiki/Case_Anton"
+    },
+    {
+      "area": "italy",
+      "within": [8.4, 41.32, 9.7, 43.1],
+      "to": "france-vichy",
+      "name": {
+        "de": "Französisches Komitee für die Nationale Befreiung",
+        "en": "French Committee of National Liberation"
+      },
+      "from": "1943-10-04",
+      "until": "1944-03",
+      "source": "https://en.wikipedia.org/wiki/Italian_occupation_of_Corsica"
+    }
+  ],
+  "under": [
+    {
+      "areas": ["Vichy France"],
+      "entity": "france",
+      "name": {
+        "de": "Französisch-Nordafrika",
+        "en": "French North Africa"
+      },
+      "from": "1942-11-14",
+      "until": "1943-06-03",
+      "source": "https://en.wikipedia.org/wiki/French_Civil_and_Military_High_Command"
+    },
+    {
+      "areas": ["Vichy France", "French Committee of National Liberation"],
+      "entity": "france",
+      "name": {
+        "de": "Französisches Komitee für die Nationale Befreiung",
+        "en": "French Committee of National Liberation"
+      },
+      "from": "1943-06-03",
+      "until": "1944-06-03",
+      "source": "https://en.wikipedia.org/wiki/French_Committee_of_National_Liberation"
+    },
+    {
+      "areas": ["Italian Social Republic"],
+      "entity": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Italien",
+        "en": "German-occupied Italy"
+      },
+      "from": "1943-09-10",
+      "until": "1943-09-23",
+      "source": "https://en.wikipedia.org/wiki/Operation_Achse"
+    },
+    {
+      "areas": ["Italian-occupied France"],
+      "entity": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Frankreich",
+        "en": "German-occupied France"
+      },
+      "from": "1943-09-10",
+      "until": "1944-01-14",
+      "source": "https://en.wikipedia.org/wiki/Italian_occupation_of_France"
+    },
+    {
+      "areas": ["Italian-occupied Montenegro"],
+      "entity": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Montenegro",
+        "en": "German-occupied Montenegro"
+      },
+      "from": "1943-09-12",
+      "until": "1944-01-14",
+      "source": "https://en.wikipedia.org/wiki/German-occupied_territory_of_Montenegro"
+    },
+    {
+      "areas": ["Italian Aegean Islands"],
+      "entity": "german-reich",
+      "name": {
+        "de": "Deutsch besetzte Ägäis-Inseln",
+        "en": "German-occupied Aegean islands"
+      },
+      "from": "1943-09-11",
+      "until": "1945-05-08",
+      "source": "https://en.wikipedia.org/wiki/Dodecanese_campaign"
     }
   ],
   "entities": {
@@ -718,6 +833,31 @@
       "key": "reichskommissariat-ukraine",
       "de": "Reichskommissariat Ukraine",
       "en": "Reichskommissariat Ukraine"
+    },
+    "Q2838298": {
+      "key": "allied-military-government",
+      "de": "Alliierte Militärregierung",
+      "en": "Allied Military Government"
+    },
+    "Q131744754": {
+      "key": "german-reich",
+      "de": "Deutsch besetztes Albanien",
+      "en": "German-occupied Albania"
+    },
+    "2961564": {
+      "key": "german-reich",
+      "de": "Deutsch besetztes Italien",
+      "en": "German-occupied Italy"
+    },
+    "Q153660": {
+      "key": "italian-social-republic",
+      "de": "Italienische Sozialrepublik",
+      "en": "Italian Social Republic"
+    },
+    "Q3752897": {
+      "key": "italy",
+      "de": "Königreich Italien",
+      "en": "Kingdom of Italy"
     }
   }
 }

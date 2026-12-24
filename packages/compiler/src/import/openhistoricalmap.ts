@@ -259,7 +259,15 @@ export function giveWay(features: Shape[], id: string, neighbours: string[]): vo
     const properties = { ...own.properties, from: day, to: turns[i + 1] ?? to };
     return { ...own, properties, geometry: shape(rest) };
   });
-  features.splice(features.indexOf(own), 1, ...slices);
+  // A neighbour that changed far away leaves the shape as it was.
+  const different: Shape[] = [];
+  for (const slice of slices) {
+    const last = different.at(-1);
+    if (last && JSON.stringify(last.geometry) === JSON.stringify(slice.geometry))
+      last.properties.to = slice.properties.to;
+    else different.push(slice);
+  }
+  features.splice(features.indexOf(own), 1, ...different);
 }
 
 /** Works through the handovers in order, so that a later one sees the result of those before. */
