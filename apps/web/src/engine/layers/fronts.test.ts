@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { largest, settle } from './fronts.ts';
+import { campaignAt, settle } from './fronts.ts';
 
 const attack = { actor: 'state:german-reich', regains: false, start: 0, rest: 100 };
 const ally = { ...attack, actor: 'state:italy' };
@@ -52,17 +52,33 @@ describe('fronts in the same theatre', () => {
 });
 
 describe('the days of a campaign', () => {
-  const theatre = (name: string, start: number, size: number) => ({
+  const theatre = (name: string, start: number, bounds: [number, number, number, number]) => ({
     ...{ name, start, end: 200 },
-    fronts: [{ bounds: [0, 0, size, size] as [number, number, number, number] }],
+    fronts: [{ bounds }],
   });
-  const theatres = [theatre('karelia', 18, 1), theatre('east', 0, 3)];
+  const theatres = [
+    theatre('karelia', 18, [0.58, 0.26, 0.6, 0.29]),
+    theatre('east', 0, [0.54, 0.24, 0.64, 0.37]),
+    theatre('west', 100, [0.48, 0.32, 0.53, 0.37]),
+    theatre('new guinea', 100, [0.89, 0.5, 1.03, 0.54]),
+  ];
 
-  it('are counted for the largest of several fronts', () => {
-    expect(largest(theatres, 30)?.name).toBe('east');
+  it('are counted where the visitor looks', () => {
+    expect(campaignAt(theatres, 120, [0.5, 0.345])?.name).toBe('west');
+    expect(campaignAt(theatres, 120, [0.58, 0.34])?.name).toBe('east');
+    expect(campaignAt(theatres, 120, [0.28, 0.38])).toBeUndefined();
   });
 
-  it('end with the campaign', () => {
-    expect(largest(theatres, 201)).toBeUndefined();
+  it('are counted for the largest of several fronts at the same place', () => {
+    expect(campaignAt(theatres, 30, [0.59, 0.28])?.name).toBe('east');
+  });
+
+  it('are counted on both sides of the date line', () => {
+    expect(campaignAt(theatres, 120, [0.01, 0.52])?.name).toBe('new guinea');
+  });
+
+  it('begin and end with the campaign', () => {
+    expect(campaignAt(theatres, 99, [0.5, 0.345])).toBeUndefined();
+    expect(campaignAt(theatres, 201, [0.5, 0.345])).toBeUndefined();
   });
 });

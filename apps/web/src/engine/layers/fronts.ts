@@ -2,7 +2,7 @@ import { toGregorian } from '@atlas/chronology';
 import type { FrontMeta, Pack } from '@atlas/format';
 import type { CustomRenderMethodInput } from 'maplibre-gl';
 import type { TerritoryModel } from '../data/territories.ts';
-import { flat, Program, rgb, texture } from '../gl.ts';
+import { flat, Program, rgb, texture, toMercator } from '../gl.ts';
 import type { Frame, Layer } from '../layer.ts';
 import { bindPartVertices, type TerritoryLayer } from './territories.ts';
 
@@ -227,16 +227,22 @@ interface Theatre {
   counts: number[];
 }
 
-/** Of several campaigns at the same time, the one over the largest area counts the days. */
-export function largest<
+/**
+ * The campaign whose days are counted: the one the visitor looks at. In Normandy it is day 1 when in
+ * the East it is day 1081. If several lie over each other, the largest one counts. The place is in
+ * Mercator units from 0 to 1, as the bounds are.
+ */
+export function campaignAt<
   T extends { start: number; end: number; fronts: Pick<FrontMeta, 'bounds'>[] },
->(theatres: T[], now: number): T | undefined {
+>(theatres: T[], now: number, [x, y]: readonly [number, number]): T | undefined {
   const size = ({ fronts }: T) => {
     const [west, north, east, south] = fronts[0]?.bounds ?? [0, 0, 0, 0];
     return (east - west) * (south - north);
   };
+  const covers = ({ bounds: [west, north, east, south] }: Pick<FrontMeta, 'bounds'>) =>
+    y >= north && y <= south && (((x - west) % 1) + 1) % 1 <= east - west;
   return theatres
-    .filter((t) => now >= t.start && now <= t.end)
+    .filter((t) => now >= t.start && now <= t.end && t.fronts.some(covers))
     .sort((a, b) => size(b) - size(a))[0];
 }
 
@@ -432,9 +438,9 @@ export class FrontLayer implements Layer {
     this.#drawAll(gl, args, this.#effects, frame);
   }
 
-  /** "Day 9" of the campaign running now. */
-  campaignDay(now: number): number | null {
-    const theatre = largest(this.#theatres, now);
+  /** "Day 9" of the campaign that runs now at this place. */
+  campaignDay(now: number, lng: number, lat: number): number | null {
+    const theatre = campaignAt(this.#theatres, now, toMercator(lng, lat));
     if (!theatre) return null;
     const local = (t: number) => {
       const { year, month, day } = toGregorian(t + 1 / 24);
