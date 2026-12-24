@@ -20,10 +20,11 @@ import { homePage } from './pages/home.ts';
 import { missingPage } from './pages/missing.ts';
 import { storyList, storyPage } from './pages/story.ts';
 import { topicList, topicPage } from './pages/topic.ts';
-import { FIRST_YEAR, LAST_YEAR, YEARS, yearList, yearPage } from './pages/year.ts';
+import { FIRST_YEAR, LAST_YEAR, yearList, yearPage } from './pages/year.ts';
 import { type Pictures, previewOf } from './photo.ts';
 import { LOCALES } from './text.ts';
 import { readYear, slugToYear, yearToSlug } from './time.ts';
+import { yearsToFind } from './years.ts';
 
 export interface SiteOptions {
   /** The repository, for the documents in it. */
@@ -223,7 +224,7 @@ function listPlaces(library: Library, shelf: Shelf): Place[] {
         add(doc.slug ? `docs/${doc.slug}` : 'docs', () =>
           docPage(library, shelf, locale, doc.slug),
         );
-    for (const year of YEARS)
+    for (const year of yearsToFind(library))
       add(`years/${yearToSlug(year)}`, () => yearPage(library, year, locale));
     for (const entry of library.entries.values()) {
       if (!entry.path) continue;

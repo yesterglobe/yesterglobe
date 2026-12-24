@@ -1,4 +1,4 @@
-import type { Locale } from '@atlas/chronology';
+import { formatYear, type Locale } from '@atlas/chronology';
 import type { CitationInput, LonLat, RecordDetail } from '@atlas/format';
 import { atlasLink, type Entry, type Library, tr } from '../library.ts';
 import type { MapExtras } from '../map.ts';
@@ -6,7 +6,8 @@ import { address, plain } from '../markdown.ts';
 import { knownName, searchTitles } from '../names.ts';
 import { type Page, shorten } from '../page.ts';
 import { correctionForm, fileOnGitHub, otherLocale, TEXT } from '../text.ts';
-import { formatSpan, formatYears, toIso, withoutClock } from '../time.ts';
+import { formatSpan, formatYears, toIso, withoutClock, yearToSlug } from '../time.ts';
+import { yearsToFind } from '../years.ts';
 
 export function eventPage(library: Library, entry: Entry, locale: Locale): Page {
   const { detail } = entry;
@@ -66,7 +67,9 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
     body.push(`## ${t.numbers}`, `| | | |\n| --- | --- | --- |\n${rows.join('\n')}`);
   }
 
-  const context = related(library, detail, locale);
+  const context = [related(library, detail, locale), yearLink(library, detail, locale)]
+    .filter(Boolean)
+    .join('\n\n');
   if (context) body.push(`## ${t.context}`, context);
   body.push(`## ${t.sources}`, citations(detail, locale));
   body.push(`## ${t.aboutRecord}`, about(detail, locale));
@@ -276,6 +279,14 @@ function related(library: Library, detail: RecordDetail, locale: Locale): string
   return [...groups]
     .map(([words, items]) => `**${words}**\n\n${items.map((i) => `- ${i}`).join('\n')}`)
     .join('\n\n');
+}
+
+/** From one event to everything else in its year, if there is enough to see. */
+function yearLink(library: Library, { time }: RecordDetail, locale: Locale): string {
+  const { year } = time.start.civil;
+  if (!yearsToFind(library).includes(year)) return '';
+  const name = TEXT[locale].thatYear(formatYear(year, locale));
+  return `[${name}](/${locale}/years/${yearToSlug(year)})`;
 }
 
 export function citation(s: CitationInput, sources: RecordDetail['sources']): string {

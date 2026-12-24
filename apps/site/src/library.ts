@@ -26,6 +26,8 @@ export class Library {
   readonly entries = new Map<string, Entry>();
   /** Curated datasets by id, each in the order of time. */
   readonly topics = new Map<string, Entry[]>();
+  /** What we tell ourselves about a year, the most important first. */
+  readonly years = new Map<number, Entry[]>();
   readonly #maps: Cartographer | null;
   readonly #drawn = new Memory<string>(20_000_000);
   readonly #shares: (name: string) => string | null;
@@ -49,6 +51,15 @@ export class Library {
       }
       if (entries.length > 0) this.topics.set(dataset.id, entries);
     }
+    for (const entry of this.entries.values()) {
+      const { precision, qualifier, civil } = entry.detail.time.start;
+      // "Around 1450" and "in the 15th century" say nothing about a single year.
+      if (!entry.path?.startsWith('events/') || entry.thin) continue;
+      if (qualifier !== 'exact' || precision === 'decade' || precision === 'century') continue;
+      this.years.set(civil.year, [...(this.years.get(civil.year) ?? []), entry]);
+    }
+    for (const entries of this.years.values())
+      entries.sort((a, b) => b.detail.summary.salience - a.detail.summary.salience);
   }
 
   dataset(id: string) {
