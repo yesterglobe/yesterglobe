@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:end-of-the-siege-of-leningrad",
+  "kind": "event.battle",
+  "title": {
+    "de": "Leningrad ist frei",
+    "en": "Leningrad is free"
+  },
+  "summary": {
+    "de": "Nach fast 900 Tagen vertreibt die Rote Armee die Wehrmacht von der Stadt. Am Abend des 27. Januar 1944 leuchtet Salut über der Newa.",
+    "en": "After almost 900 days the Red Army drives the Germans away from the city. On the evening of 27 January 1944 a salute lights up the Neva."
+  },
+  "time": {
+    "start": "1944-01-14",
+    "end": "1944-01-27"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q692065",
+    "wikipedia": {
+      "de": "Leningrad-Nowgoroder Operation",
+      "en": "Leningrad–Novgorod offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leningrad–Novgorod_offensive",
+      "title": "Wikipedia (en): Leningrad–Novgorod offensive"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Leningrad-Nowgoroder_Operation",
+      "title": "Wikipedia (de): Leningrad-Nowgoroder Operation",
+      "locator": "Verluste"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-12.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 12"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.3167, 59.95],
+      "name": {
+        "de": "Leningrad, heute Sankt Petersburg",
+        "en": "Leningrad, today Saint Petersburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit September 1941 hatte die Wehrmacht die Stadt eingeschlossen, um sie auszuhungern. Ein schmaler Landweg war seit Anfang 1943 offen. Doch noch immer schlugen Granaten in den Straßen ein.\n\nHeimlich brachten Schiffe und Lastwagen über 50.000 Soldaten in einen kleinen Brückenkopf im Westen der Stadt. Am 14. Januar 1944 griffen sie von dort an, am Tag darauf auch aus der Stadt heraus. In weniger als zwei Wochen lag die Front bis zu 100 Kilometer entfernt.\n\nAm 27. Januar um acht Uhr abends feuerten 324 Geschütze Salut. Lange war jedes Licht verboten gewesen. Nun war der ganze Himmel hell.",
+        "en": "Since September 1941 the German army had cut off the city in order to starve it. A narrow route over land had been open since early 1943. But shells still hit the streets.\n\nIn secret, ships and lorries took more than 50,000 soldiers to a small bridgehead west of the city. On 14 January 1944 they attacked from there, and the day after also from the city itself. In less than two weeks the front was up to 100 kilometres away.\n\nOn 27 January at eight in the evening 324 guns fired a salute. For a long time every light had been forbidden. Now the whole sky was bright."
+      },
+      "significance": {
+        "de": "Von hier drängte die Rote Armee die Wehrmacht bis an die Grenze Estlands zurück. Dort blieb die Front ein halbes Jahr lang stehen.",
+        "en": "From here the Red Army pushed the Germans back to the border of Estonia. There the front stood still for half a year."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Салют в Ленинграде.jpg",
+        "caption": {
+          "de": "Feuerwerk über Leningrad am Abend des 27. Januar 1944.",
+          "en": "Fireworks over Leningrad on the evening of 27 January 1944."
+        },
+        "credit": "Sergey Strunnikov",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Opasna eta storona.jpg",
+        "caption": {
+          "de": "Leningrad, 1944: Ein Warnschild vor dem Beschuss wird nicht mehr gebraucht. „Diese Straßenseite ist am gefährlichsten“.",
+          "en": "Leningrad, 1944: a sign that warned of the shelling is no longer needed. “This side of the street is the most dangerous”."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 314000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In der ganzen Offensive bis zum 1. März. 77.000 von ihnen starben.",
+          "en": "In the whole offensive until 1 March. 77,000 of them died."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 72000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis zum 1. März.",
+          "en": "Until 1 March."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

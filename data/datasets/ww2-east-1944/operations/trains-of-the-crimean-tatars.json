@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:trains-of-the-crimean-tatars",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Züge der Krimtataren nach Usbekistan",
+    "en": "The trains of the Crimean Tatars to Uzbekistan"
+  },
+  "summary": {
+    "de": "Mehr als 3000 Kilometer im verschlossenen Güterwagen: Die ersten Züge kommen am 29. Mai an. Gezeigt ist nur die Richtung.",
+    "en": "More than 3,000 kilometres in sealed freight cars: the first trains arrive on 29 May. Only the direction is shown."
+  },
+  "time": {
+    "start": "1944-05-18",
+    "end": "1944-06-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars",
+      "title": "Wikipedia (en): Deportation of the Crimean Tatars"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-05-18T12:00+03:00",
+          "at": [34.1, 44.95],
+          "place": "Simferopol",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars",
+              "title": "Wikipedia (en): Deportation of the Crimean Tatars"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-29T12:00+03:00",
+          "at": [69.24, 41.3],
+          "place": "Taschkent",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Crimean_Tatars",
+              "title": "Wikipedia (en): Deportation of the Crimean Tatars"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportation-of-the-crimean-tatars"
+      }
+    ]
+  }
+}

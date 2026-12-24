@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:iasi-chisinau-offensive",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Zusammenbruch in Rumänien",
+    "en": "The collapse in Romania"
+  },
+  "summary": {
+    "de": "In wenigen Tagen schließt die Rote Armee am Pruth eine ganze deutsche Armee ein. Mehr als 115.000 Soldaten geraten in Gefangenschaft.",
+    "en": "In a few days the Red Army surrounds a whole German army on the Prut. More than 115,000 soldiers are taken prisoner."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-08-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q311765",
+    "wikipedia": {
+      "de": "Operation Jassy-Kischinew",
+      "en": "Second Jassy–Kishinev offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Jassy–Kishinev_offensive",
+      "title": "Wikipedia (en): Second Jassy–Kishinev offensive"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-16.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 16"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.9, 47.05],
+      "name": {
+        "de": "Zwischen Iași und Chișinău",
+        "en": "Between Iași and Chișinău"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit April stand die Front im Nordosten Rumäniens still. Die deutsche Führung hatte viele Panzer von hier nach Polen geschickt. Rumänische Generäle warnten vor einem zweiten Stalingrad. Man glaubte ihnen nicht.\n\nAm 20. August 1944 griff die Rote Armee aus zwei Richtungen an. Ihre Panzer trafen sich am Pruth, hinter der deutschen 6. Armee. Diese Armee war nach Stalingrad neu aufgestellt worden. Nun ging sie zum zweiten Mal unter.\n\nDamit lag der Weg auf den Balkan offen. Deutschland verlor das Öl von Ploiești.",
+        "en": "Since April the front in the northeast of Romania had stood still. The German command had sent many tanks from here to Poland. Romanian generals warned of a second Stalingrad. Nobody believed them.\n\nOn 20 August 1944 the Red Army attacked from two directions. Its tanks met on the Prut, behind the German 6th Army. This army had been set up again after Stalingrad. Now it was destroyed for the second time.\n\nWith that the way to the Balkans was open. Germany lost the oil of Ploiești."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "low": 115000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-from-june-1944"
+      }
+    ]
+  }
+}

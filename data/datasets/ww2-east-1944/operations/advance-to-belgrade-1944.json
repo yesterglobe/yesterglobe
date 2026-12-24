@@ -1,0 +1,176 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:advance-to-belgrade-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der Vormarsch auf Belgrad 1944",
+    "en": "The advance on Belgrade, 1944"
+  },
+  "summary": {
+    "de": "Im Oktober 1944 befreien jugoslawische Partisanen, die Rote Armee und bulgarische Truppen den Osten Serbiens.",
+    "en": "In October 1944 Yugoslav Partisans, the Red Army and Bulgarian troops free the east of Serbia."
+  },
+  "time": {
+    "start": "1944-09-28",
+    "end": "1944-10-21"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/12-yugoslavia.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-32.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 32: The Southeastern Theater",
+      "locator": "German front line, 21 September"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-31.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 31: Army Group South, 5–29 October 1944",
+      "locator": "German front lines, 5 and 29 October"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+      "title": "Wikipedia (en): Belgrade offensive"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["serbia-occupied"],
+        "at": "1941-06-21",
+        "bbox": [18.9, 42.2, 23.1, 46.2]
+      },
+      "origin": [
+        {
+          "t": "1944-09-28",
+          "line": [[22.3, 44.65], [22.6, 44.25], [22.4, 43.95], [22.55, 43.5], [22.95, 43.1]]
+        },
+        {
+          "t": "1944-10-01",
+          "line": [[21.45, 45.0], [21.0, 45.45], [20.65, 45.85], [20.35, 46.1]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-10-06",
+          "at": [20.45, 45.8333],
+          "place": "Kikinda",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Кикинда",
+              "title": "Wikipedia (sr): Кикинда"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-06",
+          "at": [20.6403, 44.8706],
+          "place": "Pančevo",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 17"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-08",
+          "at": [21.0768, 44.334],
+          "place": "Velika Plana",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 17"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-11",
+          "at": [21.95, 43],
+          "place": "Leskovac",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Лесковац",
+              "title": "Wikipedia (sr): Лесковац"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-14",
+          "at": [21.8958, 43.3208],
+          "place": "Niš",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Ниш",
+              "title": "Wikipedia (sr): Ниш"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-15",
+          "at": [21.3306, 43.5806],
+          "place": "Kruševac",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Крушевац",
+              "title": "Wikipedia (sr): Крушевац"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-20",
+          "at": [20.4667, 44.8167],
+          "place": "Belgrade",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/12-yugoslavia.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БЕЛГРАД"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-21",
+          "at": [20.9172, 44.0101],
+          "place": "Kragujevac",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Крагујевац",
+              "title": "Wikipedia (sr): Крагујевац"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [19.6, 45.95],
+        [20.0, 45.4],
+        [20.15, 44.9],
+        [20.25, 44.6],
+        [20.45, 44.2],
+        [20.65, 43.85],
+        [20.95, 43.5],
+        [21.35, 43.2],
+        [21.5, 42.9],
+        [21.6, 42.4]
+      ],
+      "heldUntil": "1944-10-22"
+    }
+  }
+}

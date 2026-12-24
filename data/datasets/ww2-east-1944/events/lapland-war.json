@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:lapland-war",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Krieg in Lappland",
+    "en": "The Lapland War"
+  },
+  "summary": {
+    "de": "Finnland kämpft nun gegen seinen früheren Verbündeten. Die Wehrmacht zieht nach Norwegen ab und verbrennt hinter sich fast alles.",
+    "en": "Finland now fights against its former ally. The German army withdraws to Norway and burns almost everything behind it."
+  },
+  "time": {
+    "start": "1944-09-28",
+    "end": "1945-04-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154940",
+    "wikipedia": {
+      "de": "Lapplandkrieg",
+      "en": "Lapland War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lapland_War",
+      "title": "Wikipedia (en): Lapland War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rovaniemi",
+      "title": "Wikipedia (en): Battle of Rovaniemi"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 18"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.7333, 66.5],
+      "name": {
+        "de": "Rovaniemi, Finnland",
+        "en": "Rovaniemi, Finland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:finland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zuerst spielten beide Seiten den Krieg nur vor. Sie hatten heimlich abgesprochen, wer wann wohin geht. Die Finnen nannten es „Herbstmanöver“. Das genügte der Sowjetunion nicht. Ende September 1944 begannen die Kämpfe.\n\nDie Wehrmacht zog auf den wenigen Straßen nach Norden. Sie sprengte Brücken, legte Minen und zündete Häuser an. In Rovaniemi explodierte auch ein Zug mit Munition. Neun von zehn Gebäuden der Stadt wurden zerstört. Am 16. Oktober kamen die Finnen.\n\nIn ganz Lappland verbrannten 14.900 Gebäude, dazu 675 Brücken. Die letzten deutschen Soldaten verließen das Land erst am 27. April 1945. Noch Jahrzehnte später fand man ihre Minen.",
+        "en": "At first both sides only pretended to be at war. In secret they had agreed who would go where and when. The Finns called it the “fall maneuvers”. That was not enough for the Soviet Union. At the end of September 1944 the fighting began.\n\nThe German army moved north along the few roads. It blew up bridges, laid mines and set houses on fire. In Rovaniemi a train with ammunition exploded as well. Nine out of ten buildings in the town were destroyed. On 16 October the Finns arrived.\n\nIn all of Lapland 14,900 buildings were destroyed, and 675 bridges as well. The last German soldiers left the country only on 27 April 1945. Their mines were still being found decades later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "FinnishTroops Rovaniemi1944 LaplandWar 004.jpg",
+        "caption": {
+          "de": "Finnische Soldaten im zerstörten Rovaniemi, 16. Oktober 1944.",
+          "en": "Finnish soldiers in the ruins of Rovaniemi, 16 October 1944."
+        },
+        "credit": "Kim Borg",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Burned tree and ruins.jpg",
+        "caption": {
+          "de": "Von den Häusern in Rovaniemi stehen nur noch die Schornsteine, 16. Oktober 1944.",
+          "en": "Only the chimneys of the houses in Rovaniemi are left standing, 16 October 1944."
+        },
+        "credit": "Kim Borg",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:finland",
+        "best": 774
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 1000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

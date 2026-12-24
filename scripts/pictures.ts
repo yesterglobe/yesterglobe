@@ -104,6 +104,12 @@ const DNIEPER: Scene = {
   center: [33.2, 49.9],
   zoom: 5.2,
 };
+const VISTULA: Scene = {
+  t: fromCivil(1944, 7, 27),
+  span: 60,
+  center: [24.6, 53.2],
+  zoom: 4.9,
+};
 const MEZZOGIORNO: Scene = {
   t: fromCivil(1943, 9, 13),
   span: 60,
@@ -231,6 +237,11 @@ const STORIES = {
     scene: DNIEPER,
     de: ['Von Kursk bis Kyjiw', '1943–1944'],
     en: ['From Kursk to Kyiv', '1943–1944'],
+  },
+  'ww2-from-leningrad-to-budapest': {
+    scene: VISTULA,
+    de: ['Von Leningrad bis Budapest', '1944–1945'],
+    en: ['From Leningrad to Budapest', '1944–1945'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -365,6 +376,11 @@ function cards(): Map<string, Card> {
     scene: DNIEPER,
     title: l === 'de' ? 'Krieg im Osten 1943' : 'The war in the East, 1943',
     line: l === 'de' ? 'Von Kursk bis Kyjiw' : 'From Kursk to Kyiv',
+  }));
+  both('topic-ww2-east-1944', (l) => ({
+    scene: VISTULA,
+    title: l === 'de' ? 'Krieg im Osten 1944' : 'The war in the East, 1944',
+    line: l === 'de' ? 'Von Leningrad bis Budapest' : 'From Leningrad to Budapest',
   }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,

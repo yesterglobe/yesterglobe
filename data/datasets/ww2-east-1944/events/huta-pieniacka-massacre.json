@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:huta-pieniacka-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Huta Pieniacka",
+    "en": "The Huta Pieniacka massacre"
+  },
+  "summary": {
+    "de": "Männer der SS-Division „Galizien“ umstellen ein polnisches Dorf. Sie töten zwischen 500 und 1500 Menschen und brennen fast alles nieder.",
+    "en": "Men of the SS division “Galicia” surround a Polish village. They kill between 500 and 1,500 people and burn down almost everything."
+  },
+  "time": "1944-02-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q323886",
+    "wikipedia": {
+      "de": "Huta-Pieniacka-Massaker",
+      "en": "Huta Pieniacka massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Huta_Pieniacka_massacre",
+      "title": "Wikipedia (en): Huta Pieniacka massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.099, 49.902],
+      "name": {
+        "de": "Huta Pieniacka, heute Ukraine",
+        "en": "Huta Pieniacka, today Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:poland",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Huta Pieniacka lebten etwa 1000 Polen. Dazu kamen Familien aus der Umgebung, die vor ukrainischen Nationalisten geflohen waren. Im Dorf gab es Menschen, die Partisanen halfen.\n\nAm Morgen des 28. Februar 1944 kam ein Regiment, das zur SS-Division „Galizien“ gehörte. Seine Soldaten waren Ukrainer, die Befehle gaben nach Aussage von Zeugen deutsche Offiziere. Sie trieben Frauen, Kinder und Männer zusammen und töteten sie.\n\nDas Dorf wurde nie wieder aufgebaut. Untersuchungen in Polen und in der Ukraine bestätigten das Verbrechen. Über die Zahl der Toten sind sie sich nicht einig.",
+        "en": "About 1,000 Poles lived in Huta Pieniacka. There were also families from the area who had fled from Ukrainian nationalists. Some people in the village helped partisans.\n\nOn the morning of 28 February 1944 a regiment came that belonged to the SS division “Galicia”. Its soldiers were Ukrainians, and according to witnesses German officers gave the orders. They drove women, children and men together and killed them.\n\nThe village was never rebuilt. Investigations in Poland and in Ukraine confirmed the crime. They do not agree on the number of the dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HutaPieniacka-2.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Ermordeten von Huta Pieniacka, 2007.",
+          "en": "The memorial to the murdered of Huta Pieniacka, 2007."
+        },
+        "credit": "Stako",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 500,
+        "high": 1500,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

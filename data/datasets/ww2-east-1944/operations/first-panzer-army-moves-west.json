@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-panzer-army-moves-west",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die 1. Panzerarmee zieht nach Westen",
+    "en": "The 1st Panzer Army moves west"
+  },
+  "summary": {
+    "de": "Der ganze Kessel wandert: Mehr als eine Woche lang kämpft sich die Armee durch Schlamm und über Flüsse, bis sie am 6. April wieder Anschluss hat.",
+    "en": "The whole pocket moves: for more than a week the army fights its way through mud and across rivers until it is linked up again on 6 April."
+  },
+  "time": {
+    "start": "1944-03-28",
+    "end": "1944-04-06"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket",
+      "title": "Wikipedia (en): Kamenets–Podolsky pocket"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1944-03-28T06:00+02:00",
+          "at": [26.75, 48.95],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket",
+              "title": "Wikipedia (en): Kamenets–Podolsky pocket"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-03-29T18:00+02:00",
+          "at": [26.2, 48.85],
+          "place": "Skala am Sbrutsch",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket",
+              "title": "Wikipedia (en): Kamenets–Podolsky pocket"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-04-03T12:00+02:00",
+          "at": [25.75, 48.98],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-04-06T12:00+02:00",
+          "at": [25.4, 49.0833],
+          "place": "Butschatsch",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:kamianets-podilskyi-pocket"
+      }
+    ]
+  }
+}

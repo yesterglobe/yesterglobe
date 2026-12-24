@@ -1,0 +1,309 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-offensive-in-crimea-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die sowjetische Offensive auf der Krim 1944",
+    "en": "The Soviet offensive in Crimea, 1944"
+  },
+  "summary": {
+    "de": "Am 8. April 1944 beginnt der Angriff auf die abgeschnittene Krim. Nach fünf Wochen ist die ganze Halbinsel befreit.",
+    "en": "On 8 April 1944 the attack on Crimea begins, which had been cut off. After five weeks the whole peninsula is free."
+  },
+  "time": {
+    "start": "1944-04-08",
+    "end": "1944-05-12"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-25.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 25: The Battle for the Crimea",
+      "locator": "the front on 8 April and in the following days"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:german-reich", "state:romania"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["soviet-union"],
+        "at": "1941-06-21",
+        "bbox": [20.5, 43.9, 36.9, 60.6]
+      },
+      "origin": [
+        {
+          "t": "1944-04-08",
+          "line": [
+            [33.0, 46.1],
+            [33.59, 46.16],
+            [33.71, 46.14],
+            [33.88, 45.98],
+            [34.15, 46.05],
+            [34.6, 46.03],
+            [34.95, 45.86],
+            [35.35, 45.62]
+          ]
+        },
+        {
+          "t": "1944-04-10",
+          "line": [[36.47, 45.46], [36.5, 45.4], [36.47, 45.34], [36.44, 45.1]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-04-11",
+          "at": [34.3933, 45.7086],
+          "place": "Dzhankoi",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДЖАНКОЙ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-11",
+          "at": [36.4681, 45.3386],
+          "place": "Kerch",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КЕРЧЬ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-13",
+          "at": [34.6022, 45.0544],
+          "place": "Bilohirsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КАРАСУБАЗАР (БЕЛОГОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-13",
+          "at": [35.3794, 45.0289],
+          "place": "Feodosia",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Феодосия",
+              "title": "Wikipedia (ru): Феодосия"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-13",
+          "at": [34.1, 44.9484],
+          "place": "Simferopol",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СИМФЕРОПОЛЬ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-13",
+          "at": [35.0886, 45.0292],
+          "place": "Staryi Krym",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СТАРЫЙ КРЫМ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-13",
+          "at": [33.3583, 45.2],
+          "place": "Yevpatoriya",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЕВПАТОРИЯ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-14",
+          "at": [33.8608, 44.7528],
+          "place": "Bakhchysarai",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАХЧИСАРАЙ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-15",
+          "at": [34.3978, 44.6672],
+          "place": "Alushta",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "АЛУШТА"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-15",
+          "at": [34.1553, 44.4994],
+          "place": "Yalta",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЯЛТА"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-16",
+          "at": [34.0431, 44.4197],
+          "place": "Alupka",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "АЛУПКА"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-18",
+          "at": [33.598, 44.5053],
+          "place": "Balaklava",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАЛАКЛАВА"
+            }
+          ]
+        },
+        {
+          "t": "1944-05-07",
+          "at": [33.5834, 44.5529],
+          "place": "Sapun Heights",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            }
+          ]
+        },
+        {
+          "t": "1944-05-09",
+          "at": [33.5333, 44.6],
+          "place": "Sevastopol",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕВАСТОПОЛЬ"
+            }
+          ]
+        },
+        {
+          "t": "1944-05-12",
+          "at": [33.38, 44.585],
+          "place": "Cape Chersonesus",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-04-17",
+          "until": "1944-05-07",
+          "line": [
+            [33.56, 44.72],
+            [33.66, 44.68],
+            [33.67, 44.62],
+            [33.63, 44.57],
+            [33.6, 44.53],
+            [33.55, 44.49]
+          ],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 13"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+              "title": "Wikipedia (en): Crimean offensive"
+            }
+          ],
+          "note": {
+            "de": "Vor Sewastopol, bis zum Sturm vom 7. Mai 1944.",
+            "en": "Before Sevastopol, until the assault of 7 May 1944."
+          }
+        }
+      ],
+      "limit": [
+        [31.6, 44.0],
+        [31.6, 45.8],
+        [32.3, 45.9],
+        [33.0, 46.1],
+        [33.59, 46.16],
+        [33.71, 46.14],
+        [33.88, 45.98],
+        [34.15, 46.05],
+        [34.6, 46.03],
+        [34.95, 45.86],
+        [35.35, 45.62],
+        [35.8, 45.66],
+        [36.3, 45.62],
+        [36.62, 45.46],
+        [36.64, 45.3],
+        [36.62, 45.1],
+        [36.6, 44.3]
+      ],
+      "heldUntil": "1945-01-12"
+    }
+  }
+}

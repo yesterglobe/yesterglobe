@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:wola-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Wola",
+    "en": "The Wola massacre"
+  },
+  "summary": {
+    "de": "In einem Warschauer Stadtteil gehen SS und Polizei von Haus zu Haus. In wenigen Tagen ermorden sie Zehntausende Männer, Frauen und Kinder.",
+    "en": "In one district of Warsaw SS and police go from house to house. In a few days they murder tens of thousands of men, women and children."
+  },
+  "time": {
+    "start": "1944-08-05",
+    "end": "1944-08-12"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q559291",
+    "wikipedia": {
+      "de": "Massaker von Wola",
+      "en": "Wola massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wola_massacre",
+      "title": "Wikipedia (en): Wola massacre"
+    },
+    {
+      "url": "https://pl.wikipedia.org/wiki/Rzeź_Woli",
+      "title": "Wikipedia (pl): Rzeź Woli"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.9572, 52.2333],
+      "name": {
+        "de": "Wola, Warschau",
+        "en": "Wola, Warsaw"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:poland",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als Hitler und Himmler vom Aufstand hörten, befahlen sie, Warschau zu vernichten und niemanden zu schonen. Am Morgen des 5. August 1944 kamen die Truppen von Westen in den Stadtteil Wola. Heinz Reinefarth führte Polizei und SS, dazu kam die Einheit des Verbrechers Oskar Dirlewanger.\n\nSie holten die Menschen aus den Kellern, führten sie in Höfe und Fabriken und schossen. Sie ermordeten Kranke in ihren Betten, zusammen mit Ärzten und Schwestern. Die Toten ließen sie verbrennen.\n\nReinefarth kam nie für Warschau vor Gericht. Nach dem Krieg wurde er Bürgermeister von Westerland auf Sylt und Abgeordneter im Landtag von Schleswig-Holstein.",
+        "en": "When Hitler and Himmler heard of the uprising, they ordered Warsaw to be destroyed and nobody to be spared. On the morning of 5 August 1944 the troops entered the district of Wola from the west. Heinz Reinefarth led police and SS, and with them came the unit of the criminal Oskar Dirlewanger.\n\nThey took people from the cellars, led them into courtyards and factories and shot them. They murdered sick people in their beds, together with doctors and nurses. They had the dead burned.\n\nReinefarth never stood trial for Warsaw. After the war he became mayor of Westerland on the island of Sylt and a member of the state parliament of Schleswig-Holstein."
+      },
+      "significance": {
+        "de": "Der Mord sollte den Willen der Stadt brechen. Danach kämpften die Aufständischen nur noch entschlossener.",
+        "en": "The murder was meant to break the will of the city. After it the insurgents fought with even more determination."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mieszkańcy Woli wypędzani ze swoich domów podczas powstania warszawskiego.jpg",
+        "caption": {
+          "de": "Menschen aus Wola, von Deutschen aus ihren Häusern getrieben, August 1944. Deutsche Aufnahme.",
+          "en": "People of Wola, driven from their homes by Germans, August 1944. German photograph."
+        },
+        "credit": "Alfred Mensebach",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 30000,
+        "high": 65000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die meisten Schätzungen liegen bei 40.000 bis 50.000. Einige Forscher nennen höchstens 15.000.",
+          "en": "Most estimates are 40,000 to 50,000. Some researchers give 15,000 at most."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:warsaw-uprising"
+      }
+    ]
+  }
+}

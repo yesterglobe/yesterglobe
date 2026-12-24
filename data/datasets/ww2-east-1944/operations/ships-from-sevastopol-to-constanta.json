@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ships-from-sevastopol-to-constanta",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Schiffe von Sewastopol nach Constanța",
+    "en": "The ships from Sevastopol to Constanța"
+  },
+  "summary": {
+    "de": "Rumänische und deutsche Schiffe fahren vier Wochen lang hin und her. Bomben und Torpedos treffen viele, und am Ende bleiben 26.700 Mann zurück.",
+    "en": "Romanian and German ships go back and forth for four weeks. Bombs and torpedoes hit many of them, and in the end 26,700 men are left behind."
+  },
+  "time": {
+    "start": "1944-04-15",
+    "end": "1944-05-14"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+      "title": "Wikipedia (en): Crimean offensive"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:romania",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-05-10T22:00+03:00",
+          "at": [33.4, 44.57],
+          "place": "Sewastopol",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+              "title": "Wikipedia (en): Crimean offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-11T10:00+03:00",
+          "at": [31.2, 44.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+              "title": "Wikipedia (en): Crimean offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-11T22:00+03:00",
+          "at": [28.67, 44.17],
+          "place": "Constanța",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+              "title": "Wikipedia (en): Crimean offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-crimea"
+      }
+    ]
+  }
+}

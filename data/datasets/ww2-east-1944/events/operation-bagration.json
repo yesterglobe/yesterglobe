@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-bagration",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Bagration",
+    "en": "Operation Bagration"
+  },
+  "summary": {
+    "de": "Drei Jahre nach dem deutschen Überfall schlägt die Rote Armee in Belarus zu. In zwölf Tagen verliert die Wehrmacht dort 25 Divisionen.",
+    "en": "Three years after the German attack the Red Army strikes in Belarus. Within twelve days the German army loses 25 divisions there."
+  },
+  "time": {
+    "start": "1944-06-22",
+    "end": "1944-08-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151052",
+    "wikipedia": {
+      "de": "Operation Bagration",
+      "en": "Operation Bagration"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Bagration",
+      "title": "Wikipedia (en): Operation Bagration"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-15.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 15"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Byelorussia_during_World_War_II",
+      "title": "Wikipedia (en): German occupation of Byelorussia during World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2, 54.3],
+      "name": {
+        "de": "Belarus",
+        "en": "Belarus"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die deutsche Führung rechnete mit einem Angriff in der Ukraine. Dorthin schickte sie ihre Panzer. In Wahrheit sammelten sich in Belarus 1,2 Millionen sowjetische Soldaten, versteckt in den Wäldern. Partisanen sprengten Gleise hinter der Front.\n\nAm 22. Juni 1944 begann der Angriff. Hitler hatte Städte wie Witebsk, Orscha und Bobruisk zu „festen Plätzen“ erklärt. Niemand durfte sie verlassen. So wurden die Truppen dort eingeschlossen.\n\nIn sechs Wochen kam die Rote Armee bis an die Weichsel. Die Wehrmacht verlor mehr Menschen als bei Stalingrad. In Belarus fanden die Befreier verbrannte Dörfer und zerstörte Städte. Etwa jeder vierte Mensch war während der Besatzung getötet worden.",
+        "en": "The German command expected an attack in Ukraine. That is where it sent its tanks. In truth 1.2 million Soviet soldiers were gathering in Belarus, hidden in the forests. Partisans blew up railway tracks behind the front.\n\nOn 22 June 1944 the attack began. Hitler had declared towns such as Vitebsk, Orsha and Bobruisk to be “fortified places”. Nobody was allowed to leave them. So the troops there were surrounded.\n\nIn six weeks the Red Army reached the Vistula. The German army lost more people than at Stalingrad. In Belarus the liberators found burned villages and destroyed towns. About one in four people had been killed during the occupation."
+      },
+      "significance": {
+        "de": "Es war die schwerste Niederlage der deutschen Militärgeschichte. Wenige Tage zuvor waren die Alliierten in der Normandie gelandet.",
+        "en": "It was the heaviest defeat in German military history. Two weeks before, the Allies had landed in Normandy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "194407 abandoned german vehicles belarus (revised).jpg",
+        "caption": {
+          "de": "Zerstörte deutsche Fahrzeuge bei Babrujsk, Sommer 1944.",
+          "en": "Destroyed German vehicles near Babruysk, summer 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "low": 400000,
+        "high": 450000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-from-june-1944"
+      }
+    ]
+  }
+}

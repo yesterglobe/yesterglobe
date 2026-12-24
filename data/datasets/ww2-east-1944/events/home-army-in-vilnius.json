@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:home-army-in-vilnius",
+  "kind": "event.battle",
+  "title": {
+    "de": "Polens Heimatarmee in Vilnius",
+    "en": "Poland’s Home Army in Vilnius"
+  },
+  "summary": {
+    "de": "Polnische Kämpfer helfen, Vilnius zu befreien. Wenige Tage später lädt die Rote Armee ihre Anführer ein und verhaftet sie.",
+    "en": "Polish fighters help to free Vilnius. A few days later the Red Army invites their leaders and arrests them."
+  },
+  "time": {
+    "start": "1944-07-07",
+    "end": "1944-07-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q719515",
+    "wikipedia": {
+      "en": "Operation Ostra Brama"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ostra_Brama",
+      "title": "Wikipedia (en): Operation Ostra Brama"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vilnius_offensive",
+      "title": "Wikipedia (en): Vilnius offensive"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.317, 54.683],
+      "name": {
+        "de": "Vilnius, Litauen",
+        "en": "Vilnius, Lithuania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:home-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vor dem Krieg gehörte Vilnius zu Polen, unter dem Namen Wilno. Auch Litauen beanspruchte die Stadt. Die polnische Heimatarmee wollte sie vor der Roten Armee befreien. So sollte die Welt sehen, wem sie gehört.\n\nAm 7. Juli 1944 griffen die Polen an. Allein waren sie zu schwach. Bis zum 13. Juli kämpften sie zusammen mit sowjetischen Soldaten in den Straßen.\n\nAm 16. Juli wurde ihr Kommandeur Aleksander Krzyżanowski zu einem Gespräch eingeladen und dort verhaftet. Am Tag darauf entwaffnete die Rote Armee seine Leute. Mehr als 5700 kamen in Lager.",
+        "en": "Before the war Vilnius belonged to Poland, under the name of Wilno. Lithuania claimed the city too. The Polish Home Army wanted to free it before the Red Army did. The world was to see whose city it was.\n\nOn 7 July 1944 the Poles attacked. Alone they were too weak. Until 13 July they fought in the streets together with Soviet soldiers.\n\nOn 16 July their commander, Aleksander Krzyżanowski, was invited to talks and arrested there. The day after, the Red Army disarmed his people. More than 5,700 were taken to camps."
+      },
+      "significance": {
+        "de": "So ging es der Heimatarmee auch in Lwiw. Trotzdem begann sie drei Wochen später den Aufstand in Warschau.",
+        "en": "The same happened to the Home Army in Lviv. It still began the uprising in Warsaw three weeks later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "19440712 soviet and ak soldiers vilnius.jpg",
+        "caption": {
+          "de": "Gemeinsam auf Streife: polnische und sowjetische Soldaten in Vilnius, Juli 1944.",
+          "en": "On patrol together: Polish and Soviet soldiers in Vilnius, July 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "formation:home-army",
+        "low": 5700
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

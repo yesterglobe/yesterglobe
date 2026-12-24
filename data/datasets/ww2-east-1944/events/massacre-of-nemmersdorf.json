@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:massacre-of-nemmersdorf",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Nemmersdorf: ein Verbrechen und eine Lüge",
+    "en": "Nemmersdorf: a crime and a lie"
+  },
+  "summary": {
+    "de": "In einem Dorf in Ostpreußen töten Soldaten der Roten Armee Zivilisten. Goebbels macht daraus Propaganda mit erfundenen Einzelheiten.",
+    "en": "In a village in East Prussia soldiers of the Red Army kill civilians. Goebbels turns it into propaganda with invented details."
+  },
+  "time": {
+    "start": "1944-10-21",
+    "end": "1944-10-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q125955",
+    "wikipedia": {
+      "de": "Massaker von Nemmersdorf",
+      "en": "Nemmersdorf massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Massaker_von_Nemmersdorf",
+      "title": "Wikipedia (de): Massaker von Nemmersdorf"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nemmersdorf_massacre",
+      "title": "Wikipedia (en): Nemmersdorf massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.066, 54.52],
+      "name": {
+        "de": "Nemmersdorf, heute Majakowskoje, Russland",
+        "en": "Nemmersdorf, today Mayakovskoye, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Oktober 1944 kam die Rote Armee zum ersten Mal in das Gebiet des alten Deutschen Reichs. Am 21. Oktober nahm sie das Dorf Nemmersdorf ein. Viele Bewohner waren noch da oder saßen mit ihren Wagen auf der Straße fest.\n\nEine Überlebende berichtete, wie Soldaten Menschen aus einem Unterstand holten und erschossen. In und um das Dorf starben etwa 23 bis 30 Menschen. Bei einigen weiß man nicht, wie.\n\nKurz darauf war die Wehrmacht zurück. Die Propaganda ließ Bilder mit Toten machen und erfand Einzelheiten dazu. Die Deutschen sollten bis zum Letzten kämpfen. Doch viele Menschen in Ostpreußen packten aus Angst ihre Sachen.",
+        "en": "In October 1944 the Red Army entered the territory of the old German Reich for the first time. On 21 October it took the village of Nemmersdorf. Many of its people were still there or were stuck on the road with their carts.\n\nOne survivor reported how soldiers took people out of a shelter and shot them. In and around the village about 23 to 30 people died. For some of them it is not known how.\n\nSoon after that the German army was back. The propaganda had pictures of dead bodies taken and invented details. The Germans were meant to fight to the last. But many people in East Prussia packed their things out of fear."
+      },
+      "significance": {
+        "de": "Die übertriebenen Zahlen wurden noch Jahrzehnte nach dem Krieg wiederholt. Erst spät prüfte ein Forscher aus der Gegend, was belegt ist.",
+        "en": "The exaggerated numbers were repeated for decades after the war. Only much later did a researcher from the area check what can be proved."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-464-0385I-24, Nemmersdorf (Ostpreußen), Grabkreuze.jpg",
+        "caption": {
+          "de": "Ein Grabkreuz in Nemmersdorf, Oktober 1944. Aufnahme der deutschen Propaganda.",
+          "en": "A grave marker in Nemmersdorf, October 1944. Taken by German propaganda."
+        },
+        "credit": "Bundesarchiv, Bild 101I-464-0385I-24 / Kleiner",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 23,
+        "high": 30,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-advance-into-poland-1944"
+      }
+    ]
+  }
+}

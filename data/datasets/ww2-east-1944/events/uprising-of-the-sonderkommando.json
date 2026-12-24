@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:uprising-of-the-sonderkommando",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand des Sonderkommandos in Auschwitz",
+    "en": "The uprising of the Sonderkommando in Auschwitz"
+  },
+  "summary": {
+    "de": "Jüdische Gefangene greifen mit Messern und Äxten die SS an. Junge Frauen haben Schießpulver für sie geschmuggelt. Ein Krematorium brennt.",
+    "en": "Jewish prisoners attack the SS with knives and axes. Young women have smuggled gunpowder for them. A crematorium burns."
+  },
+  "time": "1944-10-07",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonderkommando",
+      "title": "Wikipedia (en): Sonderkommando",
+      "locator": "Revolts"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/sonderkommandos",
+      "title": "United States Holocaust Memorial Museum: Sonderkommandos"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roza_Robota",
+      "title": "Wikipedia (en): Roza Robota"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.1753, 50.0367],
+      "name": {
+        "de": "Auschwitz-Birkenau, Polen",
+        "en": "Auschwitz-Birkenau, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Sonderkommando waren jüdische Gefangene, die die SS zu der schlimmsten Arbeit im Lager zwang. Sie mussten die Toten aus den Gaskammern holen und verbrennen. Sie wussten, dass auch sie sterben sollten.\n\nMonatelang schmuggelten junge Jüdinnen aus einer Fabrik winzige Päckchen Schießpulver ins Lager. Am 7. Oktober 1944 erfuhren die Männer, dass die SS sie holen wollte. Da griffen sie an. Das Krematorium IV ging in Flammen auf. Einige entkamen aus dem Lager, wurden aber noch am selben Tag gefangen.\n\n451 Männer starben. Vier der Frauen wurden im Januar 1945 vor den anderen Gefangenen gehängt. Sie wurden gefoltert und nannten doch keine Namen.",
+        "en": "The Sonderkommando were Jewish prisoners whom the SS forced to do the worst work in the camp. They had to take the dead out of the gas chambers and burn them. They knew that they were to die as well.\n\nFor months young Jewish women smuggled tiny packets of gunpowder from a factory into the camp. On 7 October 1944 the men learned that the SS was coming for them. Then they attacked. Crematorium IV went up in flames. Some escaped from the camp but were caught the same day.\n\n451 men died. Four of the women were hanged in front of the other prisoners in January 1945. They were tortured and still gave no names."
+      },
+      "significance": {
+        "de": "Einige der Männer hatten Berichte geschrieben und im Boden vergraben. Man fand sie nach dem Krieg.",
+        "en": "Some of the men had written reports and buried them in the ground. They were found after the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Roza Robota (1921-1945).jpg",
+        "caption": {
+          "de": "Róża Robota vor dem Krieg. Sie half, das Pulver für den Aufstand zu schmuggeln.",
+          "en": "Róża Robota before the war. She helped to smuggle the powder for the uprising."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 451
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:auschwitz-birkenau"
+      }
+    ]
+  }
+}

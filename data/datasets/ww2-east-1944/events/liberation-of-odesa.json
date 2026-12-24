@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-odesa",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Befreiung von Odesa",
+    "en": "The liberation of Odesa"
+  },
+  "summary": {
+    "de": "In einer Nacht im April räumen deutsche und rumänische Truppen den Hafen. Partisanen verhindern, dass sie alles sprengen.",
+    "en": "One night in April German and Romanian troops leave the port. Partisans keep them from blowing everything up."
+  },
+  "time": {
+    "start": "1944-04-09",
+    "end": "1944-04-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4331407",
+    "wikipedia": {
+      "en": "Odessa Offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Odessa_Offensive",
+      "title": "Wikipedia (en): Odessa Offensive"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Odessa_massacre",
+      "title": "Wikipedia (en): Odessa massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.7233, 46.4825],
+      "name": {
+        "de": "Odesa, Ukraine",
+        "en": "Odesa, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Oktober 1941 hatte Rumänien Odesa besetzt. Zehntausende Juden waren hier ermordet worden. Nun kam die Rote Armee entlang der Küste zurück.\n\nAm Abend des 9. April 1944 erreichte sie die ersten Vororte. Den Verteidigern blieb nur noch ein Übergang nach Westen. In der Nacht griffen Partisanen sie auch in der Stadt an. So konnten sie den Hafen nicht ganz zerstören.\n\nAm Morgen des 10. April um zehn Uhr war die Stadt frei. Zwei Tage später stand die Rote Armee am Dnister. Am anderen Ufer lag das Gebiet, um das sich die Sowjetunion und Rumänien stritten.",
+        "en": "Romania had occupied Odesa since October 1941. Tens of thousands of Jews had been murdered here. Now the Red Army came back along the coast.\n\nOn the evening of 9 April 1944 it reached the first suburbs. The defenders had only one crossing left to the west. During the night partisans attacked them inside the city as well. So they could not destroy the port completely.\n\nAt ten in the morning on 10 April the city was free. Two days later the Red Army stood on the Dniester. On the other bank lay the land that the Soviet Union and Romania were fighting over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Liberazione di Odessa 10 aprile 1944.png",
+        "caption": {
+          "de": "Sowjetische Soldaten vor der Oper von Odessa, 10. April 1944.",
+          "en": "Soviet soldiers in front of the opera house of Odesa, 10 April 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 33370,
+        "note": {
+          "de": "Die 6. Armee im April 1944, mit Kranken.",
+          "en": "The 6th Army in April 1944, including the sick."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-in-early-1944"
+      }
+    ]
+  }
+}

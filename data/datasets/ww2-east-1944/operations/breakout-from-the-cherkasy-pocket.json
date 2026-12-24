@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:breakout-from-the-cherkasy-pocket",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Ausbruch bei Tscherkassy",
+    "en": "The breakout near Cherkasy"
+  },
+  "summary": {
+    "de": "Nachts brechen die Eingeschlossenen auf. Im Morgengrauen schießen Panzer auf sie. Bis zu den eigenen Linien sind es nur wenige Kilometer.",
+    "en": "The surrounded men set out at night. At dawn tanks fire at them. It is only a few kilometres to their own lines."
+  },
+  "time": {
+    "start": "1944-02-16",
+    "end": "1944-02-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy",
+      "title": "Wikipedia (en): Battle of Korsun–Cherkassy"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-11.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 11"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "army",
+      "path": [
+        {
+          "t": "1944-02-16T23:00+01:00",
+          "at": [30.93, 49.32],
+          "place": "Schanderiwka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy",
+              "title": "Wikipedia (en): Battle of Korsun–Cherkassy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-02-17T04:10+01:00",
+          "at": [30.86, 49.28],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy",
+              "title": "Wikipedia (en): Battle of Korsun–Cherkassy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-02-17T06:30+01:00",
+          "at": [30.8233, 49.2569],
+          "place": "Lysjanka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy",
+              "title": "Wikipedia (en): Battle of Korsun–Cherkassy"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:cherkasy-pocket"
+      }
+    ]
+  }
+}

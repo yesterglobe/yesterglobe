@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:cherkasy-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kessel von Tscherkassy",
+    "en": "The Cherkasy pocket"
+  },
+  "summary": {
+    "de": "Fast 60.000 deutsche Soldaten sitzen im Schlamm fest. In der Nacht brechen sie aus. Viele ertrinken im eisigen Fluss, 1450 Verwundete bleiben zurück.",
+    "en": "Almost 60,000 German soldiers are stuck in the mud. At night they break out. Many drown in the icy river, 1,450 wounded are left behind."
+  },
+  "time": {
+    "start": "1944-01-24",
+    "end": "1944-02-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q509417",
+    "wikipedia": {
+      "de": "Kesselschlacht von Tscherkassy",
+      "en": "Battle of Korsun–Cherkassy"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Korsun–Cherkassy",
+      "title": "Wikipedia (en): Battle of Korsun–Cherkassy"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-11.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 11"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.0, 49.35],
+      "name": {
+        "de": "Bei Korsun, Ukraine",
+        "en": "Near Korsun, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Dnepr hielten zwei deutsche Korps noch ein Stück der alten Front. Hitler wollte es nicht räumen. Ende Januar 1944 griff die Rote Armee von zwei Seiten an und schloss den Ring.\n\nEin Entsatzangriff mit Panzern blieb im Schlamm stecken, wenige Kilometer vor dem Ziel. Am Abend des 16. Februar gab Erich von Manstein den Ausbruch frei, ohne auf Hitler zu warten. Die Verwundeten, die nicht laufen konnten, ließ man mit einigen Ärzten zurück.\n\nAm Fluss Gniloi Tikitsch gab es keine Brücke. Unter Beschuss sprangen Tausende ins Wasser. Hunderte ertranken. Etwa zwei von drei Eingeschlossenen entkamen, ohne Panzer und Geschütze, manche ohne Schuhe.",
+        "en": "On the Dnieper two German corps still held a piece of the old front. Hitler did not want to give it up. At the end of January 1944 the Red Army attacked from two sides and closed the ring.\n\nA relief attack with tanks got stuck in the mud, a few kilometres short of its goal. On the evening of 16 February Erich von Manstein allowed the breakout without waiting for Hitler. The wounded who could not walk were left behind with a few doctors.\n\nThere was no bridge over the river Gniloy Tikich. Thousands jumped into the water under fire. Hundreds drowned. About two out of three of the surrounded men got away, without tanks and guns, some without shoes."
+      },
+      "significance": {
+        "de": "Ende Februar schossen ukrainische Partisanen auf den sowjetischen General Nikolai Watutin. Er starb im April an der Wunde.",
+        "en": "At the end of February Ukrainian partisans shot the Soviet general Nikolai Vatutin. He died of the wound in April."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Разбитая немецкая техника и обозы у села Шендеровка во время Корсунь — Шевченковской операции.jpg",
+        "caption": {
+          "de": "Sowjetische Reiter vor zerstörten deutschen Fahrzeugen bei Schanderiwka, Anfang 1944.",
+          "en": "Soviet riders in front of destroyed German vehicles near Shenderivka, early 1944."
+        },
+        "credit": "Israel Ozersky",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 60000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kessel.",
+          "en": "In the pocket."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 80188,
+        "note": {
+          "de": "24.286 von ihnen wurden getötet oder vermisst.",
+          "en": "24,286 of them were killed or missing."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-in-early-1944"
+      }
+    ]
+  }
+}
