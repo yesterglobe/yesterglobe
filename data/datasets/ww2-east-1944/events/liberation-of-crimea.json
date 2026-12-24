@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-crimea",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Rote Armee erobert die Krim zurück",
+    "en": "The Red Army retakes Crimea"
+  },
+  "summary": {
+    "de": "Hitler lässt Sewastopol halten, bis es zu spät ist. Schiffe retten 113.000 Soldaten über das Meer, 26.700 bleiben am Strand zurück.",
+    "en": "Hitler has Sevastopol held until it is too late. Ships save 113,000 soldiers across the sea, 26,700 are left on the beach."
+  },
+  "time": {
+    "start": "1944-04-08",
+    "end": "1944-05-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q673265",
+    "wikipedia": {
+      "de": "Schlacht um die Krim",
+      "en": "Crimean offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Crimean_offensive",
+      "title": "Wikipedia (en): Crimean offensive"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [33.5224, 44.6],
+      "name": {
+        "de": "Sewastopol, Krim",
+        "en": "Sevastopol, Crimea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit November 1943 war die Krim vom Festland abgeschnitten. Dort standen noch die deutsche 17. Armee und viele rumänische Soldaten. Am 8. April 1944 brach die Rote Armee im Norden durch. Fünf Tage später war Simferopol frei.\n\nAlle flohen nach Sewastopol. Hitler wollte die Stadt noch wochenlang halten. Den General, der widersprach, setzte er ab. Am 9. Mai fiel die Stadt.\n\nRumänische und deutsche Schiffe brachten Soldaten nach Constanța, unter Bomben und Torpedos. Die letzten warteten an der Küste vergeblich. 1941 hatte die Belagerung von Sewastopol acht Monate gedauert, nun waren es keine vier Wochen.",
+        "en": "Since November 1943 Crimea had been cut off from the mainland. The German 17th Army and many Romanian soldiers were still there. On 8 April 1944 the Red Army broke through in the north. Five days later Simferopol was free.\n\nEveryone fled to Sevastopol. Hitler wanted to hold the city for weeks. He dismissed the general who disagreed. On 9 May the city fell.\n\nRomanian and German ships took soldiers to Constanța under bombs and torpedoes. The last ones waited on the coast in vain. In 1941 the siege of Sevastopol had lasted eight months, now it was less than four weeks."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Раненые солдаты вермахта, плененные во время боев за освобождение Севастополя.jpg",
+        "caption": {
+          "de": "Verwundete deutsche Gefangene bei Sewastopol, 10. Mai 1944.",
+          "en": "Wounded German prisoners near Sevastopol, 10 May 1944."
+        },
+        "credit": "Yevgeny Khaldei, TASS",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 26700,
+        "note": {
+          "de": "Zurückgelassen am Strand von Sewastopol.",
+          "en": "Left behind on the beach at Sevastopol."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensive-in-crimea-1944"
+      }
+    ]
+  }
+}

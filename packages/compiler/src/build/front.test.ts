@@ -455,7 +455,7 @@ describe('fronts', () => {
   });
 });
 
-describe('the campaigns of 1939 to 1943', () => {
+describe('the campaigns of 1939 to 1944', () => {
   const read = (file: string) => JSON.parse(readFileSync(path.join(DATASETS_DIR, file), 'utf8'));
   const rows = ['borders-europe-1936', 'borders-pacific-1937', 'borders-africa-1936'].flatMap(
     (dataset) => {
@@ -523,6 +523,15 @@ describe('the campaigns of 1939 to 1943', () => {
     // Neighbouring towns fell weeks apart here, on both sides of a river where the front stood.
     ['ww2-east-1943/operations/german-counterattacks-1943', 15, 0.7, 0.95],
     ['ww2-east-1943/operations/soviet-advance-to-the-dnieper-1943', 150, 0.7, 0.9],
+    ['ww2-east-1944/operations/soviet-offensives-in-early-1944', 90, 0.75, 0.93],
+    ['ww2-east-1944/operations/soviet-offensive-in-crimea-1944', 12, 0.9, 0.99],
+    ['ww2-east-1944/operations/soviet-offensives-from-june-1944', 200, 0.9, 0.98],
+    ['ww2-east-1944/operations/soviet-advance-to-iasi-1944', 2, 0.99, 0.99],
+    ['ww2-east-1944/operations/soviet-advance-through-romania-1944', 15, 0.95, 0.99],
+    ['ww2-east-1944/operations/soviet-advance-into-poland-1944', 15, 0.85, 0.99],
+    ['ww2-east-1944/operations/soviet-advance-into-hungary-1944', 40, 0.9, 0.99],
+    ['ww2-east-1944/operations/advance-to-belgrade-1944', 6, 0.95, 0.99],
+    ['ww2-east-1944/operations/soviet-offensive-in-karelia-1944', 8, 0.95, 0.99],
     ['ww2-italy-1943/operations/allied-front-in-sicily-1943', 60, 0.95, 0.99],
     ['ww2-italy-1943/operations/german-occupation-of-italy-1943', 12, 0.95, 0.99],
     ['ww2-italy-1943/operations/allied-front-in-italy-1943', 50, 0.8, 0.95],

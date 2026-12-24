@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-advance-to-iasi-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der sowjetische Vormarsch bis vor Iași",
+    "en": "The Soviet advance to Iași"
+  },
+  "summary": {
+    "de": "Im April 1944 betritt die Rote Armee zum ersten Mal Land außerhalb der Sowjetunion: den Nordosten Rumäniens.",
+    "en": "In April 1944 the Red Army enters land outside of the Soviet Union for the first time: the north-east of Romania."
+  },
+  "time": {
+    "start": "1944-04-01",
+    "end": "1944-04-12"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-24.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 24: The Soviet Spring Offensive",
+      "locator": "German front line, 30 March"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-30.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 30: Army Group South Ukraine",
+      "locator": "German front line, 19 August"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:romania", "state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["romania"],
+        "at": "1941-06-21",
+        "bbox": [20.0, 43.4, 29.9, 48.4]
+      },
+      "origin": [
+        {
+          "t": "1944-04-01",
+          "line": [[25.95, 48.0], [26.3, 48.2], [26.65, 48.25], [27.0, 48.1], [27.35, 47.7]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-04-07",
+          "at": [26.6694, 47.7486],
+          "place": "Botoșani",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БОТОШАНЫ (БОТОШАНИ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-05",
+          "at": [26.3997, 47.9597],
+          "place": "Dorohoi",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДОРОХОЙ"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-03",
+          "at": [26.0725, 47.9542],
+          "place": "Siret",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕРЕТ (СИРЕТ)"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [25.0, 48.3],
+        [25.516, 47.862],
+        [25.602, 47.72],
+        [25.817, 47.62],
+        [26.029, 47.457],
+        [26.241, 47.338],
+        [26.367, 47.231],
+        [26.623, 47.212],
+        [26.882, 47.233],
+        [27.014, 47.315],
+        [27.401, 47.289],
+        [27.79, 47.297],
+        [27.883, 47.397],
+        [28.185, 47.383],
+        [28.9, 47.3]
+      ],
+      "heldUntil": "1944-09-12"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:trains-from-hungary-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Züge aus Ungarn nach Auschwitz",
+    "en": "The trains from Hungary to Auschwitz"
+  },
+  "summary": {
+    "de": "Acht Wochen lang fahren fast jeden Tag Züge durch Kassa nach Norden, oft drei oder vier. Gezeigt ist einer der ersten.",
+    "en": "For eight weeks trains pass north through Kassa almost every day, often three or four. One of the first is shown."
+  },
+  "time": {
+    "start": "1944-05-14",
+    "end": "1944-07-09"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Hungary",
+      "title": "Wikipedia (en): The Holocaust in Hungary"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/deportation-of-hungarian-jews",
+      "title": "United States Holocaust Memorial Museum: Deportation of Hungarian Jews"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-05-14T08:00+02:00",
+          "at": [22.75, 48.45],
+          "place": "Munkács",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Hungary",
+              "title": "Wikipedia (en): The Holocaust in Hungary"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-14T18:00+02:00",
+          "at": [21.2581, 48.7167],
+          "place": "Kassa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Hungary",
+              "title": "Wikipedia (en): The Holocaust in Hungary"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-15T18:00+02:00",
+          "at": [20.69, 49.62],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Hungary",
+              "title": "Wikipedia (en): The Holocaust in Hungary"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-16T12:00+02:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Hungary",
+              "title": "Wikipedia (en): The Holocaust in Hungary"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportation-of-the-hungarian-jews"
+      }
+    ]
+  }
+}

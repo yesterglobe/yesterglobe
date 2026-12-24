@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:camps-of-ozarichi",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Todeslager von Osaritschi",
+    "en": "The death camps of Ozarichi"
+  },
+  "summary": {
+    "de": "Die Wehrmacht sperrt Kranke, Alte und Mütter mit Kindern hinter Stacheldraht in einen Sumpf. In einer Woche sterben mindestens 9000 Menschen.",
+    "en": "The German army locks up the sick, the old and mothers with children behind barbed wire in a swamp. Within a week at least 9,000 people die."
+  },
+  "time": {
+    "start": "1944-03-12",
+    "end": "1944-03-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q13028211",
+    "wikipedia": {
+      "de": "Todeslager Osaritschi",
+      "en": "Ozarichi concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/KZ_Osaritschi",
+      "title": "Wikipedia (de): KZ Osaritschi",
+      "locator": "Lager und Opfer"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2672, 52.4636],
+      "name": {
+        "de": "Osaritschi, Belarus",
+        "en": "Ozarichi, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im März 1944 bereitete die deutsche 9. Armee ihren Rückzug vor. Wer arbeiten konnte, sollte mitkommen, zur Zwangsarbeit. Die anderen wollte man loswerden: Kranke, alte Menschen und Mütter mit kleinen Kindern. Im Bericht der Armee hießen sie „nutzlose Esser“. So sprachen die Täter.\n\nAb dem 12. März trieben Soldaten mindestens 40.000 Menschen in drei Lager im Sumpf. Es gab nur Stacheldraht, keine Häuser und kein sauberes Wasser. Feuer war verboten. Absichtlich brachte man Typhuskranke dazu.\n\nDann zog die Truppe ab. Am 19. März fand die Rote Armee die Überlebenden. Viele von ihnen hatten Typhus.",
+        "en": "In March 1944 the German 9th Army was preparing its retreat. Those who could work were to come along as forced labourers. The army wanted to get rid of the others: the sick, old people and mothers with small children. The army’s report called them “useless eaters”. Those are the words of the perpetrators.\n\nFrom 12 March soldiers drove at least 40,000 people into three camps in the swamp. There was only barbed wire, no houses and no clean water. Fires were forbidden. People ill with typhus were put there as well.\n\nThen the troops left. On 19 March the Red Army found the survivors. Many of them had typhus."
+      },
+      "significance": {
+        "de": "Es war ein Verbrechen der Wehrmacht selbst, nicht nur der SS.",
+        "en": "It was a crime of the regular German army itself, not only of the SS."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Азарычы. Мемарыял (02).jpg",
+        "caption": {
+          "de": "Die Gedenkstätte in Asaritschy, 2018.",
+          "en": "The memorial in Azarychy, 2018."
+        },
+        "credit": "Zelyoniy.anton",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 9000,
+        "high": 20000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "low": 40000,
+        "high": 46000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

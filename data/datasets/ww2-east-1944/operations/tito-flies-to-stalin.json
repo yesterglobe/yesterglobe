@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:tito-flies-to-stalin",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Titos Flug zu Stalin",
+    "en": "Tito’s flight to Stalin"
+  },
+  "summary": {
+    "de": "Von der Insel Vis fliegt Tito über Rumänien nach Moskau. Dort einigt er sich mit Stalin darauf, Belgrad gemeinsam zu befreien.",
+    "en": "From the island of Vis Tito flies to Moscow by way of Romania. There he agrees with Stalin to liberate Belgrade together."
+  },
+  "time": {
+    "start": "1944-09-18",
+    "end": "1944-09-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+      "title": "Wikipedia (en): Belgrade offensive"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "formation:yugoslav-partisans",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-09-18T23:00+02:00",
+          "at": [16.1525, 43.0425],
+          "place": "Vis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+              "title": "Wikipedia (en): Belgrade offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-09-21T06:00+02:00",
+          "at": [23.8167, 44.3333],
+          "place": "Craiova",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+              "title": "Wikipedia (en): Belgrade offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-09-23T12:00+03:00",
+          "at": [37.6173, 55.7558],
+          "place": "Moskau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+              "title": "Wikipedia (en): Belgrade offensive"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-belgrade"
+      }
+    ]
+  }
+}

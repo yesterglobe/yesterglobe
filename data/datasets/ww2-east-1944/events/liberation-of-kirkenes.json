@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-kirkenes",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Rote Armee in Norwegen",
+    "en": "The Red Army in Norway"
+  },
+  "summary": {
+    "de": "Hoch im Norden wird Kirkenes als erste Stadt Norwegens frei. Die Wehrmacht zwingt danach 43.000 bis 45.000 Menschen aus ihrer Heimat.",
+    "en": "In the far north Kirkenes is the first town in Norway to be free. Then the Germans force 43,000 to 45,000 people from their homes."
+  },
+  "time": {
+    "start": "1944-10-07",
+    "end": "1944-10-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q705222",
+    "wikipedia": {
+      "de": "Petsamo-Kirkenes-Operation",
+      "en": "Petsamo–Kirkenes offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Petsamo–Kirkenes_offensive",
+      "title": "Wikipedia (en): Petsamo–Kirkenes offensive"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Finnmark",
+      "title": "Wikipedia (en): Liberation of Finnmark"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 18"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.0456, 69.7269],
+      "name": {
+        "de": "Kirkenes, Norwegen",
+        "en": "Kirkenes, Norway"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:norway",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Drei Jahre lang standen sich deutsche und sowjetische Soldaten in der Tundra gegenüber. Es ging um die Nickelminen von Petsamo. Am 7. Oktober 1944 griff die Rote Armee an, bei schlechter Sicht.\n\nAm 25. Oktober erreichte sie Kirkenes. Von der Stadt war wenig übrig. Kurz darauf blieben die sowjetischen Truppen stehen. Norwegische Soldaten kamen dazu.\n\nHitler befahl, den Norden Norwegens zu räumen. Soldaten brannten Häuser, Ställe und Boote nieder. Etwa 25.000 Menschen blieben trotzdem und suchten Schutz in Hütten, Höhlen und Bergwerken. In einem einzigen Tunnel lebten 3000.",
+        "en": "For three years German and Soviet soldiers had faced each other in the tundra. It was about the nickel mines of Petsamo. On 7 October 1944 the Red Army attacked in poor visibility.\n\nOn 25 October it reached Kirkenes. Little was left of the town. Soon after that the Soviet troops stopped. Norwegian soldiers joined them.\n\nHitler ordered the north of Norway to be cleared. Soldiers burned down houses, barns and boats. About 25,000 people stayed all the same and took shelter in huts, caves and mines. 3,000 lived in a single tunnel."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kirkenes burning.jpg",
+        "caption": {
+          "de": "Kirkenes brennt nach dem Abzug der Deutschen, Oktober 1944.",
+          "en": "Kirkenes burns after the Germans have left, October 1944."
+        },
+        "credit": "Fort Leavenworth Media Support Center",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Frigjøringen av Finnmark (16768601503).jpg",
+        "caption": {
+          "de": "Vor einem Stollen in der Finnmark weht die norwegische Flagge.",
+          "en": "The Norwegian flag flies in front of a tunnel in Finnmark."
+        },
+        "credit": "National Archives of Norway",
+        "license": "No restrictions"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 43000,
+        "high": 45000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

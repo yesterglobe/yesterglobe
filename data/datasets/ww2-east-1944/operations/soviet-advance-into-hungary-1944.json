@@ -1,0 +1,777 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-advance-into-hungary-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der sowjetische Vormarsch in Ungarn 1944",
+    "en": "The Soviet advance into Hungary, 1944"
+  },
+  "summary": {
+    "de": "Von September bis Dezember 1944 zieht die Front durch Siebenbürgen und Ungarn. An Weihnachten ist Budapest eingeschlossen.",
+    "en": "From September to December 1944 the front moves through Transylvania and Hungary. At Christmas Budapest is encircled."
+  },
+  "time": {
+    "start": "1944-09-07",
+    "end": "1944-12-30"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-30.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 30: Army Group South Ukraine",
+      "locator": "German front lines, 6 and 26 September"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-31.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 31: Army Group South, 5–29 October 1944",
+      "locator": "German front lines, 5 and 29 October"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-33.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 33: Army Group South, 29 October – 30 December 1944",
+      "locator": "German front lines, 29 October, 25 November and 30 December"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 17"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:hungary", "state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["hungary", "slovakia"],
+        "at": "1941-06-21",
+        "bbox": [16.0, 45.0, 26.4, 49.7]
+      },
+      "origin": [
+        {
+          "t": "1944-09-07",
+          "line": [
+            [25.727, 47.349],
+            [25.896, 47.243],
+            [25.961, 47.058],
+            [25.911, 46.77],
+            [25.965, 46.624],
+            [25.932, 46.362],
+            [26.075, 46.153],
+            [26.213, 45.882],
+            [26.099, 45.756],
+            [25.729, 45.809],
+            [25.592, 45.901]
+          ]
+        },
+        {
+          "t": "1944-10-05",
+          "line": [
+            [23.616, 46.603],
+            [23.234, 46.718],
+            [23.043, 46.84],
+            [22.85, 46.899],
+            [22.689, 46.967],
+            [22.397, 47.034],
+            [22.039, 47.101]
+          ]
+        },
+        {
+          "t": "1944-10-06",
+          "line": [
+            [21.681, 46.989],
+            [21.636, 46.876],
+            [21.455, 46.741],
+            [21.262, 46.628],
+            [21.101, 46.515],
+            [20.942, 46.401],
+            [20.749, 46.332],
+            [20.556, 46.294]
+          ]
+        },
+        {
+          "t": "1944-10-06",
+          "line": [[21.55, 49.42], [21.75, 49.35], [22.0, 49.25], [22.4, 49.08], [22.7, 49.02]]
+        },
+        {
+          "t": "1944-10-15",
+          "line": [
+            [22.775, 48.995],
+            [22.964, 48.794],
+            [23.233, 48.748],
+            [23.433, 48.702],
+            [23.699, 48.545],
+            [23.965, 48.542],
+            [24.029, 48.408],
+            [24.224, 48.294],
+            [24.419, 48.18]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-09-26",
+          "at": [20.483, 46.217],
+          "place": "Makó",
+          "sources": [
+            {
+              "url": "https://hu.wikipedia.org/wiki/Makó",
+              "title": "Wikipedia (hu): Makó"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-28",
+          "at": [24.3747, 48.2728],
+          "place": "Yasinia",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЯСИНА (ЯСИНЯ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-06",
+          "at": [20.6667, 46.5667],
+          "place": "Orosháza",
+          "sources": [
+            {
+              "url": "https://hu.wikipedia.org/wiki/Orosháza",
+              "title": "Wikipedia (hu): Orosháza"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-10",
+          "at": [19.6656, 46.1003],
+          "place": "Subotica",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Суботица",
+              "title": "Wikipedia (sr): Суботица"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-11",
+          "at": [23.5594, 46.78],
+          "place": "Cluj-Napoca",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КЛУЖ (КЛУЖ-НАПОКА)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-11",
+          "at": [20.1667, 46.25],
+          "place": "Szeged",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕГЕД"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-12",
+          "at": [21.9211, 47.0722],
+          "place": "Oradea",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ОРАДЕА-МАРЕ (ОРАДЯ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-16",
+          "at": [24.2167, 48.05],
+          "place": "Rakhiv",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "РАХОВ"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-18",
+          "at": [23.89, 47.93],
+          "place": "Sighetu Marmației",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СИГЕТ (СИГЕТУ-МАРМАЦИЕЙ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-20",
+          "at": [21.6392, 47.53],
+          "place": "Debrecen",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДЕБРЕЦЕН"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-21",
+          "at": [19.1167, 45.7833],
+          "place": "Sombor",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сомбор",
+              "title": "Wikipedia (sr): Сомбор"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-22",
+          "at": [19.8425, 45.2542],
+          "place": "Novi Sad",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Нови_Сад",
+              "title": "Wikipedia (sr): Нови Сад"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-23",
+          "at": [19.4847, 46.4319],
+          "place": "Kiskunhalas",
+          "sources": [
+            {
+              "url": "https://hu.wikipedia.org/wiki/Kiskunhalas",
+              "title": "Wikipedia (hu): Kiskunhalas"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-24",
+          "at": [23.2978, 48.1814],
+          "place": "Khust",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГУСТЕ (ХУСТ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-25",
+          "at": [22.47, 47.69],
+          "place": "Carei",
+          "sources": [
+            {
+              "url": "https://ro.wikipedia.org/wiki/Carei",
+              "title": "Wikipedia (ro): Carei"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-25",
+          "at": [22.89, 47.79],
+          "place": "Satu Mare",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "САТУ-МАРЕ"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-25",
+          "at": [23.025, 48.1497],
+          "place": "Vynohradiv",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕВЛЮШ (ВИНОГРАДОВ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-26",
+          "at": [22.6375, 48.2025],
+          "place": "Berehove",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БЕРЕГОВО"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-26",
+          "at": [22.7136, 48.4414],
+          "place": "Mukachevo",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МУКАЧЕВО"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-27",
+          "at": [22.295, 48.6239],
+          "place": "Uzhhorod",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "УЖГОРОД"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-31",
+          "at": [21.7167, 47.95],
+          "place": "Nyíregyháza",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "НЬИРЕДЬХАЗА"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-04",
+          "at": [19.802, 47.1743],
+          "place": "Cegléd",
+          "sources": [
+            {
+              "url": "https://hu.wikipedia.org/wiki/Cegléd",
+              "title": "Wikipedia (hu): Cegléd"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-04",
+          "at": [20.1764, 47.1747],
+          "place": "Szolnok",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СОЛЬНОК"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-26",
+          "at": [21.9122, 48.9306],
+          "place": "Humenné",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/11-czechoslovakia.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГУМЕННЕ"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-26",
+          "at": [21.9183, 48.7575],
+          "place": "Michalovce",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/11-czechoslovakia.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МИХАЛЬОВЦЕ (МИХАЛОВЦЕ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-26",
+          "at": [18.6797, 45.9958],
+          "place": "Mohács",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МОХАЧ"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-28",
+          "at": [18.7167, 46.1833],
+          "place": "Bátaszék",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАТАЖЕК (БАТАСЕК)"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-29",
+          "at": [18.2331, 46.0708],
+          "place": "Pécs",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПЕЧ"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-30",
+          "at": [18.53, 46.3],
+          "place": "Bonyhád",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БОНЬХАД"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-30",
+          "at": [20.3747, 47.8989],
+          "place": "Eger",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЭГЕР"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-30",
+          "at": [18.7039, 46.3558],
+          "place": "Szekszárd",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕКСАРД"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-30",
+          "at": [20.9461, 48.195],
+          "place": "Szikszó",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СИКСО"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [18.131, 46.3769],
+          "place": "Dombóvár",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДОМБОВАР"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [17.7833, 46.3667],
+          "place": "Kaposvár",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КАПОШВАР"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [18.8558, 46.6219],
+          "place": "Paks",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПАКШ"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-03",
+          "at": [20.7833, 48.1],
+          "place": "Miskolc",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МИШКОЛЬЦ"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-03",
+          "at": [21.6561, 48.3941],
+          "place": "Sátoraljaújhely",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ШАТОРАЛЬЯ УЙХЕЛЬ (ШАТОРАЛЬЯУЙХЕЙ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-08",
+          "at": [19.1311, 47.7753],
+          "place": "Vác",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ВАЦ"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-09",
+          "at": [19.2937, 48.0712],
+          "place": "Balassagyarmat",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАЛАШШАДЬЯРМАТ"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-12",
+          "at": [19.3558, 47.6],
+          "place": "Gödöllő",
+          "sources": [
+            {
+              "url": "https://hu.wikipedia.org/wiki/Gödöllő",
+              "title": "Wikipedia (hu): Gödöllő"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-23",
+          "at": [18.4108, 47.191],
+          "place": "Székesfehérvár",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕКЕШФЕХЕРВАР"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-24",
+          "at": [18.751, 47.4968],
+          "place": "Bicske",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БИЧКЕ"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-26",
+          "at": [18.62, 47.75],
+          "place": "Esztergom road",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-33.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 33: Army Group South, 29 October – 30 December 1944",
+              "locator": "German front line, 30 December"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-09-26",
+          "until": "1944-10-06",
+          "line": [
+            [24.62, 46.815],
+            [24.517, 46.682],
+            [24.35, 46.55],
+            [24.094, 46.531],
+            [23.867, 46.466],
+            [23.616, 46.603],
+            [23.456, 46.627],
+            [23.234, 46.718],
+            [23.043, 46.84],
+            [22.85, 46.899],
+            [22.689, 46.967]
+          ],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-30.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 30: Army Group South Ukraine",
+              "locator": "German front line, 26 September"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-31.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 31: Army Group South, 5–29 October 1944",
+              "locator": "German front line, 5 October"
+            }
+          ],
+          "note": {
+            "de": "Vor Cluj, das damals zu Ungarn gehörte.",
+            "en": "Before Cluj, which then belonged to Hungary."
+          }
+        },
+        {
+          "from": "1944-11-05",
+          "until": "1944-12-05",
+          "line": [
+            [19.84, 47.831],
+            [19.76, 47.729],
+            [19.628, 47.661],
+            [19.498, 47.61],
+            [19.46, 47.49],
+            [19.367, 47.438],
+            [19.211, 47.352],
+            [19.032, 47.309]
+          ],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-33.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 33: Army Group South, 29 October – 30 December 1944",
+              "locator": "German front line, 25 November"
+            }
+          ],
+          "note": {
+            "de": "Östlich von Budapest, im November 1944.",
+            "en": "East of Budapest, in November 1944."
+          }
+        }
+      ],
+      "limit": [
+        [21.5, 49.75],
+        [21.55, 49.4],
+        [21.588, 49.279],
+        [21.689, 49.18],
+        [21.643, 49.068],
+        [21.644, 48.938],
+        [21.717, 48.823],
+        [21.605, 48.76],
+        [21.57, 48.646],
+        [21.458, 48.576],
+        [21.243, 48.553],
+        [21.029, 48.549],
+        [20.843, 48.559],
+        [20.331, 48.406],
+        [19.88, 48.32],
+        [19.746, 48.22],
+        [19.64, 48.17],
+        [19.508, 48.144],
+        [19.223, 48.207],
+        [18.988, 48.191],
+        [18.886, 48.294],
+        [18.756, 48.329],
+        [18.627, 48.381],
+        [18.547, 48.21],
+        [18.66, 48.073],
+        [18.649, 47.936],
+        [18.587, 47.833],
+        [18.659, 47.792],
+        [18.417, 47.747],
+        [18.366, 47.66],
+        [18.402, 47.574],
+        [18.29, 47.469],
+        [18.265, 47.382],
+        [18.317, 47.312],
+        [18.292, 47.207],
+        [18.168, 47.013],
+        [17.371, 46.72],
+        [17.372, 46.684],
+        [17.424, 46.613],
+        [17.393, 46.487],
+        [17.479, 46.435],
+        [17.458, 46.327],
+        [17.337, 46.235],
+        [17.317, 46.108],
+        [17.1, 45.9],
+        [17.3, 45.2]
+      ],
+      "pockets": [
+        {
+          "place": "Budapest",
+          "at": [19.05, 47.5],
+          "radiusKm": 16,
+          "encircled": "1944-12-26",
+          "fell": "1945-02-13",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
+              "title": "Wikipedia (en): Siege of Budapest"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 17"
+            }
+          ]
+        }
+      ],
+      "heldUntil": "1945-01-12"
+    }
+  }
+}

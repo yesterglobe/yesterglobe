@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-dukla-pass",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht am Duklapass",
+    "en": "The Battle of the Dukla Pass"
+  },
+  "summary": {
+    "de": "Fünf Tage soll der Weg zu den Aufständischen in der Slowakei dauern. Er kostet Zehntausende Menschen und endet zu spät.",
+    "en": "The way to the insurgents in Slovakia is meant to take five days. It costs tens of thousands of people and ends too late."
+  },
+  "time": {
+    "start": "1944-09-08",
+    "end": "1944-10-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q60270",
+    "wikipedia": {
+      "de": "Ostkarpatische Operation",
+      "en": "Battle of the Dukla Pass"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Dukla_Pass",
+      "title": "Wikipedia (en): Battle of the Dukla Pass"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.7, 49.4167],
+      "name": {
+        "de": "Duklapass, Karpaten",
+        "en": "Dukla Pass, Carpathians"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:czechoslovakia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 8. September 1944 brach die Rote Armee in Polen auf, um dem Aufstand in der Slowakei zu helfen. Mit ihr zogen Tschechen und Slowaken, die in der Sowjetunion eine eigene Truppe gebildet hatten.\n\nDoch die Deutschen hatten die Berge befestigt. Ein einziger Hügel bei Dukla wechselte mehr als zwanzigmal den Besitzer. Erst am 6. Oktober erreichten die Soldaten die Grenze ihres Landes.\n\nEin Tal hinter dem Pass heißt seitdem „Tal des Todes“. Der Aufstand war Ende Oktober niedergeschlagen.",
+        "en": "On 8 September 1944 the Red Army set out from Poland to help the uprising in Slovakia. With it went Czechs and Slovaks who had formed their own force in the Soviet Union.\n\nBut the Germans had fortified the mountains. A single hill near Dukla changed hands more than twenty times. Only on 6 October did the soldiers reach the border of their country.\n\nSince then a valley behind the pass has been called the “Valley of Death”. The uprising was crushed at the end of October."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dukla Pass battle monument.jpg",
+        "caption": {
+          "de": "Ein Denkmal für die Schlacht mit zwei echten Panzern bei Ladomirová, 2006.",
+          "en": "A monument to the battle with two real tanks near Ladomirová, 2006."
+        },
+        "credit": "PM",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "low": 70000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Auf beiden Seiten zusammen.",
+          "en": "On both sides together."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-advance-into-poland-1944"
+      }
+    ]
+  }
+}

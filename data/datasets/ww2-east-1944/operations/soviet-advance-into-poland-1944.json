@@ -1,0 +1,418 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-advance-into-poland-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der sowjetische Vormarsch in Polen 1944",
+    "en": "The Soviet advance into Poland, 1944"
+  },
+  "summary": {
+    "de": "Im Juli 1944 geht die Rote Armee über den Bug. An der Weichsel, vor Warschau, bleibt sie bis Januar 1945 stehen.",
+    "en": "In July 1944 the Red Army crosses the Bug. On the Vistula, before Warsaw, it stands still until January 1945."
+  },
+  "time": {
+    "start": "1944-07-19",
+    "end": "1944-10-28"
+  },
+  "salience": 5,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-28.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 28: Army Group North Ukraine and Ninth Army",
+      "locator": "German front lines, 24 July and 9 September"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-37.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 37: The Soviet Offensive into Germany",
+      "locator": "German front line, 12 January 1945"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-15.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 15"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 18"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["german-reich"],
+        "at": "1941-06-21",
+        "bbox": [18.6, 49.0, 24.4, 56.0]
+      },
+      "origin": [
+        {
+          "t": "1944-07-19",
+          "line": [[23.55, 51.75], [23.7, 51.4], [23.9, 51.1], [24.1, 50.85], [24.1, 50.55]]
+        },
+        {
+          "t": "1944-07-22",
+          "line": [[23.62, 52.6], [23.65, 52.1], [23.55, 51.75]]
+        },
+        {
+          "t": "1944-07-22",
+          "line": [[23.7, 50.35], [23.2, 50.2], [22.75, 50.05], [22.8, 49.75]]
+        },
+        {
+          "t": "1944-10-10",
+          "line": [[21.45, 55.7], [21.6, 55.35], [21.9, 55.12]]
+        },
+        {
+          "t": "1944-10-16",
+          "line": [[22.8, 54.75], [22.82, 54.5], [22.95, 54.35]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-07-22",
+          "at": [23.4833, 51.1333],
+          "place": "Chełm",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ХЕЛМ"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-22",
+          "at": [23.4167, 50.45],
+          "place": "Tomaszów Lubelski",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Tomaszów_Lubelski",
+              "title": "Wikipedia (pl): Tomaszów Lubelski"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-24",
+          "at": [22.7333, 50.55],
+          "place": "Biłgoraj",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Biłgoraj",
+              "title": "Wikipedia (pl): Biłgoraj"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-24",
+          "at": [22.5667, 51.25],
+          "place": "Lublin",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛЮБЛИН"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-24",
+          "at": [22.3833, 51.9167],
+          "place": "Łuków",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛУКУВ"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-25",
+          "at": [21.8614, 51.5667],
+          "place": "Dęblin",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДЕМБЛИН"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-27",
+          "at": [22.6797, 50.0186],
+          "place": "Jarosław",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЯРОСЛАВ"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-28",
+          "at": [21.615, 51.8972],
+          "place": "Garwolin",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Garwolin",
+              "title": "Wikipedia (pl): Garwolin"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-30",
+          "at": [21.5333, 50.5],
+          "place": "Baranów Sandomierski",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Baranów_Sandomierski",
+              "title": "Wikipedia (pl): Baranów Sandomierski"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-31",
+          "at": [21.5667, 52.1833],
+          "place": "Mińsk Mazowiecki",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МИНЬСК-МАЗОВЕЦКИ"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-31",
+          "at": [22.2833, 52.1833],
+          "place": "Siedlce",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕДЛЕЦ (СЕДЛЬЦЕ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-02",
+          "at": [22, 50.0333],
+          "place": "Rzeszów",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Rzeszów",
+              "title": "Wikipedia (pl): Rzeszów"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-03",
+          "at": [22.2167, 49.55],
+          "place": "Sanok",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Sanok",
+              "title": "Wikipedia (pl): Sanok"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-05",
+          "at": [21.6833, 50.5833],
+          "place": "Tarnobrzeg",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Tarnobrzeg",
+              "title": "Wikipedia (pl): Tarnobrzeg"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-18",
+          "at": [21.75, 50.6833],
+          "place": "Sandomierz",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "САНДОМИР"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-23",
+          "at": [21.4167, 50.05],
+          "place": "Dębica",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДЕМБИЦА"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-06",
+          "at": [21.5667, 53.0667],
+          "place": "Ostrołęka",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ОСТРОЛЕНКА"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-14",
+          "at": [21.05, 52.25],
+          "place": "Praga",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПРАГА"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-19",
+          "at": [21.0694, 52.5131],
+          "place": "Serock",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Serock",
+              "title": "Wikipedia (pl): Serock"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-08-10",
+          "until": "1944-10-16",
+          "line": [[22.85, 54.55], [22.98, 54.25], [23.2, 54.05], [23.15, 53.85], [22.95, 53.7]],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-29.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 29: The North Flank",
+              "locator": "German front line, 31 August"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-36.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 36: The Withdrawal to Courland",
+              "locator": "German front line, 14 September"
+            }
+          ],
+          "note": {
+            "de": "Vor Ostpreußen, bis zum Angriff vom 16. Oktober 1944.",
+            "en": "Before East Prussia, until the attack of 16 October 1944."
+          }
+        },
+        {
+          "from": "1944-08-08",
+          "until": "1944-09-10",
+          "line": [[21.2, 52.33], [21.35, 52.4], [21.55, 52.5], [21.75, 52.55]],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-28.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 28: Army Group North Ukraine and Ninth Army",
+              "locator": "German front line, 9 September"
+            },
+            {
+              "url": "https://pl.wikipedia.org/wiki/Bitwa_pod_Warszawą_1944",
+              "title": "Wikipedia (pl): Bitwa pod Warszawą 1944"
+            }
+          ],
+          "note": {
+            "de": "Östlich von Warschau. Während des Aufstands blieb die Front hier stehen.",
+            "en": "East of Warsaw. During the uprising the front stood still here."
+          }
+        }
+      ],
+      "limit": [
+        [20.4, 56.25],
+        [21.0, 55.95],
+        [21.2, 55.82],
+        [21.21, 55.7],
+        [21.1, 55.6],
+        [21.1, 55.4],
+        [21.348, 55.226],
+        [21.61, 55.111],
+        [21.949, 55.021],
+        [22.334, 54.985],
+        [22.673, 55.022],
+        [22.792, 54.946],
+        [22.783, 54.835],
+        [22.554, 54.701],
+        [22.343, 54.4],
+        [22.426, 54.231],
+        [22.649, 54.087],
+        [22.91, 53.885],
+        [22.909, 53.663],
+        [22.737, 53.474],
+        [22.503, 53.397],
+        [22.381, 53.234],
+        [22.254, 53.126],
+        [22.032, 53.231],
+        [21.848, 53.246],
+        [21.612, 53.167],
+        [21.371, 52.978],
+        [21.087, 52.882],
+        [20.981, 52.514],
+        [20.91, 52.35],
+        [21.226, 51.823],
+        [21.305, 51.618],
+        [21.527, 51.609],
+        [21.829, 51.51],
+        [21.83, 51.263],
+        [21.754, 51.045],
+        [21.782, 50.825],
+        [21.65, 50.773],
+        [21.348, 50.763],
+        [21.177, 50.809],
+        [21.041, 50.702],
+        [21.036, 50.593],
+        [20.946, 50.512],
+        [21.068, 50.346],
+        [21.233, 50.235],
+        [21.351, 50.069],
+        [21.551, 49.902],
+        [21.58, 49.711],
+        [21.522, 49.467],
+        [21.698, 49.083],
+        [21.685, 48.92],
+        [21.559, 48.842],
+        [21.535, 48.734],
+        [21.222, 48.604],
+        [20.9, 48.636],
+        [20.57, 48.586],
+        [20.403, 48.507],
+        [19.6, 48.3]
+      ],
+      "heldUntil": "1945-01-12"
+    }
+  }
+}

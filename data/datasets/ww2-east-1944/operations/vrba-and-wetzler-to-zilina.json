@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:vrba-and-wetzler-to-zilina",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Fluchtweg von Vrba und Wetzler",
+    "en": "The escape route of Vrba and Wetzler"
+  },
+  "summary": {
+    "de": "Drei Tage verstecken sie sich in einem Holzstapel. Dann gehen sie elf Nächte lang nach Süden. Am 21. April sind sie in der Slowakei.",
+    "en": "For three days they hide in a pile of wood. Then they walk south for eleven nights. On 21 April they are in Slovakia."
+  },
+  "time": {
+    "start": "1944-04-07",
+    "end": "1944-04-25"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+      "title": "Wikipedia (en): Rudolf Vrba"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vrba–Wetzler_report",
+      "title": "Wikipedia (en): Vrba–Wetzler report"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:slovakia",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-04-10T21:00+02:00",
+          "at": [19.1853, 50.0363],
+          "place": "Auschwitz-Birkenau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+              "title": "Wikipedia (en): Rudolf Vrba"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-16T12:00+02:00",
+          "at": [19.18, 49.78],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+              "title": "Wikipedia (en): Rudolf Vrba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-04-21T06:00+02:00",
+          "at": [18.9, 49.5],
+          "place": "Skalité",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+              "title": "Wikipedia (en): Rudolf Vrba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-04-24T18:00+02:00",
+          "at": [18.79, 49.44],
+          "place": "Čadca",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+              "title": "Wikipedia (en): Rudolf Vrba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-04-25T10:00+02:00",
+          "at": [18.74, 49.2228],
+          "place": "Žilina",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rudolf_Vrba",
+              "title": "Wikipedia (en): Rudolf Vrba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:escape-of-vrba-and-wetzler"
+      }
+    ]
+  }
+}

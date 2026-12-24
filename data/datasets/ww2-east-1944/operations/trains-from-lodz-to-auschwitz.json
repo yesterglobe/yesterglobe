@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:trains-from-lodz-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Züge aus Łódź nach Auschwitz",
+    "en": "The trains from Łódź to Auschwitz"
+  },
+  "summary": {
+    "de": "Man sagt den Menschen, sie sollten in Deutschland arbeiten. Im August 1944 bringt die SS etwa 67.000 von ihnen nach Auschwitz.",
+    "en": "People are told that they are to work in Germany. In August 1944 the SS takes about 67,000 of them to Auschwitz."
+  },
+  "time": {
+    "start": "1944-08-09",
+    "end": "1944-08-29"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/lodz",
+      "title": "United States Holocaust Memorial Museum: Łódź"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Łódź_Ghetto",
+      "title": "Wikipedia (en): Łódź Ghetto"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-08-09T18:00+02:00",
+          "at": [19.4801, 51.8021],
+          "place": "Bahnhof Radegast, Łódź",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/lodz",
+              "title": "United States Holocaust Memorial Museum: Łódź"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Łódź_Ghetto",
+              "title": "Wikipedia (en): Łódź Ghetto"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-08-10T12:00+02:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/lodz",
+              "title": "United States Holocaust Memorial Museum: Łódź"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Łódź_Ghetto",
+              "title": "Wikipedia (en): Łódź Ghetto"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:destruction-of-the-lodz-ghetto"
+      }
+    ]
+  }
+}

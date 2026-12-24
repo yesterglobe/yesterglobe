@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-belgrade",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Befreiung von Belgrad",
+    "en": "The liberation of Belgrade"
+  },
+  "summary": {
+    "de": "Titos Partisanen und die Rote Armee kämpfen gemeinsam, Straße für Straße. Nach dreieinhalb Jahren ist die Hauptstadt Jugoslawiens frei.",
+    "en": "Tito’s partisans and the Red Army fight together, street by street. After three and a half years the capital of Yugoslavia is free."
+  },
+  "time": {
+    "start": "1944-10-14",
+    "end": "1944-10-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q328357",
+    "wikipedia": {
+      "de": "Belgrader Operation",
+      "en": "Belgrade offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belgrade_offensive",
+      "title": "Wikipedia (en): Belgrade offensive"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Belgrader_Operation",
+      "title": "Wikipedia (de): Belgrader Operation"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 17"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.4573, 44.8178],
+      "name": {
+        "de": "Belgrad, Serbien",
+        "en": "Belgrade, Serbia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:yugoslav-partisans",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im September 1944 flog Josip Broz Tito nach Moskau zu Stalin. Sie wurden sich einig: Die Rote Armee hilft bei der Befreiung von Belgrad. Danach zieht sie weiter nach Ungarn.\n\nAm 14. Oktober begann der Kampf in der Stadt. Südöstlich davon waren Tausende deutsche Soldaten eingeschlossen. Am 20. Oktober war Belgrad frei.\n\nIn Griechenland und Albanien standen noch deutsche Truppen. Ihr kürzester Weg nach Hause war nun versperrt. Sie mussten durch die Berge von Bosnien.",
+        "en": "In September 1944 Josip Broz Tito flew to Moscow to see Stalin. They agreed that the Red Army would help to liberate Belgrade. After that it would move on to Hungary.\n\nOn 14 October the fight in the city began. Southeast of it thousands of German soldiers were surrounded. On 20 October Belgrade was free.\n\nGerman troops were still in Greece and Albania. Their shortest way home was now blocked. They had to go through the mountains of Bosnia."
+      },
+      "significance": {
+        "de": "Anders als in Polen oder Ungarn kam die neue Regierung nicht mit der Roten Armee. Titos Partisanen hatten das meiste selbst befreit.",
+        "en": "Unlike in Poland or Hungary the new government did not come with the Red Army. Tito’s partisans had freed most of the country themselves."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Советские и югославские бойцы с национальными флагами в освобожденном Белграде.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten und jugoslawische Partisanen in Belgrad, 20. Oktober 1944.",
+          "en": "Soviet soldiers and Yugoslav Partisans in Belgrade, 20 October 1944."
+        },
+        "credit": "Yevgeny Khaldei",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Uništen tenk ispred palate Albanija.jpg",
+        "caption": {
+          "de": "Ein zerstörter Panzer vor dem Hochhaus Albanija, Oktober 1944.",
+          "en": "A destroyed tank in front of the Albanija tower, October 1944."
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nach sowjetischen Angaben, dazu 8000 Gefangene.",
+          "en": "According to Soviet figures, plus 8,000 prisoners."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:advance-to-belgrade-1944"
+      }
+    ]
+  }
+}

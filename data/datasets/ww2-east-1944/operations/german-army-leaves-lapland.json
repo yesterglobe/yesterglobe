@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-army-leaves-lapland",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Rückzug aus Lappland",
+    "en": "The withdrawal from Lapland"
+  },
+  "summary": {
+    "de": "Auf einer einzigen schmalen Straße zieht das Gebirgskorps im Polarwinter nach Norwegen. Hinter sich sprengt es Brücken und brennt Häuser nieder.",
+    "en": "Along a single narrow road the mountain corps moves to Norway in the polar winter. Behind it, it blows up bridges and burns down houses."
+  },
+  "time": {
+    "start": "1944-10-08",
+    "end": "1945-01-31"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 18"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lapland_War",
+      "title": "Wikipedia (en): Lapland War"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "army",
+      "path": [
+        {
+          "t": "1944-10-08T12:00+02:00",
+          "at": [25.7333, 66.3],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 18"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-10-16T12:00+02:00",
+          "at": [25.7333, 66.5],
+          "place": "Rovaniemi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lapland_War",
+              "title": "Wikipedia (en): Lapland War"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-10-29T12:00+02:00",
+          "at": [23.6833, 67.9583],
+          "place": "Muonio",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 18"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-11-26T12:00+01:00",
+          "at": [22.0, 68.53],
+          "place": "Lätäseno",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lapland_War",
+              "title": "Wikipedia (en): Lapland War"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-01-12T12:00+01:00",
+          "at": [20.2672, 69.3908],
+          "place": "Skibotn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lapland_War",
+              "title": "Wikipedia (en): Lapland War"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 18"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:lapland-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tali-ihantala",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht von Tali-Ihantala",
+    "en": "The Battle of Tali–Ihantala"
+  },
+  "summary": {
+    "de": "Die Rote Armee nimmt Wyborg und will Finnland aus dem Krieg werfen. In der größten Schlacht des Nordens halten die Finnen sie auf.",
+    "en": "The Red Army takes Vyborg and wants to knock Finland out of the war. In the largest battle of the Nordic countries the Finns stop it."
+  },
+  "time": {
+    "start": "1944-06-25",
+    "end": "1944-07-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q697680",
+    "wikipedia": {
+      "de": "Schlacht von Tali-Ihantala",
+      "en": "Battle of Tali–Ihantala"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tali–Ihantala",
+      "title": "Wikipedia (en): Battle of Tali–Ihantala"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vyborg–Petrozavodsk_offensive",
+      "title": "Wikipedia (en): Vyborg–Petrozavodsk offensive"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-14.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 14"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.883, 60.767],
+      "name": {
+        "de": "Nordöstlich von Wyborg",
+        "en": "Northeast of Vyborg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 10. Juni 1944 begann nördlich von Leningrad ein gewaltiges Artilleriefeuer. Zehn Tage später war Wyborg gefallen. Finnland brauchte Waffen, schnell. Deutschland schickte Flugzeuge und Panzerfäuste. Dafür versprach Präsident Risto Ryti persönlich, keinen eigenen Frieden zu schließen.\n\nBei den Dörfern Tali und Ihantala griffen sowjetische Panzer zwei Wochen lang an. Die Finnen sammelten hier, was sie an Truppen und Waffen hatten. Am 9. Juli war der Angriff zu Ende. Stalin brauchte seine Truppen nun anderswo.\n\nFinnland hatte 8561 Tote, Verwundete und Vermisste. Es blieb unbesetzt.",
+        "en": "On 10 June 1944 a huge artillery barrage began north of Leningrad. Ten days later Vyborg had fallen. Finland needed weapons, and fast. Germany sent aircraft and Panzerfaust anti-tank weapons. In return President Risto Ryti promised in person not to make a separate peace.\n\nNear the villages of Tali and Ihantala Soviet tanks attacked for two weeks. The Finns gathered here what troops and weapons they had. On 9 July the attack was over. Stalin now needed his troops elsewhere.\n\nFinland had 8,561 dead, wounded and missing. It was not occupied."
+      },
+      "significance": {
+        "de": "Im August trat Ryti zurück. Damit galt sein Versprechen nicht mehr, und Finnland konnte verhandeln.",
+        "en": "In August Ryti resigned. That ended his promise, and Finland was able to negotiate."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PST-tykki Kannaksella.jpg",
+        "caption": {
+          "de": "Finnische Soldaten an einem Panzerabwehrgeschütz auf der Karelischen Landenge, 1944.",
+          "en": "Finnish soldiers at an anti-tank gun on the Karelian Isthmus, 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:finland",
+        "best": 8561
+      },
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "low": 18000,
+        "high": 30000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die 21. Armee und ein weiteres Korps.",
+          "en": "The 21st Army and one more corps."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensive-in-karelia-1944"
+      }
+    ]
+  }
+}

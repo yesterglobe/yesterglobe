@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:courland-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Eine Armee im Kurland-Kessel",
+    "en": "An army in the Courland pocket"
+  },
+  "summary": {
+    "de": "Bei Memel erreicht die Rote Armee die Ostsee. In Lettland ist eine ganze deutsche Heeresgruppe abgeschnitten. Hitler lässt sie bis zum Ende dort.",
+    "en": "Near Memel the Red Army reaches the Baltic Sea. In Latvia a whole German army group is cut off. Hitler leaves it there until the end."
+  },
+  "time": {
+    "start": "1944-10-09",
+    "end": "1945-05-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q697172",
+    "wikipedia": {
+      "de": "Kurland-Kessel",
+      "en": "Courland Pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Courland_Pocket",
+      "title": "Wikipedia (en): Courland Pocket"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Memel",
+      "title": "Wikipedia (en): Battle of Memel"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Riga_offensive_(1944)",
+      "title": "Wikipedia (en): Riga offensive (1944)"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-18.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 18"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.9, 56.8],
+      "name": {
+        "de": "Kurland, Lettland",
+        "en": "Courland, Latvia"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Anfang Oktober 1944 griff die Rote Armee nicht dort an, wo man sie erwartete, bei Riga. Sie stieß weiter südlich vor. Nach wenigen Tagen stand sie am Meer. Riga fiel am 13. Oktober.\n\nDie Heeresgruppe Nord saß nun auf der Halbinsel Kurland fest, versorgt nur durch Schiffe. Hitlers Generäle baten ihn, die Soldaten nach Deutschland zu holen. Er lehnte ab. Erst im Januar 1945 ließ er einige Divisionen fahren.\n\nSechsmal griff die Rote Armee an, sechsmal hielt der Kessel. Im Mai 1945 gingen etwa 180.000 Menschen in Gefangenschaft.",
+        "en": "At the beginning of October 1944 the Red Army did not attack where it was expected, near Riga. It pushed forward further south. After a few days it stood by the sea. Riga fell on 13 October.\n\nArmy Group North was now stuck on the Courland peninsula and was supplied only by ship. Hitler’s generals asked him to bring the soldiers to Germany. He refused. Only in January 1945 did he let some divisions go.\n\nSix times the Red Army attacked, six times the pocket held. In May 1945 about 180,000 people became prisoners."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1985-0531-500, Kurland, Evakuierung aus Windau.jpg",
+        "caption": {
+          "de": "Menschen gehen in Ventspils an Bord eines Schiffes, 19. Oktober 1944. Deutsches Propagandabild.",
+          "en": "People board a ship in Ventspils, 19 October 1944. German propaganda picture."
+        },
+        "credit": "Bundesarchiv, Bild 183-1985-0531-500 / Baier",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 180000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Mai 1945.",
+          "en": "In May 1945."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-from-june-1944"
+      }
+    ]
+  }
+}

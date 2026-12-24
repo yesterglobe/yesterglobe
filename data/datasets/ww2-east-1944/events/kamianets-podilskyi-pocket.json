@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kamianets-podilskyi-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die wandernde Armee von Kamjanez-Podilskyj",
+    "en": "The moving army of Kamianets-Podilskyi"
+  },
+  "summary": {
+    "de": "200.000 deutsche Soldaten sind eingeschlossen. Die Rote Armee erwartet sie im Süden. Doch sie ziehen nach Westen und kommen durch.",
+    "en": "200,000 German soldiers are surrounded. The Red Army expects them in the south. But they move west and get through."
+  },
+  "time": {
+    "start": "1944-03-23",
+    "end": "1944-04-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q691968",
+    "wikipedia": {
+      "de": "Kesselschlacht von Kamenez-Podolski",
+      "en": "Kamenets–Podolsky pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kamenets–Podolsky_pocket",
+      "title": "Wikipedia (en): Kamenets–Podolsky pocket"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-13.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.5, 49.0],
+      "name": {
+        "de": "Kamjanez-Podilskyj, Ukraine",
+        "en": "Kamianets-Podilskyi, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im März 1944 taute der Boden, und die Straßen der Ukraine wurden zu Schlamm. Trotzdem griff Georgi Schukow an. Am 24. März standen seine Panzer am Dnister. Die deutsche 1. Panzerarmee war abgeschnitten.\n\nSchukow erwartete den Ausbruch nach Süden, über den Fluss. Dorthin schickte er Truppen, die den Ring halten sollten. Doch Erich von Manstein setzte bei Hitler einen anderen Weg durch. Die ganze Armee wanderte kämpfend nach Westen, aus der Luft versorgt. Am 6. April traf sie bei Butschatsch auf andere deutsche Truppen.\n\nGerettet waren die Menschen, kaum die Waffen. Manstein hatte Hitler zu oft widersprochen. Noch vor dem Ende des Ausbruchs verlor er seinen Posten.",
+        "en": "In March 1944 the ground thawed and the roads of Ukraine turned to mud. Georgy Zhukov attacked all the same. On 24 March his tanks stood on the Dniester. The German 1st Panzer Army was cut off.\n\nZhukov expected the breakout to go south, across the river. He sent troops there that were meant to hold the ring. But Erich von Manstein got Hitler to agree to another way. The whole army moved west, fighting, and was supplied from the air. On 6 April it met other German troops at Buchach.\n\nThe people were saved, but hardly any of the weapons. Manstein had contradicted Hitler too often. He lost his post before the breakout was over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Abandoned German tank and vehicles Kamenets-Podolsk, 1944.png",
+        "caption": {
+          "de": "Zurückgelassene deutsche Fahrzeuge in der Gegend von Kamjanez-Podilskyj, 1944.",
+          "en": "Abandoned German vehicles in the Kamianets-Podilskyi area, 1944."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 200000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-offensives-in-early-1944"
+      }
+    ]
+  }
+}

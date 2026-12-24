@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:death-march-from-budapest",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Todesmarsch von Budapest",
+    "en": "The death march from Budapest"
+  },
+  "summary": {
+    "de": "Mehr als 70.000 jüdische Frauen, Männer und Kinder müssen im November zu Fuß bis nach Österreich. Gezeigt ist nur die Richtung.",
+    "en": "In November more than 70,000 Jewish women, men and children have to walk all the way to Austria. Only the direction is shown."
+  },
+  "time": {
+    "start": "1944-11-08",
+    "end": "1944-12"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/budapest",
+      "title": "United States Holocaust Memorial Museum: Budapest"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hegyeshalom",
+      "title": "Wikipedia (en): Hegyeshalom"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:hungary",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-11-08T12:00+01:00",
+          "at": [19.0333, 47.55],
+          "place": "Ziegelei in Óbuda, Budapest",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/budapest",
+              "title": "United States Holocaust Memorial Museum: Budapest"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-11-12T12:00+01:00",
+          "at": [17.6344, 47.6842],
+          "place": "Győr",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/budapest",
+              "title": "United States Holocaust Memorial Museum: Budapest"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-11-15T12:00+01:00",
+          "at": [17.1544, 47.9129],
+          "place": "Hegyeshalom",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/budapest",
+              "title": "United States Holocaust Memorial Museum: Budapest"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Hegyeshalom",
+              "title": "Wikipedia (en): Hegyeshalom"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:terror-of-the-arrow-cross-in-budapest"
+      }
+    ]
+  }
+}

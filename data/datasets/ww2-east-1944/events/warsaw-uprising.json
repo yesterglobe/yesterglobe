@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:warsaw-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Warschauer Aufstand",
+    "en": "The Warsaw Uprising"
+  },
+  "summary": {
+    "de": "Die polnische Heimatarmee will Warschau selbst befreien. 63 Tage lang kämpft sie fast allein. Am Ende steht die Rote Armee am anderen Ufer und hilft kaum.",
+    "en": "The Polish Home Army wants to free Warsaw itself. For 63 days it fights almost alone. In the end the Red Army stands on the other bank and hardly helps."
+  },
+  "time": {
+    "start": "1944-08-01",
+    "end": "1944-10-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1402078",
+    "wikipedia": {
+      "de": "Warschauer Aufstand",
+      "en": "Warsaw Uprising"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Uprising",
+      "title": "Wikipedia (en): Warsaw Uprising"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-warsaw-polish-uprising",
+      "title": "United States Holocaust Memorial Museum: Warsaw Uprising"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-15.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 15"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.0122, 52.2297],
+      "name": {
+        "de": "Warschau, Polen",
+        "en": "Warsaw, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:home-army",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Juli 1944 hörte man in Warschau schon die sowjetischen Geschütze. Am 1. August um 17 Uhr schlug die Heimatarmee los, mit etwa 45.000 Menschen. Nur jeder Vierte hatte eine Waffe. Sie rechneten mit wenigen Tagen. Polen sollte frei sein, bevor Stalin kam.\n\nIn den ersten Tagen gehörte ihnen ein großer Teil der Stadt. Dann schickte Deutschland Verstärkung. SS und Polizei ermordeten Zehntausende Zivilisten. Die Kämpfer gingen durch die Kanalisation von Viertel zu Viertel. Aus Italien brachten Flugzeuge Waffen, 34 von ihnen gingen verloren.\n\nVon September an stand die Rote Armee am anderen Ufer der Weichsel. Sie half kaum. Am 2. Oktober gaben die Aufständischen auf. Etwa 16.000 von ihnen und 150.000 bis 200.000 Zivilisten waren tot.",
+        "en": "At the end of July 1944 people in Warsaw could already hear the Soviet guns. On 1 August at 5 p.m. the Home Army struck with about 45,000 people. Only one in four had a weapon. They expected it to take a few days. Poland was to be free before Stalin came.\n\nIn the first days a large part of the city was theirs. Then Germany sent reinforcements. SS and police murdered tens of thousands of civilians. The fighters moved from district to district through the sewers. Aircraft brought weapons from Italy, and 34 of them were lost.\n\nFrom September the Red Army stood on the other bank of the Vistula. It hardly helped. On 2 October the insurgents gave up. About 16,000 of them and 150,000 to 200,000 civilians were dead."
+      },
+      "significance": {
+        "de": "Warum Stalin nicht half, ist bis heute umstritten. Seine Truppen waren erschöpft und vor der Stadt zurückgeschlagen worden. Doch er ließ auch Flugzeuge der Alliierten lange nicht bei sich landen.",
+        "en": "Why Stalin did not help is still disputed today. His troops were exhausted and had been beaten back outside the city. But for a long time he also did not let Allied aircraft land on his airfields."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lokajski - Powstancy w Śródmieściu (1944).jpg",
+        "caption": {
+          "de": "Aufständische an einer Barrikade in der Zielna-Straße, 20. August 1944.",
+          "en": "Insurgents at a barricade in Zielna Street, 20 August 1944."
+        },
+        "credit": "Eugeniusz Lokajski",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Warsaw Uprising - Prudential Hit - frame 2.jpg",
+        "caption": {
+          "de": "Eine Granate trifft das Prudential-Hochhaus, 28. August 1944.",
+          "en": "A shell hits the Prudential building, 28 August 1944."
+        },
+        "credit": "Sylwester Braun",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Jewish prisones of KZGesiowka liberated by Polish Soldiers of Home Army Warsaw1944.jpg",
+        "caption": {
+          "de": "Jüdische Gefangene, die Kämpfer der Heimatarmee am 5. August 1944 aus einem Lager befreit haben.",
+          "en": "Jewish prisoners whom fighters of the Home Army freed from a camp on 5 August 1944."
+        },
+        "credit": "Juliusz Bogdan Deczkowski",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "formation:home-army",
+        "best": 45000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "formation:home-army",
+        "best": 16000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 16000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "low": 150000,
+        "high": 200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Zivilisten.",
+          "en": "Civilians killed."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

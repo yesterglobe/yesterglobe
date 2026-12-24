@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-budapest",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Belagerung von Budapest",
+    "en": "The siege of Budapest"
+  },
+  "summary": {
+    "de": "An Weihnachten 1944 schließt sich der Ring. 800.000 Menschen sind mit den Soldaten eingesperrt. Sieben Wochen lang wird gekämpft.",
+    "en": "At Christmas 1944 the ring closes. 800,000 people are trapped together with the soldiers. The fighting lasts for seven weeks."
+  },
+  "time": {
+    "start": "1944-12-26",
+    "end": "1945-02-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155103",
+    "wikipedia": {
+      "de": "Schlacht um Budapest",
+      "en": "Siege of Budapest"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
+      "title": "Wikipedia (en): Siege of Budapest"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 17"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.0408, 47.4983],
+      "name": {
+        "de": "Budapest, Ungarn",
+        "en": "Budapest, Hungary"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Noch am 23. Dezember 1944 kauften die Menschen in Budapest für Weihnachten ein. Dann schnitt die Rote Armee die Straßen nach Westen ab. Am 26. Dezember war die Stadt umstellt. Hitler verbot den Ausbruch.\n\nGekämpft wurde in Häusern, Kellern und Kanälen. Es gab kaum Wasser und Brot, die Menschen aßen tote Pferde. Etwa 38.000 Zivilisten starben. Unter ihnen waren viele Juden, die die Pfeilkreuzler noch während der Belagerung ermordeten.\n\nAlle Brücken über die Donau wurden gesprengt. Am 13. Februar 1945 gaben die Verteidiger auf. Vier von fünf Häusern waren beschädigt oder zerstört.",
+        "en": "On 23 December 1944 people in Budapest were still doing their Christmas shopping. Then the Red Army cut the roads to the west. On 26 December the city was surrounded. Hitler forbade a breakout.\n\nThe fighting went on in houses, cellars and sewers. There was hardly any water or bread, and people ate dead horses. About 38,000 civilians died. Among them were many Jews whom the Arrow Cross murdered even during the siege.\n\nAll the bridges over the Danube were blown up. On 13 February 1945 the defenders gave up. Four out of five buildings were damaged or destroyed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Budapest, a Lánchíd és a romos Királyi Palota. Fortepan 16247.jpg",
+        "caption": {
+          "de": "Die gesprengte Kettenbrücke und der zerstörte Palast, 1945.",
+          "en": "The blown-up Chain Bridge and the ruined palace, 1945."
+        },
+        "credit": "Fortepan / Márton Kurutz",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 38000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote Zivilisten.",
+          "en": "Civilian deaths."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-advance-into-hungary-1944"
+      }
+    ]
+  }
+}

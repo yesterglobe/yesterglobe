@@ -1,0 +1,240 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-offensive-in-karelia-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die sowjetische Offensive in Karelien 1944",
+    "en": "The Soviet offensive in Karelia, 1944"
+  },
+  "summary": {
+    "de": "Im Juni 1944 nimmt die Rote Armee Wyborg und Petrosawodsk. Im Juli bringt Finnland sie zum Stehen, im September schließt es Frieden.",
+    "en": "In June 1944 the Red Army takes Vyborg and Petrozavodsk. In July Finland brings it to a halt, in September it leaves the war."
+  },
+  "time": {
+    "start": "1944-06-10",
+    "end": "1944-07-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-26.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 26: Finland",
+      "locator": "Finnish positions, 9 June and 10 July"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-14.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 14"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:finland"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["soviet-union"],
+        "at": "1941-06-21",
+        "bbox": [26.5, 59.9, 38.5, 64.3]
+      },
+      "origin": [
+        {
+          "t": "1944-06-10T06:00+03:00",
+          "line": [[29.7, 60.08], [29.95, 60.12], [30.15, 60.25], [30.45, 60.42], [30.77, 60.48]]
+        },
+        {
+          "t": "1944-06-21",
+          "line": [
+            [32.9, 60.499],
+            [33.1, 60.608],
+            [33.362, 60.727],
+            [33.657, 60.793],
+            [34.062, 60.839],
+            [34.431, 60.867],
+            [34.844, 60.876]
+          ]
+        },
+        {
+          "t": "1944-06-21",
+          "line": [
+            [33.55, 63.571],
+            [34.252, 63.269],
+            [34.478, 63.186],
+            [34.702, 63.092],
+            [34.893, 62.932],
+            [34.8, 62.3],
+            [34.7, 61.9]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-06-11",
+          "at": [29.7, 60.2],
+          "place": "Zelenogorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ТЕРИОКИ (ЗЕЛЕНОГОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-18",
+          "at": [28.6167, 60.3667],
+          "place": "Primorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КОЙВИСТО (ПРИМОРСК)"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-20",
+          "at": [28.7497, 60.7106],
+          "place": "Vyborg",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ВИИПУРИ (ВЫБОРГ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-23",
+          "at": [34.4569, 62.9171],
+          "place": "Medvezhyegorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МЕДВЕЖЬЕГОРСК"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-25",
+          "at": [32.9667, 60.9833],
+          "place": "Olonets",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ОЛОНЕЦ"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-27",
+          "at": [28.5683, 60.6256],
+          "place": "Vysotsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "УУРАС (ВЫСОЦК)"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-28",
+          "at": [34.2667, 62.2],
+          "place": "Kondopoga",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КОНДОПОГА"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-28",
+          "at": [34.35, 61.7833],
+          "place": "Petrozavodsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПЕТРОЗАВОДСК"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-10",
+          "at": [31.4833, 61.5667],
+          "place": "Pitkyaranta",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПИТКЯРАНТА"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-13",
+          "at": [32.3667, 62.0833],
+          "place": "Suoyarvi",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СУОЯРВИ"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [31.0, 64.9],
+        [30.95, 63.6],
+        [31.413, 62.904],
+        [31.611, 62.652],
+        [31.716, 62.401],
+        [31.783, 62.151],
+        [31.87, 62.08],
+        [31.912, 61.991],
+        [31.812, 61.902],
+        [31.622, 61.777],
+        [31.383, 61.652],
+        [31.2, 61.3],
+        [30.95, 60.95],
+        [30.6, 60.7],
+        [30.497, 60.608],
+        [30.39, 60.666],
+        [30.176, 60.716],
+        [29.893, 60.696],
+        [29.611, 60.699],
+        [29.572, 60.761],
+        [29.335, 60.827],
+        [29.179, 60.824],
+        [29.039, 60.804],
+        [28.859, 60.842],
+        [28.72, 60.822],
+        [28.631, 60.779],
+        [28.559, 60.639],
+        [27.9, 60.3],
+        [27.6, 59.9]
+      ],
+      "heldUntil": "1944-09-19"
+    }
+  }
+}

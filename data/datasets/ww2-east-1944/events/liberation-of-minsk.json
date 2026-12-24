@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-minsk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Befreiung von Minsk",
+    "en": "The liberation of Minsk"
+  },
+  "summary": {
+    "de": "Am 3. Juli 1944 fahren sowjetische Panzer in die zerstörte Stadt. Östlich von ihr sitzen 100.000 deutsche Soldaten in der Falle.",
+    "en": "On 3 July 1944 Soviet tanks drive into the ruined city. East of it 100,000 German soldiers are trapped."
+  },
+  "time": {
+    "start": "1944-07-03",
+    "end": "1944-07-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2465049",
+    "wikipedia": {
+      "de": "Minsker Operation",
+      "en": "Minsk offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Minsk_offensive",
+      "title": "Wikipedia (en): Minsk offensive"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-15.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 15"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Independence_Day_(Belarus)",
+      "title": "Wikipedia (en): Independence Day (Belarus)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.5618, 53.9025],
+      "name": {
+        "de": "Minsk, Belarus",
+        "en": "Minsk, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Drei Jahre lang war Minsk besetzt. Im Ghetto und in den Lagern vor der Stadt hatten die Deutschen Zehntausende Menschen ermordet. Nun kamen die Panzer von Osten, Norden und Süden zugleich.\n\nIn den frühen Stunden des 3. Juli 1944 brachen sie in die Stadt ein. Die deutsche 4. Armee war noch weit im Osten, zu Fuß unterwegs durch Hitze und Staub. Ihr Weg nach Hause war nun versperrt.\n\nEtwa 40.000 der Eingeschlossenen wurden getötet, die meisten anderen gefangen. Kleine Gruppen schlugen sich durch die Wälder nach Westen durch. Belarus feiert den 3. Juli heute als Nationalfeiertag.",
+        "en": "Minsk had been occupied for three years. In the ghetto and in the camps outside the city the Germans had murdered tens of thousands of people. Now the tanks came from the east, the north and the south at the same time.\n\nIn the early hours of 3 July 1944 they broke into the city. The German 4th Army was still far to the east, marching on foot through heat and dust. Its way home was now blocked.\n\nAbout 40,000 of the surrounded men were killed, most of the others were captured. Small groups made their way west through the forests. Belarus celebrates 3 July as its national holiday today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "На центральной площади освобожденного Минска.jpg",
+        "caption": {
+          "de": "Sowjetische Panzer im Zentrum von Minsk, Juli 1944.",
+          "en": "Soviet armour in the centre of Minsk, July 1944."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kessel.",
+          "en": "In the pocket."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-bagration"
+      }
+    ]
+  }
+}

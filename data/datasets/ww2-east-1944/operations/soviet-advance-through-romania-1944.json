@@ -1,0 +1,360 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-advance-through-romania-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der sowjetische Vormarsch durch Rumänien",
+    "en": "The Soviet advance through Romania"
+  },
+  "summary": {
+    "de": "Am 20. August 1944 bricht die Front bei Iași zusammen. Drei Tage später wechselt Rumänien die Seite, am 31. August ist die Rote Armee in Bukarest.",
+    "en": "On 20 August 1944 the front at Iași collapses. Three days later Romania changes sides, and on 31 August the Red Army is in Bucharest."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-09-07"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-30.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 30: Army Group South Ukraine",
+      "locator": "German front lines, 19 August and 6 September"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-16.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 16"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:romania", "state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["romania"],
+        "at": "1941-06-21",
+        "bbox": [20.0, 43.4, 29.9, 48.4]
+      },
+      "origin": [
+        {
+          "t": "1944-08-20T06:00+03:00",
+          "line": [
+            [25.325, 48.022],
+            [25.516, 47.862],
+            [25.602, 47.72],
+            [25.817, 47.62],
+            [26.029, 47.457],
+            [26.241, 47.338],
+            [26.367, 47.231],
+            [26.623, 47.212],
+            [26.882, 47.233],
+            [27.014, 47.315],
+            [27.401, 47.289],
+            [27.79, 47.297],
+            [27.883, 47.397],
+            [28.185, 47.383]
+          ]
+        },
+        {
+          "t": "1944-08-25",
+          "line": [[28.12, 46.75], [28.22, 46.2], [28.15, 45.6]]
+        },
+        {
+          "t": "1944-08-26",
+          "line": [[28.4, 45.3], [28.9, 45.32], [29.7, 45.35]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-08-21",
+          "at": [27.5889, 47.1622],
+          "place": "Iași",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЯССЫ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-22",
+          "at": [27.0131, 47.2097],
+          "place": "Târgu Frumos",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ТЫРГУ-ФРУМОС"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-22",
+          "at": [27.7292, 46.6383],
+          "place": "Vaslui",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ВАСЛУЙ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-23",
+          "at": [26.93, 46.93],
+          "place": "Roman",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "РОМАН"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-24",
+          "at": [26.9167, 46.5833],
+          "place": "Bacău",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАКЭУ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-24",
+          "at": [27.6667, 46.2167],
+          "place": "Bârlad",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БЫРЛАД"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-24",
+          "at": [28.0647, 46.6731],
+          "place": "Huși",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ХУШИ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-26",
+          "at": [28.8, 45.19],
+          "place": "Tulcea",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ТУЛЧА"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-27",
+          "at": [27.1797, 45.6997],
+          "place": "Focșani",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ФОКШАНЫ (ФОКШАНИ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-27",
+          "at": [28.0425, 45.4233],
+          "place": "Galați",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГАЛАЦ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-27",
+          "at": [27.06, 45.38],
+          "place": "Râmnicu Sărat",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "РЫМНИКУЛ-СЭРАТ (РЫМНИКУ-СЭРАТ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-28",
+          "at": [27.9575, 45.2692],
+          "place": "Brăila",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БРАИЛОВ (БРЭИЛА)"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-29",
+          "at": [28.6383, 44.1733],
+          "place": "Constanța",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КОНСТАНЦА"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-30",
+          "at": [26.0225, 44.9386],
+          "place": "Ploiești",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПЛОЕШТИ"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-31",
+          "at": [26.0833, 44.4],
+          "place": "Bucharest",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/10-roumania.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БУХАРЕСТ"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-02",
+          "at": [25.9697, 43.8937],
+          "place": "Giurgiu",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-17.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 17"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-05",
+          "at": [22.6567, 44.6361],
+          "place": "Drobeta-Turnu Severin",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-16.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 16"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-30.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 30: Army Group South Ukraine",
+              "locator": "German front line, 6 September"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-06",
+          "at": [25.6, 45.65],
+          "place": "Brașov",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-16.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 16"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-07",
+          "at": [24.1519, 45.7928],
+          "place": "Sibiu",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-16.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 16"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [25.0, 48.6],
+        [25.3, 48.2],
+        [25.35, 47.95],
+        [25.885, 47.545],
+        [25.814, 47.433],
+        [25.727, 47.349],
+        [25.896, 47.243],
+        [25.961, 47.058],
+        [25.911, 46.77],
+        [25.965, 46.624],
+        [25.853, 46.54],
+        [25.932, 46.362],
+        [26.075, 46.153],
+        [26.239, 46.089],
+        [26.213, 45.882],
+        [26.099, 45.756],
+        [25.932, 45.725],
+        [25.729, 45.809],
+        [25.592, 45.901],
+        [25.573, 46.108],
+        [25.366, 46.142],
+        [25.177, 46.252],
+        [24.829, 46.386],
+        [24.454, 46.449],
+        [24.203, 46.509],
+        [23.994, 46.51],
+        [23.75, 46.1],
+        [23.7, 45.7],
+        [22.9, 45.4],
+        [22.35, 45.1],
+        [22.2, 44.75],
+        [22.4, 44.4],
+        [22.2, 43.4]
+      ],
+      "heldUntil": "1944-09-12"
+    }
+  }
+}
