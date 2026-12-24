@@ -90,6 +90,11 @@ A counterattack is a second record with the same `theatre`. If the `actor` is th
 fights the one who invaded it first, the front wins back only what was lost before. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
 [ADR 11](adr/0011-land-that-is-won-back.md) and [ADR 12](adr/0012-allies-who-win-a-country-back.md).
 
+At most four fronts share a theatre. A longer war goes on in a new group with another `bbox`, and that group begins
+with a front whose `anchors` all fell before its `time` starts: it holds everything up to its `limit` from the first
+moment on. See `ww2-east-1943/operations/german-front-in-february-1943.json` and
+[ADR 15](adr/0015-a-campaign-on-a-standing-front.md).
+
 ### A story
 
 Each step has a `time` that plays while it is on screen, a `view`, the `layers` to show, a `heading`

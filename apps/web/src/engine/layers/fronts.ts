@@ -9,6 +9,8 @@ import { bindPartVertices, type TerritoryLayer } from './territories.ts';
 type Gl = WebGL2RenderingContext;
 const MOST = 4;
 const NEVER = 1e6;
+/** For how many days a front fades after its end. */
+const FADE = 3;
 
 const VERTEX = `
   layout(location = 0) in vec2 a_position;
@@ -143,12 +145,14 @@ const EFFECTS = `${FIELD}${SETTLE}
       float lines = mix(hatch(70.0), hatch(140.0), smoothstep(0.0, 1.0, fract(u_zoom)));
       sum = vec4(vec3(0.04, 0.05, 0.06), 1.0) * lines * 0.26;
       // Land taken in the last days still glows; the direction of the attack stays readable.
-      float heat = exp(-age * 1.1);
+      // What lies behind the line of departure was held before and is no news.
+      float fresh = smoothstep(0.0, 0.05, latest - u_offset[owner]);
+      float heat = exp(-age * 1.1) * fresh;
       vec3 ember = mix(vec3(0.95, 0.30, 0.12), vec3(1.0, 0.72, 0.36), heat * heat);
       sum = sum * (1.0 - heat * 0.5) + vec4(ember, 1.0) * heat * 0.42;
       // Where the front stood at the start of each day.
       float whole = abs(fract(latest - 0.5) - 0.5) / slopes[owner] / u_ratio;
-      float ring = (1.0 - smoothstep(0.35, 1.1, whole)) * smoothstep(0.15, 0.5, age) * exp(-age * 0.12);
+      float ring = (1.0 - smoothstep(0.35, 1.1, whole)) * smoothstep(0.15, 0.5, age) * exp(-age * 0.12) * fresh;
       ring *= 1.0 - smoothstep(0.12, 0.35, slopes[owner] * u_ratio);
       sum += vec4(vec3(1.0, 0.86, 0.72), 1.0) * ring * 0.34 * (1.0 - sum.a);
     }
@@ -206,6 +210,10 @@ interface Theatre {
   fronts: FrontMeta[];
   start: number;
   end: number;
+  /** The first day of the campaign, which can lie in an earlier theatre, see `continues`. */
+  since: number;
+  /** For how many days the front fades after its end. */
+  fade: number;
   parts: Uint32Array;
   field: WebGLTexture | null;
   data: Float32Array;
@@ -225,6 +233,19 @@ export function largest<
   return theatres
     .filter((t) => now >= t.start && now <= t.end)
     .sort((a, b) => size(b) - size(a))[0];
+}
+
+/**
+ * Whether a campaign takes over the front of another one: on the same land, at the moment the
+ * other one ends. Then the days are counted on, and the old line makes way at once.
+ */
+export function continues(
+  later: { start: number; fronts: Pick<FrontMeta, 'theatre'>[] },
+  earlier: { start: number; end: number; fronts: Pick<FrontMeta, 'theatre'>[] },
+): boolean {
+  const [a, b] = [later.fronts[0]?.theatre, earlier.fronts[0]?.theatre];
+  if (!a || !b || later.start !== earlier.end || earlier.start >= later.start) return false;
+  return a.dataset === b.dataset && a.entities.some((entity) => b.entities.includes(entity));
 }
 
 /** Moving fronts: where the stored time of arrival equals the current time. */
@@ -251,7 +272,7 @@ export class FrontLayer implements Layer {
     const groups = Map.groupBy(packs, ({ meta: { theatre, bounds } }) =>
       JSON.stringify([theatre, bounds]),
     );
-    this.#theatres = [...groups.values()].map((group) => {
+    const theatres = [...groups.values()].map((group): Theatre => {
       const fronts = group.map((p) => p.meta).slice(0, MOST);
       const { width, height } = fronts[0] as FrontMeta;
       const data = new Float32Array(width * height * fronts.length);
@@ -270,10 +291,13 @@ export class FrontLayer implements Layer {
         for (let i = 0; i < delta.length; i++)
           data[base + i] = (data[base + i] ?? 0) / pack.meta.unitsPerDay;
       });
+      const start = Math.min(...fronts.map((f) => f.start));
       return {
         fronts,
-        start: Math.min(...fronts.map((f) => f.start)),
+        start,
         end: Math.max(...fronts.map((f) => f.end)),
+        since: start,
+        fade: FADE,
         parts: new Uint32Array(),
         field: null,
         data,
@@ -282,6 +306,14 @@ export class FrontLayer implements Layer {
         count: 0,
       };
     });
+    theatres.sort((a, b) => a.start - b.start);
+    for (const theatre of theatres) {
+      for (const earlier of theatres.filter((t) => continues(theatre, t))) {
+        theatre.since = Math.min(theatre.since, earlier.since);
+        earlier.fade = 0;
+      }
+    }
+    this.#theatres = theatres;
   }
 
   /** Who controls a point right now, for labels and tooltips. */
@@ -314,7 +346,7 @@ export class FrontLayer implements Layer {
     this.#now = now;
     let running = false;
     for (const theatre of this.#theatres) {
-      if (now < theatre.start || now > theatre.end + 3) continue;
+      if (now < theatre.start || now > theatre.end + theatre.fade) continue;
       running = true;
       this.#prepare(theatre);
     }
@@ -366,14 +398,14 @@ export class FrontLayer implements Layer {
     if (!this.visible || !program) return;
     for (const theatre of this.#theatres) {
       const now = this.#now;
-      if (theatre.count === 0 || now < theatre.start || now > theatre.end + 3) continue;
+      if (theatre.count === 0 || now < theatre.start || now > theatre.end + theatre.fade) continue;
       program
         .use(args)
         .texture('u_field', 0, gl.TEXTURE_2D_ARRAY, theatre.field)
         .float('u_bounds', ...(theatre.fronts[0]?.bounds ?? [0, 0, 1, 1]))
         .int('u_count', theatre.fronts.length)
         .float('u_now', now - theatre.start)
-        .float('u_fade', 1 - Math.max(0, Math.min(1, (now - theatre.end) / 3)));
+        .float('u_fade', now > theatre.end ? 1 - (now - theatre.end) / theatre.fade : 1);
       gl.uniform1fv(
         program.at('u_offset'),
         theatre.fronts.map((f) => f.start - theatre.start),
@@ -416,6 +448,6 @@ export class FrontLayer implements Layer {
       const { year, month, day } = toGregorian(t + 1 / 24);
       return Date.UTC(year, month - 1, day) / 86400000;
     };
-    return local(now) - local(theatre.start) + 1;
+    return local(now) - local(theatre.since) + 1;
   }
 }

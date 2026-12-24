@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { largest, settle } from './fronts.ts';
+import { continues, largest, settle } from './fronts.ts';
 
 const attack = { actor: 'state:german-reich', regains: false, start: 0, rest: 100 };
 const ally = { ...attack, actor: 'state:italy' };
@@ -56,5 +56,22 @@ describe('the days of a campaign', () => {
 
   it('end with the campaign', () => {
     expect(largest(theatres, 201)).toBeUndefined();
+  });
+});
+
+describe('a campaign that begins on a standing front', () => {
+  const on = (start: number, end: number, entity = 'soviet-union') => ({
+    ...{ start, end },
+    fronts: [{ theatre: { dataset: 'borders-europe-1936', entities: [entity], at: 0 } }],
+  });
+
+  it('goes on with the one that ends at that moment', () => {
+    expect(continues(on(590, 900), on(0, 590))).toBe(true);
+  });
+
+  it('has nothing to do with one that is still going on, is long over or was elsewhere', () => {
+    expect(continues(on(18, 900), on(0, 590))).toBe(false);
+    expect(continues(on(700, 900), on(0, 590))).toBe(false);
+    expect(continues(on(590, 900), on(0, 590, 'france'))).toBe(false);
   });
 });

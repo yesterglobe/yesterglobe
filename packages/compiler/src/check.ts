@@ -74,11 +74,15 @@ export function inspect(atlas: Atlas): Report {
       refer(advance.actor, 'advance.actor');
       for (const id of advance.against) refer(id, 'advance.against');
       const held = advance.heldUntil && parseDate(advance.heldUntil).latest;
+      // A front that already stands when it begins is made of places taken long before.
+      const standing = advance.anchors.every(
+        ({ t }) => parseDate(t).earliest < span.start.earliest,
+      );
       for (const anchor of advance.anchors) {
         const t = parseDate(anchor.t).earliest;
         // Places taken soon after the map lets go of a front only show where it was heading.
         const ahead = held && t > held && t < held + HEADING;
-        if (t < span.start.earliest || (span.end && t > span.end.latest && !ahead)) {
+        if ((t < span.start.earliest && !standing) || (span.end && t > span.end.latest && !ahead)) {
           warn(`${anchor.place} changes hands on ${anchor.t}, outside the time of the record`);
         }
       }

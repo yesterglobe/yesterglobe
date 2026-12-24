@@ -40,6 +40,9 @@ interface Sample extends Point {
  * documented place at the documented time and changes when a single date is corrected.
  * Where it stood still, the days it waited are added behind the line.
  *
+ * An advance whose places had all fallen before it begins is a front that already stands: the
+ * land up to its `limit` is held from the first moment on.
+ *
  * An advance that `regains` drives out an occupier, see `winsBack`. Its places were in the
  * hands of the opponent before, whose colour is `foe`.
  */
@@ -125,7 +128,9 @@ export function buildFront(
     ],
     slack,
   );
-  const field = (x: number, y: number) => moving(x, y) + delay({ x, y }, halts);
+  // Every place was taken before it begins: such a front only holds what it has.
+  const standing = taken.every(({ t }) => t <= 0);
+  const field = (x: number, y: number) => (standing ? 0 : moving(x, y) + delay({ x, y }, halts));
 
   const limit = advance.limit?.map(project);
   // A winding limit can run past the middle of all places, so every place has a vote on the side.

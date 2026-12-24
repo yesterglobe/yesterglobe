@@ -108,4 +108,33 @@ describe('checks', () => {
     expect(until('1953-02-14')).toContain('outside the time');
     expect(until('1942-02-14')).toContain('outside the time');
   });
+  it('knows a front that already stands when it begins', () => {
+    const taken = (...days: string[]) =>
+      inspect(
+        only({
+          ...record,
+          kind: 'operation.campaign',
+          time: { start: '1943-02-03', end: '1943-02-04' },
+          components: {
+            advance: {
+              actor: 'test:one',
+              against: ['test:one'],
+              theatre: { dataset: 'test', entities: ['test:one'], at: '1941-06-21' },
+              origin: [
+                {
+                  t: '1943-02-03',
+                  line: [
+                    [43, 49],
+                    [44, 49],
+                  ],
+                },
+              ],
+              anchors: days.map((t, i) => ({ t, at: [43 + i, 48.7], place: `Town ${i}` })),
+            },
+          },
+        }),
+      ).warnings.join();
+    expect(taken('1941-06-28', '1941-07-16', '1941-09-19')).not.toContain('outside the time');
+    expect(taken('1941-06-28', '1941-07-16', '1943-02-03')).toContain('outside the time');
+  });
 });
