@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:treaty-of-guadalupe-hidalgo",
+  "kind": "event.politics.treaty",
+  "title": {
+    "de": "Mexiko verliert die Hälfte seines Landes",
+    "en": "Mexico loses half of its land"
+  },
+  "summary": {
+    "de": "Kalifornien, Nevada, Utah und mehr gehen an die USA, für 15 Millionen Dollar. Etwa 80.000 Mexikaner leben plötzlich in einem anderen Land.",
+    "en": "California, Nevada, Utah and more go to the United States, for 15 million dollars. About 80,000 Mexicans suddenly live in another country."
+  },
+  "time": "1848-02-02",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q616109",
+    "wikipedia": {
+      "de": "Vertrag von Guadalupe Hidalgo",
+      "en": "Treaty of Guadalupe Hidalgo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/guadhida.asp",
+      "title": "Treaty of Guadalupe Hidalgo; February 2, 1848 (Avalon Project, Yale Law School)",
+      "locator": "Art. V, VIII, IX and XII"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo",
+      "title": "Wikipedia (en): Treaty of Guadalupe Hidalgo"
+    },
+    {
+      "url": "https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo",
+      "title": "Treaty of Guadalupe Hidalgo (1848) (U.S. National Archives)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.1173, 19.4847],
+      "name": {
+        "de": "Guadalupe Hidalgo, heute Mexiko-Stadt",
+        "en": "Guadalupe Hidalgo, today Mexico City"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "signatory"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mit Texas waren es 55 Prozent dessen, was Mexiko einmal beansprucht hatte. Der Unterhändler Nicholas Trist unterschrieb, obwohl Polk ihn schon abberufen hatte. Später nannte er ihn etwas, wofür sich jeder anständige Amerikaner schämen müsse.\n\nDie Mexikaner im verlorenen Land durften bleiben und Bürger der USA werden. Ihr Eigentum sollte sicher sein. Den Artikel über ihr Land strich der Senat. Viele verloren ihre Höfe in jahrelangen Prozessen.",
+        "en": "With Texas it was 55 percent of what Mexico had once claimed. The negotiator Nicholas Trist signed although Polk had already recalled him. Later he called it something every decent American should be ashamed of.\n\nThe Mexicans in the lost land were allowed to stay and become citizens of the United States. Their property was to be safe. The Senate struck out the article about their land. Many lost their farms in lawsuits that went on for years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "TreatyOfGuadalupeHidalgoCover.jpg",
+        "caption": {
+          "de": "Der Einband des Vertrags von 1848.",
+          "en": "The cover of the treaty of 1848."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-with-mexico"
+      }
+    ]
+  }
+}

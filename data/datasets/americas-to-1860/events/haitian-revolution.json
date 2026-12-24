@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:haitian-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Die Versklavten von Haiti befreien sich",
+    "en": "The enslaved of Haiti free themselves"
+  },
+  "summary": {
+    "de": "In der reichsten Kolonie der Karibik erheben sich die Versklavten. Zwölf Jahre später haben sie drei Reiche besiegt und einen eigenen Staat.",
+    "en": "In the richest colony of the Caribbean the enslaved rise. Twelve years later they have defeated three empires and have a state of their own."
+  },
+  "time": {
+    "start": "1791-08-21",
+    "end": "1804-01-01"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q689128",
+    "wikipedia": {
+      "de": "Haitianische Revolution",
+      "en": "Haitian Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Haitian_Revolution",
+      "title": "Wikipedia (en): Haitian Revolution"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1804_Haitian_massacre",
+      "title": "Wikipedia (en): 1804 Haitian massacre",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Toussaint_Louverture",
+      "title": "Wikipedia (en): Toussaint Louverture",
+      "locator": "Arrest, imprisonment, and death"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-72.25, 19.68],
+      "name": {
+        "de": "Saint-Domingue, heute Haiti",
+        "en": "Saint-Domingue, today Haiti"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:haiti",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa 450.000 Menschen schufteten in Saint-Domingue auf den Feldern. Viele starben schon im ersten Jahr. Ihnen standen 40.000 Weiße gegenüber.\n\nToussaint Louverture, selbst einst versklavt, machte aus den Aufständischen eine Armee. Napoleon schickte Truppen, um die alte Ordnung wiederherzustellen. Toussaint starb in einem französischen Gefängnis. Doch das Gelbfieber und Dessalines schlugen die Franzosen. Nach dem Sieg ließ Dessalines Tausende Weiße töten.\n\nEs ist der einzige bekannte Aufstand von Versklavten, aus dem ein eigener Staat wurde. 1825 zwang Frankreich es, 150 Millionen Francs für die verlorenen Menschen und Güter zu zahlen.",
+        "en": "About 450,000 people slaved in the fields of Saint-Domingue. Many died in their first year. Facing them were 40,000 whites.\n\nToussaint Louverture, once enslaved himself, made an army out of the rebels. Napoleon sent troops to restore the old order. Toussaint died in a French prison. But yellow fever and Dessalines beat the French. After the victory Dessalines had thousands of whites killed.\n\nIt is the only known rising of enslaved people that became a state of its own. In 1825 France forced it to pay 150 million francs for the lost people and goods."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Général Toussaint Louverture.jpg",
+        "caption": {
+          "de": "Toussaint Louverture, Bild aus dem 19. Jahrhundert.",
+          "en": "Toussaint Louverture, picture from the 19th century."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Fire in Saint-Domingo 1791, German copper engraving.jpg",
+        "caption": {
+          "de": "Der Aufstand auf einem deutschen Kupferstich von 1791.",
+          "en": "The rising on a German engraving of 1791."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:haiti",
+        "best": 200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote unter den Versklavten und Befreiten, geschätzt.",
+          "en": "Dead among the enslaved and the freed, estimated."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "low": 57000,
+        "high": 75000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die meisten starben an Gelbfieber.",
+          "en": "Most died of yellow fever."
+        }
+      }
+    ]
+  }
+}

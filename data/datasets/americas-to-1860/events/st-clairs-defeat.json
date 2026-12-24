@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:st-clairs-defeat",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die größte Niederlage der US-Armee gegen indigene Völker",
+    "en": "The greatest defeat of the US Army by Indigenous peoples"
+  },
+  "summary": {
+    "de": "Bei Tagesanbruch greifen Miami, Shawnee, Lenape und andere das Lager an. Drei Stunden später gibt es die Armee der USA kaum noch.",
+    "en": "At daybreak Miami, Shawnee, Lenape and others attack the camp. Three hours later there is hardly any US Army left."
+  },
+  "time": "1791-11-04",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q962450",
+    "wikipedia": {
+      "de": "Schlacht am Wabash River",
+      "en": "St. Clair's defeat"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Clair's_defeat",
+      "title": "Wikipedia (en): St. Clair's defeat"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-84.78022, 40.4144],
+      "name": {
+        "de": "Am Wabash, heute Fort Recovery, Ohio",
+        "en": "On the Wabash, today Fort Recovery, Ohio"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:miami",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:shawnee",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:lenape",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General St. Clair sollte die Dörfer der Miami zerstören. Seine Leute waren schlecht ausgebildet, viele wurden krank oder liefen davon. Little Turtle und Blue Jacket führten etwa tausend Kämpfer.\n\nVon den Soldaten blieben nur 24 unverletzt. Auch Frauen und Kinder waren mit der Armee gezogen. Wer nicht fliehen konnte, wurde getötet oder gefangen.\n\nPräsident Washington war außer sich. Zum ersten Mal untersuchte der Kongress die Regierung. Dann stellte er eine viel größere Armee auf.",
+        "en": "General St. Clair was to destroy the villages of the Miami. His men were badly trained, and many fell ill or ran away. Little Turtle and Blue Jacket led about a thousand fighters.\n\nOf the soldiers only 24 remained unhurt. Women and children had marched with the army too. Whoever could not flee was killed or captured.\n\nPresident Washington was beside himself. For the first time Congress investigated the government. Then it raised a much larger army."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Little Turtle.jpg",
+        "caption": {
+          "de": "Little Turtle, Anführer der Miami. Druck, wohl nach einem verlorenen Porträt.",
+          "en": "Little Turtle, leader of the Miami. Print, probably after a lost portrait."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 935,
+        "confidence": "approximate",
+        "note": {
+          "de": "656 Tote oder Gefangene und 279 Verwundete, ohne die Frauen und Kinder.",
+          "en": "656 killed or captured and 279 wounded, not counting the women and children."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "people:miami",
+        "best": 21,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle verbündeten Völker zusammen.",
+          "en": "All allied peoples together."
+        }
+      }
+    ]
+  }
+}

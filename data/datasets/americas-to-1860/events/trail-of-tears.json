@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:trail-of-tears",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Pfad der Tränen",
+    "en": "The Trail of Tears"
+  },
+  "summary": {
+    "de": "Soldaten holen 16.000 Cherokee aus ihren Häusern und sperren sie in Lager. Dann müssen sie zu Fuß nach Oklahoma. Etwa jeder Vierte stirbt.",
+    "en": "Soldiers fetch 16,000 Cherokee from their houses and lock them up in camps. Then they must go to Oklahoma on foot. About one in four dies."
+  },
+  "time": {
+    "start": "1838-05-26",
+    "end": "1839-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q86661955",
+    "wikipedia": {
+      "en": "Cherokee removal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cherokee_removal",
+      "title": "Wikipedia (en): Cherokee removal"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Trail_of_Tears",
+      "title": "Wikipedia (en): Trail of Tears"
+    },
+    {
+      "url": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+      "title": "Trail Of Tears National Historic Trail (U.S. National Park Service)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-84.8766, 35.1595],
+      "name": {
+        "de": "Lager bei Cleveland, Tennessee",
+        "en": "Camps near Cleveland, Tennessee"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "people:cherokee",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1835 hatte eine kleine Gruppe einen Vertrag unterschrieben, ohne Auftrag des Volkes. Fast alle anderen protestierten, mit Tausenden Unterschriften. Der Senat nahm den Vertrag trotzdem an, mit einer Stimme Mehrheit.\n\nIm Mai 1838 kamen 7.000 Soldaten und Milizionäre. In den Lagern brachen Ruhr und andere Krankheiten aus. Im Herbst und Winter zogen Gruppen von etwa tausend Menschen los, mehr als tausend Kilometer weit.\n\nWie viele starben, weiß niemand genau. Meist werden 4.000 genannt. Auch Versklavte der Cherokee mussten mitgehen.",
+        "en": "In 1835 a small group had signed a treaty without a mandate from the people. Almost all the others protested, with thousands of signatures. The Senate accepted the treaty all the same, by a majority of one vote.\n\nIn May 1838 7,000 soldiers and militiamen came. In the camps dysentery and other diseases broke out. In autumn and winter groups of about a thousand people set off, more than a thousand kilometres.\n\nNobody knows exactly how many died. The figure usually given is 4,000. People enslaved by the Cherokee had to go along too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Chief John Ross.jpg",
+        "caption": {
+          "de": "John Ross, das Oberhaupt der Cherokee. Druck von 1843.",
+          "en": "John Ross, the principal chief of the Cherokee. Print of 1843."
+        },
+        "credit": "Charles Bird King",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "TrailofTearsMemorial.jpg",
+        "caption": {
+          "de": "Denkmal für die Toten in New Echota, 2006.",
+          "en": "Memorial to the dead in New Echota, 2006."
+        },
+        "credit": "Cculber007",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "people:cherokee",
+        "best": 16000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "of": "people:cherokee",
+        "low": 2000,
+        "best": 4000,
+        "confidence": "disputed",
+        "note": {
+          "de": "In den Lagern und unterwegs. Der Park Service spricht von mehr als tausend auf dem Weg und vielleicht mehreren Tausend durch die Folgen.",
+          "en": "In the camps and on the way. The Park Service speaks of more than a thousand on the way and perhaps several thousand from the consequences."
+        }
+      }
+    ]
+  }
+}

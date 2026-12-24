@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:war-of-1812",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg von 1812",
+    "en": "The War of 1812"
+  },
+  "summary": {
+    "de": "Die USA erklären Großbritannien den Krieg und greifen Kanada an. Washington brennt. Nach zweieinhalb Jahren sind die Grenzen dieselben wie vorher.",
+    "en": "The United States declare war on Great Britain and attack Canada. Washington burns. After two and a half years the borders are the same as before."
+  },
+  "time": {
+    "start": "1812-06-18",
+    "end": "1815-02-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q26013",
+    "wikipedia": {
+      "de": "Britisch-Amerikanischer Krieg",
+      "en": "War of 1812"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/War_of_1812",
+      "title": "Wikipedia (en): War of 1812"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/ghent.asp",
+      "title": "Treaty of Ghent; 1814 (Avalon Project, Yale Law School)",
+      "locator": "Art. 1 and Art. 9"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.05, 43.16],
+      "name": {
+        "de": "Niagara, an der Grenze zu Kanada",
+        "en": "Niagara, on the border with Canada"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "people:shawnee",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die britische Flotte hielt amerikanische Schiffe an und zwang Seeleute in ihren Dienst. Die USA griffen mehrmals Kanada an und kamen nie weit.\n\nIm August 1814 zündeten britische Soldaten das Weiße Haus und das Kapitol an. Ein paar Wochen später hielt Fort McHenry bei Baltimore stand. Ein Anwalt schrieb darüber ein Gedicht, heute die Nationalhymne der USA.\n\nVerloren haben die Völker, die mit den Briten verbündet waren. Ein eigener Staat für sie stand kurz auf der britischen Liste. Im Friedensvertrag kam er nicht mehr vor.",
+        "en": "The British fleet stopped American ships and forced sailors into its service. The United States attacked Canada several times and never got far.\n\nIn August 1814 British soldiers set fire to the White House and the Capitol. A few weeks later Fort McHenry near Baltimore held out. A lawyer wrote a poem about it, today the national anthem of the United States.\n\nThe losers were the peoples allied with the British. A state of their own was on the British list for a while. In the peace treaty it no longer appeared."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "US Capitol 1814c.jpg",
+        "caption": {
+          "de": "Das ausgebrannte Kapitol in Washington, gezeichnet 1814.",
+          "en": "The burnt-out Capitol in Washington, drawn in 1814."
+        },
+        "credit": "George Munger",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ft. Henry bombardement 1814.jpg",
+        "caption": {
+          "de": "Britische Schiffe beschießen Fort McHenry bei Baltimore, zeitgenössischer Druck.",
+          "en": "British ships bombard Fort McHenry near Baltimore, print of the time."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 2260,
+        "note": {
+          "de": "Im Kampf gestorben. Dazu viele Tausend Tote durch Krankheit.",
+          "en": "Killed in action. In addition many thousands of deaths from disease."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 2700,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kampf gestorben.",
+          "en": "Killed in action."
+        }
+      }
+    ]
+  }
+}

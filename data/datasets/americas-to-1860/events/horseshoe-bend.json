@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:horseshoe-bend",
+  "kind": "event.battle",
+  "title": {
+    "de": "Das Ende der Red Sticks",
+    "en": "The end of the Red Sticks"
+  },
+  "summary": {
+    "de": "In einer Flussschleife in Alabama sterben etwa 800 Muskogee. Auf der Seite der USA kämpfen Cherokee. Auch sie wird man vertreiben.",
+    "en": "In a river bend in Alabama about 800 Muscogee die. Cherokee fight on the side of the United States. They too will be driven out."
+  },
+  "time": "1814-03-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1785910",
+    "wikipedia": {
+      "de": "Schlacht am Horseshoe Bend",
+      "en": "Battle of Horseshoe Bend"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Horseshoe_Bend_(1814)",
+      "title": "Wikipedia (en): Battle of Horseshoe Bend (1814)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Creek_War",
+      "title": "Wikipedia (en): Creek War"
+    },
+    {
+      "url": "https://encyclopediaofalabama.org/article/battle-of-horseshoe-bend/",
+      "title": "Encyclopedia of Alabama: Battle of Horseshoe Bend"
+    },
+    {
+      "url": "https://encyclopediaofalabama.org/article/creek-war-of-1813-14/",
+      "title": "Encyclopedia of Alabama: Creek War of 1813–14"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-85.73527778, 32.98222222],
+      "name": {
+        "de": "Am Tallapoosa, Alabama",
+        "en": "On the Tallapoosa, Alabama"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:cherokee",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:muscogee",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Muskogee waren gespalten. Eine Gruppe, die Red Sticks, wollte leben wie früher und kein Land mehr abgeben. 1813 hatten sie im Fort Mims mindestens 250 Menschen getötet, auch Frauen und Kinder.\n\nGeneral Andrew Jackson schloss sie in der Flussschleife ein. Cherokee schwammen hinüber und nahmen ihre Boote. Wer durch den Fluss fliehen wollte, wurde erschossen.\n\nIm Frieden verlor das ganze Volk riesige Gebiete, die Hälfte des heutigen Alabama, auch die Muskogee, die auf Jacksons Seite gekämpft hatten.",
+        "en": "The Muscogee were divided. One group, the Red Sticks, wanted to live as before and give up no more land. In 1813 they had killed at least 250 people at Fort Mims, women and children among them.\n\nGeneral Andrew Jackson shut them in inside the bend of the river. Cherokee swam across and took their boats. Whoever tried to flee through the river was shot.\n\nIn the peace the whole people lost vast lands, half of today’s Alabama, including the Muscogee who had fought on Jackson’s side."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Menawa.jpg",
+        "caption": {
+          "de": "Menawa, ein Anführer der Muskogee am Horseshoe Bend. Druck von 1837.",
+          "en": "Menawa, a leader of the Muscogee at Horseshoe Bend. Print of 1837."
+        },
+        "credit": "J. T. Bowen, after Charles Bird King",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Georgia Olive 086.jpg",
+        "caption": {
+          "de": "Das Schlachtfeld am Horseshoe Bend, 2012.",
+          "en": "The battlefield at Horseshoe Bend, 2012."
+        },
+        "credit": "Pi3.124",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:muscogee",
+        "best": 800,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 32
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-of-1812"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:siege-of-veracruz",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Landung bei Veracruz",
+    "en": "Landing at Veracruz"
+  },
+  "summary": {
+    "de": "General Scott bringt an einem Tag etwa 8.600 Soldaten an Land. Dann beschießt er die Stadt, bis sie aufgibt. Viele Bewohner sterben.",
+    "en": "In a single day General Scott puts about 8,600 soldiers ashore. Then he shells the city until it gives up. Many of its people die."
+  },
+  "time": {
+    "start": "1847-03-09",
+    "end": "1847-03-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikipedia": {
+      "en": "Siege of Veracruz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Veracruz",
+      "title": "Wikipedia (en): Siege of Veracruz"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Personal Memoirs of U. S. Grant, 1885 (Project Gutenberg)",
+      "locator": "Chapter IX"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-96.1342, 19.1738],
+      "name": {
+        "de": "Veracruz, Mexiko",
+        "en": "Veracruz, Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war die erste große Landung in der Geschichte der USA. Scott nahm fast denselben Weg wie Hernán Cortés 328 Jahre vorher: von Veracruz über die Berge nach Mexiko-Stadt.\n\nTagelang lag die Stadt unter Beschuss. Wie viele Bewohner starben, weiß niemand genau. Es waren mindestens Hunderte.\n\nIn seiner Armee dienten Robert E. Lee und Ulysses Grant. 18 Jahre später standen sie einander im Bürgerkrieg gegenüber.",
+        "en": "It was the first large landing in the history of the United States. Scott took almost the same route as Hernán Cortés 328 years earlier: from Veracruz across the mountains to Mexico City.\n\nFor days the city lay under fire. Nobody knows exactly how many of its people died. It was at least hundreds.\n\nIn his army served Robert E. Lee and Ulysses Grant. Less than 18 years later they faced each other in the Civil War."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nebel Mexican War 04 Bombardment of Vera Cruz (cropped).jpg",
+        "caption": {
+          "de": "Die Beschießung von Veracruz, Druck von 1851.",
+          "en": "The bombardment of Veracruz, print of 1851."
+        },
+        "credit": "Adolphe Jean-Baptiste Bayot, after Carl Nebel",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-with-mexico"
+      }
+    ]
+  }
+}

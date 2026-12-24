@@ -1,0 +1,119 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lewis-and-clark-return",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lewis und Clark: der Weg zurück",
+    "en": "Lewis and Clark: the way back"
+  },
+  "summary": {
+    "de": "In den Bergen liegt noch Schnee. Drei Nez Percé führen sie hinüber. Sechs Monate nach dem Aufbruch stehen sie wieder in St. Louis.",
+    "en": "There is still snow in the mountains. Three Nez Perce lead them across. Six months after setting out they are back in St. Louis."
+  },
+  "time": {
+    "start": "1806-03-23",
+    "end": "1806-09-23"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Lewis_and_Clark_Expedition",
+      "title": "Wikipedia (en): Timeline of the Lewis and Clark Expedition",
+      "locator": "1806"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "person",
+      "path": [
+        {
+          "t": "1806-03-23",
+          "at": [-123.88, 46.13],
+          "place": "Fort Clatsop"
+        },
+        {
+          "t": "1806-04-18",
+          "at": [-121.0, 45.63],
+          "place": "Celilo Falls"
+        },
+        {
+          "t": "1806-04-28",
+          "at": [-119.0, 46.05],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1806-05-14",
+          "at": [-116.0, 46.23],
+          "place": "Kamiah"
+        },
+        {
+          "t": "1806-06-10",
+          "at": [-115.94, 46.38],
+          "place": "Weippe Prairie",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1806-06-29",
+          "at": [-114.58, 46.63],
+          "place": "Lolo Pass"
+        },
+        {
+          "t": "1806-07-03",
+          "at": [-114.09, 46.75],
+          "place": "Travelers’ Rest"
+        },
+        {
+          "t": "1806-07-13",
+          "at": [-111.12, 47.57],
+          "place": "Great Falls",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1806-08-12",
+          "at": [-102.6, 47.95],
+          "place": "Missouri",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1806-08-14",
+          "at": [-101.4, 47.33],
+          "place": "Mandan"
+        },
+        {
+          "t": "1806-09-12",
+          "at": [-94.86, 39.77],
+          "place": "St. Joseph"
+        },
+        {
+          "t": "1806-09-23",
+          "at": [-90.18, 38.63],
+          "place": "St. Louis"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:lewis-and-clark"
+      }
+    ]
+  }
+}

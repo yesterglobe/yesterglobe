@@ -487,6 +487,15 @@ test.describe('on a phone', () => {
       390,
     );
   });
+  test('the line about the stripes does not cover the buttons of a story', async ({ page }) => {
+    await open(page, '#story=americas:the-way-west');
+    const legend = page.getByText('Land indigener Völker');
+    await expect(legend).toBeVisible();
+    const line = await legend.boundingBox();
+    const buttons = await page.locator('.story .actions').boundingBox();
+    if (!line || !buttons) throw new Error('The story or its line is missing');
+    expect(buttons.y + buttons.height).toBeLessThanOrEqual(line.y);
+  });
   test('two fingers change the time window, and the panel fits', async ({ page }) => {
     await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
     const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();

@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:war-with-mexico",
+  "kind": "event.war",
+  "title": {
+    "de": "Die USA führen Krieg gegen Mexiko",
+    "en": "The United States go to war with Mexico"
+  },
+  "summary": {
+    "de": "Präsident Polk will Kalifornien. Mexiko verkauft nicht. Also schickt er Soldaten in umstrittenes Land und wartet auf den ersten Schuss.",
+    "en": "President Polk wants California. Mexico does not sell. So he sends soldiers into disputed land and waits for the first shot."
+  },
+  "time": {
+    "start": "1846-04-25",
+    "end": "1848-02-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6683",
+    "wikipedia": {
+      "de": "Mexikanisch-Amerikanischer Krieg",
+      "en": "Mexican–American War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican–American_War",
+      "title": "Wikipedia (en): Mexican–American War"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Personal Memoirs of U. S. Grant, 1885 (Project Gutenberg)",
+      "locator": "Chapter III"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thornton_Affair",
+      "title": "Wikipedia (en): Thornton Affair",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-97.51, 26.02],
+      "name": {
+        "de": "Am Rio Grande, heute Texas",
+        "en": "On the Rio Grande, today Texas"
+      },
+      "radiusKm": 600
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als elf Soldaten der USA am Rio Grande starben, sagte Polk, Mexiko habe amerikanisches Blut auf amerikanischem Boden vergossen. Der junge Abgeordnete Abraham Lincoln bezweifelte das öffentlich.\n\nDie USA kämpften an drei Stellen: im Norden von Mexiko, in Kalifornien und von der Küste aus gegen die Hauptstadt. An Krankheiten starben sechsmal so viele Soldaten der USA wie im Kampf.\n\nUlysses Grant war als junger Offizier dabei. Als alter Mann schrieb er, es sei einer der ungerechtesten Kriege gewesen, die ein starkes Land je gegen ein schwaches geführt habe.",
+        "en": "When eleven US soldiers died on the Rio Grande, Polk said Mexico had shed American blood on American soil. The young congressman Abraham Lincoln publicly doubted it.\n\nThe United States fought in three places: in the north of Mexico, in California, and from the coast against the capital. Disease killed six times as many US soldiers as combat.\n\nUlysses Grant was there as a young officer. As an old man he wrote that it had been one of the most unjust wars a strong country ever waged against a weak one."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Volunteers leaving for the Mexican War, Exeter, New Hampshire, daguerreotype by E. Punderson, ca.1846.jpg",
+        "caption": {
+          "de": "Freiwillige brechen in den Krieg auf, Exeter in New Hampshire, um 1846.",
+          "en": "Volunteers leave for the war, Exeter in New Hampshire, around 1846."
+        },
+        "credit": "E. Punderson",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Richard Caton Woodville - War News from Mexico, 1848.jpg",
+        "caption": {
+          "de": "Nachrichten aus Mexiko, gemalt 1848.",
+          "en": "War news from Mexico, painted in 1848."
+        },
+        "credit": "Richard Caton Woodville",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 13283,
+        "note": {
+          "de": "1.733 im Kampf, 11.550 durch Krankheit.",
+          "en": "1,733 in action, 11,550 from disease."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "high": 25000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mit Zivilisten und Toten durch Krankheit.",
+          "en": "Including civilians and deaths from disease."
+        }
+      }
+    ]
+  }
+}

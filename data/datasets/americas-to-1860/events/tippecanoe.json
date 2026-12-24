@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:tippecanoe",
+  "kind": "event.battle",
+  "title": {
+    "de": "Prophetstown brennt",
+    "en": "Prophetstown burns"
+  },
+  "summary": {
+    "de": "Tecumseh wirbt im Süden für seinen Bund der Völker. Währenddessen zieht eine Armee vor seine Stadt. Nach der Schlacht brennt sie nieder.",
+    "en": "Tecumseh is in the south winning peoples for his league. Meanwhile an army marches on his town. After the battle it burns down."
+  },
+  "time": "1811-11-07",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q379346",
+    "wikipedia": {
+      "de": "Schlacht bei Tippecanoe",
+      "en": "Battle of Tippecanoe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tippecanoe",
+      "title": "Wikipedia (en): Battle of Tippecanoe"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tecumseh",
+      "title": "Wikipedia (en): Tecumseh"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-86.84388889, 40.50694444],
+      "name": {
+        "de": "Battle Ground, Indiana",
+        "en": "Battle Ground, Indiana"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:shawnee",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tecumseh sagte: Das Land gehört allen Völkern zusammen, also darf kein einzelnes es verkaufen. In Prophetstown lebten Menschen aus vielen Völkern. Sein Bruder Tenskwatawa predigte dort.\n\nGouverneur Harrison kam mit etwa tausend Mann. Vor Sonnenaufgang griffen die Krieger sein Lager an und zogen sich nach zwei Stunden zurück. Harrison ließ die Stadt und die Vorräte für den Winter verbrennen.\n\nTecumseh kam zurück zu Asche. Im nächsten Jahr verbündete er sich mit den Briten.",
+        "en": "Tecumseh said: the land belongs to all peoples together, so no single one may sell it. In Prophetstown people from many nations lived. His brother Tenskwatawa preached there.\n\nGovernor Harrison came with about a thousand men. Before sunrise the warriors attacked his camp and withdrew after two hours. Harrison had the town and the stores for the winter burned.\n\nTecumseh came back to ashes. The next year he allied himself with the British."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ten-sqúat-a-way.jpg",
+        "caption": {
+          "de": "Tenskwatawa, der Prophet, gemalt von George Catlin um 1830.",
+          "en": "Tenskwatawa, the Prophet, painted by George Catlin around 1830."
+        },
+        "credit": "George Catlin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 62
+      },
+      {
+        "measure": "killed",
+        "of": "people:shawnee",
+        "low": 36,
+        "high": 65,
+        "confidence": "approximate",
+        "note": {
+          "de": "Krieger aller Völker in Prophetstown.",
+          "en": "Warriors of all peoples in Prophetstown."
+        }
+      }
+    ]
+  }
+}

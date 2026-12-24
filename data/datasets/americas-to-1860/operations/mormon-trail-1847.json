@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:mormon-trail-1847",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Brigham Youngs Treck zum Großen Salzsee",
+    "en": "Brigham Young’s trek to the Great Salt Lake"
+  },
+  "summary": {
+    "de": "143 Männer, drei Frauen und zwei Kinder suchen ein Land, aus dem sie niemand vertreibt. Es gehört noch zu Mexiko.",
+    "en": "143 men, three women and two children look for land from which nobody drives them out. It still belongs to Mexico."
+  },
+  "time": {
+    "start": "1847-04-05",
+    "end": "1847-07-22"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mormon_Trail",
+      "title": "Wikipedia (en): Mormon Trail",
+      "locator": "The Vanguard Company of 1847"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mormon_pioneers",
+      "title": "Wikipedia (en): Mormon pioneers"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "person",
+      "path": [
+        {
+          "t": "1847-04-05",
+          "at": [-95.96, 41.33],
+          "place": "Winter Quarters"
+        },
+        {
+          "t": "1847-05-11",
+          "at": [-100.75, 41.13],
+          "place": "North Platte",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1847-06-01",
+          "at": [-104.54, 42.21],
+          "place": "Fort Laramie"
+        },
+        {
+          "t": "1847-06-28",
+          "at": [-109.4, 42.05],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Ort ist unsicher.",
+            "en": "The exact place is uncertain."
+          }
+        },
+        {
+          "t": "1847-07-07",
+          "at": [-110.39, 41.32],
+          "place": "Fort Bridger"
+        },
+        {
+          "t": "1847-07-22",
+          "at": [-111.85, 40.74],
+          "place": "Salt Lake City"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:salt-lake-city"
+      }
+    ]
+  }
+}

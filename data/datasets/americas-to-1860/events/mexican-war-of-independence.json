@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:mexican-war-of-independence",
+  "kind": "event.war",
+  "title": {
+    "de": "Mexiko wird unabhängig",
+    "en": "Mexico becomes independent"
+  },
+  "summary": {
+    "de": "Ein Priester ruft im Dorf Dolores zum Aufstand. Elf Jahre Krieg folgen. Am Ende ist Mexiko frei und reicht im Norden bis Kalifornien.",
+    "en": "A priest calls for a rising in the village of Dolores. Eleven years of war follow. In the end Mexico is free and reaches as far north as California."
+  },
+  "time": {
+    "start": "1810-09-16",
+    "end": "1821-09-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q68750",
+    "wikipedia": {
+      "de": "Mexikanischer Unabhängigkeitskrieg",
+      "en": "Mexican War of Independence"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence",
+      "title": "Wikipedia (en): Mexican War of Independence"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cry_of_Dolores",
+      "title": "Wikipedia (en): Cry of Dolores",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-100.93, 21.157],
+      "name": {
+        "de": "Dolores Hidalgo, Guanajuato",
+        "en": "Dolores Hidalgo, Guanajuato"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Miguel Hidalgo rief am 16. September 1810 seine Gemeinde zu den Waffen. Zehntausende folgten ihm, die meisten arme Bauern. Im nächsten Jahr wurde er erschossen. Auch sein Nachfolger José María Morelos starb so. Er hatte verlangt, die Sklaverei für immer abzuschaffen.\n\nGewonnen hat am Ende ein Offizier, der vorher für Spanien gekämpft hatte: Agustín de Iturbide wechselte die Seite.\n\nDer 16. September ist bis heute der Nationalfeiertag.",
+        "en": "On 16 September 1810 Miguel Hidalgo called his parish to arms. Tens of thousands followed him, most of them poor peasants. The next year he was shot. His successor José María Morelos died the same way. He had demanded that slavery be abolished for ever.\n\nIn the end it was won by an officer who had fought for Spain before: Agustín de Iturbide changed sides.\n\n16 September is the national holiday to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Morelos por autor anónimo.jpg",
+        "caption": {
+          "de": "José María Morelos, gemalt 1812, mitten im Krieg.",
+          "en": "José María Morelos, painted in 1812, in the middle of the war."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Batalla de la Alhóndiga de Granaditas.jpg",
+        "caption": {
+          "de": "Der Sturm auf den Kornspeicher von Guanajuato 1810, gemalt 1910.",
+          "en": "The storming of the granary of Guanajuato in 1810, painted in 1910."
+        },
+        "credit": "José Díaz del Castillo",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 250000,
+        "high": 600000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle Toten zusammen, geschätzt.",
+          "en": "All deaths together, estimated."
+        }
+      }
+    ]
+  }
+}

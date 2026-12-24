@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:scott-to-mexico-city",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Scotts Marsch nach Mexiko-Stadt",
+    "en": "Scott’s march to Mexico City"
+  },
+  "summary": {
+    "de": "Von der Küste durch die Berge zur Hauptstadt, an vielen Kanonen vorbei. Ein junger Offizier schreibt alles auf: Ulysses S. Grant.",
+    "en": "From the coast through the mountains to the capital, past many cannon. A young officer writes it all down: Ulysses S. Grant."
+  },
+  "time": {
+    "start": "1847-03-09",
+    "end": "1847-09-14"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "Chapters IX–XII"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Winfield_Scott",
+      "title": "Wikipedia (en): Winfield Scott",
+      "locator": "Mexican–American War"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1847-03-09",
+          "at": [-96.1, 19.15],
+          "place": "Veracruz"
+        },
+        {
+          "t": "1847-03-27",
+          "at": [-96.14, 19.19],
+          "place": "Veracruz"
+        },
+        {
+          "t": "1847-04-08",
+          "at": [-96.14, 19.19],
+          "place": "Veracruz"
+        },
+        {
+          "t": "1847-04-18",
+          "at": [-96.7, 19.43],
+          "place": "Cerro Gordo"
+        },
+        {
+          "t": "1847-04-22",
+          "at": [-97.24, 19.56],
+          "place": "Perote",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1847-05-15",
+          "at": [-98.2, 19.04],
+          "place": "Puebla"
+        },
+        {
+          "t": "1847-08-07",
+          "at": [-98.2, 19.04],
+          "place": "Puebla"
+        },
+        {
+          "t": "1847-08-12",
+          "at": [-98.93, 19.31],
+          "place": "Ayotla",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1847-08-18",
+          "at": [-99.17, 19.29],
+          "place": "Tlalpan"
+        },
+        {
+          "t": "1847-08-20",
+          "at": [-99.15, 19.36],
+          "place": "Churubusco"
+        },
+        {
+          "t": "1847-09-08",
+          "at": [-99.19, 19.42],
+          "place": "Molino del Rey"
+        },
+        {
+          "t": "1847-09-13",
+          "at": [-99.18, 19.42],
+          "place": "Chapultepec"
+        },
+        {
+          "t": "1847-09-14",
+          "at": [-99.13, 19.43],
+          "place": "México"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-with-mexico"
+      }
+    ]
+  }
+}

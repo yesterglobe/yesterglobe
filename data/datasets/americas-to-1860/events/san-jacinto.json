@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:san-jacinto",
+  "kind": "event.battle",
+  "title": {
+    "de": "Achtzehn Minuten entscheiden über Texas",
+    "en": "Eighteen minutes decide the fate of Texas"
+  },
+  "summary": {
+    "de": "Am Nachmittag überrascht Sam Houston das Lager der Mexikaner. Der Kampf dauert 18 Minuten, das Töten Stunden. Texas ist unabhängig.",
+    "en": "In the afternoon Sam Houston surprises the camp of the Mexicans. The fight lasts 18 minutes, the killing hours. Texas is independent."
+  },
+  "time": "1836-04-21",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q841278",
+    "wikipedia": {
+      "de": "Schlacht von San Jacinto",
+      "en": "Battle of San Jacinto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_San_Jacinto",
+      "title": "Wikipedia (en): Battle of San Jacinto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-95.08027778, 29.74888889],
+      "name": {
+        "de": "Am San Jacinto, bei Houston",
+        "en": "On the San Jacinto, near Houston"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:republic-of-texas",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Houston war wochenlang zurückgewichen. Nun griff er an, als viele Mexikaner schliefen. Seine Leute riefen „Denkt an den Alamo“ und töteten auch Soldaten, die flohen.\n\nAm nächsten Tag fand man im Sumpf einen Mann in der Jacke eines einfachen Soldaten. Es war Santa Anna. Er musste seine Armee aus Texas abziehen lassen.\n\nMexiko erkannte das nie an. Neun Jahre lang war Texas ein eigener Staat.",
+        "en": "Houston had been retreating for weeks. Now he attacked while many Mexicans were asleep. His men shouted “Remember the Alamo” and killed even soldiers who fled.\n\nThe next day a man in the jacket of a private was found in the marsh. It was Santa Anna. He had to order his army out of Texas.\n\nMexico never accepted this. For nine years Texas was a state of its own."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Battle of San Jacinto (1895).jpg",
+        "caption": {
+          "de": "Die Schlacht am San Jacinto, gemalt 1895.",
+          "en": "The Battle of San Jacinto, painted in 1895."
+        },
+        "credit": "Henry Arthur McArdle",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "best": 650,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:republic-of-texas",
+        "best": 11
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:texas-revolution"
+      }
+    ]
+  }
+}

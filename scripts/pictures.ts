@@ -132,6 +132,8 @@ const COLONIES: Scene = {
   zoom: 5.4,
   pitch: 25,
 };
+/** The wagons to Oregon near Fort Laramie, in the lands of the Lakota, Cheyenne and Crow. */
+const WEST: Scene = { t: fromCivil(1843, 7, 14), span: 300, center: [-102, 41], zoom: 3.6 };
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -149,6 +151,11 @@ const STORIES = {
     scene: COLONIES,
     de: ['Kolonien, Sklaverei und Unabhängigkeit', '1607–1783'],
     en: ['Colonies, slavery and independence', '1607–1783'],
+  },
+  'americas-the-way-west': {
+    scene: WEST,
+    de: ['Der Weg nach Westen', '1784–1860'],
+    en: ['The way west', '1784–1860'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -252,6 +259,11 @@ function cards(): Map<string, Card> {
       l === 'de'
         ? 'Von Jamestown bis zum Frieden von Paris'
         : 'From Jamestown to the Peace of Paris',
+  }));
+  both('topic-americas-to-1860', (l) => ({
+    scene: WEST,
+    title: l === 'de' ? 'Amerika 1783 bis 1860' : 'The Americas 1783 to 1860',
+    line: l === 'de' ? 'Der Weg nach Westen' : 'The way west',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

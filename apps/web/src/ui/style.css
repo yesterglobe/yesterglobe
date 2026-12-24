@@ -930,6 +930,10 @@ label.date-above[role="alert"] {
   display: flex;
   flex-direction: column;
 }
+/* The line about the stripes stands above the date, so the buttons of the story move up. */
+[data-mode="story"]:has(.legend) .story {
+  bottom: 286px;
+}
 .progress {
   display: flex;
   gap: 4px;
@@ -1253,6 +1257,9 @@ dialog::backdrop {
     width: auto;
     right: var(--edge);
     max-height: 46%;
+  }
+  [data-mode="story"]:has(.legend) .story {
+    bottom: calc(var(--axis) + 106px);
   }
   .story .page p {
     font-size: 17px;
