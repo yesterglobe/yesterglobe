@@ -44,7 +44,7 @@ interface Sample extends Point {
  * land up to its `limit` is held from the first moment on.
  *
  * An advance that `regains` drives out an occupier, see `winsBack`. Its places were in the
- * hands of the opponent before, whose colour is `foe`.
+ * hands of the opponent before, whose colour is `foe`, and get the colour of their country back.
  */
 export function buildFront(
   record: AtlasRecord,
@@ -68,6 +68,12 @@ export function buildFront(
     // Only the parts of a state together are its land.
     return row.part ? found : [row];
   });
+
+  // Land that is won back belongs to its country again, whoever won it.
+  const taker = (row: TerritoryRow) => (regains ? colorOf(row) : color);
+  const colors = entities.map((entity) =>
+    taker(theatre.find((row) => row.entity === entity) as TerritoryRow),
+  );
 
   const bounds = bbox ? boxBounds(bbox) : mercatorBounds(theatre);
   const [west, north, east, south] = bounds;
@@ -93,8 +99,8 @@ export function buildFront(
     const date = parseDate(text);
     // A place taken "on the 6th" fell some time that day; noon is the unbiased guess.
     const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
-    const before = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
-    return { name: place, at, t, before: regains ? foe : colorOf(before) };
+    const land = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
+    return { name: place, at, t, before: regains ? foe : colorOf(land), after: taker(land) };
   });
   const pockets = advance.pockets.map((p) => ({
     ...project(p.at),
@@ -198,7 +204,7 @@ export function buildFront(
     rest: Math.min(held, Math.max(finish, ...advance.anchors.map((a) => parseDate(a.t).latest))),
     end: held,
     theatre: { dataset, entities, at: when },
-    color,
+    colors,
     regains,
     places,
   };

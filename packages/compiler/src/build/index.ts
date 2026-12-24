@@ -117,8 +117,7 @@ export async function build(): Promise<boolean> {
     const pack = buildFront(
       record,
       territories.rows,
-      // Land that is won back gets the colour of the country, whoever won it.
-      (regains && colors.get(`${theatre.dataset}/${theatre.entities[0]}`)) || colorOf(actor),
+      colorOf(actor),
       (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff',
       colorOf(against[0]),
       regains,

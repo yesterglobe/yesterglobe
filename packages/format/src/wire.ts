@@ -112,11 +112,12 @@ export interface FrontMeta {
   end: Instant;
   /** `at` is the day whose borders the front moves in. */
   theatre: { dataset: string; entities: string[]; at: Instant };
-  color: string;
+  /** The colour of what it took, in each of the countries of `theatre.entities`. */
+  colors: string[];
   /** Wins back land instead of conquering it: counts only where an opponent had come before. */
   regains: boolean;
-  /** The dated places the front was computed from, with the colour of whoever held them before. */
-  places: { name: string; at: LonLat; t: Instant; before: string }[];
+  /** The dated places the front was computed from, with the colours before and after that day. */
+  places: { name: string; at: LonLat; t: Instant; before: string; after: string }[];
 }
 
 export interface WeatherMeta {

@@ -87,7 +87,8 @@ before. `limit` is a line the advance never crossed. A `theatre` may cover sever
 countries; a `bbox` leaves out their overseas territories.
 
 A counterattack is a second record with the same `theatre`. If the `actor` is the state whose country it is, or
-fights the one who invaded it first, the front wins back only what was lost before. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
+fights the one who invaded it first, the front wins back only what was lost before, and each of the `entities` gets
+its own colour back. See `ww2-1940/operations/recapture-of-the-narvik-area.json` and
 [ADR 11](adr/0011-land-that-is-won-back.md) and [ADR 12](adr/0012-allies-who-win-a-country-back.md).
 
 At most four fronts share a theatre. A longer war goes on in a new group with another `bbox`, and that group begins

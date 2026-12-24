@@ -15,7 +15,8 @@ Italians drove them back.
 - An advance wins land back if its `actor` is the state whose country it is, or if it fights the `actor` of the
   earliest advance in that country. Two advances share a country when their `theatre` names the same dataset and a
   common entity.
-- Land won back takes the colour of the country again, not the colour of the army that stands there.
+- Land won back takes the colour of the country again, not the colour of the army that stands there. Where a front
+  runs through several countries, as from Normandy to the Netherlands in 1944, each of them gets its own.
 - The compiler works this out from all records together. The data format has no new field.
 
 ## Consequences

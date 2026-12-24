@@ -53,8 +53,8 @@ const TRAVEL = 0.4;
 interface Town {
   name: string;
   at: [number, number];
-  start: Instant;
-  end: Instant;
+  /** When it is shown: during every campaign it belongs to, not in the years between. */
+  spans: [start: Instant, end: Instant][];
   /** Who held it, in order; the first one from the start. */
   holders: { t: Instant; color: string }[];
 }
@@ -670,17 +670,16 @@ export class Atlas {
     const pack = await api.pack<FrontMeta>(asset);
     this.#fronts.push({ pack, meta: pack.meta });
     this.fronts.setFronts(this.#fronts.map((f) => f.pack));
-    const { places, color, start, end } = pack.meta;
-    for (const { name, at, t, before } of places) {
+    const { places, start, end } = pack.meta;
+    for (const { name, at, t, before, after } of places) {
       let town = this.#towns.get(name);
       if (!town) {
-        town = { name, at, start, end, holders: [{ t: -Infinity, color: before }] };
+        town = { name, at, spans: [], holders: [{ t: -Infinity, color: before }] };
         this.#towns.set(name, town);
       }
       // Some places changed hands twice within weeks.
-      town.start = Math.min(town.start, start);
-      town.end = Math.max(town.end, end);
-      town.holders = [...town.holders, { t, color }].sort((a, b) => a.t - b.t);
+      town.spans.push([start, end]);
+      town.holders = [...town.holders, { t, color: after }].sort((a, b) => a.t - b.t);
     }
     this.#taken = -1;
   }
@@ -746,7 +745,9 @@ export class Atlas {
       }
     }
     const now = this.clock.now;
-    const towns = [...this.#towns.values()].filter((t) => now >= t.start - 40 && now <= t.end + 3);
+    const towns = [...this.#towns.values()].filter(({ spans }) =>
+      spans.some(([start, end]) => now >= start - 40 && now <= end + 3),
+    );
     const taken = towns.reduce(
       (n, t) => n + t.holders.filter((h) => h.t <= now).length,
       towns.length * 1000,
