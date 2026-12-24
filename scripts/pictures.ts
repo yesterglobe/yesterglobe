@@ -122,6 +122,14 @@ const ADRIATIC: Scene = {
   center: [18.6, 41.0],
   zoom: 4.9,
 };
+/** The armies have met on the Elbe, and Berlin is surrounded. */
+const ELBE: Scene = {
+  t: fromCivil(1945, 4, 26),
+  span: 60,
+  center: [12.4, 50.6],
+  zoom: 4.7,
+};
+
 const MEZZOGIORNO: Scene = {
   t: fromCivil(1943, 9, 13),
   span: 60,
@@ -264,6 +272,11 @@ const STORIES = {
     scene: ADRIATIC,
     de: ['Von Cassino bis Athen', '1944–1945'],
     en: ['From Cassino to Athens', '1944–1945'],
+  },
+  'ww2-from-the-vistula-to-nuremberg': {
+    scene: ELBE,
+    de: ['Von der Weichsel bis Nürnberg', '1945–1946'],
+    en: ['From the Vistula to Nuremberg', '1945–1946'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -413,6 +426,11 @@ function cards(): Map<string, Card> {
     scene: ADRIATIC,
     title: l === 'de' ? 'Italien und Griechenland 1944' : 'Italy and Greece, 1944',
     line: l === 'de' ? 'Von Cassino bis Athen' : 'From Cassino to Athens',
+  }));
+  both('topic-ww2-europe-1945', (l) => ({
+    scene: ELBE,
+    title: l === 'de' ? 'Kriegsende in Europa 1945' : 'The end of the war in Europe',
+    line: l === 'de' ? 'Von der Weichsel bis Nürnberg' : 'From the Vistula to Nuremberg, 1945',
   }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,
