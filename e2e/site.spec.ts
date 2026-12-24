@@ -255,3 +255,11 @@ for (const width of [360, 768, 1280]) {
     }
   });
 }
+
+test('an event is found under the name people know', async ({ request }) => {
+  const { records } = await (await request.get('/v1/search?q=Louisiana+Purchase')).json();
+  expect(records[0].id).toBe('americas:louisiana-purchase');
+  const page = await (await request.get('/en/events/americas/louisiana-purchase')).text();
+  expect(page).toMatch(/<title>Louisiana Purchase/);
+  expect(page).toMatch(/<h1[^>]*>Napoleon sells Louisiana/);
+});
