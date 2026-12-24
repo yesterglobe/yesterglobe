@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-rome",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die ersten Bomben auf Rom",
+    "en": "The first bombs on Rome"
+  },
+  "summary": {
+    "de": "Hunderte amerikanische Flugzeuge greifen den Güterbahnhof von San Lorenzo an. Das Arbeiterviertel daneben wird zerstört. Papst Pius XII. kommt in die Trümmer.",
+    "en": "Hundreds of American aircraft attack the freight yard of San Lorenzo. The working-class district next to it is destroyed. Pope Pius XII comes to the ruins."
+  },
+  "time": "1943-07-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3641960",
+    "wikipedia": {
+      "en": "Bombing of Rome in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Rome_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Rome in World War II"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_the_Fascist_regime_in_Italy",
+      "title": "Wikipedia (en): Fall of the Fascist regime in Italy"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.5167, 41.8967],
+      "name": {
+        "de": "San Lorenzo, Rom",
+        "en": "San Lorenzo, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rom galt als sicher, wegen des Papstes und der alten Bauten. Am 19. Juli 1943 flogen 690 amerikanische Flugzeuge über die Stadt. Ihr Ziel waren ein Güterbahnhof und ein Stahlwerk. Viele Bomben fielen auf die Häuser von San Lorenzo. Auch die alte Kirche dort stürzte ein.\n\nZur gleichen Zeit traf Mussolini im Norden des Landes Hitler. Während Hitler redete, brachte ein Offizier die Nachricht vom Angriff.\n\nPapst Pius XII. fuhr in das Viertel und verteilte Geld an die Menschen. Am 13. August kamen die Bomber wieder. Einen Tag später erklärte die Regierung Rom zur offenen Stadt.",
+        "en": "Rome was thought to be safe, because of the Pope and the ancient buildings. On 19 July 1943 690 American aircraft flew over the city. Their targets were a freight yard and a steel works. Many bombs fell on the houses of San Lorenzo. The old church there collapsed as well.\n\nAt the same time Mussolini was meeting Hitler in the north of the country. While Hitler was talking, an officer brought the news of the attack.\n\nPope Pius XII drove to the district and gave out money to the people. On 13 August the bombers came back. A day later the government declared Rome an open city."
+      },
+      "significance": {
+        "de": "Sechs Tage später war Mussolini gestürzt.",
+        "en": "Six days later Mussolini had fallen."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-476-2094-17A, Italien, Rom, zerstörtes Gebäude.jpg",
+        "caption": {
+          "de": "Ein zerstörtes Haus in Rom, 1944. Faschistische Propaganda steht darauf: „Das Werk der Befreier“.",
+          "en": "A destroyed house in Rome, 1944. Fascist propaganda is written on it: “The work of the liberators”."
+        },
+        "credit": "Rauchwetter, Bundesarchiv, Bild 101I-476-2094-17A",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

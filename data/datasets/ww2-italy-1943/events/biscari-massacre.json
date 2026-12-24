@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:biscari-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Biscari",
+    "en": "The Biscari massacre"
+  },
+  "summary": {
+    "de": "Amerikanische Soldaten erschießen auf Sizilien 73 Gefangene. Ein Sergeant wird verurteilt, ein Hauptmann freigesprochen.",
+    "en": "American soldiers shoot 73 prisoners in Sicily. A sergeant is convicted, a captain is acquitted."
+  },
+  "time": "1943-07-14",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q866062",
+    "wikipedia": {
+      "de": "Biscari-Massaker",
+      "en": "Biscari massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Biscari_massacre",
+      "title": "Wikipedia (en): Biscari massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.4989, 37.0994],
+      "name": {
+        "de": "Flugplatz Santo Pietro bei Acate (damals Biscari), Sizilien",
+        "en": "Santo Pietro airfield near Acate (then Biscari), Sicily"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 14. Juli 1943 nahm ein amerikanisches Regiment den Flugplatz bei Biscari ein. Sergeant Horace West sollte Gefangene nach hinten bringen. Er lieh sich eine Maschinenpistole und erschoss 35 Italiener und 2 Deutsche, die weder Schuhe noch Hemd trugen. Am selben Tag ließ Hauptmann John Compton 36 weitere Italiener erschießen.\n\nEin Feldgeistlicher fand die Toten und meldete sie. Beide Männer kamen vor ein Militärgericht. Beide sagten, ihr General George Patton habe in einer Rede gefordert, keine Gefangenen zu machen.\n\nWest erhielt lebenslange Haft. Nach 14 Monaten kam er frei und war wieder Soldat. Compton wurde freigesprochen und fiel im November 1943 in Italien.",
+        "en": "On 14 July 1943 an American regiment took the airfield near Biscari. Sergeant Horace West was to lead prisoners to the rear. He borrowed a submachine gun and shot 35 Italians and 2 Germans, who wore neither shoes nor shirts. On the same day Captain John Compton had 36 more Italians shot.\n\nA chaplain found the dead and reported them. Both men came before a court martial. Both said that their general George Patton had demanded in a speech that no prisoners be taken.\n\nWest was sentenced to life in prison. After 14 months he was released and was a soldier again. Compton was acquitted and was killed in Italy in November 1943."
+      },
+      "significance": {
+        "de": "Die Armee fürchtete Aufsehen und hielt West in Nordafrika fest, nicht in einem Gefängnis in Amerika.",
+        "en": "The army feared publicity and held West in North Africa, not in a prison in America."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 73
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-sicily-1943"
+      }
+    ]
+  }
+}

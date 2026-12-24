@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:lake-maggiore-massacres",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde am Lago Maggiore",
+    "en": "The murders on Lake Maggiore"
+  },
+  "summary": {
+    "de": "In den Hotels am See sucht die SS nach Juden. Sie ermordet mehr als 50 Menschen und wirft viele Leichen ins Wasser.",
+    "en": "In the hotels on the lake the SS looks for Jews. It murders more than 50 people and throws many of the bodies into the water."
+  },
+  "time": {
+    "start": "1943-09-14",
+    "end": "1943-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3881908",
+    "wikipedia": {
+      "de": "Massaker vom Lago Maggiore",
+      "en": "Lake Maggiore massacres"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lake_Maggiore_massacres",
+      "title": "Wikipedia (en): Lake Maggiore massacres"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.5388, 45.7888],
+      "name": {
+        "de": "Meina am Lago Maggiore, Italien",
+        "en": "Meina on Lake Maggiore, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Lago Maggiore hatten viele Juden Zuflucht gefunden, auch Familien aus Griechenland. Im September 1943 kam eine Division der SS in die Gegend. Einen Befehl für diese Morde hatte sie nicht.\n\nSoldaten holten die Menschen aus Häusern und Hotels. In Meina hielten sie sechzehn Gäste eines Hotels tagelang fest. In zwei Nächten erschossen sie alle und versenkten sie im See. Eine Leiche trieb bis in die Schweiz. So erfuhr die Welt davon.\n\nEin Gericht in Osnabrück verurteilte 1968 fünf Männer. Der Bundesgerichtshof ließ sie wieder frei. Die Taten seien verjährt.",
+        "en": "Many Jews had found refuge on Lake Maggiore, among them families from Greece. In September 1943 a division of the SS came to the area. It had no order for these murders.\n\nSoldiers took people from houses and hotels. In Meina they held sixteen guests of a hotel for days. In two nights they shot them all and sank them in the lake. One body drifted as far as Switzerland. That is how the world learned of it.\n\nIn 1968 a court in Osnabrück convicted five men. The highest German court set them free again. It said that the time limit had run out."
+      },
+      "significance": {
+        "de": "Es war das erste deutsche Massaker an Juden in Italien.",
+        "en": "It was the first German massacre of Jews in Italy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Stolpersteine in Meina 2.jpg",
+        "caption": {
+          "de": "Stolpersteine für die Ermordeten in Meina, 2016.",
+          "en": "Stumbling stones for the murdered in Meina, 2016."
+        },
+        "credit": "Christian Michelides",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 56,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

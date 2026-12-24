@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:paratroopers-by-ship-to-taranto",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Fallschirmjäger auf Kriegsschiffen",
+    "en": "Paratroopers on warships"
+  },
+  "summary": {
+    "de": "Weil Flugzeuge fehlen, bringen Kreuzer die Division von Bizerta nach Tarent. Unterwegs kreuzen sie den Weg der italienischen Flotte.",
+    "en": "Because there are no aircraft, cruisers take the division from Bizerte to Taranto. On the way they meet the Italian fleet."
+  },
+  "time": {
+    "start": "1943-09-08",
+    "end": "1943-09-09"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Slapstick",
+      "title": "Wikipedia (en): Operation Slapstick"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1943-09-08T17:00+02:00",
+          "at": [9.8739, 37.2744],
+          "place": "Bizerta",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Slapstick",
+              "title": "Wikipedia (en): Operation Slapstick"
+            }
+          ]
+        },
+        {
+          "t": "1943-09-09T04:00+02:00",
+          "at": [14.0, 36.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Slapstick",
+              "title": "Wikipedia (en): Operation Slapstick"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-09T10:00+02:00",
+          "at": [16.9, 38.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Slapstick",
+              "title": "Wikipedia (en): Operation Slapstick"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-09T15:00+02:00",
+          "at": [17.2, 40.38],
+          "place": "Tarent",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Slapstick",
+              "title": "Wikipedia (en): Operation Slapstick"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-at-taranto"
+      }
+    ]
+  }
+}

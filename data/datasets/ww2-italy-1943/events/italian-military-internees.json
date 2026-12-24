@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:italian-military-internees",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "600.000 Italiener werden Zwangsarbeiter",
+    "en": "600,000 Italians become forced labourers"
+  },
+  "summary": {
+    "de": "Die Wehrmacht entwaffnet eine Million Soldaten. Wer nicht für Deutschland kämpfen will, kommt in Lager. Etwa 45.000 Menschen überleben das nicht.",
+    "en": "The German army disarms a million soldiers. Those who refuse to fight for Germany are sent to camps. About 45,000 people do not survive."
+  },
+  "time": {
+    "start": "1943-09-08",
+    "end": "1945-05-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q9302191",
+    "wikipedia": {
+      "de": "Italienischer Militärinternierter",
+      "en": "Italian Military Internees"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_Military_Internees",
+      "title": "Wikipedia (en): Italian Military Internees"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Militärinternierte",
+      "title": "Wikipedia (de): Militärinternierte"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.4358, 47.0036],
+      "name": {
+        "de": "Brennerpass, Weg der Züge nach Deutschland",
+        "en": "Brenner Pass, route of the trains to Germany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Waffenstillstand nahm die Wehrmacht rund eine Million italienische Soldaten gefangen, in Italien, Frankreich und auf dem Balkan. Man ließ ihnen die Wahl: weiter an der Seite Deutschlands kämpfen oder ins Lager. Mehr als 600.000 sagten Nein.\n\nAls Kriegsgefangene hätten sie Rechte gehabt. Darum nannte man sie „Militärinternierte“. Das Rote Kreuz durfte ihnen nicht helfen. Sie arbeiteten in Bergwerken und Rüstungsfabriken und bekamen kaum zu essen. Die Machthaber behandelten sie als Verräter.\n\nEtwa 45.000 von ihnen starben, die Schätzungen reichen von 37.000 bis 50.000. Dazu kamen mehr als 13.000, die auf dem Weg von den griechischen Inseln ertranken oder umkamen.",
+        "en": "After the armistice the German army captured about a million Italian soldiers, in Italy, France and the Balkans. They were given a choice: to go on fighting on Germany’s side, or to go to a camp. More than 600,000 said no.\n\nAs prisoners of war they would have had rights. That is why they were called “military internees”. The Red Cross was not allowed to help them. They worked in mines and arms factories and were given hardly any food. Those in power treated them as traitors.\n\nAbout 45,000 of them died; estimates range from 37,000 to 50,000. On top of that came more than 13,000 who drowned or died on the way from the Greek islands."
+      },
+      "significance": {
+        "de": "Ihr Nein war Widerstand ohne Waffen. Eine Entschädigung für die Zwangsarbeit lehnte Deutschland ab.",
+        "en": "Their refusal was resistance without weapons. Germany refused to pay compensation for the forced labour."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-203-1665-29, Albanien, Abtransport italienischer Verbände.jpg",
+        "caption": {
+          "de": "Entwaffnete italienische Soldaten in Albanien, September 1943. Deutsche Aufnahme.",
+          "en": "Disarmed Italian soldiers in Albania, September 1943. German picture."
+        },
+        "credit": "Henisch, Bundesarchiv, Bild 101I-203-1665-29",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 600000,
+        "high": 650000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "best": 45000,
+        "low": 37000,
+        "high": 50000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

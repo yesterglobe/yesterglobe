@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-sutjeska",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht an der Sutjeska",
+    "en": "The Battle of the Sutjeska"
+  },
+  "summary": {
+    "de": "Deutsche, italienische, kroatische und bulgarische Truppen schließen Titos Partisanen in den Bergen ein. Ein Teil bricht aus. Die Verwundeten bleiben zurück.",
+    "en": "German, Italian, Croatian and Bulgarian troops surround Tito’s partisans in the mountains. Some of them break out. The wounded are left behind."
+  },
+  "time": {
+    "start": "1943-05-15",
+    "end": "1943-06-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1419973",
+    "wikipedia": {
+      "de": "Schlacht an der Sutjeska",
+      "en": "Operation Schwarz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Schwarz",
+      "title": "Wikipedia (en): Operation Schwarz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.6906, 43.3483],
+      "name": {
+        "de": "Tjentište, Bosnien",
+        "en": "Tjentište, Bosnia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:bulgaria",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:yugoslav-partisans",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Frühjahr 1943 kämpften Partisanen aus ganz Jugoslawien unter Josip Broz Tito in den Bergen von Bosnien und Montenegro. Deutschland und Italien fürchteten eine Landung der Alliierten auf dem Balkan. Vorher wollten sie die Partisanen vernichten.\n\n127.000 Soldaten zogen den Ring zu. Die Partisanen führten ein Lazarett mit Tausenden Verwundeten und Kranken mit sich. Flugzeuge griffen die Schluchten jeden Tag an. Am 9. Juni verletzte eine Bombe Tito am Arm.\n\nIm Juni durchbrach ein Teil den Ring im Tal der Sutjeska. Drei Brigaden und das Lazarett mit mehr als 2000 Verwundeten blieben eingeschlossen. Der General Alexander Löhr befahl, auch die Verwundeten zu töten. Insgesamt verloren die Partisanen 7543 Menschen, mehr als ein Drittel. Löhr und drei weitere Befehlshaber wurden 1947 hingerichtet.",
+        "en": "In the spring of 1943 partisans from all over Yugoslavia were fighting under Josip Broz Tito in the mountains of Bosnia and Montenegro. Germany and Italy feared an Allied landing in the Balkans. They wanted to destroy the partisans first.\n\n127,000 soldiers closed the ring. The partisans had a hospital with thousands of wounded and sick with them. Aircraft attacked the gorges every day. On 9 June a bomb wounded Tito in the arm.\n\nIn June a part of them broke through the ring in the valley of the Sutjeska. Three brigades and the hospital with more than 2,000 wounded stayed trapped. General Alexander Löhr ordered the wounded to be killed as well. In all the partisans lost 7,543 people, more than a third. Löhr and three other commanders were executed in 1947."
+      },
+      "significance": {
+        "de": "Die Partisanen überlebten als Armee. Ein britischer Trupp, der mitten in der Schlacht absprang, hat es miterlebt.",
+        "en": "The partisans survived as an army. A British team that parachuted into the middle of the battle was there to see it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sutjeska povlačenje 1943.jpg",
+        "caption": {
+          "de": "Partisanen aus Montenegro auf dem Marsch, 12. Juni 1943.",
+          "en": "Partisans from Montenegro on the march, 12 June 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ranjenici 2. dalmatinske brigade na Milinkladama.jpg",
+        "caption": {
+          "de": "Kämpfer der 2. Dalmatinischen Brigade rasten, 9. Juni 1943.",
+          "en": "Fighters of the 2nd Dalmatian Brigade rest, 9 June 1943."
+        },
+        "credit": "Žorž Skrigin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "formation:yugoslav-partisans",
+        "best": 7543
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

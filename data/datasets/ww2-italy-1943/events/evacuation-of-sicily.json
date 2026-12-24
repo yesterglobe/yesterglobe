@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:evacuation-of-sicily",
+  "kind": "event.battle",
+  "title": {
+    "de": "Messina fällt, die Truppen entkommen",
+    "en": "Messina falls, the troops escape"
+  },
+  "summary": {
+    "de": "Amerikaner und Briten erreichen Messina. Doch mehr als 100.000 deutsche und italienische Soldaten sind schon über die Meerenge gefahren.",
+    "en": "Americans and British reach Messina. But more than 100,000 German and Italian soldiers have already crossed the strait."
+  },
+  "time": {
+    "start": "1943-08-11",
+    "end": "1943-08-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Sicily/USA-MTO-Sicily-21.html",
+      "title": "Albert N. Garland, Howard McGaw Smyth: Sicily and the Surrender of Italy, 1965",
+      "locator": "ch. 21, p. 409–417"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily",
+      "title": "Wikipedia (en): Allied invasion of Sicily"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.554, 38.1937],
+      "name": {
+        "de": "Messina, Sizilien",
+        "en": "Messina, Sicily"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen Messina und dem Festland liegen nur wenige Kilometer Wasser. Viele Geschütze schützten die Fähren vor Flugzeugen und Schiffen. Vom 11. August an setzten die deutschen Truppen über, auch am hellen Tag.\n\n39.569 deutsche Soldaten kamen so davon, dazu 9605 Fahrzeuge und 47 Panzer. Von der italienischen Armee waren es zwischen 62.000 und 75.000 Mann. Die Alliierten warfen Bomben auf die Meerenge, hielten die Fähren aber nicht auf.\n\nPatton und Montgomery wollten beide zuerst in Messina sein. Am Morgen des 17. August 1943 kamen die Amerikaner in die Stadt, kurz darauf die Briten. Der Kampf um Sizilien hatte 38 Tage gedauert. In Italien traf man die gleichen Divisionen wieder.",
+        "en": "Only a few kilometres of water lie between Messina and the mainland. Many guns protected the ferries from aircraft and ships. From 11 August the German troops crossed, even in broad daylight.\n\n39,569 German soldiers got away like this, with 9,605 vehicles and 47 tanks. Of the Italian army it was between 62,000 and 75,000 men. The Allies bombed the strait but did not stop the ferries.\n\nPatton and Montgomery both wanted to be first in Messina. On the morning of 17 August 1943 the Americans entered the city, shortly afterwards the British. The fight for Sicily had lasted 38 days. In Italy they met the same divisions again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The British Army in Sicily 1943 NA5335.jpg",
+        "caption": {
+          "de": "Britische Soldaten klettern über Trümmer in Catania, 5. August 1943.",
+          "en": "British soldiers climb over rubble in Catania, 5 August 1943."
+        },
+        "credit": "Silverside, No 2 Army Film & Photographic Unit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Private Roy W. Humphrey of Toledo, Ohio is being given blood plasma after he was wounded by shrapnel in Sicily on 8-9-43 - NARA - 197268.jpg",
+        "caption": {
+          "de": "Ein Verwundeter bekommt Blutplasma. Bewohner sehen zu, Sizilien, 9. August 1943.",
+          "en": "A wounded soldier is given blood plasma while local people look on, Sicily, 9 August 1943."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 8781,
+        "note": {
+          "de": "Die 7. US-Armee auf Sizilien.",
+          "en": "The US Seventh Army in Sicily."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 11843,
+        "note": {
+          "de": "Die 8. Armee auf Sizilien.",
+          "en": "The Eighth Army in Sicily."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 27940,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:italy",
+        "best": 147000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die meisten kamen in Gefangenschaft.",
+          "en": "Most were taken prisoner."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-sicily-1943"
+      }
+    ]
+  }
+}

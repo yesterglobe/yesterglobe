@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-salerno",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht von Salerno",
+    "en": "The Battle of Salerno"
+  },
+  "summary": {
+    "de": "Die große Landung in Italien scheitert beinahe. Deutsche Panzer kommen bis auf acht Kilometer an die Küste. Köche und Schreiber greifen zum Gewehr.",
+    "en": "The great landing in Italy almost fails. German tanks come within eight kilometres of the coast. Cooks and clerks pick up rifles."
+  },
+  "time": {
+    "start": "1943-09-09",
+    "end": "1943-09-18"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q714777",
+    "wikipedia": {
+      "de": "Alliierte Invasion in Italien",
+      "en": "Allied invasion of Italy"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-6.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 6"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-7.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 7"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-8.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 8"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-9.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 9, p. 137–144"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Allied_invasion_of_Italy",
+      "title": "Wikipedia (en): Allied invasion of Italy"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.95, 40.48],
+      "name": {
+        "de": "Bucht von Salerno, Italien",
+        "en": "Gulf of Salerno, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf den Schiffen vor Salerno hörten die Männer am Abend des 8. September 1943 vom Waffenstillstand. Viele hofften nun auf eine Landung ohne Kampf. Doch auf den Hügeln wartete eine deutsche Panzerdivision.\n\nAm 13. September stießen deutsche Panzer in die Lücke zwischen Briten und Amerikanern. Sie kamen bis an die Stelle, wo die Flüsse Sele und Calore zusammenfließen. Dort hielt sie eine Linie aus Kanonieren, Fahrern, Köchen und Schreibern auf. Der General Mark Clark ließ schon Pläne für den Rückzug auf die Schiffe machen.\n\nIn der Nacht sprangen Fallschirmjäger direkt am Strand ab. Schiffsgeschütze und Bomber trafen die Angreifer. Am 18. September zog die Wehrmacht ab, langsam und geordnet.",
+        "en": "On the ships off Salerno the men heard of the armistice on the evening of 8 September 1943. Many now hoped for a landing without a fight. But a German tank division was waiting in the hills.\n\nOn 13 September German tanks drove into the gap between the British and the Americans. They got as far as the place where the rivers Sele and Calore meet. There a line of gunners, drivers, cooks and clerks stopped them. General Mark Clark already had plans made for a retreat to the ships.\n\nIn the night paratroopers jumped right onto the beachhead. Naval guns and bombers hit the attackers. On 18 September the German army left, slowly and in good order."
+      },
+      "significance": {
+        "de": "Die Alliierten standen nun auf dem Festland. Bis Rom brauchten sie noch fast neun Monate.",
+        "en": "The Allies now stood on the mainland. It took them almost nine more months to reach Rome."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ItalySalernoInvasion1943.jpg",
+        "caption": {
+          "de": "Soldaten bringen bei Salerno Geschütze an Land, September 1943. Ein Militärpolizist duckt sich vor einer Granate.",
+          "en": "Soldiers bring guns ashore at Salerno, September 1943. A military policeman ducks from a shell."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 5500,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 3500,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 3500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1943"
+      }
+    ]
+  }
+}

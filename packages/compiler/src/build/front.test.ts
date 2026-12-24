@@ -523,6 +523,9 @@ describe('the campaigns of 1939 to 1943', () => {
     // Neighbouring towns fell weeks apart here, on both sides of a river where the front stood.
     ['ww2-east-1943/operations/german-counterattacks-1943', 15, 0.7, 0.95],
     ['ww2-east-1943/operations/soviet-advance-to-the-dnieper-1943', 150, 0.7, 0.9],
+    ['ww2-italy-1943/operations/allied-front-in-sicily-1943', 60, 0.95, 0.99],
+    ['ww2-italy-1943/operations/german-occupation-of-italy-1943', 12, 0.95, 0.99],
+    ['ww2-italy-1943/operations/allied-front-in-italy-1943', 50, 0.8, 0.95],
     ['ww2-italy-1940/operations/british-front-in-libya-1940', 8, 0.8, 0.85],
     ['ww2-spring-1941/operations/axis-front-in-libya-1941', 8, 0.8, 0.85],
     ['ww2-mediterranean-1942/operations/british-front-in-libya-1941', 8, 0.8, 0.85],

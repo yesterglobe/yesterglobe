@@ -104,6 +104,13 @@ const DNIEPER: Scene = {
   center: [33.2, 49.9],
   zoom: 5.2,
 };
+const MEZZOGIORNO: Scene = {
+  t: fromCivil(1943, 9, 13),
+  span: 60,
+  center: [14.2, 41.3],
+  zoom: 5.5,
+  pitch: 20,
+};
 const SOLOMONS: Scene = {
   t: fromCivil(1942, 9, 8),
   span: 60,
@@ -224,6 +231,11 @@ const STORIES = {
     scene: DNIEPER,
     de: ['Von Kursk bis Kyjiw', '1943–1944'],
     en: ['From Kursk to Kyiv', '1943–1944'],
+  },
+  'ww2-italy-changes-sides': {
+    scene: MEZZOGIORNO,
+    de: ['Italien wechselt die Seite', '1943'],
+    en: ['Italy changes sides', '1943'],
   },
   'ww2-war-in-the-desert': {
     scene: DESERT,
@@ -353,6 +365,11 @@ function cards(): Map<string, Card> {
     scene: DNIEPER,
     title: l === 'de' ? 'Krieg im Osten 1943' : 'The war in the East, 1943',
     line: l === 'de' ? 'Von Kursk bis Kyjiw' : 'From Kursk to Kyiv',
+  }));
+  both('topic-ww2-italy-1943', (l) => ({
+    scene: MEZZOGIORNO,
+    title: l === 'de' ? 'Italien und das Mittelmeer' : 'Italy and the Mediterranean',
+    line: l === 'de' ? 'Von Sizilien bis Ortona, 1943' : 'From Sicily to Ortona, 1943',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },
