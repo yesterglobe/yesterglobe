@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kursk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht bei Kursk",
+    "en": "Battle of Kursk"
+  },
+  "summary": {
+    "de": "Der letzte große deutsche Angriff im Osten scheitert nach einer Woche an Gräben, Minen und Panzern. Danach greift nur noch die Rote Armee an.",
+    "en": "The last great German attack in the East fails after a week against trenches, mines and tanks. From then on it is the Red Army that attacks."
+  },
+  "time": {
+    "start": "1943-07-05",
+    "end": "1943-08-23"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q130861",
+    "wikipedia": {
+      "de": "Schlacht von Kursk",
+      "en": "Battle of Kursk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 7, p. 119–142"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kursk",
+      "title": "Wikipedia (en): Battle of Kursk"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Unternehmen_Zitadelle",
+      "title": "Wikipedia (de): Unternehmen Zitadelle"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.1874, 51.7304],
+      "name": {
+        "de": "Kursk, Russland",
+        "en": "Kursk, Russia"
+      },
+      "radiusKm": 90
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bei Kursk ragte die Front weit nach Westen. Hitler wollte diesen Bogen von Norden und Süden abschneiden. Er verschob den Angriff immer wieder, weil er auf neue Panzer wartete.\n\nMoskau kannte den Plan durch Spione in der Schweiz und in England. Mehr als 300.000 Zivilisten halfen, Gräben auszuheben. Dahinter warteten 1,9 Millionen Soldaten.\n\nAm 5. Juli 1943 griffen 780.000 deutsche Soldaten an. Sie kamen nur langsam voran. Am 10. Juli landeten Briten und Amerikaner auf Sizilien, am 12. griff die Rote Armee bei Orjol an. Am 13. brach Hitler ab.\n\nNun gingen die sowjetischen Armeen vor. Am 5. August waren Orjol und Belgorod frei, am 23. August Charkiw.",
+        "en": "Near Kursk the front reached far to the west. Hitler wanted to cut off this bulge from the north and the south. He put off the attack again and again because he was waiting for new tanks.\n\nMoscow knew the plan from spies in Switzerland and England. More than 300,000 civilians helped to dig trenches. Behind them 1.9 million soldiers were waiting.\n\nOn 5 July 1943 780,000 German soldiers attacked. They made only slow progress. On 10 July the British and Americans landed in Sicily, on the 12th the Red Army attacked near Oryol. On the 13th Hitler called it off.\n\nNow the Soviet armies advanced. On 5 August Oryol and Belgorod were free, on 23 August Kharkiv."
+      },
+      "significance": {
+        "de": "Stalingrad hatte gezeigt, dass Deutschland verlieren konnte. Seit Kursk konnte es im Osten nicht mehr gewinnen.",
+        "en": "Stalingrad had shown that Germany could lose. After Kursk it could no longer win in the East."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Санинструктор Анна Соколова перевязывает раненого на Орловско-Курском направлении 2.jpg",
+        "caption": {
+          "de": "Die Sanitäterin Anna Sokolowa verbindet einen Verwundeten, Juli 1943.",
+          "en": "The medic Anna Sokolova bandages a wounded man, July 1943."
+        },
+        "credit": "Pavel Troshkin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:soviet-union",
+        "best": 1910361,
+        "note": {
+          "de": "Zu Beginn, ohne die Reserven dahinter.",
+          "en": "At the start, without the reserves behind."
+        }
+      },
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 780900
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "low": 165314,
+        "high": 203000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nach deutschen Sanitätsberichten, Juli und August zusammen. Andere Rechnungen kommen auf mehr.",
+          "en": "According to German medical reports, July and August together. Other calculations arrive at more."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

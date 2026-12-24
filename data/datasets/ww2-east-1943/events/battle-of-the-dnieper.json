@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-dnieper",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlacht um den Dnepr",
+    "en": "Battle of the Dnieper"
+  },
+  "summary": {
+    "de": "Auf Flößen und in Fischerbooten setzen sowjetische Soldaten über den breiten Strom, bevor sich die Deutschen dahinter eingraben können.",
+    "en": "On rafts and in fishing boats Soviet soldiers cross the wide river before the Germans can dig in behind it."
+  },
+  "time": {
+    "start": "1943-08-26",
+    "end": "1943-12-23"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q313836",
+    "wikipedia": {
+      "de": "Schlacht am Dnepr",
+      "en": "Battle of the Dnieper"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 170–173"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-9.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 9, p. 174–186"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Dnieper",
+      "title": "Wikipedia (en): Battle of the Dnieper"
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/Днепровская_воздушно-десантная_операция",
+      "title": "Wikipedia (ru): Днепровская воздушно-десантная операция"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.316, 49.947],
+      "name": {
+        "de": "Dnepr bei Bukryn, Ukraine",
+        "en": "Dnieper near Bukryn, Ukraine"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hinter dem Dnepr wollte Hitler die Rote Armee aufhalten. Der Fluss ist unterhalb von Kyjiw oft fast einen Kilometer breit, und das westliche Ufer ist hoch und steil. Doch von der versprochenen Festung gab es kaum etwas.\n\nAm Abend des 22. September 1943 ruderten bei Bukryn vier Soldaten hinüber. Andere folgten in Fischerbooten und auf Flößen aus Baumstämmen und leeren Fässern. Ende September hielten sie schon 23 Stellen am anderen Ufer. 2438 Männer erhielten dafür den Titel „Held der Sowjetunion“.\n\nEin Absprung von mehr als 4500 Fallschirmjägern ging schief. Die Flugzeuge flogen zu hoch und zu schnell, und die Männer landeten weit verstreut.\n\nMehr als eine Million Rotarmisten wurden bis zum Winter getötet oder verwundet.",
+        "en": "Behind the Dnieper Hitler wanted to stop the Red Army. Below Kyiv the river is often almost a kilometre wide, and the western bank is high and steep. But of the fortress that had been promised hardly anything existed.\n\nOn the evening of 22 September 1943 four soldiers rowed across near Bukryn. Others followed in fishing boats and on rafts made of tree trunks and empty barrels. By the end of September they held 23 places on the other bank. For this 2,438 men received the title “Hero of the Soviet Union”.\n\nA drop of more than 4,500 paratroopers went wrong. The planes flew too high and too fast, and the men landed far apart.\n\nBy the winter more than a million Red Army soldiers had been killed or wounded."
+      },
+      "significance": {
+        "de": "Mit dem Dnepr verlor Deutschland die Ukraine und damit das Land, für das Hitler den Krieg im Osten geführt hatte.",
+        "en": "With the Dnieper Germany lost Ukraine and so the land for which Hitler had waged the war in the East."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Переправа действующих частей Красной Армии через реку Днепр.jpg",
+        "caption": {
+          "de": "Soldaten setzen auf einem Floß über den Dnepr, 1943.",
+          "en": "Soldiers cross the Dnieper on a raft, 1943."
+        },
+        "credit": "Yefim Kopyt",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "low": 1285977,
+        "high": 1687164,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

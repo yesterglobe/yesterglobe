@@ -20,6 +20,14 @@ describe('fronts in the same theatre', () => {
     expect(settle([20, 3, 25], [attack, ally, counterattack])).toEqual([20, 3, 25]);
   });
 
+  it('leave no sliver of a standing front behind the line where the other side starts next', () => {
+    // At its limit the times of the standing front rise from 0, so a hair of it lies beyond.
+    const next = { ...counterattack, start: 0.3 };
+    expect(settle([0.5, 0.3], [attack, next])).toEqual([never, never]);
+    expect(settle([0.1, 0.3], [attack, next])).toEqual([0.1, 0.3]);
+    expect(settle([0, 0.6], [attack, next])).toEqual([0, 0.6]);
+  });
+
   it('do not take again what their own side already holds', () => {
     const again = [
       { ...attack, start: 20 },

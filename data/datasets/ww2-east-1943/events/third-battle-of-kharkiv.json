@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:third-battle-of-kharkiv",
+  "kind": "event.battle",
+  "title": {
+    "de": "Dritte Schlacht um Charkiw",
+    "en": "Third Battle of Kharkiv"
+  },
+  "summary": {
+    "de": "Die Rote Armee ist nach Stalingrad zu weit vorgestoßen. Erich von Manstein schlägt zurück und nimmt Charkiw und Belgorod noch einmal ein.",
+    "en": "After Stalingrad the Red Army has pushed too far ahead. Erich von Manstein strikes back and takes Kharkiv and Belgorod once more."
+  },
+  "time": {
+    "start": "1943-02-19",
+    "end": "1943-03-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q157873",
+    "wikipedia": {
+      "de": "Schlacht bei Charkow (1943)",
+      "en": "Third Battle of Kharkov"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-5.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 5, p. 88–97"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Kharkov",
+      "title": "Wikipedia (en): Third Battle of Kharkov"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.2304, 49.9935],
+      "name": {
+        "de": "Charkiw, Ukraine",
+        "en": "Kharkiv, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach Stalingrad schien die deutsche Front im Süden zu zerfallen. Am 16. Februar 1943 war Charkiw befreit. Hitler hatte befohlen, die Stadt bis zum letzten Mann zu halten. Die SS-Truppen zogen trotzdem ab.\n\nDoch die sowjetischen Panzer waren ihren Lastwagen davongefahren und hatten kaum noch Benzin. Manstein ließ sie kommen. Am 19. Februar griff er ihre Flanken an. Mitte März kämpften die Soldaten in Charkiw von Haus zu Haus. Am 18. März fiel auch Belgorod.\n\nDann taute es, und die Wege wurden zu Schlamm. Die Front stand still. Um die Stadt Kursk ragte sie nun weit nach Westen.",
+        "en": "After Stalingrad the German front in the south seemed to be falling apart. On 16 February 1943 Kharkiv was free. Hitler had ordered the city to be held to the last man. The SS troops left all the same.\n\nBut the Soviet tanks had outrun their lorries and had hardly any petrol left. Manstein let them come. On 19 February he attacked their flanks. In mid-March the soldiers fought from house to house in Kharkiv. On 18 March Belgorod fell too.\n\nThen the thaw came and the roads turned to mud. The front stood still. Around the city of Kursk it now reached far to the west."
+      },
+      "significance": {
+        "de": "Es war der letzte große deutsche Erfolg an der Ostfront.",
+        "en": "It was the last great German success on the Eastern Front."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-J22454, Charkow, Schützenpanzerwagen der SS.jpg",
+        "caption": {
+          "de": "Ein Panzerwagen der SS in den Straßen von Charkiw, März 1943. Deutsches Propagandabild.",
+          "en": "An SS armoured vehicle in the streets of Kharkiv, March 1943. German propaganda picture."
+        },
+        "credit": "Friedrich Zschäckel, Bundesarchiv, Bild 183-J22454",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 86469,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

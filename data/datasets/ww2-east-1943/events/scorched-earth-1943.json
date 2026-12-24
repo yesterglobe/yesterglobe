@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:scorched-earth-1943",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Verbrannte Erde auf dem Rückzug",
+    "en": "Scorched earth on the retreat"
+  },
+  "summary": {
+    "de": "Beim Rückzug zum Dnepr zerstören die Deutschen Fabriken, Brücken und Dörfer. Hunderttausende Menschen treiben sie vor sich her nach Westen.",
+    "en": "On the retreat to the Dnieper the Germans destroy factories, bridges and villages. They drive hundreds of thousands of people west ahead of them."
+  },
+  "time": {
+    "start": "1943-09-03",
+    "end": "1943-09-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 158, 171–172"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scorched_earth",
+      "title": "Wikipedia (en): Scorched earth"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.6, 49.2],
+      "name": {
+        "de": "Ukraine östlich des Dnepr",
+        "en": "Ukraine east of the Dnieper"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im September 1943 mussten die deutschen Armeen hinter den Dnepr zurück. Hitler befahl, dem Gegner nur eine „unbewohnbare Wüste“ zu lassen.\n\nSprengtrupps zogen durch die Städte. Vieh, Getreide und Maschinen sollten mit. Auch die Menschen mussten fort, damit sie nicht für die Rote Armee arbeiten oder kämpfen konnten. In der Ukraine setzten die Deutschen etwa 600.000 von ihnen in Marsch. Rund 280.000 kamen über den Dnepr.\n\nViele Leute versteckten sich und retteten, was sie konnten. So blieb mehr übrig, als Hitler wollte. Trotzdem waren ganze Landstriche leer und verbrannt.",
+        "en": "In September 1943 the German armies had to go back behind the Dnieper. Hitler ordered that the enemy be left only “an uninhabitable desert”.\n\nDemolition squads went through the towns. Cattle, grain and machines were to be taken along. The people had to go too, so that they could not work or fight for the Red Army. In Ukraine the Germans set about 600,000 of them on the march. About 280,000 crossed the Dnieper.\n\nMany people hid and saved what they could. So more was left than Hitler wanted. Even so whole stretches of land were empty and burned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-087-3693-07A, Russland, brennende Ortschaft.jpg",
+        "caption": {
+          "de": "Ein brennendes Dorf in der Sowjetunion, August 1943. Deutsche Aufnahme.",
+          "en": "A burning village in the Soviet Union, August 1943. German picture."
+        },
+        "credit": "Lutz Koch, Bundesarchiv, Bild 101I-087-3693-07A",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 600000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung der deutschen Stäbe für die Heeresgruppe Süd.",
+          "en": "Estimate by the German staffs for Army Group South."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

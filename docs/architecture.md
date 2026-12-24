@@ -69,7 +69,8 @@ Three things are derived rather than stored:
   of them and never waits when time moves. See [ADR 3](adr/0003-one-topology-for-all-of-time.md).
 - **Fronts.** Nobody draws front lines. The data lists which place changed hands when, and the
   compiler interpolates a surface of arrival times. The front is the line where arrival equals now.
-  See [ADR 2](adr/0002-fronts-from-dated-places.md).
+  See [ADR 2](adr/0002-fronts-from-dated-places.md). A war of many years is told in chapters, each beginning on a
+  front that stands, see [ADR 15](adr/0015-a-campaign-on-a-standing-front.md).
 - **Precedence.** Where a precise dataset covers a state for a while, the coarser one steps back.
   Datasets declare this with `priority`.
 

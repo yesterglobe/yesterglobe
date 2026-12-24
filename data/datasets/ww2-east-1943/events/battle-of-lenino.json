@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-lenino",
+  "kind": "event.battle",
+  "title": {
+    "de": "Polnische Soldaten bei Lenino",
+    "en": "Polish soldiers at Lenino"
+  },
+  "summary": {
+    "de": "Zum ersten Mal kämpft eine polnische Division an der Seite der Roten Armee. Sie verliert in zwei Tagen ein Viertel ihrer Männer.",
+    "en": "For the first time a Polish division fights beside the Red Army. In two days it loses a quarter of its men."
+  },
+  "time": {
+    "start": "1943-10-12",
+    "end": "1943-10-13"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2341305",
+    "wikipedia": {
+      "en": "Battle of Lenino"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lenino",
+      "title": "Wikipedia (en): Battle of Lenino"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tadeusz_Kościuszko_1st_Infantry_Division",
+      "title": "Wikipedia (en): Tadeusz Kościuszko 1st Infantry Division"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.15, 54.42],
+      "name": {
+        "de": "Lenino, Belarus",
+        "en": "Lenino, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele Polen waren seit 1939 in sowjetischer Gefangenschaft gewesen. Ein Teil war 1942 mit General Anders über den Iran zu den Briten gegangen. Aus den Übrigen stellte Moskau 1943 eine Division auf, die nicht der Regierung in London gehorchte.\n\nAm 12. Oktober griff sie bei Lenino an. Sie nahm die ersten Gräben. Dann fehlte ihr die Hilfe der sowjetischen Truppen neben ihr, und sie kam nicht weiter. Etwa 3000 Mann waren tot, verwundet oder vermisst.\n\nIm kommunistischen Polen war der 12. Oktober später der Tag der Armee.",
+        "en": "Many Poles had been in Soviet captivity since 1939. In 1942 some had gone with General Anders by way of Iran to the British. From the rest Moscow formed a division in 1943 that did not obey the government in London.\n\nOn 12 October it attacked near Lenino. It took the first trenches. Then it lacked the help of the Soviet troops beside it and got no further. About 3,000 men were dead, wounded or missing.\n\nIn communist Poland 12 October was later the day of the army."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "LWP 003 Lenino.JPG",
+        "caption": {
+          "de": "Polnische Soldaten bei Lenino.",
+          "en": "Polish soldiers near Lenino."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:poland",
+        "best": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

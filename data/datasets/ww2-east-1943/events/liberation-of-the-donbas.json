@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-the-donbas",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Donbas ist frei",
+    "en": "The Donbas is free"
+  },
+  "summary": {
+    "de": "In fünf Wochen gewinnt die Rote Armee das Kohlerevier zurück. Die Stadt Stalino hatte 507.000 Einwohner. Nach dem Krieg sind es 175.000.",
+    "en": "In five weeks the Red Army wins back the coal region. The city of Stalino had 507,000 people. After the war there are 175,000."
+  },
+  "time": {
+    "start": "1943-08-13",
+    "end": "1943-09-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q323772",
+    "wikipedia": {
+      "de": "Donezbecken-Operation",
+      "en": "Donbas strategic offensive (August 1943)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Donbas_strategic_offensive_(August_1943)",
+      "title": "Wikipedia (en): Donbas strategic offensive (August 1943)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Donetsk",
+      "title": "Wikipedia (en): Donetsk"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 160–167"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.8028, 48.0158],
+      "name": {
+        "de": "Stalino (heute Donezk), Ukraine",
+        "en": "Stalino (now Donetsk), Ukraine"
+      },
+      "radiusKm": 90
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kohle und Stahl aus dem Donbas hatten die Sowjetunion stark gemacht. Auch Hitler wollte das Gebiet auf keinen Fall hergeben. Seit dem Februar stand dort die Front am kleinen Fluss Mius.\n\nMitte August 1943 griff die Rote Armee mit mehr als einer Million Soldaten an. Anfang September ließ Hitler seine Truppen zurückgehen. Am 8. September war Stalino frei, das heutige Donezk.\n\nDie Stadt lag in Trümmern. In mehreren Lagern hatten die Deutschen dort sowjetische Kriegsgefangene festgehalten. Von den Bewohnern war nur etwa jeder Dritte noch da.",
+        "en": "Coal and steel from the Donbas had made the Soviet Union strong. Hitler too did not want to give up the region at any price. Since February the front had stood there on the small river Mius.\n\nIn mid-August 1943 the Red Army attacked with more than a million soldiers. At the beginning of September Hitler let his troops go back. On 8 September Stalino was free, the Donetsk of today.\n\nThe city lay in ruins. The Germans had held Soviet prisoners of war in several camps there. Only about one in three of the residents was left."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 273522,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

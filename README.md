@@ -38,7 +38,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | Dataset                  | Content                                                                   | Origin                         | Licence   |
 | ------------------------ | ------------------------------------------------------------------------- | ------------------------------ | --------- |
 | `borders-world`          | 1,600 states and empires, 3400 BCE to today                               | Cliopatria                     | CC BY 4.0 |
-| `borders-europe-1936`    | Borders in Europe by day, 1936 to February 1943                           | OpenHistoricalMap              | CC0       |
+| `borders-europe-1936`    | Borders in Europe by day, 1936 to January 1944                            | OpenHistoricalMap              | CC0       |
 | `borders-pacific-1937`   | Colonies in Southeast Asia and the Pacific by day, 1937 to 1943           | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-africa-1936`    | Libya, Egypt and Tunisia by day, 1936 to 1943                             | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-united-states`  | States and territories of the United States by day, 1783 to today         | OpenHistoricalMap              | CC0       |
@@ -59,6 +59,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `ww2-east-1942`          | The war in the East in 1942 and Stalingrad, until February 1943           | Curated here                   | CC BY 4.0 |
 | `ww2-mediterranean-1942` | The desert, Malta, Vichy France and Tunisia, November 1941 to May 1943    | Curated here                   | CC BY 4.0 |
 | `ww2-south-pacific-1942` | Guadalcanal, the Kokoda Track and Buna, March 1942 to February 1943       | Curated here                   | CC BY 4.0 |
+| `ww2-east-1943`          | The war in the East from Kursk to Kyiv, February 1943 to January 1944     | Curated here                   | CC BY 4.0 |
 | `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
 | `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |
 | `weather-1940-05`        | The same for May and June 1940                                            | NOAA 20CRv3                    | CC BY 4.0 |

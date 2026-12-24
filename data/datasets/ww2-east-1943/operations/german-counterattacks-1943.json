@@ -1,0 +1,661 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-counterattacks-1943",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Deutsche Gegenangriffe 1943",
+    "en": "German counterattacks of 1943"
+  },
+  "summary": {
+    "de": "Im März erobert die deutsche Armee Charkiw und Belgorod zurück. Im Juli bleibt ihr letzter großer Angriff bei Kursk liegen.",
+    "en": "In March the German army takes Kharkiv and Belgorod again. In July its last great attack gets stuck near Kursk."
+  },
+  "time": {
+    "start": "1943-02-19",
+    "end": "1943-07-16"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-8.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 8: The Army Group South Counteroffensive",
+      "locator": "German front line, 18 March"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-11.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 11: Army Group Center, Winter 1942–43",
+      "locator": "German front line, 25 March"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-13.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 13: Operation Zitadelle and the Withdrawal to the Hagen Position",
+      "locator": "the front on 4 July, the farthest advance on 14 July"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-5.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 5"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 7"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:german-reich",
+      "against": ["state:soviet-union"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["soviet-union"],
+        "at": "1941-06-21",
+        "bbox": [20.5, 43.9, 42.0, 60.6]
+      },
+      "origin": [
+        {
+          "t": "1943-02-19",
+          "line": [
+            [35.087, 48.618],
+            [35.137, 48.49],
+            [35.368, 48.426],
+            [35.624, 48.378],
+            [35.793, 48.325],
+            [36.037, 48.374],
+            [36.339, 48.298]
+          ]
+        },
+        {
+          "t": "1943-02-19",
+          "line": [
+            [37.17, 48.201],
+            [37.336, 48.304],
+            [37.447, 48.543],
+            [37.501, 48.743],
+            [37.608, 48.844],
+            [37.806, 48.766],
+            [38.047, 48.728],
+            [38.229, 48.75],
+            [38.472, 48.76]
+          ]
+        },
+        {
+          "t": "1943-03-06",
+          "line": [
+            [34.723, 50.722],
+            [34.507, 50.596],
+            [34.385, 50.512],
+            [34.328, 50.391],
+            [34.206, 50.308],
+            [34.242, 50.21],
+            [34.438, 50.058],
+            [34.518, 49.933],
+            [34.728, 49.847],
+            [34.948, 49.773],
+            [35.167, 49.759],
+            [35.322, 49.79]
+          ]
+        },
+        {
+          "t": "1943-03-20",
+          "line": [
+            [34.448, 52.329],
+            [34.132, 52.376],
+            [33.809, 52.332],
+            [33.592, 52.209],
+            [33.7, 52.092],
+            [33.956, 52.136],
+            [34.145, 52.051],
+            [34.267, 51.894]
+          ]
+        },
+        {
+          "t": "1943-07-04",
+          "line": [[36.62, 52.5], [36.44, 52.49], [36.124, 52.48], [35.808, 52.47], [35.6, 52.53]]
+        },
+        {
+          "t": "1943-07-05",
+          "line": [
+            [35.34, 50.744],
+            [35.638, 50.702],
+            [35.977, 50.69],
+            [36.207, 50.729],
+            [36.43, 50.691]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1943-02-20",
+          "at": [35.2245, 48.6316],
+          "place": "Novomoskovsk",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-5.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 5, p. 94"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-20",
+          "at": [37.1833, 48.2833],
+          "place": "Pokrovsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КРАСНОАРМЕЙСКОЕ (КРАСНОАРМЕЙСК)"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-22",
+          "at": [35.87, 48.52],
+          "place": "Pavlohrad",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПАВЛОГРАД"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-27",
+          "at": [37.5839, 48.7392],
+          "place": "Kramatorsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КРАМАТОРСК"
+            }
+          ]
+        },
+        {
+          "t": "1943-02-28",
+          "at": [37.0131, 48.9067],
+          "place": "Barvinkove",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БАРВЕНКОВО"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-01",
+          "at": [33.9891, 50.3711],
+          "place": "Hadiach",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГАДЯЧ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-01",
+          "at": [36.3161, 48.8892],
+          "place": "Lozova",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛОЗОВАЯ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-03",
+          "at": [38.4938, 48.7421],
+          "place": "Hirske",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГОРСКОЕ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-03",
+          "at": [38.4306, 48.9169],
+          "place": "Lysychansk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛИСИЧАНСК"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-03",
+          "at": [38.3867, 48.9389],
+          "place": "Proletarsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПРОЛЕТАРСК"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-07",
+          "at": [35.6217, 49.8386],
+          "place": "Valky",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ВАЛКИ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-09",
+          "at": [35.9306, 49.9489],
+          "place": "Liubotyn",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛЮБОТИН"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-10",
+          "at": [34.4823, 50.5831],
+          "place": "Lebedyn",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛЕБЕДИН"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-11",
+          "at": [35.5164, 50.1608],
+          "place": "Bohodukhiv",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БОГОДУХОВ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-11",
+          "at": [34.9016, 50.3074],
+          "place": "Okhtyrka",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "АХТЫРКА"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-11",
+          "at": [34.9646, 50.4811],
+          "place": "Trostianets",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ТРОСТЯНЕЦ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-13",
+          "at": [35.6667, 50.4833],
+          "place": "Grayvoron",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ГРАЙВОРОН"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-13",
+          "at": [36.0686, 49.8197],
+          "place": "Merefa",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МЕРЕФА"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-14",
+          "at": [36.2525, 49.9925],
+          "place": "Kharkiv",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-5.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 5, p. 97"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Kharkov",
+              "title": "Wikipedia (en): Third Battle of Kharkov"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-15",
+          "at": [36.6899, 49.8372],
+          "place": "Chuhuiv",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЧУГУЕВ"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-18",
+          "at": [36.6, 50.6],
+          "place": "Belgorod",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "БЕЛГОРОД"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-27",
+          "at": [34.4939, 52.15],
+          "place": "Sevsk",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/1-ssr.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕВСК"
+            }
+          ]
+        },
+        {
+          "t": "1943-07-06",
+          "at": [36.4517, 50.8536],
+          "place": "Yakovlevo",
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 7, p. 136"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-13.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 13: Operation Zitadelle and the Withdrawal to the Hagen Position",
+              "locator": "the farthest advance of Operation Zitadelle, 14 July"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1943-03-25",
+          "until": "1943-07-05",
+          "line": [
+            [35.34, 50.744],
+            [35.638, 50.702],
+            [35.977, 50.69],
+            [36.207, 50.729],
+            [36.43, 50.691],
+            [36.7, 50.68],
+            [36.73, 50.55],
+            [36.684, 50.387],
+            [36.792, 50.216]
+          ],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-11.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 11: Army Group Center, Winter 1942–43",
+              "locator": "German front line, 25 March"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-13.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 13: Operation Zitadelle and the Withdrawal to the Hagen Position",
+              "locator": "the front on 4 July 1943"
+            }
+          ],
+          "note": {
+            "de": "Der Süden des Bogens von Kursk. Drei Monate lang bereiteten sich beide Seiten auf die Schlacht vor.",
+            "en": "The south of the Kursk bulge. For three months both sides prepared for the battle."
+          }
+        },
+        {
+          "from": "1943-07-07",
+          "until": "1943-07-12",
+          "line": [
+            [35.891, 52.323],
+            [35.96, 52.251],
+            [36.193, 52.219],
+            [36.31, 52.239],
+            [36.428, 52.291],
+            [36.47, 52.351]
+          ],
+          "sources": [
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-13.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 13: Operation Zitadelle and the Withdrawal to the Hagen Position",
+              "locator": "the farthest advance of Operation Zitadelle, 14 July"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+              "locator": "ch. 7, p. 136"
+            }
+          ],
+          "note": {
+            "de": "Der weiteste deutsche Vorstoß nördlich von Kursk. Nach etwa zwanzig Kilometern ging es nicht weiter.",
+            "en": "The farthest German advance north of Kursk. After about twenty kilometres it went no further."
+          }
+        }
+      ],
+      "limit": [
+        [20.5, 59.0],
+        [24.287, 58.459],
+        [24.402, 58.444],
+        [24.468, 58.458],
+        [24.529, 58.459],
+        [24.646, 58.45],
+        [24.811, 58.405],
+        [24.861, 58.377],
+        [25.377, 58.303],
+        [25.486, 58.407],
+        [25.553, 58.419],
+        [25.613, 58.418],
+        [25.628, 58.312],
+        [25.675, 58.283],
+        [25.739, 58.294],
+        [25.855, 58.286],
+        [25.965, 58.257],
+        [26.018, 58.237],
+        [26.066, 58.205],
+        [26.18, 58.189],
+        [26.272, 58.252],
+        [26.349, 58.277],
+        [26.418, 58.288],
+        [26.481, 58.287],
+        [26.52, 58.218],
+        [26.568, 58.19],
+        [26.582, 58.131],
+        [27.5, 58.0],
+        [27.525, 57.967],
+        [27.569, 57.94],
+        [27.659, 57.846],
+        [27.717, 57.742],
+        [27.722, 57.704],
+        [28.437, 56.751],
+        [28.673, 56.777],
+        [28.708, 56.747],
+        [28.538, 56.66],
+        [28.536, 56.619],
+        [28.708, 56.389],
+        [28.896, 56.39],
+        [28.956, 56.363],
+        [28.995, 56.331],
+        [28.943, 56.273],
+        [28.939, 56.234],
+        [28.856, 56.192],
+        [29.3, 55.6],
+        [29.947, 55.237],
+        [30.057, 55.254],
+        [30.133, 55.248],
+        [30.197, 55.235],
+        [30.248, 55.214],
+        [30.252, 55.163],
+        [30.278, 55.128],
+        [30.249, 55.067],
+        [33.4, 53.3],
+        [35.6, 52.75],
+        [36.405, 52.513],
+        [36.477, 52.502],
+        [36.588, 52.468],
+        [36.459, 52.439],
+        [36.403, 52.42],
+        [36.44, 52.368],
+        [36.421, 52.295],
+        [36.369, 52.265],
+        [36.31, 52.239],
+        [36.193, 52.219],
+        [36.047, 52.214],
+        [35.96, 52.251],
+        [35.891, 52.323],
+        [35.857, 52.406],
+        [35.539, 52.487],
+        [35.222, 52.453],
+        [34.941, 52.351],
+        [34.703, 52.285],
+        [34.66, 52.265],
+        [34.627, 52.216],
+        [34.565, 52.172],
+        [34.562, 52.132],
+        [34.524, 52.059],
+        [34.495, 52.024],
+        [34.532, 51.971],
+        [34.755, 51.79],
+        [34.793, 51.623],
+        [34.709, 51.483],
+        [34.808, 51.342],
+        [34.796, 51.131],
+        [34.938, 50.964],
+        [35.081, 50.821],
+        [35.34, 50.744],
+        [35.94, 50.753],
+        [36.061, 50.911],
+        [36.15, 50.981],
+        [36.266, 51.025],
+        [36.552, 51.052],
+        [36.676, 51.024],
+        [36.661, 50.953],
+        [36.634, 50.894],
+        [36.642, 50.829],
+        [36.662, 50.793],
+        [36.771, 50.89],
+        [36.914, 50.894],
+        [36.909, 50.822],
+        [36.862, 50.717],
+        [36.849, 50.61],
+        [36.801, 50.505],
+        [36.757, 50.434],
+        [36.85, 50.3],
+        [36.736, 50.114],
+        [36.756, 50.014],
+        [36.861, 49.988],
+        [36.886, 49.916],
+        [36.862, 49.883],
+        [36.706, 49.789],
+        [36.661, 49.768],
+        [36.597, 49.749],
+        [36.523, 49.735],
+        [36.472, 49.707],
+        [36.323, 49.644],
+        [36.311, 49.544],
+        [36.365, 49.491],
+        [36.449, 49.442],
+        [36.749, 49.324],
+        [36.883, 49.234],
+        [36.931, 49.135],
+        [37.266, 49.092],
+        [37.492, 48.969],
+        [37.567, 48.923],
+        [37.627, 48.872],
+        [37.735, 48.845],
+        [37.93, 48.867],
+        [38.145, 48.918],
+        [38.2, 48.922],
+        [38.312, 48.959],
+        [38.455, 48.98],
+        [38.492, 48.957],
+        [38.542, 48.842],
+        [38.543, 48.792],
+        [38.582, 48.762],
+        [38.773, 48.734],
+        [39.127, 48.595],
+        [39.113, 48.554],
+        [38.969, 48.453],
+        [38.885, 48.352],
+        [38.889, 48.272],
+        [38.932, 48.234],
+        [38.93, 48.191],
+        [39.017, 48.13],
+        [38.948, 48.024],
+        [38.898, 47.991],
+        [38.839, 47.811],
+        [38.789, 47.691],
+        [38.734, 47.592],
+        [38.94, 47.412],
+        [39.004, 47.307],
+        [38.979, 47.235],
+        [38.956, 47.202],
+        [38.883, 47.144],
+        [38.84, 47.117],
+        [38.779, 47.096],
+        [38.7, 47.0],
+        [38.45, 46.8],
+        [38.36, 46.797],
+        [38.251, 46.757],
+        [38.211, 46.731],
+        [38.165, 46.616],
+        [38.16, 46.573],
+        [37.6, 46.2]
+      ],
+      "heldUntil": "1944-01-14"
+    }
+  }
+}

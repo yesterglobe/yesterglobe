@@ -98,6 +98,12 @@ const STALINGRAD: Scene = {
   center: [40.2, 48.7],
   zoom: 5.9,
 };
+const DNIEPER: Scene = {
+  t: fromCivil(1943, 11, 6),
+  span: 60,
+  center: [33.2, 49.9],
+  zoom: 5.2,
+};
 const SOLOMONS: Scene = {
   t: fromCivil(1942, 9, 8),
   span: 60,
@@ -213,6 +219,11 @@ const STORIES = {
     scene: STALINGRAD,
     de: ['Die Wende bei Stalingrad', '1942–1943'],
     en: ['The turning point at Stalingrad', '1942–1943'],
+  },
+  'ww2-from-kursk-to-kyiv': {
+    scene: DNIEPER,
+    de: ['Von Kursk bis Kyjiw', '1943–1944'],
+    en: ['From Kursk to Kyiv', '1943–1944'],
   },
   'ww2-war-in-the-desert': {
     scene: DESERT,
@@ -337,6 +348,11 @@ function cards(): Map<string, Card> {
     scene: SOLOMONS,
     title: l === 'de' ? 'Guadalcanal und Neuguinea' : 'Guadalcanal and New Guinea',
     line: '1942–1943',
+  }));
+  both('topic-ww2-east-1943', (l) => ({
+    scene: DNIEPER,
+    title: l === 'de' ? 'Krieg im Osten 1943' : 'The war in the East, 1943',
+    line: l === 'de' ? 'Von Kursk bis Kyjiw' : 'From Kursk to Kyiv',
   }));
   both('years', (l) => ({
     scene: { t: fromCivil(1279, 7, 1), center: [75, 38], zoom: 2.4 },

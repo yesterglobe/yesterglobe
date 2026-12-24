@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-zaporizhzhia",
+  "kind": "event.battle",
+  "title": {
+    "de": "Saporischschja und der große Staudamm",
+    "en": "Zaporizhzhia and the great dam"
+  },
+  "summary": {
+    "de": "Nachts erobert die Rote Armee die Stadt am Dnepr. Die Deutschen haben Sprengstoff in den Staudamm gepackt, doch er steht noch.",
+    "en": "At night the Red Army takes the city on the Dnieper. The Germans have packed the dam with explosives, but it still stands."
+  },
+  "time": {
+    "start": "1943-10-10",
+    "end": "1943-10-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-9.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 9, p. 174–177"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dnieper_Hydroelectric_Station",
+      "title": "Wikipedia (en): Dnieper Hydroelectric Station"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zaporizhzhia",
+      "title": "Wikipedia (en): Zaporizhzhia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.0869, 47.8694],
+      "name": {
+        "de": "Saporischschja, Ukraine",
+        "en": "Zaporizhzhia, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Saporischschja stand das größte Wasserkraftwerk der Sowjetunion. 1941 hatten sowjetische Soldaten es auf dem Rückzug selbst gesprengt. Die Flutwelle tötete viele Menschen am Ufer.\n\nIm Oktober 1943 hielten sie die Stadt als Brückenkopf auf dem Ostufer des Dnepr. In der Nacht zum 14. Oktober stürmten sowjetische Truppen sie. Die Deutschen gingen über den Fluss und sprengten die Brücken.\n\nAuch der Damm sollte zerstört werden. Er wurde schwer beschädigt, brach aber nicht. Von 1944 an wurde er wieder aufgebaut.",
+        "en": "In Zaporizhzhia stood the largest hydroelectric station of the Soviet Union. In 1941 Soviet soldiers had blown it up themselves on the retreat. The flood wave killed many people on the banks.\n\nIn October 1943 they held the city as a bridgehead on the east bank of the Dnieper. In the night before 14 October Soviet troops stormed it. The Germans went across the river and blew up the bridges.\n\nThe dam was to be destroyed as well. It was badly damaged but did not break. From 1944 it was rebuilt."
+      },
+      "note": {
+        "de": "Warum der Damm hielt, ist strittig. Sowjetische Berichte erzählen von Spähern, die das Zündkabel durchschnitten. Andere Quellen sagen, er sei gesprengt worden.",
+        "en": "Why the dam held is disputed. Soviet accounts tell of scouts who cut the fuse wire. Other sources say that it was blown up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "DneproGES.jpg",
+        "caption": {
+          "de": "Der Damm im Bau, 1934.",
+          "en": "The dam under construction, 1934."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-dnieper"
+      }
+    ]
+  }
+}

@@ -10,7 +10,14 @@ import {
 } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import { DATASETS_DIR } from '../paths.ts';
-import { buildFront, mercator, reachInOrder, signedDistance, winsBack } from './front.ts';
+import {
+  buildFront,
+  chapterOf,
+  mercator,
+  reachInOrder,
+  signedDistance,
+  winsBack,
+} from './front.ts';
 import type { TerritoryRow } from './territories.ts';
 
 const STEP = 360 / 2 ** 22;
@@ -216,6 +223,55 @@ describe('fronts', () => {
     const { meta } = reader(buildFront(campaign({ heldUntil: '1940-03-15' }), [square], '#fff'));
     expect(meta.rest).toBe(parseDate('1939-09-20').latest);
     expect(meta.end).toBeGreaterThan(meta.rest);
+  });
+
+  it('only holds what it has when every place had fallen before', () => {
+    const anchors = [
+      { place: 'A', at: [11, 51.5], t: '1938-03-05' },
+      { place: 'B', at: [11.5, 50.5], t: '1938-04-09' },
+      { place: 'C', at: [12, 52.5], t: '1938-05-13' },
+    ];
+    const limit = [
+      [12.5, 49.9],
+      [12.5, 53.1],
+    ];
+    const held = campaign({ anchors, limit, heldUntil: '1940-03-15' });
+    const front = reader(buildFront(held, [square], '#fff'));
+    for (const lon of [10.05, 11, 12, 12.4])
+      expect(front.at([lon, 51.5])).toBe(parseDate('1939-09-01').earliest);
+    expect(front.at([12.7, 51.5])).toBeGreaterThan(parseDate('1940-03-15').latest);
+  });
+
+  it('counts the days on when another group of fronts takes over', () => {
+    const chapter = (t: string, heldUntil: string, width: number, entity = 'land') =>
+      campaign({
+        theatre: {
+          dataset: 'test',
+          entities: [entity],
+          at: '1939-09-01',
+          bbox: [9, 50, width, 53],
+        },
+        origin: [
+          {
+            t,
+            line: [
+              [10, 50],
+              [10, 53],
+            ],
+          },
+        ],
+        heldUntil,
+      });
+    const first = chapter('1939-09-01', '1940-03-15', 15);
+    const second = chapter('1940-03-15', '1941-01-01', 14);
+    const third = chapter('1941-01-01', '1942-01-01', 13);
+    const all = [third, first, chapter('1940-02-01', '1942-01-01', 12), second];
+    const start = parseDate('1939-09-01').earliest;
+    expect(chapterOf(first, all)).toEqual({ since: start, passes: true });
+    expect(chapterOf(third, all)).toEqual({ since: start, passes: false });
+    expect(chapterOf(third, [third, first]).since).toBe(parseDate('1941-01-01').earliest);
+    const elsewhere = chapter('1940-03-15', '1941-01-01', 14, 'other');
+    expect(chapterOf(first, [first, elsewhere]).passes).toBe(false);
   });
 
   it('gets more columns in a wide theatre, so that the line stays as fine', () => {
@@ -424,11 +480,15 @@ describe('the campaigns of 1939 to 1943', () => {
   const misses = (name: string) => {
     const record = RecordSchema.parse(read(`${name}.json`)) as AtlasRecord;
     const front = reader(buildFront(record, rows, '#fff'));
-    const { anchors = [], pockets = [] } = record.components.advance ?? {};
-    const free = anchors.filter(({ at }) =>
-      pockets.every(
-        (p) => Math.hypot((at[0] - p.at[0]) * 69, (at[1] - p.at[1]) * 111) > p.radiusKm,
-      ),
+    const { anchors = [], pockets = [], heldUntil } = record.components.advance ?? {};
+    // What falls after the front is over only shows it the way.
+    const over = heldUntil ? parseDate(heldUntil).earliest : Number.POSITIVE_INFINITY;
+    const free = anchors.filter(
+      ({ at, t }) =>
+        parseDate(t).earliest < over &&
+        pockets.every(
+          (p) => Math.hypot((at[0] - p.at[0]) * 69, (at[1] - p.at[1]) * 111) > p.radiusKm,
+        ),
     );
     return free.map(({ place, at, t }) => {
       const { earliest, latest } = parseDate(t);
@@ -458,7 +518,11 @@ describe('the campaigns of 1939 to 1943', () => {
     ['ww2-east-1941/operations/front-in-the-east-1941', 400, 0.85, 0.95],
     ['ww2-east-1941/operations/soviet-counteroffensive-1941', 40, 0.8, 0.9],
     ['ww2-east-1942/operations/german-offensives-1942', 80, 0.8, 0.9],
-    ['ww2-east-1942/operations/soviet-offensives-1942', 80, 0.85, 0.95],
+    ['ww2-east-1942/operations/soviet-offensives-1942', 50, 0.8, 0.95],
+    ['ww2-east-1943/operations/soviet-offensives-in-early-1943', 50, 0.9, 0.95],
+    // Neighbouring towns fell weeks apart here, on both sides of a river where the front stood.
+    ['ww2-east-1943/operations/german-counterattacks-1943', 15, 0.7, 0.95],
+    ['ww2-east-1943/operations/soviet-advance-to-the-dnieper-1943', 150, 0.7, 0.9],
     ['ww2-italy-1940/operations/british-front-in-libya-1940', 8, 0.8, 0.85],
     ['ww2-spring-1941/operations/axis-front-in-libya-1941', 8, 0.8, 0.85],
     ['ww2-mediterranean-1942/operations/british-front-in-libya-1941', 8, 0.8, 0.85],
