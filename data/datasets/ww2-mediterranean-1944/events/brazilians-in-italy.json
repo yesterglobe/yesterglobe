@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:brazilians-in-italy",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlange raucht",
+    "en": "The snake is smoking"
+  },
+  "summary": {
+    "de": "Eher raucht eine Schlange, als dass Brasilien in den Krieg zieht, spotteten viele. Dann kommen 25.900 Brasilianer nach Italien, mit einer rauchenden Schlange am Ärmel.",
+    "en": "People joked that a snake would smoke before Brazil went to war. Then 25,900 Brazilians come to Italy, with a smoking snake on their sleeves."
+  },
+  "time": {
+    "start": "1944-09-16",
+    "end": "1945-05-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2291067",
+    "wikipedia": {
+      "de": "Brasilianisches Expeditionskorps in Europa",
+      "en": "Brazilian Expeditionary Force"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+      "title": "Wikipedia (en): Brazilian Expeditionary Force"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.955, 44.2207],
+      "name": {
+        "de": "Monte Castello, Apennin, Italien",
+        "en": "Monte Castello, Apennines, Italy"
+      },
+      "radiusKm": 20
+    },
+    "parties": [
+      {
+        "actor": "state:brazil",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Brasilien war das einzige unabhängige Land Südamerikas, das Soldaten nach Europa schickte. Die ersten 5000 fuhren am 2. Juli 1944 von zu Hause los. In Italien bekamen sie amerikanische Waffen und warme Kleidung.\n\nSie kämpften in den Bergen vor Bologna. Der Winter war hart, und auf dem Monte Castello saßen deutsche Geschütze. Erst Ende Februar 1945 nahmen sie den Berg ein.\n\nIm April 1945 ergab sich ihnen bei Fornovo eine ganze deutsche Division.",
+        "en": "Brazil was the only independent country in South America that sent soldiers to Europe. The first 5,000 left home on 2 July 1944. In Italy they were given American weapons and warm clothes.\n\nThey fought in the mountains in front of Bologna. The winter was hard, and German guns stood on Monte Castello. Only at the end of February 1945 did they take the mountain.\n\nIn April 1945 a whole German division surrendered to them at Fornovo."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:brazil",
+        "best": 25900
+      },
+      {
+        "measure": "killed",
+        "of": "state:brazil",
+        "best": 948
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1944"
+      }
+    ]
+  }
+}

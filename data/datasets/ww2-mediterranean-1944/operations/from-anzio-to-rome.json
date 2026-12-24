@@ -1,0 +1,152 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:from-anzio-to-rome",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Anzio nach Rom",
+    "en": "From Anzio to Rome"
+  },
+  "summary": {
+    "de": "Erst Richtung Valmontone, um den Deutschen den Rückweg zu nehmen. Dann lässt General Clark nach Rom abbiegen.",
+    "en": "First towards Valmontone, to cut off the German retreat. Then General Clark has them turn towards Rome."
+  },
+  "time": {
+    "start": "1944-05-23",
+    "end": "1944-06-04"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-8.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 8"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-9.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 9, p. 164"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-10.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 10"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-11.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 11, p. 205"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1944-05-23T06:30+02:00",
+          "at": [12.7, 41.52],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-7.html",
+              "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+              "locator": "ch. 7"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-25T18:00+02:00",
+          "at": [12.8283, 41.5908],
+          "place": "Cisterna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-8.html",
+              "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+              "locator": "ch. 8, p. 151"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-26T12:00+02:00",
+          "at": [12.83, 41.65],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-9.html",
+              "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+              "locator": "ch. 9, p. 167"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-31T06:00+02:00",
+          "at": [12.7775, 41.7],
+          "place": "Velletri",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-10.html",
+              "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+              "locator": "ch. 10"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-03T18:00+02:00",
+          "at": [12.62, 41.79],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-11.html",
+              "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+              "locator": "ch. 11, p. 205"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-04T20:00+02:00",
+          "at": [12.4828, 41.8933],
+          "place": "Rom",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Liberation_of_Rome",
+              "title": "Wikipedia (en): Liberation of Rome"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-rome"
+      }
+    ]
+  }
+}

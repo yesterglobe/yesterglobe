@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:strikes-in-northern-italy-1944",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Streik gegen die Besatzer",
+    "en": "Strike against the occupiers"
+  },
+  "summary": {
+    "de": "Mitten im besetzten Italien legen mehr als 200.000 Arbeiter eine Woche lang die Arbeit nieder. Hitler will jeden fünften verschleppen lassen.",
+    "en": "In the middle of occupied Italy more than 200,000 workers stop work for a week. Hitler wants every fifth of them deported."
+  },
+  "time": {
+    "start": "1944-03-01",
+    "end": "1944-03-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q20003308"
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Scioperi_antifascisti",
+      "title": "Wikipedia (it): Scioperi antifascisti"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.19, 45.4642],
+      "name": {
+        "de": "Mailand, Italien",
+        "en": "Milan, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italian-social-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Streiken war im faschistischen Italien seit Jahren verboten. Die Behörden drohten mit Entlassung, Haft und Lager. Trotzdem blieben im März 1944 in Mailand und Turin die Maschinen stehen. Geheime Komitees hatten es vorbereitet.\n\nDie Behörden selbst zählten 208.549 Streikende, davon 119.000 in Mailand. Ein Jahr zuvor war es vor allem um Lohn und Essen gegangen. Jetzt ging es auch darum, den Krieg zu beenden.\n\nHitler befahl, 70.000 Arbeiter nach Deutschland zu bringen. Am Ende waren es wohl etwa 1200. Am 8. März rief das Komitee dazu auf, wieder zu arbeiten.",
+        "en": "In fascist Italy strikes had been forbidden for years. The authorities threatened people with dismissal, prison and camps. Even so, in March 1944 the machines stood still in Milan and Turin. Secret committees had prepared it.\n\nThe authorities themselves counted 208,549 strikers, 119,000 of them in Milan. A year earlier it had mostly been about wages and food. Now it was also about ending the war.\n\nHitler ordered 70,000 workers to be taken to Germany. In the end it was probably about 1,200. On 8 March the committee called on people to return to work."
+      },
+      "significance": {
+        "de": "Der Streik brachte keinen höheren Lohn. Aber er zeigte, dass Mussolinis Staat die Arbeiter nicht mehr hinter sich hatte.",
+        "en": "The strike did not bring higher wages. But it showed that Mussolini’s state no longer had the workers behind it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "strength",
+        "best": 208549,
+        "note": {
+          "de": "Streikende nach der Zählung der faschistischen Behörden.",
+          "en": "Strikers according to the count of the fascist authorities."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

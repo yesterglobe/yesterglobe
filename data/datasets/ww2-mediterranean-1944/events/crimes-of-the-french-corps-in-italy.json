@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:crimes-of-the-french-corps-in-italy",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Gewalt nach dem Sieg",
+    "en": "Violence after the victory"
+  },
+  "summary": {
+    "de": "Nach dem Durchbruch bei Cassino vergewaltigen Soldaten des französischen Korps in den Dörfern der Berge Tausende Frauen und Mädchen.",
+    "en": "After the breakthrough at Cassino, soldiers of the French corps rape thousands of women and girls in the villages of the mountains."
+  },
+  "time": {
+    "start": "1944-05-14",
+    "end": "1944-06-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2525563",
+    "wikipedia": {
+      "en": "Marocchinate"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marocchinate",
+      "title": "Wikipedia (en): Marocchinate"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.6833, 41.3833],
+      "name": {
+        "de": "Esperia, Latium, Italien",
+        "en": "Esperia, Lazio, Italy"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:free-france",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Mai 1944 durchbrachen marokkanische Einheiten unter französischem Befehl die deutsche Front in den Bergen. Die Menschen in den Dörfern hatten auf ihre Befreier gewartet.\n\nWas dann geschah, nennen die Italiener „Marocchinate“. Soldaten zogen durch die Dörfer, plünderten und vergewaltigten. In Esperia meldete der Bürgermeister 700 vergewaltigte Frauen, bei 2500 Einwohnern. Etwa 800 Männer wurden getötet, darunter ein Priester, der zwei Mädchen schützen wollte.\n\nFranzösische Gerichte verurteilten 156 Soldaten. 1488 Opfer bekamen später Geld von Frankreich.",
+        "en": "In May 1944 Moroccan units under French command broke through the German front in the mountains. The people in the villages had been waiting for their liberators.\n\nWhat happened then is called the “Marocchinate” in Italy. Soldiers went through the villages, looted and raped. In Esperia the mayor reported 700 raped women out of 2,500 inhabitants. About 800 men were killed, among them a priest who wanted to protect two girls.\n\nFrench courts convicted 156 soldiers. Later 1,488 victims received money from France."
+      },
+      "significance": {
+        "de": "Auch Befreier begehen Verbrechen. Alberto Moravia schrieb darüber den Roman „La Ciociara“, den Vittorio De Sica verfilmte.",
+        "en": "Liberators commit crimes too. Alberto Moravia wrote the novel “La Ciociara” (“Two Women”) about it, which Vittorio De Sica made into a film."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2000,
+        "high": 3000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vergewaltigte Frauen nach dem italienischen Verteidigungsministerium, 1997. Opferverbände nennen viel höhere Zahlen.",
+          "en": "Raped women according to the Italian Ministry of Defence, 1997. Associations of victims give much higher numbers."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1944"
+      }
+    ]
+  }
+}

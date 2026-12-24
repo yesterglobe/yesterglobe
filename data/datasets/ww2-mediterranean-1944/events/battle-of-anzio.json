@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-anzio",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Landung bei Anzio",
+    "en": "The landing at Anzio"
+  },
+  "summary": {
+    "de": "Hinter der deutschen Front gehen Truppen an Land, und niemand wehrt sich. Doch ihr General wartet. Aus dem Vorsprung werden vier Monate Belagerung.",
+    "en": "Behind the German front troops go ashore, and nobody resists. But their general waits. The head start turns into a siege of four months."
+  },
+  "time": {
+    "start": "1944-01-22",
+    "end": "1944-06-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696844",
+    "wikipedia": {
+      "de": "Operation Shingle",
+      "en": "Battle of Anzio"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Anzio",
+      "title": "Wikipedia (en): Battle of Anzio"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 20"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-24.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 24"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.625, 41.443],
+      "name": {
+        "de": "Anzio und Nettuno, Italien",
+        "en": "Anzio and Nettuno, Italy"
+      },
+      "radiusKm": 12
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italian-social-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Weil es bei Cassino nicht weiterging, fuhren die Alliierten um die Front herum. In der Nacht zum 22. Januar 1944 landeten sie bei Anzio, südlich von Rom. Die Deutschen waren völlig überrascht. Ein Spähtrupp kam im Jeep bis vor die Stadt.\n\nGeneral John Lucas traute dem Plan nicht. Er wollte erst genug Männer und Geschütze am Strand haben. Diese Tage nutzte Feldmarschall Kesselring und schloss den Brückenkopf ein. Im Februar griff er an und trieb die Alliierten fast ins Meer zurück.\n\nBis dahin hatte jede Seite fast 20.000 Mann verloren. Danach ging es wochenlang weder vor noch zurück. Erst am 23. Mai brachen die Alliierten aus.",
+        "en": "Because they could not get any further at Cassino, the Allies sailed around the front. In the night to 22 January 1944 they landed at Anzio, south of Rome. The Germans were completely surprised. A patrol got as far as the edge of the city in a jeep.\n\nGeneral John Lucas did not trust the plan. He first wanted enough men and guns on the beach. Field Marshal Kesselring used these days and closed off the beachhead. In February he attacked and almost drove the Allies back into the sea.\n\nBy then each side had lost almost 20,000 men. After that nothing moved for weeks. Only on 23 May did the Allies break out."
+      },
+      "significance": {
+        "de": "Der Brückenkopf sollte die Front bei Cassino befreien. Am Ende musste die Front von Cassino den Brückenkopf befreien.",
+        "en": "The beachhead was meant to free the front at Cassino. In the end the front at Cassino had to free the beachhead."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-monte-cassino",
+  "kind": "event.battle",
+  "title": {
+    "de": "Vier Schlachten um Monte Cassino",
+    "en": "Four battles for Monte Cassino"
+  },
+  "summary": {
+    "de": "Ein Berg mit einem Kloster versperrt den Weg nach Rom. Vier Monate lang greifen Soldaten aus vielen Ländern an. Zuletzt steigen Polen hinauf.",
+    "en": "A mountain with a monastery blocks the road to Rome. For four months soldiers from many countries attack. In the end Poles climb up."
+  },
+  "time": {
+    "start": "1944-01-17",
+    "end": "1944-05-18"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q335288",
+    "wikipedia": {
+      "de": "Schlachten am Monte Cassino",
+      "en": "Battle of Monte Cassino"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+      "title": "Wikipedia (en): Battle of Monte Cassino"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-26.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 26"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-3.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 3"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.8167, 41.4833],
+      "name": {
+        "de": "Cassino, Italien",
+        "en": "Cassino, Italy"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:free-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Straße nach Rom führt bei Cassino durch ein enges Tal. Darüber liegt der Monte Cassino. Hier hatten die Deutschen ihre Gustav-Linie gebaut, mit Bunkern, Minen und Drähten.\n\nIm Januar griffen Amerikaner, Briten und Franzosen an, darunter viele Marokkaner und Algerier. Im Februar und März kamen Inder und Neuseeländer. Bomber zerstörten das Kloster und dann die Stadt. In den Trümmern konnten sich die deutschen Fallschirmjäger noch besser verstecken.\n\nAm 11. Mai begann der vierte Angriff auf der ganzen Breite. Die Franzosen kamen durch die Berge, wo niemand sie erwartet hatte. Am Morgen des 18. Mai fanden polnische Soldaten kaum noch Männer, die stark genug waren, bis zum Gipfel zu steigen. Um 10:20 Uhr hing ihre Fahne über den Ruinen.",
+        "en": "At Cassino the road to Rome runs through a narrow valley. Above it stands Monte Cassino. Here the Germans had built their Gustav Line, with bunkers, mines and wire.\n\nIn January Americans, British and French attacked, among them many Moroccans and Algerians. In February and March came Indians and New Zealanders. Bombers destroyed the monastery and then the town. In the ruins the German paratroopers could hide even better.\n\nOn 11 May the fourth attack began along the whole front. The French came through the mountains, where nobody had expected them. On the morning of 18 May Polish soldiers could hardly find men who were strong enough to climb to the summit. At 10:20 their flag hung above the ruins."
+      },
+      "significance": {
+        "de": "Der Weg nach Rom war frei. In der Stadt Cassino stand kein Haus mehr. Von 20.000 Einwohnern waren mehr als 2000 tot.",
+        "en": "The road to Rome was open. In the town of Cassino no house was left standing. Of its 20,000 people more than 2,000 were dead."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 2026,
+        "note": {
+          "de": "Einwohner von Cassino, bei Luftangriffen und in den Kämpfen.",
+          "en": "People of Cassino, in the air raids and the fighting."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

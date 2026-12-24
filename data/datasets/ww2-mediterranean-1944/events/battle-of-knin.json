@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-knin",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kampf um Knin",
+    "en": "The battle of Knin"
+  },
+  "summary": {
+    "de": "35.000 Partisanen mit Panzern und Geschützen erobern Knin. Aus kleinen Gruppen in den Bergen ist eine Armee geworden.",
+    "en": "35,000 partisans with tanks and guns capture Knin. Small groups in the mountains have become an army."
+  },
+  "time": {
+    "start": "1944-11-07",
+    "end": "1944-12-09"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6461523",
+    "wikipedia": {
+      "en": "Battle of Knin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Knin",
+      "title": "Wikipedia (en): Battle of Knin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.1986, 44.0414],
+      "name": {
+        "de": "Knin, Dalmatien",
+        "en": "Knin, Dalmatia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:yugoslavia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1944 befreiten die Partisanen die Küste und die Inseln Dalmatiens. Die deutschen Truppen zogen sich in die Berge um Knin zurück. Mit ihnen kämpften die kroatische Ustascha und serbische Tschetniks.\n\nDas 8. Korps der Partisanen griff mit 35.000 Soldaten an, mit 25 Panzern und 80 Geschützen. Nach vier Wochen war die Stadt genommen.\n\n677 Partisanen fielen. Mehr als 4000 Gegner gerieten in Gefangenschaft.",
+        "en": "In the autumn of 1944 the partisans liberated the coast and the islands of Dalmatia. The German troops withdrew into the mountains around Knin. The Croatian Ustaše and Serbian Chetniks fought with them.\n\nThe partisans’ 8th Corps attacked with 35,000 soldiers, 25 tanks and 80 guns. After four weeks the town was taken.\n\n677 partisans were killed. More than 4,000 of their opponents were taken prisoner."
+      },
+      "significance": {
+        "de": "Dalmatien war damit frei.",
+        "en": "With that Dalmatia was free."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:yugoslavia",
+        "best": 35000
+      },
+      {
+        "measure": "killed",
+        "of": "state:yugoslavia",
+        "best": 677
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:advance-along-the-adriatic-1944"
+      }
+    ]
+  }
+}
