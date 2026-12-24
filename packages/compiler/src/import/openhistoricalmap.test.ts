@@ -1,6 +1,6 @@
 import type { Territory } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { change, endOf, giveWay, handOver, repeat } from './openhistoricalmap.ts';
+import { change, endOf, giveWay, handOver, make, repeat } from './openhistoricalmap.ts';
 
 const box = (
   entity: string,
@@ -142,6 +142,44 @@ describe('a border that comes back', () => {
 
   it('has to be known', () => {
     expect(() => repeat([old], [{ ...order, id: 70 }])).toThrow('There is no 70');
+  });
+});
+
+describe('an area put together from others', () => {
+  const later = (id: number, x: [number, number]) => {
+    const feature = box(`state-${id}`, x, '1949', '1990');
+    feature.properties.source = `https://www.openhistoricalmap.org/relation/${id}`;
+    return feature;
+  };
+  const features = [later(1, [0, 4]), later(2, [4, 6]), later(3, [2, 3])];
+  const zone = {
+    entity: { key: 'zone', de: 'Zone', en: 'Zone' },
+    without: [],
+    from: '1945',
+    until: '1949',
+    source: 'x',
+    because: 'x',
+  };
+
+  it('has their shape and its own name and dates', () => {
+    const [made] = make(features, [{ ...zone, of: [1, 2] }]);
+    expect(made?.properties).toMatchObject({ entity: 'zone', from: '1945', to: '1949' });
+    expect(extent(made)).toEqual([0, 6]);
+    expect(made?.geometry.coordinates).toHaveLength(1);
+  });
+
+  it('is cut to an outline and kept off others', () => {
+    const outlines = new Map([['line', box('', [1, 9], '', null).geometry.coordinates as never]]);
+    const [west] = make(features, [{ ...zone, of: [1, 2], outside: 'line' }], outlines);
+    expect(extent(west)).toEqual([0, 1]);
+    const [east] = make(features, [{ ...zone, of: [1], within: 'line', without: [3] }], outlines);
+    expect(extent(east)).toEqual([1, 4]);
+    expect(east?.geometry.coordinates).toHaveLength(2);
+  });
+
+  it('needs relations and outlines that are there', () => {
+    expect(() => make(features, [{ ...zone, of: [9] }])).toThrow('There is no 9');
+    expect(() => make(features, [{ ...zone, of: [1], within: 'gone' }])).toThrow('gone is missing');
   });
 });
 

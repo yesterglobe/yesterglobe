@@ -1,12 +1,15 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1945-01-12",
+  "to": "1953-01-01",
   "include": [
     2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264, 2693263, 2696481,
-    2696482, 2693265, 2693266, 2855621, 2696301
+    2696482, 2693265, 2693266, 2855621, 2696301, 2692239
   ],
-  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2956707, 2956734, 2957472],
+  "exclude": [
+    2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2956707, 2956734, 2957472, 2747937,
+    2856522, 2899607, 2852444, 2855433
+  ],
   "toleranceDegrees": 0.004,
   "dates": {
     "2692357": {
@@ -119,16 +122,16 @@
       "to": "1944-02-11"
     },
     "2692359": {
-      "to": "1945-02-01",
-      "because": "The source gives only the year of the German invasion and has nothing until the republic of 1945. The kingdom had governments of its own under German occupation, see https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)."
+      "to": "1945-05-09",
+      "because": "The source gives only the year of the German invasion and has nothing until the republic of 1945. The kingdom had governments of its own under German occupation, see https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944). The armistice of 20 January 1945 took back the annexations, but the war in the west of the country lasted until April. The fronts show who held which part."
     },
     "2693266": {
       "to": "1944-01-14",
       "because": "The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held."
     },
     "2852346": {
-      "to": "1945-08-01",
-      "because": "The next version adds Tuva on 11 October 1944, far outside of this map."
+      "to": "1945-05-09",
+      "because": "The next version adds Tuva on 11 October 1944, far outside of this map. From the end of the war the map shows the border of August 1945."
     },
     "2693261": {
       "to": "1944-01-14",
@@ -148,11 +151,13 @@
     },
     "2920399": {
       "from": "1944-10-12",
-      "because": "German troops left Athens on 12 October 1944 and the mainland by the end of the month, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes on 26 August already."
+      "because": "German troops left Athens on 12 October 1944 and the mainland by the end of the month, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes on 26 August already. It gives only the year of the end.",
+      "to": "1947-02-10"
     },
     "2923084": {
       "from": "1944-09-09",
-      "because": "The state was proclaimed on 29 November 1943 in a country that was still occupied. The map shows it from the day Bulgaria changed sides and began to leave Macedonia, first as occupied, see below."
+      "because": "The state was proclaimed on 29 November 1943 in a country that was still occupied. The map shows it from the day Bulgaria changed sides and began to leave Macedonia, first as occupied, see below. The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste.",
+      "to": "1947-09-15"
     },
     "2692857": {
       "from": "1944-09-03",
@@ -165,6 +170,89 @@
     "2696301": {
       "from": "1944-08-25",
       "because": "Paris was freed on 25 August 1944, see https://en.wikipedia.org/wiki/Provisional_Government_of_the_French_Republic. The source begins in April 1945."
+    },
+    "2692712": {
+      "to": "1945-05-09",
+      "because": "The surrender took effect at 23:01 on 8 May 1945. The map changes on the first day after it, when the fronts end."
+    },
+    "2704750": {
+      "to": "1945-05-09",
+      "because": "German troops held Prague until 9 May 1945, see https://en.wikipedia.org/wiki/Prague_offensive."
+    },
+    "2747847": {
+      "to": "1945-05-09",
+      "because": "The government fled on 4 April 1945, but the war in the country lasted until May. The fronts show who held which part."
+    },
+    "2851943": {
+      "from": "1945-05-09",
+      "because": "The Red Army held Königsberg since 9 April 1945 and Memel since January. The conference of Potsdam agreed on 2 August that the north of East Prussia becomes Soviet, see https://en.wikipedia.org/wiki/Kaliningrad_Oblast."
+    },
+    "2692206": {
+      "from": "1945-05-09",
+      "to": "1948-01-01",
+      "because": "Poland began to administer the land up to the Oder and Neisse in spring 1945, Stettin only in July. The conference of Potsdam confirmed it on 2 August, see https://en.wikipedia.org/wiki/Recovered_Territories. The source begins in August."
+    },
+    "2692207": {
+      "from": "1948-01-01",
+      "to": "1951-06-11",
+      "because": "The source gives only the year, and the last day instead of the day after."
+    },
+    "2695015": {
+      "to": "1951-06-11",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2692766": {
+      "from": "1945-05-09",
+      "because": "Prague was freed on 9 May 1945, see https://en.wikipedia.org/wiki/Prague_offensive."
+    },
+    "2692360": {
+      "from": "1945-05-09",
+      "because": "The government in Vienna declared the independence on 27 April 1945, while German troops still held the west. The map shows the country from the end of the war, see https://en.wikipedia.org/wiki/Allied-occupied_Austria."
+    },
+    "2878067": {
+      "from": "1945-05-09",
+      "because": "The armistice of 20 January 1945 took back the annexations, but the war in the west of the country lasted until April. The source begins on 1 February 1945."
+    },
+    "2794957": {
+      "to": "1945-05-02",
+      "because": "The surrender in Italy, signed on 29 April, took effect on 2 May 1945, see https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe."
+    },
+    "2794959": {
+      "to": "1945-05-02",
+      "because": "The surrender in Italy, signed on 29 April, took effect on 2 May 1945, see https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe."
+    },
+    "2961564": {
+      "to": "1945-05-02",
+      "because": "The surrender in Italy, signed on 29 April, took effect on 2 May 1945, see https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe."
+    },
+    "2795081": {
+      "from": "1945-05-02",
+      "to": "1947-09-15",
+      "because": "The surrender in Italy, signed on 29 April, took effect on 2 May 1945, see https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe. The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+    },
+    "2692916": {
+      "from": "1947-09-15",
+      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+    },
+    "2742910": {
+      "from": "1947-09-15",
+      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+    },
+    "2923085": {
+      "from": "1947-09-15",
+      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+    },
+    "2692931": {
+      "from": "1947-02-10",
+      "because": "The source gives only the year."
+    },
+    "2692239": {
+      "from": "1949-05-23",
+      "because": "The source gives only the year. The Federal Republic was founded on 23 May 1949."
+    },
+    "2690512": {
+      "to": "1947-06-08",
+      "because": "The source gives the last day instead of the day after."
     }
   },
   "again": [
@@ -173,6 +261,206 @@
       "from": "1944-09-12",
       "to": "1945-03-09",
       "because": "The armistice of 12 September 1944 restored the border of 1940 with the Soviet Union. Northern Transylvania came back on 9 March 1945, see https://en.wikipedia.org/wiki/1944_Romanian_coup_d%27%C3%A9tat."
+    }
+  ],
+  "made": [
+    {
+      "entity": {
+        "key": "soviet-union",
+        "de": "Nordsiebenbürgen (sowjetisch verwaltet)",
+        "en": "Northern Transylvania (Soviet administration)"
+      },
+      "of": [2877966],
+      "without": [2693256],
+      "from": "1945-01-12",
+      "until": "1945-03-09",
+      "source": "https://en.wikipedia.org/wiki/Northern_Transylvania",
+      "because": "Soviet and Romanian troops took the region in October 1944. In November the Soviet side sent the Romanian administration away and let it return in March 1945."
+    },
+    {
+      "entity": {
+        "key": "western-allies",
+        "de": "Von den Westalliierten besetzt",
+        "en": "Held by the Western Allies"
+      },
+      "of": [2692237, 2690512, 2690510, 2695015],
+      "within": "western-line-may-1945.geojson",
+      "from": "1945-05-09",
+      "until": "1945-07-04",
+      "source": "https://en.wikipedia.org/wiki/Allied-occupied_Germany",
+      "because": "The line where the armies met, from the map in Ziemke, Stalingrad to Berlin. American and British troops left the later Soviet zone in the first days of July."
+    },
+    {
+      "entity": {
+        "key": "soviet-union",
+        "de": "Von der Roten Armee besetzt",
+        "en": "Held by the Red Army"
+      },
+      "of": [2695015, 2692239],
+      "outside": "western-line-may-1945.geojson",
+      "from": "1945-05-09",
+      "until": "1945-07-04",
+      "source": "https://en.wikipedia.org/wiki/Allied-occupied_Germany",
+      "because": "The land east of the line where the armies met."
+    },
+    {
+      "entity": {
+        "key": "western-allies",
+        "de": "Von den Westalliierten besetzt",
+        "en": "Held by the Western Allies"
+      },
+      "of": [2692237, 2690512, 2690510],
+      "without": [2692239],
+      "from": "1945-07-04",
+      "until": "1945-07-14",
+      "source": "https://en.wikipedia.org/wiki/Supreme_Headquarters_Allied_Expeditionary_Force",
+      "because": "American, British and French troops stood under a common command until 14 July 1945."
+    },
+    {
+      "entity": {
+        "key": "united-kingdom",
+        "de": "Britische Besatzungszone",
+        "en": "British occupation zone"
+      },
+      "of": [2856524],
+      "from": "1945-07-14",
+      "until": "1945-11-13",
+      "source": "https://en.wikipedia.org/wiki/Allied-occupied_Germany",
+      "because": "The zone before the small exchanges of land with the Soviet zone in the Harz and on the Elbe, which are too small for this map."
+    },
+    {
+      "entity": {
+        "key": "united-states",
+        "de": "Amerikanische Besatzungszone",
+        "en": "American occupation zone"
+      },
+      "of": [2852492],
+      "from": "1945-07-14",
+      "until": "1945-09-17",
+      "source": "https://en.wikipedia.org/wiki/Allied-occupied_Germany",
+      "because": "The border with the Soviet zone was moved by a few villages on 17 September 1945, which is too small for this map."
+    },
+    {
+      "entity": {
+        "key": "france",
+        "de": "Französische Besatzungszone",
+        "en": "French occupation zone"
+      },
+      "within": [5.9, 47.2, 10.5, 51],
+      "of": [2692237, 2690512, 2690510],
+      "without": [2856524, 2852492],
+      "from": "1945-07-14",
+      "until": "1946-08-01",
+      "source": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Besatzungszone",
+      "because": "The source has no French zone. It is what the two others leave of the later Federal Republic, with the Saar."
+    },
+    {
+      "entity": {
+        "key": "france",
+        "de": "Französische Besatzungszone",
+        "en": "French occupation zone"
+      },
+      "within": [5.9, 47.2, 10.5, 51],
+      "of": [2692237, 2690510],
+      "without": [2856524, 2852492, 2690512],
+      "from": "1946-08-01",
+      "until": "1947-06-08",
+      "source": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Besatzungszone",
+      "because": "The same without the Saar."
+    },
+    {
+      "entity": {
+        "key": "france",
+        "de": "Französische Besatzungszone",
+        "en": "French occupation zone"
+      },
+      "within": [5.9, 47.2, 10.5, 51],
+      "of": [2692237, 2690510],
+      "without": [2856524, 2852492, 2690511],
+      "from": "1947-06-08",
+      "until": "1949-05-23",
+      "source": "https://de.wikipedia.org/wiki/Franz%C3%B6sische_Besatzungszone",
+      "because": "Some villages came back from the Saar."
+    },
+    {
+      "entity": {
+        "key": "soviet-union",
+        "de": "Sowjetische Besatzungszone",
+        "en": "Soviet occupation zone"
+      },
+      "of": [2695015],
+      "without": [2692239],
+      "from": "1945-07-04",
+      "until": "1949-10-07",
+      "source": "https://en.wikipedia.org/wiki/Allied-occupied_Germany",
+      "because": "The source has no Soviet zone. The German Democratic Republic was founded in its borders."
+    },
+    {
+      "entity": {
+        "key": "west-berlin",
+        "de": "Westsektoren von Berlin",
+        "en": "Western sectors of Berlin"
+      },
+      "of": [2692239],
+      "from": "1945-07-04",
+      "until": "1949-05-23",
+      "source": "https://en.wikipedia.org/wiki/West_Berlin",
+      "because": "American and British troops moved in on 4 July 1945, French ones in August."
+    },
+    {
+      "entity": {
+        "key": "yugoslavia",
+        "de": "Demokratisches Föderatives Jugoslawien",
+        "en": "Democratic Federal Yugoslavia"
+      },
+      "of": [2742910],
+      "within": [13.3, 45.3, 14.1, 45.585],
+      "without": [2923084],
+      "from": "1945-05-09",
+      "until": "1947-09-15",
+      "source": "https://en.wikipedia.org/wiki/Morgan_Line",
+      "because": "The source already draws Istria and the upper Isonzo as Yugoslav, but not the coast south of Trieste, which Yugoslav troops administered as well. They left Trieste, Gorizia and Pula on 12 June 1945."
+    },
+    {
+      "entity": {
+        "key": "german-reich",
+        "de": "Deutsch besetztes Slowenien und Istrien",
+        "en": "German-held Slovenia and Istria"
+      },
+      "of": [2961564],
+      "without": [2795081],
+      "from": "1945-05-02",
+      "until": "1945-05-09",
+      "source": "https://en.wikipedia.org/wiki/Operational_Zone_of_the_Adriatic_Littoral",
+      "because": "The surrender in Italy did not reach the east of the zone. German troops held Ljubljana until 9 May 1945, Yugoslav troops took Istria in the first days of May."
+    },
+    {
+      "entity": {
+        "key": "soviet-union",
+        "de": "Sowjetunion",
+        "en": "Soviet Union"
+      },
+      "of": [2958981],
+      "without": [2851943],
+      "within": [21.8, 47.6, 25.2, 49.35],
+      "from": "1945-05-09",
+      "until": "1946-01-30",
+      "source": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia",
+      "because": "Transcarpathia was under Soviet control since autumn 1944, Czechoslovakia ceded it on 29 June 1945. The source shows it from January 1946."
+    },
+    {
+      "entity": {
+        "key": "soviet-union",
+        "de": "Sowjetunion",
+        "en": "Soviet Union"
+      },
+      "of": [2878199],
+      "without": [2692206, 2692207, 2851943],
+      "within": [22.2, 48.9, 23.2, 49.9],
+      "from": "1945-05-09",
+      "until": "1951-06-11",
+      "source": "https://en.wikipedia.org/wiki/1951_Polish%E2%80%93Soviet_territorial_exchange",
+      "because": "The area of Ustrzyki Dolne came to Poland in the exchange of 1951. Before, the source leaves it to nobody."
     }
   ],
   "overlaps": {
@@ -224,6 +512,42 @@
     "2923084": {
       "with": ["german-reich", "croatia", "serbia-occupied", "hungary", "bulgaria", "albania"],
       "because": "The state claimed all of Yugoslavia while others still held most of it."
+    },
+    "2795081": {
+      "with": ["yugoslavia"],
+      "because": "Yugoslav troops administered Istria and the land east of the Morgan Line."
+    },
+    "2923085": {
+      "with": ["trieste"],
+      "because": "The source already counts the south of the Free Territory as Yugoslav, which it became in 1954."
+    },
+    "2692766": {
+      "with": ["poland"],
+      "because": "Poland went back to the border of 1938 in Orava and Spis on 20 May 1945."
+    },
+    "2742312": {
+      "with": ["poland"],
+      "because": "The area of Sokal was Polish until the exchange of 1951, see https://en.wikipedia.org/wiki/1951_Polish%E2%80%93Soviet_territorial_exchange."
+    },
+    "2695015": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of both German states."
+    },
+    "2692241": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of both German states."
+    },
+    "2692237": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of both German states."
+    },
+    "2870561": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of both German states."
+    },
+    "2692359": {
+      "with": ["soviet-union", "romania"],
+      "because": "Northern Transylvania was under Soviet, then under Romanian administration."
     }
   },
   "handovers": [
@@ -528,6 +852,30 @@
       "from": "1944-10-22",
       "until": "1944-11-13",
       "source": "https://en.wikipedia.org/wiki/Independent_Macedonia_(1944)"
+    },
+    {
+      "area": "soviet-union",
+      "within": "courland.geojson",
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Kurland",
+        "en": "German-occupied Courland"
+      },
+      "source": "https://en.wikipedia.org/wiki/Courland_Pocket",
+      "from": "1945-01-11",
+      "until": "1945-03-09"
+    },
+    {
+      "area": "soviet-union",
+      "within": "courland.geojson",
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Kurland",
+        "en": "German-occupied Courland"
+      },
+      "source": "https://en.wikipedia.org/wiki/Courland_Pocket",
+      "from": "1945-03-09",
+      "until": "1945-05-09"
     }
   ],
   "under": [
@@ -605,7 +953,7 @@
         "en": "German-occupied Hungary"
       },
       "from": "1944-03-19",
-      "until": "1945-02-01",
+      "until": "1945-05-09",
       "source": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
     },
     {
@@ -618,6 +966,50 @@
       "from": "1944-09-09",
       "until": "1944-10-22",
       "source": "https://en.wikipedia.org/wiki/Independent_Macedonia_(1944)"
+    },
+    {
+      "areas": ["Kingdom of Italy"],
+      "entity": "italy",
+      "name": {
+        "de": "Italien",
+        "en": "Italy"
+      },
+      "from": "1946-06-02",
+      "until": "1947-09-15",
+      "source": "https://en.wikipedia.org/wiki/1946_Italian_institutional_referendum"
+    },
+    {
+      "areas": ["Provisional Government of the French Republic"],
+      "entity": "france",
+      "name": {
+        "de": "Frankreich",
+        "en": "France"
+      },
+      "from": "1946-10-27",
+      "until": "1947-02-10",
+      "source": "https://en.wikipedia.org/wiki/French_Fourth_Republic"
+    },
+    {
+      "areas": ["Democratic Federal Yugoslavia"],
+      "entity": "yugoslavia",
+      "name": {
+        "de": "Föderative Volksrepublik Jugoslawien",
+        "en": "Federal People’s Republic of Yugoslavia"
+      },
+      "from": "1945-11-29",
+      "until": "1947-09-15",
+      "source": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
+    },
+    {
+      "areas": ["Syria (French mandate)"],
+      "entity": "syria",
+      "name": {
+        "de": "Syrien",
+        "en": "Syria"
+      },
+      "from": "1946-04-17",
+      "until": "1953-01-01",
+      "source": "https://en.wikipedia.org/wiki/Syrian_Republic_(1930%E2%80%931963)"
     }
   ],
   "entities": {
@@ -1045,6 +1437,106 @@
       "key": "german-reich",
       "de": "Deutsch besetztes Montenegro",
       "en": "German-occupied Montenegro"
+    },
+    "Q55306": {
+      "key": "united-kingdom",
+      "de": "Britische Besatzungszone",
+      "en": "British occupation zone"
+    },
+    "Q55304": {
+      "key": "united-states",
+      "de": "Amerikanische Besatzungszone",
+      "en": "American occupation zone"
+    },
+    "Q310293": {
+      "key": "saar",
+      "de": "Saarprotektorat",
+      "en": "Saar Protectorate"
+    },
+    "Q713750": {
+      "key": "west-germany",
+      "de": "Bundesrepublik Deutschland",
+      "en": "West Germany"
+    },
+    "Q16957": {
+      "key": "east-germany",
+      "de": "Deutsche Demokratische Republik",
+      "en": "East Germany"
+    },
+    "Q56036": {
+      "key": "west-berlin",
+      "de": "West-Berlin",
+      "en": "West Berlin"
+    },
+    "Q391980": {
+      "key": "trieste",
+      "de": "Freies Territorium Triest",
+      "en": "Free Territory of Trieste"
+    },
+    "Q211274": {
+      "key": "poland",
+      "de": "Polen",
+      "en": "Poland"
+    },
+    "Q2454585": {
+      "key": "czechoslovakia",
+      "de": "Tschechoslowakei",
+      "en": "Czechoslovakia"
+    },
+    "Q33946": {
+      "key": "czechoslovakia",
+      "de": "Tschechoslowakei",
+      "en": "Czechoslovakia"
+    },
+    "Q940741": {
+      "key": "hungary",
+      "de": "Ungarn",
+      "en": "Hungary"
+    },
+    "Q16410": {
+      "key": "hungary",
+      "de": "Volksrepublik Ungarn",
+      "en": "Hungarian People’s Republic"
+    },
+    "Q2685298": {
+      "key": "romania",
+      "de": "Volksrepublik Rumänien",
+      "en": "Romanian People’s Republic"
+    },
+    "Q121932": {
+      "key": "bulgaria",
+      "de": "Volksrepublik Bulgarien",
+      "en": "People’s Republic of Bulgaria"
+    },
+    "Q467864": {
+      "key": "albania",
+      "de": "Volksrepublik Albanien",
+      "en": "People’s Republic of Albania"
+    },
+    "Q1290149": {
+      "key": "yugoslavia",
+      "de": "Föderative Volksrepublik Jugoslawien",
+      "en": "Federal People’s Republic of Yugoslavia"
+    },
+    "Q142": {
+      "key": "france",
+      "de": "Frankreich",
+      "en": "France"
+    },
+    "Q38": {
+      "key": "italy",
+      "de": "Italien",
+      "en": "Italy"
+    },
+    "Q41": {
+      "key": "greece",
+      "de": "Griechenland",
+      "en": "Greece"
+    },
+    "Q172579": {
+      "key": "italy",
+      "de": "Königreich Italien",
+      "en": "Kingdom of Italy"
     }
   }
 }

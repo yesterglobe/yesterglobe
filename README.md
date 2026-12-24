@@ -38,7 +38,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | Dataset                  | Content                                                                   | Origin                         | Licence   |
 | ------------------------ | ------------------------------------------------------------------------- | ------------------------------ | --------- |
 | `borders-world`          | 1,600 states and empires, 3400 BCE to today                               | Cliopatria                     | CC BY 4.0 |
-| `borders-europe-1936`    | Borders in Europe by day, 1936 to January 1945                            | OpenHistoricalMap              | CC0       |
+| `borders-europe-1936`    | Borders in Europe by day, 1936 to 1952                                    | OpenHistoricalMap              | CC0       |
 | `borders-pacific-1937`   | Colonies in Southeast Asia and the Pacific by day, 1937 to 1943           | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-africa-1936`    | Libya, Egypt and Tunisia by day, 1936 to 1943                             | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-united-states`  | States and territories of the United States by day, 1783 to today         | OpenHistoricalMap              | CC0       |
