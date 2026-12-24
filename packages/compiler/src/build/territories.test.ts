@@ -37,6 +37,26 @@ describe('borders from a source that knows only years', () => {
     });
   });
 
+  it('skip a wrong picture of one state and leave the others alone', () => {
+    const skip: Years = {
+      1938: {
+        from: '1941-04-30',
+        only: ['Kingdom of Greece'],
+        because: 'the picture of 1938 to 1940 is wrong',
+        source: 'https://example.org',
+      },
+    };
+    const day = fromCivil(1941, 4, 30);
+    const other = state(1938, 1940);
+    other.properties = { ...other.properties, Name: 'Kingdom of Italy' };
+    expect(fromCliopatria(state(1936, 1937), { ...years, ...skip })?.to).toBe(day);
+    expect(fromCliopatria(state(1938, 1940), { ...years, ...skip })).toBeNull();
+    expect(fromCliopatria(other, skip)).toMatchObject({
+      from: fromCivil(1938),
+      to: fromCivil(1941),
+    });
+  });
+
   it('know no year 0 in the source', () => {
     expect(fromCliopatria(state(-1, 1))).toMatchObject({ from: fromCivil(0), to: fromCivil(2) });
   });

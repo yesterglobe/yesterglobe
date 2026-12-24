@@ -319,10 +319,17 @@ async function readNames(folder: string): Promise<Record<string, Record<string, 
 /**
  * A source that knows only years shows for all of 1941 what was true after the spring. Here
  * stands the day from which its picture of a year holds. Until then the year before stays.
+ * With `only` this is true for these states alone, by the name in the source. A day in a later
+ * year skips a picture that is wrong.
  */
 const Years = z.record(
   z.string().regex(/^-?\d+$/),
-  z.object({ from: z.string(), because: z.string(), source: z.url() }),
+  z.object({
+    from: z.string(),
+    only: z.array(z.string()).optional(),
+    because: z.string(),
+    source: z.url(),
+  }),
 );
 export type Years = z.infer<typeof Years>;
 
@@ -356,10 +363,14 @@ export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): Row
   };
   if (p.Name.startsWith('(')) return null;
   const begin = (year: number) => {
-    const day = years[year]?.from;
-    return day ? parseDate(day).earliest : fromCivil(year);
+    const known = years[year];
+    if (!known || (known.only && !known.only.includes(p.Name))) return fromCivil(year);
+    return parseDate(known.from).earliest;
   };
   const astronomical = (year: number) => (year < 0 ? year + 1 : year);
+  const from = begin(astronomical(p.FromYear));
+  const to = begin(astronomical(p.ToYear) + 1);
+  if (to <= from) return null;
   return {
     entity: p.Name.toLowerCase()
       .normalize('NFD')
@@ -367,8 +378,8 @@ export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): Row
       .replace(/^-|-$/g, ''),
     name: { de: p.Name, en: p.Name },
     ...(p.Wikidata ? { wikidata: p.Wikidata } : {}),
-    from: begin(astronomical(p.FromYear)),
-    to: begin(astronomical(p.ToYear) + 1),
+    from,
+    to,
   };
 }
 
