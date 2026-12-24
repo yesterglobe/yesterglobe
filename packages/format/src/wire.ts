@@ -106,7 +106,8 @@ export interface FrontMeta {
   rest: Instant;
   /** Until when its result stays on the map. */
   end: Instant;
-  theatre: { dataset: string; entities: string[] };
+  /** `at` is the day whose borders the front moves in. */
+  theatre: { dataset: string; entities: string[]; at: Instant };
   color: string;
   /** Wins back land instead of conquering it: counts only where an opponent had come before. */
   regains: boolean;

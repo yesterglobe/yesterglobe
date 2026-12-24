@@ -190,7 +190,7 @@ export function buildFront(
     start,
     rest: Math.min(held, Math.max(finish, ...advance.anchors.map((a) => parseDate(a.t).latest))),
     end: held,
-    theatre: { dataset, entities },
+    theatre: { dataset, entities, at: when },
     color,
     regains,
     places,

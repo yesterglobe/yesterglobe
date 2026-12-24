@@ -132,6 +132,13 @@ describe('fronts', () => {
     expect(parts.at([13, 51.5])).toBeCloseTo(whole.at([13, 51.5]), 1);
   });
 
+  it('tells the globe in the borders of which day it moves, not only when it starts', () => {
+    const theatre = { dataset: 'test', entities: ['land'], at: '1939-09-04' };
+    const { meta } = reader(buildFront(campaign({ theatre }), [square], '#fff'));
+    expect(meta.start).toBe(parseDate('1939-09-01').earliest);
+    expect(meta.theatre.at).toBe(parseDate('1939-09-04').earliest);
+  });
+
   it('keeps a pocket open until it falls', () => {
     const pockets = [
       { place: 'P', at: [11.5, 51.5], radiusKm: 15, encircled: '1939-09-07', fell: '1939-09-18' },

@@ -325,9 +325,10 @@ export class FrontLayer implements Layer {
     const gl = this.#gl;
     if (!gl) return;
     if (theatre.parts.length === 0) {
-      const { dataset, entities } = (theatre.fronts[0] as FrontMeta).theatre;
-      theatre.parts = this.#model.partsOf(entities, dataset, theatre.start);
-      this.#model.prepare(theatre.start, theatre.start + 1);
+      // Not the first day of the front: a state can still grow after it.
+      const { dataset, entities, at } = (theatre.fronts[0] as FrontMeta).theatre;
+      theatre.parts = this.#model.partsOf(entities, dataset, at);
+      this.#model.prepare(at, at + 1);
     }
     // The shared vertex memory moves when it grows; the vertex array has to follow.
     if (theatre.vertices === this.#territories.vertexBuffer && theatre.count > 0) return;
