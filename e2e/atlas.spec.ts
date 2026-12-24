@@ -132,6 +132,18 @@ test('names on the map give way to the list of events', async ({ page }) => {
   await expect.poll(async () => (await names()).filter((n) => n.endsWith('false'))).toEqual([]);
 });
 
+test('the list of events ends above the date on a low screen', async ({ page }) => {
+  await page.setViewportSize({ width: 1100, height: 640 });
+  await open(page, '#t=1864-12-12&s=120&at=33.00,-82.70,5.80');
+  const list = page.getByRole('region', { name: 'Zu dieser Zeit' }).getByRole('list');
+  await expect(list.getByRole('listitem')).not.toHaveCount(0, { timeout: 40_000 });
+  const legend = page.getByText('Land indigener Völker');
+  await expect(legend).toBeVisible();
+  const [above, below] = [await list.boundingBox(), await legend.boundingBox()];
+  if (!above || !below) throw new Error('The list or the line is missing');
+  expect(above.y + above.height).toBeLessThanOrEqual(below.y);
+});
+
 test('the land of peoples lies across the states, and reservations last', async ({ page }) => {
   await open(page, '#t=1851-01-01&s=30&at=40.00,-104.00,4.00');
   const legend = page.getByText('Land indigener Völker');
