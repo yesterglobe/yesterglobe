@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-ancona",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Polen nehmen Ancona",
+    "en": "The Poles take Ancona"
+  },
+  "summary": {
+    "de": "Zwei Monate nach Monte Cassino erobern polnische Truppen einen Hafen an der Adria. Der Nachschub der Alliierten braucht ihn dringend.",
+    "en": "Two months after Monte Cassino Polish troops capture a port on the Adriatic. The Allies need it badly for their supplies."
+  },
+  "time": {
+    "start": "1944-07-17",
+    "end": "1944-07-18"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q714192",
+    "wikipedia": {
+      "de": "Schlacht um Ancona",
+      "en": "Battle of Ancona"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ancona",
+      "title": "Wikipedia (en): Battle of Ancona"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wojtek_(bear)",
+      "title": "Wikipedia (en): Wojtek (bear)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.5144, 43.6119],
+      "name": {
+        "de": "Ancona, Italien",
+        "en": "Ancona, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Je weiter die Alliierten nach Norden kamen, desto länger wurden ihre Wege. Sie brauchten Häfen, Livorno im Westen und Ancona im Osten.\n\nDas 2. Polnische Korps unter General Władysław Anders bekam den Auftrag an der Adria. Viele seiner Soldaten hatten 1942 die Sowjetunion verlassen und waren über den Iran und Ägypten nach Italien gekommen.\n\nAm 17. Juli 1944 umgingen polnische Panzer die Stadt in den Hügeln und stießen zum Meer durch. Einen Tag später waren sie in Ancona.",
+        "en": "The further north the Allies came, the longer their supply routes became. They needed ports, Livorno in the west and Ancona in the east.\n\nThe Polish 2nd Corps under General Władysław Anders was given this task on the Adriatic. Many of its soldiers had left the Soviet Union in 1942 and had come to Italy by way of Iran and Egypt.\n\nOn 17 July 1944 Polish tanks went round the city through the hills and pushed on to the sea. A day later they were in Ancona."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1944"
+      }
+    ]
+  }
+}

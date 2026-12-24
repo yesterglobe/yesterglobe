@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-monte-cassino-abbey",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Das Kloster wird zerstört",
+    "en": "The monastery is destroyed"
+  },
+  "summary": {
+    "de": "Seit 1400 Jahren steht das Kloster auf dem Berg. Die Alliierten glauben, dort säßen deutsche Beobachter. Getroffen werden Flüchtlinge.",
+    "en": "For 1,400 years the monastery has stood on the mountain. The Allies believe that German observers are inside. Those who are hit are refugees."
+  },
+  "time": "1944-02-15",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+      "title": "Wikipedia (en): Battle of Monte Cassino"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monte_Cassino",
+      "title": "Wikipedia (en): Monte Cassino"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.8139, 41.49],
+      "name": {
+        "de": "Kloster Monte Cassino, Italien",
+        "en": "Monte Cassino Abbey, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Benedikt von Nursia hatte das Kloster im 6. Jahrhundert gegründet. Hier schrieb er die Regel, nach der bis heute Mönche und Nonnen leben. Im Februar 1944 beteten dort noch wenige Mönche. In den Kellern suchten Hunderte Menschen aus der Gegend Schutz.\n\nDie deutschen Soldaten hielten sich vom Kloster selbst fern. Doch wer unten am Hang lag, fühlte sich von dort beobachtet. Zeitungen schrieben von Geschützen im Kloster. General Clark war gegen den Angriff, sein Vorgesetzter Alexander befahl ihn.\n\nAm Morgen des 15. Februar kamen 229 Bomber. Sie töteten 230 Zivilisten. Dass auch nur ein deutscher Soldat im Kloster starb, ist nicht belegt.",
+        "en": "Benedict of Nursia had founded the monastery in the 6th century. Here he wrote the rule by which monks and nuns live to this day. In February 1944 a few monks still prayed there. In the cellars hundreds of people from the area sought shelter.\n\nThe German soldiers kept away from the monastery itself. But those who lay on the slope below felt watched from up there. Newspapers wrote of guns in the monastery. General Clark was against the attack; his superior Alexander ordered it.\n\nOn the morning of 15 February 229 bombers came. They killed 230 civilians. There is no evidence that even one German soldier died in the monastery."
+      },
+      "significance": {
+        "de": "Danach zogen deutsche Fallschirmjäger in die Ruinen ein. Das Kloster wurde nach dem Krieg wieder aufgebaut.",
+        "en": "After that German paratroopers moved into the ruins. The monastery was rebuilt after the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "B17overAbbey.jpg",
+        "caption": {
+          "de": "Ein amerikanischer Bomber über dem Monte Cassino, 15. Februar 1944.",
+          "en": "An American bomber above Monte Cassino, 15 February 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-2005-0004, Italien, Monte Cassino.jpg",
+        "caption": {
+          "de": "Das zerstörte Kloster, Februar 1944.",
+          "en": "The destroyed monastery, February 1944."
+        },
+        "credit": "Bundesarchiv, Bild 146-2005-0004 / Wittke",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 230,
+        "note": {
+          "de": "Zivilisten, die im Kloster Schutz gesucht hatten.",
+          "en": "Civilians who had sought shelter in the monastery."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-monte-cassino"
+      }
+    ]
+  }
+}

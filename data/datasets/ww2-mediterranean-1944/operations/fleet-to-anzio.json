@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fleet-to-anzio",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte nach Anzio",
+    "en": "The fleet to Anzio"
+  },
+  "summary": {
+    "de": "Rund 40.000 Soldaten legen in Neapel ab. Die Schiffe fahren erst um Capri herum nach Süden, um die Deutschen zu täuschen.",
+    "en": "About 40,000 soldiers set sail from Naples. The ships first go south around Capri to deceive the Germans."
+  },
+  "time": {
+    "start": "1944-01-21",
+    "end": "1944-01-22"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 20, p. 356"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Anzio",
+      "title": "Wikipedia (en): Battle of Anzio"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-01-21T06:00+01:00",
+          "at": [14.2486, 40.8358],
+          "place": "Neapel",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+              "title": "Martin Blumenson: Salerno to Cassino, 1969",
+              "locator": "ch. 20, p. 356"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-01-21T13:00+01:00",
+          "at": [14.15, 40.5],
+          "place": "Capri",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+              "title": "Martin Blumenson: Salerno to Cassino, 1969",
+              "locator": "ch. 20, p. 356"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-01-21T19:00+01:00",
+          "at": [12.75, 40.65],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+              "title": "Martin Blumenson: Salerno to Cassino, 1969",
+              "locator": "ch. 20, p. 356"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-01-22T02:00+01:00",
+          "at": [12.58, 41.42],
+          "place": "Anzio",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-20.html",
+              "title": "Martin Blumenson: Salerno to Cassino, 1969",
+              "locator": "ch. 20"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-anzio"
+      }
+    ]
+  }
+}

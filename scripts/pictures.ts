@@ -116,6 +116,12 @@ const NORMANDY: Scene = {
   center: [2.4, 48.6],
   zoom: 5.6,
 };
+const ADRIATIC: Scene = {
+  t: fromCivil(1944, 10, 16),
+  span: 60,
+  center: [18.6, 41.0],
+  zoom: 4.9,
+};
 const MEZZOGIORNO: Scene = {
   t: fromCivil(1943, 9, 13),
   span: 60,
@@ -253,6 +259,11 @@ const STORIES = {
     scene: NORMANDY,
     de: ['Von der Normandie bis zu den Ardennen', '1944–1945'],
     en: ['From Normandy to the Ardennes', '1944–1945'],
+  },
+  'ww2-from-cassino-to-athens': {
+    scene: ADRIATIC,
+    de: ['Von Cassino bis Athen', '1944–1945'],
+    en: ['From Cassino to Athens', '1944–1945'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -397,6 +408,11 @@ function cards(): Map<string, Card> {
     scene: NORMANDY,
     title: l === 'de' ? 'Krieg im Westen 1944' : 'The war in the West, 1944',
     line: l === 'de' ? 'Von der Normandie bis zu den Ardennen' : 'From Normandy to the Ardennes',
+  }));
+  both('topic-ww2-mediterranean-1944', (l) => ({
+    scene: ADRIATIC,
+    title: l === 'de' ? 'Italien und Griechenland 1944' : 'Italy and Greece, 1944',
+    line: l === 'de' ? 'Von Cassino bis Athen' : 'From Cassino to Athens',
   }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,

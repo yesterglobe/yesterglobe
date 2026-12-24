@@ -77,7 +77,7 @@ export function buildFront(
 
   const bounds = bbox ? boxBounds(bbox) : mercatorBounds(theatre);
   const [west, north, east, south] = bounds;
-  const start = Math.min(...advance.origin.map((o) => parseDate(o.t).earliest));
+  const start = startOf(advance);
 
   // Kilometres in a local plane keep the kernel isotropic.
   const middle = latitudeOf((north + south) / 2);
@@ -96,9 +96,7 @@ export function buildFront(
       samples.push({ ...project(p), t: parseDate(t).earliest - start });
   }
   const places = advance.anchors.map(({ place, at, t: text }) => {
-    const date = parseDate(text);
-    // A place taken "on the 6th" fell some time that day; noon is the unbiased guess.
-    const t = date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
+    const t = takenAt(text);
     const land = theatre.find((row) => contains(row, at)) ?? nearest(theatre, at);
     return { name: place, at, t, before: regains ? foe : colorOf(land), after: taker(land) };
   });
@@ -135,8 +133,7 @@ export function buildFront(
     ],
     slack,
   );
-  // Every place was taken before it begins: such a front only holds what it has.
-  const standing = taken.every(({ t }) => t <= 0);
+  const standing = stands(advance);
   const field = (x: number, y: number) => (standing ? 0 : moving(x, y) + delay({ x, y }, halts));
 
   const limit = advance.limit?.map(project);
@@ -215,26 +212,50 @@ export function buildFront(
   return encodePack(meta, { field: delta });
 }
 
+type Advance = NonNullable<AtlasRecord['components']['advance']>;
+
+/** The first day of an advance is its first line of departure. */
+const startOf = ({ origin }: Advance) => Math.min(...origin.map((o) => parseDate(o.t).earliest));
+
+const earliest = (advances: Advance[]): Advance | undefined =>
+  advances.toSorted((a, b) => startOf(a) - startOf(b))[0];
+
+/** A place taken "on the 6th" fell some time that day; noon is the unbiased guess. */
+const takenAt = (text: string) => {
+  const date = parseDate(text);
+  return date.precision === 'minute' ? date.earliest : (date.earliest + date.latest) / 2;
+};
+
+/** Whether all places had fallen before the advance begins, so that it only holds what it has. */
+const stands = (advance: Advance) =>
+  advance.anchors.every(({ t }) => takenAt(t) <= startOf(advance));
+
 /**
  * Whether an advance frees a country instead of occupying it. A state does so in its own country.
  * Elsewhere it is whoever fights the first to have invaded it: the Germans who drove the British
  * out of Libya gave it back to Italy, and the British who drove Rommel out of Egypt gave it back
- * to Egypt.
+ * to Egypt. A front that already stands when its chapter begins says who the occupier is from then
+ * on: in 1943 the British came to Italy as enemies, in 1944 they freed it from the Germans.
  */
 export function winsBack(record: AtlasRecord, all: AtlasRecord[]): boolean {
   const advance = record.components.advance;
   if (!advance) return false;
   const { dataset, entities } = advance.theatre;
   if (entities.some((entity) => advance.actor === `state:${entity}`)) return true;
-  const [first] = all
-    .flatMap(({ components }) => components.advance ?? [])
-    .filter((a) => a.theatre.dataset === dataset)
-    .filter((a) => a.theatre.entities.some((entity) => entities.includes(entity)))
-    .map((a) => ({
-      actor: a.actor,
-      start: Math.min(...a.origin.map((o) => parseDate(o.t).earliest)),
-    }))
-    .sort((a, b) => a.start - b.start);
+  const advances = all.flatMap(({ components }) => components.advance ?? []);
+  const theatre = JSON.stringify(advance.theatre);
+  const chapter = earliest(advances.filter((a) => JSON.stringify(a.theatre) === theatre));
+  // Who holds the land when a chapter begins is the occupier, whatever happened before.
+  const first =
+    chapter && stands(chapter)
+      ? chapter
+      : earliest(
+          advances.filter(
+            (a) =>
+              a.theatre.dataset === dataset &&
+              a.theatre.entities.some((entity) => entities.includes(entity)),
+          ),
+        );
   return (
     first !== undefined && first.actor !== advance.actor && advance.against.includes(first.actor)
   );
@@ -257,7 +278,7 @@ export function chapterOf(
   ].map(([id, fronts]) => ({
     id,
     ...(fronts[0] as (typeof fronts)[number]).theatre,
-    start: Math.min(...fronts.flatMap((a) => a.origin.map((o) => parseDate(o.t).earliest))),
+    start: Math.min(...fronts.map(startOf)),
     end: Math.max(...fronts.map((a) => (a.heldUntil ? parseDate(a.heldUntil).earliest : Infinity))),
   }));
   type Chapter = (typeof chapters)[number];

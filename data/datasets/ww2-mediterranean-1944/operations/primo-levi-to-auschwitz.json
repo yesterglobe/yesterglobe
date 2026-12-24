@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:primo-levi-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Primo Levis Weg nach Auschwitz",
+    "en": "Primo Levi’s journey to Auschwitz"
+  },
+  "summary": {
+    "de": "650 Menschen fahren in zwölf Viehwaggons von Carpi nach Auschwitz. Auf der Karte ist nur die Richtung gezeigt.",
+    "en": "650 people travel from Carpi to Auschwitz in twelve cattle trucks. The map shows only the direction."
+  },
+  "time": {
+    "start": "1944-02-22",
+    "end": "1944-02-26"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fossoli_camp",
+      "title": "Wikipedia (en): Fossoli camp"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Primo_Levi",
+      "title": "Wikipedia (en): Primo Levi"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-02-22T12:00+01:00",
+          "at": [10.8833, 44.7833],
+          "place": "Carpi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fossoli_camp",
+              "title": "Wikipedia (en): Fossoli camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-02-26T21:00+01:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Primo_Levi",
+              "title": "Wikipedia (en): Primo Levi"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:primo-levi-deported-from-fossoli"
+      }
+    ]
+  }
+}

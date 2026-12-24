@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:brazilians-to-naples",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Rio de Janeiro nach Neapel",
+    "en": "From Rio de Janeiro to Naples"
+  },
+  "summary": {
+    "de": "Zwei Wochen fahren die ersten 5000 Brasilianer über den Atlantik. Am 16. Juli 1944 gehen sie in Neapel an Land.",
+    "en": "The first 5,000 Brazilians spend two weeks crossing the Atlantic. On 16 July 1944 they go ashore in Naples."
+  },
+  "time": {
+    "start": "1944-07-02",
+    "end": "1944-07-16"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+      "title": "Wikipedia (en): Brazilian Expeditionary Force"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:brazil",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-07-02T12:00+02:00",
+          "at": [-43.17, -22.95],
+          "place": "Rio de Janeiro",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-07-06T12:00+02:00",
+          "at": [-33.5, -8],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-07-11T12:00+02:00",
+          "at": [-19, 20],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-07-13T18:00+02:00",
+          "at": [-5.7, 35.95],
+          "place": "Gibraltar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-07-15T12:00+02:00",
+          "at": [8.3, 38.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-07-16T10:00+02:00",
+          "at": [14.2486, 40.8358],
+          "place": "Neapel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
+              "title": "Wikipedia (en): Brazilian Expeditionary Force"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:brazilians-in-italy"
+      }
+    ]
+  }
+}

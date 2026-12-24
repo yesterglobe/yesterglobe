@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:crossing-of-the-rapido",
+  "kind": "event.battle",
+  "title": {
+    "de": "Zwei Nächte am Rapido",
+    "en": "Two nights on the Rapido"
+  },
+  "summary": {
+    "de": "Texaner sollen in Schlauchbooten über einen eiskalten Fluss setzen, direkt vor die deutschen Gewehre. In 48 Stunden sind 2100 Mann verloren.",
+    "en": "Texans are to cross an ice-cold river in rubber boats, right in front of the German guns. Within 48 hours 2,100 men are lost."
+  },
+  "time": {
+    "start": "1944-01-20",
+    "end": "1944-01-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15965708",
+    "wikipedia": {
+      "en": "Battle of Rapido River"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Rapido_River",
+      "title": "Wikipedia (en): Battle of Rapido River"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Cassino",
+      "title": "Wikipedia (en): Battle of Monte Cassino"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-19.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 19"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.8325, 41.4447],
+      "name": {
+        "de": "Fluss Gari bei Sant’Angelo, Italien",
+        "en": "River Gari near Sant’Angelo, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Südlich von Cassino fließt der Gari, den die Amerikaner Rapido nannten, den Schnellen. Die 36. Division sollte ihn überqueren. So wollte General Clark deutsche Truppen festhalten, während weiter nördlich Schiffe bei Anzio landeten.\n\nAm Abend des 20. Januar 1944 trugen die Männer ihre Boote durch ein Minenfeld zum Ufer. Die deutsche Artillerie traf viele, bevor sie das Wasser erreichten. Wer hinüberkam, saß fest. Brücken ließen sich unter dem Feuer nicht bauen. Am nächsten Tag mussten sie es noch einmal versuchen.\n\nNach zwei Tagen kehrten die Überlebenden zurück.",
+        "en": "South of Cassino flows the Gari, which the Americans called the Rapido, the fast one. The 36th Division was to cross it. In this way General Clark wanted to hold German troops in place while ships landed further north at Anzio.\n\nOn the evening of 20 January 1944 the men carried their boats through a minefield to the bank. German artillery hit many before they reached the water. Those who got across were trapped. Under this fire no bridges could be built. The next day they had to try again.\n\nAfter two days the survivors went back."
+      },
+      "significance": {
+        "de": "1946 untersuchte der amerikanische Kongress, ob der Befehl nötig gewesen war. Der Kriegsminister gab Clark recht, die Veteranen nicht.",
+        "en": "In 1946 the American Congress examined whether the order had been necessary. The Secretary of War said Clark was right, the veterans did not."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rapido1944Wounded.jpg",
+        "caption": {
+          "de": "Sanitäter tragen Verwundete vom Rapido zurück, 23. Januar 1944.",
+          "en": "Litter bearers bring back wounded men from the Rapido, 23 January 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 2100,
+        "note": {
+          "de": "Getötete, Verwundete und Vermisste der 36. Division in 48 Stunden.",
+          "en": "Killed, wounded and missing of the 36th Division within 48 hours."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-monte-cassino"
+      }
+    ]
+  }
+}

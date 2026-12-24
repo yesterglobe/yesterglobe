@@ -93,8 +93,8 @@ its own colour back. See `ww2-1940/operations/recapture-of-the-narvik-area.json`
 
 At most four fronts share a theatre. A longer war goes on in a new group with another `bbox`, and that group begins
 with a front whose `anchors` all fell before its `time` starts: it holds everything up to its `limit` from the first
-moment on. See `ww2-east-1943/operations/german-front-in-february-1943.json` and
-[ADR 15](adr/0015-a-campaign-on-a-standing-front.md).
+moment on. From then on its `actor` counts as the one who invaded. See
+`ww2-east-1943/operations/german-front-in-february-1943.json` and [ADR 15](adr/0015-a-campaign-on-a-standing-front.md).
 
 ### A story
 

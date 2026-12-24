@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-tanais",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Untergang der Tanais",
+    "en": "The sinking of the Tanais"
+  },
+  "summary": {
+    "de": "Im Laderaum sitzen die Juden Kretas auf dem Weg nach Auschwitz. Ein britisches U-Boot weiß davon nichts und schießt.",
+    "en": "In the hold sit the Jews of Crete, on their way to Auschwitz. A British submarine does not know this and fires."
+  },
+  "time": "1944-06-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q85801321",
+    "wikipedia": {
+      "de": "Tanais (Schiff, 1907)",
+      "en": "SS Tanais"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Tanais",
+      "title": "Wikipedia (en): SS Tanais"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece",
+      "title": "Wikipedia (en): The Holocaust in Greece"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.1833, 35.5833],
+      "name": {
+        "de": "Vor Kreta",
+        "en": "Off Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Mai 1944 hatten die Deutschen in Chania die Juden Kretas verhaftet, zwischen 265 und 340 Menschen. Mit ihnen sperrten sie griechische Gefangene und italienische Soldaten in den Laderaum des Frachters Tanais.\n\nDas Schiff sollte nach Piräus fahren. Am Morgen des 9. Juni sah es das britische U-Boot „Vivid“. Es schoss vier Torpedos ab, zwei trafen. Nach zwölf Sekunden war die Tanais verschwunden.\n\nNur wenige Menschen wurden gerettet.",
+        "en": "At the end of May 1944 the Germans had arrested the Jews of Crete in Chania, between 265 and 340 people. With them they locked Greek prisoners and Italian soldiers into the hold of the cargo ship Tanais.\n\nThe ship was to sail to Piraeus. On the morning of 9 June the British submarine “Vivid” saw it. It fired four torpedoes, and two hit. After twelve seconds the Tanais was gone.\n\nOnly a few people were rescued."
+      },
+      "significance": {
+        "de": "Damit endete die jüdische Gemeinde Kretas.",
+        "en": "This was the end of the Jewish community of Crete."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SS Tanais Crete Jewish.jpg",
+        "caption": {
+          "de": "Das Schiff, bevor es „Tanais“ hieß. Bis 1935 fuhr es als „Holywood“.",
+          "en": "The ship before it was called “Tanais”. Until 1935 it sailed as the “Holywood”."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 425,
+        "high": 1000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

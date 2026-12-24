@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:tito-from-drvar-to-vis",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Titos Flucht aus Drvar",
+    "en": "Tito’s escape from Drvar"
+  },
+  "summary": {
+    "de": "Neun Tage lang zieht Tito durch die Wälder, zu Fuß, zu Pferd und mit einer Waldbahn. Dann bringt ihn ein Flugzeug nach Bari und ein Schiff nach Vis.",
+    "en": "For nine days Tito moves through the forests, on foot, on horseback and on a logging railway. Then a plane takes him to Bari and a ship to Vis."
+  },
+  "time": {
+    "start": "1944-05-25",
+    "end": "1944-06-07"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+      "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vis_(island)",
+      "title": "Wikipedia (en): Vis (island)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:yugoslavia",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-05-25T12:00+02:00",
+          "at": [16.3872, 44.3808],
+          "place": "Drvar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-29T12:00+02:00",
+          "at": [16.75, 44.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-03T22:00+02:00",
+          "at": [17.2, 43.97],
+          "place": "Kupres",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-04T00:30+02:00",
+          "at": [16.8667, 41.1253],
+          "place": "Bari",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-06T21:00+02:00",
+          "at": [16.8667, 41.1253],
+          "place": "Bari",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-07T04:00+02:00",
+          "at": [16.18, 43.06],
+          "place": "Vis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Rösselsprung_(1944)",
+              "title": "Wikipedia (en): Operation Rösselsprung (1944)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:raid-on-drvar"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:vis-agreement"
+      }
+    ]
+  }
+}

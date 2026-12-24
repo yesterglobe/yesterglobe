@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-retreat-from-greece",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Rückzug aus Griechenland",
+    "en": "The retreat from Greece"
+  },
+  "summary": {
+    "de": "Von Athen nach Norden, durch das Tal des Vardar nach Skopje: Die Heeresgruppe E räumt das Land, bevor ihr der Weg abgeschnitten wird.",
+    "en": "From Athens north, up the Vardar valley to Skopje: Army Group E leaves the country before its way is cut off."
+  },
+  "time": {
+    "start": "1944-10-12",
+    "end": "1944-11-13"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://el.wikipedia.org/wiki/Απελευθέρωση_της_Αθήνας_(1944)",
+      "title": "Wikipedia (el): Απελευθέρωση της Αθήνας (1944)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece",
+      "title": "Wikipedia (en): Axis occupation of Greece"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "army",
+      "path": [
+        {
+          "t": "1944-10-12T09:15+02:00",
+          "at": [23.7281, 37.9842],
+          "place": "Athen",
+          "sources": [
+            {
+              "url": "https://el.wikipedia.org/wiki/Απελευθέρωση_της_Αθήνας_(1944)",
+              "title": "Wikipedia (el): Απελευθέρωση της Αθήνας (1944)"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-18T12:00+02:00",
+          "at": [22.4311, 38.8972],
+          "place": "Lamia",
+          "sources": [
+            {
+              "url": "https://el.wikipedia.org/wiki/Λαμία",
+              "title": "Wikipedia (el): Λαμία"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-10-23T12:00+02:00",
+          "at": [22.4131, 39.6385],
+          "place": "Larisa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Larissa",
+              "title": "Wikipedia (en): Larissa"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-10-30T12:00+01:00",
+          "at": [22.9356, 40.6403],
+          "place": "Thessaloniki",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Thessaloniki",
+              "title": "Wikipedia (en): Thessaloniki"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-11-13T12:00+01:00",
+          "at": [21.4317, 41.9961],
+          "place": "Skopje",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Skopje",
+              "title": "Wikipedia (en): Skopje"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-greece-1944"
+      }
+    ]
+  }
+}

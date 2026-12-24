@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-tirana",
+  "kind": "event.battle",
+  "title": {
+    "de": "Tirana ist frei",
+    "en": "Tirana is free"
+  },
+  "summary": {
+    "de": "Fast drei Wochen lang kämpfen albanische Partisanen Haus um Haus um ihre Hauptstadt. In der Nacht zum 17. November ziehen die Deutschen ab.",
+    "en": "For almost three weeks Albanian partisans fight for their capital house by house. In the night to 17 November the Germans withdraw."
+  },
+  "time": {
+    "start": "1944-10-28",
+    "end": "1944-11-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q30089848",
+    "wikipedia": {
+      "en": "Liberation of Tirana"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Tirana",
+      "title": "Wikipedia (en): Liberation of Tirana"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.8181, 41.3283],
+      "name": {
+        "de": "Tirana, Albanien",
+        "en": "Tirana, Albania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:albania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Italien hatte Albanien 1939 besetzt, 1943 kamen die Deutschen. Dagegen kämpften Partisanen, geführt von den Kommunisten Enver Hoxha und Mehmet Shehu.\n\nEnde Oktober 1944 drangen ihre Brigaden in Tirana ein. Britische Flugzeuge halfen ihnen. Gekämpft wurde an der Bank, am Rathaus und um die Ministerien.\n\nIn der Nacht zum 17. November brachen die letzten deutschen Truppen aus und zogen nach Norden ab. 127 Partisanen waren gefallen. Ende November war das ganze Land frei.",
+        "en": "Italy had occupied Albania in 1939, and in 1943 the Germans came. Partisans fought against them, led by the communists Enver Hoxha and Mehmet Shehu.\n\nAt the end of October 1944 their brigades pushed into Tirana. British aircraft helped them. There was fighting at the bank, at the town hall and around the ministries.\n\nIn the night to 17 November the last German troops broke out and withdrew to the north. 127 partisans had been killed. At the end of November the whole country was free."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tirana Albania 1944-11-20.jpg",
+        "caption": {
+          "de": "Partisanen marschieren durch Tirana, 20. November 1944.",
+          "en": "Partisans march through Tirana, 20 November 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:albania",
+        "best": 127
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-albania-1944"
+      }
+    ]
+  }
+}

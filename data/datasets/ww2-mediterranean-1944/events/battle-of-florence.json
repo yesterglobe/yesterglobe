@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-florence",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Florenz befreit sich",
+    "en": "Florence frees itself"
+  },
+  "summary": {
+    "de": "Die Deutschen sprengen alle Brücken außer dem Ponte Vecchio. Dann läutet eine alte Glocke, und die Stadt erhebt sich.",
+    "en": "The Germans blow up every bridge except the Ponte Vecchio. Then an old bell rings, and the city rises up."
+  },
+  "time": {
+    "start": "1944-08-04",
+    "end": "1944-09-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q87463786"
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Battaglia_di_Firenze",
+      "title": "Wikipedia (it): Battaglia di Firenze"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Cassino/USA-MTO-Cassino-15.html",
+      "title": "Ernest F. Fisher Jr.: Cassino to the Alps, 1977",
+      "locator": "ch. 15"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.2542, 43.7714],
+      "name": {
+        "de": "Florenz, Italien",
+        "en": "Florence, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italian-social-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Anfang August 1944 standen die Alliierten südlich von Florenz. In der Nacht sprengten die Deutschen die Brücken über den Arno. Nur den Ponte Vecchio ließen sie stehen. Um ihn zu versperren, sprengten sie die alten Häuser an seinen beiden Enden.\n\nAm 11. August um sechs Uhr früh läutete die Martinella, die Glocke im Palazzo Vecchio. Es war das Zeichen zum Aufstand. Partisanen kämpften Straße für Straße. Von den Dächern schossen junge Faschisten auf Soldaten und auf Menschen, die nur Wasser holen wollten.\n\nErst am 1. September war die Stadt ganz frei. 205 Partisanen waren gefallen.",
+        "en": "At the beginning of August 1944 the Allies stood south of Florence. During the night the Germans blew up the bridges over the Arno. Only the Ponte Vecchio was left standing. To block it, they blew up the old houses at both its ends.\n\nOn 11 August at six in the morning the Martinella rang, the bell of the Palazzo Vecchio. It was the signal for the uprising. Partisans fought street by street. From the rooftops young fascists shot at soldiers and at people who only wanted to fetch water.\n\nOnly on 1 September was the whole city free. 205 partisans had been killed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "11 agosto 1944 liberazione di Firenze.png",
+        "caption": {
+          "de": "„Florentiner!“ Mit diesem Plakat übernimmt das Befreiungskomitee am 11. August 1944 die Stadt.",
+          "en": "“Florentines!” With this poster the liberation committee takes over the city on 11 August 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Alleati 01.jpg",
+        "caption": {
+          "de": "Alliierte Soldaten in der Nähe von Florenz, 1944.",
+          "en": "Allied soldiers near Florence, 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 205,
+        "note": {
+          "de": "Partisanen.",
+          "en": "Partisans."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1944"
+      }
+    ]
+  }
+}

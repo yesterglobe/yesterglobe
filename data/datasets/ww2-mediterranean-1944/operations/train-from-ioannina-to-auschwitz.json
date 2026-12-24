@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:train-from-ioannina-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Weg der Juden von Ioannina",
+    "en": "The journey of the Jews of Ioannina"
+  },
+  "summary": {
+    "de": "1870 Menschen werden nach Auschwitz gebracht und fast alle dort ermordet. Auf der Karte ist nur die Richtung gezeigt.",
+    "en": "1,870 people are taken to Auschwitz, and almost all of them are murdered there. The map shows only the direction."
+  },
+  "time": {
+    "start": "1944-03-25",
+    "end": "1944-04-11"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ioannina",
+      "title": "Wikipedia (en): Ioannina"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece",
+      "title": "Wikipedia (en): The Holocaust in Greece"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-03-25T10:00+02:00",
+          "at": [20.8522, 39.6636],
+          "place": "Ioannina",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ioannina",
+              "title": "Wikipedia (en): Ioannina"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-04-11T12:00+02:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ioannina",
+              "title": "Wikipedia (en): Ioannina"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportation-of-the-jews-of-ioannina"
+      }
+    ]
+  }
+}

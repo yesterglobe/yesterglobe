@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:balvano-train-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Zug im Tunnel von Balvano",
+    "en": "The train in the Balvano tunnel"
+  },
+  "summary": {
+    "de": "Hungernde fahren auf einem Güterzug in die Berge, um Essen zu besorgen. In einem Tunnel bleibt er stehen. Der Rauch tötet Hunderte.",
+    "en": "Hungry people ride a goods train into the mountains to find food. It gets stuck in a tunnel. The smoke kills hundreds."
+  },
+  "time": "1944-03-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1059024",
+    "wikipedia": {
+      "de": "Eisenbahnunfall von Balvano",
+      "en": "Balvano train disaster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Disastro_di_Balvano",
+      "title": "Wikipedia (it): Disastro di Balvano"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.5019, 40.6693],
+      "name": {
+        "de": "Balvano, Süditalien",
+        "en": "Balvano, southern Italy"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Der Krieg hatte den Süden Italiens arm gemacht. In den Bergdörfern hofften die Menschen, noch Lebensmittel zu bekommen. So stiegen etwa 600 von ihnen zwischen Neapel und Salerno auf den Güterzug 8017, viele davon Frauen.\n\nDer Zug hatte 47 Wagen und zwei Dampflokomotiven. Nachts um eins rutschten in einem engen, steilen Tunnel die Räder durch. 800 Meter hinter der Einfahrt blieb er stehen. Die Lokomotiven stießen weiter Rauch aus, und mit ihm Kohlenmonoxid.\n\nDie meisten Menschen schliefen gerade. Sie wachten nicht mehr auf.",
+        "en": "The war had made the south of Italy poor. In the mountain villages people hoped they could still get food. So about 600 of them climbed onto goods train 8017 between Naples and Salerno, many of them women.\n\nThe train had 47 cars and two steam engines. At one o’clock at night the wheels lost their grip in a narrow, steep tunnel. It stopped 800 metres behind the entrance. The engines went on giving off smoke, and with it carbon monoxide.\n\nMost of the people were asleep. They did not wake up again."
+      },
+      "significance": {
+        "de": "Es ist bis heute das schwerste Zugunglück Italiens. Die Alliierten verschwiegen es, bis der Krieg vorbei war.",
+        "en": "It is still the worst train accident in Italy. The Allies kept it secret until the war was over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Balvano-Ricigliano railway station (1944).jpg",
+        "caption": {
+          "de": "Der Bahnhof Balvano-Ricigliano, 1944. Hier hielt der Zug zum letzten Mal.",
+          "en": "Balvano-Ricigliano station, 1944. The train made its last stop here."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 517,
+        "high": 600,
+        "note": {
+          "de": "Die Regierung zählte 517 Tote, andere sprechen von mehr als 600.",
+          "en": "The government counted 517 dead, others speak of more than 600."
+        }
+      }
+    ]
+  }
+}

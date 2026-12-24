@@ -476,6 +476,36 @@ describe('fronts', () => {
     expect(all.map((record) => winsBack(record, all))).toEqual([false, true, false, false]);
   });
 
+  it('takes whoever holds the land when a chapter begins for the occupier', () => {
+    const land = (actor: string, against: string, day: string, taken: string, north: number) =>
+      campaign({
+        actor,
+        against: [against],
+        theatre: {
+          dataset: 'test',
+          entities: ['land'],
+          at: '1939-09-01',
+          bbox: [10, 50, 14, north],
+        },
+        origin: [
+          {
+            t: day,
+            line: [
+              [10, 50],
+              [10, 53],
+            ],
+          },
+        ],
+        anchors: [11, 12, 13].map((x) => ({ place: `${x}`, at: [x, 51.5], t: taken })),
+      });
+    // The one who came as an enemy at first is an ally of the country in the next chapter.
+    const invasion = land('state:ally', 'state:land', '1939-09-01', '1939-09-05', 53);
+    const occupation = land('state:invader', 'state:land', '1939-10-01', '1939-09-20', 52.9);
+    const liberation = land('state:ally', 'state:invader', '1939-10-02', '1939-10-08', 52.9);
+    const all = [invasion, occupation, liberation];
+    expect(all.map((record) => winsBack(record, all))).toEqual([false, false, true]);
+  });
+
   it('leaves no island ahead of the line', () => {
     // From the left, one day per cell; the dip in the middle row would fall on day 1.
     const days = Float64Array.from([0, 1, 2, 3, 4, 0, 1, 2, 1, 4, 0, 1, 2, 3, 4]);
@@ -580,6 +610,10 @@ describe('the campaigns of 1939 to 1944', () => {
     ['ww2-italy-1943/operations/allied-front-in-sicily-1943', 60, 0.95, 0.99],
     ['ww2-italy-1943/operations/german-occupation-of-italy-1943', 12, 0.95, 0.99],
     ['ww2-italy-1943/operations/allied-front-in-italy-1943', 50, 0.8, 0.95],
+    ['ww2-mediterranean-1944/operations/allied-front-in-italy-1944', 140, 0.78, 0.96],
+    ['ww2-mediterranean-1944/operations/liberation-of-greece-1944', 20, 0.95, 0.99],
+    ['ww2-mediterranean-1944/operations/liberation-of-albania-1944', 4, 0.99, 0.99],
+    ['ww2-mediterranean-1944/operations/advance-along-the-adriatic-1944', 12, 0.75, 0.99],
     ['ww2-italy-1940/operations/british-front-in-libya-1940', 8, 0.8, 0.85],
     ['ww2-spring-1941/operations/axis-front-in-libya-1941', 8, 0.8, 0.85],
     ['ww2-mediterranean-1942/operations/british-front-in-libya-1941', 8, 0.8, 0.85],

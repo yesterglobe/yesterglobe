@@ -26,7 +26,7 @@ Yesterglobe gehört niemandem allein. Jede Angabe im Atlas steht in einer kleine
 
 - **Zweite Quellen.** Viele Einträge zu 1939 und die meisten Meilensteine stützen sich bisher nur auf Wikipedia. Wer Fachbücher zur Hand hat, kann hier am meisten bewirken.
 - **Meilensteine mit eigenem Text.** Zu Erfindungen wie der Batterie oder der Glühlampe gibt es bisher nur einen Satz.
-- **Weitere Themen.** Bisher sind Rom, der Überfall auf Polen, der Kampf um Norwegen, der Krieg im Westen 1940, die Luftschlacht um England, Italiens Krieg in Afrika und Griechenland, das Frühjahr 1941 auf dem Balkan, der Krieg im Pazifik bis Guadalcanal, der Krieg im Osten bis Januar 1945, der Krieg in Nordafrika, Italien und das Mittelmeer 1943, der Westen von der Normandie bis zu den Ardennen 1944 und die Geschichte Amerikas bis 1877 ausgearbeitet. Die Geschichte Afrikas und Asiens fehlt sonst noch fast ganz.
+- **Weitere Themen.** Bisher sind Rom, der Überfall auf Polen, der Kampf um Norwegen, der Krieg im Westen 1940, die Luftschlacht um England, Italiens Krieg in Afrika und Griechenland, das Frühjahr 1941 auf dem Balkan, der Krieg im Pazifik bis Guadalcanal, der Krieg im Osten bis Januar 1945, der Krieg in Nordafrika, Italien und das Mittelmeer 1943, der Westen von der Normandie bis zu den Ardennen 1944, Italien, Griechenland und die Küste der Adria 1944 und die Geschichte Amerikas bis 1877 ausgearbeitet. Die Geschichte Afrikas und Asiens fehlt sonst noch fast ganz.
 - **Prüfen.** Rund 1.400 Ereignisse kommen automatisch aus Wikidata. Niemand hat sie einzeln angesehen.
 
 Die ganze Liste steht im [Fahrplan](../../roadmap.md). Kleine Aufgaben für den Anfang tragen auf GitHub das Etikett [good first issue](https://github.com/yesterglobe/yesterglobe/labels/good%20first%20issue).
