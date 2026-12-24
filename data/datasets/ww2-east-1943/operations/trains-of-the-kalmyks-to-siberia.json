@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:trains-of-the-kalmyks-to-siberia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Züge der Kalmücken nach Sibirien",
+    "en": "The trains of the Kalmyks to Siberia"
+  },
+  "summary": {
+    "de": "46 Züge bringen ein ganzes Volk im Winter nach Osten. Zwei Wochen dauert die Fahrt im Viehwaggon. Gezeigt ist nur die Richtung.",
+    "en": "In winter 46 trains take a whole people to the east. The journey in cattle wagons lasts two weeks. Only the direction is shown."
+  },
+  "time": {
+    "start": "1943-12-28",
+    "end": "1944-01-12"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Kalmyks",
+      "title": "Wikipedia (en): Deportation of the Kalmyks"
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/Депортация_калмыков",
+      "title": "Wikipedia (ru): Депортация калмыков"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "person",
+      "path": [
+        {
+          "t": "1943-12-28T18:00+03:00",
+          "at": [44.2667, 46.3167],
+          "place": "Elista",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_the_Kalmyks",
+              "title": "Wikipedia (en): Deportation of the Kalmyks"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-01-09T12:00+03:00",
+          "at": [73.3667, 54.9833],
+          "place": "Omsk",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Депортация_калмыков",
+              "title": "Wikipedia (ru): Депортация калмыков"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-01-10T12:00+03:00",
+          "at": [82.95, 55.05],
+          "place": "Nowosibirsk",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Депортация_калмыков",
+              "title": "Wikipedia (ru): Депортация калмыков"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-01-12T12:00+03:00",
+          "at": [92.8719, 56.0089],
+          "place": "Krasnojarsk",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Депортация_калмыков",
+              "title": "Wikipedia (ru): Депортация калмыков"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportation-of-the-kalmyks"
+      }
+    ]
+  }
+}

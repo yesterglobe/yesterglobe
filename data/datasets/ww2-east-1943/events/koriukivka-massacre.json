@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:koriukivka-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Massaker von Korjukiwka",
+    "en": "Koriukivka massacre"
+  },
+  "summary": {
+    "de": "SS und ungarische Soldaten ermorden in zwei Tagen fast alle Bewohner einer ukrainischen Kleinstadt, etwa 6700 Menschen.",
+    "en": "In two days the SS and Hungarian soldiers murder almost all the people of a small Ukrainian town, about 6,700 of them."
+  },
+  "time": {
+    "start": "1943-03-01",
+    "end": "1943-03-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1527609",
+    "wikipedia": {
+      "en": "Koriukivka massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Koriukivka_massacre",
+      "title": "Wikipedia (en): Koriukivka massacre"
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/Корюковская_трагедия",
+      "title": "Wikipedia (ru): Корюковская трагедия"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.2494, 51.7736],
+      "name": {
+        "de": "Korjukiwka, Ukraine",
+        "en": "Koriukivka, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Februar 1943 griffen Partisanen die Besatzer in Korjukiwka an und befreiten Gefangene. Die Rache traf die Bewohner.\n\nAm Morgen des 1. März umstellte eine SS-Einheit die Stadt. Die Menschen wurden in die größten Häuser getrieben, in das Gasthaus und das Theater, und dort erschossen. Andere starben in ihren Wohnungen. Auch Soldaten einer ungarischen Division waren beteiligt. 1290 Häuser brannten nieder.\n\nAm 9. März kamen die Deutschen zurück. Einige alte Leute waren in die Ruinen heimgekehrt, weil sie glaubten, es sei vorbei. Sie wurden lebendig verbrannt.",
+        "en": "At the end of February 1943 partisans attacked the occupiers in Koriukivka and freed prisoners. The revenge fell on the residents.\n\nOn the morning of 1 March an SS unit surrounded the town. People were driven into the largest buildings, the restaurant and the theatre, and shot there. Others died in their homes. Soldiers of a Hungarian division took part too. 1,290 houses burned down.\n\nOn 9 March the Germans came back. Some old people had returned to the ruins because they thought it was over. They were burned alive."
+      },
+      "significance": {
+        "de": "Es war eines der größten Massaker an Dorf- und Stadtbewohnern, die der Hilfe für Partisanen beschuldigt wurden.",
+        "en": "It was one of the largest massacres of villagers and townspeople who were accused of helping partisans."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Меморіал на честь опору населення фашистам в березні 1943 4.jpg",
+        "caption": {
+          "de": "Das Denkmal in Korjukiwka.",
+          "en": "The memorial in Koriukivka."
+        },
+        "credit": "Sallata",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 6700,
+        "high": 7000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

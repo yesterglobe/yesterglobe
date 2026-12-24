@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-smolensk",
+  "kind": "event.battle",
+  "title": {
+    "de": "Smolensk ist wieder frei",
+    "en": "Smolensk is free again"
+  },
+  "summary": {
+    "de": "Nach sieben Wochen erreicht die Rote Armee die Stadt am oberen Dnepr. Vier von fünf Häusern in den Städten der Region sind zerstört.",
+    "en": "After seven weeks the Red Army reaches the city on the upper Dnieper. Four out of five homes in the towns of the region are destroyed."
+  },
+  "time": {
+    "start": "1943-08-07",
+    "end": "1943-10-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q275019",
+    "wikipedia": {
+      "de": "Smolensker Operation",
+      "en": "Smolensk operation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1943)",
+      "title": "Wikipedia (en): Battle of Smolensk (1943)"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 157–169"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.0453, 54.7828],
+      "name": {
+        "de": "Smolensk, Russland",
+        "en": "Smolensk, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1941 hatte Smolensk den Weg nach Moskau versperrt. Nun versperrte es den Weg zurück nach Westen. An manchen Stellen hatten die Deutschen fünf oder sechs Linien hintereinander gebaut.\n\nAm 7. August 1943 griff die Rote Armee an. Sie kam nur langsam voran und verlor in acht Wochen etwa 450.000 Tote, Verwundete und Vermisste. Am Morgen des 25. September war Smolensk frei.\n\nVor der Stadt fanden die Soldaten Gräber mit erschossenen Zivilisten. Danach blieb die Front vor Witebsk und Orscha bis zum Sommer 1944 stehen.",
+        "en": "In 1941 Smolensk had barred the way to Moscow. Now it barred the way back to the west. In some places the Germans had built five or six lines, one behind the other.\n\nOn 7 August 1943 the Red Army attacked. It moved ahead only slowly and lost about 450,000 dead, wounded and missing in eight weeks. On the morning of 25 September Smolensk was free.\n\nOutside the city the soldiers found graves of civilians who had been shot. After that the front stood still before Vitebsk and Orsha until the summer of 1944."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "К родному дому. Брянское направление.jpg",
+        "caption": {
+          "de": "Jelena Salogina geht mit ihren Kindern nach Hause. Im Gebiet Orjol, August 1943.",
+          "en": "Yelena Zalogina walks home with her children. In the Oryol region, August 1943."
+        },
+        "credit": "Yakov Khalip",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 451466
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

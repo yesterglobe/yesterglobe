@@ -1,0 +1,134 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:retreat-from-the-kuban",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Rückzug vom Kuban auf die Krim",
+    "en": "The retreat from the Kuban to Crimea"
+  },
+  "summary": {
+    "de": "Die letzten deutschen und rumänischen Truppen verlassen den Kaukasus. In einem Monat bringen Schiffe sie über die Meerenge von Kertsch.",
+    "en": "The last German and Romanian troops leave the Caucasus. Within a month ships take them across the Strait of Kerch."
+  },
+  "time": {
+    "start": "1943-09-10",
+    "end": "1943-10-09"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+      "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 164"
+    },
+    {
+      "url": "https://ru.wikipedia.org/wiki/Темрюкский_десант",
+      "title": "Wikipedia (ru): Темрюкский десант"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "army",
+      "path": [
+        {
+          "t": "1943-09-10T06:00+03:00",
+          "at": [37.95, 44.95],
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+              "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-21T12:00+03:00",
+          "at": [37.45, 45.05],
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+              "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-27T12:00+03:00",
+          "at": [37.3667, 45.2667],
+          "place": "Temrjuk",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Темрюкский_десант",
+              "title": "Wikipedia (ru): Темрюкский десант"
+            }
+          ]
+        },
+        {
+          "t": "1943-10-02T12:00+03:00",
+          "at": [37.0, 45.3],
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+              "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-10-08T20:00+03:00",
+          "at": [36.75, 45.38],
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+              "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-10-09T06:00+03:00",
+          "at": [36.4711, 45.3619],
+          "place": "Kertsch",
+          "sources": [
+            {
+              "url": "https://ru.wikipedia.org/wiki/Новороссийско-Таманская_операция",
+              "title": "Wikipedia (ru): Новороссийско-Таманская операция"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-at-novorossiysk"
+      }
+    ]
+  }
+}

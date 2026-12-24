@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-kyiv",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kyjiw ist frei",
+    "en": "Kyiv is free"
+  },
+  "summary": {
+    "de": "Heimlich verlegt Watutin eine ganze Panzerarmee in den Wald nördlich der Stadt. Drei Tage nach dem Angriff fahren ihre Panzer durch Kyjiw.",
+    "en": "In secret Vatutin moves a whole tank army into the forest north of the city. Three days after the attack its tanks drive through Kyiv."
+  },
+  "time": {
+    "start": "1943-11-03",
+    "end": "1943-11-13"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700960",
+    "wikipedia": {
+      "de": "Schlacht um Kiew (1943)",
+      "en": "Battle of Kiev (1943)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-9.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 9, p. 184–190"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Kiev",
+      "title": "Wikipedia (en): Second Battle of Kiev"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Kiew_(1943)",
+      "title": "Wikipedia (de): Schlacht um Kiew (1943)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kyiv",
+      "title": "Wikipedia (en): Kyiv"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Kiew",
+      "title": "Wikipedia (de): Kiew"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.5234, 50.4501],
+      "name": {
+        "de": "Kyjiw, Ukraine",
+        "en": "Kyiv, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Oktober 1943 kam die Rote Armee südlich von Kyjiw zweimal nicht voran. Da ließ General Nikolai Watutin die Panzer bei Nacht nach Norden bringen, in einen kleinen Brückenkopf bei dem Dorf Ljutisch. Attrappen und Scheinangriffe täuschten die Deutschen.\n\nAm 3. November brachen sie aus dem Wald hervor. Am Morgen des 6. November war die Stadt frei. Auch eine Brigade aus der Tschechoslowakei kämpfte mit.\n\nVor dem Krieg hatten in Kyjiw 930.000 Menschen gelebt. Nun waren es noch 180.000. Mehr als 120.000 Zivilisten und Gefangene waren in der Stadt ermordet worden.\n\nManstein griff noch einmal an und nahm Schytomyr. Kyjiw erreichte er nicht mehr.",
+        "en": "In October 1943 the Red Army twice got nowhere south of Kyiv. So General Nikolai Vatutin had the tanks taken north by night, into a small bridgehead near the village of Liutizh. Dummies and feint attacks deceived the Germans.\n\nOn 3 November they broke out of the forest. On the morning of 6 November the city was free. A brigade from Czechoslovakia fought too.\n\nBefore the war 930,000 people had lived in Kyiv. Now there were 180,000. More than 120,000 civilians and prisoners had been murdered in the city.\n\nManstein attacked once more and took Zhytomyr. He no longer reached Kyiv."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kiev Kreschatik after liberation November 1943.jpg",
+        "caption": {
+          "de": "Soldaten auf der zerstörten Hauptstraße von Kyjiw, November 1943.",
+          "en": "Soldiers on the destroyed main street of Kyiv, November 1943."
+        },
+        "credit": "Arkady Shaikhet",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "best": 118042,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vom 3. November bis zum 22. Dezember 1943.",
+          "en": "From 3 November to 22 December 1943."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-dnieper"
+      }
+    ]
+  }
+}

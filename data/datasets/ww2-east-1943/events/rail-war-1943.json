@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rail-war-1943",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Schienenkrieg der Partisanen",
+    "en": "The partisans’ war on the railways"
+  },
+  "summary": {
+    "de": "In einer Nacht sprengen sowjetische Partisanen hinter der deutschen Front Tausende Gleise. Züge mit Nachschub bleiben stehen.",
+    "en": "In one night Soviet partisans blow up thousands of rails behind the German front. Trains with supplies come to a halt."
+  },
+  "time": {
+    "start": "1943-08-03",
+    "end": "1943-11-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3918852",
+    "wikipedia": {
+      "en": "Rail War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-7.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 7, p. 140"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Sowjetische_Partisanen",
+      "title": "Wikipedia (de): Sowjetische Partisanen"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Concert",
+      "title": "Wikipedia (en): Operation Concert"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_partisans",
+      "title": "Wikipedia (en): Soviet partisans"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2, 54.0],
+      "name": {
+        "de": "Belarus und Westrussland",
+        "en": "Belarus and western Russia"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hinter der deutschen Front lagen große Wälder und Sümpfe. Dort lebten Partisanen, 1943 etwa 250.000: Soldaten, die sich 1941 versteckt hatten, Bauern, deren Dörfer verbrannt waren, Juden, die aus den Ghettos geflohen waren. Aus Moskau kamen Funkgeräte und Sprengstoff.\n\nIn der Nacht auf den 3. August begann ihr größter Schlag. Allein am 4. August zählte die Heeresgruppe Mitte 4110 Sprengungen an Bahnstrecken. Vom 19. September an folgte die Operation „Konzert“.\n\nDie Besatzer rächten sich an den Dörfern. Auch Partisanen nahmen den Bauern Essen weg und bestraften Dörfer, die sie für untreu hielten.",
+        "en": "Behind the German front there were great forests and swamps. Partisans lived there, about 250,000 in 1943: soldiers who had hidden in 1941, farmers whose villages had been burned, Jews who had fled from the ghettos. Radios and explosives came from Moscow.\n\nIn the night before 3 August their biggest strike began. On 4 August alone Army Group Centre counted 4,110 explosions on railway lines. From 19 September Operation “Concert” followed.\n\nThe occupiers took revenge on the villages. Partisans too took food from the farmers and punished villages that they thought were disloyal."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

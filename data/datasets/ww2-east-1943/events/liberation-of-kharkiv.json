@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-kharkiv",
+  "kind": "event.battle",
+  "title": {
+    "de": "Charkiw ist endgültig frei",
+    "en": "Kharkiv is free for good"
+  },
+  "summary": {
+    "de": "Viermal hat die Stadt den Besitzer gewechselt. Am 23. August 1943 zieht die Rote Armee zum letzten Mal ein.",
+    "en": "The city has changed hands four times. On 23 August 1943 the Red Army marches in for the last time."
+  },
+  "time": {
+    "start": "1943-08-03",
+    "end": "1943-08-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q709484",
+    "wikipedia": {
+      "de": "Belgorod-Charkower Operation",
+      "en": "Belgorod–Kharkov offensive operation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-8.html",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968",
+      "locator": "ch. 8, p. 149–157"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Polkovodets_Rumyantsev",
+      "title": "Wikipedia (en): Operation Polkovodets Rumyantsev"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kharkov_Trial",
+      "title": "Wikipedia (en): Kharkov Trial"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.2304, 49.9935],
+      "name": {
+        "de": "Charkiw, Ukraine",
+        "en": "Kharkiv, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 3. August 1943, drei Wochen nach dem deutschen Angriff bei Kursk, griff die Rote Armee selbst an. Die deutsche Führung hatte geglaubt, ihr Gegner sei noch zu schwach dafür.\n\nUm Charkiw wurde drei Wochen lang gekämpft. Hitler wollte die Stadt halten und erlaubte den Rückzug nur widerwillig. Am 23. August war sie frei.\n\nIm Oktober 1941 besetzt, im Februar 1943 befreit, im März verloren, im August wieder befreit: Für die Menschen war es das vierte Mal in zwei Jahren. In der Umgebung waren nach sowjetischen Angaben mehr als 30.000 Zivilisten ermordet worden.",
+        "en": "On 3 August 1943, three weeks after the German attack near Kursk, the Red Army itself attacked. The German leadership had believed that its opponent was still too weak for that.\n\nThere was fighting around Kharkiv for three weeks. Hitler wanted to hold the city and allowed the retreat only grudgingly. On 23 August it was free.\n\nOccupied in October 1941, freed in February 1943, lost in March, freed again in August: for the people it was the fourth time in two years. According to Soviet figures more than 30,000 civilians had been murdered in the region."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Churchill Mk IV Charkov červenec 1943.jpg",
+        "caption": {
+          "de": "Ein Panzer aus Großbritannien im Dienst der Roten Armee in Charkiw, 1943.",
+          "en": "A tank from Britain in the service of the Red Army in Kharkiv, 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "low": 177586,
+        "high": 255566,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-kursk"
+      }
+    ]
+  }
+}
