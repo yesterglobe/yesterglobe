@@ -274,6 +274,32 @@ describe('fronts', () => {
     expect(chapterOf(first, [first, elsewhere]).passes).toBe(false);
   });
 
+  it('does not count on where another front of the same country ended elsewhere', () => {
+    const chapter = (t: string, heldUntil: string, west: number, east: number) =>
+      campaign({
+        theatre: {
+          dataset: 'test',
+          entities: ['land'],
+          at: '1939-09-01',
+          bbox: [west, 50, east, 53],
+        },
+        origin: [
+          {
+            t,
+            line: [
+              [west, 50],
+              [west, 53],
+            ],
+          },
+        ],
+        heldUntil,
+      });
+    const east = chapter('1944-07-17', '1945-01-12', 18, 24);
+    const west = chapter('1945-01-12', '1945-05-09', 6, 16);
+    expect(chapterOf(west, [east, west]).since).toBe(parseDate('1945-01-12').earliest);
+    expect(chapterOf(east, [east, west]).passes).toBe(false);
+  });
+
   it('gets more columns in a wide theatre, so that the line stays as fine', () => {
     const cell = (bbox: number[]) => {
       const theatre = { dataset: 'test', entities: ['land'], at: '1939-09-01', bbox };
