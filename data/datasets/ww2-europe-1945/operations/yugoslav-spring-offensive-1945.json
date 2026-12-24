@@ -1,0 +1,438 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:yugoslav-spring-offensive-1945",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die letzte Offensive in Jugoslawien",
+    "en": "The last offensive in Yugoslavia"
+  },
+  "summary": {
+    "de": "Am 20. März 1945 beginnt die Jugoslawische Armee ihre letzte Offensive. Am 6. April ist sie in Sarajevo, am 1. Mai in Triest, am 8. Mai in Zagreb.",
+    "en": "On 20 March 1945 the Yugoslav army begins its last offensive. On 6 April it is in Sarajevo, on 1 May in Trieste, on 8 May in Zagreb."
+  },
+  "time": {
+    "start": "1945-03-20",
+    "end": "1945-05-15"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia",
+      "title": "Wikipedia (en): World War II in Yugoslavia"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+      "title": "Wikipedia (sr): Сремски фронт"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Сарајевска_операција",
+      "title": "Wikipedia (sr): Сарајевска операција"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+      "title": "Wikipedia (sr): Личко-приморска операција"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Тршћанска_операција",
+      "title": "Wikipedia (sr): Тршћанска операција"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Race_for_Trieste",
+      "title": "Wikipedia (en): Race for Trieste"
+    },
+    {
+      "url": "https://www.openhistoricalmap.org/",
+      "title": "OpenHistoricalMap (CC0), dataset borders-europe-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:yugoslavia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:yugoslavia",
+      "against": ["state:german-reich", "state:independent-state-of-croatia"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["croatia", "german-reich"],
+        "at": "1945-03-20",
+        "bbox": [13.3, 41.7, 20.6, 46.95]
+      },
+      "origin": [
+        {
+          "t": "1945-03-20",
+          "line": [
+            [14.9, 44.45],
+            [15.5, 44.4],
+            [16.0, 44.25],
+            [16.4, 44.25],
+            [17.1, 44.1],
+            [17.3, 43.75],
+            [17.75, 43.45],
+            [18.2, 43.4],
+            [18.7, 43.6]
+          ]
+        },
+        {
+          "t": "1945-03-20",
+          "line": [[19.1, 43.75], [19.12, 44.1], [19.2, 44.5], [19.05, 44.85]]
+        },
+        {
+          "t": "1945-04-12",
+          "line": [
+            [19.0, 44.86],
+            [19.05, 44.98],
+            [19.08, 45.07],
+            [19.22, 45.16],
+            [19.28, 45.25],
+            [19.0, 45.35]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1945-03-28",
+          "at": [15.8692, 44.8147],
+          "place": "Bihać",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-04",
+          "at": [15.375, 44.546],
+          "place": "Gospić",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-06",
+          "at": [15.2333, 44.8667],
+          "place": "Otočac",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-06",
+          "at": [18.4131, 43.8564],
+          "place": "Sarajevo",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сарајевска_операција",
+              "title": "Wikipedia (sr): Сарајевска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-10",
+          "at": [15.225, 45.266],
+          "place": "Ogulin",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-12",
+          "at": [14.7611, 44.7561],
+          "place": "Rab",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-13",
+          "at": [18.8011, 45.2911],
+          "place": "Vinkovci",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-14",
+          "at": [18.6944, 45.5556],
+          "place": "Osijek",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-14",
+          "at": [18.7, 45.07],
+          "place": "Županja",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-15",
+          "at": [14.692, 45.177],
+          "place": "Crikvenica",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+              "title": "Wikipedia (sr): Личко-приморска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-17",
+          "at": [18.0844, 44.7314],
+          "place": "Doboj",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Добој",
+              "title": "Wikipedia (sr): Добој"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-20",
+          "at": [18.015, 45.16],
+          "place": "Slavonski Brod",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-22",
+          "at": [17.1925, 44.7725],
+          "place": "Banja Luka",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Бања_Лука",
+              "title": "Wikipedia (sr): Бања Лука"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-28",
+          "at": [14.246, 45.567],
+          "place": "Ilirska Bistrica",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Тршћанска_операција",
+              "title": "Wikipedia (sr): Тршћанска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-29",
+          "at": [13.97, 45.684],
+          "place": "Divača",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Тршћанска_операција",
+              "title": "Wikipedia (sr): Тршћанска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-01",
+          "at": [13.7703, 45.6503],
+          "place": "Trieste",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 2 May 1945"
+            },
+            {
+              "url": "https://sr.wikipedia.org/wiki/Тршћанска_операција",
+              "title": "Wikipedia (sr): Тршћанска операција"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-03",
+          "at": [14.4411, 45.3272],
+          "place": "Rijeka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rijeka",
+              "title": "Wikipedia (en): Rijeka"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-04",
+          "at": [16.8333, 45.9],
+          "place": "Bjelovar",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Бјеловар",
+              "title": "Wikipedia (sr): Бјеловар"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-05",
+          "at": [13.8456, 44.8703],
+          "place": "Pula",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Пула",
+              "title": "Wikipedia (sr): Пула"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-08",
+          "at": [15.9775, 45.8131],
+          "place": "Zagreb",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Загреб",
+              "title": "Wikipedia (sr): Загреб"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-09",
+          "at": [14.5061, 46.0514],
+          "place": "Ljubljana",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ljubljana",
+              "title": "Wikipedia (en): Ljubljana"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-09",
+          "at": [15.6456, 46.5575],
+          "place": "Maribor",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Марибор",
+              "title": "Wikipedia (sr): Марибор"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-10",
+          "at": [15.2675, 46.2358],
+          "place": "Celje",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bleiburg_repatriations",
+              "title": "Wikipedia (en): Bleiburg repatriations"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1945-03-20",
+          "until": "1945-04-11",
+          "line": [[19.0, 44.86], [19.08, 45.07], [19.22, 45.16], [19.28, 45.25], [19.0, 45.35]],
+          "note": {
+            "de": "An der Syrmischen Front, bis zum Durchbruch vom 12. April 1945.",
+            "en": "On the Syrmian Front, until the breakthrough of 12 April 1945."
+          },
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Syrmian_Front",
+              "title": "Wikipedia (en): Syrmian Front"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [12.9, 44.2],
+        [13.2, 44.8],
+        [13.35, 45.3],
+        [13.53, 45.72],
+        [13.56, 45.83],
+        [13.55, 45.93],
+        [13.6, 46.0],
+        [13.58, 46.12],
+        [13.5, 46.25],
+        [13.6, 46.4],
+        [13.714, 46.523],
+        [13.795, 46.505],
+        [13.912, 46.521],
+        [14.007, 46.481],
+        [14.051, 46.493],
+        [14.121, 46.477],
+        [14.169, 46.433],
+        [14.43, 46.447],
+        [14.492, 46.413],
+        [14.522, 46.427],
+        [14.565, 46.373],
+        [14.596, 46.437],
+        [14.675, 46.451],
+        [14.715, 46.5],
+        [14.819, 46.509],
+        [14.88, 46.611],
+        [14.919, 46.602],
+        [14.956, 46.633],
+        [14.979, 46.601],
+        [15.041, 46.652],
+        [15.145, 46.66],
+        [15.236, 46.639],
+        [15.42, 46.655],
+        [15.462, 46.615],
+        [15.502, 46.614],
+        [15.595, 46.69],
+        [15.63, 46.68],
+        [15.65, 46.706],
+        [15.768, 46.699],
+        [15.838, 46.722],
+        [16.038, 46.656],
+        [16.03, 46.712],
+        [15.988, 46.741],
+        [15.985, 46.827],
+        [16.114, 46.869],
+        [16.6, 46.45],
+        [17.2, 46.0],
+        [18.7, 45.95],
+        [19.3, 45.6]
+      ],
+      "heldUntil": "1945-05-15"
+    }
+  }
+}

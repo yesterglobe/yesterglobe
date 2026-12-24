@@ -1,0 +1,450 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:allied-spring-offensive-in-italy-1945",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die letzte Offensive in Italien",
+    "en": "The last offensive in Italy"
+  },
+  "summary": {
+    "de": "Am 9. April 1945 greifen die Alliierten am Senio an. In drei Wochen erreichen sie die Alpen, am 2. Mai ergeben sich die Deutschen in Italien.",
+    "en": "On 9 April 1945 the Allies attack on the river Senio. In three weeks they reach the Alps, on 2 May the Germans in Italy surrender."
+  },
+  "time": {
+    "start": "1945-04-09",
+    "end": "1945-05-02"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Italy, 9 April – 2 May 1945"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spring_1945_offensive_in_Italy",
+      "title": "Wikipedia (en): Spring 1945 offensive in Italy"
+    },
+    {
+      "url": "https://www.openhistoricalmap.org/",
+      "title": "OpenHistoricalMap (CC0), dataset borders-europe-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:brazil",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:united-states",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["italy"],
+        "at": "1945-05-03",
+        "bbox": [6.6, 37.85, 18.6, 47.2]
+      },
+      "origin": [
+        {
+          "t": "1945-04-09",
+          "line": [[11.76, 44.257], [11.84, 44.33], [11.918, 44.45], [12.087, 44.539]]
+        },
+        {
+          "t": "1945-04-14",
+          "line": [
+            [10.88, 44.186],
+            [11.076, 44.25],
+            [11.11, 44.295],
+            [11.181, 44.3],
+            [11.236, 44.332],
+            [11.306, 44.33],
+            [11.411, 44.35],
+            [11.49, 44.353],
+            [11.501, 44.324],
+            [11.625, 44.299],
+            [11.636, 44.248],
+            [11.688, 44.23]
+          ]
+        },
+        {
+          "t": "1945-04-09",
+          "line": [
+            [10.142, 43.965],
+            [10.144, 43.945],
+            [10.179, 43.99],
+            [10.318, 44.047],
+            [10.377, 44.018],
+            [10.421, 44.032]
+          ]
+        },
+        {
+          "t": "1945-05-02",
+          "line": [
+            [7.05, 45.2],
+            [7.6, 45.95],
+            [8.4, 46.35],
+            [9.3, 46.4],
+            [10.4, 46.75],
+            [11.4, 46.95],
+            [12.2, 46.95],
+            [12.8, 46.62],
+            [13.45, 46.52]
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1945-04-10",
+          "at": [10.1333, 44.0333],
+          "place": "Massa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 10 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-11",
+          "at": [10.1, 44.0792],
+          "place": "Carrara",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 11 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-14",
+          "at": [11.717, 44.353],
+          "place": "Imola",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 14 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-16",
+          "at": [11.636, 44.473],
+          "place": "Medicina",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 16 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-16",
+          "at": [11.111, 44.283],
+          "place": "Vergato",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 16 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-18",
+          "at": [11.836, 44.613],
+          "place": "Argenta",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 18 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-21",
+          "at": [11.3428, 44.4939],
+          "place": "Bologna",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 21 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-22",
+          "at": [10.9167, 45.0333],
+          "place": "San Benedetto Po",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 22 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-23",
+          "at": [11.6175, 44.8392],
+          "place": "Ferrara",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 23 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-24",
+          "at": [10.6333, 44.7],
+          "place": "Reggio Emilia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 24 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-25",
+          "at": [9.967, 44.217],
+          "place": "Aulla",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 25 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-25",
+          "at": [10.328, 44.8015],
+          "place": "Parma",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 25 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-26",
+          "at": [10.9928, 45.4386],
+          "place": "Verona",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 26 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-27",
+          "at": [8.9339, 44.4072],
+          "place": "Genoa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 27 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-28",
+          "at": [8.617, 44.913],
+          "place": "Alessandria",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 28 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-28",
+          "at": [9.7006, 45.0478],
+          "place": "Piacenza",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 28 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-28",
+          "at": [11.55, 45.55],
+          "place": "Vicenza",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 28 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-29",
+          "at": [9.19, 45.4669],
+          "place": "Milan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 29 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-29",
+          "at": [11.8733, 45.4078],
+          "place": "Padua",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 29 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-29",
+          "at": [12.3358, 45.4375],
+          "place": "Venice",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 29 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-30",
+          "at": [12.2456, 45.6658],
+          "place": "Treviso",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 30 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-30",
+          "at": [7.6761, 45.0792],
+          "place": "Turin",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 30 April 1945"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-01",
+          "at": [13.533, 45.805],
+          "place": "Monfalcone",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 1 May 1945"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1945-04-10",
+          "until": "1945-04-13",
+          "line": [
+            [10.766, 44.089],
+            [10.801, 44.098],
+            [10.811, 44.13],
+            [10.88, 44.186],
+            [10.994, 44.22],
+            [11.037, 44.247],
+            [11.076, 44.25],
+            [11.11, 44.295],
+            [11.181, 44.3],
+            [11.236, 44.332],
+            [11.306, 44.33],
+            [11.411, 44.35],
+            [11.49, 44.353],
+            [11.501, 44.324],
+            [11.562, 44.321],
+            [11.625, 44.299],
+            [11.636, 44.248],
+            [11.688, 44.23],
+            [11.76, 44.257]
+          ],
+          "note": {
+            "de": "Im Apennin, bis zum Angriff der Amerikaner am 14. April 1945.",
+            "en": "In the Apennines, until the American attack of 14 April 1945."
+          },
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Italy, 14 April 1945"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [13.9, 41.5],
+        [14.2, 43.2],
+        [13.2, 44.8],
+        [13.35, 45.3],
+        [13.53, 45.72],
+        [13.56, 45.83],
+        [13.55, 45.93],
+        [13.6, 46.0],
+        [13.58, 46.12],
+        [13.5, 46.25],
+        [13.6, 46.4],
+        [13.7, 46.6]
+      ],
+      "heldUntil": "1945-05-09"
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:yugoslav-front-in-march-1945",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Jugoslawien im März 1945",
+    "en": "Yugoslavia in March 1945"
+  },
+  "summary": {
+    "de": "Im März 1945 ist Jugoslawiens Süden frei. In Syrmien, Bosnien und der Lika stehen noch deutsche und kroatische Truppen.",
+    "en": "In March 1945 the south of Yugoslavia is free. In Syrmia, Bosnia and Lika there are still German and Croatian troops."
+  },
+  "time": {
+    "start": "1945-03-20",
+    "end": "1945-03-21"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia",
+      "title": "Wikipedia (en): World War II in Yugoslavia"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+      "title": "Wikipedia (sr): Сремски фронт"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Личко-приморска_операција",
+      "title": "Wikipedia (sr): Личко-приморска операција"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:yugoslavia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "participant"
+      }
+    ],
+    "advance": {
+      "actor": "state:yugoslavia",
+      "against": ["state:german-reich", "state:independent-state-of-croatia"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["croatia", "german-reich"],
+        "at": "1945-03-20",
+        "bbox": [13.3, 41.7, 20.6, 46.95]
+      },
+      "origin": [
+        {
+          "t": "1945-03-20",
+          "line": [[16.3, 43.75], [17.6, 43.0], [18.9, 42.8]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-09-08",
+          "at": [16.4433, 43.1714],
+          "place": "Hvar",
+          "sources": [
+            {
+              "url": "https://sh.wikipedia.org/wiki/26._dalmatinska_divizija",
+              "title": "Wikipedia (sh): 26. dalmatinska divizija"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-05",
+          "at": [18.3461, 42.7119],
+          "place": "Trebinje",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_1944.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе 1944.",
+              "locator": "5. октобар"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-10",
+          "at": [17.0075, 43.8269],
+          "place": "Livno",
+          "sources": [
+            {
+              "url": "https://sh.wikipedia.org/wiki/9._dalmatinska_divizija",
+              "title": "Wikipedia (sh): 9. dalmatinska divizija"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-18",
+          "at": [18.1083, 42.6403],
+          "place": "Dubrovnik",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_1944.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе 1944.",
+              "locator": "18. октобар"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-25",
+          "at": [16.6381, 43.7025],
+          "place": "Sinj",
+          "sources": [
+            {
+              "url": "https://hr.wikipedia.org/wiki/Sinj",
+              "title": "Wikipedia (hr): Sinj"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-26",
+          "at": [16.44, 43.51],
+          "place": "Split",
+          "sources": [
+            {
+              "url": "https://hr.wikipedia.org/wiki/Split",
+              "title": "Wikipedia (hr): Split"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-03",
+          "at": [15.8944, 43.7342],
+          "place": "Šibenik",
+          "sources": [
+            {
+              "url": "https://hr.wikipedia.org/wiki/Šibenik",
+              "title": "Wikipedia (hr): Šibenik"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-13",
+          "at": [18.9247, 42.3894],
+          "place": "Cetinje",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_1944.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе 1944.",
+              "locator": "13. новембар"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-18",
+          "at": [19.3583, 43.3567],
+          "place": "Pljevlja",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_1944.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе 1944.",
+              "locator": "18. новембар"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-24",
+          "at": [18.77, 42.43],
+          "place": "Kotor",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_1944.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе 1944.",
+              "locator": "24. новембар"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-03",
+          "at": [16.1986, 44.0414],
+          "place": "Knin",
+          "sources": [
+            {
+              "url": "https://hr.wikipedia.org/wiki/Knin",
+              "title": "Wikipedia (hr): Knin"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Knin",
+              "title": "Wikipedia (en): Battle of Knin"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-19",
+          "at": [19.2628, 42.4414],
+          "place": "Podgorica",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Podgorica",
+              "title": "Wikipedia (en): Podgorica"
+            }
+          ]
+        },
+        {
+          "t": "1945-01-04",
+          "at": [19.75, 43.04],
+          "place": "Bijelo Polje",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_јануар_1945.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе јануар 1945.",
+              "locator": "4. јануар"
+            }
+          ]
+        },
+        {
+          "t": "1945-01-10",
+          "at": [19.6333, 43.3833],
+          "place": "Prijepolje",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Хронологија_Народноослободилачке_борбе_јануар_1945.",
+              "title": "Wikipedia (sr): Хронологија Народноослободилачке борбе јануар 1945.",
+              "locator": "10. јануар"
+            }
+          ]
+        },
+        {
+          "t": "1945-02-14",
+          "at": [17.8075, 43.3436],
+          "place": "Mostar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia",
+              "title": "Wikipedia (en): World War II in Yugoslavia"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [14.2, 44.55],
+        [14.9, 44.45],
+        [15.5, 44.4],
+        [16.0, 44.25],
+        [16.4, 44.25],
+        [17.1, 44.1],
+        [17.25, 43.75],
+        [17.35, 43.4],
+        [17.55, 43.2],
+        [17.85, 43.12],
+        [18.2, 43.3],
+        [18.7, 43.5],
+        [18.98, 43.53],
+        [18.998, 43.558],
+        [19.043, 43.525],
+        [19.042, 43.503],
+        [19.153, 43.537],
+        [19.251, 43.529],
+        [19.246, 43.592],
+        [19.273, 43.597],
+        [19.264, 43.607],
+        [19.337, 43.589],
+        [19.369, 43.611],
+        [19.402, 43.588],
+        [19.392, 43.574],
+        [19.481, 43.572],
+        [19.511, 43.586],
+        [19.491, 43.596],
+        [19.499, 43.639],
+        [19.604, 43.61],
+        [19.647, 43.576],
+        [19.681, 43.596],
+        [19.721, 43.538],
+        [19.858, 43.513],
+        [20.266, 43.19],
+        [20.135, 43.134],
+        [20.175, 42.948],
+        [19.834, 42.644],
+        [19.834, 42.566],
+        [19.775, 42.582],
+        [19.757, 42.636],
+        [19.727, 42.661],
+        [19.704, 42.656],
+        [19.612, 42.579],
+        [19.616, 42.542],
+        [19.562, 42.514],
+        [19.538, 42.467],
+        [19.426, 42.476],
+        [19.278, 42.4],
+        [19.297, 42.232],
+        [19.282, 42.18],
+        [19.18, 42.048],
+        [19.2, 41.6]
+      ],
+      "heldUntil": "1945-05-15"
+    }
+  }
+}

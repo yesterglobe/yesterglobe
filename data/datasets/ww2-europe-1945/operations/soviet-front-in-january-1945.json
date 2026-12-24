@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-front-in-january-1945",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Ostfront im Januar 1945",
+    "en": "The eastern front in January 1945"
+  },
+  "summary": {
+    "de": "Am Morgen des 12. Januar 1945 steht die Rote Armee am Rand von Ostpreußen, an der Weichsel und vor Budapest.",
+    "en": "On the morning of 12 January 1945 the Red Army stands at the edge of East Prussia, on the Vistula and before Budapest."
+  },
+  "time": {
+    "start": "1945-01-12",
+    "end": "1945-01-13"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-37.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 37",
+      "locator": "German front line, 12 January 1945"
+    },
+    {
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-38.jpg",
+      "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 38",
+      "locator": "German front line, 11 January 1945"
+    },
+    {
+      "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+      "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+      "locator": "Польша"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:german-reich", "state:hungary", "state:slovakia"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["german-reich", "slovakia", "hungary"],
+        "at": "1945-01-12",
+        "bbox": [10.5, 45.0, 26.6, 56.3]
+      },
+      "origin": [
+        {
+          "t": "1945-01-12",
+          "line": [[23.4, 53.6], [22.9, 51.4], [22.4, 50.2], [21.6, 47.9], [19.6, 46.4]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-07-22",
+          "at": [23.4833, 51.1333],
+          "place": "Chełm",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ХЕЛМ"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-24",
+          "at": [22.5667, 51.25],
+          "place": "Lublin",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЛЮБЛИН"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-31",
+          "at": [22.2833, 52.1833],
+          "place": "Siedlce",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕДЛЕЦ (СЕДЛЬЦЕ)"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-02",
+          "at": [22, 50.0333],
+          "place": "Rzeszów",
+          "sources": [
+            {
+              "url": "https://pl.wikipedia.org/wiki/Rzeszów",
+              "title": "Wikipedia (pl): Rzeszów"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-18",
+          "at": [21.75, 50.6833],
+          "place": "Sandomierz",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "САНДОМИР"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-06",
+          "at": [21.5667, 53.0667],
+          "place": "Ostrołęka",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/9-poland.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ОСТРОЛЕНКА"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-10",
+          "at": [19.6656, 46.1003],
+          "place": "Subotica",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Суботица",
+              "title": "Wikipedia (sr): Суботица"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-11",
+          "at": [20.1667, 46.25],
+          "place": "Szeged",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СЕГЕД"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-20",
+          "at": [21.6392, 47.53],
+          "place": "Debrecen",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ДЕБРЕЦЕН"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-04",
+          "at": [20.1764, 47.1747],
+          "place": "Szolnok",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "СОЛЬНОК"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-26",
+          "at": [18.6797, 45.9958],
+          "place": "Mohács",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МОХАЧ"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-29",
+          "at": [18.2331, 46.0708],
+          "place": "Pécs",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ПЕЧ"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-30",
+          "at": [20.3747, 47.8989],
+          "place": "Eger",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "ЭГЕР"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [17.7833, 46.3667],
+          "place": "Kaposvár",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "КАПОШВАР"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-03",
+          "at": [20.7833, 48.1],
+          "place": "Miskolc",
+          "sources": [
+            {
+              "url": "https://www.soldat.ru/spravka/freedom/4-hungary.html",
+              "title": "М. Л. Дударенко, Ю. Г. Перечнев, В. Т. Елисеев и др.: Освобождение городов. Справочник по освобождению городов в период Великой Отечественной войны 1941–1945, 1985",
+              "locator": "МИШКОЛЬЦ"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [20.4, 56.25],
+        [21.0, 55.95],
+        [21.2, 55.82],
+        [21.21, 55.7],
+        [21.1, 55.6],
+        [21.1, 55.4],
+        [21.348, 55.226],
+        [21.61, 55.111],
+        [21.949, 55.021],
+        [22.334, 54.985],
+        [22.673, 55.022],
+        [22.792, 54.946],
+        [22.783, 54.835],
+        [22.554, 54.701],
+        [22.343, 54.4],
+        [22.426, 54.231],
+        [22.649, 54.087],
+        [22.91, 53.885],
+        [22.909, 53.663],
+        [22.737, 53.474],
+        [22.503, 53.397],
+        [22.381, 53.234],
+        [22.254, 53.126],
+        [22.032, 53.231],
+        [21.848, 53.246],
+        [21.612, 53.167],
+        [21.371, 52.978],
+        [21.087, 52.882],
+        [20.981, 52.514],
+        [20.91, 52.35],
+        [21.226, 51.823],
+        [21.305, 51.618],
+        [21.527, 51.609],
+        [21.829, 51.51],
+        [21.83, 51.263],
+        [21.754, 51.045],
+        [21.782, 50.825],
+        [21.65, 50.773],
+        [21.348, 50.763],
+        [21.177, 50.809],
+        [21.041, 50.702],
+        [21.036, 50.593],
+        [20.946, 50.512],
+        [21.068, 50.346],
+        [21.233, 50.235],
+        [21.351, 50.069],
+        [21.551, 49.902],
+        [21.58, 49.711],
+        [21.522, 49.467],
+        [21.698, 49.083],
+        [21.685, 48.92],
+        [21.559, 48.842],
+        [21.535, 48.734],
+        [21.222, 48.604],
+        [20.9, 48.636],
+        [20.57, 48.586],
+        [20.331, 48.406],
+        [19.88, 48.32],
+        [19.746, 48.22],
+        [19.64, 48.17],
+        [19.508, 48.144],
+        [19.223, 48.207],
+        [18.988, 48.191],
+        [18.886, 48.294],
+        [18.756, 48.329],
+        [18.627, 48.381],
+        [18.547, 48.21],
+        [18.66, 48.073],
+        [18.649, 47.936],
+        [18.587, 47.833],
+        [18.659, 47.792],
+        [18.417, 47.747],
+        [18.366, 47.66],
+        [18.402, 47.574],
+        [18.29, 47.469],
+        [18.265, 47.382],
+        [18.317, 47.312],
+        [18.292, 47.207],
+        [18.168, 47.013],
+        [17.371, 46.72],
+        [17.372, 46.684],
+        [17.424, 46.613],
+        [17.393, 46.487],
+        [17.479, 46.435],
+        [17.458, 46.327],
+        [17.337, 46.235],
+        [17.317, 46.108],
+        [17.1, 45.9],
+        [17.3, 45.2]
+      ],
+      "heldUntil": "1945-05-09",
+      "pockets": [
+        {
+          "place": "Budapest",
+          "at": [19.06, 47.5],
+          "radiusKm": 14,
+          "encircled": "1944-12-26",
+          "fell": "1945-02-13",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Budapest",
+              "title": "Wikipedia (en): Siege of Budapest"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-38.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 38",
+              "locator": "German front line, 6 January 1945"
+            }
+          ]
+        },
+        {
+          "place": "Klaipėda",
+          "at": [21.17, 55.72],
+          "radiusKm": 11,
+          "encircled": "1944-10-10",
+          "fell": "1945-01-28",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Klaipėda",
+              "title": "Wikipedia (en): Klaipėda",
+              "locator": "World War II"
+            },
+            {
+              "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/maps/USA-EF-Defeat-37.jpg",
+              "title": "Earl F. Ziemke: Stalingrad to Berlin: The German Defeat in the East, 1968, map 37",
+              "locator": "German front line, 12 January 1945"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
