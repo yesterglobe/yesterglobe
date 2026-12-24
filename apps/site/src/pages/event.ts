@@ -18,8 +18,10 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
   const known = knownName(record, locale);
   const when = formatSpan(time, locale);
   const where = tr(place?.name, locale);
-  const lead = tr(narrative?.significance, locale);
-  const text = tr(narrative?.body, locale) || tr(record.summary, locale);
+  // The text goes on where the summary ends, so both are needed.
+  const story = tr(narrative?.body, locale);
+  const summary = tr(record.summary, locale);
+  const lead = story && summary;
   const moment = time.start.earliest;
   const body: string[] = [];
   const maps = new Map<string, () => string>();
@@ -35,7 +37,8 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
       body.push(`![${plain(caption)}](${path}.svg "${mapCredit(library, moment, locale)}")`);
     }
   }
-  body.push(paragraphs(text));
+  body.push(paragraphs(story || summary));
+  if (narrative?.significance) body.push(plain(tr(narrative.significance, locale)));
   if (narrative?.note) body.push(`> ${plain(tr(narrative.note, locale))}`);
 
   const picture = media?.find((m) => m.type === 'image');

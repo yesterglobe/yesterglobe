@@ -30,7 +30,7 @@ export interface Page {
   heading: string;
   /** One line under the heading, in Markdown: kind, date, place. */
   meta?: string;
-  /** Why it matters, in one or two sentences. Markdown. */
+  /** What it is about, in one or two sentences. Markdown. */
   lead?: string;
   body: string;
   actions?: Link[];

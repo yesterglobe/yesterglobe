@@ -67,7 +67,8 @@ Editors such as Visual Studio Code know all fields through the line `$schema` an
 
 - Your own words, short sentences, no jargon without an explanation.
 - German and English say the same. If you lack one language, say so in the pull request. We will help.
-- Two paragraphs are enough: what happened, and what followed from it.
+- `summary` stands above the text and says in one or two sentences what happened. The text goes on from there.
+- Two paragraphs are enough: how it happened, and what followed from it.
 - `significance` says in one sentence why it mattered.
 
 ## 6. Pictures

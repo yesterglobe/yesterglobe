@@ -80,8 +80,7 @@ export function topicPage(library: Library, id: string, locale: Locale): Page | 
     const heading = groupOf(id, summary.start, locale);
     if (heading !== last) body.push(`### ${heading}`);
     last = heading;
-    const text =
-      tr(record.components.narrative?.significance, locale) || tr(record.summary, locale);
+    const text = tr(record.summary, locale);
     body.push(
       `**[${plain(tr(record.title, locale))}](/${locale}/${path})** · ${formatSpan(time, locale)}${text ? `: ${plain(text)}` : ''}`,
     );

@@ -67,7 +67,8 @@ Editoren wie Visual Studio Code kennen durch die Zeile `$schema` alle Felder und
 
 - Eigene Worte, kurze Sätze, keine Fachbegriffe ohne Erklärung.
 - Deutsch und Englisch sagen dasselbe. Wenn dir eine Sprache fehlt, sag es im Pull Request. Wir helfen.
-- Zwei Absätze reichen: was geschah, und was daraus folgte.
+- `summary` steht über dem Text und sagt in einem oder zwei Sätzen, was geschah. Der Text erzählt von dort weiter.
+- Zwei Absätze genügen: wie es dazu kam, und was daraus folgte.
 - Unter `significance` steht in einem Satz, warum es wichtig war.
 
 ## 6. Bilder
