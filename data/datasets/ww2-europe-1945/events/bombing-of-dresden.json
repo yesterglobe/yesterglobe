@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-dresden",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Zerstörung Dresdens",
+    "en": "The destruction of Dresden"
+  },
+  "summary": {
+    "de": "In zwei Tagen im Februar 1945 verbrennt die Innenstadt von Dresden. Bis zu 25.000 Menschen sterben. Die Nazis erfinden sofort höhere Zahlen.",
+    "en": "Within two days in February 1945 the centre of Dresden burns. Up to 25,000 people die. The Nazis immediately invent higher figures."
+  },
+  "time": {
+    "start": "1945-02-13",
+    "end": "1945-02-15"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q152142",
+    "wikipedia": {
+      "de": "Luftangriffe auf Dresden",
+      "en": "Bombing of Dresden"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Dresden",
+      "title": "Wikipedia (en): Bombing of Dresden"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Dresden",
+      "title": "Wikipedia (de): Luftangriffe auf Dresden"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.74, 51.05],
+      "name": {
+        "de": "Dresden",
+        "en": "Dresden"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Dresden war bis dahin kaum getroffen worden. In der Stadt waren viele Flüchtlinge aus Schlesien. Bunker gab es fast keine.\n\nAm Abend des 13. Februar kamen britische Bomber, drei Stunden später die zweite Welle. Tausende Feuer wuchsen zu einem Sturm zusammen, der den Menschen in den Kellern die Luft nahm. Am nächsten Mittag griffen die Amerikaner an. Am 15. Februar stürzte die ausgebrannte Frauenkirche ein.\n\nDie Alliierten wollten Bahnhöfe und Verkehr treffen und die Front im Osten entlasten. Ob es dafür nötig war, die ganze Innenstadt zu verbrennen, wird bis heute gestritten.",
+        "en": "Until then Dresden had hardly been hit. In the city were many refugees from Silesia. There were almost no public shelters.\n\nOn the evening of 13 February British bombers came, three hours later the second wave. Thousands of fires grew together into a storm that took the air from people in the cellars. The next midday the Americans attacked. On 15 February the burned-out Frauenkirche collapsed.\n\nThe Allies wanted to hit stations and traffic and to relieve the front in the east. Whether it was necessary for this to burn down the whole centre is argued about to this day."
+      },
+      "significance": {
+        "de": "Goebbels ließ von 200.000 Toten schreiben. Die falsche Zahl lebt bis heute weiter, vor allem bei Rechtsextremen. Eine Kommission von Historikern hat 2010 bis zu 25.000 Tote belegt.",
+        "en": "Goebbels had the press write of 200,000 dead. The false figure lives on to this day, above all among the far right. In 2010 a commission of historians established up to 25,000 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fotothek df ps 0000010 Blick vom Rathausturm.jpg",
+        "caption": {
+          "de": "Blick vom Rathausturm auf das zerstörte Dresden, Herbst 1945. Vorn die Figur der Güte.",
+          "en": "View from the town hall tower over ruined Dresden, autumn 1945. In front the figure of Goodness."
+        },
+        "credit": "Richard Peter, Deutsche Fotothek",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-60015-0002, Dresden, Denkmal Martin Luther, Frauenkirche, Ruine.jpg",
+        "caption": {
+          "de": "Die Ruine der Frauenkirche, 1958. Sie blieb jahrzehntelang als Mahnmal stehen.",
+          "en": "The ruin of the Frauenkirche, 1958. It was left standing for decades as a memorial."
+        },
+        "credit": "Bundesarchiv, Bild 183-60015-0002 / Giso Löwe",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "high": 25000,
+        "note": {
+          "de": "Ergebnis der Dresdner Historikerkommission.",
+          "en": "Result of the Dresden commission of historians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

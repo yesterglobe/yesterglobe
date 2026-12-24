@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rechnitz-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Rechnitz",
+    "en": "The massacre of Rechnitz"
+  },
+  "summary": {
+    "de": "Während im Schloss gefeiert wird, erschießen Gäste des Festes etwa 180 jüdische Zwangsarbeiter. Ihr Grab ist bis heute nicht gefunden.",
+    "en": "While a party is held in the castle, guests of the party shoot about 180 Jewish forced labourers. Their grave has not been found to this day."
+  },
+  "time": {
+    "start": "1945-03-24",
+    "end": "1945-03-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1907400",
+    "wikipedia": {
+      "de": "Massaker von Rechnitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Massaker_von_Rechnitz",
+      "title": "Wikipedia (de): Massaker von Rechnitz"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rechnitz",
+      "title": "Wikipedia (en): Rechnitz",
+      "locator": "Rechnitz Massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.4454, 47.2945],
+      "name": {
+        "de": "Rechnitz, Burgenland, Österreich",
+        "en": "Rechnitz, Burgenland, Austria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An der Grenze zu Ungarn ließ Hitler im Winter 1945 einen Wall bauen. Graben mussten ihn vor allem Juden aus Ungarn. Viele waren krank und halb verhungert.\n\nAm 24. März kamen etwa 200 von ihnen nach Rechnitz, weil sie nicht mehr arbeiten konnten. Am selben Abend gaben die Besitzer des Schlosses ein Fest für die Nazis im Ort. In der Nacht verließen einige Gäste die Feier, holten Waffen und erschossen die Männer. Einige Gefangene mussten die Toten begraben. Am nächsten Tag wurden auch sie erschossen.\n\nZehn Tage später war die Rote Armee da.",
+        "en": "On the border with Hungary Hitler had a wall built in the winter of 1945. Mostly Jews from Hungary had to dig it. Many were ill and half starved.\n\nOn 24 March about 200 of them came to Rechnitz because they could no longer work. On the same evening the owners of the castle gave a party for the Nazis of the place. In the night some guests left the party, fetched weapons and shot the men. Some prisoners had to bury the dead. The next day they were shot too.\n\nTen days later the Red Army was there."
+      },
+      "significance": {
+        "de": "Nach dem Krieg wurden während des Prozesses zwei Zeugen ermordet. Wer schoss und welche Rolle das Fest spielte, ist zum Teil bis heute umstritten.",
+        "en": "After the war two witnesses were murdered while the trial was going on. Who shot, and what part the party played, is partly disputed to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kreuzstadl Rechnitz.jpg",
+        "caption": {
+          "de": "Die Ruine des Kreuzstadls bei Rechnitz ist heute ein Ort des Gedenkens, 2009.",
+          "en": "The ruin of the Kreuzstadl barn near Rechnitz is a place of remembrance today, 2009."
+        },
+        "credit": "Lucky18",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:hungary",
+        "best": 180,
+        "high": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Jüdische Zwangsarbeiter aus Ungarn, die meisten Angaben nennen etwa 180.",
+          "en": "Jewish forced labourers from Hungary, most accounts say about 180."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

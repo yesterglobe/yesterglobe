@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rapes-at-the-end-of-the-war",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Gewalt gegen Frauen am Ende des Krieges",
+    "en": "Violence against women at the end of the war"
+  },
+  "summary": {
+    "de": "In den Monaten um das Kriegsende vergewaltigen Soldaten sehr viele Frauen in Deutschland. Die meisten schweigen ihr Leben lang.",
+    "en": "In the months around the end of the war soldiers rape very many women in Germany. Most of them stay silent for the rest of their lives."
+  },
+  "time": {
+    "start": "1945-01",
+    "end": "1945-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q536034",
+    "wikipedia": {
+      "en": "Rape during the occupation of Germany"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rape_during_the_occupation_of_Germany",
+      "title": "Wikipedia (en): Rape during the occupation of Germany"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Miriam_Gebhardt",
+      "title": "Wikipedia (en): Miriam Gebhardt"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Sexuelle_Gewalt_im_Zweiten_Weltkrieg",
+      "title": "Wikipedia (de): Sexuelle Gewalt im Zweiten Weltkrieg",
+      "locator": "Wehrmacht"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.45, 52.5],
+      "name": {
+        "de": "Deutschland, vor allem im Osten und in Berlin",
+        "en": "Germany, above all in the east and in Berlin"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als die Armeen nach Deutschland kamen, wurden Frauen und Mädchen zu Opfern. Die meisten Taten begingen Soldaten der Roten Armee. Aber auch amerikanische, französische und britische Soldaten vergewaltigten Frauen.\n\nAllein in Berlin waren es wohl mindestens 100.000 Frauen, viele wurden mehrmals überfallen. Tausende starben, oft durch eigene Hand. Die Führung der Roten Armee wusste davon und tat lange wenig.\n\nWer davon sprach, fand kaum Gehör. 1954 erschien das Tagebuch „Eine Frau in Berlin“. In Deutschland wollte es damals kaum jemand lesen.",
+        "en": "When the armies came to Germany, women and girls became victims. Most of the crimes were committed by soldiers of the Red Army. But American, French and British soldiers raped women too.\n\nIn Berlin alone it was probably at least 100,000 women, and many were attacked more than once. Thousands died, often by their own hand. The leaders of the Red Army knew about it and for a long time did little.\n\nThose who spoke of it were hardly heard. In 1954 the diary “A Woman in Berlin” appeared. In Germany hardly anyone wanted to read it then."
+      },
+      "significance": {
+        "de": "Vergewaltigung im Krieg ist ein Verbrechen. Auch deutsche Soldaten hatten in den besetzten Ländern Frauen vergewaltigt, vor allem im Osten.",
+        "en": "Rape in war is a crime. German soldiers had raped women in the occupied countries too, above all in the east."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:german-reich",
+        "low": 100000,
+        "high": 2000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Genaue Zahlen gibt es nicht. Die Schätzungen für ganz Deutschland reichen von Hunderttausenden bis zu zwei Millionen.",
+          "en": "There are no exact figures. Estimates for all of Germany range from hundreds of thousands to two million."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

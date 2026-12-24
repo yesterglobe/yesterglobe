@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-pforzheim",
+  "kind": "event.bombing",
+  "title": {
+    "de": "22 Minuten in Pforzheim",
+    "en": "22 minutes in Pforzheim"
+  },
+  "summary": {
+    "de": "Am 23. Februar 1945 verbrennt die Schmuckstadt Pforzheim. In 22 Minuten stirbt fast jeder dritte Mensch der Stadt.",
+    "en": "On 23 February 1945 the jewellery town of Pforzheim burns. Within 22 minutes almost one in three of its people is killed."
+  },
+  "time": "1945-02-23",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q467200",
+    "wikipedia": {
+      "de": "Luftangriff auf Pforzheim am 23. Februar 1945",
+      "en": "Bombing of Pforzheim in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Pforzheim in World War II"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Würzburg_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Würzburg in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.7049, 48.8911],
+      "name": {
+        "de": "Pforzheim",
+        "en": "Pforzheim"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Pforzheim war klein und lebte von Schmuck und Uhren. Die britische Luftwaffe glaubte, dass dort nun auch feine Teile für Waffen gebaut wurden.\n\nAm Abend des 23. Februar griffen 367 Bomber an. Nach zehn Minuten brannte die ganze Innenstadt. Der Phosphor schwamm brennend auf dem Fluss, in den sich viele Menschen retten wollten. Etwa 17.600 Menschen starben. Viele konnte niemand mehr erkennen, sie liegen in Massengräbern.\n\nAm 16. März brannte Würzburg in weniger als 20 Minuten nieder, eine Stadt mit etwa 40 Krankenhäusern. Dort starben etwa 5000 Menschen.",
+        "en": "Pforzheim was small and lived from jewellery and watches. The British air force believed that fine parts for weapons were now being made there too.\n\nOn the evening of 23 February 367 bombers attacked. After ten minutes the whole centre was burning. Phosphorus floated burning on the river, where many people had hoped to save themselves. About 17,600 people died. Many could no longer be recognised, and they lie in mass graves.\n\nOn 16 March Würzburg burned down in less than 20 minutes, a city with about 40 hospitals. About 5,000 people died there."
+      },
+      "significance": {
+        "de": "Gemessen an der Zahl der Einwohner war es einer der schwersten Angriffe des ganzen Krieges.",
+        "en": "Measured by the number of inhabitants it was one of the heaviest raids of the whole war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pforzheim, Royal Air Force Bomber Command, 1942-1945 C5083.jpg",
+        "caption": {
+          "de": "Pforzheim aus einem britischen Bomber, 23. Februar 1945.",
+          "en": "Pforzheim from a British bomber, 23 February 1945."
+        },
+        "credit": "Royal Air Force official photographer",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Pforzheim August 1946.jpg",
+        "caption": {
+          "de": "Das zerstörte Pforzheim, August 1946.",
+          "en": "Pforzheim in ruins, August 1946."
+        },
+        "credit": "Haus der Geschichte Baden-Württemberg",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 17600,
+        "note": {
+          "de": "Fast ein Drittel der Bevölkerung.",
+          "en": "Almost a third of the population."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

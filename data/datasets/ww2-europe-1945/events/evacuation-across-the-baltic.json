@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:evacuation-across-the-baltic",
+  "kind": "event.battle",
+  "title": {
+    "de": "Über die Ostsee nach Westen",
+    "en": "Across the Baltic to the west"
+  },
+  "summary": {
+    "de": "Die Marine holt Flüchtlinge und Soldaten aus Ostpreußen, Pommern und Kurland. In 15 Wochen sind es mehr als eine Million.",
+    "en": "The navy brings refugees and soldiers out of East Prussia, Pomerania and Courland. In 15 weeks it is more than a million."
+  },
+  "time": {
+    "start": "1945-01-23",
+    "end": "1945-05-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q695666",
+    "wikipedia": {
+      "de": "Unternehmen Hannibal",
+      "en": "Operation Hannibal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Hannibal",
+      "title": "Wikipedia (en): Operation Hannibal"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive",
+      "title": "Wikipedia (en): East Pomeranian offensive"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.7, 54.7],
+      "name": {
+        "de": "Ostsee zwischen Danzig und Hela",
+        "en": "Baltic Sea between Danzig and Hel"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als der Landweg nach Westen zu war, begann die Marine ihre größte Fahrt. Fast alles, was schwamm, fuhr mit: Kreuzer, Passagierschiffe, Fischkutter. Sie holten Verwundete, Frauen und Kinder und auch Soldaten für die Front im Westen.\n\nDie Schiffe fuhren nach Kiel, nach Kopenhagen und an andere Orte. Sowjetische U-Boote und Flugzeuge jagten sie. Neben der „Wilhelm Gustloff“ sank die „Goya“, mehr als 6000 Menschen starben, nur 183 überlebten. Bis zum letzten Tag wurden von der Halbinsel Hela Menschen abgeholt.",
+        "en": "When the way west by land was closed, the navy began its largest voyage. Almost everything that floated took part: cruisers, passenger ships, fishing boats. They carried the wounded, women and children, and also soldiers for the front in the west.\n\nThe ships sailed to Kiel, to Copenhagen and to other places. Soviet submarines and planes hunted them. Besides the Wilhelm Gustloff, the Goya sank, more than 6,000 people died, and only 183 survived. Until the last day people were fetched from the Hel peninsula."
+      },
+      "significance": {
+        "de": "Es war eine der größten Rettungen über See in der Geschichte. Viele Flüchtlinge landeten in Lagern in Dänemark, das noch besetzt war.",
+        "en": "It was one of the largest evacuations by sea in history. Many of the refugees ended up in camps in Denmark, which was still occupied."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1972-093-65, Flüchtlinge auf Schiff.jpg",
+        "caption": {
+          "de": "Flüchtlinge aus Königsberg gehen an Bord des Schiffs „Hans Albrecht Wedel“, 1945.",
+          "en": "Refugees from Königsberg board the ship Hans Albrecht Wedel, 1945."
+        },
+        "credit": "Bundesarchiv, Bild 146-1972-093-65",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1989-033-33, Pillau, Hafen, Flüchtlinge.jpg",
+        "caption": {
+          "de": "Der Hafen von Pillau im Winter, 26. Januar 1945.",
+          "en": "The harbour of Pillau in winter, 26 January 1945."
+        },
+        "credit": "Bundesarchiv, Bild 146-1989-033-33 / H. Budahn",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "low": 800000,
+        "high": 900000,
+        "note": {
+          "de": "Zivilisten, dazu etwa 350.000 Soldaten.",
+          "en": "Civilians, plus about 350,000 soldiers."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

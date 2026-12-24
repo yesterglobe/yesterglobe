@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-breslau",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Festung Breslau",
+    "en": "The fortress of Breslau"
+  },
+  "summary": {
+    "de": "Hitler hat Breslau zur Festung erklärt. 82 Tage lang wehrt sich die Stadt gegen die Rote Armee, länger als Berlin. Danach ist sie zerstört.",
+    "en": "Hitler has declared Breslau a fortress. For 82 days the city holds out against the Red Army, longer than Berlin. Then it lies in ruins."
+  },
+  "time": {
+    "start": "1945-02-13",
+    "end": "1945-05-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q664581",
+    "wikipedia": {
+      "de": "Schlacht um Breslau",
+      "en": "Siege of Breslau"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Breslau",
+      "title": "Wikipedia (en): Siege of Breslau"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Karl_Hanke",
+      "title": "Wikipedia (en): Karl Hanke"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.0333, 51.1167],
+      "name": {
+        "de": "Breslau, heute Wrocław, Polen",
+        "en": "Breslau, today Wrocław, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 19. Januar mussten die Menschen Breslau verlassen, viele zu Fuß bei klirrender Kälte. Tausende starben. Im Februar schloss die Rote Armee den Ring.\n\nDer Gauleiter Karl Hanke ließ weiterkämpfen. Mitten in der Stadt ließ er Häuser abreißen, um eine Landebahn zu bauen. Zwangsarbeiter mussten die Trümmer wegräumen, unter Beschuss. Straße um Straße kämpften Soldaten, alte Männer und Jungen der Hitlerjugend.\n\nAm 4. Mai baten Geistliche um die Kapitulation. Hanke verbot es und flog am 5. Mai aus der Stadt. Einen Tag später ergab sich Breslau, nach Berlin.",
+        "en": "On 19 January people had to leave Breslau, many on foot in bitter cold. Thousands died. In February the Red Army closed the ring.\n\nThe Gauleiter Karl Hanke had the fighting go on. In the middle of the city he had houses torn down to build a runway. Forced labourers had to clear the rubble under fire. Soldiers, old men and boys of the Hitler Youth fought street by street.\n\nOn 4 May clergymen asked for surrender. Hanke forbade it, and on 5 May he flew out of the city. A day later Breslau surrendered, after Berlin."
+      },
+      "significance": {
+        "de": "Bis zu 80.000 Zivilisten könnten gestorben sein. Nach dem Krieg wurde Breslau polnisch und hieß wieder Wrocław.",
+        "en": "As many as 80,000 civilians may have died. After the war Breslau became Polish and was called Wrocław again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "FestungBreslau6V1945.jpg",
+        "caption": {
+          "de": "Deutsche Offiziere gehen mit weißer Fahne zu den Verhandlungen über die Übergabe von Breslau, Mai 1945.",
+          "en": "German officers walk to the talks on the surrender of Breslau with a white flag, May 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 6000,
+        "note": {
+          "de": "Deutsche Soldaten, dazu 23.000 Verwundete.",
+          "en": "German soldiers, plus 23,000 wounded."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:soviet-union",
+        "high": 60000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Sowjetische Verluste, höchste Schätzung.",
+          "en": "Soviet losses, highest estimate."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:vistula-oder-offensive"
+      }
+    ]
+  }
+}

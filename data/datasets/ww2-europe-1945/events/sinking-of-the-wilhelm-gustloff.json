@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-wilhelm-gustloff",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Der Untergang der „Wilhelm Gustloff“",
+    "en": "The sinking of the Wilhelm Gustloff"
+  },
+  "summary": {
+    "de": "Mehr als 10.000 Menschen drängen sich an Bord, die meisten Flüchtlinge. In der Nacht treffen drei Torpedos. Nur gut tausend überleben.",
+    "en": "More than 10,000 people crowd on board, most of them refugees. In the night three torpedoes hit. Only a good thousand survive."
+  },
+  "time": "1945-01-30",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155014",
+    "wikipedia": {
+      "de": "Wilhelm Gustloff (Schiff)",
+      "en": "MV Wilhelm Gustloff"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Wilhelm_Gustloff_(Schiff)",
+      "title": "Wikipedia (de): Wilhelm Gustloff (Schiff)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff",
+      "title": "Wikipedia (en): MV Wilhelm Gustloff"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.7036, 55.1247],
+      "name": {
+        "de": "Ostsee vor Stolpmünde, heute Ustka",
+        "en": "Baltic Sea off Stolpmünde, today Ustka"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die „Wilhelm Gustloff“ war als Schiff für Urlaubsreisen gebaut worden. Im Januar 1945 lag sie in Gotenhafen, dem heutigen Gdynia. Dort drängten sich die Flüchtlinge aus Ostpreußen.\n\nAm 30. Januar lief sie aus, mit einem Schutzschiff und mit Flakgeschützen an Deck. Etwa 10.300 Menschen waren an Bord, darunter viele Kinder. Um neun Uhr abends schoss das sowjetische U-Boot S-13 drei Torpedos ab. Das Schiff sank in gut einer Stunde. Das Wasser war eiskalt, und für die meisten gab es kein Boot.",
+        "en": "The Wilhelm Gustloff had been built as a ship for holiday cruises. In January 1945 it lay in Gotenhafen, today Gdynia. The refugees from East Prussia crowded there.\n\nOn 30 January it sailed, with an escort ship and with anti-aircraft guns on deck. About 10,300 people were on board, many of them children. At nine in the evening the Soviet submarine S-13 fired three torpedoes. The ship sank in little more than an hour. The water was ice-cold, and for most there was no boat."
+      },
+      "significance": {
+        "de": "Kein anderer Untergang eines Schiffes hat so viele Menschen getötet. Doch weil das Schiff bewaffnet war und Soldaten fuhr, war es nach dem Kriegsrecht ein Ziel.",
+        "en": "No other sinking of a single ship has killed so many people. But because the ship was armed and carried soldiers, it was a target under the laws of war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-H27992, Lazarettschiff \"Wilhelm Gustloff\" in Danzig.jpg",
+        "caption": {
+          "de": "Die „Wilhelm Gustloff“ als Lazarettschiff in Danzig, September 1939.",
+          "en": "The Wilhelm Gustloff as a hospital ship in Danzig, September 1939."
+        },
+        "credit": "Bundesarchiv, Bild 183-H27992 / Hans Sönnke",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Wilhelm Gustloff Bullauge.jpg",
+        "caption": {
+          "de": "Ein Bullauge der „Wilhelm Gustloff“, 1988 aus dem Wrack geborgen.",
+          "en": "A porthole of the Wilhelm Gustloff, recovered from the wreck in 1988."
+        },
+        "credit": "Darkone",
+        "license": "CC BY-SA 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 9343,
+        "low": 9000,
+        "high": 9400,
+        "note": {
+          "de": "Schätzung von Heinz Schön, der auf dem Schiff war und lange darüber forschte.",
+          "en": "Estimate by Heinz Schön, who was on the ship and studied it for years."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:evacuation-across-the-baltic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:death-of-hitler",
+  "kind": "event.politics",
+  "title": {
+    "de": "Hitlers Ende im Bunker",
+    "en": "Hitler’s end in the bunker"
+  },
+  "summary": {
+    "de": "Die Rote Armee ist 500 Meter entfernt. Am 30. April 1945 erschießt sich Hitler unter der Reichskanzlei. Das Radio lügt über seinen Tod.",
+    "en": "The Red Army is 500 metres away. On 30 April 1945 Hitler shoots himself under the Reich Chancellery. The radio lies about his death."
+  },
+  "time": "1945-04-30",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1993476",
+    "wikipedia": {
+      "en": "Death of Adolf Hitler"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler",
+      "title": "Wikipedia (en): Death of Adolf Hitler"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+      "title": "Wikipedia (en): Battle of Berlin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.381, 52.5125],
+      "name": {
+        "de": "Bunker unter der Reichskanzlei, Berlin",
+        "en": "Bunker under the Reich Chancellery, Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Januar 1945 lebte Hitler unter der Erde, in einem Bunker im Garten der Reichskanzlei. In der Nacht zum 29. April heiratete er Eva Braun und diktierte seinen letzten Willen. Darin bestimmte er Admiral Karl Dönitz zu seinem Nachfolger.\n\nAm Nachmittag des 30. April nahm Eva Braun Gift, und Hitler schoss sich in den Kopf. Männer aus dem Bunker verbrannten die Leichen im Garten.\n\nAm nächsten Abend meldete der Rundfunk, Hitler sei als Held im Kampf gefallen. Das war gelogen. An den Zähnen erkannte man wenige Tage später, wer da verbrannt war.",
+        "en": "Since January 1945 Hitler had lived underground, in a bunker in the garden of the Reich Chancellery. In the night to 29 April he married Eva Braun and dictated his last will. In it he made Admiral Karl Dönitz his successor.\n\nOn the afternoon of 30 April Eva Braun took poison, and Hitler shot himself in the head. Men from the bunker burned the bodies in the garden.\n\nThe next evening the radio reported that Hitler had fallen as a hero in battle. That was a lie. A few days later the teeth showed who had been burned there."
+      },
+      "significance": {
+        "de": "Weil Stalin schwieg, hielten sich lange Gerüchte, Hitler sei entkommen. Zeugen und die Zähne belegen das Gegenteil.",
+        "en": "Because Stalin kept silent, rumours that Hitler had escaped lasted for a long time. Witnesses and the teeth prove the opposite."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-V04744, Berlin, Garten der zerstörte Reichskanzlei.jpg",
+        "caption": {
+          "de": "Der Garten der Reichskanzlei, Juli 1947. Links der Eingang zum Bunker.",
+          "en": "The garden of the Reich Chancellery, July 1947. On the left the entrance to the bunker."
+        },
+        "credit": "Bundesarchiv, Bild 183-V04744",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Stars & Stripes & Hitler Dead2.jpg",
+        "caption": {
+          "de": "Die Zeitung der amerikanischen Armee meldet Hitlers Tod, 2. Mai 1945.",
+          "en": "The newspaper of the American army reports Hitler’s death, 2 May 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-berlin"
+      }
+    ]
+  }
+}

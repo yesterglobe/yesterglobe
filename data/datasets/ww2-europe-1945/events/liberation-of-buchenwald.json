@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-buchenwald",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Befreiung von Buchenwald",
+    "en": "The liberation of Buchenwald"
+  },
+  "summary": {
+    "de": "Am 11. April 1945 übernehmen Häftlinge das Lager bei Weimar, Stunden später kommen die Amerikaner. 21.000 Menschen leben noch.",
+    "en": "On 11 April 1945 prisoners take over the camp near Weimar, and hours later the Americans arrive. 21,000 people are still alive."
+  },
+  "time": "1945-04-11",
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/buchenwald",
+      "title": "United States Holocaust Memorial Museum: Buchenwald"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Buchenwald_concentration_camp",
+      "title": "Wikipedia (en): Buchenwald concentration camp"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/KZ_Buchenwald",
+      "title": "Wikipedia (de): KZ Buchenwald"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/ohrdruf",
+      "title": "United States Holocaust Memorial Museum: Ohrdruf"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.2481, 51.0222],
+      "name": {
+        "de": "Buchenwald bei Weimar",
+        "en": "Buchenwald near Weimar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Buchenwald lag auf einem Berg über Weimar, der Stadt von Goethe und Schiller. Etwa 280.000 Menschen waren hier eingesperrt, mehr als 56.000 starben.\n\nAnfang April räumte die SS das Lager. Häftlinge im Untergrund bremsten, wo sie konnten, und funkten mit einem selbst gebauten Gerät um Hilfe. Am 11. April flohen viele Wachen. Bewaffnete Gefangene besetzten die Türme, am Nachmittag waren die ersten Amerikaner da. Die Uhr am Tor steht heute auf Viertel nach drei.\n\nGeneral Patton ließ 1000 Einwohner von Weimar durch das Lager gehen. Sie sollten sehen, was sie nicht gewusst haben wollten.",
+        "en": "Buchenwald lay on a hill above Weimar, the town of Goethe and Schiller. About 280,000 people were imprisoned here, and more than 56,000 died.\n\nIn early April the SS cleared the camp. Prisoners in the underground slowed things down where they could and called for help with a radio they had built themselves. On 11 April many guards fled. Armed prisoners occupied the towers, and in the afternoon the first Americans were there. The clock at the gate is set to a quarter past three today.\n\nGeneral Patton had 1,000 people from Weimar walk through the camp. They were to see what they claimed not to have known."
+      },
+      "significance": {
+        "de": "Eine Woche zuvor hatten Amerikaner das Außenlager Ohrdruf gefunden. General Eisenhower ging selbst hin, damit niemand das später als Propaganda abtun konnte, und ließ Abgeordnete und Reporter kommen.",
+        "en": "A week earlier Americans had found the subcamp of Ohrdruf. General Eisenhower went there himself, so that nobody could later dismiss it as propaganda, and had members of Congress and reporters come."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Buchenwald Slave Laborers Liberation.jpg",
+        "caption": {
+          "de": "Überlebende im „Kleinen Lager“, 16. April 1945.",
+          "en": "Survivors in the “Little Camp”, 16 April 1945."
+        },
+        "credit": "Pvt H. Miller, U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "MK38040 Buchenwald Lagertor.jpg",
+        "caption": {
+          "de": "Das Tor von Buchenwald, 2015. Die Schrift ist von innen zu lesen.",
+          "en": "The gate of Buchenwald, 2015. The words can be read from the inside."
+        },
+        "credit": "Martin Kraft",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 56000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote in Buchenwald und seinen Außenlagern seit 1937.",
+          "en": "Dead in Buchenwald and its subcamps since 1937."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

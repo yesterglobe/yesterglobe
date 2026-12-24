@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rhine-meadow-camps",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Lager auf den Rheinwiesen",
+    "en": "The camps on the Rhine meadows"
+  },
+  "summary": {
+    "de": "Fast zwei Millionen deutsche Gefangene sitzen im Frühjahr 1945 auf Wiesen am Rhein. Es gibt keine Dächer, kaum Essen und kaum Wasser.",
+    "en": "In the spring of 1945 almost two million German prisoners sit in meadows along the Rhine. There are no roofs, hardly any food and hardly any water."
+  },
+  "time": {
+    "start": "1945-04",
+    "end": "1945-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q882153",
+    "wikipedia": {
+      "de": "Rheinwiesenlager",
+      "en": "Rheinwiesenlager"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rheinwiesenlager",
+      "title": "Wikipedia (en): Rheinwiesenlager"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Rheinwiesenlager",
+      "title": "Wikipedia (de): Rheinwiesenlager"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.28, 50.55],
+      "name": {
+        "de": "Rheinwiesen zwischen Rheinberg und Bad Kreuznach",
+        "en": "Rhine meadows between Rheinberg and Bad Kreuznach"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im April 1945 ergaben sich so viele deutsche Soldaten, dass die Amerikaner nicht wussten, wohin mit ihnen. Sie zäunten Felder am Rhein ein. 19 solche Lager gab es.\n\nDie Männer mussten Zelte und Decken abgeben. Sie gruben sich mit bloßen Händen Löcher in die Erde und schliefen darin, auch bei Regen. Das Rote Kreuz durfte nicht hinein. Die Amerikaner nannten sie „entwaffnete feindliche Kräfte“, damit die Regeln für Kriegsgefangene nicht galten.\n\nAb dem Sommer wurden die Lager geräumt. Viele Gefangene kamen nach Frankreich zur Arbeit.",
+        "en": "In April 1945 so many German soldiers surrendered that the Americans did not know where to put them. They fenced in fields along the Rhine. There were 19 such camps.\n\nThe men had to hand over tents and blankets. With their bare hands they dug holes in the ground and slept in them, even when it rained. The Red Cross was not let in. The Americans called them “disarmed enemy forces”, so that the rules for prisoners of war did not apply.\n\nFrom the summer the camps were cleared. Many prisoners went to France to work."
+      },
+      "significance": {
+        "de": "In einem Buch von 1989 ist von Hunderttausenden Toten die Rede. Historiker haben das geprüft und widerlegt.",
+        "en": "A book of 1989 speaks of hundreds of thousands of dead. Historians have examined this and refuted it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Remagen enclosure.jpg",
+        "caption": {
+          "de": "Ein amerikanischer Soldat bewacht das Lager bei Remagen, 25. April 1945.",
+          "en": "An American soldier guards the camp near Remagen, 25 April 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sinzig enclosure.jpg",
+        "caption": {
+          "de": "Gefangene in selbst gegrabenen Löchern im Lager Sinzig, 12. Mai 1945.",
+          "en": "Prisoners in holes they dug themselves in the Sinzig camp, 12 May 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 3000,
+        "high": 10000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote in den Lagern: 3053 nach den Akten der USA, 4537 nach den Listen der Gemeinden, bis zu 10.000 nach anderen Schätzungen.",
+          "en": "Dead in the camps: 3,053 in American records, 4,537 in the lists of the towns, up to 10,000 in other estimates."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

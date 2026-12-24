@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:mass-suicide-in-demmin",
+  "kind": "event.society",
+  "title": {
+    "de": "Der Massensuizid von Demmin",
+    "en": "The mass suicide in Demmin"
+  },
+  "summary": {
+    "de": "Als die Rote Armee in die kleine Stadt kommt, nehmen sich in drei Tagen Hunderte Menschen das Leben. Lange durfte niemand darüber sprechen.",
+    "en": "When the Red Army enters the small town, hundreds of people take their own lives within three days. For a long time nobody was allowed to speak of it."
+  },
+  "time": {
+    "start": "1945-04-30",
+    "end": "1945-05-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6784091",
+    "wikipedia": {
+      "de": "Massensuizid in Demmin",
+      "en": "Demmin mass suicide"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_suicide_in_Demmin",
+      "title": "Wikipedia (en): Mass suicide in Demmin"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Massensuizid_in_Demmin",
+      "title": "Wikipedia (de): Massensuizid in Demmin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.049, 53.905],
+      "name": {
+        "de": "Demmin, Vorpommern",
+        "en": "Demmin, Western Pomerania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Demmin ist fast ganz von Flüssen umgeben. In der Stadt waren viele Flüchtlinge aus dem Osten. Die Wehrmacht zog am 30. April ab und sprengte die Brücken. Damit saßen die Menschen fest, und die Rote Armee auch.\n\nAus der Stadt wurde auf die Soldaten geschossen, drei sowjetische Unterhändler starben. Dann plünderten Soldaten, zündeten Häuser an und vergewaltigten Frauen. Aus Angst, Scham und Verzweiflung töteten sich Hunderte Menschen, oft ganze Familien. Die Propaganda der Nazis hatte die Angst davor geschürt.",
+        "en": "Demmin is almost surrounded by rivers. There were many refugees from the east in the town. The Wehrmacht left on 30 April and blew up the bridges. So the people were trapped, and so was the Red Army.\n\nShots were fired at the soldiers from the town, and three Soviet negotiators were killed. Then soldiers looted, set houses on fire and raped women. Out of fear, shame and despair hundreds of people killed themselves, often whole families. Nazi propaganda had stirred up this fear before."
+      },
+      "significance": {
+        "de": "In der DDR war das Thema verboten. Erst nach 1990 bekamen die Toten ein Denkmal.",
+        "en": "In East Germany the subject was forbidden. Only after 1990 did the dead get a memorial."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Demmin 1945 Denkmal Friedhof.JPG",
+        "caption": {
+          "de": "Der Gedenkort für die Toten von 1945 auf dem Friedhof in Demmin, 2017.",
+          "en": "The place of remembrance for the dead of 1945 at the cemetery in Demmin, 2017."
+        },
+        "credit": "Wikswat",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Demmin Findling Freitote 1945 Friedhof.JPG",
+        "caption": {
+          "de": "Ein Gedenkstein auf demselben Friedhof, 2017.",
+          "en": "A memorial stone at the same cemetery, 2017."
+        },
+        "credit": "Wikswat",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 500,
+        "high": 1000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen; das Museum der Stadt nennt etwa 500, Zeitzeugen mehr.",
+          "en": "Estimates; the museum of the town says about 500, witnesses say more."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

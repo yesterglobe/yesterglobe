@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-halbe",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kessel von Halbe",
+    "en": "The pocket of Halbe"
+  },
+  "summary": {
+    "de": "Im Wald südlich von Berlin ist eine ganze Armee eingeschlossen, mit Tausenden Zivilisten. In wenigen Tagen sterben dort etwa 60.000 Menschen.",
+    "en": "In the forest south of Berlin a whole army is surrounded, with thousands of civilians. In a few days about 60,000 people die there."
+  },
+  "time": {
+    "start": "1945-04-24",
+    "end": "1945-05-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q282438",
+    "wikipedia": {
+      "de": "Kesselschlacht von Halbe",
+      "en": "Battle of Halbe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Kesselschlacht_von_Halbe",
+      "title": "Wikipedia (de): Kesselschlacht von Halbe"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+      "title": "Wikipedia (en): Battle of Berlin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Halbe",
+      "title": "Wikipedia (en): Battle of Halbe"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.7008, 52.1067],
+      "name": {
+        "de": "Halbe, Brandenburg",
+        "en": "Halbe, Brandenburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die deutsche 9. Armee hatte an der Oder gestanden. Hitler befahl ihr, stehen zu bleiben, bis es zu spät war. Am 24. April schloss sich der Ring um sie, in den Wäldern bei Halbe. Mit den Soldaten zogen Zivilisten, die vor der Front flohen.\n\nGeneral Theodor Busse wollte nicht mehr nach Berlin, sondern nach Westen, zu den Amerikanern. Tag und Nacht schlugen Granaten in die Bäume. Etwa 25.000 Soldaten und mehrere Tausend Zivilisten kamen durch. Die Übrigen starben oder wurden gefangen.",
+        "en": "The German 9th Army had stood at the Oder. Hitler ordered it to stand its ground until it was too late. On 24 April the ring closed around it, in the forests near Halbe. With the soldiers went civilians who were fleeing from the front.\n\nGeneral Theodor Busse no longer wanted to go to Berlin but to the west, to the Americans. Day and night shells burst in the trees. About 25,000 soldiers and several thousand civilians got through. The rest died or were taken prisoner."
+      },
+      "significance": {
+        "de": "Auf dem Friedhof von Halbe wurden fast 30.000 Tote begraben. Jedes Jahr werden im Wald noch weitere gefunden.",
+        "en": "Almost 30,000 dead were buried in the cemetery of Halbe. Every year more are found in the forest."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Convoy halbe 1.jpg",
+        "caption": {
+          "de": "Zerstörte deutsche Fahrzeuge im Wald, Ende April 1945.",
+          "en": "Wrecked German vehicles in the forest, late April 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundeswehr Halbe 2013.jpg",
+        "caption": {
+          "de": "Bis heute werden Tote gefunden: Bestattung auf dem Waldfriedhof Halbe, 2013.",
+          "en": "Dead are found to this day: burial at the forest cemetery in Halbe, 2013."
+        },
+        "credit": "Hagen Cmok, Volksbund",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 30000,
+        "note": {
+          "de": "Deutsche Soldaten.",
+          "en": "German soldiers."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Deutsche Zivilisten, geschätzt. Auch viele sowjetische Zwangsarbeiter starben.",
+          "en": "German civilians, an estimate. Many Soviet forced labourers died too."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 20000,
+        "note": {
+          "de": "Soldaten der Roten Armee.",
+          "en": "Soldiers of the Red Army."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-berlin"
+      }
+    ]
+  }
+}

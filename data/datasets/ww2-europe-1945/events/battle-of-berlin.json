@@ -1,0 +1,143 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-berlin",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Berlin",
+    "en": "The battle of Berlin"
+  },
+  "summary": {
+    "de": "Zwei sowjetische Fronten schließen die Stadt ein. Zwölf Tage lang wird um jedes Haus gekämpft. Am 2. Mai 1945 schweigen die Waffen.",
+    "en": "Two Soviet fronts close in on the city. For twelve days there is fighting for every house. On 2 May 1945 the guns fall silent."
+  },
+  "time": {
+    "start": "1945-04-16",
+    "end": "1945-05-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154182",
+    "wikipedia": {
+      "de": "Schlacht um Berlin",
+      "en": "Battle of Berlin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+      "title": "Wikipedia (en): Battle of Berlin"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Berlin",
+      "title": "Wikipedia (de): Schlacht um Berlin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Berzarin",
+      "title": "Wikipedia (en): Nikolai Berzarin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4, 52.52],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 20. April 1945, Hitlers Geburtstag, schlugen die ersten sowjetischen Granaten in Berlin ein. Vier Tage später war die Stadt umzingelt.\n\nDie Verteidiger waren 45.000 Soldaten, die von der Front übrig waren, 40.000 ältere Männer des Volkssturms und Jungen der Hitlerjugend. Wer nicht weiterkämpfen wollte, den erschoss die SS noch in den letzten Tagen.\n\nIm Bunker unter der Reichskanzlei befahl Hitler Armeen, die es nicht mehr gab. Am 30. April tötete er sich. Zwei Tage später gab General Weidling die Stadt auf. Der sowjetische Kommandant Bersarin ließ Essen verteilen und Schulen und Theater öffnen.",
+        "en": "On 20 April 1945, Hitler’s birthday, the first Soviet shells hit Berlin. Four days later the city was surrounded.\n\nThe defenders were 45,000 soldiers left over from the front, 40,000 older men of the Volkssturm and boys of the Hitler Youth. Those who did not want to go on fighting were shot by the SS even in the last days.\n\nIn the bunker under the Reich Chancellery Hitler gave orders to armies that no longer existed. On 30 April he killed himself. Two days later General Weidling gave up the city. The Soviet commandant Berzarin had food handed out and schools and theatres opened."
+      },
+      "significance": {
+        "de": "Mit Berlin fiel das Machtzentrum des Nationalsozialismus. Sechs Tage später war der Krieg in Europa zu Ende.",
+        "en": "With Berlin fell the centre of power of National Socialism. Six days later the war in Europe was over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destruction in a Berlin street.jpg",
+        "caption": {
+          "de": "Eine zerstörte Straße nahe Unter den Linden in Berlin, 3. Juni 1945.",
+          "en": "A destroyed street near Unter den Linden in Berlin, 3 June 1945."
+        },
+        "credit": "Sgt A. Wilkes, No. 5 Army Film & Photographic Unit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv B 145 Bild-P054320, Berlin, Brandenburger Tor und Pariser Platz.jpg",
+        "caption": {
+          "de": "Der Pariser Platz mit dem Brandenburger Tor, Juni 1945.",
+          "en": "Pariser Platz with the Brandenburg Gate, June 1945."
+        },
+        "credit": "Bundesarchiv, B 145 Bild-P054320 / Carl Weinrother",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-J31320, Berlin, Posten beim Bau einer Straßensperre.jpg",
+        "caption": {
+          "de": "Männer des Volkssturms mit Panzerfäusten in Berlin, 10. März 1945.",
+          "en": "Men of the Volkssturm with anti-tank weapons in Berlin, 10 March 1945."
+        },
+        "credit": "Bundesarchiv, Bild 183-J31320",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 81116,
+        "note": {
+          "de": "Gefallene der ganzen Operation, dazu 280.251 Verwundete und Kranke.",
+          "en": "Dead of the whole operation, plus 280,251 wounded and sick."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 92000,
+        "high": 100000,
+        "note": {
+          "de": "Deutsche Soldaten.",
+          "en": "German soldiers."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 125000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten, Schätzung für die ganze Operation.",
+          "en": "Civilians, an estimate for the whole operation."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

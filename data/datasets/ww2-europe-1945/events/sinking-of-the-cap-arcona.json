@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-cap-arcona",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Untergang der „Cap Arcona“",
+    "en": "The sinking of the Cap Arcona"
+  },
+  "summary": {
+    "de": "Am 3. Mai 1945 versenken britische Flugzeuge Schiffe vor Neustadt. An Bord sind keine Soldaten, sondern Tausende Häftlinge aus den Lagern.",
+    "en": "On 3 May 1945 British aircraft sink ships off Neustadt. On board are not soldiers but thousands of prisoners from the camps."
+  },
+  "time": "1945-05-03",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Cap_Arcona_(1927)",
+      "title": "Wikipedia (en): SS Cap Arcona (1927)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Cap_Arcona_(Schiff,_1927)",
+      "title": "Wikipedia (de): Cap Arcona (Schiff, 1927)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.8408, 54.065],
+      "name": {
+        "de": "Lübecker Bucht vor Neustadt in Holstein",
+        "en": "Bay of Lübeck off Neustadt in Holstein"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende April räumte die SS das Lager Neuengamme bei Hamburg. Sie brachte Tausende Häftlinge auf Schiffe in der Lübecker Bucht. Das größte war die „Cap Arcona“, früher ein Luxusdampfer. Ihr Motor war kaputt.\n\nDie Briten hielten die Schiffe für Truppen auf der Flucht. Das Rote Kreuz hatte einen Offizier gewarnt, doch die Warnung kam nicht an. Am 3. Mai griffen Jagdbomber mit Raketen an.\n\nDie Gefangenen saßen unter Deck fest. Auf der „Cap Arcona“ überlebten etwa 400 von 4600, auf der „Thielbek“ 50 von 2800. Wachen schossen auf Menschen im Wasser, und auch die Flugzeuge feuerten auf sie.",
+        "en": "In late April the SS cleared the Neuengamme camp near Hamburg. It took thousands of prisoners to ships in the Bay of Lübeck. The largest was the Cap Arcona, once a luxury liner. Her engine was broken.\n\nThe British took the ships for troops on the run. The Red Cross had warned an officer, but the warning was not passed on. On 3 May fighter-bombers attacked with rockets.\n\nThe prisoners were trapped below deck. On the Cap Arcona about 400 of 4,600 survived, on the Thielbek 50 of 2,800. Guards shot at people in the water, and the aircraft fired at them too."
+      },
+      "significance": {
+        "de": "Lübeck war schon am Tag davor von den Briten eingenommen worden. Fünf Tage später war der Krieg zu Ende.",
+        "en": "Lübeck had already been taken by the British the day before. Five days later the war was over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Neustadt Holstein Cap Arcona.jpg",
+        "caption": {
+          "de": "Die Gedenkstätte in Neustadt in Holstein, 2005.",
+          "en": "The memorial in Neustadt in Holstein, 2005."
+        },
+        "credit": "Waterproof947",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Cap Arcona 1.JPG",
+        "caption": {
+          "de": "Die „Cap Arcona“ als Passagierschiff, 1927.",
+          "en": "The Cap Arcona as a passenger ship, 1927."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 6400,
+        "high": 7000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Häftlinge auf „Cap Arcona“ und „Thielbek“.",
+          "en": "Prisoners on the Cap Arcona and the Thielbek."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

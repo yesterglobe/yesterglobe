@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-swinemunde",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Angriff auf den Hafen Swinemünde",
+    "en": "The raid on the port of Swinemünde"
+  },
+  "summary": {
+    "de": "Der Hafen an der Ostsee ist voller Kriegsschiffe und voller Flüchtlinge. Am 12. März 1945 werfen 671 amerikanische Bomber ihre Last ab.",
+    "en": "The port on the Baltic Sea is full of warships and full of refugees. On 12 March 1945 671 American bombers drop their load."
+  },
+  "time": "1945-03-12",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q113083",
+    "wikipedia": {
+      "de": "Luftangriff auf Swinemünde"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Swinemünde",
+      "title": "Wikipedia (de): Luftangriff auf Swinemünde"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Swinemünde",
+      "title": "Wikipedia (de): Swinemünde",
+      "locator": "Geschichte"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.25, 53.9167],
+      "name": {
+        "de": "Swinemünde, heute Świnoujście, Polen",
+        "en": "Swinemünde, today Świnoujście, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Über Swinemünde liefen im März 1945 Schiffe, Züge und Wagen aus dem Osten. In der Stadt drängten sich Menschen, die vor der Front geflohen waren. Im Hafen lagen Kriegsschiffe, die mit ihren schweren Geschützen an der Front halfen. Die Rote Armee bat deshalb um den Angriff.\n\nAm Mittag des 12. März kamen die Bomber. Fast eine Stunde lang warfen sie aus 6000 Metern Höhe 1600 Tonnen Bomben ab. Mehr als die Hälfte der Stadt wurde zerstört. Wie viele Flüchtlinge gerade dort waren, wusste niemand, deshalb blieben viele Tote ohne Namen.",
+        "en": "In March 1945 ships, trains and carts from the east passed through Swinemünde. The town was crowded with people who had fled from the front. In the harbour lay warships that helped at the front with their heavy guns. That is why the Red Army asked for the attack.\n\nAt midday on 12 March the bombers came. For almost an hour they dropped 1,600 tonnes of bombs from a height of 6,000 metres. More than half of the town was destroyed. Nobody knew how many refugees were there at the time, and so many of the dead remained without a name."
+      },
+      "significance": {
+        "de": "Lange war von 23.000 Toten die Rede. Historiker gehen heute von 3000 bis 4500 aus. Viele liegen auf dem Golm, einem Hügel auf der deutschen Seite der Grenze.",
+        "en": "For a long time there was talk of 23,000 dead. Today historians assume 3,000 to 4,500. Many lie on the Golm, a hill on the German side of the border."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Golm-Grabfeld-030511-005.jpg",
+        "caption": {
+          "de": "Gräber auf dem Golm bei Swinemünde, 2003.",
+          "en": "Graves on the Golm hill near Swinemünde, 2003."
+        },
+        "credit": "Chron-Paul",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Golm Zentrales Denkmal.JPG",
+        "caption": {
+          "de": "Das zentrale Denkmal auf dem Golm, 2019.",
+          "en": "The central memorial on the Golm, 2019."
+        },
+        "credit": "Wikswat",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 3000,
+        "high": 4500,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen von Historikern.",
+          "en": "Estimates by historians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}
