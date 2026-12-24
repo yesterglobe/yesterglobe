@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:caiazzo-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Caiazzo",
+    "en": "The Caiazzo massacre"
+  },
+  "summary": {
+    "de": "Ein deutscher Leutnant lässt 22 Bauern töten, die sich vor den Kämpfen versteckt haben. 15 von ihnen sind Frauen und Kinder.",
+    "en": "A German lieutenant has 22 farm people killed who had hidden from the fighting. Most of them are women and children."
+  },
+  "time": "1943-10-13",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1907376",
+    "wikipedia": {
+      "de": "Massaker von Caiazzo",
+      "en": "Caiazzo massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Strage_di_Caiazzo",
+      "title": "Wikipedia (it): Strage di Caiazzo"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.3807, 41.1684],
+      "name": {
+        "de": "Monte Carmignano bei Caiazzo, Italien",
+        "en": "Monte Carmignano near Caiazzo, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 13. Oktober 1943 überquerten amerikanische Soldaten den Volturno. In einem Bauernhaus oberhalb des Flusses hatten sich vier Familien versteckt. Der Leutnant Wolfgang Lehnigk-Emden sah dort Licht. Er behauptete, jemand gebe dem Feind Zeichen.\n\nSeine Soldaten erschossen die Männer und drei Frauen, die dazwischengingen. Dann ging Emden mit zwei Sergeanten zurück und tötete die übrigen 15 Frauen und Kinder.\n\nEin italienisches Gericht verurteilte ihn 1994 zu lebenslanger Haft. In Deutschland blieb er frei. Die Tat galt dort als verjährt.",
+        "en": "On 13 October 1943 American soldiers crossed the Volturno. Four families had hidden in a farmhouse above the river. Lieutenant Wolfgang Lehnigk-Emden saw light there. He claimed that someone was giving signals to the enemy.\n\nHis soldiers shot the men and three women who stepped in between. Then Emden went back with two sergeants and killed the remaining 15 women and children.\n\nIn 1994 an Italian court sentenced him to life in prison. In Germany he stayed free. There the time limit for the crime was said to have run out."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 22
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-the-ghetto-of-rome",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Razzia im Ghetto von Rom",
+    "en": "The raid on the ghetto of Rome"
+  },
+  "summary": {
+    "de": "Die SS holt an einem Samstagmorgen mehr als 1000 Juden aus ihren Wohnungen. Zwei Tage später fährt der Zug nach Auschwitz. 16 kehren zurück.",
+    "en": "On a Saturday morning the SS takes more than 1,000 Jews from their homes. Two days later the train leaves for Auschwitz. 16 return."
+  },
+  "time": "1943-10-16",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3930436",
+    "wikipedia": {
+      "en": "Raid on the Roman Ghetto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_on_the_Roman_Ghetto",
+      "title": "Wikipedia (en): Raid on the Roman Ghetto"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/rome",
+      "title": "United States Holocaust Memorial Museum: Rome"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4775, 41.8925],
+      "name": {
+        "de": "Portico d’Ottavia, Rom",
+        "en": "Portico d’Ottavia, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 26. September 1943 verlangte der SS-Offizier Herbert Kappler von der jüdischen Gemeinde 50 Kilogramm Gold in zwei Tagen. Sonst werde er 200 Menschen verschleppen. Viele Römer halfen beim Sammeln, das Gold wurde pünktlich übergeben. Es war ein Betrug.\n\nIm Morgengrauen des 16. Oktober sperrten 365 Polizisten und SS-Männer das alte Viertel am Tiber ab. Sie nahmen 1259 Menschen fest, darunter 207 Kinder. Am 18. Oktober fuhr der Zug vom Bahnhof Tiburtina ab. Fast alle wurden in Auschwitz ermordet.\n\nViele andere versteckten sich, oft im Vatikan oder in Klöstern. Der Papst protestierte nicht öffentlich. Ob er mehr hätte tun können, ist bis heute umstritten.",
+        "en": "On 26 September 1943 the SS officer Herbert Kappler demanded 50 kilograms of gold within two days from the Jewish community. Otherwise he would deport 200 people. Many Romans helped to collect it, and the gold was handed over on time. It was a fraud.\n\nAt dawn on 16 October 365 policemen and SS men sealed off the old quarter by the Tiber. They arrested 1,259 people, 207 of them children. On 18 October the train left from Tiburtina station. Almost all were murdered in Auschwitz.\n\nMany others hid, often in the Vatican or in monasteries. The Pope did not protest in public. Whether he could have done more is disputed to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Portici d'Ottavia.JPG",
+        "caption": {
+          "de": "Der Portico d’Ottavia im alten Ghetto von Rom, 2009.",
+          "en": "The Portico d’Ottavia in the old ghetto of Rome, 2009."
+        },
+        "credit": "Gobbler",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 1023,
+        "note": {
+          "de": "Nach Auschwitz verschleppt.",
+          "en": "Deported to Auschwitz."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

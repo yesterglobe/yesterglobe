@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-at-termoli",
+  "kind": "event.battle",
+  "title": {
+    "de": "Landung in Termoli",
+    "en": "Landing at Termoli"
+  },
+  "summary": {
+    "de": "Britische Kommandos nehmen bei Nacht eine Hafenstadt hinter der Front. Deutsche Panzer hätten sie fast wieder ins Meer geworfen.",
+    "en": "British commandos take a port behind the front by night. German tanks almost throw them back into the sea."
+  },
+  "time": {
+    "start": "1943-10-03",
+    "end": "1943-10-06"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q642460",
+    "wikipedia": {
+      "en": "Operation Devon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Devon",
+      "title": "Wikipedia (en): Operation Devon"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/OpSumm/OpSumm-7.html",
+      "title": "C. P. Stacey: The Canadian Army 1939–1945: An Official Historical Summary, 1948",
+      "locator": "ch. 7, p. 115"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-10.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 10, p. 170"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.98, 42.0],
+      "name": {
+        "de": "Termoli, Italien",
+        "en": "Termoli, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Fluss Biferno wollte die Wehrmacht die Achte Armee aufhalten. In der Nacht zum 3. Oktober 1943 landeten britische Kommandos dahinter und nahmen die kleine Stadt Termoli.\n\nDie deutsche Führung schickte eine Panzerdivision dagegen. Den Briten halfen Panzer aus Kanada, die über eine Brücke am Biferno kamen. Am 6. Oktober schossen in den Olivenhainen vor der Stadt Panzer auf Panzer. Am Abend war Termoli gerettet.",
+        "en": "On the river Biferno the German army wanted to stop the Eighth Army. In the night before 3 October 1943 British commandos landed behind it and took the small town of Termoli.\n\nThe German command sent a tank division against them. The British were helped by tanks from Canada, which came across a bridge on the Biferno. On 6 October tanks fired at tanks in the olive groves outside the town. By evening Termoli was saved."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1943"
+      }
+    ]
+  }
+}

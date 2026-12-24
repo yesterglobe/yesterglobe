@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-troina",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Troina",
+    "en": "The Battle of Troina"
+  },
+  "summary": {
+    "de": "Eine Woche lang verteidigen deutsche und italienische Soldaten ein Bergdorf am Ätna. Mehr als zwei Dutzend Mal greifen sie selbst wieder an.",
+    "en": "For a week German and Italian soldiers defend a mountain town near Etna. More than two dozen times they strike back."
+  },
+  "time": {
+    "start": "1943-07-31",
+    "end": "1943-08-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4872596",
+    "wikipedia": {
+      "en": "Battle of Troina"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Troina",
+      "title": "Wikipedia (en): Battle of Troina"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Sicily/USA-MTO-Sicily-17.html",
+      "title": "Albert N. Garland, Howard McGaw Smyth: Sicily and the Surrender of Italy, 1965",
+      "locator": "ch. 17"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/OpSumm/OpSumm-7.html",
+      "title": "C. P. Stacey: The Canadian Army 1939–1945: An Official Historical Summary, 1948",
+      "locator": "ch. 7"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.6, 37.7833],
+      "name": {
+        "de": "Troina, Sizilien",
+        "en": "Troina, Sicily"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Troina liegt hoch in den Bergen. Rundherum gibt es steile Hänge und enge Schluchten. Hier verlief die Etna-Linie, mit der die Wehrmacht Zeit gewinnen wollte.\n\nDie Amerikaner glaubten, der Ort sei schnell zu nehmen. Doch Hügel um Hügel wechselte mehrmals den Besitzer. In einer Kompanie waren am 5. August nur noch 17 Männer kampffähig. Am 6. August war der Ort endlich leer.\n\nDamit war die Linie durchbrochen. Die deutschen Truppen gingen aber geordnet zurück, von einer Stellung zur nächsten, bis an die Meerenge von Messina.",
+        "en": "Troina lies high in the mountains. All around there are steep slopes and narrow canyons. Here ran the Etna Line, with which the German army wanted to gain time.\n\nThe Americans believed the town would fall quickly. But hill after hill changed hands several times. On 5 August only 17 men in one company were still fit to fight. On 6 August the town was empty at last.\n\nWith that the line was broken. But the German troops went back in good order, from one position to the next, to the Strait of Messina."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "TroinaBombedChurch.jpg",
+        "caption": {
+          "de": "Eine im Krieg zerstörte Kirche unterhalb von Troina, 2013.",
+          "en": "A church below Troina that was destroyed in the war, 2013."
+        },
+        "credit": "Drrcs15",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-sicily-1943"
+      }
+    ]
+  }
+}

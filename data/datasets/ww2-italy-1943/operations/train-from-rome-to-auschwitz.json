@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:train-from-rome-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Zug von Rom nach Auschwitz",
+    "en": "The train from Rome to Auschwitz"
+  },
+  "summary": {
+    "de": "18 Viehwaggons, mehr als 1000 Menschen, vier Tage und Nächte. Am Morgen des 23. Oktober werden die meisten von ihnen im Gas ermordet.",
+    "en": "18 cattle wagons, more than 1,000 people, four days and nights. On the morning of 23 October most of them are murdered in the gas chambers."
+  },
+  "time": {
+    "start": "1943-10-18",
+    "end": "1943-10-22"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Rastrellamento_del_ghetto_di_Roma",
+      "title": "Wikipedia (it): Rastrellamento del ghetto di Roma"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_on_the_Roman_Ghetto",
+      "title": "Wikipedia (en): Raid on the Roman Ghetto"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1943-10-18T14:05+02:00",
+          "at": [12.5307, 41.9103],
+          "place": "Rom",
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Rastrellamento_del_ghetto_di_Roma",
+              "title": "Wikipedia (it): Rastrellamento del ghetto di Roma"
+            }
+          ]
+        },
+        {
+          "t": "1943-10-19T12:00+02:00",
+          "at": [11.88, 45.4167],
+          "place": "Padua",
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Rastrellamento_del_ghetto_di_Roma",
+              "title": "Wikipedia (it): Rastrellamento del ghetto di Roma"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-10-22T23:00+02:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Rastrellamento_del_ghetto_di_Roma",
+              "title": "Wikipedia (it): Rastrellamento del ghetto di Roma"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:raid-on-the-ghetto-of-rome"
+      }
+    ]
+  }
+}

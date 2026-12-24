@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:four-days-of-naples",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die vier Tage von Neapel",
+    "en": "The Four Days of Naples"
+  },
+  "summary": {
+    "de": "Die Wehrmacht will alle jungen Männer verschleppen. Da erhebt sich die Stadt. Nach vier Tagen Straßenkampf ziehen die Besatzer ab.",
+    "en": "The German army wants to deport all young men. Then the city rises up. After four days of street fighting the occupiers leave."
+  },
+  "time": {
+    "start": "1943-09-27",
+    "end": "1943-09-30"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1635328",
+    "wikipedia": {
+      "de": "Vier Tage von Neapel",
+      "en": "Four Days of Naples"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Four_Days_of_Naples",
+      "title": "Wikipedia (en): Four Days of Naples"
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Quattro_giornate_di_Napoli",
+      "title": "Wikipedia (it): Quattro giornate di Napoli"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Salerno/USA-MTO-Salerno-10.html",
+      "title": "Martin Blumenson: Salerno to Cassino, 1969",
+      "locator": "ch. 10, p. 166–168"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.25, 40.8333],
+      "name": {
+        "de": "Neapel, Italien",
+        "en": "Naples, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Neapel war hungrig und von Bomben zerstört. Der deutsche Kommandant Walter Schöll drohte, für jeden getöteten Deutschen hundert Bürger zu erschießen. Dann sollten alle Männer zwischen 18 und 33 zur Zwangsarbeit. Von 30.000 meldeten sich 150. Da begann eine Jagd in den Straßen. 8000 wurden gefasst.\n\nAm 27. September 1943 stoppte im Viertel Vomero eine Gruppe ein deutsches Auto. Von da an kämpfte die ganze Stadt: Frauen, Soldaten, Studenten, sogar Kinder. Der elf Jahre alte Gennaro Capuozzo starb dabei. Schöll musste verhandeln. Er durfte abziehen, dafür ließ er seine Geiseln frei.\n\nAm 1. Oktober kamen die ersten britischen Panzerwagen. Sie fanden eine Stadt, die sich selbst befreit hatte. Den Hafen und die Wasserleitungen hatten die Deutschen vorher gesprengt.",
+        "en": "Naples was hungry and destroyed by bombs. The German commander Walter Schöll threatened to shoot a hundred citizens for every German killed. Then all men between 18 and 33 were to do forced labour. Of 30,000 only 150 reported. Then a hunt began in the streets. 8,000 were caught.\n\nOn 27 September 1943 a group stopped a German car in the Vomero district. From then on the whole city fought: women, soldiers, students, even children. Eleven-year-old Gennaro Capuozzo was among the dead. Schöll had to negotiate. He was allowed to leave and released his hostages in return.\n\nOn 1 October the first British armoured cars arrived. They found a city that had freed itself. The Germans had blown up the port and the water mains before that."
+      },
+      "significance": {
+        "de": "Neapel war die erste große Stadt Europas, die sich gegen die deutschen Besatzer erhob, und das mit Erfolg.",
+        "en": "Naples was the first large city in Europe to rise against the German occupiers, and it succeeded."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Quattrogiornate.jpg",
+        "caption": {
+          "de": "Aufständische in Neapel feiern die Befreiung, 1943.",
+          "en": "Insurgents in Naples celebrate the liberation, 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The British Army in Italy 1943 NA7433.jpg",
+        "caption": {
+          "de": "Ein britischer Panzerwagen vor dem Rathaus von Neapel, 1. Oktober 1943.",
+          "en": "A British armoured car in front of the town hall of Naples, 1 October 1943."
+        },
+        "credit": "Mott, No 2 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 327,
+        "high": 562,
+        "confidence": "disputed",
+        "note": {
+          "de": "Kämpfer und unbewaffnete Bürger. Die Angaben gehen auseinander.",
+          "en": "Fighters and unarmed citizens. The figures differ."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1943"
+      }
+    ]
+  }
+}

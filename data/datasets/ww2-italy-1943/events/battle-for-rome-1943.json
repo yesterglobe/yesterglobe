@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-for-rome-1943",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der verlorene Kampf um Rom",
+    "en": "The lost fight for Rome"
+  },
+  "summary": {
+    "de": "Der König und die Generäle sind geflohen. An der Porta San Paolo kämpfen Soldaten und Bürger trotzdem gegen die Wehrmacht.",
+    "en": "The king and the generals have fled. At the Porta San Paolo soldiers and citizens fight the German army all the same."
+  },
+  "time": {
+    "start": "1943-09-08",
+    "end": "1943-09-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3844257",
+    "wikipedia": {
+      "en": "German occupation of Rome"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Mancata_difesa_di_Roma",
+      "title": "Wikipedia (it): Mancata difesa di Roma"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Sicily/USA-MTO-Sicily-28.html",
+      "title": "Albert N. Garland, Howard McGaw Smyth: Sicily and the Surrender of Italy, 1965",
+      "locator": "ch. 28"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4815, 41.8767],
+      "name": {
+        "de": "Porta San Paolo, Rom",
+        "en": "Porta San Paolo, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um Rom standen mehr italienische als deutsche Soldaten. Doch als die Wehrmacht am Abend des 8. September 1943 angriff, fehlte ein klarer Befehl. Am nächsten Morgen waren König, Regierung und Heeresleitung aus der Stadt verschwunden.\n\nEinige Einheiten kämpften trotzdem, vor allem die Grenadiere im Süden. Hunderte Bürger kamen dazu und holten sich Waffen. An der alten Stadtmauer bei der Porta San Paolo standen sie am 10. September deutschen Panzern gegenüber. Der Lehrer Raffaele Persichetti fiel dort.\n\nAm späten Nachmittag gab Rom auf. Etwa 600 Menschen waren tot, andere Schätzungen nennen tausend. Rom blieb neun Monate lang besetzt.",
+        "en": "There were more Italian than German soldiers around Rome. But when the German army attacked on the evening of 8 September 1943, there was no clear order. The next morning the king, the government and the army command had disappeared from the city.\n\nSome units fought all the same, above all the grenadiers in the south. Hundreds of citizens joined them and got hold of weapons. At the old city wall by the Porta San Paolo they faced German tanks on 10 September. The teacher Raffaele Persichetti was killed there.\n\nIn the late afternoon Rome gave up. About 600 people were dead; other estimates say a thousand. Rome stayed occupied for nine months."
+      },
+      "significance": {
+        "de": "In Italien gelten diese Tage als Beginn des Widerstands, der Resistenza.",
+        "en": "In Italy these days are seen as the beginning of the resistance, the Resistenza."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Granatieri a Porta san Paolo 1943.jpg",
+        "caption": {
+          "de": "Italienische Grenadiere an der Porta San Paolo, 10. September 1943.",
+          "en": "Italian grenadiers at the Porta San Paolo, 10 September 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "best": 597,
+        "high": 1000,
+        "low": 597,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

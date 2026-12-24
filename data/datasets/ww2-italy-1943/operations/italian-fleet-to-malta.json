@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:italian-fleet-to-malta",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die italienische Flotte fährt nach Malta",
+    "en": "The Italian fleet sails to Malta"
+  },
+  "summary": {
+    "de": "Aus La Spezia entkommt die Flotte den Deutschen. Vor Sardinien verliert sie die „Roma“. Danach fährt sie zu den Alliierten.",
+    "en": "The fleet escapes the Germans from La Spezia. Off Sardinia it loses the Roma. Then it sails to the Allies."
+  },
+  "time": {
+    "start": "1943-09-09",
+    "end": "1943-09-11"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+      "title": "Wikipedia (en): Italian battleship Roma (1940)"
+    },
+    {
+      "url": "https://it.wikipedia.org/wiki/Fuga_di_Vittorio_Emanuele_III",
+      "title": "Wikipedia (it): Fuga di Vittorio Emanuele III"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:italy",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1943-09-09T03:00+02:00",
+          "at": [9.8167, 44.07],
+          "place": "La Spezia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+              "title": "Wikipedia (en): Italian battleship Roma (1940)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-09-09T09:00+02:00",
+          "at": [8.6, 43.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+              "title": "Wikipedia (en): Italian battleship Roma (1940)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-09T13:30+02:00",
+          "at": [8.6, 41.35],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+              "title": "Wikipedia (en): Italian battleship Roma (1940)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-09T16:02+02:00",
+          "at": [8.2931, 41.1578],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+              "title": "Wikipedia (en): Italian battleship Roma (1940)"
+            }
+          ]
+        },
+        {
+          "t": "1943-09-10T06:00+02:00",
+          "at": [7.5, 39.0],
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Fuga_di_Vittorio_Emanuele_III",
+              "title": "Wikipedia (it): Fuga di Vittorio Emanuele III"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-10T16:00+02:00",
+          "at": [9.5, 37.6],
+          "sources": [
+            {
+              "url": "https://it.wikipedia.org/wiki/Fuga_di_Vittorio_Emanuele_III",
+              "title": "Wikipedia (it): Fuga di Vittorio Emanuele III"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-09-11T08:00+02:00",
+          "at": [14.52, 35.9],
+          "place": "Malta",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+              "title": "Wikipedia (en): Italian battleship Roma (1940)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-roma"
+      }
+    ]
+  }
+}

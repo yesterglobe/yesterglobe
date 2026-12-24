@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:viannos-massacres",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Massaker von Viannos auf Kreta",
+    "en": "The Viannos massacres on Crete"
+  },
+  "summary": {
+    "de": "Weil Partisanen Soldaten angegriffen haben, zieht die Wehrmacht durch zwanzig Dörfer im Süden Kretas. Mehr als 500 Menschen werden erschossen.",
+    "en": "Because partisans have attacked soldiers, the German army moves through twenty villages in southern Crete. More than 500 people are shot."
+  },
+  "time": {
+    "start": "1943-09-14",
+    "end": "1943-09-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5883955",
+    "wikipedia": {
+      "en": "Viannos massacres"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Viannos_massacres",
+      "title": "Wikipedia (en): Viannos massacres"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.4167, 35.05],
+      "name": {
+        "de": "Viannos, Kreta",
+        "en": "Viannos, Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der italienischen Kapitulation hofften viele auf Kreta, dass die Alliierten bald landen würden. Partisanen griffen einen deutschen Posten an. Der General Friedrich-Wilhelm Müller ließ die Gegend um Viannos dafür büßen.\n\nVom 14. bis 16. September 1943 erschossen Soldaten in den Dörfern wahllos Menschen. Danach brannten sie die Häuser und die Ernte nieder. Die Überlebenden durften nicht zurück und ihre Toten nicht begraben.\n\nMüller wurde nach dem Krieg an Griechenland ausgeliefert und hingerichtet.",
+        "en": "After the Italian surrender many people on Crete hoped that the Allies would soon land. Partisans attacked a German post. General Friedrich-Wilhelm Müller made the area around Viannos pay for it.\n\nFrom 14 to 16 September 1943 soldiers shot people in the villages at random. Then they burned down the houses and the harvest. The survivors were not allowed to return or to bury their dead.\n\nAfter the war Müller was handed over to Greece and executed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Amiras Memorial R03.jpg",
+        "caption": {
+          "de": "Das Denkmal in Amiras für die Opfer der Dörfer, 2010.",
+          "en": "The memorial in Amiras for the victims of the villages, 2010."
+        },
+        "credit": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

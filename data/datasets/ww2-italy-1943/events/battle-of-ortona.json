@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-ortona",
+  "kind": "event.battle",
+  "title": {
+    "de": "Weihnachten in den Ruinen von Ortona",
+    "en": "Christmas in the ruins of Ortona"
+  },
+  "summary": {
+    "de": "Kanadier und deutsche Fallschirmjäger kämpfen eine Woche lang um jedes Haus. Statt durch die Straßen gehen sie durch die Wände.",
+    "en": "Canadians and German paratroopers fight for every house for a week. Instead of using the streets they go through the walls."
+  },
+  "time": {
+    "start": "1943-12-20",
+    "end": "1943-12-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1634968",
+    "wikipedia": {
+      "de": "Schlacht um Ortona",
+      "en": "Battle of Ortona"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/OpSumm/OpSumm-8.html",
+      "title": "C. P. Stacey: The Canadian Army 1939–1945: An Official Historical Summary, 1948",
+      "locator": "ch. 8, p. 126"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ortona",
+      "title": "Wikipedia (en): Battle of Ortona"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.4036, 42.3531],
+      "name": {
+        "de": "Ortona, Italien",
+        "en": "Ortona, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ortona ist eine alte Hafenstadt mit engen Gassen. Die Verteidiger sprengten Häuser und füllten die Straßen mit Schutt. Wer sich hineinwagte, war ein leichtes Ziel.\n\nDie Kanadier fanden einen anderen Weg. Sie sprengten Löcher in die Wände und kamen so von einem Haus ins nächste, ohne ins Freie zu treten. „Mauselöcher“ nannten sie das.\n\nAm 25. Dezember 1943 holten sie die Kompanien nacheinander zum Essen in eine Kirche, mit weißen Tischtüchern. Danach gingen die Männer zurück an die Front, ein paar Straßen weiter. Am 28. Dezember war Ortona leer. In den Kämpfen dieses Monats starben 1375 Kanadier.",
+        "en": "Ortona is an old port with narrow lanes. The defenders blew up houses and filled the streets with rubble. Anyone who ventured in was an easy target.\n\nThe Canadians found another way. They blew holes in the walls and moved from one house to the next without stepping outside. They called it “mouse-holing”.\n\nOn 25 December 1943 they brought the companies one after another to a church for dinner, with white tablecloths. Then the men went back to the front a few streets away. On 28 December Ortona was empty. 1,375 Canadians died in the fighting of that month."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Loyal Edmonton Regiment infantry and Three Rivers Regiment Sherman tanks advancing in Ortona December 1943.jpg",
+        "caption": {
+          "de": "Kanadische Soldaten und Panzer in Ortona, 23. Dezember 1943.",
+          "en": "Canadian soldiers and tanks in Ortona, 23 December 1943."
+        },
+        "credit": "Terry F. Rowe",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:canada",
+        "best": 1375,
+        "note": {
+          "de": "In allen Kämpfen am Moro und in Ortona im Dezember.",
+          "en": "In all the fighting on the Moro and in Ortona in December."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-italy-1943"
+      }
+    ]
+  }
+}

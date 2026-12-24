@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:italy-declares-war-on-germany",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Italien erklärt Deutschland den Krieg",
+    "en": "Italy declares war on Germany"
+  },
+  "summary": {
+    "de": "Fünf Wochen nach dem Waffenstillstand wechselt das Königreich im Süden die Seite. Verbündeter darf es nicht heißen, nur „Mitkämpfender“.",
+    "en": "Five weeks after the armistice the kingdom in the south changes sides. It is not called an ally, only a “co-belligerent”."
+  },
+  "time": "1943-10-13",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-MTO-Sicily/USA-MTO-Sicily-29.html",
+      "title": "Albert N. Garland, Howard McGaw Smyth: Sicily and the Surrender of Italy, 1965",
+      "locator": "ch. 29"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pietro_Badoglio",
+      "title": "Wikipedia (en): Pietro Badoglio"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_San_Pietro_Infine",
+      "title": "Wikipedia (en): Battle of San Pietro Infine"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.95, 40.6328],
+      "name": {
+        "de": "Brindisi, Sitz der Regierung",
+        "en": "Brindisi, seat of the government"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit September regierte Badoglio von Brindisi aus. Er drängte zum Krieg gegen den früheren Verbündeten, um die italienischen Soldaten zu schützen, die in deutsche Hand fielen. Der König wollte warten, bis er wieder in Rom war. Am 13. Oktober 1943 gab er nach.\n\nDie Alliierten nannten Italien nun „mitkämpfend“. Einen Verbündeten nannten sie es nicht. Im Dezember kämpften bei San Pietro zum ersten Mal wieder italienische Truppen, diesmal gegen die Wehrmacht.",
+        "en": "Since September Badoglio had governed from Brindisi. He pressed for war against the former ally, to protect the Italian soldiers who fell into German hands. The king wanted to wait until he was back in Rome. On 13 October 1943 he gave way.\n\nThe Allies now called Italy a “co-belligerent”. They did not call it an ally. In December Italian troops fought again for the first time near San Pietro, this time against the German army."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pietro Badoglio 3.jpg",
+        "caption": {
+          "de": "Pietro Badoglio, der Regierungschef.",
+          "en": "Pietro Badoglio, the head of government."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

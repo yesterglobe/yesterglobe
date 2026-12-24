@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:submarine-with-the-false-letters",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Ein U-Boot bringt den Toten nach Spanien",
+    "en": "A submarine takes the dead man to Spain"
+  },
+  "summary": {
+    "de": "Zehn Tage fährt die „Seraph“ von Schottland nach Huelva. Nur wenige an Bord wissen, dass in dem Behälter ein Mensch liegt.",
+    "en": "The Seraph sails from Scotland to Huelva for ten days. Only a few on board know that there is a human being in the container."
+  },
+  "time": {
+    "start": "1943-04-19",
+    "end": "1943-04-30"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+      "title": "Wikipedia (en): Operation Mincemeat"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1943-04-19T18:00+02:00",
+          "at": [-4.9, 55.97],
+          "place": "Holy Loch",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+              "title": "Wikipedia (en): Operation Mincemeat"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-04-22T12:00+02:00",
+          "at": [-9.8, 51.5],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+              "title": "Wikipedia (en): Operation Mincemeat"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-26T12:00+02:00",
+          "at": [-10.6, 43.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+              "title": "Wikipedia (en): Operation Mincemeat"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-29T12:00+02:00",
+          "at": [-7.3, 36.95],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+              "title": "Wikipedia (en): Operation Mincemeat"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-30T04:15+02:00",
+          "at": [-7.0, 37.17],
+          "place": "Huelva",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Mincemeat",
+              "title": "Wikipedia (en): Operation Mincemeat"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-mincemeat"
+      }
+    ]
+  }
+}

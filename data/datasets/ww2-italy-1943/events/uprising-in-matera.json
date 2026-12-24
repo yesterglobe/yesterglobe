@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:uprising-in-matera",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Aufstand in Matera",
+    "en": "Uprising in Matera"
+  },
+  "summary": {
+    "de": "Die Bewohner von Matera greifen die abziehenden deutschen Soldaten an. Diese sprengen ein Haus voller Gefangener. 26 Menschen sterben.",
+    "en": "The people of Matera attack the German soldiers as they leave. The soldiers blow up a house full of prisoners. 26 people die."
+  },
+  "time": "1943-09-21",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q21190329"
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Strage_di_Matera",
+      "title": "Wikipedia (it): Strage di Matera"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.6, 40.6667],
+      "name": {
+        "de": "Matera, Italien",
+        "en": "Matera, Italy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im September 1943 zogen sich die Deutschen aus Matera zurück. Vorher nahmen sie Männer fest und sperrten sie in ein Haus der faschistischen Miliz.\n\nAm Abend des 21. September griffen Bürger und Soldaten zu den Waffen. Elf von ihnen fielen. Bevor die Deutschen gingen, sprengten sie das Haus mit den Gefangenen. Fünfzehn starben, nur der Soldat Giuseppe Calderaro wurde am nächsten Tag lebend aus den Trümmern geholt.",
+        "en": "In September 1943 the Germans withdrew from Matera. Before they did, they arrested men and locked them in a house of the Fascist militia.\n\nOn the evening of 21 September citizens and soldiers took up arms. Eleven of them were killed. Before the Germans left, they blew up the house with the prisoners in it. Fifteen died; only the soldier Giuseppe Calderaro was pulled from the rubble alive the next day."
+      },
+      "significance": {
+        "de": "Matera gilt als eine der ersten Städte Italiens, die sich gegen die Besatzer erhoben.",
+        "en": "Matera is seen as one of the first towns in Italy to rise against the occupiers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Matera lapide.jpg",
+        "caption": {
+          "de": "Eine Gedenktafel für die Toten des 21. September 1943 in Matera.",
+          "en": "A plaque for the dead of 21 September 1943 in Matera."
+        },
+        "credit": "Ricercastorica",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 26
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}

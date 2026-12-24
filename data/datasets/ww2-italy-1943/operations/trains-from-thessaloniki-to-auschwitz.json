@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:trains-from-thessaloniki-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Züge aus Thessaloniki",
+    "en": "The trains from Thessaloniki"
+  },
+  "summary": {
+    "de": "Von März bis August 1943 fahren die Züge quer durch Europa. Mehr als 45.000 Menschen werden nach Auschwitz gebracht. Gezeigt ist nur die Richtung.",
+    "en": "From March to August 1943 the trains cross Europe. More than 45,000 people are taken to Auschwitz. Only the direction is shown."
+  },
+  "time": {
+    "start": "1943-03-15",
+    "end": "1943-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/salonika",
+      "title": "United States Holocaust Memorial Museum: Salonika"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece",
+      "title": "Wikipedia (en): The Holocaust in Greece"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1943-03-15T12:00+01:00",
+          "at": [22.93, 40.645],
+          "place": "Thessaloniki",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/salonika",
+              "title": "United States Holocaust Memorial Museum: Salonika"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece",
+              "title": "Wikipedia (en): The Holocaust in Greece"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-03-20T12:00+01:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/salonika",
+              "title": "United States Holocaust Memorial Museum: Salonika"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Holocaust_in_Greece",
+              "title": "Wikipedia (en): The Holocaust in Greece"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:deportation-of-the-jews-of-thessaloniki"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-roma",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Der Untergang der „Roma“",
+    "en": "The sinking of the Roma"
+  },
+  "summary": {
+    "de": "Italiens Flotte ist auf dem Weg zu den Alliierten. Deutsche Flugzeuge versenken ihr Flaggschiff mit einer ferngelenkten Bombe. 1393 Männer sterben.",
+    "en": "Italy’s fleet is on its way to the Allies. German aircraft sink its flagship with a radio-guided bomb. 1,393 men die."
+  },
+  "time": "1943-09-09",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_battleship_Roma_(1940)",
+      "title": "Wikipedia (en): Italian battleship Roma (1940)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.2931, 41.1578],
+      "name": {
+        "de": "Vor der Nordküste Sardiniens",
+        "en": "Off the north coast of Sardinia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Waffenstillstand sollte die italienische Flotte nicht in deutsche Hände fallen. In der Nacht zum 9. September 1943 lief sie aus La Spezia aus. An der Spitze fuhr das neue Schlachtschiff „Roma“ mit dem Admiral Carlo Bergamini.\n\nAm Nachmittag kamen Flugzeuge in Sicht. Bergamini hielt sie für den Schutz, den die Alliierten versprochen hatten. Es waren deutsche Bomber. Sie trugen eine neue Waffe: eine schwere Bombe, die ein Mann im Flugzeug mit Funk ins Ziel lenkte.\n\nZwei dieser Bomben trafen die „Roma“. Die Munition explodierte, das Schiff brach auseinander. Der Rest der Flotte erreichte Malta.",
+        "en": "After the armistice the Italian fleet was not to fall into German hands. In the night before 9 September 1943 it left La Spezia. At its head sailed the new battleship Roma with Admiral Carlo Bergamini.\n\nIn the afternoon aircraft came into sight. Bergamini took them for the cover that the Allies had promised. They were German bombers. They carried a new weapon: a heavy bomb that a man in the aircraft steered to its target by radio.\n\nTwo of these bombs hit the Roma. The ammunition exploded and the ship broke apart. The rest of the fleet reached Malta."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Italian battleship Roma (1940) starboard bow view.jpg",
+        "caption": {
+          "de": "Das Schlachtschiff „Roma“, 1942 oder 1943.",
+          "en": "The battleship Roma, 1942 or 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "best": 1393
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-occupation-of-italy-1943"
+      }
+    ]
+  }
+}
