@@ -73,9 +73,7 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
     e && { name: tr(e.detail.record.title, locale), href: `/${locale}/${e.path}` };
   const [before, after] = [near(pages[index - 1]), near(pages[index + 1])];
   const kind = library.kind(record.kind, locale);
-  const description = shorten(
-    [`${title}, ${when}.`, lead || text.split(/\n\s*\n/)[0]].filter(Boolean).join(' '),
-  );
+  const description = searchText(record, `${title}, ${when}.`, locale);
 
   return {
     locale,
@@ -113,6 +111,22 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
     thin: entry.thin,
     maps,
   };
+}
+
+/**
+ * What stands below the title in a search result: what happened, and after it why it matters, as far
+ * as there is room. Name and date already stand above. Only a text of a few words needs them again.
+ */
+export function searchText(
+  { summary, components: { narrative } }: Pick<RecordDetail['record'], 'summary' | 'components'>,
+  name: string,
+  locale: Locale,
+): string {
+  const [opening = ''] = tr(narrative?.body, locale).split(/\n\s*\n/);
+  const told = [tr(summary, locale) || opening, tr(narrative?.significance, locale)]
+    .filter(Boolean)
+    .join(' ');
+  return shorten(told.length < 60 ? `${name} ${told}` : told);
 }
 
 /** Search results show about 60 characters. The name comes first, then as much of the date as fits. */

@@ -48,7 +48,7 @@ export function feeds(places: Place[], originOf: (c: Context) => string): Hono {
       const versions = [...twins, ...(english ? [['x-default', english[1]] as const] : [])]
         .map(([l, path]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${origin}${path}"/>`)
         .join('');
-      const image = page.share.src.startsWith('/v1/media/')
+      const image = page.share.src.startsWith('/photo/')
         ? `<image:image><image:loc>${escapeHtml(origin + page.share.src)}</image:loc></image:image>`
         : '';
       return `<url><loc>${origin}${page.path}</loc>${versions}${image}</url>`;

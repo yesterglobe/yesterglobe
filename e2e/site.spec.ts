@@ -53,6 +53,7 @@ async function each<T>(items: Iterable<T>, work: (item: T) => Promise<void>): Pr
 
 async function places(request: APIRequestContext): Promise<string[]> {
   const map = await (await request.get('/sitemap.xml')).text();
+  expect(map).toMatch(/<image:loc>[^<]*\/photo\//);
   return [...map.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url = '']) => url);
 }
 
