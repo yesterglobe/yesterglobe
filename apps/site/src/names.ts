@@ -1,0 +1,112 @@
+import type { Locale } from '@atlas/chronology';
+import type { RecordDetail } from '@atlas/format';
+import { tr } from './library.ts';
+
+type Named = Pick<RecordDetail['record'], 'id' | 'title' | 'links'>;
+
+/**
+ * Names that are not repeated as if they were ours. A reader still finds the record with them in the
+ * search of the atlas, and where a text says who used such a word, it says so itself.
+ */
+const NOT_OURS: Record<string, readonly Locale[]> = {
+  // Words of those who did it, or words that make it smaller.
+  'americas:cajamarca-massacre': ['de', 'en'],
+  'americas:great-swamp-massacre': ['en'],
+  'americas:powhatan-attack-of-1622': ['de', 'en'],
+  'americas:trail-of-tears': ['en'],
+  'ww2:bydgoszcz-3-4-september': ['de', 'en'],
+  'ww2:comfort-women': ['de', 'en'],
+  'ww2:deportations-from-the-warsaw-ghetto': ['de', 'en'],
+  'ww2:forced-labourers-from-the-east': ['de', 'en'],
+  'ww2:november-pogroms': ['en'],
+  'ww2:operation-reinhard': ['de', 'en'],
+  'ww2:papuan-carriers': ['en'],
+  // The article is about more than the event, or about something next to it.
+  'americas:black-loyalists-leave-new-york': ['en'],
+  'americas:chaco-canyon': ['de', 'en'],
+  'milestone:columbus-landfall': ['de', 'en'],
+  'milestone:da-gama-india': ['en'],
+  'milestone:treasure-voyages': ['de'],
+  'rome:assassination-of-caesar': ['de'],
+  'rome:end-of-the-kings': ['de'],
+  'rome:first-slave-war': ['de'],
+  'rome:great-persecution': ['de'],
+  'ww2:anglo-polish-alliance': ['de'],
+  'ww2:auschwitz-birkenau': ['de', 'en'],
+  'ww2:battle-of-the-caucasus': ['de'],
+  'ww2:bombing-of-warsaw-25-september': ['en'],
+  'ww2:declarations-of-war-on-germany': ['de', 'en'],
+  'ww2:end-of-the-third-republic': ['de'],
+  'ww2:occupation-of-prague': ['en'],
+  'ww2:saar-offensive': ['de'],
+  'ww2:sinking-of-the-athenia': ['en'],
+  'ww2:sinking-of-the-elli': ['en'],
+  'ww2:sinking-of-the-lancastria': ['en'],
+  'ww2:soviet-invasion-front': ['de', 'en'],
+  'ww2:surrender-in-tunisia': ['de', 'en'],
+};
+
+/** Words that do not tell one name from another. */
+const SMALL = new Set(
+  'der die das des dem den von vom bei beim am an auf im in um und zum zur the of at on in and to'.split(
+    ' ',
+  ),
+);
+
+/** Words that many events share. Two names with nothing else in common mean the same place in two spellings. */
+const COMMON = new Set(
+  'battle siege massacre schlacht belagerung massaker second zweite krieg war operation'.split(' '),
+);
+
+/**
+ * The name under which an encyclopedia has the event, if our title says it differently. "Napoleon
+ * sells Louisiana" tells more, but people look for the Louisiana Purchase.
+ */
+export function knownName(record: Named, locale: Locale): string | null {
+  // Without a Wikidata id the article is only about something close.
+  const article = record.links?.wikidata && record.links.wikipedia?.[locale];
+  if (!article || NOT_OURS[record.id]?.includes(locale)) return null;
+  const name = article.replace(/ \([^)]*\)$/, '').replaceAll("'", '’');
+  return within(name, tr(record.title, locale)) ? null : name;
+}
+
+/** Both names if there is room, because one is looked for and the other one tells. */
+export function searchTitles(title: string, known: string | null): string[] {
+  if (!known) return [title];
+  const likeness = alike(title, known);
+  const there = new Set(wordsOf(title));
+  const shared = wordsOf(known).some((word) => there.has(word) && !COMMON.has(word));
+  // Our spelling stays: "Battle of Kyiv" and not "Battle of Kiev".
+  if (likeness > 0.6 && !shared) return [title];
+  // "Battle of Bunker Hill: Bunker Hill" would say the same twice.
+  if ((likeness > 0.5 && shared) || within(title, known)) return [known, title];
+  return title.includes(':') ? [known, title] : [`${known}: ${title}`, known, title];
+}
+
+const wordsOf = (name: string) =>
+  (
+    name
+      .toLowerCase()
+      .replaceAll('’', '')
+      .replaceAll("'", '')
+      .match(/[\p{L}\p{N}]+/gu) ?? []
+  ).filter((word) => !SMALL.has(word));
+
+/** Whether every word of the first name also stands in the second one. */
+function within(name: string, other: string): boolean {
+  const there = new Set(wordsOf(other));
+  return wordsOf(name).every((word) => there.has(word));
+}
+
+/** How many pairs of letters two names share, from 0 to 1. */
+function alike(a: string, b: string): number {
+  const [x, y] = [pairs(a), pairs(b)];
+  const shared = [...x].filter((pair) => y.has(pair)).length;
+  return (2 * shared) / (x.size + y.size || 1);
+}
+
+function pairs(name: string): Set<string> {
+  return new Set(
+    wordsOf(name).flatMap((word) => Array.from(word).map((c, i) => c + (word[i + 1] ?? ''))),
+  );
+}

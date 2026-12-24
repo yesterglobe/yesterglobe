@@ -27,7 +27,7 @@ A dataset is a folder in `data/datasets` with a `dataset.json` and the files it 
 | `time`       | A date, or `start` and `end`.                                                           |
 | `salience`   | 5 changed the world and shows from far away, 1 matters locally.                         |
 | `confidence` | `documented`, `approximate`, `disputed`, `legendary` or `derived`.                      |
-| `links`      | Wikidata id and Wikipedia titles by language.                                           |
+| `links`      | Wikidata id and Wikipedia titles by language. With the id, the title is a second name.  |
 | `sources`    | Where a reader can check it. Required for curated data.                                 |
 
 ## Dates

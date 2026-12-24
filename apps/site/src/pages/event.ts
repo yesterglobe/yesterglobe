@@ -3,6 +3,7 @@ import type { CitationInput, LonLat, RecordDetail } from '@atlas/format';
 import { atlasLink, type Entry, type Library, tr } from '../library.ts';
 import type { MapExtras } from '../map.ts';
 import { address, plain } from '../markdown.ts';
+import { knownName, searchTitles } from '../names.ts';
 import { type Page, shorten } from '../page.ts';
 import { correctionForm, fileOnGitHub, otherLocale, TEXT } from '../text.ts';
 import { formatSpan, formatYears, toIso, withoutClock } from '../time.ts';
@@ -14,6 +15,7 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
   const { narrative, media, metrics, parties, place } = record.components;
   const path = `/${locale}/${entry.path}`;
   const title = tr(record.title, locale);
+  const known = knownName(record, locale);
   const when = formatSpan(time, locale);
   const where = tr(place?.name, locale);
   const lead = tr(narrative?.significance, locale);
@@ -80,10 +82,10 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
     path,
     twin: `/${otherLocale(locale)}/${entry.path}`,
     kind: 'record',
-    title: titleOf(title, time, detail.summary, locale),
+    title: titleOf(searchTitles(title, known), time, detail.summary, locale),
     description,
     heading: title,
-    meta: [`**${kind}**`, when, plain(where)].filter(Boolean).join(' · '),
+    meta: [`**${kind}**`, plain(known ?? ''), when, plain(where)].filter(Boolean).join(' · '),
     ...(lead ? { lead: plain(lead) } : {}),
     body: body.join('\n\n'),
     actions: [
@@ -107,7 +109,7 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
           [`topic-${dataset.id}.${locale}`, `home.${locale}`],
           tr(dataset.title, locale),
         ),
-    data: [article(detail, locale, title, description)],
+    data: [article(detail, locale, title, known, description)],
     thin: entry.thin,
     maps,
   };
@@ -131,19 +133,22 @@ export function searchText(
 
 /** Search results show about 60 characters. The name comes first, then as much of the date as fits. */
 function titleOf(
-  title: string,
+  names: string[],
   time: RecordDetail['time'],
   { start, end }: RecordDetail['summary'],
   locale: Locale,
 ): string {
-  const days = `${title} (${formatSpan(withoutClock(time), locale)})`;
-  return days.length <= 66 ? days : `${title} (${formatYears(start, end, locale)})`;
+  const days = formatSpan(withoutClock(time), locale);
+  const years = formatYears(start, end, locale);
+  const titles = names.flatMap((name) => [`${name} (${days})`, `${name} (${years})`]);
+  return titles.find((title) => title.length <= 66) ?? titles.at(-1) ?? '';
 }
 
 function article(
   { record, time, summary, dataset, sources }: RecordDetail,
   locale: Locale,
   title: string,
+  known: string | null,
   description: string,
 ) {
   const { links } = record;
@@ -159,6 +164,7 @@ function article(
     about: {
       '@type': 'Thing',
       name: title,
+      ...(known ? { alternateName: known } : {}),
       ...(same.length > 0 ? { sameAs: same } : {}),
     },
     ...(summary.at

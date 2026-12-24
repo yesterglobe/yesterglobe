@@ -91,6 +91,9 @@ What goes wrong easily:
 - Ids are global and never change. Look for an existing actor (`state:…`) before you add one.
 - `links.wikidata` makes a curated record replace the imported one about the same thing. Leave it out and the
   event may appear twice. A wrong id hides something else.
+- With that id, the title in `links.wikipedia` becomes a second name of the event on its page and in search results.
+  Is it a word of the perpetrators, or is the article about more than the event? Then add it to `NOT_OURS` in
+  `apps/site/src/names.ts`.
 - `salience` 5 is for events that changed the world. Compare with similar records before you choose.
 
 To add a

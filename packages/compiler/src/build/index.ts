@@ -324,7 +324,9 @@ function writeDatabase(
         s.end,
       );
     }
-    phrase.run(rowid, Object.values(r.title).join(' '), Object.values(r.summary ?? {}).join(' '));
+    // People also look for the name an encyclopedia uses, and in the language they know it in.
+    const names = new Set([...Object.values(r.title), ...Object.values(r.links?.wikipedia ?? {})]);
+    phrase.run(rowid, [...names].join(' '), Object.values(r.summary ?? {}).join(' '));
     for (const x of r.components.relations ?? []) relation.run(r.id, x.to, x.type);
     for (const x of r.components.parties ?? []) relation.run(r.id, x.actor, x.role);
     for (const x of r.components.media ?? []) media.run(x.commons);
