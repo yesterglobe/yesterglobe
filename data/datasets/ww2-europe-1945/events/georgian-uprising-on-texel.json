@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:georgian-uprising-on-texel",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand der Georgier auf Texel",
+    "en": "The Georgian uprising on Texel"
+  },
+  "summary": {
+    "de": "Auf einer niederländischen Insel erheben sich 800 Georgier gegen die Deutschen. Dort wird noch gekämpft, als in Europa längst Frieden ist.",
+    "en": "On a Dutch island 800 Georgians rise against the Germans. There is still fighting there when Europe has long been at peace."
+  },
+  "time": {
+    "start": "1945-04-05",
+    "end": "1945-05-20"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q161391",
+    "wikipedia": {
+      "de": "Georgischer Aufstand auf Texel",
+      "en": "Georgian uprising on Texel"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Georgian_uprising_on_Texel",
+      "title": "Wikipedia (en): Georgian uprising on Texel"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.8, 53.1],
+      "name": {
+        "de": "Texel, Niederlande",
+        "en": "Texel, Netherlands"
+      },
+      "radiusKm": 12
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Georgier waren Soldaten der Roten Armee gewesen und in Gefangenschaft geraten. Um nicht zu verhungern, dienten viele in der Wehrmacht. So kam ein Bataillon mit 800 Georgiern und 400 Deutschen nach Texel.\n\nIn der Nacht zum 6. April töteten die Georgier etwa 200 Deutsche im Schlaf und auf Wache. Sie hofften auf eine Landung der Alliierten. Die kam nicht. Vom Festland rückte Verstärkung an, wochenlang wurde um Höfe und den Leuchtturm gekämpft. Gefangene mussten ihr eigenes Grab graben. Bauern versteckten, wen sie konnten.\n\nErst am 20. Mai beendeten Kanadier die Kämpfe.",
+        "en": "The Georgians had been soldiers of the Red Army and had been taken prisoner. To avoid starving, many served in the Wehrmacht. So a battalion of 800 Georgians and 400 Germans came to Texel.\n\nIn the night to 6 April the Georgians killed about 200 Germans asleep and on guard. They hoped for a landing by the Allies. It did not come. Reinforcements arrived from the mainland, and for weeks there was fighting for farms and the lighthouse. Prisoners had to dig their own graves. Farmers hid those they could.\n\nOnly on 20 May did Canadians end the fighting."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Georgische soldaten op Texel, Bestanddeelnr 901-0806.jpg",
+        "caption": {
+          "de": "Überlebende Georgier auf Texel, 1945.",
+          "en": "Surviving Georgians on Texel, 1945."
+        },
+        "credit": "Anefo",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "Russen begraafplaats Loladze Texel.jpg",
+        "caption": {
+          "de": "Der georgische Friedhof auf Texel, 2008.",
+          "en": "The Georgian cemetery on Texel, 2008."
+        },
+        "credit": "inyucho",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 565,
+        "confidence": "disputed",
+        "note": {
+          "de": "Georgier. Eine kanadische Zählung nennt 470.",
+          "en": "Georgians. A Canadian count gives 470."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 812
+      },
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "best": 120
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

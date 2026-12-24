@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ruhr-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Ruhrkessel",
+    "en": "The Ruhr pocket"
+  },
+  "summary": {
+    "de": "Zwei amerikanische Armeen schließen im April 1945 das Ruhrgebiet ein. 317.000 Soldaten ergeben sich. Ihr General löst seine Armee einfach auf.",
+    "en": "In April 1945 two American armies surround the Ruhr. 317,000 soldiers surrender. Their general simply dissolves his army."
+  },
+  "time": {
+    "start": "1945-04-01",
+    "end": "1945-04-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q699093",
+    "wikipedia": {
+      "de": "Ruhrkessel",
+      "en": "Ruhr pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruhr_pocket",
+      "title": "Wikipedia (en): Ruhr pocket"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 1 April 1945"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 18 April 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.55, 51.4667],
+      "name": {
+        "de": "Ruhrgebiet und Sauerland",
+        "en": "Ruhr and Sauerland"
+      },
+      "radiusKm": 50
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An der Ruhr lagen die Zechen und Stahlwerke, aus denen die Waffen für den Krieg kamen. Die Amerikaner stürmten das Gebiet nicht, sie fuhren außen herum: eine Armee von Norden, eine von Remagen aus. Am 1. April trafen sie sich bei Lippstadt.\n\nIm Kessel saß die Heeresgruppe von Feldmarschall Walter Model. Hitler verbot die Kapitulation. Viele Soldaten hatten nur noch Pistolen. Am 15. April löste Model seine Truppen auf und schickte Alte und Junge nach Hause. So musste er nicht kapitulieren.\n\nDrei Tage später war alles vorbei. Model nahm sich am 21. April das Leben.",
+        "en": "On the Ruhr lay the mines and steelworks that the weapons for the war came from. The Americans did not storm the area, they drove around it: one army from the north, one from Remagen. On 1 April they met near Lippstadt.\n\nIn the pocket sat the army group of Field Marshal Walter Model. Hitler forbade surrender. Many soldiers had nothing but pistols left. On 15 April Model dissolved his troops and sent the old and the young home. So he did not have to surrender.\n\nThree days later it was all over. Model took his own life on 21 April."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:german-reich",
+        "best": 317000
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 10000,
+        "note": {
+          "de": "Davon 2000 Tote und Vermisste.",
+          "en": "Of these 2,000 killed and missing."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

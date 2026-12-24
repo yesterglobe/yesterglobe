@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:white-buses",
+  "kind": "event.society",
+  "title": {
+    "de": "Die weißen Busse",
+    "en": "The White Buses"
+  },
+  "summary": {
+    "de": "Im Frühjahr 1945 holen Schweden mit weiß gestrichenen Bussen 15.000 Gefangene aus deutschen Lagern. Sie fahren mitten durch den Krieg.",
+    "en": "In the spring of 1945 Swedes in buses painted white bring 15,000 prisoners out of German camps. They drive right through the war."
+  },
+  "time": {
+    "start": "1945-03",
+    "end": "1945-04-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q705394",
+    "wikipedia": {
+      "de": "Die Weißen Busse",
+      "en": "White Buses"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/White_Buses",
+      "title": "Wikipedia (en): White Buses"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.36, 54.83],
+      "name": {
+        "de": "Padborg, Grenze zwischen Deutschland und Dänemark",
+        "en": "Padborg, border between Germany and Denmark"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:norway",
+        "role": "participant"
+      },
+      {
+        "actor": "state:denmark",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Norweger und Dänen hatten schon lange Listen ihrer Landsleute in deutschen Lagern gesammelt. Im Februar 1945 verhandelte der schwedische Graf Folke Bernadotte mit dem SS-Chef Heinrich Himmler, der sich retten wollte.\n\nIm März fuhren Busse, Lastwagen und Krankenwagen los. Alle waren weiß gestrichen und trugen rote Kreuze, damit Flugzeuge sie nicht angriffen. Trotzdem wurden einige beschossen, ein Fahrer und 25 Gefangene starben.\n\nZuerst durften nur Skandinavier mit. Im April kamen auch Frauen aus Ravensbrück dazu, aus Frankreich, Polen und anderen Ländern.",
+        "en": "Norwegians and Danes had long been collecting lists of their countrymen in German camps. In February 1945 the Swedish Count Folke Bernadotte negotiated with the SS chief Heinrich Himmler, who wanted to save himself.\n\nIn March buses, trucks and ambulances set off. All were painted white and carried red crosses, so that aircraft would not attack them. Some were shot at all the same, and one driver and 25 prisoners died.\n\nAt first only Scandinavians could come along. In April women from Ravensbrück joined them, from France, Poland and other countries."
+      },
+      "significance": {
+        "de": "Die Fahrten retteten Tausende. Sie haben auch eine dunkle Seite: Um Platz für die Skandinavier zu schaffen, fuhren die Busse etwa 2000 andere Gefangene, vor allem Franzosen, aus Neuengamme in andere Lager. Die meisten von ihnen starben.",
+        "en": "The journeys saved thousands. They have a dark side too: to make room for the Scandinavians, the buses took about 2,000 other prisoners, most of them French, from Neuengamme to other camps. Most of them died."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rettungsaktion der Weißen Busse in Friedrichsruh, Schleswig-Holstein (Volvo B10) — 1945.jpg",
+        "caption": {
+          "de": "Weiße Busse im Wald bei Friedrichsruh, 1945.",
+          "en": "White buses in the forest near Friedrichsruh, 1945."
+        },
+        "credit": "Unknown",
+        "license": "No restrictions"
+      },
+      {
+        "type": "image",
+        "commons": "Bernadotte-aktionen. Danske Røde Kors busser kører gennem Odense d. 17. april 1945 på vej til Sverige med danske fanger fra tyske koncentrationslejre (7392607518).jpg",
+        "caption": {
+          "de": "Busse mit befreiten Häftlingen fahren durch Odense in Dänemark, 17. April 1945.",
+          "en": "Buses with freed prisoners drive through Odense in Denmark, 17 April 1945."
+        },
+        "credit": "Nationalmuseet",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "best": 15345,
+        "note": {
+          "de": "Befreite Gefangene bis Ende April, davon 7795 aus Norwegen und Dänemark.",
+          "en": "Prisoners freed by the end of April, 7,795 of them from Norway and Denmark."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

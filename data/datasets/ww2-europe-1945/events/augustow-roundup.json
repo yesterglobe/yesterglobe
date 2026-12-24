@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:augustow-roundup",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Verschwundenen von Augustów",
+    "en": "The missing of Augustów"
+  },
+  "summary": {
+    "de": "Im Juli 1945, im Frieden, durchkämmen sowjetische Truppen die Wälder in Nordostpolen. Etwa 600 Menschen kommen nie zurück.",
+    "en": "In July 1945, in peacetime, Soviet troops comb the forests of north-eastern Poland. About 600 people never return."
+  },
+  "time": {
+    "start": "1945-07-10",
+    "end": "1945-07-25"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2612443",
+    "wikipedia": {
+      "de": "Razzia von Augustów",
+      "en": "Augustów roundup"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Augustów_roundup",
+      "title": "Wikipedia (en): Augustów roundup"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.98, 53.84],
+      "name": {
+        "de": "Augustów und Suwałki, Polen",
+        "en": "Augustów and Suwałki, Poland"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:poland",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Polen war der Krieg mit der Kapitulation nicht zu Ende. Viele Partisanen blieben im Wald, weil sie die neue, von Moskau gelenkte Regierung ablehnten.\n\nIm Juli 1945 verhafteten sowjetische Soldaten und Geheimpolizisten in der Gegend von Augustów etwa 2000 Menschen, polnische Einheiten halfen ihnen. Ungefähr 600 von ihnen verschwanden, auch Frauen und Jugendliche.\n\nVermutlich wurden sie erschossen. Wo sie liegen, ist bis heute unbekannt.",
+        "en": "In Poland the war was not over with the surrender. Many partisans stayed in the forest because they rejected the new government directed by Moscow.\n\nIn July 1945 Soviet soldiers and secret police arrested about 2,000 people in the area of Augustów, and Polish units helped them. About 600 of them disappeared, women and teenagers too.\n\nThey were probably shot. Where they lie is unknown to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Giby - krzyż-1.jpg",
+        "caption": {
+          "de": "Das Kreuz von Giby erinnert an die Verschwundenen, 2009.",
+          "en": "The cross of Giby recalls the disappeared, 2009."
+        },
+        "credit": "Radosław Drożdżewski",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "best": 600,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-spring-awakening",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der letzte große Angriff der Wehrmacht",
+    "en": "The last great attack of the Wehrmacht"
+  },
+  "summary": {
+    "de": "Berlin ist in Gefahr, doch Hitler schickt seine letzten Panzer nach Ungarn. Sie sollen Öl retten und bleiben nach zehn Tagen im Schlamm stecken.",
+    "en": "Berlin is in danger, yet Hitler sends his last tanks to Hungary. They are to save oil, and after ten days they are stuck in the mud."
+  },
+  "time": {
+    "start": "1945-03-06",
+    "end": "1945-03-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155995",
+    "wikipedia": {
+      "de": "Plattenseeoffensive",
+      "en": "Operation Spring Awakening"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Spring_Awakening",
+      "title": "Wikipedia (en): Operation Spring Awakening"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vienna_offensive",
+      "title": "Wikipedia (en): Vienna offensive"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.35, 46.9833],
+      "name": {
+        "de": "Zwischen Plattensee und Donau, Ungarn",
+        "en": "Between Lake Balaton and the Danube, Hungary"
+      },
+      "radiusKm": 45
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:hungary",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "defender"
+      },
+      {
+        "actor": "state:bulgaria",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Süden Ungarns lagen die letzten großen Ölfelder, die Deutschland noch hatte. Hitler wollte sie um jeden Preis halten. Er ließ die 6. SS-Panzerarmee, die eben noch in den Ardennen gekämpft hatte, heimlich nach Ungarn bringen.\n\nAm 6. März begann der Angriff am Plattensee. Doch der Schnee taute, und die Felder wurden zu Schlamm. Die Rote Armee hatte den Angriff erwartet und viele Gräben und Geschütze bereit. Nach zehn Tagen war die Kraft der Deutschen verbraucht.\n\nAm 16. März griff die Rote Armee selbst an, in Richtung Wien.",
+        "en": "In the south of Hungary lay the last large oil fields that Germany still had. Hitler wanted to hold them at any price. He had the 6th SS Panzer Army, which had just fought in the Ardennes, brought to Hungary in secret.\n\nOn 6 March the attack began at Lake Balaton. But the snow was thawing, and the fields turned to mud. The Red Army had expected the attack and had many trenches and guns ready. After ten days the strength of the Germans was used up.\n\nOn 16 March the Red Army attacked in its turn, towards Vienna."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1989-105-13A, Ungarn, deutscher Rückzug.jpg",
+        "caption": {
+          "de": "Deutsche Truppen und Einwohner an einer Straße in Ungarn, etwa 15. bis 20. März 1945.",
+          "en": "German troops and local people by a road in Hungary, about 15 to 20 March 1945."
+        },
+        "credit": "Bundesarchiv, Bild 146-1989-105-13A / Wilfried Woscidlo",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Panther number 77.jpg",
+        "caption": {
+          "de": "Ein erbeuteter deutscher Panzer in Ungarn. Die sowjetische Armee hat ihn nummeriert, Frühjahr 1945.",
+          "en": "A captured German tank in Hungary. The Soviet army has numbered it, spring 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 15117,
+        "note": {
+          "de": "Verluste der Heeresgruppe Süd in den ersten acht Tagen.",
+          "en": "Losses of Army Group South in the first eight days."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

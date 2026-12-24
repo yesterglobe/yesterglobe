@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:flag-over-the-reichstag",
+  "kind": "event.culture",
+  "title": {
+    "de": "Die Fahne auf dem Reichstag",
+    "en": "The flag on the Reichstag"
+  },
+  "summary": {
+    "de": "Ein Fotograf klettert am 2. Mai 1945 mit einer selbst genähten Fahne auf den Reichstag. Sein Bild steht für das Ende des Krieges.",
+    "en": "On 2 May 1945 a photographer climbs the Reichstag with a home-made flag. His picture stands for the end of the war."
+  },
+  "time": "1945-05-02",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q702665",
+    "wikipedia": {
+      "de": "Auf dem Berliner Reichstag, 2. Mai 1945",
+      "en": "Raising a Flag over the Reichstag"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raising_a_Flag_over_the_Reichstag",
+      "title": "Wikipedia (en): Raising a Flag over the Reichstag"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+      "title": "Wikipedia (en): Battle of Berlin",
+      "locator": "Battle for the Reichstag"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3762, 52.5186],
+      "name": {
+        "de": "Reichstag, Berlin",
+        "en": "Reichstag, Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für die Rote Armee war der Reichstag das Zeichen der Macht der Nazis. Dabei stand er seit dem Brand von 1933 leer. Am 30. April wurde um ihn gekämpft. In der Nacht brachten Soldaten die erste Fahne aufs Dach. Fotografiert wurde das nicht.\n\nAm 2. Mai war das Haus erobert. Jewgeni Chaldej stieg hinauf. Die Fahne hatte sein Onkel aus drei Tischdecken genäht. Vor dem Druck änderte er das Bild: Ein Soldat trug zwei Uhren, vielleicht eine gestohlene. Eine kratzte er weg, dafür kam mehr Rauch an den Himmel.",
+        "en": "For the Red Army the Reichstag was the sign of Nazi power. Yet it had stood empty since the fire of 1933. On 30 April there was fighting over it. In the night soldiers brought the first flag up to the roof. Nobody photographed it.\n\nOn 2 May the building had been taken. Yevgeny Khaldei climbed up. His uncle had sewn the flag from three tablecloths. Before it was printed he changed the picture: one soldier wore two watches, perhaps a stolen one. He scratched one away, and more smoke was added to the sky."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Raising a flag over the Reichstag - Restoration.jpg",
+        "caption": {
+          "de": "Das nachgestellte Bild vom 2. Mai 1945.",
+          "en": "The staged picture of 2 May 1945."
+        },
+        "credit": "Jewgeni Chaldej / Yevgeny Khaldei",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-berlin"
+      }
+    ]
+  }
+}

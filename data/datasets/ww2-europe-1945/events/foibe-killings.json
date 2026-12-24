@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:foibe-killings",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Toten in den Karsthöhlen",
+    "en": "The dead in the karst pits"
+  },
+  "summary": {
+    "de": "In Triest, Istrien und Fiume verschwinden im Mai 1945 Tausende Menschen. Viele werden erschossen und in tiefe Höhlen geworfen, die Foibe.",
+    "en": "In Trieste, Istria and Fiume thousands of people disappear in May 1945. Many are shot and thrown into deep pits, the foibe."
+  },
+  "time": {
+    "start": "1945-05",
+    "end": "1945-06-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1294142",
+    "wikipedia": {
+      "de": "Foibe-Massaker",
+      "en": "Foibe massacres"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foibe_massacres",
+      "title": "Wikipedia (en): Foibe massacres"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Race_for_Trieste",
+      "title": "Wikipedia (en): Race for Trieste"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.8625, 45.6317],
+      "name": {
+        "de": "Karst bei Triest und Istrien",
+        "en": "Karst near Trieste and Istria"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:yugoslavia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwanzig Jahre lang hatten die Faschisten die Slowenen und Kroaten in dieser Gegend unterdrückt. Sie verboten ihre Vereine und ihre Sprache vor Gericht und in Ämtern, und sie änderten ihre Namen. Dann kamen Krieg und Besatzung.\n\nIm Mai 1945 übernahmen Titos Leute die Macht. Sie verhafteten Faschisten und Polizisten, aber auch Menschen, die einfach gegen den Anschluss an Jugoslawien waren, unter ihnen Gegner des Faschismus. Viele wurden getötet oder starben in Lagern.\n\nDer Historiker Raoul Pupo schätzt die Zahl der Toten auf 3000 bis 4000, die Morde vom Herbst 1943 eingerechnet.",
+        "en": "For twenty years the Fascists had oppressed the Slovenes and Croats of this area. They banned their societies and their language in courts and offices, and they changed their names. Then came war and occupation.\n\nIn May 1945 Tito’s people took power. They arrested Fascists and policemen, but also people who were simply against joining Yugoslavia, among them opponents of Fascism. Many were killed or died in camps.\n\nThe historian Raoul Pupo estimates the number of dead at 3,000 to 4,000, including the murders of autumn 1943."
+      },
+      "significance": {
+        "de": "In den Jahren danach verließen 230.000 bis 350.000 Italiener Istrien und Dalmatien. Über die Foibe wird bis heute gestritten, oft wird dabei nur eine Seite der Geschichte erzählt.",
+        "en": "In the years that followed 230,000 to 350,000 Italians left Istria and Dalmatia. The foibe are argued about to this day, and often only one side of the story is told."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Foiba di Basovizza.JPG",
+        "caption": {
+          "de": "Die Gedenkstätte am Schacht von Basovizza bei Triest, 2014.",
+          "en": "The memorial at the shaft of Basovizza near Trieste, 2014."
+        },
+        "credit": "Dans",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3000,
+        "high": 4000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzung für 1943 und 1945 zusammen. Andere Zahlen reichen von Hunderten bis 20.000.",
+          "en": "Estimate for 1943 and 1945 together. Other figures range from hundreds to 20,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

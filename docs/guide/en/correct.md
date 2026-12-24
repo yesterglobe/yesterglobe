@@ -53,7 +53,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 
 ## Correct a border
 
-- **Europe from 1936 to January 1945** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
+- **Europe from 1936 to 1952** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
 - **Southeast Asia and the Pacific from 1937 to 1943** are kept by us, in `data/datasets/borders-pacific-1937/borders.geojson`. Every border there names its day and its source.
 - **Libya, Egypt and Tunisia from 1936 to 1943** are kept in the same way, in `data/datasets/borders-africa-1936/borders.geojson`.
 - **The states and territories of the United States since 1783** come from OpenHistoricalMap. A wrong outline is best corrected there. Wrong days we change here, in `data/datasets/borders-united-states/import.json`.

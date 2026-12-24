@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:expulsion-from-brno",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Marsch aus Brünn",
+    "en": "The march out of Brno"
+  },
+  "summary": {
+    "de": "Tausende Deutsche, meist Frauen, Kinder und Alte, müssen aus Brünn zur österreichischen Grenze gehen. Viele kommen dort nie an.",
+    "en": "Thousands of Germans, mostly women, children and old people, have to walk from Brno to the Austrian border. Many never get there."
+  },
+  "time": {
+    "start": "1945-05-30",
+    "end": "1945-06-01"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brno_death_march",
+      "title": "Wikipedia (en): Brno death march"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Brünner_Todesmarsch",
+      "title": "Wikipedia (de): Brünner Todesmarsch"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:czechoslovakia",
+      "means": "person",
+      "path": [
+        {
+          "t": "1945-05-30T22:00+02:00",
+          "at": [16.6083, 49.1925],
+          "place": "Brünn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brno_death_march",
+              "title": "Wikipedia (en): Brno death march"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-31T03:00+02:00",
+          "at": [16.6039, 49.0903],
+          "place": "Rajhrad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brno_death_march",
+              "title": "Wikipedia (en): Brno death march"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-05-31T14:00+02:00",
+          "at": [16.5244, 48.9811],
+          "place": "Pohořelice",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Brünner_Todesmarsch",
+              "title": "Wikipedia (de): Brünner Todesmarsch"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1945-06-01T20:00+02:00",
+          "at": [16.6378, 48.8056],
+          "place": "Mikulov",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Brno_death_march",
+              "title": "Wikipedia (en): Brno death march"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:expulsion-of-the-germans"
+      }
+    ]
+  }
+}

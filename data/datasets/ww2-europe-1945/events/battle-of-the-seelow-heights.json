@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-seelow-heights",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um die Seelower Höhen",
+    "en": "The battle of the Seelow Heights"
+  },
+  "summary": {
+    "de": "Hier steht die letzte Verteidigung vor Berlin. Eine Million Soldaten greift an, mit Scheinwerfern, die den Feind blenden sollen. Es dauert vier Tage.",
+    "en": "Here stands the last defence before Berlin. A million soldiers attack, with searchlights meant to blind the enemy. It takes four days."
+  },
+  "time": {
+    "start": "1945-04-16",
+    "end": "1945-04-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7879625",
+    "wikipedia": {
+      "de": "Schlacht um die Seelower Höhen",
+      "en": "Battle of the Seelow Heights"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Seelow_Heights",
+      "title": "Wikipedia (en): Battle of the Seelow Heights"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin",
+      "title": "Wikipedia (en): Battle of Berlin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.4261, 52.5298],
+      "name": {
+        "de": "Seelow, Brandenburg",
+        "en": "Seelow, Brandenburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen der Oder und Berlin liegt eine Kette flacher Hügel. Dort warteten 110.000 deutsche Soldaten auf den Angriff.\n\nAm 16. April begann er vor Sonnenaufgang mit Tausenden Geschützen. Marschall Schukow ließ Scheinwerfer auf die Deutschen richten. Doch Staub und Rauch warfen das Licht zurück. Die Deutschen hatten die vorderen Gräben verlassen, und viele Granaten trafen leere Stellungen. Die Ebene am Fluss war überschwemmt, und der Sumpf hielt die Angreifer auf.\n\nUm Schukow anzutreiben, schickte Stalin auch Marschall Konew nach Berlin, der weiter südlich schneller vorankam. Am 19. April war der Weg nach Berlin frei.",
+        "en": "Between the Oder and Berlin lies a chain of low hills. There 110,000 German soldiers waited for the attack.\n\nOn 16 April it began before sunrise with thousands of guns. Marshal Zhukov had searchlights pointed at the Germans. But dust and smoke threw the light back. The Germans had left the front trenches, and many shells hit empty positions. The plain by the river was flooded, and the swamp held the attackers up.\n\nTo spur Zhukov on, Stalin sent Marshal Konev to Berlin as well, who was getting on faster further south. On 19 April the way to Berlin was open."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-E0406-0022-012, Sowjetische Artillerie vor Berlin.jpg",
+        "caption": {
+          "de": "Sowjetische Geschütze vor Berlin, April 1945.",
+          "en": "Soviet guns outside Berlin, April 1945."
+        },
+        "credit": "Bundesarchiv, Bild 183-E0406-0022-012",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Gedenkstätte Seelower Höhen 2021-05-15 1.jpg",
+        "caption": {
+          "de": "Das Denkmal auf den Seelower Höhen, 2021.",
+          "en": "The memorial on the Seelow Heights, 2021."
+        },
+        "credit": "Z thomas",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "low": 10000,
+        "high": 30000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen gehen weit auseinander.",
+          "en": "Estimates differ widely."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-berlin"
+      }
+    ]
+  }
+}

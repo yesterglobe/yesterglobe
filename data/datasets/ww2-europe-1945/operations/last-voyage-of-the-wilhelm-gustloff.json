@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-voyage-of-the-wilhelm-gustloff",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die letzte Fahrt der „Wilhelm Gustloff“",
+    "en": "The last voyage of the Wilhelm Gustloff"
+  },
+  "summary": {
+    "de": "Am Mittag des 30. Januar 1945 legt das Schiff in Gotenhafen ab, mit Tausenden Flüchtlingen an Bord. Am Abend sinkt es vor der Küste Pommerns.",
+    "en": "At midday on 30 January 1945 the ship leaves Gotenhafen with thousands of refugees on board. In the evening it sinks off the coast of Pomerania."
+  },
+  "time": {
+    "start": "1945-01-30",
+    "end": "1945-01-30"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff",
+      "title": "Wikipedia (en): MV Wilhelm Gustloff"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Wilhelm_Gustloff_(Schiff)",
+      "title": "Wikipedia (de): Wilhelm Gustloff (Schiff)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1945-01-30T12:30+01:00",
+          "at": [18.56, 54.53],
+          "place": "Gotenhafen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff",
+              "title": "Wikipedia (en): MV Wilhelm Gustloff"
+            }
+          ]
+        },
+        {
+          "t": "1945-01-30T14:30+01:00",
+          "at": [18.88, 54.68],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff",
+              "title": "Wikipedia (en): MV Wilhelm Gustloff"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-01-30T17:00+01:00",
+          "at": [18.55, 54.92],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff",
+              "title": "Wikipedia (en): MV Wilhelm Gustloff"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-01-30T21:16+01:00",
+          "at": [17.7036, 55.1247],
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Wilhelm_Gustloff_(Schiff)",
+              "title": "Wikipedia (de): Wilhelm Gustloff (Schiff)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-wilhelm-gustloff"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:evacuation-across-the-baltic"
+      }
+    ]
+  }
+}

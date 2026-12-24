@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import type { I18nText, LonLat, Territory } from '@atlas/format';
-import { difference, type Geom, intersection } from 'polyclip-ts';
+import { difference, type Geom, intersection, union } from 'polyclip-ts';
 import { z } from 'zod';
 import { assembleRings, ringArea, toPolygons } from '../geo/rings.ts';
 import { simplifyLine } from '../geo/simplify.ts';
@@ -35,6 +35,30 @@ const Config = z.object({
   /** Relations whose shape was valid a second time, which the source has only for the first. */
   again: z
     .array(z.object({ id: z.number(), from: z.string(), to: z.string(), because: z.string() }))
+    .default([]),
+  /**
+   * Areas the source has only as others, such as an occupation zone that has the shape of the
+   * state founded there later. Relations are joined, cut to a box or a polygon file and kept off
+   * others. The dates of all of them do not matter.
+   */
+  made: z
+    .array(
+      z.object({
+        entity: z.object({ key: z.string(), de: z.string(), en: z.string() }),
+        of: z.array(z.number()).min(1),
+        within: z
+          .union([z.tuple([z.number(), z.number(), z.number(), z.number()]), z.string()])
+          .optional(),
+        outside: z
+          .union([z.tuple([z.number(), z.number(), z.number(), z.number()]), z.string()])
+          .optional(),
+        without: z.array(z.number()).default([]),
+        from: z.string(),
+        until: z.string(),
+        source: z.string(),
+        because: z.string(),
+      }),
+    )
     .default([]),
   /** Relations that reach into neighbours, by relation id. They give way to them. */
   overlaps: z
@@ -159,15 +183,19 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
       geometry: { type: 'MultiPolygon', coordinates: polygons },
     });
   }
-  features.push(...repeat(features, config.again));
+  const outlines = new Map<string, Geom>();
+  const files = [
+    ...config.handovers.map(({ within }) => within),
+    ...config.made.flatMap(({ within, outside }) => [within, outside]),
+  ];
+  for (const file of new Set(files)) {
+    if (typeof file !== 'string') continue;
+    const { geometry } = JSON.parse(await readFile(path.join(folder, file), 'utf8'));
+    outlines.set(file, geometry.coordinates);
+  }
+  features.push(...repeat(features, config.again), ...make(features, config.made, outlines));
   for (const [id, { with: neighbours }] of Object.entries(config.overlaps))
     giveWay(features, id, neighbours);
-  const outlines = new Map<string, Geom>();
-  for (const { within } of config.handovers) {
-    if (typeof within !== 'string') continue;
-    const { geometry } = JSON.parse(await readFile(path.join(folder, within), 'utf8'));
-    outlines.set(within, geometry.coordinates);
-  }
   const result = change(handOver(features, config.handovers, outlines), config.under).filter(
     (f) => f.properties.from < config.to,
   );
@@ -198,6 +226,32 @@ export function repeat(features: Shape[], orders: z.infer<typeof Config>['again'
     const first = features.find((f) => f.properties.source?.endsWith(`/${id}`));
     if (!first) throw new Error(`There is no ${id} to repeat`);
     return { ...first, properties: { ...first.properties, from, to } };
+  });
+}
+
+/** Puts areas together from shapes that the source has under other names. */
+export function make(
+  features: Shape[],
+  orders: z.infer<typeof Config>['made'],
+  outlines: ReadonlyMap<string, Geom> = new Map(),
+): Shape[] {
+  const shapeOf = (id: number) => {
+    const found = features.find((f) => f.properties.source?.endsWith(`/${id}`));
+    if (!found) throw new Error(`There is no ${id} to put together`);
+    return found.geometry.coordinates as Geom;
+  };
+  return orders.map(({ entity, of, within, outside, without, from, until, source }) => {
+    const [first, ...rest] = of.map(shapeOf);
+    let made = union(first as Geom, ...rest);
+    if (within) made = intersection(made, outlineOf(within, outlines));
+    if (outside) made = difference(made, outlineOf(outside, outlines));
+    for (const id of without) made = difference(made, shapeOf(id));
+    const { key, de, en } = entity;
+    return {
+      type: 'Feature',
+      properties: { entity: key, name: { de, en }, from, to: until, source },
+      geometry: shape(made),
+    };
   });
 }
 
@@ -307,8 +361,7 @@ export function handOver(
       throw new Error(`Cannot hand over ${area} to ${to} on ${from}`);
 
     const whole = last.geometry.coordinates as Geom;
-    const outline = typeof within === 'string' ? outlines.get(within) : within && box(within);
-    if (within && !outline) throw new Error(`${within} is missing`);
+    const outline = within && outlineOf(within, outlines);
     let given = outline ? intersection(whole, outline) : whole;
     for (const other of others) given = difference(given, other?.geometry.coordinates as Geom);
 
@@ -330,6 +383,15 @@ export function handOver(
     });
   }
   return result;
+}
+
+function outlineOf(
+  place: string | [number, number, number, number],
+  outlines: ReadonlyMap<string, Geom>,
+): Geom {
+  const outline = typeof place === 'string' ? outlines.get(place) : box(place);
+  if (!outline) throw new Error(`${place} is missing`);
+  return outline;
 }
 
 const box = ([w, s, e, n]: [number, number, number, number]): Geom => [

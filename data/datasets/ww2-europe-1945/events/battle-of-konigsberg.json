@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-konigsberg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Königsberg",
+    "en": "The battle of Königsberg"
+  },
+  "summary": {
+    "de": "In drei Tagen stürmt die Rote Armee die Hauptstadt Ostpreußens. Hitler verbietet aufzugeben, und der General gibt trotzdem auf.",
+    "en": "In three days the Red Army storms the capital of East Prussia. Hitler forbids surrender, and the general surrenders all the same."
+  },
+  "time": {
+    "start": "1945-04-06",
+    "end": "1945-04-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q671528",
+    "wikipedia": {
+      "de": "Schlacht um Königsberg",
+      "en": "Battle of Königsberg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Königsberg",
+      "title": "Wikipedia (en): Battle of Königsberg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Otto_Lasch",
+      "title": "Wikipedia (en): Otto Lasch"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.5167, 54.7167],
+      "name": {
+        "de": "Königsberg, heute Kaliningrad, Russland",
+        "en": "Königsberg, today Kaliningrad, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Ende Januar war Königsberg eingeschlossen. In der Stadt saßen Soldaten und etwa 200.000 Zivilisten fest. Nur ein schmaler Weg führte zum Hafen Pillau, und dort fuhren Schiffe.\n\nAm 6. April griff die Rote Armee mit Bombern und schwerer Artillerie an. Am Abend des zweiten Tages funkte General Otto Lasch an Hitler und bat, kapitulieren zu dürfen. Die Antwort war: Kämpfen bis zum letzten Mann.\n\nAm 9. April ergab er sich doch. Hitler ließ ihn zum Tod verurteilen, aber Lasch war schon in Gefangenschaft.",
+        "en": "Since the end of January Königsberg had been surrounded. In the city were soldiers and about 200,000 civilians. Only a narrow way led to the port of Pillau, where ships sailed.\n\nOn 6 April the Red Army attacked with bombers and heavy artillery. On the evening of the second day General Otto Lasch radioed Hitler and asked permission to surrender. The answer was: fight to the last man.\n\nOn 9 April he surrendered all the same. Hitler had him sentenced to death, but Lasch was already a prisoner."
+      },
+      "significance": {
+        "de": "80 Prozent der Stadt waren zerstört. Sie wurde sowjetisch und heißt seitdem Kaliningrad.",
+        "en": "80 per cent of the city was destroyed. It became Soviet and has been called Kaliningrad since."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Уличный бой в Кенигсберге.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten im Straßenkampf in Königsberg, 9. April 1945.",
+          "en": "Soviet soldiers fighting in the streets of Königsberg, 9 April 1945."
+        },
+        "credit": "Dmitri Tschernow / Dmitry Chernov",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-R94432, Königsberg, gefangene deutsche Offiziere.jpg",
+        "caption": {
+          "de": "Gefangene deutsche Offiziere in Königsberg, 12. April 1945.",
+          "en": "Captured German officers in Königsberg, 12 April 1945."
+        },
+        "credit": "Bundesarchiv, Bild 183-R94432",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

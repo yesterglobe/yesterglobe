@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:airborne-across-the-rhine",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Fallschirmjäger fliegen über den Rhein",
+    "en": "Airborne troops fly across the Rhine"
+  },
+  "summary": {
+    "de": "Aus England und Frankreich starten am Morgen des 24. März 1945 Hunderte Flugzeuge und Segler. Über Brüssel treffen sie sich und fliegen nach Wesel.",
+    "en": "On the morning of 24 March 1945 hundreds of planes and gliders take off in England and France. They meet over Brussels and fly on to Wesel."
+  },
+  "time": {
+    "start": "1945-03-24",
+    "end": "1945-03-24"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Varsity",
+      "title": "Wikipedia (en): Operation Varsity"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 24 March 1945"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "air",
+      "path": [
+        {
+          "t": "1945-03-24T07:30+01:00",
+          "at": [0.6, 51.85],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Varsity",
+              "title": "Wikipedia (en): Operation Varsity"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-03-24T09:00+01:00",
+          "at": [4.3525, 50.8467],
+          "place": "Brüssel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Varsity",
+              "title": "Wikipedia (en): Operation Varsity"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-03-24T10:00+01:00",
+          "at": [6.5908, 51.7319],
+          "place": "Hamminkeln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Varsity",
+              "title": "Wikipedia (en): Operation Varsity"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 24 March 1945"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:crossing-of-the-rhine"
+      }
+    ]
+  }
+}

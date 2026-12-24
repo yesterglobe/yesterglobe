@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-nuremberg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kampf um Nürnberg",
+    "en": "The battle of Nuremberg"
+  },
+  "summary": {
+    "de": "Nürnberg war die Stadt der großen Aufmärsche. Im April 1945 kämpfen Amerikaner fünf Tage um die Trümmer. An Hitlers Geburtstag fällt sie.",
+    "en": "Nuremberg was the city of the great party rallies. In April 1945 Americans fight five days for the ruins. It falls on Hitler’s birthday."
+  },
+  "time": {
+    "start": "1945-04-16",
+    "end": "1945-04-20"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q246553",
+    "wikipedia": {
+      "de": "Schlacht um Nürnberg",
+      "en": "Battle of Nuremberg (1945)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nuremberg_(1945)",
+      "title": "Wikipedia (en): Battle of Nuremberg (1945)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Schlacht_um_Nürnberg",
+      "title": "Wikipedia (de): Schlacht um Nürnberg"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 20 April 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.08, 49.46],
+      "name": {
+        "de": "Nürnberg",
+        "en": "Nuremberg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Nürnberg hatte die NSDAP ihre Reichsparteitage gefeiert, mit Fahnen und Hunderttausenden Menschen. Darum sollte die Stadt um jeden Preis gehalten werden.\n\nDie Altstadt lag seit einem Bombenangriff im Januar in Trümmern. Zwei amerikanische Divisionen kämpften sich trotzdem Haus für Haus vor. Gauleiter Karl Holz weigerte sich aufzugeben und starb beim Sturm auf das Polizeipräsidium.\n\nAm 20. April, Hitlers 56. Geburtstag, wehte am Adolf-Hitler-Platz die amerikanische Fahne. Heute heißt er wieder Hauptmarkt.",
+        "en": "In Nuremberg the Nazi party had celebrated its rallies, with flags and hundreds of thousands of people. That is why the city was to be held at any price.\n\nThe old town had been in ruins since an air raid in January. Two American divisions still had to fight their way from house to house. Gauleiter Karl Holz refused to give up and died when the police headquarters was stormed.\n\nOn 20 April, Hitler’s 56th birthday, the American flag flew on Adolf-Hitler-Platz. Today it is called Hauptmarkt again."
+      },
+      "significance": {
+        "de": "Sieben Monate später stand in derselben Stadt die Führung des Reichs vor Gericht.",
+        "en": "Seven months later the leaders of the Reich stood trial in the same city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "3. US Inf.-Div. in Nürnberg, 20.04.1945.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten in den Trümmern der Altstadt, 20. April 1945.",
+          "en": "American soldiers in the ruins of the old town, 20 April 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fall-of-danzig",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Rote Armee in Danzig",
+    "en": "The Red Army in Danzig"
+  },
+  "summary": {
+    "de": "In Danzig hatte der Krieg im September 1939 begonnen. Am 30. März 1945 geht er dort zu Ende, und mit ihm das deutsche Danzig.",
+    "en": "In Danzig the war had begun in September 1939. On 30 March 1945 it ends there, and with it German Danzig."
+  },
+  "time": {
+    "start": "1945-03-15",
+    "end": "1945-03-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive",
+      "title": "Wikipedia (en): East Pomeranian offensive"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Hannibal",
+      "title": "Wikipedia (en): Operation Hannibal"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.6466, 54.352],
+      "name": {
+        "de": "Danzig, heute Gdańsk, Polen",
+        "en": "Danzig, today Gdańsk, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Danzig und Gotenhafen waren im März 1945 die wichtigsten Häfen für die Flüchtlinge aus Ostpreußen. General von Saucken sollte sie halten, solange Schiffe fuhren.\n\nMarschall Rokossowski ließ die Rote Armee zuerst nach Norden ans Meer stoßen und teilte so die deutschen Truppen. Gotenhafen fiel, dann, am 30. März, Danzig. Die übrigen deutschen Soldaten zogen sich ins Delta der Weichsel zurück. Von der Halbinsel Hela fuhren noch bis zum Ende des Krieges Schiffe.",
+        "en": "In March 1945 Danzig and Gotenhafen were the most important ports for the refugees from East Prussia. General von Saucken was to hold them as long as ships could sail.\n\nMarshal Rokossovsky first had the Red Army push north to the sea and so split the German troops. Gotenhafen fell, then, on 30 March, Danzig. The rest of the German soldiers withdrew into the delta of the Vistula. From the Hel peninsula ships sailed until the end of the war."
+      },
+      "significance": {
+        "de": "1939 lebten in Danzig vor allem Deutsche. Nach dem Krieg wurde die Stadt polnisch und hieß Gdańsk. Die meisten Deutschen mussten gehen.",
+        "en": "In 1939 most of the people of Danzig were Germans. After the war the city became Polish and was called Gdańsk. Most of the Germans had to leave."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Danzigm17.jpg",
+        "caption": {
+          "de": "Sowjetische Flugabwehr auf amerikanischen Halbkettenfahrzeugen in Danzig, März 1945.",
+          "en": "Soviet anti-aircraft guns on American half-tracks in Danzig, March 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

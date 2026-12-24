@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:penzberg-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Mordnacht von Penzberg",
+    "en": "The night of murder in Penzberg"
+  },
+  "summary": {
+    "de": "Bergleute retten am 28. April 1945 ihre Grube vor der Sprengung. Bis zum Morgen haben Soldaten und Nazis 16 Menschen ermordet.",
+    "en": "On 28 April 1945 miners save their pit from being blown up. By morning soldiers and Nazis have murdered 16 people."
+  },
+  "time": {
+    "start": "1945-04-28",
+    "end": "1945-04-29"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1486461",
+    "wikipedia": {
+      "de": "Penzberger Mordnacht"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Penzberger_Mordnacht",
+      "title": "Wikipedia (de): Penzberger Mordnacht"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.377, 47.753],
+      "name": {
+        "de": "Penzberg, Oberbayern",
+        "en": "Penzberg, Upper Bavaria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 28. April meldete ein Radiosender in München, für Bayern sei der Krieg zu Ende. Eine Gruppe von Soldaten hatte ihn besetzt.\n\nIn der Bergbaustadt Penzberg handelte Hans Rummer sofort. Er war bis 1933 Bürgermeister gewesen und Sozialdemokrat. Mit Freunden setzte er den Nazi-Bürgermeister ab, verhinderte die Sprengung des Bergwerks und ließ Zwangsarbeiter frei.\n\nDoch eine Einheit der Wehrmacht kam in die Stadt und erschoss Rummer und sieben andere. In der Nacht holte ein Trupp des „Werwolf“ weitere Menschen aus den Häusern und hängte sie auf, auch eine schwangere Frau.",
+        "en": "On the morning of 28 April a radio station in Munich reported that for Bavaria the war was over. A group of soldiers had occupied it.\n\nIn the mining town of Penzberg Hans Rummer acted at once. He had been mayor until 1933 and was a Social Democrat. With friends he removed the Nazi mayor, prevented the mine from being blown up and had forced labourers set free.\n\nBut a unit of the Wehrmacht came into the town and shot Rummer and seven others. In the night a squad of the “Werwolf” took more people from their houses and hanged them, among them a pregnant woman."
+      },
+      "significance": {
+        "de": "Drei Jahre später standen die Täter vor Gericht. Heute sind die 16 Toten Ehrenbürger von Penzberg. In den letzten Kriegswochen starben an vielen Orten Menschen, weil sie den Krieg beenden wollten.",
+        "en": "Three years later the culprits stood trial. Today the 16 dead are honorary citizens of Penzberg. In the last weeks of the war people died in many places because they wanted to end it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 16
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

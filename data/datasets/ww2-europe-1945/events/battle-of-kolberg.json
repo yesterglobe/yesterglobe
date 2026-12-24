@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kolberg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kolberg und der Film vom Durchhalten",
+    "en": "Kolberg and the film about holding out"
+  },
+  "summary": {
+    "de": "Goebbels lässt einen Film über Kolberg drehen, in dem die Stadt nicht aufgibt. Wenige Wochen nach der Premiere nehmen Polen sie ein.",
+    "en": "Goebbels has a film made in which the town of Kolberg does not give up. A few weeks after the premiere Poles take it."
+  },
+  "time": {
+    "start": "1945-03-04",
+    "end": "1945-03-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3503720",
+    "wikipedia": {
+      "en": "Battle of Kolberg (1945)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kolberg_(1945)",
+      "title": "Wikipedia (en): Battle of Kolberg (1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kolberg_(film)",
+      "title": "Wikipedia (en): Kolberg (film)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poland's_Wedding_to_the_Sea",
+      "title": "Wikipedia (en): Poland's Wedding to the Sea"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.5736, 54.1757],
+      "name": {
+        "de": "Kolberg, heute Kołobrzeg, Polen",
+        "en": "Kolberg, today Kołobrzeg, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kolberg war ein Hafen in Pommern. Im Kino lief seit Januar der Film „Kolberg“. Er erzählt, wie die Stadt 1807 gegen Napoleons Truppen aushielt. Goebbels wollte damit zeigen: Wer nicht aufgibt, gewinnt.\n\nIm März schloss die Rote Armee die Stadt ein, und polnische Soldaten kämpften sich durch die Straßen. Die Deutschen hielten den Hafen, bis die Schiffe Soldaten und etwa 70.000 Menschen fortgebracht hatten. Am 18. März nahmen die Polen die Stadt.\n\nAm selben Tag warfen sie einen Ring ins Meer. So hatte Polen schon 1920 seine Hochzeit mit der Ostsee gefeiert.",
+        "en": "Kolberg was a port in Pomerania. Since January the film “Kolberg” had been running in cinemas. It tells how the town held out against Napoleon’s troops in 1807. Goebbels wanted to show: those who do not give up win.\n\nIn March the Red Army closed in on the town, and Polish soldiers fought their way through the streets. The Germans held the harbour until ships had carried away soldiers and about 70,000 people. On 18 March the Poles took the town.\n\nOn the same day they threw a ring into the sea. In 1920 Poland had already celebrated its marriage to the Baltic in this way."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Defilada - kołobrzeg.jpg",
+        "caption": {
+          "de": "Polnische Artilleristen marschieren nach der Einnahme von Kolberg, März 1945.",
+          "en": "Polish gunners march after the capture of Kolberg, March 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "Kolobrzeg1945.JPG",
+        "caption": {
+          "de": "Das zerstörte Kolberg, heute Kołobrzeg, 1945.",
+          "en": "Kolberg in ruins, today Kołobrzeg, 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:poland",
+        "best": 1206,
+        "note": {
+          "de": "Tote und Vermisste der polnischen Armee, dazu 3000 Verwundete.",
+          "en": "Dead and missing of the Polish army, plus 3,000 wounded."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

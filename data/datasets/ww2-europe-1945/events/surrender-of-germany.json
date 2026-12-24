@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:surrender-of-germany",
+  "kind": "event.politics.treaty",
+  "title": {
+    "de": "Deutschland kapituliert",
+    "en": "Germany surrenders"
+  },
+  "summary": {
+    "de": "Zweimal unterschreibt die Wehrmacht, erst in Reims, dann in Berlin. Am 8. Mai 1945 um 23:01 Uhr ist der Krieg in Europa vorbei.",
+    "en": "The Wehrmacht signs twice, first in Reims, then in Berlin. On 8 May 1945 at 23:01 the war in Europe is over."
+  },
+  "time": {
+    "start": "1945-05-07",
+    "end": "1945-05-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700983",
+    "wikipedia": {
+      "de": "Bedingungslose Kapitulation der Wehrmacht",
+      "en": "German Instrument of Surrender"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender",
+      "title": "Wikipedia (en): German Instrument of Surrender"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Richard_von_Weizsäcker",
+      "title": "Wikipedia (en): Richard von Weizsäcker"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Victory_in_Europe_Day",
+      "title": "Wikipedia (en): Victory in Europe Day"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.5398, 52.4859],
+      "name": {
+        "de": "Berlin-Karlshorst und Reims",
+        "en": "Berlin-Karlshorst and Reims"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "signatory"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "signatory"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In einer Schule in Reims unterschrieb General Jodl am 7. Mai um 2:41 Uhr nachts. Die deutsche Führung hatte bis zuletzt versucht, nur im Westen aufzugeben und im Osten weiterzukämpfen. Eisenhower ließ das nicht zu.\n\nStalin wollte mehr. Die Sowjetunion hatte die meisten Toten. Deshalb wurde in Berlin noch einmal unterschrieben, vor Marschall Schukow, diesmal von Feldmarschall Keitel. Das zog sich bis nach Mitternacht hin.\n\nIn Moskau war beim Ende der Kämpfe schon der 9. Mai. Darum wird in Russland einen Tag später gefeiert als im Westen.",
+        "en": "In a school in Reims General Jodl signed on 7 May at 2:41 in the night. Until the last the German leadership had tried to give up only in the west and to fight on in the east. Eisenhower did not allow it.\n\nStalin wanted more. The Soviet Union had the most dead. That is why it was signed once more in Berlin, before Marshal Zhukov, this time by Field Marshal Keitel. It dragged on until after midnight.\n\nIn Moscow it was already 9 May when the fighting ended. That is why Russia celebrates a day later than the West."
+      },
+      "significance": {
+        "de": "Für Millionen war es die Befreiung, für viele Deutsche zuerst die Niederlage. 1985 nannte Bundespräsident Richard von Weizsäcker den 8. Mai einen Tag der Befreiung.",
+        "en": "For millions it was liberation, for many Germans at first defeat. In 1985 the German president Richard von Weizsäcker called 8 May a day of liberation."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Colonal General Alfred Jodl, Chief of Staff under the Doenitz Regime, signs the document of unconditional surrender.... - NARA - 195338.jpg",
+        "caption": {
+          "de": "Jodl (Mitte) unterschreibt in Reims, 7. Mai 1945.",
+          "en": "Jodl (centre) signs in Reims, 7 May 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Field Marshal Keitel signs German surrender terms in Berlin 8 May 1945 - Restoration.jpg",
+        "caption": {
+          "de": "Keitel unterschreibt in Berlin-Karlshorst.",
+          "en": "Keitel signs in Berlin-Karlshorst."
+        },
+        "credit": "Adam Cuerden",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

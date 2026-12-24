@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:burning-of-radogoszcz-prison",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das brennende Gefängnis in Lodz",
+    "en": "The burning prison in Łódź"
+  },
+  "summary": {
+    "de": "Einen Tag bevor die Rote Armee Lodz erreicht, ermorden die Wachen die Gefangenen. Dann zünden sie das Haus an. Etwa 30 von 1500 überleben.",
+    "en": "One day before the Red Army reaches Łódź, the guards murder the prisoners. Then they set fire to the building. About 30 of 1,500 survive."
+  },
+  "time": {
+    "start": "1945-01-17",
+    "end": "1945-01-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://pl.wikipedia.org/wiki/Radogoszcz_(więzienie)",
+      "title": "Wikipedia (pl): Radogoszcz (więzienie)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Radogoszcz_prison",
+      "title": "Wikipedia (en): Radogoszcz prison"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.4389, 51.8094],
+      "name": {
+        "de": "Radogoszcz, Lodz, Polen",
+        "en": "Radogoszcz, Łódź, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In einer alten Textilfabrik im Norden von Lodz lag das Gefängnis Radogoszcz. Dorthin brachte die deutsche Polizei Polen, die sie für Gegner hielt.\n\nIn der Nacht zum 18. Januar 1945 begannen die Wachen zu schießen, Saal für Saal. In einem der Säle wehrten sich die Männer. Da zündete die Mannschaft das Gebäude an, stellte sich ringsum auf und schoss auf jeden, der zu fliehen versuchte.\n\nEtwa 30 Männer überlebten in Verstecken. Am nächsten Tag war die Rote Armee in der Stadt.",
+        "en": "In an old textile factory in the north of Łódź lay the Radogoszcz prison. The German police brought Poles there whom they saw as opponents.\n\nIn the night to 18 January 1945 the guards began to shoot, hall by hall. In one of the halls the men fought back. So the guards set fire to the building, stood around it and shot at everyone who tried to escape.\n\nAbout 30 men survived in hiding places. The next day the Red Army was in the city."
+      },
+      "significance": {
+        "de": "Die Ruine blieb stehen. Heute ist sie eine Gedenkstätte. In diesen Tagen ermordeten Deutsche an vielen Orten in Polen Gefangene, bevor die Front kam.",
+        "en": "The ruins were left standing. Today they are a memorial. In these days Germans murdered prisoners in many places in Poland before the front came."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Radogoszcz mauzoleum.jpg",
+        "caption": {
+          "de": "Die Gedenkstätte mit den Mauern der ausgebrannten Fabrik in Łódź.",
+          "en": "The memorial with the walls of the burnt-out factory in Łódź."
+        },
+        "credit": "HuBar",
+        "license": "CC BY-SA 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:poland",
+        "best": 1500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Gefangene, ungefähr.",
+          "en": "Prisoners, roughly."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:vistula-oder-offensive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:colmar-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kessel von Colmar",
+    "en": "The Colmar Pocket"
+  },
+  "summary": {
+    "de": "Colmar im Elsass ist im Januar 1945 noch deutsch besetzt. Bei 20 Grad unter null kämpfen Franzosen und Amerikaner das letzte Stück frei.",
+    "en": "Colmar in Alsace is still under German occupation in January 1945. At 20 degrees below zero French and Americans fight for the last piece."
+  },
+  "time": {
+    "start": "1945-01-20",
+    "end": "1945-02-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q708253",
+    "wikipedia": {
+      "de": "Brückenkopf Elsass",
+      "en": "Colmar Pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Colmar_Pocket",
+      "title": "Wikipedia (en): Colmar Pocket"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Audie_Murphy",
+      "title": "Wikipedia (en): Audie Murphy"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 2 February 1945"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 9 February 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.36, 48.0806],
+      "name": {
+        "de": "Colmar, Elsass, Frankreich",
+        "en": "Colmar, Alsace, France"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Straßburg war seit November 1944 frei. Doch um Colmar hielten die Deutschen noch ein Stück Elsass westlich des Rheins, 65 Kilometer lang.\n\nAm 20. Januar griff die französische 1. Armee an, amerikanische Divisionen halfen ihr. Es war so kalt, dass sich die Soldaten in den gefrorenen Boden nicht eingraben konnten. Der Leutnant Audie Murphy kletterte auf einen brennenden Panzer und hielt mit dessen Maschinengewehr allein einen Angriff auf. Später spielte er sich in einem Film selbst.\n\nAm 2. Februar war Colmar frei. Eine Woche später ging der letzte deutsche Soldat über den Rhein zurück.",
+        "en": "Strasbourg had been free since November 1944. But around Colmar the Germans still held a piece of Alsace west of the Rhine, 65 kilometres long.\n\nOn 20 January the French First Army attacked, helped by American divisions. It was so cold that the soldiers could not dig into the frozen ground. Lieutenant Audie Murphy climbed onto a burning tank destroyer and held up an attack alone with its machine gun. Later he played himself in a film.\n\nOn 2 February Colmar was free. A week later the last German soldier went back across the Rhine."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rouffach 12th Armored Division tank.jpg",
+        "caption": {
+          "de": "Ein amerikanischer Panzer in Rouffach südlich von Colmar, 5. Februar 1945.",
+          "en": "An American tank in Rouffach south of Colmar, 5 February 1945."
+        },
+        "credit": "Newell, U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "\"Two smiling French soldiers fill the hands of American soldiers with candy, in Rouffach, France, after the closing of t - NARA - 531247.jpg",
+        "caption": {
+          "de": "Französische Soldaten schenken amerikanischen Kameraden Süßigkeiten, Rouffach, 5. Februar 1945.",
+          "en": "French soldiers give sweets to American comrades, Rouffach, 5 February 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

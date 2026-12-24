@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:expulsion-of-the-germans",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Vertreibung der Deutschen",
+    "en": "The expulsion of the Germans"
+  },
+  "summary": {
+    "de": "Nach dem Krieg müssen Millionen Deutsche Polen, die Tschechoslowakei und Ungarn verlassen. Viele werden misshandelt, manche ermordet.",
+    "en": "After the war millions of Germans have to leave Poland, Czechoslovakia and Hungary. Many are abused, some are murdered."
+  },
+  "time": {
+    "start": "1945-05",
+    "end": "1950"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1536279",
+    "wikipedia": {
+      "de": "Flucht und Vertreibung Deutscher aus Mittel- und Osteuropa 1945–1950",
+      "en": "Flight and expulsion of Germans during and after World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brno_death_march",
+      "title": "Wikipedia (en): Brno death march"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_Germans_from_Czechoslovakia",
+      "title": "Wikipedia (en): Expulsion of Germans from Czechoslovakia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ústí_massacre",
+      "title": "Wikipedia (en): Ústí massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flight_and_expulsion_of_Germans_(1944–1950)",
+      "title": "Wikipedia (en): Flight and expulsion of Germans (1944–1950)"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/20th_century/decade17.asp",
+      "title": "The Berlin (Potsdam) Conference, 1945 (Yale Law School, Avalon Project)",
+      "locator": "XII"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.6, 49.2],
+      "name": {
+        "de": "Brünn und viele andere Orte in Mitteleuropa",
+        "en": "Brno and many other places in Central Europe"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:czechoslovakia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:poland",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sechs Jahre deutsche Besatzung hatten Hass gesät. Als der Krieg vorbei war, traf er auch Menschen, die niemandem etwas getan hatten.\n\nIn Brünn mussten am 30. Mai 1945 die Deutschen ihre Häuser verlassen und zu Fuß zur Grenze gehen. Es waren vor allem Frauen, Kinder und Alte. Viele blieben im Lager Pohořelice hängen, dort starben Hunderte an Seuchen. In Aussig fielen am 31. Juli Menschen über Deutsche her und warfen sie in die Elbe.\n\nIn Potsdam verlangten die Sieger, die Umsiedlung solle „ordnungsgemäß“ verlaufen. Das tat sie oft nicht.",
+        "en": "Six years of German occupation had sown hatred. When the war was over, it also hit people who had done nobody any harm.\n\nIn Brno the Germans had to leave their homes on 30 May 1945 and walk to the border. They were mostly women, children and old people. Many got stuck in the camp of Pohořelice, where hundreds died of disease. In Ústí people attacked Germans on 31 July and threw them into the Elbe.\n\nAt Potsdam the victors demanded that the transfer should be “orderly”. Often it was not."
+      },
+      "significance": {
+        "de": "Zusammen mit der Flucht vor der Front verloren etwa zwölf Millionen Deutsche ihre Heimat. Wie viele starben, ist umstritten.",
+        "en": "Together with the flight before the front, about twelve million Germans lost their homes. How many died is disputed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1983-0422-315, Umsiedler auf dem Güterbahnhof Berlin-Pankow.jpg",
+        "caption": {
+          "de": "Vertriebene auf dem Güterbahnhof Berlin-Pankow, 1946.",
+          "en": "Expelled people at the freight station of Berlin-Pankow, 1946."
+        },
+        "credit": "Bundesarchiv, Bild 183-1983-0422-315 / Otto Donath",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Vertreibung.jpg",
+        "caption": {
+          "de": "Vertriebene aus dem Sudetenland vor einem Güterwagen.",
+          "en": "People expelled from the Sudetenland in front of a goods wagon."
+        },
+        "credit": "Sudetendeutsche Stiftung",
+        "license": "CC BY-SA 1.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 15000,
+        "high": 30000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Gewaltsame Tode in der Tschechoslowakei, nach einer deutsch-tschechischen Kommission und anderen Schätzungen.",
+          "en": "Violent deaths in Czechoslovakia, according to a German-Czech commission and other estimates."
+        }
+      }
+    ]
+  }
+}

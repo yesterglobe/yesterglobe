@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:flight-from-east-prussia",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Flucht über das Eis",
+    "en": "The flight across the ice"
+  },
+  "summary": {
+    "de": "Ostpreußen ist abgeschnitten. Im Januar 1945 fliehen Hunderttausende mit Pferdewagen über das zugefrorene Haff zum Meer.",
+    "en": "East Prussia is cut off. In January 1945 hundreds of thousands flee with horse carts across the frozen lagoon to the sea."
+  },
+  "time": {
+    "start": "1945-01-20",
+    "end": "1945-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2379380",
+    "wikipedia": {
+      "en": "Evacuation of East Prussia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Evacuation_of_East_Prussia",
+      "title": "Wikipedia (en): Evacuation of East Prussia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erich_Koch",
+      "title": "Wikipedia (en): Erich Koch"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.7, 54.35],
+      "name": {
+        "de": "Frisches Haff, Ostpreußen",
+        "en": "Vistula Lagoon, East Prussia"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Gauleiter Erich Koch hatte die Flucht verboten. Wer packte, galt als Verräter. Erst am 20. Januar durften die Menschen fort, da standen die Panzer schon vor den Dörfern. Koch selbst brachte sich in Sicherheit.\n\nAm 23. Januar erreichte die Rote Armee das Meer bei Elbing. Der Landweg war zu. Nun blieb nur der Weg über das Haff, eine Bucht, die in diesem harten Winter zugefroren war. Kolonnen von Wagen zogen über das Eis zur schmalen Nehrung. Flugzeuge schossen und warfen Bomben. Viele Wagen brachen ein. Kinder erfroren auf dem Weg.\n\nVon Danzig und Gotenhafen fuhren Schiffe nach Westen.",
+        "en": "The Gauleiter Erich Koch had forbidden people to flee. Those who packed were traitors to him. Only on 20 January were they allowed to go, and by then the tanks stood before the villages. Koch himself got to safety.\n\nOn 23 January the Red Army reached the sea near Elbing. The way by land was closed. Now only the way across the lagoon was left, a bay that had frozen over in this hard winter. Columns of carts crossed the ice to the narrow spit of land. Planes shot at them and dropped bombs. Many carts broke through. Children froze to death on the way.\n\nFrom Danzig and Gotenhafen ships sailed west."
+      },
+      "significance": {
+        "de": "Bis zum Ende des Krieges verließen etwa zwei Millionen Menschen Ostpreußen. Nach dem Krieg wurde das Land zwischen Polen und der Sowjetunion geteilt, und die Deutschen, die geblieben waren, wurden vertrieben.",
+        "en": "By the end of the war about two million people had left East Prussia. After the war the land was divided between Poland and the Soviet Union, and the Germans who had stayed were driven out."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1976-072-09, Ostpreußen, Flüchtlingtreck.jpg",
+        "caption": {
+          "de": "Flüchtlinge und Soldaten auf einem Waldweg bei Braunsberg in Ostpreußen, Februar oder März 1945.",
+          "en": "Refugees and soldiers on a forest road near Braunsberg in East Prussia, February or March 1945."
+        },
+        "credit": "Bundesarchiv, Bild 146-1976-072-09",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 175-S00-00326, Flüchtlinge aus Ostpreußen auf Pferdewagen.jpg",
+        "caption": {
+          "de": "Flüchtlinge aus Ostpreußen mit ihren Pferdewagen, 1945.",
+          "en": "Refugees from East Prussia with their horse carts, 1945."
+        },
+        "credit": "Bundesarchiv, Bild 175-S00-00326",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

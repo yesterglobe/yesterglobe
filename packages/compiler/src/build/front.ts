@@ -261,6 +261,13 @@ export function winsBack(record: AtlasRecord, all: AtlasRecord[]): boolean {
   );
 }
 
+type Box = [west: number, south: number, east: number, north: number];
+
+/** A theatre without a frame covers all of its land. */
+function overlap(a: Box | undefined, b: Box | undefined): boolean {
+  return !a || !b || (a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3]);
+}
+
 /**
  * A long war is told in chapters. The fronts of one theatre are drawn together, and where they end,
  * those of another one on the same land can take over. Then the days are counted on, and the old
@@ -286,6 +293,7 @@ export function chapterOf(
     later.start === earlier.end &&
     earlier.start < later.start &&
     later.dataset === earlier.dataset &&
+    overlap(later.bbox, earlier.bbox) &&
     later.entities.some((entity) => earlier.entities.includes(entity));
   const since = (chapter: Chapter): number =>
     Math.min(chapter.start, ...chapters.filter((c) => follows(chapter, c)).map(since));

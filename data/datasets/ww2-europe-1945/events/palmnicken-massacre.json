@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:palmnicken-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker am Strand von Palmnicken",
+    "en": "The massacre on the beach of Palmnicken"
+  },
+  "summary": {
+    "de": "Die SS treibt Tausende Jüdinnen und Juden durch Ostpreußen bis ans Meer. In einer Nacht erschießt sie sie am Strand und auf dem Eis.",
+    "en": "The SS drives thousands of Jews through East Prussia to the sea. In one night it shoots them on the beach and on the ice."
+  },
+  "time": {
+    "start": "1945-01-30",
+    "end": "1945-02-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Jantarny",
+      "title": "Wikipedia (de): Jantarny",
+      "locator": "Massaker von Palmnicken 1945"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/stutthof",
+      "title": "United States Holocaust Memorial Museum: Stutthof"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.9333, 54.8667],
+      "name": {
+        "de": "Palmnicken, heute Jantarny, Russland",
+        "en": "Palmnicken, today Yantarny, Russia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurz vor der Roten Armee räumte die SS die Außenlager von Stutthof in Ostpreußen. Von mehr als 7000 Gefangenen, die meisten Frauen aus Polen und Ungarn, kamen etwa 5000 in Palmnicken an. Dutzende lagen am nächsten Morgen tot in den Straßen.\n\nDie SS wollte sie in einem Stollen des Bernsteinbergwerks einmauern. Der Leiter des Bergwerks weigerte sich. Da erschossen die Wachen etwa 2000 Menschen an einer Grube. In der Nacht zum 1. Februar trieben sie die anderen an den Strand und auf das Eis der Ostsee und schossen.\n\nHöchstens 200 Menschen überlebten, manche, weil Leute aus dem Dorf sie versteckten.",
+        "en": "Shortly before the Red Army came, the SS emptied the subcamps of Stutthof in East Prussia. Of more than 7,000 prisoners, most of them women from Poland and Hungary, about 5,000 reached Palmnicken. Dozens lay dead in the streets the next morning.\n\nThe SS wanted to wall them up in a tunnel of the amber mine. The manager of the mine refused. So the guards shot about 2,000 people at a pit. In the night to 1 February they drove the others to the beach and onto the ice of the Baltic Sea and shot.\n\nAt most 200 people survived, some because people from the village hid them."
+      },
+      "significance": {
+        "de": "Lange sprach niemand darüber. 1994 schrieb Martin Bergau, der aus dem Ort stammt, ein Buch über das Verbrechen. 2011 bekam Jantarny ein Denkmal.",
+        "en": "For a long time nobody spoke about it. In 1994 Martin Bergau, who comes from the place, wrote a book about the crime. In 2011 Yantarny got a memorial."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Memorial sculpture of the victims of the Königsberg death march 1945.jpg",
+        "caption": {
+          "de": "Das Denkmal am Strand von Jantarny, dem früheren Palmnicken, 2013. Bildhauer: Frank Meisler und Arie Ovadia.",
+          "en": "The memorial on the beach of Yantarny, the former Palmnicken, 2013. Sculptors: Frank Meisler and Arie Ovadia."
+        },
+        "credit": "Sojujo",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Memorial at Yantarnyj.jpg",
+        "caption": {
+          "de": "Gedenkstein für die Opfer des Massakers, 2008.",
+          "en": "Memorial stone for the victims of the massacre, 2008."
+        },
+        "credit": "Hans-Christian Kords",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 3000,
+        "high": 5000,
+        "note": {
+          "de": "Frauen, Männer und Kinder aus den Außenlagern von Stutthof.",
+          "en": "Women, men and children from the subcamps of Stutthof."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

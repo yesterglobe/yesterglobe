@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:flensburg-government",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Regierung von Flensburg",
+    "en": "The Flensburg government"
+  },
+  "summary": {
+    "de": "Hitler ist tot, Deutschland besiegt. In einer Sportschule bei Flensburg tagt trotzdem noch eine Regierung. Nach drei Wochen wird sie verhaftet.",
+    "en": "Hitler is dead, Germany defeated. Yet in a sports school near Flensburg a government still meets. After three weeks it is arrested."
+  },
+  "time": {
+    "start": "1945-05-02",
+    "end": "1945-05-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q313114",
+    "wikipedia": {
+      "de": "Regierung Dönitz",
+      "en": "Flensburg Government"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Flensburg_Government",
+      "title": "Wikipedia (en): Flensburg Government"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Flensburg",
+      "title": "Wikipedia (de): Flensburg",
+      "locator": "Kriegsende"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.459, 54.815],
+      "name": {
+        "de": "Marineschule Mürwik, Flensburg",
+        "en": "Mürwik Naval School, Flensburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hitler hatte Großadmiral Karl Dönitz zu seinem Nachfolger gemacht. Dönitz ging nach Flensburg, an die dänische Grenze. Er wollte den Krieg im Westen beenden und im Osten Zeit gewinnen, damit möglichst viele Soldaten und Flüchtlinge nach Westen kamen.\n\nSeine Regierung hielt Sitzungen ab, als wäre nichts geschehen. Die NSDAP verbot sie nicht, und in Dönitz’ Büro stand weiter eine Büste von Hitler.\n\nAm 23. Mai nahmen britische Soldaten alle fest.",
+        "en": "Hitler had made Grand Admiral Karl Dönitz his successor. Dönitz went to Flensburg, on the Danish border. He wanted to end the war in the west and gain time in the east, so that as many soldiers and refugees as possible reached the west.\n\nHis government held meetings as if nothing had happened. It did not ban the Nazi party, and a bust of Hitler still stood in Dönitz’s office.\n\nOn 23 May British soldiers arrested everyone."
+      },
+      "significance": {
+        "de": "Damit gab es keine deutsche Regierung mehr. Am 5. Juni übernahmen die vier Siegermächte die oberste Gewalt.",
+        "en": "With that there was no German government any more. On 5 June the four victorious powers took over supreme authority."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1985-079-31, Verhaftung von Dönitz, Speer und Jodl.jpg",
+        "caption": {
+          "de": "Dönitz, vorn im dunklen Mantel, wird verhaftet. Hinter ihm Speer und Jodl, 23. Mai 1945.",
+          "en": "Dönitz, in front in the dark coat, is arrested. Behind him Speer and Jodl, 23 May 1945."
+        },
+        "credit": "Capt E. G. Malindine, No. 5 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:yugoslav-army-to-zagreb",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Titos Armee zieht nach Zagreb",
+    "en": "Tito’s army moves to Zagreb"
+  },
+  "summary": {
+    "de": "Nach dem Durchbruch in Syrmien geht es die Save entlang nach Westen. Am 8. Mai 1945 sind die Partisanen in Zagreb.",
+    "en": "After the breakthrough in Syrmia the way leads west along the Sava. On 8 May 1945 the partisans are in Zagreb."
+  },
+  "time": {
+    "start": "1945-04-12",
+    "end": "1945-05-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+      "title": "Wikipedia (sr): Сремски фронт"
+    },
+    {
+      "url": "https://sr.wikipedia.org/wiki/Загреб",
+      "title": "Wikipedia (sr): Загреб"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:yugoslavia",
+      "means": "army",
+      "path": [
+        {
+          "t": "1945-04-12T05:00+02:00",
+          "at": [19.05, 45.12],
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-13T12:00+02:00",
+          "at": [18.8011, 45.2911],
+          "place": "Vinkovci",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-04-20T12:00+02:00",
+          "at": [18.015, 45.16],
+          "place": "Slavonski Brod",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Сремски_фронт",
+              "title": "Wikipedia (sr): Сремски фронт"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-05-08T12:00+02:00",
+          "at": [15.9775, 45.8131],
+          "place": "Zagreb",
+          "sources": [
+            {
+              "url": "https://sr.wikipedia.org/wiki/Загреб",
+              "title": "Wikipedia (sr): Загреб"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:syrmian-front"
+      }
+    ]
+  }
+}

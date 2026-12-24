@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-for-the-rhineland",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um das Rheinland",
+    "en": "The battle for the Rhineland"
+  },
+  "summary": {
+    "de": "Zwei Armeen sollen die Deutschen am Niederrhein in die Zange nehmen. Doch die Deutschen setzen ganze Täler unter Wasser.",
+    "en": "Two armies are to trap the Germans on the Lower Rhine from two sides. But the Germans flood whole valleys."
+  },
+  "time": {
+    "start": "1945-02-08",
+    "end": "1945-03-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q708235",
+    "wikipedia": {
+      "de": "Schlacht im Reichswald",
+      "en": "Operation Veritable"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Veritable",
+      "title": "Wikipedia (en): Operation Veritable"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Grenade",
+      "title": "Wikipedia (en): Operation Grenade"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.1, 51.7],
+      "name": {
+        "de": "Reichswald bei Kleve und das Tal der Rur",
+        "en": "Reichswald near Kleve and the valley of the Roer"
+      },
+      "radiusKm": 50
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 8. Februar griffen Briten und Kanadier aus den Niederlanden an, durch den Reichswald nach Süden. Regen und Tauwetter hatten die Wege in Schlamm verwandelt. Am überschwemmten Rhein fuhren die Kanadier mit Booten auf Ketten von Dorf zu Dorf.\n\nDie Amerikaner sollten ihnen von Süden entgegenkommen. Aber die Deutschen öffneten die Schleusen der Talsperren in der Eifel. Zwei Wochen lang stand das Tal der Rur unter Wasser. Erst am 23. Februar kamen die Amerikaner hinüber.\n\nAnfang März standen die Alliierten auf breiter Front am Rhein.",
+        "en": "On 8 February British and Canadians attacked out of the Netherlands, southwards through the Reichswald forest. Rain and thaw had turned the tracks into mud. Along the flooded Rhine the Canadians drove from village to village in amphibious vehicles.\n\nThe Americans were to come towards them from the south. But the Germans opened the sluices of the dams in the Eifel hills. For two weeks the valley of the Roer was under water. Only on 23 February did the Americans get across.\n\nIn early March the Allies stood at the Rhine on a broad front."
+      },
+      "significance": {
+        "de": "Hitler verbot, sich rechtzeitig hinter den Rhein zurückzuziehen. So verlor die Wehrmacht westlich des Flusses 90.000 Mann, mehr als die Hälfte als Gefangene.",
+        "en": "Hitler forbade a retreat behind the Rhine in time. So the Wehrmacht lost 90,000 men west of the river, more than half of them as prisoners."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The British Army in North-west Europe 1944-45 BU1749.jpg",
+        "caption": {
+          "de": "Britische Infanterie im Reichswald, 8. Februar 1945.",
+          "en": "British infantry in the Reichswald forest, 8 February 1945."
+        },
+        "credit": "Sgt Wilkes, No. 5 Army Film & Photographic Unit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The British Army in North-west Europe 1944-45 B14779.jpg",
+        "caption": {
+          "de": "Panzer in der zerstörten Stadt Goch, 21. Februar 1945.",
+          "en": "Tanks in the ruined town of Goch, 21 February 1945."
+        },
+        "credit": "Sgt Christie, No. 5 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 90000,
+        "note": {
+          "de": "Tote, Verwundete und Gefangene, davon mehr als 50.000 Gefangene.",
+          "en": "Dead, wounded and prisoners, more than 50,000 of them prisoners."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

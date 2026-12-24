@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:death-marches-from-auschwitz",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Todesmärsche aus Auschwitz",
+    "en": "The death marches from Auschwitz"
+  },
+  "summary": {
+    "de": "Neun Tage bevor die Rote Armee kommt, treibt die SS 56.000 Menschen aus dem Lager. Zu Fuß, im Schnee, nach Westen. Jeder Vierte stirbt.",
+    "en": "Nine days before the Red Army arrives, the SS drives 56,000 people out of the camp. On foot, in the snow, to the west. One in four dies."
+  },
+  "time": {
+    "start": "1945-01-17",
+    "end": "1945-01-23"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Death_marches_during_the_Holocaust",
+      "title": "Wikipedia (en): Death marches during the Holocaust"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp",
+      "title": "Wikipedia (en): Auschwitz concentration camp",
+      "locator": "Monowitz"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/death-marches-1",
+      "title": "United States Holocaust Memorial Museum: Death Marches"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.8, 50.0],
+      "name": {
+        "de": "Zwischen Auschwitz, Wodzisław und Gleiwitz, Polen",
+        "en": "Between Auschwitz, Wodzisław and Gliwice, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die SS wollte keine Zeugen zurücklassen. Und die Arbeitskraft der Gefangenen sollte Deutschland weiter dienen. Deshalb leerte sie die Lager, bevor die Front sie erreichte.\n\nAb dem 17. Januar 1945 verließen lange Kolonnen Auschwitz. Es war bitterkalt, und zu essen gab es fast nichts. Bis zum Bahnhof in Wodzisław waren es 56 Kilometer. Wer nicht mehr konnte, wurde am Straßenrand erschossen. In offenen Güterwagen ging es weiter, nach Buchenwald, Mauthausen oder Bergen-Belsen. Etwa 15.000 Menschen starben unterwegs.\n\nBis zum Ende des Krieges zogen solche Kolonnen durch ganz Deutschland. Oft sahen die Leute in den Dörfern sie vorbeigehen.",
+        "en": "The SS wanted to leave no witnesses behind. And the prisoners’ labour was to go on serving Germany. So it emptied the camps before the front reached them.\n\nFrom 17 January 1945 long columns left Auschwitz. It was bitterly cold, and there was almost nothing to eat. It was 56 kilometres to the railway station at Wodzisław. Those who could not go on were shot at the side of the road. In open goods wagons they were taken further, to Buchenwald, Mauthausen or Bergen-Belsen. About 15,000 people died on the way.\n\nUntil the end of the war such columns moved through all of Germany. The people in the villages often saw them pass."
+      },
+      "significance": {
+        "de": "Überlebende haben davon erzählt, darunter Elie Wiesel, der mit seinem Vater marschierte, und Thomas Buergenthal, der noch ein Kind war und später Anwalt für die Menschenrechte wurde.",
+        "en": "Survivors told of it later, among them Elie Wiesel, who marched with his father, and Thomas Buergenthal, who was still a child and later became a lawyer for human rights."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Todesmarsch Auschwitz-Gleiwitz.jpg",
+        "caption": {
+          "de": "Gräber für Opfer der Todesmärsche auf dem Friedhof in Gliwice, 2024.",
+          "en": "Graves of victims of the death marches at the cemetery in Gliwice, 2024."
+        },
+        "credit": "Gordon Roemhild",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Pomnik mogila ofiar marszu smierci Wodzislaw Slaski.JPG",
+        "caption": {
+          "de": "Grab und Denkmal für 44 Tote des Marsches in Wodzisław Śląski, 2010.",
+          "en": "Grave and monument for 44 dead of the march in Wodzisław Śląski, 2010."
+        },
+        "credit": "Piotr Hojka",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 56000,
+        "note": {
+          "de": "Gefangene, die Auschwitz verlassen mussten.",
+          "en": "Prisoners who had to leave Auschwitz."
+        }
+      },
+      {
+        "measure": "killed",
+        "best": 15000,
+        "note": {
+          "de": "Auf dem Marsch und in den Zügen, Schätzung.",
+          "en": "On the march and in the trains, an estimate."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

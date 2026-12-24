@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:prague-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand in Prag",
+    "en": "The uprising in Prague"
+  },
+  "summary": {
+    "de": "Am 5. Mai 1945 spricht das Radio in Prag plötzlich nur noch Tschechisch. Die Stadt steht auf. Vier Tage später ist die Rote Armee da.",
+    "en": "On 5 May 1945 the radio in Prague suddenly speaks only Czech. The city rises. Four days later the Red Army is there."
+  },
+  "time": {
+    "start": "1945-05-05",
+    "end": "1945-05-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q666778",
+    "wikipedia": {
+      "de": "Prager Aufstand",
+      "en": "Prague uprising"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prague_uprising",
+      "title": "Wikipedia (en): Prague uprising"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Prague_offensive",
+      "title": "Wikipedia (en): Prague offensive"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.4344, 50.0786],
+      "name": {
+        "de": "Prag, Tschechoslowakei",
+        "en": "Prague, Czechoslovakia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:czechoslovakia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sechs Jahre war Prag besetzt. Am Morgen des 5. Mai sendeten die Sprecher des Radios nur noch auf Tschechisch, obwohl das verboten war. Die Menschen rissen deutsche Schilder ab und nahmen Wachen die Waffen ab. In der Nacht bauten sie mehr als 1600 Barrikaden.\n\nDie Deutschen kamen mit Panzern und Flugzeugen zurück. SS-Männer trieben Zivilisten vor sich her und erschossen Gefangene. Für kurze Zeit halfen Soldaten des Generals Wlassow, Russen, die bis dahin für Deutschland gekämpft hatten.\n\nAm 9. Mai, als der Krieg schon zu Ende war, rollten sowjetische Panzer in die Stadt.",
+        "en": "For six years Prague had been occupied. On the morning of 5 May the radio announcers spoke only Czech, although that was forbidden. People tore down German signs and took the weapons of the guards. During the night they built more than 1,600 barricades.\n\nThe Germans came back with tanks and planes. SS men drove civilians in front of them and shot prisoners. For a short time soldiers of General Vlasov helped, Russians who until then had fought for Germany.\n\nOn 9 May, when the war was already over, Soviet tanks rolled into the city."
+      },
+      "significance": {
+        "de": "Die Amerikaner standen in Pilsen und hätten früher in Prag sein können. Eisenhower hielt sich an die Absprache mit der Sowjetunion. Nach dem Sieg wurden auch deutsche Zivilisten ermordet.",
+        "en": "The Americans stood in Plzeň and could have been in Prague sooner. Eisenhower kept to the agreement with the Soviet Union. After the victory German civilians were murdered too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pražské povstání, stavba barikády.jpg",
+        "caption": {
+          "de": "Einwohner von Prag bauen eine Barrikade, 6. Mai 1945.",
+          "en": "People of Prague build a barricade, 6 May 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Pražské povstání, barikáda u Olšanských hřbitovů.jpg",
+        "caption": {
+          "de": "Eine Barrikade an den Olšany-Friedhöfen, 6. Mai 1945.",
+          "en": "A barricade near the Olšany cemeteries, 6 May 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:czechoslovakia",
+        "low": 1694,
+        "high": 2898,
+        "note": {
+          "de": "Aufständische.",
+          "en": "Insurgents."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

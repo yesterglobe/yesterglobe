@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:breakout-from-jasenovac",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Ausbruch aus Jasenovac",
+    "en": "The breakout from Jasenovac"
+  },
+  "summary": {
+    "de": "Die Ustascha will vor dem Rückzug alle Gefangenen töten. Am 22. April 1945 rennen 600 Männer auf das Tor zu. 92 kommen davon.",
+    "en": "Before retreating, the Ustaše want to kill all prisoners. On 22 April 1945 600 men run for the gate. 92 get away."
+  },
+  "time": {
+    "start": "1945-04-21",
+    "end": "1945-04-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jasenovac_concentration_camp",
+      "title": "Wikipedia (en): Jasenovac concentration camp"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/jasenovac",
+      "title": "United States Holocaust Memorial Museum: Jasenovac"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.93, 45.28],
+      "name": {
+        "de": "Jasenovac an der Save, Kroatien",
+        "en": "Jasenovac on the Sava, Croatia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:yugoslavia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Jasenovac war das größte Lager der Ustascha, der kroatischen Faschisten. Sie ermordeten dort seit 1941 Serben, Juden, Roma und politische Gegner, oft mit Messern und Hämmern.\n\nIm April 1945 rückte Titos Armee näher. Die Wachen begannen, die letzten Gefangenen zu töten und Spuren zu beseitigen. Am 21. April ermordeten sie die Frauen.\n\nDie Männer wussten, dass sie als Nächste dran waren. Am 22. April stürmten 600 von ihnen los. Die Wachen schossen mit Maschinengewehren. Wer im Lager geblieben war, wurde am selben Tag ermordet.",
+        "en": "Jasenovac was the largest camp of the Ustaše, the Croatian fascists. From 1941 they murdered Serbs, Jews, Roma and political opponents there, often with knives and hammers.\n\nIn April 1945 Tito’s army came closer. The guards began to kill the last prisoners and to remove the traces. On 21 April they murdered the women.\n\nThe men knew they would be next. On 22 April 600 of them stormed out. The guards fired machine guns. Those who had stayed in the camp were murdered the same day."
+      },
+      "significance": {
+        "de": "In Jasenovac wurden nach heutigem Wissen 77.000 bis 99.000 Menschen ermordet. Lange wurde die Zahl aus politischen Gründen viel höher oder viel niedriger angegeben.",
+        "en": "According to what is known today, 77,000 to 99,000 people were murdered at Jasenovac. For a long time the figure was given as much higher or much lower for political reasons."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Свјетлопис меморијлног центра Јасеновац10.jpg",
+        "caption": {
+          "de": "Die steinerne Blume auf dem Gelände des früheren Lagers, 2013.",
+          "en": "The Stone Flower on the site of the former camp, 2013."
+        },
+        "credit": "Andrija12345678",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 77000,
+        "high": 99000,
+        "note": {
+          "de": "Tote in Jasenovac von 1941 bis 1945.",
+          "en": "Dead at Jasenovac from 1941 to 1945."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

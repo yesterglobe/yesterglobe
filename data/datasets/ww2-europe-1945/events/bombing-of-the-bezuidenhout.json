@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-the-bezuidenhout",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Irrtum von Den Haag",
+    "en": "The mistake at The Hague"
+  },
+  "summary": {
+    "de": "Britische Bomber sollen in Den Haag deutsche Raketen treffen. Zwei Zahlen sind vertauscht, und die Bomben fallen auf ein Wohnviertel.",
+    "en": "British bombers are to hit German rockets in The Hague. Two numbers are mixed up, and the bombs fall on a residential district."
+  },
+  "time": "1945-03-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2912379",
+    "wikipedia": {
+      "en": "Bombing of the Bezuidenhout"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_the_Bezuidenhout",
+      "title": "Wikipedia (en): Bombing of the Bezuidenhout"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.3447, 52.0881],
+      "name": {
+        "de": "Bezuidenhout, Den Haag, Niederlande",
+        "en": "Bezuidenhout, The Hague, Netherlands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus einem Wald am Rand von Den Haag schossen die Deutschen V2-Raketen auf London. Die britische Luftwaffe wollte die Rampen zerstören.\n\nAm Morgen des 3. März starteten 51 Bomber. In ihren Unterlagen waren die Zahlen für die Lage des Ziels vertauscht. Dazu lagen Nebel und Wolken über der Stadt. Die Bomben trafen das Viertel Bezuidenhout, das voller Menschen war, die aus anderen Teilen der Stadt hatten weichen müssen.\n\n532 Menschen starben, etwa 30.000 verloren ihr Zuhause. Die Feuerwehr war zu schwach, weil die Besatzer viele Männer zur Arbeit verschleppt hatten.",
+        "en": "From a wood on the edge of The Hague the Germans fired V-2 rockets at London. The British air force wanted to destroy the launching sites.\n\nOn the morning of 3 March 51 bombers took off. In their papers the numbers for the position of the target were mixed up. Fog and clouds also lay over the city. The bombs hit the district of Bezuidenhout, which was full of people who had been forced out of other parts of the city.\n\n532 people died, about 30,000 lost their homes. The fire brigade was too weak because the occupiers had taken many men away to work."
+      },
+      "significance": {
+        "de": "Als die Briten ihren Fehler bemerkten, warfen sie Flugblätter ab und drückten ihr Beileid aus.",
+        "en": "When the British noticed their mistake, they dropped leaflets and expressed their condolences."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bombardement Bezuidenhout, 1945-03-03.jpg",
+        "caption": {
+          "de": "Rauch über dem Bezuidenhout, vom Turm der Jakobskirche gesehen, 3. März 1945.",
+          "en": "Smoke above the Bezuidenhout, seen from the tower of St James’s Church, 3 March 1945."
+        },
+        "credit": "Haags Gemeentearchief",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bezuidenhout after the bombing, June 1945 img002.jpg",
+        "caption": {
+          "de": "Das leere Viertel, 1945.",
+          "en": "The empty district, 1945."
+        },
+        "credit": "H. Jansen, Anefo",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "best": 532,
+        "note": {
+          "de": "Dazu 344 Verletzte.",
+          "en": "Plus 344 injured."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}
