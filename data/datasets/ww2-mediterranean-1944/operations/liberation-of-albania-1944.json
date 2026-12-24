@@ -1,0 +1,214 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-albania-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Befreiung Albaniens 1944",
+    "en": "The liberation of Albania, 1944"
+  },
+  "summary": {
+    "de": "Die Wehrmacht zieht aus Griechenland durch Albanien ab. Albanische Partisanen rücken nach und nehmen Tirana nach 19 Tagen Kampf.",
+    "en": "The Wehrmacht leaves Greece by way of Albania. Albanian partisans follow and take Tirana after 19 days of fighting."
+  },
+  "time": {
+    "start": "1944-10-09",
+    "end": "1944-11-29"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/World_War_II_in_Albania",
+      "title": "Wikipedia (en): World War II in Albania"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Tirana",
+      "title": "Wikipedia (en): Liberation of Tirana"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Congress_of_Përmet",
+      "title": "Wikipedia (en): Congress of Përmet"
+    },
+    {
+      "url": "https://www.openhistoricalmap.org/",
+      "title": "OpenHistoricalMap (CC0), dataset borders-europe-1936"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:albania",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:albania",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["german-reich"],
+        "at": "1944-10-26",
+        "bbox": [19.0, 39.5, 21.2, 42.8]
+      },
+      "origin": [
+        {
+          "t": "1944-10-07",
+          "line": [[20.0, 39.8], [20.35, 40.23]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-10-09",
+          "at": [20.01, 39.875],
+          "place": "Sarandë",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sarandë",
+              "title": "Wikipedia (en): Sarandë"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-15",
+          "at": [19.4833, 40.4667],
+          "place": "Vlorë",
+          "sources": [
+            {
+              "url": "https://sq.wikipedia.org/wiki/Vlora",
+              "title": "Wikipedia (sq): Vlora"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-24",
+          "at": [20.7667, 40.6167],
+          "place": "Korçë",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Korçë",
+              "title": "Wikipedia (en): Korçë"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-17",
+          "at": [19.8181, 41.3283],
+          "place": "Tirana",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Liberation_of_Tirana",
+              "title": "Wikipedia (en): Liberation of Tirana"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-18",
+          "at": [20.42, 42.08],
+          "place": "Kukës",
+          "sources": [
+            {
+              "url": "https://sq.wikipedia.org/wiki/Kukësi",
+              "title": "Wikipedia (sq): Kukësi"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-29",
+          "at": [19.5119, 42.0681],
+          "place": "Shkodër",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/World_War_II_in_Albania",
+              "title": "Wikipedia (en): World War II in Albania"
+            },
+            {
+              "url": "https://sq.wikipedia.org/wiki/Shkodra",
+              "title": "Wikipedia (sq): Shkodra"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [19.1, 41.75],
+        [19.371, 41.842],
+        [19.382, 41.885],
+        [19.343, 41.905],
+        [19.372, 41.924],
+        [19.351, 41.956],
+        [19.389, 41.966],
+        [19.369, 42.03],
+        [19.404, 42.103],
+        [19.282, 42.18],
+        [19.422, 42.327],
+        [19.425, 42.371],
+        [19.472, 42.392],
+        [19.562, 42.514],
+        [19.616, 42.542],
+        [19.612, 42.579],
+        [19.662, 42.628],
+        [19.727, 42.661],
+        [19.757, 42.636],
+        [19.775, 42.582],
+        [19.752, 42.581],
+        [19.744, 42.543],
+        [19.767, 42.501],
+        [19.831, 42.466],
+        [19.876, 42.496],
+        [19.897, 42.485],
+        [19.94, 42.519],
+        [20.003, 42.509],
+        [20.016, 42.543],
+        [20.056, 42.559],
+        [20.165, 42.507],
+        [20.221, 42.434],
+        [20.208, 42.401],
+        [20.246, 42.369],
+        [20.247, 42.324],
+        [20.305, 42.315],
+        [20.339, 42.328],
+        [20.452, 42.273],
+        [20.524, 42.211],
+        [20.568, 42.122],
+        [20.555, 42.082],
+        [20.624, 41.974],
+        [20.619, 41.939],
+        [20.576, 41.917],
+        [20.594, 41.877],
+        [20.561, 41.869],
+        [20.574, 41.789],
+        [20.532, 41.777],
+        [20.515, 41.732],
+        [20.53, 41.689],
+        [20.516, 41.662],
+        [20.558, 41.582],
+        [20.456, 41.553],
+        [20.474, 41.533],
+        [20.454, 41.514],
+        [20.495, 41.492],
+        [20.508, 41.444],
+        [20.539, 41.436],
+        [20.561, 41.405],
+        [20.526, 41.344],
+        [20.498, 41.347],
+        [20.491, 41.333],
+        [20.515, 41.232],
+        [20.595, 41.137],
+        [20.595, 41.092],
+        [20.671, 41.087],
+        [20.732, 40.912],
+        [20.814, 40.898],
+        [20.848, 40.938],
+        [20.899, 40.919],
+        [20.941, 40.924],
+        [20.977, 40.901],
+        [20.98, 40.854],
+        [21.3, 40.75],
+        [21.4, 39.4]
+      ],
+      "heldUntil": "1944-11-29"
+    }
+  }
+}
