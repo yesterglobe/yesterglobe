@@ -42,7 +42,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `borders-pacific-1937`   | Colonies in Southeast Asia and the Pacific by day, 1937 to 1943          | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-africa-1936`    | Libya, Egypt and Tunisia by day, 1936 to 1943                            | Cliopatria, dates curated here | CC BY 4.0 |
 | `borders-united-states`  | States and territories of the United States by day, 1783 to today        | OpenHistoricalMap              | CC0       |
-| `lands-united-states`    | Whose land it was before each treaty, 82 peoples, until 1894             | US Forest Service, after Royce | CC0       |
+| `lands-united-states`    | Whose land it was until each treaty, and reservations today, 82 peoples  | US Forest Service, US Census   | CC0       |
 | `world-events`           | 1,400 well-known events, imported and not reviewed one by one            | Wikidata                       | CC0       |
 | `rome`                   | Rome from the founding to the last emperor of the west, with daily life  | Curated here                   | CC BY 4.0 |
 | `americas-to-1600`       | The Americas before and after Columbus, from Caral in Peru to 1600       | Curated here                   | CC BY 4.0 |

@@ -115,4 +115,69 @@ describe('land that was given up', () => {
     ];
     expect(spans(lands).cherokee).toEqual(['1828-05-06', '1835-12-29']);
   });
+
+  describe('except for what was reserved', () => {
+    const end = [{ until: '1894-08-15' }];
+    const reserved = (
+      who: string,
+      since: string,
+      polygon: Polygon,
+      today: Polygon[],
+      lost: NonNullable<Land['reserved']>['lost'] = end,
+    ): Land => ({ ...land(who, [since], polygon), reserved: { since, today, lost } });
+    const of = (who: string, lands: Land[]) =>
+      succeed(lands, '1783-09-03')
+        .filter(({ land: l }) => l.peoples[0] === who)
+        .map((found) => ({ days: [found.from, found.to], west: Math.min(...west(found)) }));
+
+    it('stays with the people when they give up the land around it', () => {
+      const lands = [
+        land('yakama', ['1855-06-09'], square(0)),
+        reserved('yakama', '1855-06-09', square(2, 4), [square(2, 4)]),
+      ];
+      expect(of('yakama', lands)).toEqual([
+        { days: ['1783-09-03', '1855-06-09'], west: 0 },
+        { days: ['1855-06-09', null], west: 2 },
+      ]);
+    });
+
+    it('lasts only where there is a reservation today', () => {
+      const lands = [reserved('blackfeet', '1888-05-01', square(0), [square(4, 10)])];
+      expect(of('blackfeet', lands)).toEqual([
+        { days: ['1783-09-03', null], west: 4 },
+        { days: ['1783-09-03', '1894-08-15'], west: 0 },
+      ]);
+    });
+
+    it('can be lost piece by piece, from the east', () => {
+      const lost = [{ until: '1904-04-23', eastOf: 7 }, { until: '1907-03-02' }];
+      const lands = [reserved('lakota', '1889-03-02', square(0), [], lost)];
+      expect(of('lakota', lands)).toEqual([
+        { days: ['1783-09-03', '1904-04-23'], west: 7 },
+        { days: ['1783-09-03', '1907-03-02'], west: 0 },
+      ]);
+    });
+
+    it('ends the land of another people on that day, and only there', () => {
+      const lands = [
+        land('cherokee', ['1833-02-14', '1893-03-03'], square(0)),
+        land('kaw', ['1825-06-03'], square(0)),
+        reserved('osage', '1870-07-15', square(6, 4), [square(6, 4)]),
+      ];
+      expect(of('osage', lands)).toEqual([{ days: ['1870-07-15', null], west: 6 }]);
+      expect(of('cherokee', lands).map(({ days }) => days)).toEqual([
+        ['1833-02-14', '1870-07-15'],
+        ['1833-02-14', '1893-03-03'],
+      ]);
+    });
+
+    it('was never the land of those who came later', () => {
+      const lands = [
+        land('navajo', ['1868-06-01'], square(0)),
+        reserved('hopi', '1783-09-03', square(4, 2), [square(4, 2)]),
+      ];
+      expect(of('hopi', lands)).toEqual([{ days: ['1783-09-03', null], west: 4 }]);
+      expect(of('navajo', lands)).toHaveLength(1);
+    });
+  });
 });

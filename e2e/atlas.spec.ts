@@ -1,19 +1,21 @@
 import { expect, type Page, test } from '@playwright/test';
 
+type Box = [[number, number], [number, number]];
+
 /** What the tests need from `window.atlas`. */
 interface AtlasHandle {
   ready: { get(): boolean };
   flat: { get(): boolean };
   selection: { get(): string | null };
-  clock: { now: number; playing: { get(): boolean } };
+  clock: { now: number; playing: { get(): boolean }; seek(day: number): void };
   window: { get(): { start: number; end: number } };
   map: {
     getZoom(): number;
     getCenter(): { lng: number; lat: number };
-    queryRenderedFeatures(
-      box: [[number, number], [number, number]],
-      options: { layers: string[] },
-    ): { properties: { name: string }; state: { covered?: boolean } }[];
+    queryRenderedFeatures(...where: [Box, { layers: string[] }] | [{ layers: string[] }]): {
+      properties: { name: string };
+      state: { covered?: boolean };
+    }[];
   };
 }
 declare global {
@@ -130,7 +132,7 @@ test('names on the map give way to the list of events', async ({ page }) => {
   await expect.poll(async () => (await names()).filter((n) => n.endsWith('false'))).toEqual([]);
 });
 
-test('the land of peoples lies across the states until it was ceded', async ({ page }) => {
+test('the land of peoples lies across the states, and reservations last', async ({ page }) => {
   await open(page, '#t=1851-01-01&s=30&at=40.00,-104.00,4.00');
   const legend = page.getByText('Land indigener Völker');
   await expect(legend).toBeVisible();
@@ -150,7 +152,10 @@ test('the land of peoples lies across the states until it was ceded', async ({ p
   await expect(legend).toBeHidden();
   await states.click();
   await expect(legend).toBeVisible();
-  await page.evaluate(() => window.atlas?.clock.seek(Date.UTC(1900, 0, 1) / 864e5));
+  const seek = (when: number) => page.evaluate((d) => window.atlas?.clock.seek(d), when);
+  await seek(day(1950, 1, 1));
+  await expect(legend).toBeVisible();
+  await seek(day(1700, 1, 1));
   await expect(legend).toBeHidden();
 });
 
