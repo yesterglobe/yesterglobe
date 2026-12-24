@@ -88,6 +88,8 @@ function Body({ detail }: { detail: RecordDetail }) {
   const links = related.filter((r) =>
     ['part-of', 'caused-by', 'follows', 'about'].includes(r.type),
   );
+  // The text goes on where the summary ends, so both are needed.
+  const lede = narrative && tr(record.summary);
   const text = narrative ? tr(narrative.body) : tr(record.summary);
   const page = articleOf(detail, locale);
 
@@ -127,10 +129,11 @@ function Body({ detail }: { detail: RecordDetail }) {
       </header>
 
       <div className="prose">
-        {narrative?.significance && <p className="lede">{tr(narrative.significance)}</p>}
+        {lede && <p className="lede">{lede}</p>}
         {text.split(/\n\s*\n/).map((p) => (
           <p key={p.slice(0, 40)}>{p}</p>
         ))}
+        {narrative?.significance && <p>{tr(narrative.significance)}</p>}
         {narrative?.note && <Note text={narrative.note} />}
       </div>
 

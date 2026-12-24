@@ -262,4 +262,6 @@ test('an event is found under the name people know', async ({ request }) => {
   const page = await (await request.get('/en/events/americas/louisiana-purchase')).text();
   expect(page).toMatch(/<title>Louisiana Purchase/);
   expect(page).toMatch(/<h1[^>]*>Napoleon sells Louisiana/);
+  // What happened comes before what followed from it.
+  expect(page).toMatch(/<p class="lead">The United States only want the harbour of New Orleans/);
 });
