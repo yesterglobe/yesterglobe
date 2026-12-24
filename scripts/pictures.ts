@@ -1,8 +1,8 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { type Browser, chromium, type Page } from '@playwright/test';
-import { YEARS } from '../apps/site/src/pages/year.ts';
 import { yearToSlug } from '../apps/site/src/time.ts';
+import { YEARS } from '../apps/site/src/years.ts';
 import { formatYear, fromCivil, type Locale } from '../packages/chronology/src/index.ts';
 
 /**

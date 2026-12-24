@@ -2,16 +2,12 @@ import { formatYear, fromCivil, type Locale } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import { atlasLink, type Library, tr } from '../library.ts';
 import { plain } from '../markdown.ts';
-import type { Link, Page } from '../page.ts';
+import { type Link, type Page, shorten } from '../page.ts';
 import { otherLocale, TEXT } from '../text.ts';
 import { formatYears, isoYear, yearToSlug } from '../time.ts';
+import { ENOUGH, yearsToFind } from '../years.ts';
 import { mapCredit, wikipediaLink } from './event.ts';
 
-/** Years people look for. All others have a page as well, but nobody is sent there. */
-export const YEARS = [
-  -1499, -999, -499, -322, -217, -43, 1, 117, 330, 476, 750, 800, 1000, 1200, 1279, 1453, 1492,
-  1600, 1648, 1700, 1789, 1815, 1871, 1900, 1914, 1918, 1939, 1945, 1989, 2000,
-];
 export const FIRST_YEAR = -3399;
 export const LAST_YEAR = 2024;
 
@@ -21,6 +17,8 @@ const WORDS = {
     heading: (y: string) => `Die Welt im Jahr ${y}`,
     description: (y: string, n: number, names: string) =>
       `Historische Weltkarte für das Jahr ${y}: ${n} Staaten und Reiche, darunter ${names}. Mit Grenzen, Ereignissen der Zeit und Quellen.`,
+    told: (y: string, n: number, names: string) =>
+      `Weltkarte für das Jahr ${y} mit ${n} Staaten und Reichen. Was damals geschah: ${names}`,
     empty: (y: string) => `Historische Weltkarte für das Jahr ${y}.`,
     lead: (y: string, n: number, names: string) =>
       `Für das Jahr ${y} kennt der Atlas ${n === 1 ? 'einen Staat' : `${n} Staaten und Reiche`}. Auf der Karte am größten: ${names}.`,
@@ -43,7 +41,14 @@ const WORDS = {
       'Wähle ein Jahr und sieh auf einer Karte, welche Staaten es gab und was damals geschah. Es geht mit jedem Jahr von 3400 v. Chr. bis heute.',
     listDescription:
       'Weltkarten für jedes Jahr von 3400 v. Chr. bis heute: Wer herrschte wo? Mit Staatsgrenzen, Ereignissen und Quellen, von den ersten Reichen bis zum Ende des Kalten Krieges.',
-    pick: 'Ausgewählte Jahre',
+    groups: [
+      [1, 'Vor unserer Zeit'],
+      [1000, 'Das erste Jahrtausend'],
+      [1500, '1000 bis 1499'],
+      [1800, '1500 bis 1799'],
+      [1900, 'Das 19. Jahrhundert'],
+      [Infinity, 'Seit 1900'],
+    ] as const,
     line: (n: number, names: string) => `${n} Staaten, darunter ${names}`,
   },
   en: {
@@ -51,6 +56,8 @@ const WORDS = {
     heading: (y: string) => `The world in the year ${y}`,
     description: (y: string, n: number, names: string) =>
       `Historical world map for the year ${y}: ${n} states and empires, among them ${names}. With borders, events of the time and sources.`,
+    told: (y: string, n: number, names: string) =>
+      `World map for the year ${y} with ${n} states and empires. What happened then: ${names}`,
     empty: (y: string) => `Historical world map for the year ${y}.`,
     lead: (y: string, n: number, names: string) =>
       `For the year ${y} the atlas knows ${n === 1 ? 'one state' : `${n} states and empires`}. Largest on the map: ${names}.`,
@@ -73,7 +80,14 @@ const WORDS = {
       'Choose a year and see on a map which states existed and what happened then. It works for every year from 3400 BCE until today.',
     listDescription:
       'World maps for every year from 3400 BCE until today: who ruled where? With state borders, events and sources, from the first empires to the end of the Cold War.',
-    pick: 'Selected years',
+    groups: [
+      [1, 'Before the common era'],
+      [1000, 'The first millennium'],
+      [1500, '1000 to 1499'],
+      [1800, '1500 to 1799'],
+      [1900, 'The 19th century'],
+      [Infinity, 'Since 1900'],
+    ] as const,
     line: (n: number, names: string) => `${n} states, among them ${names}`,
   },
 };
@@ -127,22 +141,20 @@ export function yearPage(library: Library, year: number, locale: Locale): Page {
   }
   body.push(`## ${w.precise}`, w.preciseText(locale), w.data(isoYear(year)));
 
-  const index = YEARS.findLastIndex((other) => other < year);
+  const years = yearsToFind(library);
   const near = (other: number | undefined): Link | undefined =>
     other === undefined
       ? undefined
       : { name: formatYear(other, locale), href: `/${locale}/years/${yearToSlug(other)}` };
-  const before = near(YEARS[index]);
-  const after = near(YEARS.find((other) => other > year));
-  const description =
-    states.length > 0 ? w.description(y, states.length, list(first(2), locale)) : w.empty(y);
+  const before = near(years.findLast((other) => other < year));
+  const after = near(years.find((other) => other > year));
   return {
     locale,
     path,
     twin: `/${otherLocale(locale)}/years/${yearToSlug(year)}`,
     kind: 'year',
     title: w.title(y),
-    description,
+    description: descriptionOf(library, year, states, locale),
     heading: w.heading(y),
     lead: states.length > 0 ? plain(w.lead(y, states.length, list(first(4), locale))) : w.none,
     body: body.join('\n\n'),
@@ -169,9 +181,29 @@ export function yearPage(library: Library, year: number, locale: Locale): Page {
         about: first(8).map((name) => ({ '@type': 'Thing', name })),
       },
     ],
-    thin: !YEARS.includes(year),
+    thin: !years.includes(year),
     maps,
   };
+}
+
+/** The borders of two years in a row are nearly the same. What happened tells them apart. */
+function descriptionOf(
+  library: Library,
+  year: number,
+  states: { name: string }[],
+  locale: Locale,
+): string {
+  const w = WORDS[locale];
+  const y = formatYear(year, locale);
+  if (states.length === 0) return w.empty(y);
+  const events = (library.years.get(year) ?? []).map((e) => tr(e.detail.record.title, locale));
+  // As many as there is room for, but at least two.
+  for (let n = Math.min(events.length, 4); n >= ENOUGH; n--) {
+    const told = w.told(y, states.length, events.slice(0, n).join(' · '));
+    if (told.length <= 158 || n === ENOUGH) return shorten(told);
+  }
+  const largest = states.slice(0, 2).map((s) => s.name);
+  return w.description(y, states.length, list(largest, locale));
 }
 
 function eventLine(library: Library, e: RecordSummary, locale: Locale): string {
@@ -212,14 +244,24 @@ function list(names: string[], locale: Locale): string {
 
 export function yearList(library: Library, locale: Locale): Page {
   const w = WORDS[locale];
-  const items = YEARS.map((year) => {
+  const groups = new Map<string, string[]>();
+  for (const year of yearsToFind(library)) {
+    const own = (library.years.get(year) ?? []).slice(0, 2);
     const states = statesOf(library, year, locale);
-    const names = list(
-      states.slice(0, 3).map((s) => s.name),
-      locale,
-    );
-    return `- **[${formatYear(year, locale)}](/${locale}/years/${yearToSlug(year)})**: ${plain(w.line(states.length, names))}`;
-  });
+    const line =
+      own.length >= ENOUGH
+        ? own.map((e) => tr(e.detail.record.title, locale)).join(' · ')
+        : w.line(
+            states.length,
+            list(
+              states.slice(0, 3).map((s) => s.name),
+              locale,
+            ),
+          );
+    const group = w.groups.find(([until]) => year < until)?.[1] ?? '';
+    const item = `- **[${formatYear(year, locale)}](/${locale}/years/${yearToSlug(year)})**: ${plain(line)}`;
+    groups.set(group, [...(groups.get(group) ?? []), item]);
+  }
   return {
     locale,
     path: `/${locale}/years`,
@@ -229,7 +271,7 @@ export function yearList(library: Library, locale: Locale): Page {
     description: w.listDescription,
     heading: w.list,
     lead: w.listText,
-    body: `## ${w.pick}\n\n${items.join('\n')}`,
+    body: [...groups].map(([name, items]) => `## ${name}\n\n${items.join('\n')}`).join('\n\n'),
     crumbs: [],
     share: library.share([`years.${locale}`, `home.${locale}`], w.list),
     data: [{ '@type': 'CollectionPage', name: w.list, description: w.listDescription }],

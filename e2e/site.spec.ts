@@ -265,3 +265,12 @@ test('an event is found under the name people know', async ({ request }) => {
   // What happened comes before what followed from it.
   expect(page).toMatch(/<p class="lead">The United States only want the harbour of New Orleans/);
 });
+
+test('a year with events of our own is listed, and its events lead there', async ({ request }) => {
+  const years = await (await request.get('/en/years')).text();
+  expect(years).toContain('href="/en/years/1776"');
+  const event = await (await request.get('/en/events/americas/louisiana-purchase')).text();
+  expect(event).not.toContain('href="/en/years/1803"');
+  const tea = await (await request.get('/en/years/1773')).text();
+  expect(tea).toMatch(/<meta name="description" content="[^"]*The Boston Tea Party/);
+});

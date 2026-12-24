@@ -21,7 +21,8 @@ Three groups have to find the same knowledge: people who search, services that i
 - The app moves to `/atlas`. Old links to `/#…` lead there.
 - **Imported events get no page.** They have a title and a date and nothing to read. 1,400 of them would hide
   what is worth reading, and search engines rightly treat such pages as spam. Curated events with only a
-  sentence have a page but ask not to be indexed. Every year has a page on request, thirty of them are listed.
+  sentence have a page but ask not to be indexed. Every year has a page on request. Listed are years people
+  look for and those with at least two events of our own.
 - The site has its own small layout code instead of a framework or a documentation tool. The pages have to know
   the records, and none of the tools does.
 
