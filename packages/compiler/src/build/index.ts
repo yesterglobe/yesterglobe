@@ -31,7 +31,7 @@ import { type Atlas, type LoadedRecord, loadAtlas } from '../load.ts';
 import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
 import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
-import { buildFront, winsBack } from './front.ts';
+import { buildFront, chapterOf, winsBack } from './front.ts';
 import { buildTerritories, type TerritoryBuild } from './territories.ts';
 
 interface AssetFile {
@@ -122,6 +122,7 @@ export async function build(): Promise<boolean> {
       (r) => colors.get(`${r.dataset}/${r.entity}`) ?? '#ffffff',
       colorOf(against[0]),
       regains,
+      chapterOf(record, records),
     );
     const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
     jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));

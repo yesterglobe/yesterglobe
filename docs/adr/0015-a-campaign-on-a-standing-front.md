@@ -20,11 +20,13 @@ would have been free for a moment and conquered again.
   begins with a standing front at the moment the earlier group ends.
 - The globe then counts the days on, and the earlier line makes way at once instead of fading.
 - Land that was held before does not glow. Only land that was taken does.
-- The compiler and the globe see this in the records. The data format has no new field.
+- The compiler sees this in the records and tells the globe. The data format has no new field.
 
 ## Consequences
 
 - A war of any length can be told in chapters of about a year, each with up to four fronts.
 - The limit of the standing front has to be the line at the end of the chapter before. If somebody corrects a town
   there, the two lines can differ by some kilometres on the day of the change.
+- The campaigns that go on from the standing front begin some hours after it, on the same morning. If they began at
+  the same moment, a hair of the old line would stay on the map.
 - `heldUntil` of the earlier fronts must be the first day of the next chapter, or both are drawn.

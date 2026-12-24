@@ -53,6 +53,7 @@ export function buildFront(
   colorOf: (row: TerritoryRow) => string = () => '#ffffff',
   foe = '#ffffff',
   regains = winsBack(record, [record]),
+  chapter = chapterOf(record, [record]),
 ): Uint8Array {
   const advance = record.components.advance;
   if (!advance) throw new Error(`${record.id} has no advance component`);
@@ -193,6 +194,7 @@ export function buildFront(
     height,
     unitsPerDay,
     start,
+    ...chapter,
     rest: Math.min(held, Math.max(finish, ...advance.anchors.map((a) => parseDate(a.t).latest))),
     end: held,
     theatre: { dataset, entities, at: when },
@@ -230,6 +232,39 @@ export function winsBack(record: AtlasRecord, all: AtlasRecord[]): boolean {
   return (
     first !== undefined && first.actor !== advance.actor && advance.against.includes(first.actor)
   );
+}
+
+/**
+ * A long war is told in chapters. The fronts of one theatre are drawn together, and where they end,
+ * those of another one on the same land can take over. Then the days are counted on, and the old
+ * line makes way at once.
+ */
+export function chapterOf(
+  record: AtlasRecord,
+  all: AtlasRecord[],
+): Pick<FrontMeta, 'since' | 'passes'> {
+  const chapters = [
+    ...Map.groupBy(
+      all.flatMap(({ components }) => components.advance ?? []),
+      ({ theatre }) => JSON.stringify(theatre),
+    ),
+  ].map(([id, fronts]) => ({
+    id,
+    ...(fronts[0] as (typeof fronts)[number]).theatre,
+    start: Math.min(...fronts.flatMap((a) => a.origin.map((o) => parseDate(o.t).earliest))),
+    end: Math.max(...fronts.map((a) => (a.heldUntil ? parseDate(a.heldUntil).earliest : Infinity))),
+  }));
+  type Chapter = (typeof chapters)[number];
+  const follows = (later: Chapter, earlier: Chapter) =>
+    later.start === earlier.end &&
+    earlier.start < later.start &&
+    later.dataset === earlier.dataset &&
+    later.entities.some((entity) => earlier.entities.includes(entity));
+  const since = (chapter: Chapter): number =>
+    Math.min(chapter.start, ...chapters.filter((c) => follows(chapter, c)).map(since));
+  const own = chapters.find((c) => c.id === JSON.stringify(record.components.advance?.theatre));
+  if (!own) throw new Error(`${record.id} has no advance component`);
+  return { since: since(own), passes: chapters.some((c) => follows(c, own)) };
 }
 
 /**

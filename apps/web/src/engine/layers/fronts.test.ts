@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { continues, largest, settle } from './fronts.ts';
+import { largest, settle } from './fronts.ts';
 
 const attack = { actor: 'state:german-reich', regains: false, start: 0, rest: 100 };
 const ally = { ...attack, actor: 'state:italy' };
@@ -18,6 +18,14 @@ describe('fronts in the same theatre', () => {
 
   it('win back land no matter which attacker took it', () => {
     expect(settle([20, 3, 25], [attack, ally, counterattack])).toEqual([20, 3, 25]);
+  });
+
+  it('leave no sliver of a standing front behind the line where the other side starts next', () => {
+    // At its limit the times of the standing front rise from 0, so a hair of it lies beyond.
+    const next = { ...counterattack, start: 0.3 };
+    expect(settle([0.5, 0.3], [attack, next])).toEqual([never, never]);
+    expect(settle([0.1, 0.3], [attack, next])).toEqual([0.1, 0.3]);
+    expect(settle([0, 0.6], [attack, next])).toEqual([0, 0.6]);
   });
 
   it('do not take again what their own side already holds', () => {
@@ -56,22 +64,5 @@ describe('the days of a campaign', () => {
 
   it('end with the campaign', () => {
     expect(largest(theatres, 201)).toBeUndefined();
-  });
-});
-
-describe('a campaign that begins on a standing front', () => {
-  const on = (start: number, end: number, entity = 'soviet-union') => ({
-    ...{ start, end },
-    fronts: [{ theatre: { dataset: 'borders-europe-1936', entities: [entity], at: 0 } }],
-  });
-
-  it('goes on with the one that ends at that moment', () => {
-    expect(continues(on(590, 900), on(0, 590))).toBe(true);
-  });
-
-  it('has nothing to do with one that is still going on, is long over or was elsewhere', () => {
-    expect(continues(on(18, 900), on(0, 590))).toBe(false);
-    expect(continues(on(700, 900), on(0, 590))).toBe(false);
-    expect(continues(on(590, 900), on(0, 590, 'france'))).toBe(false);
   });
 });

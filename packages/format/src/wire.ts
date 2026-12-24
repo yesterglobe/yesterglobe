@@ -102,6 +102,10 @@ export interface FrontMeta {
   /** How finely the field counts time. */
   unitsPerDay: number;
   start: Instant;
+  /** The first day of the war it belongs to, which can lie in an earlier group of fronts. */
+  since: Instant;
+  /** Another group takes over where this one ends, so the line does not fade. */
+  passes: boolean;
   /** When the front came to rest for good. What it had not reached by then it never takes. */
   rest: Instant;
   /** Until when its result stays on the map. */

@@ -210,7 +210,7 @@ interface Theatre {
   fronts: FrontMeta[];
   start: number;
   end: number;
-  /** The first day of the campaign, which can lie in an earlier theatre, see `continues`. */
+  /** The first day of the war, from which the days are counted. */
   since: number;
   /** For how many days the front fades after its end. */
   fade: number;
@@ -233,19 +233,6 @@ export function largest<
   return theatres
     .filter((t) => now >= t.start && now <= t.end)
     .sort((a, b) => size(b) - size(a))[0];
-}
-
-/**
- * Whether a campaign takes over the front of another one: on the same land, at the moment the
- * other one ends. Then the days are counted on, and the old line makes way at once.
- */
-export function continues(
-  later: { start: number; fronts: Pick<FrontMeta, 'theatre'>[] },
-  earlier: { start: number; end: number; fronts: Pick<FrontMeta, 'theatre'>[] },
-): boolean {
-  const [a, b] = [later.fronts[0]?.theatre, earlier.fronts[0]?.theatre];
-  if (!a || !b || later.start !== earlier.end || earlier.start >= later.start) return false;
-  return a.dataset === b.dataset && a.entities.some((entity) => b.entities.includes(entity));
 }
 
 /** Moving fronts: where the stored time of arrival equals the current time. */
@@ -272,7 +259,7 @@ export class FrontLayer implements Layer {
     const groups = Map.groupBy(packs, ({ meta: { theatre, bounds } }) =>
       JSON.stringify([theatre, bounds]),
     );
-    const theatres = [...groups.values()].map((group): Theatre => {
+    this.#theatres = [...groups.values()].map((group) => {
       const fronts = group.map((p) => p.meta).slice(0, MOST);
       const { width, height } = fronts[0] as FrontMeta;
       const data = new Float32Array(width * height * fronts.length);
@@ -291,13 +278,12 @@ export class FrontLayer implements Layer {
         for (let i = 0; i < delta.length; i++)
           data[base + i] = (data[base + i] ?? 0) / pack.meta.unitsPerDay;
       });
-      const start = Math.min(...fronts.map((f) => f.start));
       return {
         fronts,
-        start,
+        start: Math.min(...fronts.map((f) => f.start)),
         end: Math.max(...fronts.map((f) => f.end)),
-        since: start,
-        fade: FADE,
+        since: Math.min(...fronts.map((f) => f.since)),
+        fade: fronts.some((f) => f.passes) ? 0 : FADE,
         parts: new Uint32Array(),
         field: null,
         data,
@@ -306,14 +292,6 @@ export class FrontLayer implements Layer {
         count: 0,
       };
     });
-    theatres.sort((a, b) => a.start - b.start);
-    for (const theatre of theatres) {
-      for (const earlier of theatres.filter((t) => continues(theatre, t))) {
-        theatre.since = Math.min(theatre.since, earlier.since);
-        earlier.fade = 0;
-      }
-    }
-    this.#theatres = theatres;
   }
 
   /** Who controls a point right now, for labels and tooltips. */
