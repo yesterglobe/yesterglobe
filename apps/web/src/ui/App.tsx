@@ -242,6 +242,7 @@ function Interface() {
         </main>
       )}
       <div className="foot" onPointerDownCapture={grab} onWheelCapture={grab}>
+        {mode.type !== 'intro' && <Legend />}
         <DateReadout typing={typing} onType={exploring ? setTyping : undefined} />
         <Timeline />
       </div>
@@ -250,6 +251,13 @@ function Interface() {
       {dialog === 'about' && <About onClose={() => setDialog(null)} />}
     </div>
   );
+}
+
+/** What the stripes on the map mean, for as long as there are any. */
+function Legend() {
+  const { t } = useLocale();
+  const peopled = useValue(useAtlas().peopled);
+  return peopled ? <p className="legend">{t.peopled}</p> : null;
 }
 
 /** Decides before a story begins whether it speaks. */

@@ -100,8 +100,8 @@ export async function build(): Promise<boolean> {
   const { entities } = decodePack<TerritoriesMeta>(
     territories.pack.slice().buffer as ArrayBuffer,
   ).meta;
-  // Parts have other tones than their state.
-  const states = entities.filter((e) => !e.part);
+  // Parts have other tones than their state, and peoples lie on top of it.
+  const states = entities.filter((e) => !e.part && !e.people);
   const colors = new Map(states.map((e) => [`${e.dataset}/${e.key}`, e.color]));
   const records = atlas.records.map(({ record }) => record);
   for (const record of records) {

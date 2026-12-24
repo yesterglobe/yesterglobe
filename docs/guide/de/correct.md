@@ -57,6 +57,7 @@ Fronten zeichnet niemand von Hand. Der Atlas berechnet sie aus Orten und dem Tag
 - **Südostasien und der Pazifik von 1937 bis 1943** pflegen wir selbst, in `data/datasets/borders-pacific-1937/borders.geojson`. Jede Grenze nennt dort ihren Tag und ihre Quelle.
 - **Libyen, Ägypten und Tunesien von 1936 bis 1943** pflegen wir ebenso, in `data/datasets/borders-africa-1936/borders.geojson`.
 - **Die Bundesstaaten und Territorien der USA seit 1783** kommen aus OpenHistoricalMap. Einen falschen Umriss verbesserst du am besten dort. Falsche Tage ändern wir hier, in `data/datasets/borders-united-states/import.json`.
+- **Das Land indigener Völker in den USA** stammt aus einem Verzeichnis von 1899, das die US-Forstbehörde als Karte veröffentlicht. Ein Volk heißt heute anders oder gehört nicht zu einem Gebiet? Das ändern wir hier, in `data/datasets/lands-united-states/import.json`.
 - **Alle anderen Zeiten** stammen aus [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Auch dort sind Hinweise willkommen.
 - **Der Name eines Staates** ist falsch übersetzt? Das ändern wir hier, in `data/datasets/borders-world/names.json`.
 - **Eine Grenze wechselt am falschen Tag?** Cliopatria kennt nur ganze Jahre. Ab welchem Tag das Bild eines Jahres gilt, steht in `data/datasets/borders-world/years.json`, mit Grund und Quelle.

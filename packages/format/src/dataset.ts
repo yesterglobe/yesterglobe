@@ -47,7 +47,11 @@ export type Dataset = z.infer<typeof DatasetSchema>;
 
 /** Properties of a feature in a territories file read by the `atlas` adapter. */
 export const TerritoryProperties = z.strictObject({
-  entity: z.string().describe('Stable key; all periods of one state share it.'),
+  entity: z
+    .string()
+    .describe(
+      'Stable key; all periods of one state share it. `people:…` is the land of a people: it lies across the borders of states and replaces none.',
+    ),
   name: Text,
   from: z.string(),
   to: z.string().nullable().describe('Exclusive: the day the next state of affairs begins.'),

@@ -94,6 +94,22 @@ describe('a dataset about a part of the world', () => {
     expect(during?.polygons).toEqual(shape([32, 40, 36, 42]));
   });
 
+  it('takes no land from a people, and a people takes none from a state', () => {
+    const land: TerritoryRow = { ...row('people:sami', [18, 66, 26, 69]), people: true };
+    const rows = [{ ...land, dataset: 'lands' }, row('sweden', [12, 56, 24, 69])];
+    const lands = { ...europe, id: 'lands', priority: 0 } as Dataset;
+    const better = { ...europe, id: 'lands', priority: 20 } as Dataset;
+    for (const datasets of [
+      [lands, europe],
+      [europe, better],
+    ])
+      expect(
+        applyPriorities(rows, datasets)
+          .map((r) => r.entity)
+          .sort(),
+      ).toEqual(['people:sami', 'sweden']);
+  });
+
   it('leaves the old picture on days for which it shows nothing', () => {
     const texas = { ...row('texas', [20, 40, 24, 44]), dataset: 'world' };
     const state = { ...row('union', [20, 40, 24, 44]), from: fromCivil(1939) };

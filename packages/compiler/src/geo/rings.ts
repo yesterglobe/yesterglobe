@@ -103,3 +103,40 @@ export function toPolygons(outer: Ring[], inner: Ring[]): Polygon[] {
   }
   return polygons;
 }
+
+/** A grid of points inside a polygon, or its first corner if it is too thin for any. */
+export function pointsIn(polygon: Polygon): LonLat[] {
+  const [west, south, east, north] = bounds(polygon[0] ?? []);
+  const steps = 14;
+  const inside: LonLat[] = [];
+  for (let i = 0; i < steps; i++) {
+    for (let j = 0; j < steps; j++) {
+      const p: LonLat = [
+        west + ((i + 0.5) / steps) * (east - west),
+        south + ((j + 0.5) / steps) * (north - south),
+      ];
+      if (pointInPolygon(p, polygon)) inside.push(p);
+    }
+  }
+  return inside.length > 0 ? inside : [polygon[0]?.[0] ?? [0, 0]];
+}
+
+export function bounds(ring: Ring): Box {
+  let box: Box = [Infinity, Infinity, -Infinity, -Infinity];
+  for (const [x, y] of ring)
+    box = [Math.min(box[0], x), Math.min(box[1], y), Math.max(box[2], x), Math.max(box[3], y)];
+  return box;
+}
+export type Box = [number, number, number, number];
+
+export const overlap = (a: Box, b: Box) =>
+  a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
+
+/** The rings of a polygon that is written down as references to shared lines. */
+export const ringsOf = (rings: number[][], arcs: LonLat[][]): Polygon =>
+  rings.map((refs) =>
+    refs.flatMap((ref, i) => {
+      const line = arcs[ref < 0 ? ~ref : ref] ?? [];
+      return (ref < 0 ? [...line].reverse() : line).slice(i === 0 ? 0 : 1);
+    }),
+  );
