@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:grant-to-vicksburg",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Grant umgeht Vicksburg",
+    "en": "Grant goes round Vicksburg"
+  },
+  "summary": {
+    "de": "Statt von Norden kommt Grant von Süden und dann von Osten. In 17 Tagen gewinnt er fünf Schlachten. Danach ist die Stadt eingeschlossen.",
+    "en": "Instead of from the north Grant comes from the south and then from the east. In 17 days he wins five battles. Then the city is surrounded."
+  },
+  "time": {
+    "start": "1863-03-29",
+    "end": "1863-05-18"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vicksburg_campaign",
+      "title": "Wikipedia (en): Vicksburg campaign"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters XXXII to XXXVI"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1863-03-29",
+          "at": [-91.105, 32.456],
+          "place": "Milliken’s Bend"
+        },
+        {
+          "t": "1863-04-16",
+          "at": [-91.25, 32.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1863-04-30",
+          "at": [-91.157, 31.942],
+          "place": "Bruinsburg"
+        },
+        {
+          "t": "1863-05-01",
+          "at": [-91.023, 31.956],
+          "place": "Port Gibson"
+        },
+        {
+          "t": "1863-05-12",
+          "at": [-90.449, 32.239],
+          "place": "Raymond"
+        },
+        {
+          "t": "1863-05-14",
+          "at": [-90.2, 32.288],
+          "place": "Jackson"
+        },
+        {
+          "t": "1863-05-16",
+          "at": [-90.528, 32.333],
+          "place": "Champion Hill"
+        },
+        {
+          "t": "1863-05-18",
+          "at": [-90.84, 32.35],
+          "place": "Vicksburg"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

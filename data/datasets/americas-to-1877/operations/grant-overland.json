@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:grant-overland",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Grant lässt Lee nicht mehr los",
+    "en": "Grant does not let go of Lee"
+  },
+  "summary": {
+    "de": "Nach jeder Schlacht zieht Grant weiter nach Süden, links um Lee herum. Sechs Wochen später steht er vor Petersburg.",
+    "en": "After every battle Grant moves on to the south, round Lee’s flank. Six weeks later he stands outside Petersburg."
+  },
+  "time": {
+    "start": "1864-05-04",
+    "end": "1864-06-15"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Overland_Campaign",
+      "title": "Wikipedia (en): Overland Campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Petersburg",
+      "title": "Wikipedia (en): Siege of Petersburg"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters L to LVI"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1864-05-04",
+          "at": [-77.783, 38.378],
+          "place": "Germanna Ford"
+        },
+        {
+          "t": "1864-05-05",
+          "at": [-77.72, 38.32],
+          "place": "Wilderness"
+        },
+        {
+          "t": "1864-05-07",
+          "at": [-77.72, 38.32],
+          "place": "Wilderness"
+        },
+        {
+          "t": "1864-05-08",
+          "at": [-77.598, 38.224],
+          "place": "Spotsylvania"
+        },
+        {
+          "t": "1864-05-21",
+          "at": [-77.598, 38.224],
+          "place": "Spotsylvania"
+        },
+        {
+          "t": "1864-05-23",
+          "at": [-77.494, 37.886],
+          "place": "North Anna"
+        },
+        {
+          "t": "1864-05-26",
+          "at": [-77.494, 37.886],
+          "place": "North Anna"
+        },
+        {
+          "t": "1864-05-31",
+          "at": [-77.29, 37.59],
+          "place": "Cold Harbor"
+        },
+        {
+          "t": "1864-06-12",
+          "at": [-77.29, 37.59],
+          "place": "Cold Harbor"
+        },
+        {
+          "t": "1864-06-14",
+          "at": [-77.15, 37.33],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1864-06-15",
+          "at": [-77.36, 37.23],
+          "place": "Petersburg"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

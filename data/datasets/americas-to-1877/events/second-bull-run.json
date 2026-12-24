@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:second-bull-run",
+  "kind": "event.battle",
+  "title": {
+    "de": "Noch einmal Bull Run, noch einmal verliert die Union",
+    "en": "Bull Run again, and again the Union loses"
+  },
+  "summary": {
+    "de": "Lee teilt sein Heer, umgeht die Union und schlägt sie auf dem alten Schlachtfeld. Der Weg nach Norden ist frei.",
+    "en": "Lee divides his army, goes round the Union and beats it on the old battlefield. The way north is open."
+  },
+  "time": {
+    "start": "1862-08-28",
+    "end": "1862-08-30"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q233343",
+    "wikipedia": {
+      "de": "Zweite Schlacht am Bull Run",
+      "en": "Second Battle of Bull Run"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Bull_Run",
+      "title": "Wikipedia (en): Second Battle of Bull Run"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.52131, 38.81246],
+      "name": {
+        "de": "Manassas, Virginia",
+        "en": "Manassas, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stonewall Jackson plünderte erst das riesige Lager der Union in Manassas und wartete dann hinter einem Bahndamm. John Pope griff ihn zwei Tage lang an und bemerkte zu spät, dass Lees übrige Männer neben ihm standen.\n\nIn drei Monaten hatte Lee den Krieg von Richmond bis vor Washington getragen. Fünf Tage später ging er über den Potomac.",
+        "en": "Stonewall Jackson first plundered the huge Union depot at Manassas and then waited behind a railway embankment. John Pope attacked him for two days and noticed too late that the rest of Lee’s men stood beside him.\n\nIn three months Lee had carried the war from Richmond to the gates of Washington. Five days later he crossed the Potomac."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Picking up debris of trains after Pope's retreat. Second Battle of Bull Run. - NARA - 524923.jpg",
+        "caption": {
+          "de": "Trümmer von Zügen nach dem Rückzug der Union.",
+          "en": "Wreckage of trains after the Union retreat."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1747
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 1096
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 14462
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 7298
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fort-sumter",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die ersten Schüsse fallen auf Fort Sumter",
+    "en": "The first shots are fired at Fort Sumter"
+  },
+  "summary": {
+    "de": "Vor Charleston sitzen 85 Soldaten der USA in einem Fort und haben kaum noch zu essen. Bevor Lincolns Schiffe sie versorgen, schießt der Süden.",
+    "en": "Off Charleston 85 soldiers of the United States sit in a fort with hardly any food left. Before Lincoln’s ships can supply them, the South fires."
+  },
+  "time": {
+    "start": "1861-04-12",
+    "end": "1861-04-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q543165",
+    "wikipedia": {
+      "de": "Angriff auf Fort Sumter",
+      "en": "Battle of Fort Sumter"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+      "title": "Wikipedia (en): Battle of Fort Sumter"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/60908",
+      "title": "Mary Chesnut: A Diary from Dixie (1905) (Project Gutenberg)",
+      "locator": "chapter III, 12 April 1861"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.87472222, 32.75222222],
+      "name": {
+        "de": "Hafen von Charleston, South Carolina",
+        "en": "Charleston harbour, South Carolina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um halb fünf Uhr morgens flog die erste Granate. Auf den Dächern von Charleston standen Leute und sahen zu. Nach 34 Stunden brannten die Unterkünfte, und Major Robert Anderson gab auf.\n\nIn der Schlacht starb niemand. Erst beim Salut zum Abschied explodierte Pulver und tötete zwei Soldaten.\n\nLincoln rief 75.000 Freiwillige. Daraufhin traten auch Virginia, Arkansas, North Carolina und Tennessee aus.",
+        "en": "At half past four in the morning the first shell flew. On the roofs of Charleston people stood and watched. After 34 hours the quarters were burning, and Major Robert Anderson gave up.\n\nNobody died in the battle. Only during the farewell salute did powder explode and kill two soldiers.\n\nLincoln called for 75,000 volunteers. Thereupon Virginia, Arkansas, North Carolina and Tennessee left as well."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Attack on Fort Sumter.jpg",
+        "caption": {
+          "de": "Der Beschuss von Fort Sumter auf einem Druck von 1861.",
+          "en": "The bombardment of Fort Sumter on a print of 1861."
+        },
+        "credit": "Currier & Ives",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Fort Sumter the day after Anderson left, April 1861 (recto).jpg",
+        "caption": {
+          "de": "Fort Sumter im April 1861, kurz nach der Übergabe.",
+          "en": "Fort Sumter in April 1861, shortly after the surrender."
+        },
+        "credit": "Osborn & Durbec",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

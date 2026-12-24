@@ -11,6 +11,8 @@ type Named = Pick<RecordDetail['record'], 'id' | 'title' | 'links'>;
 const NOT_OURS: Record<string, readonly Locale[]> = {
   // Words of those who did it, or words that make it smaller.
   'americas:cajamarca-massacre': ['de', 'en'],
+  'americas:dakota-war': ['de'],
+  'americas:fort-pillow': ['de', 'en'],
   'americas:great-swamp-massacre': ['en'],
   'americas:powhatan-attack-of-1622': ['de', 'en'],
   'americas:trail-of-tears': ['en'],
@@ -22,8 +24,10 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'ww2:operation-reinhard': ['de', 'en'],
   'ww2:papuan-carriers': ['en'],
   // The article is about more than the event, or about something next to it.
+  'americas:andersonville': ['de'],
   'americas:black-loyalists-leave-new-york': ['en'],
   'americas:chaco-canyon': ['de', 'en'],
+  'americas:maximilian': ['de', 'en'],
   'milestone:columbus-landfall': ['de', 'en'],
   'milestone:da-gama-india': ['en'],
   'milestone:treasure-voyages': ['de'],

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:emancipation-proclamation",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Lincoln erklärt die Versklavten im Süden für frei",
+    "en": "Lincoln declares the enslaved in the South free"
+  },
+  "summary": {
+    "de": "Am Neujahrstag 1863 sind mehr als drei Millionen Menschen auf dem Papier frei. Wirklich frei werden sie, wo die Armee der Union hinkommt.",
+    "en": "On New Year’s Day 1863 more than three million people are free on paper. They become truly free where the Union army arrives."
+  },
+  "time": {
+    "start": "1862-09-22",
+    "end": "1863-01-01"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q391358",
+    "wikipedia": {
+      "de": "Emanzipationsproklamation",
+      "en": "Emancipation Proclamation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "title": "Emancipation Proclamation (1863) (U.S. National Archives)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+      "title": "Wikipedia (en): Emancipation Proclamation"
+    },
+    {
+      "url": "https://www.archives.gov/education/lessons/blacks-civil-war",
+      "title": "Black Soldiers in the U.S. Military During the Civil War (U.S. National Archives)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.0364, 38.8978],
+      "name": {
+        "de": "Weißes Haus, Washington",
+        "en": "White House, Washington"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fünf Tage nach Antietam kündigte Lincoln es an: Wer am 1. Januar in einem Staat im Aufstand versklavt sei, solle frei sein. In der Nacht davor wachten in vielen Kirchen Schwarze bis Mitternacht.\n\nLincoln handelte als Oberbefehlshaber. Deshalb galt die Erklärung nicht für die Sklavenstaaten, die in der Union geblieben waren, und nicht überall dort, wo die Union schon stand. Fast 500.000 Menschen in den Grenzstaaten blieben versklavt.\n\nTrotzdem war der Krieg jetzt ein anderer. Jeder Schritt der Armee nach Süden machte Menschen frei. Und Schwarze durften Soldaten werden. Etwa 179.000 wurden es.",
+        "en": "Five days after Antietam Lincoln announced it: whoever was enslaved on 1 January in a state in rebellion should be free. In the night before, Black people kept watch until midnight in many churches.\n\nLincoln acted as commander-in-chief. That is why the proclamation did not apply to the slave states that had stayed in the Union, nor everywhere the Union already stood. Almost 500,000 people in the border states remained enslaved.\n\nStill it was now a different war. Every step of the army to the south made people free. And Black people could become soldiers. About 179,000 did."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Emancipation proclamation.jpg",
+        "caption": {
+          "de": "Lincoln liest seinen Ministern den Entwurf vor. Gemälde von 1864.",
+          "en": "Lincoln reads the draft to his cabinet. Painting of 1864."
+        },
+        "credit": "Francis Bicknell Carpenter",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Men of Color Civil War Recruitment Broadside 1863.png",
+        "caption": {
+          "de": "Aufruf von 1863: Schwarze Männer sollen sich zur Armee melden.",
+          "en": "Call of 1863: Black men should join the army."
+        },
+        "credit": "Frederick Douglass",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

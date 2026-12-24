@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:puebla",
+  "kind": "event.battle",
+  "title": {
+    "de": "Mexiko schlägt die Armee Napoleons III.",
+    "en": "Mexico beats the army of Napoleon III"
+  },
+  "summary": {
+    "de": "Mexiko kann seine Schulden nicht zahlen, und Frankreich schickt Soldaten. Bei Puebla hält eine schlecht bewaffnete Armee sie auf, am 5. Mai.",
+    "en": "Mexico cannot pay its debts, and France sends soldiers. At Puebla a badly armed army stops them, on 5 May."
+  },
+  "time": "1862-05-05",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1061228",
+    "wikipedia": {
+      "de": "Schlacht bei Puebla",
+      "en": "Battle of Puebla"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Puebla",
+      "title": "Wikipedia (en): Battle of Puebla"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+      "title": "Wikipedia (en): Second French intervention in Mexico"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-98.2, 19.05],
+      "name": {
+        "de": "Puebla, Mexiko",
+        "en": "Puebla, Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:second-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Napoleon III. wollte in Mexiko einen Kaiser einsetzen, der von Frankreich abhing. Die USA hätten das nicht geduldet. Aber die USA kämpften gegen sich selbst.\n\nEtwa 6.000 französische Soldaten griffen die Forts über der Stadt an, dreimal. General Ignacio Zaragoza ließ sie nicht durch.\n\nEin Jahr später kam Frankreich mit einem viel größeren Heer zurück und nahm die Hauptstadt. Der 5. Mai, „Cinco de Mayo“, wird trotzdem gefeiert, heute vor allem in den USA.",
+        "en": "Napoleon III wanted to install an emperor in Mexico who depended on France. The United States would not have tolerated this. But the United States were fighting themselves.\n\nAbout 6,000 French soldiers attacked the forts above the city, three times. General Ignacio Zaragoza did not let them through.\n\nA year later France came back with a much larger army and took the capital. The fifth of May, Cinco de Mayo, is celebrated all the same, today above all in the United States."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Batalla de Puebla, 5-5-1862 (1870).png",
+        "caption": {
+          "de": "Die Schlacht von Puebla, gemalt um 1870 von einem unbekannten Maler.",
+          "en": "The Battle of Puebla, painted around 1870 by an unknown artist."
+        },
+        "credit": "anonymous",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "best": 87
+      }
+    ]
+  }
+}

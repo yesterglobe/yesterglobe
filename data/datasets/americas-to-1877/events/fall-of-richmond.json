@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fall-of-richmond",
+  "kind": "event.battle",
+  "title": {
+    "de": "Lincoln geht durch das gefallene Richmond",
+    "en": "Lincoln walks through fallen Richmond"
+  },
+  "summary": {
+    "de": "Die Regierung des Südens flieht, ihre eigenen Soldaten zünden die Lager an. Schwarze Soldaten der Union gehören zu den Ersten in der Stadt.",
+    "en": "The government of the South flees, its own soldiers set fire to the depots. Black soldiers of the Union are among the first in the city."
+  },
+  "time": {
+    "start": "1865-04-02",
+    "end": "1865-04-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Richmond_in_the_American_Civil_War",
+      "title": "Wikipedia (en): Richmond in the American Civil War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/XXV_Corps_(Union_Army)",
+      "title": "Wikipedia (en): XXV Corps (Union Army)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shockoe_Bottom",
+      "title": "Wikipedia (en): Shockoe Bottom"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.4367, 37.5408],
+      "name": {
+        "de": "Richmond, Virginia",
+        "en": "Richmond, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Sonntag, dem 2. April, brach Lees Linie bei Petersburg. In der Nacht verließ Jefferson Davis die Stadt mit dem Zug. Das Feuer aus den Lagern verbrannte einen großen Teil der Innenstadt.\n\nAm 3. April besetzte das 25. Korps Richmond, zu dem viele schwarze Regimenter gehörten. Sie löschten auch die Brände.\n\nEinen Tag später kam Lincoln, mit seinem Sohn Tad. Er ging durch die Stadt, in der mehr Menschen verkauft worden waren als irgendwo sonst außer in New Orleans, und besuchte das Haus des Mannes, der gegen ihn Krieg geführt hatte.",
+        "en": "On Sunday 2 April Lee’s line broke at Petersburg. In the night Jefferson Davis left the city by train. The fire from the depots burned a large part of the inner city.\n\nOn 3 April the 25th Corps, to which many Black regiments belonged, occupied Richmond. It also put out the fires.\n\nA day later Lincoln came, with his son Tad. He walked through the city in which more people had been sold than anywhere else except New Orleans, and visited the house of the man who had waged war against him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "View taken from south side of Canal Basin, Richmond, Va., April, 1865, showing Capitol, Custom House, etc. LCCN2014645781.jpg",
+        "caption": {
+          "de": "Richmond im April 1865.",
+          "en": "Richmond in April 1865."
+        },
+        "credit": "Andrew J. Russell",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:long-walk-of-the-navajo",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Weg der Navajo nach Bosque Redondo",
+    "en": "The way of the Navajo to Bosque Redondo"
+  },
+  "summary": {
+    "de": "Rund 500 Kilometer zu Fuß, im Winter, bewacht von Soldaten. Mindestens 200 Menschen sterben unterwegs. Vier Jahre später gehen sie denselben Weg heim.",
+    "en": "Some 500 kilometres on foot, in winter, guarded by soldiers. At least 200 people die on the way. Four years later they walk the same way home."
+  },
+  "time": {
+    "start": "1864-02-01",
+    "end": "1868-07-20"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Long_Walk_of_the_Navajo",
+      "title": "Wikipedia (en): Long Walk of the Navajo"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Navajo",
+      "title": "Wikipedia (en): Navajo"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bosque_Redondo",
+      "title": "Wikipedia (en): Treaty of Bosque Redondo"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:navajo",
+      "means": "person",
+      "path": [
+        {
+          "t": "1864-02-01",
+          "at": [-109.069, 35.748],
+          "place": "Fort Defiance",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1864-02-07",
+          "at": [-107.85, 35.17],
+          "place": "Fort Wingate",
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1864-02-13",
+          "at": [-106.652, 35.084],
+          "place": "Albuquerque",
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1864-02-18",
+          "at": [-105.2, 35.05],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1864-02-24",
+          "at": [-104.248, 34.476],
+          "place": "Bosque Redondo",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1868-06-18",
+          "at": [-104.248, 34.476],
+          "place": "Bosque Redondo"
+        },
+        {
+          "t": "1868-07-05",
+          "at": [-106.652, 35.084],
+          "place": "Albuquerque",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1868-07-20",
+          "at": [-109.069, 35.748],
+          "place": "Fort Defiance",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hweeldi3.jpg",
+        "caption": {
+          "de": "Navajo unter Bewachung in Fort Sumner, zwischen 1864 und 1868.",
+          "en": "Navajo under guard at Fort Sumner, between 1864 and 1868."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:long-walk"
+      }
+    ]
+  }
+}

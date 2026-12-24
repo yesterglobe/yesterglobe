@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:long-walk",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Lange Marsch der Navajo",
+    "en": "The Long Walk of the Navajo"
+  },
+  "summary": {
+    "de": "Soldaten verbrennen Felder und Häuser, bis die Navajo aufgeben. Dann treiben sie etwa 9.000 Menschen rund 500 Kilometer weit in ein Lager.",
+    "en": "Soldiers burn fields and houses until the Navajo give up. Then they drive about 9,000 people some 500 kilometres to a camp."
+  },
+  "time": {
+    "start": "1864",
+    "end": "1868-06-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q145778",
+    "wikipedia": {
+      "de": "Langer Marsch (Diné)",
+      "en": "Long Walk of the Navajo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Long_Walk_of_the_Navajo",
+      "title": "Wikipedia (en): Long Walk of the Navajo"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bosque_Redondo",
+      "title": "Wikipedia (en): Treaty of Bosque Redondo"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Navajo",
+      "title": "Wikipedia (en): Navajo"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-104.2481, 34.4758],
+      "name": {
+        "de": "Bosque Redondo bei Fort Sumner, New Mexico",
+        "en": "Bosque Redondo near Fort Sumner, New Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:navajo",
+        "role": "victim"
+      },
+      {
+        "actor": "people:mescalero",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General James Carleton wollte das Land der Navajo, die sich selbst Diné nennen, für Siedler. Kit Carson führte den Feldzug. Er ließ Ernten vernichten, Brunnen verderben und Vieh wegtreiben.\n\nIn mehr als fünfzig Zügen gingen die Menschen zu Fuß nach Osten. Im Lager war das Wasser salzig, es gab kaum Holz, und die Ernten schlugen fehl. Bis zu 3.500 Menschen starben auf den Märschen und im Lager, auch Mescalero-Apachen waren dort eingesperrt.\n\n1868 setzte ihr Sprecher Barboncito durch, dass sie nach Hause durften. Sie bekamen einen Teil ihres alten Landes zurück.",
+        "en": "General James Carleton wanted the land of the Navajo, who call themselves Diné, for settlers. Kit Carson led the campaign. He had harvests destroyed, wells fouled and livestock driven away.\n\nIn more than fifty columns the people walked east. In the camp the water was salty, there was hardly any wood, and the harvests failed. Up to 3,500 people died on the marches and in the camp, where Mescalero Apaches were locked up too.\n\nIn 1868 their speaker Barboncito secured their return home. They got back a part of their old land."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Long Walk of the Navajos, Navajo captives at Fort Sumner, c. 1860s,.jpg",
+        "caption": {
+          "de": "Gefangene Navajo in Fort Sumner in den 1860er Jahren.",
+          "en": "Navajo prisoners at Fort Sumner in the 1860s."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Barboncito.jpg",
+        "caption": {
+          "de": "Barboncito, um 1865. Er sprach bei den Verhandlungen für die Navajo.",
+          "en": "Barboncito, around 1865. He spoke for the Navajo at the negotiations."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 9000,
+        "best": 10000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "low": 2500,
+        "best": 3500,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

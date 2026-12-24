@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:bison",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Bisons verschwinden von der Prärie",
+    "en": "The bison vanish from the prairie"
+  },
+  "summary": {
+    "de": "Jäger schießen in wenigen Jahren Millionen Tiere, nehmen die Haut und lassen das Fleisch liegen. Mit den Bisons verlieren die Völker der Prärie alles, wovon sie leben.",
+    "en": "Within a few years hunters shoot millions of animals, take the hide and leave the meat. With the bison the peoples of the plains lose everything they live on."
+  },
+  "time": {
+    "start": "1872",
+    "end": "1889"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/American_bison",
+      "title": "Wikipedia (en): American bison"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bison_hunting",
+      "title": "Wikipedia (en): Bison hunting"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/William_Temple_Hornaday",
+      "title": "Wikipedia (en): William Temple Hornaday"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-100.0183, 37.7611],
+      "name": {
+        "de": "Dodge City, Kansas",
+        "en": "Dodge City, Kansas"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "people:lakota",
+        "role": "victim"
+      },
+      {
+        "actor": "people:cheyenne",
+        "role": "victim"
+      },
+      {
+        "actor": "people:comanche",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit die Eisenbahn durch die Prärie fuhr, konnte man Häute billig in den Osten schicken. Dort machte man Riemen für Maschinen und Stiefel daraus. Allein im Winter 1872 auf 1873 gingen mehr als 1,5 Millionen auf den Zug.\n\nGeneräle sahen gern zu. Ohne Bisons, sagten sie, müssten die Völker der Prärie in die Reservate gehen. Präsident Grant ließ ein Gesetz zum Schutz der Tiere liegen.\n\nVon einst wohl 30 bis 60 Millionen Bisons waren 1889 noch 541 übrig. Der Forscher William Hornaday, der die letzten gezählt hatte, half danach, sie zu retten.",
+        "en": "Since the railway ran across the prairie, hides could be sent to the East cheaply. There they were made into belts for machines and into boots. In the winter of 1872 to 1873 alone more than 1.5 million went on the trains.\n\nGenerals were happy to watch. Without bison, they said, the peoples of the plains would have to go to the reservations. President Grant left a law to protect the animals unsigned.\n\nOf what were probably once 30 to 60 million bison 541 were left in 1889. The researcher William Hornaday, who had counted the last ones, afterwards helped to save them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bison skull pile edit.jpg",
+        "caption": {
+          "de": "Schädel von Bisons in Detroit, 1892. Sie werden zu Dünger gemahlen.",
+          "en": "Bison skulls in Detroit, 1892. They are ground into fertiliser."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

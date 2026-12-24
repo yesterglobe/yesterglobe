@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:chancellorsville",
+  "kind": "event.battle",
+  "title": {
+    "de": "Chancellorsville: Lees größter Sieg kostet ihn Jackson",
+    "en": "Chancellorsville: Lee’s greatest victory costs him Jackson"
+  },
+  "summary": {
+    "de": "Lee hat halb so viele Männer und teilt sie trotzdem. Er gewinnt. Am Abend schießen eigene Soldaten versehentlich auf Stonewall Jackson.",
+    "en": "Lee has half as many men and divides them all the same. He wins. In the evening his own soldiers shoot Stonewall Jackson by mistake."
+  },
+  "time": {
+    "start": "1863-04-30",
+    "end": "1863-05-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q745979",
+    "wikipedia": {
+      "de": "Schlacht bei Chancellorsville",
+      "en": "Battle of Chancellorsville"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chancellorsville",
+      "title": "Wikipedia (en): Battle of Chancellorsville"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.6484, 38.3105],
+      "name": {
+        "de": "Chancellorsville, Virginia",
+        "en": "Chancellorsville, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Joseph Hooker führte rund 130.000 Männer über den Fluss, um Lee zu umgehen. Lee ließ einen kleinen Teil vor ihm stehen und schickte Jackson im Bogen durch den Wald. Am Abend fiel er der Union in die Flanke.\n\nJackson verlor den linken Arm und starb acht Tage später.\n\nLee glaubte nun, seinem Heer sei alles möglich. Vier Wochen später zog er wieder nach Norden.",
+        "en": "Joseph Hooker led about 130,000 men across the river to get round Lee. Lee left a small part standing in front of him and sent Jackson through the woods in a wide arc. In the evening he fell on the flank of the Union.\n\nJackson lost his left arm and died eight days later.\n\nLee now believed that nothing was impossible for his army. Four weeks later he marched north again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Conf dead chancellorsville edit1.jpg",
+        "caption": {
+          "de": "Gefallene des Südens hinter der Mauer bei Fredericksburg, 3. Mai 1863.",
+          "en": "Southern dead behind the wall near Fredericksburg, 3 May 1863."
+        },
+        "credit": "Mathew Benjamin Brady",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1606
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 1665
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 17287
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 12764
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

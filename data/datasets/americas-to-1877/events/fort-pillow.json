@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fort-pillow",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Fort Pillow: Mord an Gefangenen",
+    "en": "Fort Pillow: prisoners are murdered"
+  },
+  "summary": {
+    "de": "Soldaten des Südens stürmen ein Fort in Tennessee. Schwarze Soldaten, die sich ergeben wollen, werden erschossen.",
+    "en": "Soldiers of the South storm a fort in Tennessee. Black soldiers who want to surrender are shot."
+  },
+  "time": "1864-04-12",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1821843",
+    "wikipedia": {
+      "de": "Gefecht um Fort Pillow",
+      "en": "Battle of Fort Pillow"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fort_Pillow_massacre",
+      "title": "Wikipedia (en): Fort Pillow massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nathan_Bedford_Forrest",
+      "title": "Wikipedia (en): Nathan Bedford Forrest"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-89.8422, 35.6361],
+      "name": {
+        "de": "Fort Pillow am Mississippi, Tennessee",
+        "en": "Fort Pillow on the Mississippi, Tennessee"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Fort lagen etwa 600 Mann, die Hälfte davon Schwarze. Von den weißen Soldaten kamen etwa sechzig von hundert in Gefangenschaft, von den schwarzen nur zwanzig.\n\nDer Befehlshaber der Angreifer war Nathan Bedford Forrest, vor dem Krieg ein Sklavenhändler. Nach dem Krieg stand er an der Spitze des Ku-Klux-Klan.\n\n„Remember Fort Pillow“ riefen schwarze Soldaten danach in ihren Kämpfen.",
+        "en": "In the fort lay about 600 men, half of them Black. Of the white soldiers about sixty in a hundred became prisoners, of the Black soldiers only twenty.\n\nThe commander of the attackers was Nathan Bedford Forrest, a slave trader before the war. After the war he stood at the head of the Ku Klux Klan.\n\n“Remember Fort Pillow” was what Black soldiers shouted in their battles afterwards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "P15138coll19 51 full - The War in Tennessee Confederate massacre of Federal troops after the surrender of Fort Pillow April 12th 1864.jpg",
+        "caption": {
+          "de": "Der Massenmord von Fort Pillow auf einer Zeichnung von 1864.",
+          "en": "The mass murder at Fort Pillow on a drawing of 1864."
+        },
+        "credit": "Frank Leslie’s Illustrated Newspaper",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 221,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 14
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:hampton-roads",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Zwei Schiffe aus Eisen, und keines sinkt",
+    "en": "Two ships of iron, and neither sinks"
+  },
+  "summary": {
+    "de": "An einem Tag versenkt ein gepanzertes Schiff des Südens zwei große Holzschiffe. Am nächsten Morgen wartet ein Schiff auf es, das aus Eisen ist.",
+    "en": "In one day an armoured ship of the South sinks two large wooden ships. The next morning a ship is waiting for it that is made of iron."
+  },
+  "time": {
+    "start": "1862-03-08",
+    "end": "1862-03-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q868481",
+    "wikipedia": {
+      "de": "Schlacht von Hampton Roads",
+      "en": "Battle of Hampton Roads"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hampton_Roads",
+      "title": "Wikipedia (en): Battle of Hampton Roads"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-76.31972222, 36.98333333],
+      "name": {
+        "de": "Hampton Roads, Virginia",
+        "en": "Hampton Roads, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Süden hatte ein halb verbranntes Schiff der Union gehoben und mit Eisenplatten belegt: die „Virginia“. Am 8. März rammte sie die „Cumberland“ und schoss die „Congress“ in Brand. 261 Seeleute starben.\n\nIn der Nacht kam die „Monitor“ aus New York. Sie lag flach auf dem Wasser und trug einen drehbaren Turm mit zwei Kanonen. Etwa drei Stunden lang beschossen sich die beiden aus nächster Nähe. Dann fuhren sie auseinander.\n\nSeitdem wusste jede Marine der Welt, dass ihre Holzschiffe veraltet waren.",
+        "en": "The South had raised a half-burnt Union ship and covered it with iron plates: the Virginia. On 8 March she rammed the Cumberland and set the Congress on fire. 261 sailors died.\n\nIn the night the Monitor arrived from New York. She lay flat on the water and carried a turning turret with two guns. For about three hours the two fired at each other at close range. Then they parted.\n\nFrom then on every navy in the world knew that its wooden ships were out of date."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "TerrificCombatBetweenMonitor&Merrimac2.png",
+        "caption": {
+          "de": "Die Monitor und die Virginia auf einem Druck von 1862.",
+          "en": "The Monitor and the Virginia on a print of 1862."
+        },
+        "credit": "Currier & Ives",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 261
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 7
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

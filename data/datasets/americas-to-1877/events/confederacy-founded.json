@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:confederacy-founded",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Ein Staat, gegründet auf der Sklaverei",
+    "en": "A state founded on slavery"
+  },
+  "summary": {
+    "de": "In Alabama gründen Abgeordnete aus dem tiefen Süden einen eigenen Staat. Seine Verfassung verbietet jedes Gesetz gegen die Sklaverei.",
+    "en": "In Alabama delegates from the Deep South found a state of their own. Its constitution forbids any law against slavery."
+  },
+  "time": {
+    "start": "1861-02-04",
+    "end": "1861-03-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikipedia": {
+      "en": "Cornerstone Speech"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/csa_csa.asp",
+      "title": "Constitution of the Confederate States; March 11, 1861 (Avalon Project, Yale Law School)",
+      "locator": "Art. I, Sec. 9 (4) and Art. IV, Sec. 3 (3)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cornerstone_Speech",
+      "title": "Wikipedia (en): Cornerstone Speech"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confederate_States_of_America",
+      "title": "Wikipedia (en): Confederate States of America"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-86.3006, 32.3778],
+      "name": {
+        "de": "Montgomery, Alabama",
+        "en": "Montgomery, Alabama"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Verfassung glich der alten fast Wort für Wort. Neu war der Schutz der Sklaverei. Er galt auch für jedes Gebiet, das noch dazukäme.\n\nPräsident wurde Jefferson Davis, ein Plantagenbesitzer aus Mississippi. Sein Vizepräsident Alexander Stephens erklärte am 21. März in Savannah, worauf der neue Staat ruhe: auf der „großen Wahrheit“, dass Schwarze den Weißen nicht gleich seien.\n\nNach Fort Sumter kamen vier weitere Staaten dazu. Hauptstadt wurde Richmond in Virginia.",
+        "en": "The constitution was almost word for word the old one. New was the protection of slavery. It also applied to any territory still to be added.\n\nJefferson Davis, a plantation owner from Mississippi, became president. On 21 March his vice president Alexander Stephens explained in Savannah what the new state rested on: on the “great truth” that Black people were not equal to white people.\n\nAfter Fort Sumter four more states joined. Richmond in Virginia became the capital."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "1861 Davis Inaugural.jpg",
+        "caption": {
+          "de": "Montgomery am 18. Februar 1861: Jefferson Davis wird als Präsident eingeführt.",
+          "en": "Montgomery on 18 February 1861: Jefferson Davis is inaugurated as president."
+        },
+        "credit": "Archibald Crossland McIntyre",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

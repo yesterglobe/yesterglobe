@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:draft-riots",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Aus dem Protest gegen den Wehrdienst wird Mord",
+    "en": "A protest against the draft turns into murder"
+  },
+  "summary": {
+    "de": "Wer 300 Dollar hat, muss in New York nicht Soldat werden. Die Wut der Armen trifft Schwarze: Sie werden gejagt, erschlagen und gehängt.",
+    "en": "Whoever has 300 dollars does not have to become a soldier in New York. The rage of the poor falls on Black people: they are hunted, beaten to death and hanged."
+  },
+  "time": {
+    "start": "1863-07-13",
+    "end": "1863-07-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q220497",
+    "wikipedia": {
+      "de": "Draft Riots",
+      "en": "New York City draft riots"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/New_York_City_draft_riots",
+      "title": "Wikipedia (en): New York City draft riots"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Enrollment_Act",
+      "title": "Wikipedia (en): Enrollment Act"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-73.9857, 40.7484],
+      "name": {
+        "de": "New York",
+        "en": "New York"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "300 Dollar konnte ein Arbeiter nicht aufbringen. Viele Iren in New York sahen nicht ein, dass sie für die Freiheit von Menschen sterben sollten, mit denen sie um Arbeit konkurrierten.\n\nAm Montag brannte das Büro mit den Losen. Am Nachmittag brannte das Waisenhaus für schwarze Kinder. Die rund 230 Kinder entkamen durch die Hintertür.\n\nErst Soldaten, zum Teil direkt aus Gettysburg, beendeten das Morden nach vier Tagen. Tausende Schwarze verließen danach Manhattan.",
+        "en": "A worker could not raise 300 dollars. Many Irish in New York did not see why they should die for the freedom of people with whom they competed for work.\n\nOn Monday the office with the lots burned. In the afternoon the orphanage for Black children burned. The 230 or so children escaped through the back door.\n\nOnly soldiers, some of them straight from Gettysburg, ended the killing after four days. Afterwards thousands of Black people left Manhattan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "New York Draft Riots Harpers colored asylum.jpg",
+        "caption": {
+          "de": "Männer plündern und verbrennen das Heim für schwarze Waisenkinder. Zeichnung vom August 1863.",
+          "en": "Men loot and burn the home for Black orphans. Drawing of August 1863."
+        },
+        "credit": "Harper’s Weekly",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 119,
+        "best": 120,
+        "high": 1200,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die amtliche Zahl aller Toten, auch der Angreifer. Einzelne Schätzungen gehen bis 1.200.",
+          "en": "The official number of all the dead, attackers included. Single estimates go up to 1,200."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

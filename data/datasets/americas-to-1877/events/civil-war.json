@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Amerikanische Bürgerkrieg",
+    "en": "The American Civil War"
+  },
+  "summary": {
+    "de": "Elf Staaten wollen die Sklaverei behalten und gehen. Die übrigen lassen sie nicht. Nach vier Jahren sind vier Millionen Menschen frei und etwa 700.000 Soldaten tot.",
+    "en": "Eleven states want to keep slavery and leave. The others do not let them. After four years four million people are free and about 700,000 soldiers are dead."
+  },
+  "time": {
+    "start": "1861-04-12",
+    "end": "1865-05-26"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q8676",
+    "wikipedia": {
+      "de": "Sezessionskrieg",
+      "en": "American Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+      "title": "Wikipedia (en): American Civil War",
+      "locator": "Casualties; Emancipation"
+    },
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/lincoln2.asp",
+      "title": "Second Inaugural Address of Abraham Lincoln (Avalon Project, Yale Law School)"
+    },
+    {
+      "url": "https://www.archives.gov/education/lessons/blacks-civil-war",
+      "title": "Black Soldiers in the U.S. Military During the Civil War (U.S. National Archives)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.4367, 37.5408],
+      "name": {
+        "de": "Richmond, Virginia, Hauptstadt der Konföderation",
+        "en": "Richmond, Virginia, capital of the Confederacy"
+      },
+      "radiusKm": 900
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Norden hatte mehr Menschen, mehr Fabriken und mehr Eisenbahnen. Der Süden musste nicht siegen, nur durchhalten, bis der Norden müde wurde. Beinahe wäre es so gekommen.\n\nAm Anfang ging es dem Norden darum, das Land zusammenzuhalten. Die Versklavten machten daraus etwas anderes. Wo die Armee der Union hinkam, flohen sie zu ihr, arbeiteten für sie und kämpften in ihr. Seit 1863 war ihre Befreiung ein Ziel des Krieges.\n\nZwei von drei Toten starben nicht im Kampf, sondern an Krankheiten. Kein Krieg hat mehr Menschen aus den USA getötet.",
+        "en": "The North had more people, more factories and more railways. The South did not have to win, only to hold out until the North grew tired. It almost came to that.\n\nAt first the North wanted to hold the country together. The enslaved made something else of it. Wherever the Union army arrived they fled to it, worked for it and fought in it. From 1863 their liberation was an aim of the war.\n\nTwo out of three of the dead did not die in battle but of disease. No war has killed more people from the United States."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 620000,
+        "best": 698000,
+        "high": 850000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote Soldaten beider Seiten, auch durch Krankheit. 620.000 ist die alte Zählung, 698.000 errechneten Forscher 2024 aus den Volkszählungen. Tote unter den Zivilisten hat niemand gezählt.",
+          "en": "Dead soldiers of both sides, by disease too. 620,000 is the old count, 698,000 was worked out by researchers from the censuses in 2024. Nobody counted the civilian dead."
+        }
+      }
+    ]
+  }
+}

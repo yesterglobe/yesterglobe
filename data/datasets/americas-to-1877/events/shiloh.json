@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:shiloh",
+  "kind": "event.battle",
+  "title": {
+    "de": "Shiloh: Mehr Tote, als irgendwer erwartet hat",
+    "en": "Shiloh: more dead than anyone expected"
+  },
+  "summary": {
+    "de": "Am frühen Morgen überrascht der Süden Grants Lager am Tennessee. Am nächsten Tag schlägt Grant zurück. Fast 24.000 Männer sind tot, verwundet oder verschwunden.",
+    "en": "In the early morning the South surprises Grant’s camp on the Tennessee. The next day Grant strikes back. Almost 24,000 men are dead, wounded or missing."
+  },
+  "time": {
+    "start": "1862-04-06",
+    "end": "1862-04-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q943277",
+    "wikipedia": {
+      "de": "Schlacht von Shiloh",
+      "en": "Battle of Shiloh"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Shiloh",
+      "title": "Wikipedia (en): Battle of Shiloh"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapter XXV"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-88.34222222, 35.13861111],
+      "name": {
+        "de": "Shiloh, Tennessee",
+        "en": "Shiloh, Tennessee"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele der Soldaten hatten noch nie geschossen. Am Abend des ersten Tages stand Grant mit dem Rücken zum Fluss. In der Nacht kam Verstärkung über das Wasser.\n\nDer Befehlshaber des Südens, Albert Sidney Johnston, verblutete an einer Wunde im Bein. Grant schrieb später von einem Feld, über das man hätte gehen können, ohne den Boden zu berühren, so dicht lagen die Toten.\n\nBis Shiloh, schrieb er, habe er geglaubt, der Aufstand breche nach einer großen Niederlage zusammen.",
+        "en": "Many of the soldiers had never fired a shot. On the evening of the first day Grant stood with his back to the river. In the night reinforcements came across the water.\n\nThe commander of the South, Albert Sidney Johnston, bled to death from a wound in his leg. Grant later wrote of a field that one could have crossed without touching the ground, so close together lay the dead.\n\nUntil Shiloh, he wrote, he had believed that the rebellion would collapse after one great defeat."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Thure de Thulstrup - Battle of Shiloh (cropped).jpg",
+        "caption": {
+          "de": "Die Schlacht von Shiloh, gemalt 1888.",
+          "en": "The Battle of Shiloh, painted in 1888."
+        },
+        "credit": "Thure de Thulstrup",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1754
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 1728
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 13047
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 10699
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

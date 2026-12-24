@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lee-to-gettysburg",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lees Weg nach Gettysburg und zurück",
+    "en": "Lee’s way to Gettysburg and back"
+  },
+  "summary": {
+    "de": "Hinter den Bergen verborgen zieht Lee nach Pennsylvania. Nach drei Tagen Schlacht steht er am Hochwasser des Potomac und kommt nicht hinüber.",
+    "en": "Hidden behind the mountains Lee marches to Pennsylvania. After three days of battle he stands at the flooded Potomac and cannot get across."
+  },
+  "time": {
+    "start": "1863-06-03",
+    "end": "1863-07-24"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gettysburg_campaign",
+      "title": "Wikipedia (en): Gettysburg campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+      "title": "Wikipedia (en): Battle of Gettysburg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Retreat_from_Gettysburg",
+      "title": "Wikipedia (en): Retreat from Gettysburg"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:confederate-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1863-06-03",
+          "at": [-77.46, 38.3],
+          "place": "Fredericksburg"
+        },
+        {
+          "t": "1863-06-08",
+          "at": [-77.997, 38.473],
+          "place": "Culpeper",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1863-06-15",
+          "at": [-78.167, 39.185],
+          "place": "Winchester"
+        },
+        {
+          "t": "1863-06-25",
+          "at": [-77.818, 39.597],
+          "place": "Williamsport",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1863-06-27",
+          "at": [-77.661, 39.938],
+          "place": "Chambersburg",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1863-07-01",
+          "at": [-77.235, 39.83],
+          "place": "Gettysburg"
+        },
+        {
+          "t": "1863-07-04",
+          "at": [-77.25, 39.82],
+          "place": "Gettysburg"
+        },
+        {
+          "t": "1863-07-07",
+          "at": [-77.737, 39.623],
+          "place": "Hagerstown",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1863-07-14",
+          "at": [-77.818, 39.597],
+          "place": "Williamsport"
+        },
+        {
+          "t": "1863-07-24",
+          "at": [-77.997, 38.473],
+          "place": "Culpeper",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

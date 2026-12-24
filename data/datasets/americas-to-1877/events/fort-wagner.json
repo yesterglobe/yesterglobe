@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fort-wagner",
+  "kind": "event.battle",
+  "title": {
+    "de": "Das 54. Regiment stürmt Fort Wagner",
+    "en": "The 54th Regiment storms Fort Wagner"
+  },
+  "summary": {
+    "de": "Schwarze Soldaten aus Massachusetts laufen als Erste über den Strand auf das Fort zu. Fast die Hälfte fällt oder wird verwundet. Danach fragt keiner mehr, ob sie kämpfen können.",
+    "en": "Black soldiers from Massachusetts are the first to run along the beach towards the fort. Almost half are killed or wounded. After that nobody asks whether they can fight."
+  },
+  "time": "1863-07-18",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2676019",
+    "wikipedia": {
+      "en": "Second Battle of Fort Wagner"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Fort_Wagner",
+      "title": "Wikipedia (en): Second Battle of Fort Wagner"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/54th_Massachusetts_Infantry_Regiment",
+      "title": "Wikipedia (en): 54th Massachusetts Infantry Regiment"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/William_Harvey_Carney",
+      "title": "Wikipedia (en): William Harvey Carney"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.87111111, 32.73],
+      "name": {
+        "de": "Morris Island vor Charleston, South Carolina",
+        "en": "Morris Island off Charleston, South Carolina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Frederick Douglass hatte für das Regiment geworben, zwei seiner Söhne waren dabei. Schwarzen Gefangenen drohte der Süden mit dem Tod.\n\nDer Angriff scheiterte. Der weiße Oberst Robert Gould Shaw fiel auf dem Wall und wurde mit seinen Männern in ein Massengrab geworfen. Sergeant William Carney trug die Fahne schwer verwundet zurück. Er bekam dafür die höchste Auszeichnung der USA, aber erst 1900.\n\nWeißen Soldaten zahlte die Armee 13 Dollar im Monat, schwarzen 10, von denen sie 3 für Kleidung abzog. Das Regiment nahm lieber gar nichts, bis der Kongress 1864 den gleichen Lohn beschloss.",
+        "en": "Frederick Douglass had recruited for the regiment, two of his sons were in it. The South threatened Black prisoners with death.\n\nThe attack failed. The white colonel Robert Gould Shaw fell on the rampart and was thrown into a mass grave with his men. Sergeant William Carney, badly wounded, carried the flag back. He received the highest decoration of the United States for it, but only in 1900.\n\nThe army paid white soldiers 13 dollars a month, Black soldiers 10, of which it took off 3 for clothing. The regiment preferred to take nothing at all until Congress decided on equal pay in 1864."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Storming of Ft Wagner-lithograph by Kurz and Allison 1890.jpg",
+        "caption": {
+          "de": "Der Sturm auf Fort Wagner, Druck von 1890.",
+          "en": "The assault on Fort Wagner, print of 1890."
+        },
+        "credit": "Kurz & Allison",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "William Harvey Carney c1864.jpg",
+        "caption": {
+          "de": "William Carney um 1864. Er rettete die Fahne seines Regiments.",
+          "en": "William Carney around 1864. He saved the flag of his regiment."
+        },
+        "credit": "John Ritchie",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 246
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 1515
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

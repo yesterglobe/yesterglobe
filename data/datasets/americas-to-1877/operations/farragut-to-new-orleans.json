@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:farragut-to-new-orleans",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Farragut fährt den Mississippi hinauf",
+    "en": "Farragut sails up the Mississippi"
+  },
+  "summary": {
+    "de": "Holzschiffe gegen die Strömung, nachts, zwischen zwei Forts hindurch. Eine Woche später gehört New Orleans der Union.",
+    "en": "Wooden ships against the current, at night, between two forts. A week later New Orleans belongs to the Union."
+  },
+  "time": {
+    "start": "1862-02-20",
+    "end": "1862-05-18"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Forts_Jackson_and_St._Philip",
+      "title": "Wikipedia (en): Battle of Forts Jackson and St. Philip"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capture_of_New_Orleans",
+      "title": "Wikipedia (en): Capture of New Orleans"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vicksburg_campaign",
+      "title": "Wikipedia (en): Vicksburg campaign"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1862-02-20",
+          "at": [-88.967, 30.213],
+          "place": "Ship Island"
+        },
+        {
+          "t": "1862-04-08",
+          "at": [-89.05, 29.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        },
+        {
+          "t": "1862-04-14",
+          "at": [-89.25, 29.15],
+          "place": "Head of Passes"
+        },
+        {
+          "t": "1862-04-24",
+          "at": [-89.455, 29.36],
+          "place": "Fort Jackson"
+        },
+        {
+          "t": "1862-04-25",
+          "at": [-90.071, 29.951],
+          "place": "New Orleans"
+        },
+        {
+          "t": "1862-05-09",
+          "at": [-91.19, 30.45],
+          "place": "Baton Rouge",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1862-05-18",
+          "at": [-90.878, 32.336],
+          "place": "Vicksburg"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

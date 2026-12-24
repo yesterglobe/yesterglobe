@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:atlanta",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Atlanta fällt und Lincoln gewinnt die Wahl",
+    "en": "Atlanta falls and Lincoln wins the election"
+  },
+  "summary": {
+    "de": "Im August glaubt Lincoln selbst, dass er die Wahl verliert. Am 2. September marschiert Shermans Heer in Atlanta ein. Im November siegt Lincoln klar.",
+    "en": "In August Lincoln himself believes that he will lose the election. On 2 September Sherman’s army marches into Atlanta. In November Lincoln wins clearly."
+  },
+  "time": {
+    "start": "1864-05-07",
+    "end": "1864-09-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q756118",
+    "wikipedia": {
+      "de": "Atlanta-Feldzug",
+      "en": "Atlanta campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Atlanta_campaign",
+      "title": "Wikipedia (en): Atlanta campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1864_United_States_presidential_election",
+      "title": "Wikipedia (en): 1864 United States presidential election"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4361",
+      "title": "William T. Sherman: Memoirs (1889) (Project Gutenberg)",
+      "locator": "chapters XVI to XVIII"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-84.3903, 33.7489],
+      "name": {
+        "de": "Atlanta, Georgia",
+        "en": "Atlanta, Georgia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "William Sherman zog mit rund 100.000 Männern von Chattanooga los und umging die Stellungen des Südens eine nach der anderen. Vor Atlanta schnitt er die letzte Eisenbahn ab.\n\nDie Demokraten im Norden wollten mit dem Süden verhandeln. Ihr Kandidat war George McClellan. Nach dem Sieg in Atlanta sah der Krieg nicht mehr verloren aus. Lincoln bekam 55 Prozent, von den Soldaten noch viel mehr.\n\nDie Einwohner von Atlanta mussten gehen. Im November ließ Sherman alles anzünden, was dem Krieg nützen konnte. Es brannte weit mehr.",
+        "en": "William Sherman set out from Chattanooga with about 100,000 men and went round the positions of the South one after the other. Outside Atlanta he cut the last railway.\n\nThe Democrats in the North wanted to negotiate with the South. Their candidate was George McClellan. After the victory at Atlanta the war no longer looked lost. Lincoln received 55 per cent, and far more among the soldiers.\n\nThe inhabitants of Atlanta had to leave. In November Sherman had everything set on fire that could be of use to the war. Far more than that burned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "potter house atlanta.jpg",
+        "caption": {
+          "de": "Ein Haus am Rand von Atlanta, von Granaten getroffen, 1864.",
+          "en": "A house on the edge of Atlanta, hit by shells, 1864."
+        },
+        "credit": "George N. Barnard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 4423
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 3044
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 31687
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 34979
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

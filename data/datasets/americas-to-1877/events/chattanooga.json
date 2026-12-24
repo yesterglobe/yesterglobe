@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:chattanooga",
+  "kind": "event.battle",
+  "title": {
+    "de": "Chattanooga: Das Tor zum tiefen Süden geht auf",
+    "en": "Chattanooga: the gate to the Deep South opens"
+  },
+  "summary": {
+    "de": "Erst siegt der Süden am Chickamauga und hungert die Union in Chattanooga aus. Dann kommt Grant, und Soldaten stürmen ohne Befehl einen Berg.",
+    "en": "First the South wins at Chickamauga and starves out the Union in Chattanooga. Then Grant comes, and soldiers storm a mountain without orders."
+  },
+  "time": {
+    "start": "1863-09-19",
+    "end": "1863-11-25"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1477050",
+    "wikipedia": {
+      "de": "Schlacht von Chattanooga",
+      "en": "Chattanooga campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chattanooga_campaign",
+      "title": "Wikipedia (en): Chattanooga campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chickamauga",
+      "title": "Wikipedia (en): Battle of Chickamauga"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Missionary_Ridge",
+      "title": "Wikipedia (en): Battle of Missionary Ridge"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters XL to XLIV"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-85.29, 35.035],
+      "name": {
+        "de": "Chattanooga, Tennessee",
+        "en": "Chattanooga, Tennessee"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Chattanooga trafen sich die Eisenbahnen aus allen Richtungen. Am Chickamauga verlor jede Seite an zwei Tagen über 16.000 Männer. Keine andere Schlacht im Westen kostete so viele.\n\nGrant öffnete zuerst einen Weg für Lebensmittel. Am 25. November sollten seine Männer nur die Gräben am Fuß der Missionary Ridge nehmen. Dort lagen sie im Feuer, also liefen sie weiter, bis nach oben.\n\nDer Süden floh nach Georgia. Im Frühjahr machte Lincoln Grant zum Oberbefehlshaber aller Heere.",
+        "en": "In Chattanooga the railways from all directions met. At Chickamauga each side lost more than 16,000 men in two days. No other battle in the West cost so many.\n\nGrant first opened a way for food. On 25 November his men were only meant to take the trenches at the foot of Missionary Ridge. There they lay under fire, so they ran on, all the way to the top.\n\nThe South fled to Georgia. In spring Lincoln made Grant commander of all the armies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Chattanooga Thulstrup.jpg",
+        "caption": {
+          "de": "Offiziere der Union sehen dem Sturm auf den Missionary Ridge zu, gemalt um 1880.",
+          "en": "Union officers watch the assault on Missionary Ridge, painted around 1880."
+        },
+        "credit": "Thure de Thulstrup",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1657,
+        "note": {
+          "de": "Nur am Chickamauga, 19. und 20. September.",
+          "en": "At Chickamauga only, 19 and 20 September."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 2312,
+        "note": {
+          "de": "Nur am Chickamauga, 19. und 20. September.",
+          "en": "At Chickamauga only, 19 and 20 September."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

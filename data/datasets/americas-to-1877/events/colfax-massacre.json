@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:colfax-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Colfax",
+    "en": "The Colfax massacre"
+  },
+  "summary": {
+    "de": "Nach einer umstrittenen Wahl verteidigen Schwarze das Gerichtsgebäude ihres Bezirks. Weiße mit Gewehren und einer Kanone töten auch die, die sich ergeben.",
+    "en": "After a disputed election Black people defend the courthouse of their parish. White men with rifles and a cannon also kill those who surrender."
+  },
+  "time": "1873-04-13",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5144758",
+    "wikipedia": {
+      "de": "Colfax-Massaker",
+      "en": "Colfax massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Colfax_massacre",
+      "title": "Wikipedia (en): Colfax massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-92.7003, 31.5208],
+      "name": {
+        "de": "Colfax, Louisiana",
+        "en": "Colfax, Louisiana"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war Ostersonntag. Die Angreifer hatten im Heer des Südens gedient, viele waren im Klan. Einer von ihnen nannte es einen Kampf für die Herrschaft der Weißen.\n\nDrei Täter wurden verurteilt. 1876 hob das Oberste Gericht die Urteile auf: Die Verfassung schütze nur vor dem Staat, nicht vor anderen Bürgern. Damit konnte Washington gegen solche Morde kaum noch vorgehen.\n\n1950 stellte Louisiana dort eine Tafel auf, die das Massaker als Ende einer schlechten Regierung feierte. Sie wurde erst 2021 entfernt.",
+        "en": "It was Easter Sunday. The attackers had served in the army of the South, many were in the Klan. One of them called it a struggle for the rule of white people.\n\nThree of them were convicted. In 1876 the Supreme Court threw out the verdicts: the constitution protected only against the state, not against other citizens. After that Washington could hardly act against such murders any more.\n\nIn 1950 Louisiana put up a plaque there that celebrated the massacre as the end of a bad government. It was only removed in 2021."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ColfaxMassacre.jpg",
+        "caption": {
+          "de": "Angehörige bergen die Toten und Verletzten. Zeichnung vom Mai 1873.",
+          "en": "Relatives gather the dead and wounded. Drawing of May 1873."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 62,
+        "best": 105,
+        "high": 153,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:reconstruction"
+      }
+    ]
+  }
+}

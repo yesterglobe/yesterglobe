@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:new-orleans-1862",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die größte Stadt des Südens fällt",
+    "en": "The largest city of the South falls"
+  },
+  "summary": {
+    "de": "In der Nacht fährt David Farragut mit seinen Schiffen an zwei Forts vorbei den Mississippi hinauf. New Orleans kann sich nicht mehr wehren.",
+    "en": "At night David Farragut sails his ships up the Mississippi past two forts. New Orleans can no longer defend itself."
+  },
+  "time": {
+    "start": "1862-04-24",
+    "end": "1862-05-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2700708",
+    "wikipedia": {
+      "en": "Capture of New Orleans"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capture_of_New_Orleans",
+      "title": "Wikipedia (en): Capture of New Orleans"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-90.0711, 29.9511],
+      "name": {
+        "de": "New Orleans, Louisiana",
+        "en": "New Orleans, Louisiana"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Süden hatte den Angriff von Norden erwartet und die Soldaten dorthin geschickt. Farragut kam vom Meer.\n\nIn der Stadt steckte man Schiffe und Lagerhäuser in Brand und warf Baumwolle in den Fluss, damit die Union nichts davon bekam. Am 29. April holten Marinesoldaten die Fahne von Louisiana vom Rathaus.\n\nDer Süden verlor seinen größten Hafen. Die Union hielt nun beide Enden des Mississippi. Dazwischen lag Vicksburg.",
+        "en": "The South had expected the attack from the north and had sent the soldiers there. Farragut came from the sea.\n\nIn the city people set ships and warehouses on fire and threw cotton into the river, so that the Union would get none of it. On 29 April marines took the flag of Louisiana down from the city hall.\n\nThe South lost its largest port. The Union now held both ends of the Mississippi. Between them lay Vicksburg."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "New Orleans h76369k.jpg",
+        "caption": {
+          "de": "Farraguts Schiffe zwischen den beiden Forts, Druck von 1862.",
+          "en": "Farragut’s ships between the two forts, print of 1862."
+        },
+        "credit": "Currier & Ives",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}
