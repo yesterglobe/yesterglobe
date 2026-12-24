@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:nat-turners-rebellion",
+  "kind": "event.politics",
+  "title": {
+    "de": "Nat Turner erhebt sich",
+    "en": "Nat Turner rises"
+  },
+  "summary": {
+    "de": "In Virginia ziehen Versklavte unter dem Prediger Nat Turner von Hof zu Hof und töten etwa 55 Weiße. Die Rache trifft auch Unbeteiligte.",
+    "en": "In Virginia enslaved people led by the preacher Nat Turner go from farm to farm and kill about 55 whites. The revenge also hits the uninvolved."
+  },
+  "time": {
+    "start": "1831-08-21",
+    "end": "1831-08-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6967898",
+    "wikipedia": {
+      "en": "Nat Turner's Rebellion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nat_Turner's_Rebellion",
+      "title": "Wikipedia (en): Nat Turner's Rebellion"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/15333",
+      "title": "The Confessions of Nat Turner, 1831 (Project Gutenberg)",
+      "locator": "Confession"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.161, 36.77],
+      "name": {
+        "de": "Southampton County, Virginia",
+        "en": "Southampton County, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nat Turner konnte lesen und kannte die Bibel. In einer Sonnenfinsternis sah er das Zeichen loszuschlagen. Unter den Toten waren auch viele Kinder.\n\nNach zwei Tagen war der Aufstand vorbei. Milizen und Mobs töteten bis zu 120 schwarze Menschen, die meisten hatten nichts damit zu tun. Turner versteckte sich zwei Monate lang und wurde dann gehängt.\n\nDanach verboten viele Staaten des Südens, Versklavten Lesen und Schreiben beizubringen.",
+        "en": "Nat Turner could read and knew the Bible. In an eclipse of the sun he saw the sign to strike. Among the dead were many children too.\n\nAfter two days the rising was over. Militias and mobs killed up to 120 Black people, most of whom had nothing to do with it. Turner hid for two months and was then hanged.\n\nAfterwards many southern states forbade teaching enslaved people to read and write."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nat Turner woodcut.jpg",
+        "caption": {
+          "de": "Holzschnitt von 1831. Er zeigt den Aufstand, wie ihn die Sklavenhalter sahen.",
+          "en": "Woodcut of 1831. It shows the rising as the slaveholders saw it."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 55,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Weiße.",
+          "en": "Whites killed."
+        }
+      },
+      {
+        "measure": "killed",
+        "high": 120,
+        "confidence": "disputed",
+        "note": {
+          "de": "Von Milizen und Mobs getötete schwarze Menschen.",
+          "en": "Black people killed by militias and mobs."
+        }
+      }
+    ]
+  }
+}

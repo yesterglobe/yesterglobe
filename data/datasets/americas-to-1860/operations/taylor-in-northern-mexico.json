@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:taylor-in-northern-mexico",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Taylors Feldzug im Norden Mexikos",
+    "en": "Taylor’s campaign in northern Mexico"
+  },
+  "summary": {
+    "de": "Dreitausend Mann ziehen durch ein Gebiet, das beide Länder beanspruchen. So beginnt der Krieg. Er führt sie bis in die Berge hinter Monterrey.",
+    "en": "Three thousand men move through a region that both countries claim. This is how the war begins. It takes them to the mountains beyond Monterrey."
+  },
+  "time": {
+    "start": "1846-03-08",
+    "end": "1847-02-23"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "Chapters IV–IX"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican–American_War",
+      "title": "Wikipedia (en): Mexican–American War",
+      "locator": "Northeastern Mexico"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1846-03-08",
+          "at": [-97.4, 27.8],
+          "place": "Corpus Christi"
+        },
+        {
+          "t": "1846-03-28",
+          "at": [-97.5, 25.9],
+          "place": "Fort Texas",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1846-05-08",
+          "at": [-97.47, 26.02],
+          "place": "Palo Alto"
+        },
+        {
+          "t": "1846-05-18",
+          "at": [-97.5, 25.88],
+          "place": "Matamoros",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1846-08-15",
+          "at": [-98.83, 26.31],
+          "place": "Camargo",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1846-09-20",
+          "at": [-100.31, 25.68],
+          "place": "Monterrey"
+        },
+        {
+          "t": "1846-11-16",
+          "at": [-101.0, 25.42],
+          "place": "Saltillo",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1847-02-22",
+          "at": [-101.05, 25.34],
+          "place": "Buena Vista"
+        },
+        {
+          "t": "1847-02-23",
+          "at": [-101.05, 25.34],
+          "place": "Buena Vista"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-with-mexico"
+      }
+    ]
+  }
+}

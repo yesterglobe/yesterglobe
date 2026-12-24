@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:choctaw-removal",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Choctaw überqueren den Mississippi",
+    "en": "The Choctaw cross the Mississippi"
+  },
+  "summary": {
+    "de": "Als erstes der großen Völker im Süden müssen die Choctaw gehen. Ein Franzose sieht zu, wie sie mitten im Winter über den eisigen Fluss fahren.",
+    "en": "The Choctaw are the first of the large peoples in the South who must go. A Frenchman watches as they cross the icy river in the middle of winter."
+  },
+  "time": {
+    "start": "1831-11",
+    "end": "1833"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5103728",
+    "wikipedia": {
+      "en": "Choctaw Trail of Tears"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Choctaw_Trail_of_Tears",
+      "title": "Wikipedia (en): Choctaw Trail of Tears"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/815",
+      "title": "Alexis de Tocqueville: Democracy in America, vol. 1, 1835 (Project Gutenberg)",
+      "locator": "Chapter XVIII, Part I"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Trail_of_Tears",
+      "title": "Wikipedia (en): Trail of Tears",
+      "locator": "Choctaw removal"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-90.0561, 35.1469],
+      "name": {
+        "de": "Memphis, am Mississippi",
+        "en": "Memphis, on the Mississippi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:choctaw",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa 15.000 Choctaw machten sich auf den Weg nach Oklahoma, dazu tausend Versklavte, die einigen von ihnen gehörten. Der erste Winter war besonders hart, dann kam die Cholera. Etwa 2.500 Menschen starben.\n\nAlexis de Tocqueville stand am Ufer. Er schrieb, niemand habe geweint oder geklagt, alle schwiegen. Ihre Hunde blieben zurück, heulten auf und sprangen dem Boot hinterher in das Eiswasser.\n\nEtwa 5.000 Choctaw blieben in Mississippi. Ihre Nachkommen leben noch heute dort.",
+        "en": "About 15,000 Choctaw set out for Oklahoma, along with a thousand enslaved people who belonged to some of them. The first winter was especially hard, then came cholera. About 2,500 people died.\n\nAlexis de Tocqueville stood on the bank. He wrote that nobody wept or complained, all were silent. Their dogs were left behind, howled and jumped into the icy water after the boat.\n\nAbout 5,000 Choctaw stayed in Mississippi. Their descendants still live there today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "George Catlin - Mó-sho-la-túb-bee, He Who Puts Out and Kills, Chief of the Tribe - 1985.66.294 - Smithsonian American Art Museum.jpg",
+        "caption": {
+          "de": "Mosholatubbee, ein Anführer der Choctaw, gemalt von George Catlin.",
+          "en": "Mosholatubbee, a leader of the Choctaw, painted by George Catlin."
+        },
+        "credit": "George Catlin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "people:choctaw",
+        "best": 15000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "of": "people:choctaw",
+        "best": 2500,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

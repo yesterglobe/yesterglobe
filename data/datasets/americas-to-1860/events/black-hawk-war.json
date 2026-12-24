@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:black-hawk-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Black Hawk will nach Hause",
+    "en": "Black Hawk wants to go home"
+  },
+  "summary": {
+    "de": "Mit 500 Kriegern und 600 Frauen, Kindern und Alten kehrt Black Hawk nach Illinois zurück. Vier Monate später sind viele von ihnen tot.",
+    "en": "With 500 warriors and 600 women, children and old people Black Hawk returns to Illinois. Four months later many of them are dead."
+  },
+  "time": {
+    "start": "1832-04-06",
+    "end": "1832-08-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q879980",
+    "wikipedia": {
+      "de": "Black-Hawk-Krieg",
+      "en": "Black Hawk War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Hawk_War",
+      "title": "Wikipedia (en): Black Hawk War"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/7097",
+      "title": "Autobiography of Ma-ka-tai-me-she-kia-kiak, or Black Hawk, 1833 (Project Gutenberg)",
+      "locator": "Black Hawk’s account of the treaty of 1816 and of the war"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bad_Axe",
+      "title": "Wikipedia (en): Battle of Bad Axe",
+      "locator": "Battle"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-91.2221, 43.4583],
+      "name": {
+        "de": "Am Mississippi bei Bad Axe, Wisconsin",
+        "en": "On the Mississippi near Bad Axe, Wisconsin"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:sauk-and-meskwaki",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Sauk hatten ihr Dorf in Illinois verloren, durch einen Vertrag, den kaum jemand von ihnen kannte. Black Hawk sagte später, er habe ein Papier mit unterschrieben, ohne zu wissen, dass er damit sein Dorf weggab.\n\nEr wollte verhandeln. Milizen schossen auf seine Leute mit der weißen Fahne. Hungernd flohen sie nach Norden. Am 2. August holte die Armee sie am Mississippi ein und schoss auf alle, auch auf Frauen und Kinder im Wasser.\n\nBlack Hawk kam ins Gefängnis und erzählte dann sein Leben. Das Buch gibt es noch.",
+        "en": "The Sauk had lost their village in Illinois through a treaty that hardly any of them knew. Black Hawk later said he had signed a paper without knowing that he was giving away his village with it.\n\nHe wanted to negotiate. Militiamen shot at his people carrying the white flag. Starving, they fled north. On 2 August the army caught up with them on the Mississippi and shot at everyone, even at women and children in the water.\n\nBlack Hawk went to prison and then told the story of his life. The book still exists."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "George Catlin - Múk-a-tah-mish-o-káh-kaik, Black Hawk, Prominent Sac Chief - 1985.66.2 - Smithsonian American Art Museum.jpg",
+        "caption": {
+          "de": "Black Hawk, gemalt 1832 von George Catlin, als er gefangen war.",
+          "en": "Black Hawk, painted in 1832 by George Catlin while he was a prisoner."
+        },
+        "credit": "George Catlin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battle of Bad Axe.jpg",
+        "caption": {
+          "de": "Das Ende am Bad Axe, Stich aus den 1870er-Jahren.",
+          "en": "The end at Bad Axe, engraving from the 1870s."
+        },
+        "credit": "Ernest Heinemann",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:sauk-and-meskwaki",
+        "low": 222,
+        "high": 258,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 60
+      }
+    ]
+  }
+}

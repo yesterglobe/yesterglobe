@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:bloody-island",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker am Clear Lake",
+    "en": "The massacre at Clear Lake"
+  },
+  "summary": {
+    "de": "Zwei Siedler halten Pomo als Sklaven, bis diese sie töten. Zur Strafe erschießt die Armee ein ganz anderes Dorf, auch Kinder.",
+    "en": "Two settlers keep Pomo as slaves until these kill them. As punishment the army shoots a quite different village, children too."
+  },
+  "time": "1850-05-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4928070",
+    "wikipedia": {
+      "en": "Bloody Island massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bloody_Island_massacre",
+      "title": "Wikipedia (en): Bloody Island massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-122.888, 39.149],
+      "name": {
+        "de": "Clear Lake, Kalifornien",
+        "en": "Clear Lake, California"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:pomo",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Andrew Kelsey und Charles Stone ließen die Pomo für sich arbeiten und gaben ihnen kaum zu essen. Wer floh oder um mehr bat, wurde ausgepeitscht oder erschossen.\n\nDie Armee fand die Täter nicht. Sie fand Familien beim Fischen auf einer Insel. Ein sechsjähriges Mädchen, Ni’ka, überlebte. Sie tauchte unter und atmete durch ein Schilfrohr.\n\nIhre Nachkommen setzen sich heute dafür ein, dass man sich erinnert. Der See ist zurückgegangen, die Insel ist heute ein Hügel. Der Ort Kelseyville wurde nach dem Siedler benannt.",
+        "en": "Andrew Kelsey and Charles Stone made the Pomo work for them and gave them hardly anything to eat. Whoever fled or asked for more was whipped or shot.\n\nThe army did not find those who had done it. It found families fishing on an island. A six-year-old girl, Ni’ka, survived. She went under water and breathed through a reed.\n\nHer descendants work today to keep the memory alive. The lake has receded, and the island is a hill today. The town of Kelseyville was named after the settler."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:pomo",
+        "low": 60,
+        "high": 800,
+        "confidence": "disputed",
+        "note": {
+          "de": "Mindestens 60. Ein Bericht von 1850 nennt viele Hundert.",
+          "en": "At least 60. A report of 1850 gives many hundreds."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:california-genocide"
+      }
+    ]
+  }
+}

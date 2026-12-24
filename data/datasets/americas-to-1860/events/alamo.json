@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:alamo",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung des Alamo",
+    "en": "The siege of the Alamo"
+  },
+  "summary": {
+    "de": "Etwa 200 Aufständische halten eine alte Mission gegen die Armee von Santa Anna. Am 13. Tag stürmen die Mexikaner. Fast alle Verteidiger sterben.",
+    "en": "About 200 rebels hold an old mission against the army of Santa Anna. On the 13th day the Mexicans storm it. Almost all the defenders die."
+  },
+  "time": {
+    "start": "1836-02-23",
+    "end": "1836-03-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q235344",
+    "wikipedia": {
+      "de": "Schlacht von Alamo",
+      "en": "Battle of the Alamo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alamo",
+      "title": "Wikipedia (en): Battle of the Alamo"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-98.48611111, 29.42555556],
+      "name": {
+        "de": "San Antonio, Texas",
+        "en": "San Antonio, Texas"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:republic-of-texas",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Unter den Toten waren William Travis, James Bowie und David Crockett, der gegen das Gesetz zur Vertreibung gestimmt hatte. Auch mexikanische Texaner kämpften im Alamo.\n\nSanta Anna ließ Gefangene töten. Frauen, Kinder und Versklavte verschonte er. Er schickte Susanna Dickinson und Joe, den Sklaven von Travis, zu den Siedlern. Sie sollten Angst verbreiten.\n\nEs kam anders. „Denkt an den Alamo“ wurde zum Schlachtruf. Militärisch war die Mission unwichtig.",
+        "en": "Among the dead were William Travis, James Bowie and David Crockett, who had voted against the law of expulsion. Mexican Texans fought in the Alamo too.\n\nSanta Anna had prisoners killed. He spared women, children and enslaved people. He sent Susanna Dickinson and Joe, the slave of Travis, to the settlers. They were to spread fear.\n\nIt turned out differently. “Remember the Alamo” became a battle cry. In military terms the mission was unimportant."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "AlamoplanF0385.jpg",
+        "caption": {
+          "de": "Plan des Alamo von einem mexikanischen Offizier, 1836.",
+          "en": "Plan of the Alamo by a Mexican officer, 1836."
+        },
+        "credit": "José Juan Sánchez-Navarro",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "1854 Alamo.jpg",
+        "caption": {
+          "de": "Der Alamo auf einer Zeichnung von 1854.",
+          "en": "The Alamo in a drawing of 1854."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:republic-of-texas",
+        "low": 182,
+        "high": 257,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "low": 60,
+        "high": 600,
+        "confidence": "disputed",
+        "note": {
+          "de": "60 nach mexikanischen Angaben. Texanische Quellen nennen 400 bis 600 Tote und Verwundete.",
+          "en": "60 according to the Mexican report. Texan sources give 400 to 600 dead and wounded."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:texas-revolution"
+      }
+    ]
+  }
+}

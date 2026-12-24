@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:california-genocide",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord in Kalifornien",
+    "en": "The genocide in California"
+  },
+  "summary": {
+    "de": "Siedler, Milizen und Soldaten töten Tausende Menschen. Der Staat bezahlt die Trupps. In gut zwanzig Jahren sinkt die Zahl der Bewohner auf ein Fünftel.",
+    "en": "Settlers, militias and soldiers kill thousands of people. The state pays the gangs. In some twenty years the Indigenous population falls to a fifth."
+  },
+  "time": {
+    "start": "1846",
+    "end": "1873"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q22090310",
+    "wikipedia": {
+      "en": "California genocide"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/California_genocide",
+      "title": "Wikipedia (en): California genocide"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-122.5, 40.0],
+      "name": {
+        "de": "Kalifornien",
+        "en": "California"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:pomo",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1848 lebten in Kalifornien etwa 150.000 Menschen indigener Völker. 1870 waren es noch 30.000. Viele starben an Hunger und Krankheiten. Aber Tausende wurden erschossen, ganze Dörfer auf einmal.\n\nEin Gesetz von 1850 erlaubte es, Kinder und Erwachsene zur Arbeit zu zwingen. Der erste Gouverneur, Peter Burnett, sagte dem Parlament, dieser Krieg werde weitergehen, bis das Volk ausgelöscht sei.\n\n2019 bat der Gouverneur von Kalifornien um Verzeihung. Er nannte es, was es war: Völkermord.",
+        "en": "In 1848 about 150,000 Indigenous people lived in California. In 1870 there were 30,000 left. Many died of hunger and disease. But thousands were shot, whole villages at once.\n\nA law of 1850 allowed children and adults to be forced to work. The first governor, Peter Burnett, told the legislature that this war would go on until the people were extinct.\n\nIn 2019 the governor of California asked for forgiveness. He called it what it was: genocide."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "\"Protecting The Settlers\" Illustration by JR Browne for his work \"The Indians Of California\" 1864.jpg",
+        "caption": {
+          "de": "„Schutz der Siedler“ steht unter diesem Bild von 1864. Es klagt an: Milizen töten ein ganzes Dorf.",
+          "en": "“Protecting the settlers” is written below this picture of 1864. It is an accusation: militia kill a whole village."
+        },
+        "credit": "John Ross Browne",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 9492,
+        "high": 16094,
+        "confidence": "disputed",
+        "note": {
+          "de": "Getötete nach dem Historiker Benjamin Madley. Ältere Zählungen nennen etwa 4.300 bis 4.500.",
+          "en": "People killed according to the historian Benjamin Madley. Older counts give about 4,300 to 4,500."
+        }
+      }
+    ]
+  }
+}

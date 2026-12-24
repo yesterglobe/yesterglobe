@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:second-seminole-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Seminolen geben nicht auf",
+    "en": "The Seminole do not give up"
+  },
+  "summary": {
+    "de": "In den Sümpfen von Florida kämpfen Seminolen und geflohene Versklavte sieben Jahre lang gegen die Vertreibung. Ein paar Hundert bleiben für immer.",
+    "en": "In the swamps of Florida Seminole and escaped slaves fight against expulsion for seven years. A few hundred stay for good."
+  },
+  "time": {
+    "start": "1835-12-28",
+    "end": "1842-08-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2976715",
+    "wikipedia": {
+      "en": "Second Seminole War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Seminole_War",
+      "title": "Wikipedia (en): Second Seminole War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dade_battle",
+      "title": "Wikipedia (en): Dade battle",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Osceola",
+      "title": "Wikipedia (en): Osceola",
+      "locator": "Capture"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-82.127, 28.652],
+      "name": {
+        "de": "Dade Battlefield bei Bushnell, Florida",
+        "en": "Dade Battlefield near Bushnell, Florida"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:seminole",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am ersten Tag griffen sie eine Kolonne an, fast alle der 110 Soldaten starben. Einer ihrer Anführer war Osceola. Die Armee nahm ihn 1837 gefangen, als er unter weißer Fahne zum Gespräch kam.\n\nMit den Seminolen kämpften schwarze Menschen, die aus der Sklaverei geflohen waren. Für sie ging es um die Freiheit.\n\nEs war der teuerste Krieg der USA gegen ein indigenes Volk. Etwa 4.000 Menschen wurden nach Oklahoma gebracht. Einen Friedensvertrag unterschrieben die Letzten nie.",
+        "en": "On the first day they attacked a column, and almost all of the 110 soldiers died. One of their leaders was Osceola. The army captured him in 1837 when he came to talk under a white flag.\n\nWith the Seminole fought Black people who had escaped from slavery. For them it was about freedom.\n\nIt was the most expensive war of the United States against an Indigenous people. About 4,000 people were taken to Oklahoma. The last ones never signed a peace treaty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "George Catlin - Os-ce-o-lá, The Black Drink, a Warrior of Great Distinction - 1985.66.301 - Smithsonian American Art Museum.jpg",
+        "caption": {
+          "de": "Osceola in Gefangenschaft, gemalt 1838 von George Catlin.",
+          "en": "Osceola in captivity, painted in 1838 by George Catlin."
+        },
+        "credit": "George Catlin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Abraham-black-sem.jpg",
+        "caption": {
+          "de": "Abraham, ein schwarzer Anführer bei den Seminolen. Stich von 1848.",
+          "en": "Abraham, a Black leader among the Seminole. Engraving of 1848."
+        },
+        "credit": "N. Orr",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1466,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten der Armee, davon 328 im Kampf, die übrigen durch Krankheit.",
+          "en": "Soldiers of the regular army, 328 of them in action, the rest from disease."
+        }
+      },
+      {
+        "measure": "displaced",
+        "of": "people:seminole",
+        "best": 4000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

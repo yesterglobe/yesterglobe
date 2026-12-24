@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:chapultepec",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Kadetten von Chapultepec",
+    "en": "The cadets of Chapultepec"
+  },
+  "summary": {
+    "de": "Auf einem Hügel vor Mexiko-Stadt steht eine Militärschule. Soldaten der USA stürmen sie. Unter den Toten sind auch Schüler.",
+    "en": "On a hill outside Mexico City stands a military school. US soldiers storm it. Among the dead are pupils too."
+  },
+  "time": {
+    "start": "1847-09-12",
+    "end": "1847-09-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1536618",
+    "wikipedia": {
+      "de": "Schlacht von Chapultepec",
+      "en": "Battle of Chapultepec"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chapultepec",
+      "title": "Wikipedia (en): Battle of Chapultepec"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Saint_Patrick's_Battalion",
+      "title": "Wikipedia (en): Saint Patrick's Battalion",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-99.182, 19.421],
+      "name": {
+        "de": "Schloss Chapultepec, Mexiko-Stadt",
+        "en": "Chapultepec Castle, Mexico City"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa 830 Verteidiger standen gegen 2.000 Angreifer. Mexiko erinnert bis heute an sechs junge Kadetten, die nicht zurückwichen. Einer soll sich in die Fahne gehüllt und in die Tiefe gestürzt haben. Ob es so war, ist nicht belegt.\n\nAls über dem Schloss die Fahne der USA aufging, wurden dreißig Männer gehängt. Sie waren meist Iren, die auf die Seite von Mexiko gewechselt waren.\n\nAm nächsten Tag zog die Armee in die Hauptstadt ein.",
+        "en": "About 830 defenders stood against 2,000 attackers. To this day Mexico remembers six young cadets who did not retreat. One is said to have wrapped himself in the flag and leapt to his death. There is no proof that it was so.\n\nWhen the US flag rose over the castle, thirty men were hanged. Most of them were Irishmen who had changed over to the side of Mexico.\n\nThe next day the army marched into the capital."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nebel Mexican War 10 Chapultepec Pillow (cropped).jpg",
+        "caption": {
+          "de": "Der Sturm auf Chapultepec, Druck von 1851.",
+          "en": "The storming of Chapultepec, print of 1851."
+        },
+        "credit": "Adolphe Jean-Baptiste Bayot, after Carl Nebel",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 138
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-with-mexico"
+      }
+    ]
+  }
+}

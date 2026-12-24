@@ -47,6 +47,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `rome`                   | Rome from the founding to the last emperor of the west, with daily life  | Curated here                   | CC BY 4.0 |
 | `americas-to-1600`       | The Americas before and after Columbus, from Caral in Peru to 1600       | Curated here                   | CC BY 4.0 |
 | `americas-to-1783`       | Colonies, slavery and independence, from Jamestown to the Peace of Paris | Curated here                   | CC BY 4.0 |
+| `americas-to-1860`       | The way west, wars and slavery, from the Peace of Paris to 1860          | Curated here                   | CC BY 4.0 |
 | `ww2-1939`               | The road to war and the invasion of Poland, with sources                 | Curated here                   | CC BY 4.0 |
 | `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy             | Curated here                   | CC BY 4.0 |
 | `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz       | Curated here                   | CC BY 4.0 |

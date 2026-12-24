@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:smallpox-on-the-missouri",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ein Dampfer bringt die Pocken",
+    "en": "A steamboat brings smallpox"
+  },
+  "summary": {
+    "de": "Auf einem Schiff der Pelzhändler sind Menschen mit Pocken. Es fährt trotzdem weiter. Vom Volk der Mandan leben am Ende noch etwa hundert.",
+    "en": "On a ship of the fur traders there are people with smallpox. It sails on all the same. In the end about a hundred of the Mandan people are alive."
+  },
+  "time": {
+    "start": "1837-06",
+    "end": "1838"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4554489",
+    "wikipedia": {
+      "en": "1837 Great Plains smallpox epidemic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1837_Great_Plains_smallpox_epidemic",
+      "title": "Wikipedia (en): 1837 Great Plains smallpox epidemic"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mandan",
+      "title": "Wikipedia (en): Mandan",
+      "locator": "Smallpox epidemic of 1837–38"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Indian_Vaccination_Act_of_1832",
+      "title": "Wikipedia (en): Indian Vaccination Act of 1832",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-101.275, 47.252],
+      "name": {
+        "de": "Fort Clark am Missouri, North Dakota",
+        "en": "Fort Clark on the Missouri, North Dakota"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "people:mandan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es gab längst eine Impfung, und seit 1832 auch ein Gesetz dafür. Doch der Kriegsminister entschied, dass kein Arzt zu den Mandan und ihren Nachbarn geschickt wird.\n\nDie Mandan hatten Lewis und Clark durch den Winter gebracht. Ihr Anführer Four Bears hatte die Weißen immer Freunde genannt. Bevor er starb, sagte er sich von ihnen los.\n\nEin Händler im Fort schrieb, er zähle die Toten nicht mehr, sie stürben zu schnell. Am Missouri starben mehr als 17.000 Menschen. Dass jemand die Krankheit mit Absicht verbreitete, ist nicht belegt.",
+        "en": "There had long been a vaccination, and since 1832 a law for it too. But the Secretary of War decided that no doctor would be sent to the Mandan and their neighbours.\n\nThe Mandan had brought Lewis and Clark through the winter. Their leader Four Bears had always called the whites friends. Before he died he broke with them.\n\nA trader in the fort wrote that he no longer counted the dead, they died too fast. More than 17,000 people died on the Missouri. There is no proof that anyone spread the disease on purpose."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Karl Bodmer Travels in America (46).jpg",
+        "caption": {
+          "de": "Four Bears, Anführer der Mandan, gezeichnet von Karl Bodmer. Er starb 1837 an den Pocken.",
+          "en": "Four Bears, leader of the Mandan, drawn by Karl Bodmer. He died of smallpox in 1837."
+        },
+        "credit": "Karl Bodmer",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Catlin mandan village.jpg",
+        "caption": {
+          "de": "Ein Dorf der Mandan, gemalt um 1833 von George Catlin.",
+          "en": "A village of the Mandan, painted around 1833 by George Catlin."
+        },
+        "credit": "George Catlin",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 17000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote am Missouri.",
+          "en": "Deaths along the Missouri."
+        }
+      }
+    ]
+  }
+}
