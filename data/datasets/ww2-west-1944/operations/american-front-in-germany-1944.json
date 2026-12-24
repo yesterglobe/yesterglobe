@@ -1,0 +1,292 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:american-front-in-germany-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die ersten deutschen Städte",
+    "en": "The first German towns"
+  },
+  "summary": {
+    "de": "Am 12. September 1944 betreten amerikanische Truppen bei Roetgen Deutschland. Bis Mitte Dezember kommen sie nur bis zur Rur und zur Saar.",
+    "en": "On 12 September 1944 American troops enter Germany near Roetgen. By mid-December they get no further than the rivers Rur and Saar."
+  },
+  "time": {
+    "start": "1944-09-12",
+    "end": "1944-12-16"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 12 September – 16 December 1944"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/maps/USA-E-Siegfried-X.jpg",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963, map X",
+      "locator": "the front on 11 September and 15 December"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-4.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 4"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-13.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 13"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-18.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 18"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-11.html",
+      "title": "Hugh M. Cole: The Lorraine Campaign, 1950",
+      "locator": "ch. 11"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:united-states",
+      "against": ["state:german-reich"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["german-reich"],
+        "at": "1939-09-01",
+        "bbox": [5.8, 49.0, 7.05, 52.0]
+      },
+      "origin": [
+        {
+          "t": "1944-09-12",
+          "line": [[6.02, 50.75], [6.12, 50.68], [6.17, 50.61], [6.19, 50.53]]
+        },
+        {
+          "t": "1944-09-19",
+          "line": [[6.02, 50.93], [5.96, 50.98], [5.89, 51.03]]
+        },
+        {
+          "t": "1944-11-19",
+          "line": [[6.4, 49.46], [6.5, 49.42], [6.56, 49.4]]
+        },
+        {
+          "t": "1944-11-28",
+          "line": [[6.6, 49.32], [6.65, 49.25], [6.73, 49.2]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-09-12",
+          "at": [6.198, 50.648],
+          "place": "Roetgen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 12 September 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-22",
+          "at": [6.229, 50.77],
+          "place": "Stolberg",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-4.html",
+              "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+              "locator": "ch. 4"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-03",
+          "at": [6.117, 50.921],
+          "place": "Übach-Palenberg",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 3 October 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-10-21",
+          "at": [6.084, 50.776],
+          "place": "Aachen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-13.html",
+              "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+              "locator": "ch. 13"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-22",
+          "at": [6.264, 50.818],
+          "place": "Eschweiler",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 22 November 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-28",
+          "at": [6.29, 50.9],
+          "place": "Barmen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 28 November 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-01",
+          "at": [6.268, 50.978],
+          "place": "Linnich",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 1 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [6.357, 50.866],
+          "place": "Inden",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 2 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-03",
+          "at": [6.755, 49.315],
+          "place": "Saarlouis",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-11.html",
+              "title": "Hugh M. Cole: The Lorraine Campaign, 1950",
+              "locator": "ch. 11"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-05",
+          "at": [6.44, 50.7],
+          "place": "Bergstein",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 5 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-11",
+          "at": [6.38, 50.805],
+          "place": "Merode",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 11 December 1944"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-10-22",
+          "until": "1944-11-16",
+          "line": [[6.02, 51.0], [6.13, 50.95], [6.19, 50.88], [6.22, 50.81], [6.31, 50.73]],
+          "note": {
+            "de": "Nordöstlich von Aachen, bis zum Angriff vom 16. November 1944.",
+            "en": "North-east of Aachen, until the attack of 16 November 1944."
+          },
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-17.html",
+              "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+              "locator": "ch. 17"
+            },
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 16 November 1944"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [5.921, 51.774],
+        [5.964, 51.638],
+        [6.072, 51.558],
+        [6.124, 51.476],
+        [6.094, 51.367],
+        [5.795, 51.12],
+        [5.859, 51.066],
+        [6.074, 51.0],
+        [6.292, 51.01],
+        [6.323, 50.983],
+        [6.279, 50.936],
+        [6.329, 50.925],
+        [6.344, 50.901],
+        [6.394, 50.892],
+        [6.412, 50.86],
+        [6.412, 50.835],
+        [6.435, 50.804],
+        [6.408, 50.774],
+        [6.487, 50.72],
+        [6.49, 50.685],
+        [6.448, 50.664],
+        [6.33, 50.663],
+        [6.258, 50.581],
+        [6.331, 50.474],
+        [6.27, 50.43],
+        [6.1, 50.42],
+        [5.95, 50.25],
+        [5.95, 49.95],
+        [6.05, 49.7],
+        [6.2, 49.5],
+        [6.33, 49.44],
+        [6.42, 49.465],
+        [6.548, 49.476],
+        [6.651, 49.382],
+        [6.713, 49.342],
+        [6.777, 49.348],
+        [6.809, 49.321],
+        [6.793, 49.288],
+        [6.796, 49.262],
+        [6.878, 49.181],
+        [7.041, 49.128],
+        [7.184, 49.169]
+      ],
+      "heldUntil": "1945-01-12"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:glieres-plateau",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Partisanen von Glières",
+    "en": "The partisans of Glières"
+  },
+  "summary": {
+    "de": "450 Männer der Résistance warten im Schnee der Alpen auf Waffen aus der Luft. Tausende deutsche Soldaten greifen an. Der Rückzug wird zur Jagd.",
+    "en": "450 men of the Resistance wait in the snow of the Alps for weapons from the air. Thousands of German soldiers attack. The retreat becomes a hunt."
+  },
+  "time": {
+    "start": "1944-01-31",
+    "end": "1944-03-26"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q931676",
+    "wikipedia": {
+      "en": "Maquis des Glières"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maquis_des_Glières",
+      "title": "Wikipedia (en): Maquis des Glières"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.3339, 45.965],
+      "name": {
+        "de": "Hochebene von Glières, Frankreich",
+        "en": "Glières Plateau, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:free-france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wer im besetzten Frankreich nicht zur Zwangsarbeit nach Deutschland wollte, ging in die Berge. Auf der Hochebene von Glières sammelten sich Anfang 1944 etwa 450 Männer, Franzosen und spanische Flüchtlinge. Britische Flugzeuge warfen dort nachts etwa 300 Behälter mit Waffen ab.\n\nZuerst belagerte sie die Polizei der Vichy-Regierung, dann die französische Miliz. Beide kamen nicht hinauf. Am 26. März griffen deutsche Soldaten an, mehr als 4000 standen bereit, mit Geschützen und Flugzeugen.\n\nIn der Nacht befahl Hauptmann Anjot den Rückzug. In den Tagen danach wurden er, fast alle Offiziere und etwa 120 seiner Männer getötet. Manche hatte man vorher gefoltert.",
+        "en": "Those in occupied France who did not want to go to Germany as forced labourers went to the mountains. In early 1944 about 450 men gathered on the Glières Plateau, Frenchmen and Spanish refugees. At night British aircraft dropped about 300 containers of weapons there.\n\nFirst the police of the Vichy government besieged them, then the French Milice. Neither got up there. On 26 March German soldiers attacked. More than 4,000 stood ready, with guns and aircraft.\n\nDuring the night Captain Anjot ordered the retreat. In the days that followed he, almost all the officers and about 120 of his men were killed. Some had been tortured first."
+      },
+      "significance": {
+        "de": "Militärisch war es eine Niederlage. Doch ganz Frankreich hörte davon, dass Franzosen wieder kämpften.",
+        "en": "In military terms it was a defeat. But all of France heard that Frenchmen were fighting again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Monument des Glières2.jpg",
+        "caption": {
+          "de": "Die Hochfläche von Glières mit dem Denkmal der Résistance, 2007.",
+          "en": "The Glières plateau with the memorial to the Resistance, 2007."
+        },
+        "credit": "Yann Forget",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:free-france",
+        "best": 450,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:free-france",
+        "best": 121,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kampf getötet, erschossen oder verschleppt.",
+          "en": "Killed in the fighting, shot or deported."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

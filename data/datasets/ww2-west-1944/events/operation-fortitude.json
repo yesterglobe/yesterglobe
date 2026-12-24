@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-fortitude",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Armee, die es nicht gab",
+    "en": "The army that did not exist"
+  },
+  "summary": {
+    "de": "Falsche Funksprüche, falsche Agenten, ein echter General: Die Alliierten machen Hitler glauben, dass sie bei Calais landen. Es wirkt wochenlang.",
+    "en": "False radio messages, false agents, a real general: the Allies make Hitler believe that they will land near Calais. It works for weeks."
+  },
+  "time": {
+    "start": "1944-02",
+    "end": "1944-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1057207",
+    "wikipedia": {
+      "de": "Operation Fortitude",
+      "en": "Operation Fortitude"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Fortitude",
+      "title": "Wikipedia (en): Operation Fortitude"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.3089, 51.1279],
+      "name": {
+        "de": "Dover, England",
+        "en": "Dover, England"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Dass die Alliierten kommen würden, wusste jeder. Nur wo und wann, durfte niemand wissen. Am kürzesten war der Weg von Dover nach Calais. Also sollten die Deutschen glauben, dort komme der Angriff.\n\nFunker schickten Meldungen für eine große Armee, die nur auf dem Papier stand. Ihr Befehlshaber war angeblich George Patton. Der Spanier Juan Pujol, genannt „Garbo“, berichtete nach Deutschland. Er hatte 27 Mitarbeiter erfunden. Berlin vertraute ihm so sehr, dass es ihm das Eiserne Kreuz verlieh. Die Briten gaben ihm auch einen Orden.\n\nSogar nach der Landung in der Normandie warteten deutsche Truppen bei Calais auf den „richtigen“ Angriff.",
+        "en": "Everyone knew that the Allies would come. Only where and when had to remain secret. The shortest way was from Dover to Calais. So the Germans were to believe that the attack would come there.\n\nRadio operators sent messages for a large army that existed only on paper. Its commander was said to be George Patton. The Spaniard Juan Pujol, called “Garbo”, reported to Germany. He had invented 27 helpers. Berlin trusted him so much that it gave him the Iron Cross. The British gave him a medal too.\n\nEven after the landing in Normandy German troops waited near Calais for the “real” attack."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "DecoyLCT.jpg",
+        "caption": {
+          "de": "Landungsboote, die keine sind: Attrappen in einem Hafen im Südosten Englands, 1944.",
+          "en": "Landing craft that are none: dummies in a harbour in south-east England, 1944."
+        },
+        "credit": "War Office",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Joan pujol garcia.jpg",
+        "caption": {
+          "de": "Juan Pujol García, der Doppelagent „Garbo“.",
+          "en": "Juan Pujol García, the double agent “Garbo”."
+        },
+        "credit": "MI5",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

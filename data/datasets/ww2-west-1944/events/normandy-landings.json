@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:normandy-landings",
+  "kind": "event.battle",
+  "title": {
+    "de": "D-Day: Die Landung in der Normandie",
+    "en": "D-Day: The landing in Normandy"
+  },
+  "summary": {
+    "de": "D-Day, der 6. Juni 1944: Fast 7000 Schiffe bringen Soldaten aus vielen Ländern über den Kanal. Am Abend halten sie fünf Abschnitte der Küste.",
+    "en": "D-Day, 6 June 1944: almost 7,000 vessels bring soldiers from many countries across the Channel. By evening they hold five stretches of the coast."
+  },
+  "time": "1944-06-06",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16470",
+    "wikipedia": {
+      "de": "Operation Neptune",
+      "en": "Normandy landings"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Normandy_landings",
+      "title": "Wikipedia (en): Normandy landings"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-8.html",
+      "title": "Gordon A. Harrison: Cross-Channel Attack, 1951",
+      "locator": "ch. 8"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-5.html",
+      "title": "C. P. Stacey: The Victory Campaign, 1960",
+      "locator": "ch. 5"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.85, 49.42],
+      "name": {
+        "de": "Küste der Normandie, Frankreich",
+        "en": "Coast of Normandy, France"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eigentlich sollte es am 5. Juni losgehen. Wegen des Sturms verschob der Befehlshaber Dwight D. Eisenhower den Angriff um einen Tag. Dann sagte ihm sein Meteorologe James Stagg eine kurze Besserung voraus. Eisenhower entschied: Wir fahren.\n\nKurz nach Mitternacht sprangen Fallschirmjäger ab. Um halb sieben am Morgen gingen die ersten Boote an Land, an fünf Stränden auf 80 Kilometern Küste. Die Alliierten nannten sie Utah, Omaha, Gold, Juno und Sword. Überall lagen Minen, Pfähle und Stacheldraht.\n\nKeine Truppe erreichte an diesem Tag ihr Ziel. Bayeux und Caen blieben zunächst deutsch. Aber die Alliierten waren an Land. In vielen Ländern heißt der Tag bis heute D-Day.",
+        "en": "It was meant to begin on 5 June. Because of the storm the commander Dwight D. Eisenhower put off the attack by a day. Then his meteorologist James Stagg told him that the weather would improve for a short time. Eisenhower decided to go.\n\nShortly after midnight paratroopers jumped. At half past six in the morning the first boats reached land, on five beaches along 80 kilometres of coast. The Allies called them Utah, Omaha, Gold, Juno and Sword. There were mines, stakes and barbed wire everywhere.\n\nNo force reached its goal that day. Bayeux and Caen stayed German at first. But the Allies were ashore. To this day it is known as D-Day."
+      },
+      "significance": {
+        "de": "Seit 1940 hatte Deutschland Westeuropa besetzt. Jetzt begann dort die Befreiung.",
+        "en": "Germany had occupied Western Europe since 1940. Now its liberation began."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Canada JunoBeach 1 RCNCOMMANDO.jpg",
+        "caption": {
+          "de": "Kanadische Soldaten auf dem Weg zum Abschnitt Juno, 6. Juni 1944.",
+          "en": "Canadian soldiers on the way to Juno Beach, 6 June 1944."
+        },
+        "credit": "National Archives of Canada",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Normandy American Cemetery and Memorial, June 2012.jpg",
+        "caption": {
+          "de": "Der amerikanische Soldatenfriedhof über dem Strand von Omaha, 2012.",
+          "en": "The American military cemetery above Omaha Beach, 2012."
+        },
+        "credit": "Peter K Burian",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 4414,
+        "note": {
+          "de": "Namentlich bekannte Tote der Alliierten an diesem Tag.",
+          "en": "Allied dead of that day whose names are known."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "low": 4000,
+        "high": 9000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

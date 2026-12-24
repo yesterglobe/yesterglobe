@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:omaha-beach",
+  "kind": "event.battle",
+  "title": {
+    "de": "Omaha Beach",
+    "en": "Omaha Beach"
+  },
+  "summary": {
+    "de": "Die Bomben haben die Bunker verfehlt, die Panzer sind im Meer versunken. Stundenlang liegen die Amerikaner am Strand unter Feuer.",
+    "en": "The bombs have missed the bunkers, the tanks have sunk in the sea. For hours the Americans lie under fire on the beach."
+  },
+  "time": "1944-06-06",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q464257",
+    "wikipedia": {
+      "de": "Omaha Beach",
+      "en": "Omaha Beach"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Omaha_Beach",
+      "title": "Wikipedia (en): Omaha Beach"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-8.html",
+      "title": "Gordon A. Harrison: Cross-Channel Attack, 1951",
+      "locator": "ch. 8"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.88, 49.375],
+      "name": {
+        "de": "Zwischen Vierville und Colleville, Frankreich",
+        "en": "Between Vierville and Colleville, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hinter dem Strand steigt ein steiler Hang auf. Oben saßen die Deutschen in Bunkern, mit Blick auf jeden Meter Sand. Vor dem östlichen Teil sanken 27 von 29 Schwimmpanzern in den hohen Wellen.\n\nUm halb sieben fielen die Rampen der ersten Boote. In manchen Kompanien war nach Minuten die Hälfte der Männer tot oder verwundet. Wer lebte, lag hinter den Hindernissen im Wasser. Pioniere sprengten Lücken in die Sperren, während auf sie geschossen wurde.\n\nAm Vormittag kletterten kleine Gruppen zwischen den Bunkern den Hang hinauf. Zerstörer fuhren dicht an das Ufer und schossen über ihre Köpfe. Bis zum Abend waren 34.000 Mann an Land.",
+        "en": "Behind the beach a steep slope rises. At the top the Germans sat in bunkers, with a view of every metre of sand. Off the eastern part 27 of 29 swimming tanks sank in the high waves.\n\nAt half past six the ramps of the first boats fell. In some companies half the men were dead or wounded within minutes. Those who lived lay in the water behind the obstacles. Engineers blew gaps in them while they were being shot at.\n\nIn the course of the morning small groups climbed the slope between the bunkers. Destroyers came close to the shore and fired over their heads. By evening 34,000 men were ashore."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Into the Jaws of Death 23-0455M edit.jpg",
+        "caption": {
+          "de": "Soldaten der 1. US-Infanteriedivision waten an Land, 6. Juni 1944.",
+          "en": "Soldiers of the US 1st Infantry Division wade ashore, 6 June 1944."
+        },
+        "credit": "Robert F. Sargent, U.S. Coast Guard",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Approaching Omaha.jpg",
+        "caption": {
+          "de": "Vor der Klappe des Landungsbootes, kurz vor dem Strand.",
+          "en": "Behind the ramp of the landing craft, shortly before the beach."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 2400,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 1200,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:normandy-landings"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:pointe-du-hoc",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kampf um die Pointe du Hoc",
+    "en": "The fight for Pointe du Hoc"
+  },
+  "summary": {
+    "de": "225 Amerikaner klettern an Seilen eine 35 Meter hohe Steilküste hinauf, um Kanonen auszuschalten. Oben sind die Bunker leer.",
+    "en": "225 Americans climb a cliff 35 metres high on ropes to knock out guns. At the top the bunkers are empty."
+  },
+  "time": {
+    "start": "1944-06-06",
+    "end": "1944-06-08"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q284649",
+    "wikipedia": {
+      "de": "Pointe du Hoc",
+      "en": "Pointe du Hoc"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pointe_du_Hoc",
+      "title": "Wikipedia (en): Pointe du Hoc"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.9889, 49.3958],
+      "name": {
+        "de": "Pointe du Hoc, Frankreich",
+        "en": "Pointe du Hoc, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen den Stränden Utah und Omaha ragt eine Felsnase ins Meer. Dort hatten die Deutschen sechs schwere Geschütze aufgestellt, die beide Strände erreichen konnten.\n\nAm 6. Juni landeten Ranger unter James Earl Rudder am Fuß der Klippe. Mit Seilen, Leitern und Wurfankern kletterten sie hinauf, während von oben geschossen wurde. Die Geschütze waren fort. Zwei Patrouillen fanden fünf davon in der Nähe und machten sie unbrauchbar.\n\nZwei Tage lang wehrten die Ranger Gegenangriffe ab. Als Hilfe kam, konnten noch etwa 90 von ihnen kämpfen.",
+        "en": "Between the beaches Utah and Omaha a rocky point juts into the sea. The Germans had placed six heavy guns there that could reach both beaches.\n\nOn 6 June Rangers under James Earl Rudder landed at the foot of the cliff. With ropes, ladders and grapnels they climbed up while they were shot at from above. The guns were gone. Two patrols found five of them nearby and made them useless.\n\nFor two days the Rangers beat off counterattacks. When help arrived, about 90 of them were still able to fight."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rangers-pointe-du-hoc.jpg",
+        "caption": {
+          "de": "Rangers zeigen nach dem Kampf die Leitern, auf denen sie hinaufgestiegen sind.",
+          "en": "After the fight Rangers show the ladders they climbed."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 77
+      },
+      {
+        "measure": "strength",
+        "of": "state:united-states",
+        "best": 225
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:normandy-landings"
+      }
+    ]
+  }
+}

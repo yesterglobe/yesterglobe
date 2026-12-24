@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:putten-raid",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Männer von Putten",
+    "en": "The men of Putten"
+  },
+  "summary": {
+    "de": "Nach einem Anschlag auf ein deutsches Auto verschleppt die Wehrmacht fast alle Männer eines niederländischen Dorfes. 48 kommen zurück.",
+    "en": "After an attack on a German car the Wehrmacht deports almost all the men of a Dutch village. 48 come back."
+  },
+  "time": {
+    "start": "1944-10-01",
+    "end": "1944-10-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q572305",
+    "wikipedia": {
+      "de": "Fall Putten",
+      "en": "Putten raid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Putten_raid",
+      "title": "Wikipedia (en): Putten raid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.6081, 52.2592],
+      "name": {
+        "de": "Putten, Niederlande",
+        "en": "Putten, the Netherlands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 1. Oktober 1944 beschossen Widerstandskämpfer bei Putten ein Auto der Wehrmacht. General Friedrich Christiansen befahl Rache.\n\nSoldaten umstellten das Dorf. Die Frauen mussten in die Kirche, die Männer in die Schule. Mehr als hundert Häuser brannten. Am nächsten Tag kamen 661 Männer in das Lager Amersfoort, 602 davon später in das Konzentrationslager Neuengamme und seine Außenlager.\n\nDie meisten starben an Hunger, Krankheiten und schwerer Arbeit. 48 kehrten nach dem Krieg heim, fünf von ihnen starben kurz danach.",
+        "en": "On the night of 30 September 1944 Resistance fighters near Putten shot at a car of the Wehrmacht. General Friedrich Christiansen ordered revenge.\n\nSoldiers surrounded the village. The women had to go to the church, the men to the school. More than a hundred houses burned. On the next day 661 men were taken to the camp at Amersfoort, 602 of them later to the concentration camp at Neuengamme and its subcamps.\n\nMost of them died of hunger, disease and hard labour. 48 returned home after the war, five of them died soon afterwards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "VrouwtjevanPutten.jpg",
+        "caption": {
+          "de": "Das Denkmal in Putten, 2006: eine Frau, die auf ihren Mann wartet.",
+          "en": "The memorial in Putten, 2006: a woman waiting for her husband."
+        },
+        "credit": "Eve",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:netherlands",
+        "best": 553,
+        "note": {
+          "de": "552 Männer und eine Frau.",
+          "en": "552 men and one woman."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

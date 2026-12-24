@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:dutch-hunger-winter",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Hungerwinter",
+    "en": "The Hunger Winter"
+  },
+  "summary": {
+    "de": "Im Westen der Niederlande gibt es kaum noch zu essen. Menschen kochen Tulpenzwiebeln. Etwa 20.000 verhungern, bevor das Land befreit ist.",
+    "en": "In the west of the Netherlands there is hardly anything left to eat. People cook tulip bulbs. About 20,000 starve before the country is free."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "end": "1945-05-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2562594",
+    "wikipedia": {
+      "de": "Hongerwinter",
+      "en": "Dutch famine of 1944–1945"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dutch_famine_of_1944–1945",
+      "title": "Wikipedia (en): Dutch famine of 1944–1945"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Spoorwegstaking_van_1944",
+      "title": "Wikipedia (nl): Spoorwegstaking van 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.9041, 52.3676],
+      "name": {
+        "de": "Westen der Niederlande",
+        "en": "West of the Netherlands"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 17. September 1944, dem Tag der Landung bei Arnheim, rief die Regierung in London die Eisenbahner zum Streik auf. 30.000 legten die Arbeit nieder. Sie sollten den Deutschen schaden und dachten, die Befreiung sei nah.\n\nZur Strafe ließen die Besatzer keine Lebensmittel mehr in den Westen. Im November hoben sie das Verbot auf. Aber es fuhren keine Züge, es fehlte Kohle, und der Winter wurde hart. Im November gab es noch 1000 Kalorien am Tag, später weniger.\n\nTausende zogen mit Fahrrädern und Kinderwagen über das Land und tauschten Schmuck und Bettwäsche gegen Kartoffeln. Am schlimmsten traf es die Alten. Ende April 1945 warfen alliierte Flugzeuge endlich Lebensmittel ab.",
+        "en": "On 17 September 1944, the day of the landing at Arnhem, the government in London called on the railway workers to strike. 30,000 stopped work. They were to harm the Germans and thought that liberation was near.\n\nAs punishment the occupiers let no more food into the west. In November they lifted the ban. But no trains ran, there was no coal, and the winter was hard. In November there were still 1,000 calories a day, later fewer.\n\nThousands went across the country with bicycles and prams and traded jewellery and bed linen for potatoes. Old people suffered most. At the end of April 1945 Allied aircraft finally dropped food."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mensen rapen houtblokjes tussen tramrails.jpg",
+        "caption": {
+          "de": "Menschen reißen die Holzklötze zwischen den Straßenbahnschienen heraus, um zu heizen, Winter 1944/45.",
+          "en": "People take the wooden blocks from between the tram rails for heating, winter of 1944/45."
+        },
+        "credit": "Anefo",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Twee deelnemers aan de hongertochten tijdens de hongerwinter.jpg",
+        "caption": {
+          "de": "Zwei Menschen auf dem Weg aufs Land, um etwas zu essen zu finden, Winter 1944/45.",
+          "en": "Two people on the way to the countryside to find something to eat, winter of 1944/45."
+        },
+        "credit": "Anefo",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:netherlands",
+        "best": 20000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -22,9 +22,10 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **The rest of the Second World War**, campaign by campaign. Done: Poland 1939, for 1940 Norway, the
       west, the air war over Britain and Italy in Africa and Greece, and for 1941 the Balkans and Crete, the
       war in North Africa until its end in May 1943, the war in the Pacific from Pearl Harbor to Guadalcanal and
-      New Guinea in February 1943, the war in the East from June 1941 until January 1945, and Italy, Greece and
-      Yugoslavia from May 1943 until January 1944. Next: 1944 in France, Italy and Greece, then 1945. China needs
-      fronts of its own: the yearly borders show the land that Japan held there only roughly
+      New Guinea in February 1943, the war in the East from June 1941 until January 1945, Italy, Greece and
+      Yugoslavia from May 1943 until January 1944, and the west from Normandy to the Ardennes in 1944. Next: 1944
+      in Italy and Greece, then 1945. China needs fronts of its own: the yearly borders show the land that Japan
+      held there only roughly
 - [ ] **The history of the Americas**. Told in four parts until 1877: before and after Columbus until 1600, the
       colonies, the slave trade and independence until 1783, the way west until 1860, and the Civil War with its
       fronts and what came after it. The time since then is still missing

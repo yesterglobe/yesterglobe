@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-cherbourg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der zerstörte Hafen von Cherbourg",
+    "en": "The wrecked port of Cherbourg"
+  },
+  "summary": {
+    "de": "Die Alliierten brauchen einen großen Hafen. Nach drei Wochen haben sie Cherbourg. Aber die Deutschen haben dort alles gesprengt und vermint.",
+    "en": "The Allies need a large port. After three weeks they have Cherbourg. But the Germans have blown up and mined everything there."
+  },
+  "time": {
+    "start": "1944-06-22",
+    "end": "1944-06-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q516202",
+    "wikipedia": {
+      "de": "Schlacht um Cherbourg",
+      "en": "Battle of Cherbourg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cherbourg",
+      "title": "Wikipedia (en): Battle of Cherbourg"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-10.html",
+      "title": "Gordon A. Harrison: Cross-Channel Attack, 1951",
+      "locator": "ch. 10"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.62, 49.64],
+      "name": {
+        "de": "Cherbourg, Frankreich",
+        "en": "Cherbourg, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ohne Hafen konnte die Armee in der Normandie nicht wachsen. Deshalb stießen amerikanische Divisionen zuerst nach Westen durch, dann nach Norden. Mitte Juni war die Halbinsel abgeschnitten.\n\nIn Cherbourg hatte General Karl-Wilhelm von Schlieben noch 21.000 Mann, viele davon Matrosen und Arbeiter. Hitler verlangte Kampf bis zum Letzten. Am 26. Juni gab von Schlieben auf, drei Tage später das Arsenal am Hafen.\n\nVorher hatten Sprengkommandos Kräne, Kais und Becken zerstört. Überall lagen Minen. Erst Ende Juli konnten die ersten Schiffe anlegen.",
+        "en": "Without a port the army in Normandy could not grow. So American divisions first pushed west, then north. By mid-June the peninsula was cut off.\n\nIn Cherbourg General Karl-Wilhelm von Schlieben still had 21,000 men, many of them sailors and labourers. Hitler demanded that they fight to the last. On 26 June von Schlieben gave up, three days later the arsenal at the port did.\n\nBefore that, demolition squads had destroyed cranes, quays and docks. There were mines everywhere. Only in late July could the first ships use the port."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cherbourg1944-Combat avParis.jpg",
+        "caption": {
+          "de": "Straßenkampf in Cherbourg, Juni 1944.",
+          "en": "Street fighting in Cherbourg, June 1944."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Liberation de Cherbourg le maire felicite les americains.jpg",
+        "caption": {
+          "de": "Der Bürgermeister dankt General Collins, 27. Juni 1944.",
+          "en": "The mayor thanks General Collins, 27 June 1944."
+        },
+        "credit": "Office of War Information",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

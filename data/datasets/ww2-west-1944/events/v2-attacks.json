@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:v2-attacks",
+  "kind": "event.bombing",
+  "title": {
+    "de": "V2: Die Rakete, die man nicht hört",
+    "en": "V-2: The rocket you cannot hear"
+  },
+  "summary": {
+    "de": "Die V2 ist schneller als der Schall. Erst kommt die Explosion, dann das Geräusch. Gegen sie gibt es keine Abwehr und keine Warnung.",
+    "en": "The V-2 is faster than sound. First comes the explosion, then the noise. There is no defence against it and no warning."
+  },
+  "time": {
+    "start": "1944-09-08",
+    "end": "1945-03-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/V-2_rocket",
+      "title": "Wikipedia (en): V-2 rocket"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wernher_von_Braun",
+      "title": "Wikipedia (en): Wernher von Braun"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.2689, 51.4838],
+      "name": {
+        "de": "Chiswick, London",
+        "en": "Chiswick, London"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 8. September 1944 um 18:43 Uhr zerriss eine Explosion die Staveley Road in London. Drei Menschen starben, einer war ein dreijähriges Kind. Die Behörden redeten von einer Gasleitung. In Wahrheit hatte in Den Haag die erste V2 für London abgehoben.\n\nMehr als 3000 dieser Raketen flogen bis März 1945, die meisten nach Antwerpen und London. Am 16. Dezember traf eine in Antwerpen das volle Kino Rex: 567 Tote.\n\nGebaut wurde die V2 von Gefangenen des Lagers Mittelbau-Dora, in Stollen unter der Erde. Dabei starben mehr Menschen als durch die Raketen selbst.",
+        "en": "On 8 September 1944 at 6:43 in the evening an explosion tore up Staveley Road in London. Three people died, one was a child of three. The authorities talked of a gas main. In fact the first V-2 for London had taken off in The Hague.\n\nMore than 3,000 of these rockets flew until March 1945, most of them to Antwerp and London. On 16 December one hit the crowded Rex cinema in Antwerp: 567 dead.\n\nThe V-2 was built by prisoners of the Mittelbau-Dora camp, in tunnels under the ground. More people died there than through the rockets themselves."
+      },
+      "significance": {
+        "de": "Wernher von Braun, der sie mit entwickelte, baute später in den USA Raketen für den Flug zum Mond.",
+        "en": "Wernher von Braun, who helped to develop it, later built rockets for the flight to the Moon in the United States."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Damage Caused by V2 Rocket Attacks in Britain, 1945 HU88803.jpg",
+        "caption": {
+          "de": "Von einer V2 zerstörte Wohnhäuser im Osten Londons, 1945.",
+          "en": "Flats in the East End of London destroyed by a V-2, 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 141-1880, Peenemünde, Start einer V2.jpg",
+        "caption": {
+          "de": "Probestart einer V2 in Peenemünde, Juni 1943.",
+          "en": "Test launch of a V-2 at Peenemünde, June 1943."
+        },
+        "credit": "Bundesarchiv, Bild 141-1880",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 9000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Durch die Raketen, Zivilisten und Soldaten.",
+          "en": "Killed by the rockets, civilians and soldiers."
+        }
+      },
+      {
+        "measure": "victims",
+        "best": 12000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Häftlinge und Zwangsarbeiter, die beim Bau starben.",
+          "en": "Prisoners and forced labourers who died building them."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

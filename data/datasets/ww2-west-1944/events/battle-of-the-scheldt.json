@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-scheldt",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht an der Schelde",
+    "en": "The Battle of the Scheldt"
+  },
+  "summary": {
+    "de": "Kanadier kämpfen fünf Wochen lang in überfluteten Wiesen, damit Schiffe nach Antwerpen fahren können. Britische Bomben brechen einen Deich.",
+    "en": "For five weeks Canadians fight in flooded meadows so that ships can sail to Antwerp. British bombs break a sea dyke."
+  },
+  "time": {
+    "start": "1944-10-02",
+    "end": "1944-11-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q697022",
+    "wikipedia": {
+      "de": "Schlacht an der Scheldemündung",
+      "en": "Battle of the Scheldt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Scheldt",
+      "title": "Wikipedia (en): Battle of the Scheldt"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inundation_of_Walcheren",
+      "title": "Wikipedia (en): Inundation of Walcheren"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-16.html",
+      "title": "C. P. Stacey: The Victory Campaign, 1960",
+      "locator": "ch. 16"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.52, 51.5],
+      "name": {
+        "de": "Walcheren und Schelde-Mündung, Niederlande",
+        "en": "Walcheren and the mouth of the Scheldt, the Netherlands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Antwerpen war seit September befreit, aber die Geschütze an der Schelde sperrten den Weg. Die 1. Kanadische Armee sollte die Ufer nehmen, Deich für Deich, oft bis zur Brust im Wasser.\n\nDie Insel Walcheren liegt tiefer als das Meer. Um sie unter Wasser zu setzen, zerbombten die Alliierten am 3. Oktober 1944 den Deich bei Westkapelle. Dabei starben 152 Einwohner. Zweimal am Tag strömte nun die Flut hinein, ein Jahr lang.\n\nAm 1. November landeten Truppen von See her. Am 8. war alles vorbei. Nachdem die Minen geräumt waren, lief am 28. November der erste große Geleitzug in Antwerpen ein.",
+        "en": "Antwerp had been free since September, but the guns along the Scheldt blocked the way. The First Canadian Army was to take the banks, dyke by dyke, often up to their chests in water.\n\nThe island of Walcheren lies below sea level. To flood it, the Allies bombed the dyke at Westkapelle on 3 October 1944. 152 inhabitants died. Twice a day the tide now poured in, for a year.\n\nOn 1 November troops landed from the sea. On 8 November it was all over. After the mines had been cleared, the first large convoy entered Antwerp on 28 November."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Alligators passing Terrepin amphibious vehicles.jpg",
+        "caption": {
+          "de": "Kanadische Schwimmpanzer an der Schelde bei Terneuzen, 13. Oktober 1944.",
+          "en": "Canadian amphibious vehicles on the Scheldt near Terneuzen, 13 October 1944."
+        },
+        "credit": "Donald I. Grant, Library and Archives Canada",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "De gebombardeerde dijk bij Westkapelle.jpg",
+        "caption": {
+          "de": "Der zerbombte Deich von Westkapelle aus der Luft, 14. Oktober 1944.",
+          "en": "The bombed dyke of Westkapelle from the air, 14 October 1944."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 20873,
+        "note": {
+          "de": "Alliierte, davon 6367 Kanadier.",
+          "en": "Allied, 6,367 of them Canadian."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:paratroopers-to-arnhem",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von England nach Arnheim",
+    "en": "From England to Arnhem"
+  },
+  "summary": {
+    "de": "Am Sonntagmittag ziehen lange Reihen von Flugzeugen über die Nordsee. Die Landeplätze liegen weit von der Brücke entfernt, die sie erobern sollen.",
+    "en": "At noon on Sunday long lines of aircraft cross the North Sea. The landing zones are a long way from the bridge they are to take."
+  },
+  "time": {
+    "start": "1944-09-17",
+    "end": "1944-09-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 6, p. 136"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Arnhem",
+      "title": "Wikipedia (en): Battle of Arnhem"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Market_Garden",
+      "title": "Wikipedia (en): Operation Market Garden"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "air",
+      "path": [
+        {
+          "t": "1944-09-17T11:00+02:00",
+          "at": [-1.5, 51.7],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html",
+              "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+              "locator": "ch. 6, p. 136"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-09-17T12:45+02:00",
+          "at": [3.8, 51.75],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-6.html",
+              "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+              "locator": "ch. 6, p. 129"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-09-17T14:00+02:00",
+          "at": [5.79, 52.0],
+          "place": "Wolfheze",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Arnhem",
+              "title": "Wikipedia (en): Battle of Arnhem"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:market-garden"
+      }
+    ]
+  }
+}

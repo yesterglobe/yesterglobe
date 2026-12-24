@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:natzweiler-struthof",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Natzweiler: Das leere Lager in den Vogesen",
+    "en": "Natzweiler: The empty camp in the Vosges"
+  },
+  "summary": {
+    "de": "Im Elsass finden Soldaten ein Konzentrationslager. Die Häftlinge sind fort. Etwa 22.000 Menschen starben hier und in den Außenlagern.",
+    "en": "In Alsace soldiers find a concentration camp. The prisoners are gone. About 22,000 people died here and in its subcamps."
+  },
+  "time": "1944-11-23",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Natzweiler-Struthof_concentration_camp",
+      "title": "Wikipedia (en): Natzweiler-Struthof concentration camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.2544, 48.4547],
+      "name": {
+        "de": "Natzweiler, Elsass",
+        "en": "Natzweiler, Alsace"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Natzweiler-Struthof lag auf einem Berg im Elsass, neben einem Steinbruch. Hierher brachte die SS vor allem Widerstandskämpfer aus Frankreich, Norwegen, Polen, der Sowjetunion und den Niederlanden. Viele starben an der Arbeit, an Hunger und Kälte.\n\nIn einer Gaskammer ermordete die SS 86 Juden, die sie eigens aus Auschwitz geholt hatte. Der Anatom August Hirt wollte ihre Skelette ausstellen.\n\nIm September 1944 brachte die SS die Häftlinge nach Dachau und in andere Lager. Als die Alliierten am 23. November kamen, waren die Baracken leer.",
+        "en": "Natzweiler-Struthof lay on a mountain in Alsace, next to a quarry. The SS brought mostly Resistance fighters here, from France, Norway, Poland, the Soviet Union and the Netherlands. Many died of the work, of hunger and cold.\n\nIn a gas chamber the SS murdered 86 Jews whom it had brought from Auschwitz for this purpose. The anatomist August Hirt wanted to put their skeletons on display.\n\nIn September 1944 the SS took the prisoners to Dachau and other camps. When the Allies came on 23 November, the barracks were empty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gate of Natzweiler-Struthof concentration camp after liberation.jpg",
+        "caption": {
+          "de": "Männer der Résistance bewachen das Tor des leeren Lagers, 2. Dezember 1944.",
+          "en": "Men of the Resistance guard the gate of the empty camp, 2 December 1944."
+        },
+        "credit": "Emanuel Greenhaus, U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Overview Struthof Conc Camp DSC 0367.jpg",
+        "caption": {
+          "de": "Das Gelände heute: eine Gedenkstätte am Hang, 2010.",
+          "en": "The site today: a memorial on a hillside, 2010."
+        },
+        "credit": "N0TABENE",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 22000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Hauptlager und in den Außenlagern, 1941 bis 1945.",
+          "en": "In the main camp and its subcamps, 1941 to 1945."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

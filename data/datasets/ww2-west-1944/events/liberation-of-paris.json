@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-paris",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Befreiung von Paris",
+    "en": "The liberation of Paris"
+  },
+  "summary": {
+    "de": "Erst streiken die Eisenbahner, dann die Polizei, dann steht die ganze Stadt auf. Sechs Tage später läuten alle Glocken.",
+    "en": "First the railway workers go on strike, then the police, then the whole city rises. Six days later all the bells ring."
+  },
+  "time": {
+    "start": "1944-08-19",
+    "end": "1944-08-25"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696835",
+    "wikipedia": {
+      "de": "Befreiung von Paris",
+      "en": "Liberation of Paris"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Paris",
+      "title": "Wikipedia (en): Liberation of Paris"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-29.html",
+      "title": "Martin Blumenson: Breakout and Pursuit, 1961",
+      "locator": "ch. 29"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3522, 48.8566],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eigentlich wollten die Alliierten an Paris vorbeifahren. Doch am 19. August 1944 besetzten Pariser Polizisten ihre Präfektur, und in den Straßen wuchsen Barrikaden. Hitler befahl, die Brücken und die ganze Stadt zu zerstören. Der deutsche Befehlshaber Dietrich von Choltitz führte das nicht aus.\n\nGeneral Philippe Leclerc fuhr gegen seinen Befehl los. Am Abend des 24. August erreichte eine erste Kompanie das Rathaus. Die meisten ihrer Männer waren Spanier, die schon gegen Franco gekämpft hatten. Kirchenglocken läuteten in der ganzen Stadt.\n\nAm nächsten Tag ergab sich Choltitz. Charles de Gaulle rief vom Rathaus: Paris hat sich selbst befreit. Schwarze Soldaten hatte man vorher aus Leclercs Division genommen. Amerikaner und Briten wollten eine weiße Truppe in Paris sehen.",
+        "en": "In fact the Allies had wanted to drive past Paris. But on 19 August 1944 Paris policemen occupied their headquarters, and barricades grew in the streets. Hitler ordered the bridges and the whole city to be destroyed. The German commander Dietrich von Choltitz did not carry this out.\n\nGeneral Philippe Leclerc set off against his orders. On the evening of 24 August a first company reached the city hall. Most of its men were Spaniards who had already fought against Franco. Church bells rang all over the city.\n\nOn the next day Choltitz surrendered. At the city hall Charles de Gaulle declared that Paris had freed itself. Black soldiers had been taken out of Leclerc’s division beforehand. The Americans and the British wanted to see a white force in Paris."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Crowds of French patriots line the Champs Elysees-edit2.jpg",
+        "caption": {
+          "de": "Leclercs Panzer auf den Champs-Élysées, 26. August 1944.",
+          "en": "Leclerc’s tanks on the Champs-Élysées, 26 August 1944."
+        },
+        "credit": "Jack Downey, U.S. Office of War Information",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The Liberation of Paris, 25 - 26 August 1944 HU66477.jpg",
+        "caption": {
+          "de": "De Gaulle geht zu Fuß vom Triumphbogen zur Kathedrale Notre-Dame.",
+          "en": "De Gaulle walks from the Arc de Triomphe to Notre-Dame."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

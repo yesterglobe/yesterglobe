@@ -28,7 +28,12 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'ww2:november-pogroms': ['en'],
   'ww2:operation-reinhard': ['de', 'en'],
   'ww2:papuan-carriers': ['en'],
-  // The article is about more than the event, or about something next to it.
+  'ww2:atlantic-pockets': ['de'],
+  'ww2:putten-raid': ['de'],
+  'ww2:sigmaringen': ['de'],
+  'ww2:women-shorn-in-public': ['en'],
+  // The article is about more than the event, or about something next to it. Or our title already has
+  // the name that most people know.
   'americas:andersonville': ['de'],
   'americas:black-loyalists-leave-new-york': ['en'],
   'americas:chaco-canyon': ['de', 'en'],
@@ -62,7 +67,9 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'ww2:liberation-of-lviv': ['de', 'en'],
   'ww2:liberation-of-oryol-and-belgorod': ['de', 'en'],
   'ww2:massacre-of-klooga': ['de', 'en'],
+  'ww2:normandy-landings': ['de', 'en'],
   'ww2:occupation-of-prague': ['en'],
+  'ww2:pegasus-bridge': ['en'],
   'ww2:saar-offensive': ['de'],
   'ww2:sinking-of-the-athenia': ['en'],
   'ww2:sinking-of-the-elli': ['en'],

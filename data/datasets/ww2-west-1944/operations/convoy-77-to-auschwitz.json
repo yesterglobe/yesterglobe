@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoy-77-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Zug aus Drancy nach Auschwitz",
+    "en": "The train from Drancy to Auschwitz"
+  },
+  "summary": {
+    "de": "1309 Menschen, zusammengedrängt in Viehwagen, drei Tage und drei Nächte lang. Auf der Karte ist nur die Richtung gezeigt.",
+    "en": "1,309 people crammed into cattle cars, for three days and three nights. The map shows only the direction."
+  },
+  "time": {
+    "start": "1944-07-31",
+    "end": "1944-08-03"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Convoi_n°_77_du_31_juillet_1944",
+      "title": "Wikipedia (fr): Convoi n° 77 du 31 juillet 1944"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-07-31T12:00+02:00",
+          "at": [2.4397, 48.9106],
+          "place": "Bobigny",
+          "sources": [
+            {
+              "url": "https://fr.wikipedia.org/wiki/Convoi_n°_77_du_31_juillet_1944",
+              "title": "Wikipedia (fr): Convoi n° 77 du 31 juillet 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-03T23:00+02:00",
+          "at": [19.2033, 50.0344],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://fr.wikipedia.org/wiki/Convoi_n°_77_du_31_juillet_1944",
+              "title": "Wikipedia (fr): Convoi n° 77 du 31 juillet 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:convoy-77-from-drancy"
+      }
+    ]
+  }
+}

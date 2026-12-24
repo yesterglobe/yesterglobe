@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-metz",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Festung Metz",
+    "en": "The fortress of Metz"
+  },
+  "summary": {
+    "de": "Pattons Panzer stehen im September ohne Benzin vor Metz. Erst nach elf Wochen im Schlamm fällt die Stadt mit ihren alten Forts.",
+    "en": "In September Patton’s tanks stand outside Metz without petrol. Only after eleven weeks in the mud does the city with its old forts fall."
+  },
+  "time": {
+    "start": "1944-09-05",
+    "end": "1944-11-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1723307",
+    "wikipedia": {
+      "de": "Kampf um Metz",
+      "en": "Battle of Metz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Metz",
+      "title": "Wikipedia (en): Battle of Metz"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-6.html",
+      "title": "Hugh M. Cole: The Lorraine Campaign, 1950",
+      "locator": "ch. 6"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Lorraine/USA-E-Lorraine-9.html",
+      "title": "Hugh M. Cole: The Lorraine Campaign, 1950",
+      "locator": "ch. 9"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.1757, 49.1193],
+      "name": {
+        "de": "Metz, Frankreich",
+        "en": "Metz, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1870 hatten erst Deutsche, dann Franzosen um Metz herum Forts gebaut, tief in die Hügel hinein. Als die Amerikaner ohne Treibstoff halten mussten, gewann die Wehrmacht Zeit, sie zu besetzen.\n\nIm Oktober scheiterte ein Angriff auf das Fort Driant. Dann regnete es wochenlang, die Mosel trat über die Ufer. Im November ging General George Patton um die Stadt herum statt gegen die Forts.\n\nAm 22. November 1944 war Metz frei. In den Forts hielten einige Besatzungen noch drei Wochen aus, das letzte ergab sich am 13. Dezember.",
+        "en": "Since 1870 first Germans and then French had built forts around Metz, deep into the hills. When the Americans had to stop without fuel, the Wehrmacht won time to man them.\n\nIn October an attack on Fort Driant failed. Then it rained for weeks and the Moselle flooded its banks. In November General George Patton went around the city instead of against the forts.\n\nOn 22 November 1944 Metz was free. In the forts some garrisons held out for three more weeks. The last one surrendered on 13 December."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Metz1944-1.jpg",
+        "caption": {
+          "de": "Amerikanische Infanterie zieht in Metz ein, 18. November 1944.",
+          "en": "American infantry enters Metz, 18 November 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

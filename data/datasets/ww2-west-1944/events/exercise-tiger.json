@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:exercise-tiger",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Probe vor der Landung",
+    "en": "The rehearsal before the landing"
+  },
+  "summary": {
+    "de": "Vor der Küste Englands üben Amerikaner die Landung. Nachts kommen deutsche Schnellboote. 749 Männer sterben, und alle müssen schweigen.",
+    "en": "Off the coast of England Americans rehearse the landing. At night German torpedo boats come. 749 men die, and everyone must keep silent."
+  },
+  "time": "1944-04-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2748496",
+    "wikipedia": {
+      "de": "Exercise Tiger (1944)",
+      "en": "Exercise Tiger"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Exercise_Tiger",
+      "title": "Wikipedia (en): Exercise Tiger"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.05, 50.35],
+      "name": {
+        "de": "Lyme Bay, Ärmelkanal",
+        "en": "Lyme Bay, English Channel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Strand von Slapton in Südengland sah aus wie der Strand „Utah“ in der Normandie. Hier übten Tausende Amerikaner, wie man von Schiffen an Land geht.\n\nIn der Nacht zum 28. April 1944 fuhren acht große Landungsschiffe durch die Bucht, fast ohne Schutz. Ein Funkspruch, der sie warnen sollte, kam nicht an. Deutsche Schnellboote trafen sie mit Torpedos. Zwei Schiffe sanken. Viele Männer ertranken im kalten Wasser, manche trugen ihre Schwimmweste falsch.\n\nNiemand durfte darüber sprechen, denn die Landung stand bevor.",
+        "en": "The beach at Slapton in southern England looked like the beach “Utah” in Normandy. Here thousands of Americans practised going ashore from ships.\n\nOn the night of 28 April 1944 eight large landing ships passed through the bay, almost without protection. A radio message that should have warned them did not arrive. German torpedo boats hit them. Two ships sank. Many men drowned in the cold water, some had put on their lifebelts the wrong way.\n\nNobody was allowed to talk about it, because the landing was close."
+      },
+      "significance": {
+        "de": "Danach benutzten alle Schiffe dieselbe Funkfrequenz, und die Soldaten lernten, die Schwimmweste richtig anzulegen.",
+        "en": "After that all ships used the same radio frequency, and the soldiers learned to put on their lifebelts properly."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "D-Day rehearsal cph.3c32795.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten üben die Landung an einem englischen Strand, 25. April 1944.",
+          "en": "American soldiers rehearse the landing on an English beach, 25 April 1944."
+        },
+        "credit": "U.S. Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 749,
+        "note": {
+          "de": "551 Soldaten der Armee und 198 der Marine.",
+          "en": "551 men of the army and 198 of the navy."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

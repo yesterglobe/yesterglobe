@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:vercors",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Republik im Vercors",
+    "en": "The republic of the Vercors"
+  },
+  "summary": {
+    "de": "Auf einem Bergmassiv bei Grenoble ruft die Résistance ihre eigene freie Republik aus. Drei Wochen später landen deutsche Segelflugzeuge.",
+    "en": "On a mountain massif near Grenoble the Resistance proclaims its own free republic. Three weeks later German gliders land."
+  },
+  "time": {
+    "start": "1944-07-03",
+    "end": "1944-07-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q135446931",
+    "wikipedia": {
+      "en": "Battle of Vercors"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maquis_du_Vercors",
+      "title": "Wikipedia (en): Maquis du Vercors"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Maquis_du_Vercors",
+      "title": "Wikipedia (fr): Maquis du Vercors"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.3708, 44.8961],
+      "name": {
+        "de": "Vassieux-en-Vercors, Frankreich",
+        "en": "Vassieux-en-Vercors, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-provisional-government",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Steile Felswände umgeben das Vercors wie eine Burg. Seit 1943 sammelten sich dort junge Männer. Nach der Landung in der Normandie glaubten sie, dass bald alliierte Truppen kämen. Am 3. Juli 1944 riefen sie die Republik aus.\n\nSie bauten eine Piste für alliierte Flugzeuge. Am 21. Juli kamen die Flugzeuge, aber es waren deutsche. Fast 10.000 Soldaten griffen das Massiv von allen Seiten an.\n\nHilfe aus Algier und London blieb aus. Die Soldaten töteten mehr als 600 Partisanen und 200 Bewohner der Dörfer. Es war der größte deutsche Einsatz gegen Partisanen in Westeuropa.",
+        "en": "Steep walls of rock surround the Vercors like a castle. Since 1943 young men had been gathering there. After the landing in Normandy they believed that Allied troops would come soon. On 3 July 1944 they proclaimed the republic.\n\nThey built an airstrip for Allied planes. On 21 July planes came, but they were German. Almost 10,000 soldiers attacked the massif from all sides.\n\nNo help came from Algiers or London. The soldiers killed more than 600 partisans and 200 people from the villages. It was the largest German operation against partisans in Western Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "B17-dropping-supplies-for-resistance.jpg",
+        "caption": {
+          "de": "Amerikanische Bomber werfen Waffen für die Résistance im Vercors ab, 1944.",
+          "en": "American bombers drop arms for the Resistance in the Vercors, 1944."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Vercours, carcasse planeur allemand.jpg",
+        "caption": {
+          "de": "Das Gerippe eines deutschen Segelflugzeugs im Vercors.",
+          "en": "The frame of a German glider in the Vercors."
+        },
+        "credit": "Anabase4",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bewohner der Dörfer.",
+          "en": "People from the villages."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:french-provisional-government",
+        "best": 600,
+        "confidence": "approximate",
+        "note": {
+          "de": "Partisanen.",
+          "en": "Partisans."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}
