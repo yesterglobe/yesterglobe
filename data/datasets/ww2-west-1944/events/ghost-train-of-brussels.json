@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ghost-train-of-brussels",
+  "kind": "event.society",
+  "title": {
+    "de": "Der Zug, der nicht wegfuhr",
+    "en": "The train that did not leave"
+  },
+  "summary": {
+    "de": "1500 Gefangene sollen noch schnell nach Deutschland. Belgische Eisenbahner sorgen dafür, dass ihr Zug nirgends ankommt.",
+    "en": "1,500 prisoners are to be taken to Germany at the last minute. Belgian railway workers make sure that their train arrives nowhere."
+  },
+  "time": {
+    "start": "1944-09-02",
+    "end": "1944-09-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6983389",
+    "wikipedia": {
+      "en": "Nazi ghost train"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nazi_ghost_train",
+      "title": "Wikipedia (en): Nazi ghost train"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.3356, 50.8353],
+      "name": {
+        "de": "Brüssel",
+        "en": "Brussels"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Anfang September 1944 waren die Briten nur noch einen Tag von Brüssel entfernt. Im Gefängnis Saint-Gilles saßen 1538 politische Gefangene und 53 alliierte Flieger. Am 2. September trieben Wachen sie in 32 Viehwagen.\n\nDann ging alles schief, und das war Absicht. Lokomotiven fielen aus, Lokführer verschwanden, Signale standen falsch. Am Abend war der Zug erst in Mechelen, 30 Kilometer weiter.\n\nAm nächsten Morgen fuhr er zurück. Schwedische und Schweizer Diplomaten verhandelten mit dem Bahnhofskommandanten. Er ließ die Türen der Gefangenen öffnen. Am Abend waren die Briten in der Stadt.",
+        "en": "In early September 1944 the British were only a day away from Brussels. In Saint-Gilles prison there were 1,538 political prisoners and 53 Allied airmen. On 2 September guards drove them into 32 cattle cars.\n\nThen everything went wrong, and that was on purpose. Engines broke down, drivers disappeared, signals were set wrongly. By evening the train was only in Mechelen, 30 kilometres away.\n\nThe next morning it went back. Swedish and Swiss diplomats negotiated with the German railway commander. He had the doors of the prisoners opened. In the evening the British were in the city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Prison de Saint-gilles - 20080325.JPG",
+        "caption": {
+          "de": "Aus dem Gefängnis Saint-Gilles in Brüssel kamen die Gefangenen. Aufnahme von 2008.",
+          "en": "The prisoners came from the prison of Saint-Gilles in Brussels. Photograph of 2008."
+        },
+        "credit": "Moyogo",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "best": 1538,
+        "note": {
+          "de": "Politische Gefangene, die freikamen.",
+          "en": "Political prisoners who were freed."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

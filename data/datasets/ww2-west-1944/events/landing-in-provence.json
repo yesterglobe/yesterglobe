@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-in-provence",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Landung in der Provence",
+    "en": "The landing in Provence"
+  },
+  "summary": {
+    "de": "Nach der Normandie landen die Alliierten auch am Mittelmeer. Die französische Armee, die ihnen folgt, kommt zum großen Teil aus den Kolonien.",
+    "en": "After Normandy the Allies land on the Mediterranean too. The French army that follows comes largely from the colonies."
+  },
+  "time": "1944-08-15",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q221111",
+    "wikipedia": {
+      "de": "Operation Dragoon",
+      "en": "Operation Dragoon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Dragoon",
+      "title": "Wikipedia (en): Operation Dragoon"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-7.html",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+      "locator": "ch. 7"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.6625, 43.2275],
+      "name": {
+        "de": "Küste zwischen Cavalaire und Saint-Raphaël, Frankreich",
+        "en": "Coast between Cavalaire and Saint-Raphaël, France"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Churchill war bis zuletzt dagegen. Er wollte lieber in Italien weiter vorstoßen. Doch die Alliierten brauchten Häfen, und de Gaulle wollte, dass Frankreich sich selbst befreit.\n\nAm 15. August 1944 gingen drei amerikanische Divisionen an der Côte d’Azur an Land. Der Widerstand war schwach, 95 Mann fielen an den Stränden. Danach kam die französische Armee unter Jean de Lattre de Tassigny. Viele ihrer Soldaten stammten aus Algerien, Marokko, Tunesien und Westafrika.\n\nDie deutschen Truppen zogen sich das Tal der Rhône hinauf zurück. Nach vier Wochen war fast der ganze Süden frei.",
+        "en": "Churchill was against it to the last. He would rather have pushed on in Italy. But the Allies needed ports, and de Gaulle wanted France to free itself.\n\nOn 15 August 1944 three American divisions went ashore on the Côte d’Azur. Resistance was weak, 95 men were killed on the beaches. After them came the French army under Jean de Lattre de Tassigny. Many of its soldiers were from Algeria, Morocco, Tunisia and West Africa.\n\nThe German troops withdrew up the Rhône valley. After four weeks almost all of the south was free."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Operation Dragoon invasion fleet 1944.jpg",
+        "caption": {
+          "de": "Ein Teil der Flotte vor der Küste der Provence, August 1944.",
+          "en": "Part of the fleet off the coast of Provence, August 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 95,
+        "note": {
+          "de": "Alliierte, die am ersten Tag an den Stränden fielen.",
+          "en": "Allied soldiers killed on the beaches on the first day."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

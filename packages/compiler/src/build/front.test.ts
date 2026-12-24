@@ -405,10 +405,51 @@ describe('fronts', () => {
     const back = reader(buildFront(campaign(own), [square], '#fff', () => '#111111', '#222222'));
     expect(back.meta.regains).toBe(true);
     expect(back.meta.places.map((p) => p.before)).toEqual(['#222222', '#222222', '#222222']);
+    expect(back.meta.places[0]?.after).toBe('#111111');
+    expect(back.meta.colors).toEqual(['#111111']);
 
     const attack = reader(buildFront(campaign({}), [square], '#fff', () => '#111111', '#222222'));
     expect(attack.meta.regains).toBe(false);
-    expect(attack.meta.places[0]?.before).toBe('#111111');
+    expect(attack.meta.places[0]).toMatchObject({ before: '#111111', after: '#fff' });
+    expect(attack.meta.colors).toEqual(['#fff']);
+  });
+
+  it('gives every country its own colour back, whoever frees it', () => {
+    const half = (entity: string, a: number, b: number): TerritoryRow => ({
+      ...square,
+      entity,
+      polygons: [
+        [
+          (
+            [
+              [a, 50],
+              [b, 50],
+              [b, 53],
+              [a, 53],
+              [a, 50],
+            ] as LonLat[]
+          ).map(grid),
+        ],
+      ],
+    });
+    const theatre = { dataset: 'test', entities: ['west', 'east'], at: '1939-09-01' };
+    const colors: Record<string, string> = { west: '#111111', east: '#222222' };
+    const { meta } = reader(
+      buildFront(
+        campaign({ theatre }),
+        [half('west', 10, 12), half('east', 12, 14)],
+        '#fff',
+        (r) => colors[r.entity] ?? '',
+        '#333333',
+        true,
+      ),
+    );
+    expect(meta.colors).toEqual(['#111111', '#222222']);
+    expect(meta.places.map((p) => [p.before, p.after])).toEqual([
+      ['#333333', '#111111'],
+      ['#333333', '#222222'],
+      ['#333333', '#222222'],
+    ]);
   });
 
   it('knows allies who drive an invader out of a country that is not theirs', () => {
@@ -532,6 +573,10 @@ describe('the campaigns of 1939 to 1944', () => {
     ['ww2-east-1944/operations/soviet-advance-into-hungary-1944', 40, 0.9, 0.99],
     ['ww2-east-1944/operations/advance-to-belgrade-1944', 6, 0.95, 0.99],
     ['ww2-east-1944/operations/soviet-offensive-in-karelia-1944', 8, 0.95, 0.99],
+    ['ww2-west-1944/operations/allied-front-in-the-west-1944', 250, 0.9, 0.98],
+    ['ww2-west-1944/operations/german-winter-offensives-1944', 13, 0.99, 0.99],
+    ['ww2-west-1944/operations/allied-counterattack-in-the-ardennes', 12, 0.75, 0.99],
+    ['ww2-west-1944/operations/american-front-in-germany-1944', 10, 0.8, 0.99],
     ['ww2-italy-1943/operations/allied-front-in-sicily-1943', 60, 0.95, 0.99],
     ['ww2-italy-1943/operations/german-occupation-of-italy-1943', 12, 0.95, 0.99],
     ['ww2-italy-1943/operations/allied-front-in-italy-1943', 50, 0.8, 0.95],

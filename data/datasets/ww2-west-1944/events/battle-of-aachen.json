@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-aachen",
+  "kind": "event.battle",
+  "title": {
+    "de": "Aachen, die erste deutsche Stadt",
+    "en": "Aachen, the first German city"
+  },
+  "summary": {
+    "de": "Fünf Wochen nach dem Überschreiten der Grenze erobern die Amerikaner die erste große Stadt in Deutschland, Haus für Haus.",
+    "en": "Five weeks after crossing the border the Americans take the first large city in Germany, house by house."
+  },
+  "time": {
+    "start": "1944-10-02",
+    "end": "1944-10-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327052",
+    "wikipedia": {
+      "de": "Schlacht um Aachen",
+      "en": "Battle of Aachen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aachen",
+      "title": "Wikipedia (en): Battle of Aachen"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-13.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 13"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-4.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 4, p. 70"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.0834, 50.7764],
+      "name": {
+        "de": "Aachen, Deutschland",
+        "en": "Aachen, Germany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für den Krieg war Aachen nicht wichtig. Aber es war die Stadt Karls des Großen und die erste, die auf deutschem Boden fallen konnte. Hitler verlangte, dass sie bis zum letzten Mann gehalten wird.\n\nVon 165.000 Einwohnern waren noch einige Tausend in den Kellern. Im September hatte General Gerhard von Schwerin ihre Vertreibung aus der Stadt gestoppt. In einem Brief an die Amerikaner bat er um Hilfe für sie. Dafür verlor er sein Kommando.\n\nDie Amerikaner schossen mit schweren Geschützen Löcher in die Wände und gingen von Haus zu Haus. Am 21. Oktober 1944 ergab sich Oberst Gerhard Wilck.",
+        "en": "For the war Aachen was not important. But it was the city of Charlemagne and the first that could fall on German soil. Hitler demanded that it be held to the last man.\n\nOf 165,000 inhabitants several thousand were still in the cellars. In September General Gerhard von Schwerin had stopped the forced evacuation of the city. In a letter to the Americans he asked them to help the people. For this he lost his command.\n\nThe Americans shot holes in the walls with heavy guns and went from house to house. On 21 October 1944 Colonel Gerhard Wilck surrendered."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "GI machine gun crew in Aachen (Correct orientation).jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten an einem Maschinengewehr in Aachen, 15. Oktober 1944.",
+          "en": "American soldiers at a machine gun in Aachen, 15 October 1944."
+        },
+        "credit": "Ellett, U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-H26814, Aachen, Flüchtlinge.jpg",
+        "caption": {
+          "de": "Einwohner im zerstörten Aachen, Oktober 1944.",
+          "en": "Residents in the ruins of Aachen, October 1944."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:american-front-in-germany-1944"
+      }
+    ]
+  }
+}

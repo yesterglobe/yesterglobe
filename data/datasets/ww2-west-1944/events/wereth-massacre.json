@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:wereth-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die elf von Wereth",
+    "en": "The Wereth Eleven"
+  },
+  "summary": {
+    "de": "Elf schwarze Amerikaner finden bei einem belgischen Bauern Schutz und werden verraten. Die SS foltert und ermordet sie.",
+    "en": "Eleven Black Americans find shelter with a Belgian farmer and are given away. The SS tortures and murders them."
+  },
+  "time": "1944-12-17",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wereth_11",
+      "title": "Wikipedia (en): Wereth 11"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.232, 50.3486],
+      "name": {
+        "de": "Wereth, Belgien",
+        "en": "Wereth, Belgium"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ihre Batterie war am zweiten Tag der Offensive überrannt worden. Elf Soldaten des 333. Feldartillerie-Bataillons flohen durch die Wälder, bis sie den Weiler Wereth erreichten. Der Bauer Mathias Langer nahm sie auf.\n\nEine Nachbarin verriet sie an die SS. Die Männer ergaben sich ohne Gegenwehr. Man führte sie auf ein Feld. Sechs Wochen später fand man ihre Körper, mit gebrochenen Beinen und abgeschnittenen Fingern.\n\nEin Denkmal gab es lange nicht. 1994 stellte der Sohn des Bauern ein kleines Kreuz für sie auf.",
+        "en": "Their battery had been overrun on the second day of the offensive. Eleven soldiers of the 333rd Field Artillery Battalion fled through the woods until they reached the hamlet of Wereth. The farmer Mathias Langer took them in.\n\nA neighbour gave them away to the SS. The men surrendered without resistance. They were led to a field. Six weeks later their bodies were found, with broken legs and fingers cut off.\n\nFor a long time there was no memorial. In 1994 the farmer’s son put up a small cross for them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Wereth 11 Memorial.JPG",
+        "caption": {
+          "de": "Das Denkmal in Wereth, 2007.",
+          "en": "The memorial in Wereth, 2007."
+        },
+        "credit": "Steven Hoover, U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "SC 191890-S - Colored troops of a field artillery battery emplace a 155mm howitzer in France. They have been following the advance of the infantry and are now setting up this new position. 28 July, 1944.jpg",
+        "caption": {
+          "de": "Aus diesem Bataillon kamen die Ermordeten: das 333. der Feldartillerie, Normandie, 28. Juli 1944.",
+          "en": "The murdered men came from this battalion: the 333rd Field Artillery, Normandy, 28 July 1944."
+        },
+        "credit": "Rothenberger, U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "best": 11
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ardennes-offensive"
+      }
+    ]
+  }
+}

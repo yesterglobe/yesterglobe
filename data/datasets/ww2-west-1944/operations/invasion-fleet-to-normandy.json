@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:invasion-fleet-to-normandy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte nach Omaha Beach",
+    "en": "The fleet to Omaha Beach"
+  },
+  "summary": {
+    "de": "Fast 7000 Schiffe sind in dieser Nacht unterwegs. Gezeigt ist der Weg der Amerikaner, die vor Omaha Beach ankern.",
+    "en": "Almost 7,000 vessels are at sea this night. The route shown is that of the Americans who anchor off Omaha Beach."
+  },
+  "time": {
+    "start": "1944-06-05",
+    "end": "1944-06-06"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-8.html",
+      "title": "Gordon A. Harrison: Cross-Channel Attack, 1951",
+      "locator": "ch. 8, p. 271"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Omaha_Beach",
+      "title": "Wikipedia (en): Omaha Beach"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-06-05T16:00+02:00",
+          "at": [-2.44, 50.55],
+          "place": "Weymouth",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-8.html",
+              "title": "Gordon A. Harrison: Cross-Channel Attack, 1951",
+              "locator": "ch. 8, p. 271"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-05T22:00+02:00",
+          "at": [-1.25, 50.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Normandy_landings",
+              "title": "Wikipedia (en): Normandy landings"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-06T02:50+02:00",
+          "at": [-0.85, 49.55],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Omaha_Beach",
+              "title": "Wikipedia (en): Omaha Beach"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-06T06:30+02:00",
+          "at": [-0.8686, 49.3689],
+          "place": "Omaha Beach",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Omaha_Beach",
+              "title": "Wikipedia (en): Omaha Beach"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:normandy-landings"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:omaha-beach"
+      }
+    ]
+  }
+}

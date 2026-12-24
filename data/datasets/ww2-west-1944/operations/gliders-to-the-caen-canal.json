@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:gliders-to-the-caen-canal",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Drei Segelflugzeuge zur Brücke",
+    "en": "Three gliders to the bridge"
+  },
+  "summary": {
+    "de": "Achtzig Minuten Flug im Dunkeln, die letzten ohne Motor. Um 0:16 Uhr rutscht das erste in den Stacheldraht vor der Brücke.",
+    "en": "Eighty minutes of flight in the dark, the last of them without an engine. At 0:16 the first one slides into the barbed wire in front of the bridge."
+  },
+  "time": {
+    "start": "1944-06-05",
+    "end": "1944-06-06"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
+      "title": "Wikipedia (en): Capture of the Caen Canal and Orne River bridges"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "air",
+      "path": [
+        {
+          "t": "1944-06-05T22:56+02:00",
+          "at": [-2.075, 50.85],
+          "place": "Tarrant Rushton",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
+              "title": "Wikipedia (en): Capture of the Caen Canal and Orne River bridges"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-06T00:07+02:00",
+          "at": [-0.12, 49.31],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
+              "title": "Wikipedia (en): Capture of the Caen Canal and Orne River bridges"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-06T00:16+02:00",
+          "at": [-0.2744, 49.2422],
+          "place": "Bénouville",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Capture_of_the_Caen_Canal_and_Orne_River_bridges",
+              "title": "Wikipedia (en): Capture of the Caen Canal and Orne River bridges"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:pegasus-bridge"
+      }
+    ]
+  }
+}

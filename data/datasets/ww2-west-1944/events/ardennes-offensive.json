@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ardennes-offensive",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht in den Ardennen",
+    "en": "The Battle of the Bulge"
+  },
+  "summary": {
+    "de": "Hitler setzt alles auf einen letzten Angriff im Westen. Im Nebel überrennen seine Truppen die Amerikaner. An Weihnachten geht ihnen das Benzin aus.",
+    "en": "Hitler stakes everything on one last attack in the west. In the fog his troops overrun the Americans. At Christmas they run out of petrol."
+  },
+  "time": {
+    "start": "1944-12-16",
+    "end": "1945-01-25"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151018",
+    "wikipedia": {
+      "de": "Ardennenoffensive",
+      "en": "Battle of the Bulge"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+      "title": "Wikipedia (en): Battle of the Bulge"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-5.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 5"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-22.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 22"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.72, 50.13],
+      "name": {
+        "de": "Ardennen, Belgien und Luxemburg",
+        "en": "Ardennes, Belgium and Luxembourg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den Ardennen erwartete niemand einen Angriff. Hier ruhten sich müde Divisionen aus, und neue lernten den Krieg kennen. Am 16. Dezember 1944 um halb sechs am Morgen begannen 1600 Geschütze zu feuern.\n\nHitlers Plan: in vier Tagen an die Maas, dann nach Antwerpen. So wollte er Briten und Amerikaner trennen und einen Frieden erzwingen. Deutsche Soldaten in amerikanischen Uniformen drehten Wegweiser um. Aber die Amerikaner hielten wichtige Kreuzungen, sprengten Brücken und brachten ihr Benzin in Sicherheit.\n\nAm 23. Dezember riss der Himmel auf, und die Flugzeuge kamen. Einen Tag später standen die ersten Panzer kurz vor der Maas, ohne Treibstoff. Weiter kamen sie nicht.",
+        "en": "Nobody expected an attack in the Ardennes. Tired divisions rested here, and new ones got to know the war. On 16 December 1944 at half past five in the morning 1,600 guns opened fire.\n\nHitler’s plan: to reach the Meuse in four days and then Antwerp. In this way he wanted to split the British and the Americans and force a peace. German soldiers in American uniforms turned signposts around. But the Americans held important crossroads, blew up bridges and moved their petrol to safety.\n\nOn 23 December the sky cleared and the aircraft came. A day later the first tanks stood just short of the Meuse, without fuel. They never got any further."
+      },
+      "significance": {
+        "de": "Für die USA war es die blutigste Schlacht des Krieges. Deutschland hatte danach keine Reserven mehr.",
+        "en": "For the United States it was the bloodiest battle of the war. Germany had no reserves left after it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-J28589, Kriegsgefangene amerikanische Soldaten.jpg",
+        "caption": {
+          "de": "Gefangene Amerikaner in den Ardennen, Dezember 1944. Aufnahme der deutschen Propaganda.",
+          "en": "American prisoners in the Ardennes, December 1944. Photograph by German propaganda."
+        },
+        "credit": "Bundesarchiv, Bild 183-J28589 / Büschel",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "117th Infantry North Carolina NG at St. Vith 1945.jpg",
+        "caption": {
+          "de": "Amerikanische Infanterie auf dem Weg nach Sankt Vith, Januar 1945.",
+          "en": "American infantry on the way to St. Vith, January 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "low": 63000,
+        "high": 104000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "low": 77000,
+        "high": 83000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alliierte insgesamt, fast alle Amerikaner.",
+          "en": "Allied total, almost all American."
+        }
+      },
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 410000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-winter-offensives-1944"
+      }
+    ]
+  }
+}

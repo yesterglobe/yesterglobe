@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:red-ball-express-route",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Straße des Red Ball Express",
+    "en": "The road of the Red Ball Express"
+  },
+  "summary": {
+    "de": "Hin auf der einen Straße, zurück auf der anderen: Lastwagen bringen Benzin und Munition von Cherbourg nach Chartres.",
+    "en": "There on one road, back on the other: lorries take petrol and ammunition from Cherbourg to Chartres."
+  },
+  "time": {
+    "start": "1944-08-25",
+    "end": "1944-11-16"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Red_Ball_Express",
+      "title": "Wikipedia (en): Red Ball Express"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1944-08-29T06:00+02:00",
+          "at": [-1.6161, 49.6389],
+          "place": "Cherbourg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Red_Ball_Express",
+              "title": "Wikipedia (en): Red Ball Express"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-29T11:00+02:00",
+          "at": [-1.0917, 49.1144],
+          "place": "Saint-Lô",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Red_Ball_Express",
+              "title": "Wikipedia (en): Red Ball Express"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-29T17:00+02:00",
+          "at": [0.0919, 48.4297],
+          "place": "Alençon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Red_Ball_Express",
+              "title": "Wikipedia (en): Red Ball Express"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-08-29T22:00+02:00",
+          "at": [1.4842, 48.4558],
+          "place": "Chartres",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Red_Ball_Express",
+              "title": "Wikipedia (en): Red Ball Express"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:red-ball-express"
+      }
+    ]
+  }
+}

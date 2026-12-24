@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-cobra",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Ausbruch aus der Normandie",
+    "en": "The breakout from Normandy"
+  },
+  "summary": {
+    "de": "Nach sieben Wochen zwischen Hecken reißen Bomber und Panzer die Front bei Saint-Lô auf. Sechs Tage später ist der Weg nach Frankreich offen.",
+    "en": "After seven weeks among the hedgerows bombers and tanks tear open the front near Saint-Lô. Six days later the way into France is open."
+  },
+  "time": {
+    "start": "1944-07-25",
+    "end": "1944-07-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700674",
+    "wikipedia": {
+      "de": "Operation Cobra",
+      "en": "Operation Cobra"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Cobra",
+      "title": "Wikipedia (en): Operation Cobra"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saint-Lô",
+      "title": "Wikipedia (en): Battle of Saint-Lô"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-13.html",
+      "title": "Martin Blumenson: Breakout and Pursuit, 1961",
+      "locator": "ch. 13"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.22, 49.125],
+      "name": {
+        "de": "Westlich von Saint-Lô, Frankreich",
+        "en": "West of Saint-Lô, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Westen der Normandie liegt jedes Feld hinter einem Wall mit dichten Hecken. Jede Hecke war eine kleine Festung. Bis die Amerikaner Mitte Juli die Trümmer von Saint-Lô erreichten, hatten sie 40.000 Mann verloren.\n\nAm 25. Juli 1944 warfen Tausende Flugzeuge ihre Bomben auf ein schmales Stück der Front. Manche fielen zu kurz und trafen die eigenen Leute. Auch der amerikanische General Lesley McNair starb. Aber die deutsche Linie war zerbrochen.\n\nPanzer fuhren durch die Lücke nach Süden. Am 31. Juli waren sie in Avranches.",
+        "en": "In the west of Normandy every field lies behind a bank with thick hedges. Every hedge was a small fortress. By the time the Americans reached the ruins of Saint-Lô in mid-July, they had lost 40,000 men.\n\nOn 25 July 1944 thousands of aircraft dropped their bombs on a narrow part of the front. Some fell short and hit their own men. The American general Lesley McNair was killed too. But the German line was broken.\n\nTanks drove south through the gap. On 31 July they were in Avranches."
+      },
+      "significance": {
+        "de": "Aus dem Stellungskrieg wurde eine Verfolgung. Vier Wochen später war Paris frei.",
+        "en": "The deadlock turned into a pursuit. Four weeks later Paris was free."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Coutances.jpg",
+        "caption": {
+          "de": "Amerikanische Panzer in den Trümmern von Coutances, Ende Juli 1944.",
+          "en": "American tanks in the ruins of Coutances, late July 1944."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1984-043-03, Frankreich, St. Lô, Zerstörungen.jpg",
+        "caption": {
+          "de": "Saint-Lô nach den Bomben, Sommer 1944.",
+          "en": "Saint-Lô after the bombs, summer 1944."
+        },
+        "credit": "Bundesarchiv, Bild 146-1984-043-03",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

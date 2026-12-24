@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:relief-of-bastogne",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pattons Panzer nach Bastogne",
+    "en": "Patton’s tanks to Bastogne"
+  },
+  "summary": {
+    "de": "Eine ganze Armee dreht sich mitten im Winter um 90 Grad. Nach fünf Tagen erreicht ihr erster Panzer die eingeschlossene Stadt.",
+    "en": "In the middle of winter a whole army turns by 90 degrees. After five days its first tank reaches the surrounded town."
+  },
+  "time": {
+    "start": "1944-12-22",
+    "end": "1944-12-26"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 21, p. 526"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
+      "title": "Wikipedia (en): Siege of Bastogne"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1944-12-22T06:00+01:00",
+          "at": [5.8167, 49.6836],
+          "place": "Arlon",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 21, p. 526"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-22T14:00+01:00",
+          "at": [5.7333, 49.8333],
+          "place": "Martelange",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 21, p. 526"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-12-23T13:30+01:00",
+          "at": [5.68, 49.91],
+          "place": "Chaumont",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 21, p. 526"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-12-25T18:00+01:00",
+          "at": [5.6, 49.93],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 21, p. 526"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-12-26T16:50+01:00",
+          "at": [5.7, 49.985],
+          "place": "Assenois",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
+              "title": "Wikipedia (en): Siege of Bastogne"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:siege-of-bastogne"
+      }
+    ]
+  }
+}

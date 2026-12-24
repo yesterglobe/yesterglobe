@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-le-havre",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Bomben auf Le Havre",
+    "en": "The bombs on Le Havre"
+  },
+  "summary": {
+    "de": "Britische Bomber zerstören das Zentrum von Le Havre. Mehr als 2000 Einwohner sterben, eine Woche bevor die Stadt befreit wird.",
+    "en": "British bombers destroy the centre of Le Havre. More than 2,000 inhabitants die, one week before the city is liberated."
+  },
+  "time": {
+    "start": "1944-09-05",
+    "end": "1944-09-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q21008050"
+  },
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bombardement_du_Havre",
+      "title": "Wikipedia (fr): Bombardement du Havre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Astonia",
+      "title": "Wikipedia (en): Operation Astonia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.1079, 49.4938],
+      "name": {
+        "de": "Le Havre, Frankreich",
+        "en": "Le Havre, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Front war längst in Belgien, aber in Le Havre saßen noch etwa 12.000 deutsche Soldaten. Ihr Kommandant Eberhard Wildermuth bat darum, die Zivilisten vor dem Angriff aus der Stadt zu lassen. Der britische General John Crocker lehnte ab.\n\nVom 5. September 1944 an fielen fast 10.000 Tonnen Bomben. Sie trafen vor allem Wohnviertel. Die Soldaten saßen meist auf den Höhen über der Stadt.\n\nAm 12. September ergab sich die Garnison. In den Straßen jubelte kaum jemand. Vier Fünftel von Le Havre lagen in Trümmern.",
+        "en": "The front had long been in Belgium, but about 12,000 German soldiers were still in Le Havre. Their commander Eberhard Wildermuth asked for the civilians to be let out before the attack. The British general John Crocker refused.\n\nFrom 5 September 1944 almost 10,000 tonnes of bombs fell. They hit mostly the districts where people lived. Most of the soldiers were on the heights above the city.\n\nOn 12 September the garrison surrendered. In the streets hardly anyone cheered. Four fifths of Le Havre lay in ruins."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Le Havre hiver 1944-1945.JPG",
+        "caption": {
+          "de": "Was vom Zentrum von Le Havre blieb, Winter 1944/45.",
+          "en": "What was left of the centre of Le Havre, winter of 1944/45."
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 1.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 2053,
+        "note": {
+          "de": "Tote und vermisste Einwohner.",
+          "en": "Inhabitants killed or missing."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

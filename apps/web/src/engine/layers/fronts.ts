@@ -2,7 +2,7 @@ import { toGregorian } from '@atlas/chronology';
 import type { FrontMeta, Pack } from '@atlas/format';
 import type { CustomRenderMethodInput } from 'maplibre-gl';
 import type { TerritoryModel } from '../data/territories.ts';
-import { flat, Program, rgb, texture } from '../gl.ts';
+import { flat, Program, rgb, texture, toMercator } from '../gl.ts';
 import type { Frame, Layer } from '../layer.ts';
 import { bindPartVertices, type TerritoryLayer } from './territories.ts';
 
@@ -11,6 +11,9 @@ const MOST = 4;
 const NEVER = 1e6;
 /** For how many days a front fades after its end. */
 const FADE = 3;
+/** Bytes of one index. */
+const INDEX = 4;
+const sum = (numbers: number[]) => numbers.reduce((a, b) => a + b, 0);
 
 const VERTEX = `
   layout(location = 0) in vec2 a_position;
@@ -214,24 +217,32 @@ interface Theatre {
   since: number;
   /** For how many days the front fades after its end. */
   fade: number;
-  parts: Uint32Array;
+  /** Of each country, because land that was won back has the colour of its own. */
+  parts: Uint32Array[];
   field: WebGLTexture | null;
   data: Float32Array;
   vao: WebGLVertexArrayObject | null;
   vertices: WebGLBuffer | null;
-  count: number;
+  /** How many indices of the vertex array belong to each country. */
+  counts: number[];
 }
 
-/** Of several campaigns at the same time, the one over the largest area counts the days. */
-export function largest<
+/**
+ * The campaign whose days are counted: the one the visitor looks at. In Normandy it is day 1 when in
+ * the East it is day 1081. If several lie over each other, the largest one counts. The place is in
+ * Mercator units from 0 to 1, as the bounds are.
+ */
+export function campaignAt<
   T extends { start: number; end: number; fronts: Pick<FrontMeta, 'bounds'>[] },
->(theatres: T[], now: number): T | undefined {
+>(theatres: T[], now: number, [x, y]: readonly [number, number]): T | undefined {
   const size = ({ fronts }: T) => {
     const [west, north, east, south] = fronts[0]?.bounds ?? [0, 0, 0, 0];
     return (east - west) * (south - north);
   };
+  const covers = ({ bounds: [west, north, east, south] }: Pick<FrontMeta, 'bounds'>) =>
+    y >= north && y <= south && (((x - west) % 1) + 1) % 1 <= east - west;
   return theatres
-    .filter((t) => now >= t.start && now <= t.end)
+    .filter((t) => now >= t.start && now <= t.end && t.fronts.some(covers))
     .sort((a, b) => size(b) - size(a))[0];
 }
 
@@ -284,12 +295,12 @@ export class FrontLayer implements Layer {
         end: Math.max(...fronts.map((f) => f.end)),
         since: Math.min(...fronts.map((f) => f.since)),
         fade: fronts.some((f) => f.passes) ? 0 : FADE,
-        parts: new Uint32Array(),
+        parts: [],
         field: null,
         data,
         vao: null,
         vertices: null,
-        count: 0,
+        counts: [],
       };
     });
   }
@@ -337,22 +348,27 @@ export class FrontLayer implements Layer {
     if (theatre.parts.length === 0) {
       // Not the first day of the front: a state can still grow after it.
       const { dataset, entities, at } = (theatre.fronts[0] as FrontMeta).theatre;
-      theatre.parts = this.#model.partsOf(entities, dataset, at);
+      theatre.parts = entities.map((entity) => this.#model.partsOf([entity], dataset, at));
       this.#model.prepare(at, at + 1);
     }
     // The shared vertex memory moves when it grows; the vertex array has to follow.
-    if (theatre.vertices === this.#territories.vertexBuffer && theatre.count > 0) return;
-    const indices = this.#territories.indicesOf(theatre.parts);
-    if (!indices) return;
+    if (theatre.vertices === this.#territories.vertexBuffer && theatre.counts.length > 0) return;
+    const lands = theatre.parts.map((parts) => this.#territories.indicesOf(parts));
+    if (lands.some((indices) => !indices)) return;
     if (theatre.vao) gl.deleteVertexArray(theatre.vao);
     theatre.vao = gl.createVertexArray();
     gl.bindVertexArray(theatre.vao);
     bindPartVertices(gl, this.#territories.vertexBuffer);
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
-    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
+    const counts = lands.map((indices) => indices?.length ?? 0);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, sum(counts) * INDEX, gl.STATIC_DRAW);
+    lands.forEach((indices, i) => {
+      if (indices)
+        gl.bufferSubData(gl.ELEMENT_ARRAY_BUFFER, sum(counts.slice(0, i)) * INDEX, indices);
+    });
     gl.bindVertexArray(null);
     theatre.vertices = this.#territories.vertexBuffer;
-    theatre.count = indices.length;
+    theatre.counts = counts;
     if (!theatre.field) {
       const { width, height } = theatre.fronts[0] as FrontMeta;
       theatre.field = texture(gl, gl.TEXTURE_2D_ARRAY, gl.NEAREST);
@@ -376,7 +392,8 @@ export class FrontLayer implements Layer {
     if (!this.visible || !program) return;
     for (const theatre of this.#theatres) {
       const now = this.#now;
-      if (theatre.count === 0 || now < theatre.start || now > theatre.end + theatre.fade) continue;
+      if (theatre.counts.length === 0 || now < theatre.start || now > theatre.end + theatre.fade)
+        continue;
       program
         .use(args)
         .texture('u_field', 0, gl.TEXTURE_2D_ARRAY, theatre.field)
@@ -397,10 +414,6 @@ export class FrontLayer implements Layer {
         program.at('u_side'),
         theatre.fronts.map((f) => sides.indexOf(sideOf(f))),
       );
-      gl.uniform3fv(
-        program.at('u_color'),
-        theatre.fronts.flatMap((f) => rgb(f.color)),
-      );
       if (frame) {
         program
           .float('u_ratio', frame.ratio)
@@ -408,7 +421,14 @@ export class FrontLayer implements Layer {
           .float('u_wall', frame.still ? 0 : frame.wall);
       }
       gl.bindVertexArray(theatre.vao);
-      gl.drawElements(gl.TRIANGLES, theatre.count, gl.UNSIGNED_INT, 0);
+      theatre.counts.forEach((count, land) => {
+        gl.uniform3fv(
+          program.at('u_color'),
+          theatre.fronts.flatMap((f) => rgb(f.colors[land] ?? '#ffffff')),
+        );
+        const before = sum(theatre.counts.slice(0, land));
+        gl.drawElements(gl.TRIANGLES, count, gl.UNSIGNED_INT, before * INDEX);
+      });
       gl.bindVertexArray(null);
     }
   }
@@ -418,9 +438,9 @@ export class FrontLayer implements Layer {
     this.#drawAll(gl, args, this.#effects, frame);
   }
 
-  /** "Day 9" of the campaign running now. */
-  campaignDay(now: number): number | null {
-    const theatre = largest(this.#theatres, now);
+  /** "Day 9" of the campaign that runs now at this place. */
+  campaignDay(now: number, lng: number, lat: number): number | null {
+    const theatre = campaignAt(this.#theatres, now, toMercator(lng, lat));
     if (!theatre) return null;
     const local = (t: number) => {
       const { year, month, day } = toGregorian(t + 1 / 24);

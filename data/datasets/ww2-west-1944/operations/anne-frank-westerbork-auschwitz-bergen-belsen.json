@@ -1,0 +1,134 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:anne-frank-westerbork-auschwitz-bergen-belsen",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Weg der Anne Frank",
+    "en": "The journey of Anne Frank"
+  },
+  "summary": {
+    "de": "Von Amsterdam nach Westerbork, mit dem letzten Zug nach Auschwitz und im November nach Bergen-Belsen. Dort stirbt sie Anfang 1945.",
+    "en": "From Amsterdam to Westerbork, with the last train to Auschwitz and in November to Bergen-Belsen. There she dies in early 1945."
+  },
+  "time": {
+    "start": "1944-08-04",
+    "end": "1944-11"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+      "title": "Wikipedia (en): Anne Frank"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-08-04T12:00+02:00",
+          "at": [4.884, 52.3752],
+          "place": "Amsterdam",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-08T18:00+02:00",
+          "at": [6.6072, 52.9175],
+          "place": "Westerbork",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-09-03T12:00+02:00",
+          "at": [6.6072, 52.9175],
+          "place": "Westerbork",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-09-06T00:00+02:00",
+          "at": [19.1853, 50.0363],
+          "place": "Auschwitz-Birkenau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-11-01T12:00+01:00",
+          "at": [19.1853, 50.0363],
+          "place": "Auschwitz-Birkenau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-11-03T12:00+01:00",
+          "at": [9.9078, 52.7578],
+          "place": "Bergen-Belsen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+              "title": "Wikipedia (en): Anne Frank"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:arrest-of-anne-frank"
+      }
+    ]
+  }
+}

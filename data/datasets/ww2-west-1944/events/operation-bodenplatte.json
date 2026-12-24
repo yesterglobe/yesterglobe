@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-bodenplatte",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der letzte Schlag der Luftwaffe",
+    "en": "The last blow of the Luftwaffe"
+  },
+  "summary": {
+    "de": "Am Neujahrsmorgen greifen fast 1000 deutsche Flugzeuge Flugplätze in Belgien und Holland an. Danach hat die Luftwaffe kaum noch Piloten.",
+    "en": "On New Year’s morning almost 1,000 German aircraft attack airfields in Belgium and the Netherlands. Afterwards the Luftwaffe has hardly any pilots left."
+  },
+  "time": "1945-01-01",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q835881",
+    "wikipedia": {
+      "de": "Unternehmen Bodenplatte",
+      "en": "Operation Bodenplatte"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Bodenplatte",
+      "title": "Wikipedia (en): Operation Bodenplatte"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.4603, 50.9014],
+      "name": {
+        "de": "Flugplätze in Belgien, den Niederlanden und Frankreich",
+        "en": "Airfields in Belgium, the Netherlands and France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Piloten flogen dicht über dem Boden, damit kein Radar sie sah. Viele waren jung und hatten kaum Flugstunden. Weil alles geheim war, wusste die eigene Flak nichts davon und schoss auf sie.\n\nAuf den Plätzen der Alliierten standen die Flugzeuge in langen Reihen. Hunderte wurden zerstört, aber fast immer ohne Piloten darin. Nach einer Woche waren sie ersetzt.\n\nDie Luftwaffe konnte ihre erfahrenen Männer nicht ersetzen. Über Deutschland gehörte der Himmel nun ganz den Alliierten.",
+        "en": "The pilots flew close to the ground so that no radar would see them. Many were young and had hardly any flying hours. Because everything was secret, their own anti-aircraft guns did not know about it and fired at them.\n\nOn the Allied airfields the planes stood in long rows. Hundreds were destroyed, but almost always without pilots in them. After a week they had been replaced.\n\nThe Luftwaffe could not replace its experienced men. The sky over Germany now belonged entirely to the Allies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Y-34 Metz Airfield - Destroyed P-47s Operation Bodenplatte.jpg",
+        "caption": {
+          "de": "Brennende amerikanische Flugzeuge auf dem Flugplatz von Metz, 1. Januar 1945.",
+          "en": "American aircraft burn on the airfield of Metz, 1 January 1945."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ardennes-offensive"
+      }
+    ]
+  }
+}

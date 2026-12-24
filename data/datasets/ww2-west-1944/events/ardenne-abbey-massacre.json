@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ardenne-abbey-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde im Klostergarten",
+    "en": "The murders in the abbey garden"
+  },
+  "summary": {
+    "de": "In der Abtei Ardenne bei Caen erschießt die SS-Division „Hitlerjugend“ kanadische Gefangene, einen nach dem anderen.",
+    "en": "In the Ardenne Abbey near Caen the SS division “Hitlerjugend” shoots Canadian prisoners, one after the other."
+  },
+  "time": {
+    "start": "1944-06-07",
+    "end": "1944-06-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q22947455",
+    "wikipedia": {
+      "de": "Massaker in der Abbaye d’Ardenne",
+      "en": "Ardenne Abbey massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ardenne_Abbey_massacre",
+      "title": "Wikipedia (en): Ardenne Abbey massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.4139, 49.1964],
+      "name": {
+        "de": "Abtei Ardenne bei Caen, Frankreich",
+        "en": "Ardenne Abbey near Caen, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:canada",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Tag nach der Landung kämpften Kanadier und die SS-Division „Hitlerjugend“ um die Dörfer vor Caen. Viele der deutschen Soldaten waren noch keine zwanzig Jahre alt. Ihr Regiment hatte seinen Stab in einem alten Kloster. Vom Turm sah Kurt Meyer das ganze Feld.\n\nAm Abend des 7. Juni 1944 brachte man Gefangene dorthin. Elf von ihnen wurden getötet, am Tag darauf weitere. Gefangene zu töten war und ist ein Kriegsverbrechen.\n\nEinen Monat später nahmen kanadische Soldaten das Kloster ein. Im Garten fanden die Bewohner nach und nach die Gräber.",
+        "en": "On the day after the landing Canadians and the SS division “Hitlerjugend” fought for the villages outside Caen. Many of the German soldiers were not yet twenty years old. Their regiment had its headquarters in an old monastery. From the tower Kurt Meyer could see the whole field.\n\nOn the evening of 7 June 1944 prisoners were brought there. Eleven of them were killed, more on the following day. To kill prisoners was and is a war crime.\n\nA month later Canadian soldiers took the abbey. In the garden the people who lived there found the graves one by one."
+      },
+      "significance": {
+        "de": "Ein kanadisches Gericht verurteilte Meyer 1945 zum Tode. Er wurde begnadigt und kam 1954 frei.",
+        "en": "In 1945 a Canadian court sentenced Meyer to death. He was pardoned and released in 1954."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ardennes Abbey 2.JPG",
+        "caption": {
+          "de": "Die Gedenktafel im Garten der Abtei, 2006.",
+          "en": "The memorial plaque in the garden of the abbey, 2006."
+        },
+        "credit": "Burtonne",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "MeyerTrial.jpg",
+        "caption": {
+          "de": "Kurt Meyer (Mitte) vor dem kanadischen Militärgericht in Aurich, Dezember 1945.",
+          "en": "Kurt Meyer (centre) before the Canadian military court in Aurich, December 1945."
+        },
+        "credit": "Barney J. Gloster",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:canada",
+        "best": 20,
+        "note": {
+          "de": "In der Abtei. Insgesamt tötete die Division in der Normandie weit mehr Gefangene.",
+          "en": "In the abbey. In all of Normandy the division killed far more prisoners."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

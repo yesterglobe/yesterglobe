@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:falaise-pocket",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Kessel von Falaise",
+    "en": "The Falaise pocket"
+  },
+  "summary": {
+    "de": "Von Norden kommen Kanadier und Polen, von Süden Amerikaner und Franzosen. Dazwischen drängen sich die Reste zweier deutscher Armeen.",
+    "en": "Canadians and Poles come from the north, Americans and French from the south. Between them the remains of two German armies are crammed together."
+  },
+  "time": {
+    "start": "1944-08-12",
+    "end": "1944-08-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q602744",
+    "wikipedia": {
+      "de": "Kessel von Falaise",
+      "en": "Falaise pocket"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Falaise_pocket",
+      "title": "Wikipedia (en): Falaise pocket"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/Victory-10.html",
+      "title": "C. P. Stacey: The Victory Campaign, 1960",
+      "locator": "ch. 10"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0, 48.8],
+      "name": {
+        "de": "Zwischen Falaise und Chambois, Frankreich",
+        "en": "Between Falaise and Chambois, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Gegenangriff bei Mortain standen die deutschen Truppen in einem langen Sack. Mitte August zogen die Alliierten ihn zu. Hitler erlaubte den Rückzug erst, als es fast zu spät war.\n\nAuf den schmalen Straßen stauten sich Lastwagen, Pferdewagen und Panzer. Flugzeuge und Artillerie schossen in die Kolonnen. Der kleine Fluss Dives war voll mit Toten und Pferden.\n\nAuf einem Hügel über der letzten Lücke hielten polnische Panzersoldaten drei Tage lang aus, von beiden Seiten angegriffen. Am 21. August war der Kessel geschlossen. Etwa 50.000 Soldaten blieben darin.",
+        "en": "After the counterattack at Mortain the German troops stood in a long sack. In mid-August the Allies pulled it shut. Hitler allowed a retreat only when it was almost too late.\n\nOn the narrow roads lorries, horse-drawn carts and tanks were jammed together. Aircraft and artillery fired into the columns. The small river Dives was full of dead men and horses.\n\nOn a hill above the last gap Polish tank soldiers held out for three days, attacked from both sides. On 21 August the pocket was closed. About 50,000 soldiers remained inside."
+      },
+      "significance": {
+        "de": "Mindestens 20.000 Mann waren vorher entkommen. Aber die Front in der Normandie gab es nicht mehr.",
+        "en": "At least 20,000 men had escaped before. But the front in Normandy no longer existed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "St.-Lambert-surrender.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten ergeben sich in Saint-Lambert-sur-Dive, August 1944.",
+          "en": "German soldiers surrender in Saint-Lambert-sur-Dive, August 1944."
+        },
+        "credit": "Donald I. Grant, Library and Archives Canada",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The British Army in Normandy 1944 B9627.jpg",
+        "caption": {
+          "de": "Tee für deutsche Gefangene, 22. August 1944.",
+          "en": "Tea for German prisoners, 22 August 1944."
+        },
+        "credit": "Sgt Wilkes, No. 5 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

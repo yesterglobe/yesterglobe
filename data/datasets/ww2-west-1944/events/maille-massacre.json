@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:maille-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Maillé",
+    "en": "The Maillé massacre"
+  },
+  "summary": {
+    "de": "An dem Tag, an dem Paris feiert, ermorden deutsche Soldaten 124 Menschen in einem Dorf südlich der Loire. 48 von ihnen sind Kinder.",
+    "en": "On the day when Paris celebrates, German soldiers murder 124 people in a village south of the Loire. 48 of them are children."
+  },
+  "time": "1944-08-25",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q324215",
+    "wikipedia": {
+      "de": "Massaker von Maillé",
+      "en": "Maillé massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maillé_massacre",
+      "title": "Wikipedia (en): Maillé massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.5828, 47.053],
+      "name": {
+        "de": "Maillé bei Tours, Frankreich",
+        "en": "Maillé near Tours, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 24. August 1944 hatten sich Partisanen und deutsche Soldaten bei einem Bauernhof beschossen. Am nächsten Morgen sperrten Soldaten das Dorf Maillé ab.\n\nSie gingen von Haus zu Haus und töteten, wen sie fanden. Dann steckten sie die Häuser an. Am Nachmittag schossen sie mit Kanonen in das brennende Dorf. Von 500 Bewohnern starben 124.\n\nIn Frankreich sprach man lange nur von Oradour. Der Leutnant Gustav Schlüter wurde 1953 in Abwesenheit verurteilt. Er starb 1965 zu Hause in Deutschland.",
+        "en": "On the evening of 24 August 1944 partisans and German soldiers had exchanged fire near a farm. The next morning soldiers sealed off the village of Maillé.\n\nThey went from house to house and killed whoever they found. Then they set the houses on fire. In the afternoon they fired guns into the burning village. Of 500 people who lived there 124 died.\n\nFor a long time France talked only about Oradour. Lieutenant Gustav Schlüter was convicted in his absence in 1953. He died at home in Germany in 1965."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Maillé Souvenir.jpg",
+        "caption": {
+          "de": "Das Haus der Erinnerung in Maillé, 2016.",
+          "en": "The house of remembrance in Maillé, 2016."
+        },
+        "credit": "Joël Thibault",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 124,
+        "note": {
+          "de": "Darunter 48 Kinder.",
+          "en": "Among them 48 children."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

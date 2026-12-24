@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:chenogne-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde von Chenogne",
+    "en": "The Chenogne killings"
+  },
+  "summary": {
+    "de": "Zwei Wochen nach Malmedy erschießen amerikanische Soldaten deutsche Gefangene. Die Armee verschweigt es, niemand wird bestraft.",
+    "en": "Two weeks after Malmedy American soldiers shoot German prisoners. The army keeps it quiet, and nobody is punished."
+  },
+  "time": "1945-01-01",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4090467",
+    "wikipedia": {
+      "de": "Massaker von Chenogne",
+      "en": "Chenogne massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chenogne_massacre",
+      "title": "Wikipedia (en): Chenogne massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.619, 49.99],
+      "name": {
+        "de": "Chenogne bei Bastogne, Belgien",
+        "en": "Chenogne near Bastogne, Belgium"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Nachricht von Malmedy ging schnell durch die amerikanischen Truppen. In manchen Einheiten hieß es nun: keine Gefangenen.\n\nAm 1. Januar 1945 nahm die 11. Panzerdivision das Dorf Chenogne ein. Deutsche Soldaten kamen mit erhobenen Händen aus den brennenden Häusern. Man führte sie auf ein Feld und erschoss sie. Augenzeugen sprachen von 60 bis 80 Toten.\n\nGeneral Patton schrieb in sein Tagebuch, er hoffe, dass man es verbergen könne. So kam es auch. Es war ein Kriegsverbrechen, gleich wer es beging.",
+        "en": "The news of Malmedy went quickly through the American troops. In some units the word was now: no prisoners.\n\nOn 1 January 1945 the 11th Armored Division took the village of Chenogne. German soldiers came out of the burning houses with their hands up. They were led to a field and shot. Eyewitnesses spoke of 60 to 80 dead.\n\nGeneral Patton wrote in his diary that he hoped it could be concealed. And so it was. It was a war crime, no matter who committed it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "11TH ARMORED DIVISION HALF-TRACKS MASSED on the outskirts of Bastogne.jpg",
+        "caption": {
+          "de": "Fahrzeuge der 11. US-Panzerdivision bei Bastogne, um die Jahreswende 1944/45. Zu ihr gehörten die Täter.",
+          "en": "Vehicles of the US 11th Armored Division near Bastogne around New Year 1945. The perpetrators belonged to it."
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:german-reich",
+        "low": 60,
+        "high": 80,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ardennes-offensive"
+      }
+    ]
+  }
+}

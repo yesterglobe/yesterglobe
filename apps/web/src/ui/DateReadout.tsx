@@ -33,7 +33,8 @@ function Readout({ onType }: { onType: Typing | undefined }) {
       const { year, month, day, hour, minute } = civil;
       let big = '';
       let small = '';
-      const campaign = atlas.fronts.campaignDay(now);
+      const { lng, lat } = atlas.map.getCenter();
+      const campaign = atlas.fronts.campaignDay(now, lng, lat);
       if (resolution === 'year') {
         big = formatYear(year, locale);
         small = atlas.eraName(locale);

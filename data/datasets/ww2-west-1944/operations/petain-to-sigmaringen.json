@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:petain-to-sigmaringen",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pétain wird nach Deutschland gebracht",
+    "en": "Pétain is taken to Germany"
+  },
+  "summary": {
+    "de": "Aus Vichy bringt ihn die Wehrmacht nach Belfort und dann über den Rhein. Das Ende seines Regimes erlebt er in einem deutschen Schloss.",
+    "en": "The Wehrmacht takes him from Vichy to Belfort and then across the Rhine. He lives through the end of his regime in a German castle."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1944-09-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+      "title": "Wikipedia (en): Sigmaringen enclave"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:vichy-france",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-08-20T08:00+02:00",
+          "at": [3.4267, 46.1278],
+          "place": "Vichy",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+              "title": "Wikipedia (en): Sigmaringen enclave"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-21T18:00+02:00",
+          "at": [6.8628, 47.6379],
+          "place": "Belfort",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+              "title": "Wikipedia (en): Sigmaringen enclave"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-09-07T10:00+02:00",
+          "at": [6.8628, 47.6379],
+          "place": "Belfort",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+              "title": "Wikipedia (en): Sigmaringen enclave"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-09-08T12:00+02:00",
+          "at": [9.2169, 48.0878],
+          "place": "Sigmaringen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+              "title": "Wikipedia (en): Sigmaringen enclave"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sigmaringen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:das-reich-to-normandy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Marsch der SS-Division „Das Reich“",
+    "en": "The march of the SS division “Das Reich”"
+  },
+  "summary": {
+    "de": "Von Montauban soll sie schnell in die Normandie. Partisanen halten sie auf, und sie rächt sich an den Bewohnern: in Tulle, in Oradour.",
+    "en": "From Montauban it is to move quickly to Normandy. Partisans hold it up, and it takes revenge on the people: in Tulle, in Oradour."
+  },
+  "time": {
+    "start": "1944-06-08",
+    "end": "1944-06-17"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+      "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tulle_massacre",
+      "title": "Wikipedia (en): Tulle massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oradour-sur-Glane_massacre",
+      "title": "Wikipedia (en): Oradour-sur-Glane massacre"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1944-06-08T06:00+02:00",
+          "at": [1.3558, 44.0181],
+          "place": "Montauban",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+              "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-08T21:00+02:00",
+          "at": [1.7655, 45.2673],
+          "place": "Tulle",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tulle_massacre",
+              "title": "Wikipedia (en): Tulle massacre"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-09T21:00+02:00",
+          "at": [1.25, 45.85],
+          "place": "Limoges",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+              "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-10T14:00+02:00",
+          "at": [1.041, 45.928],
+          "place": "Oradour-sur-Glane",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Oradour-sur-Glane_massacre",
+              "title": "Wikipedia (en): Oradour-sur-Glane massacre"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-06-12T12:00+02:00",
+          "at": [0.3361, 46.5819],
+          "place": "Poitiers",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+              "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-06-13T18:00+02:00",
+          "at": [-0.08, 47.26],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+              "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-06-17T12:00+02:00",
+          "at": [-1.0, 48.95],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2nd_SS_Panzer_Division_Das_Reich",
+              "title": "Wikipedia (en): 2nd SS Panzer Division Das Reich"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:tulle-massacre"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:oradour-sur-glane"
+      }
+    ]
+  }
+}

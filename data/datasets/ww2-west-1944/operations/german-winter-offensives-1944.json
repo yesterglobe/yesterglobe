@@ -1,0 +1,378 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-winter-offensives-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die deutschen Offensiven im Winter 1944",
+    "en": "The German winter offensives of 1944"
+  },
+  "summary": {
+    "de": "Am 16. Dezember 1944 greift die Wehrmacht in den Ardennen an, am 1. Januar 1945 im Elsass. Sie kommt bis kurz vor die Maas, aber nicht hinüber.",
+    "en": "On 16 December 1944 the Wehrmacht attacks in the Ardennes, on 1 January 1945 in Alsace. It gets almost to the Meuse but not across."
+  },
+  "time": {
+    "start": "1944-12-16",
+    "end": "1945-01-11"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 16 December 1944"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/Canada/CA/Victory/maps/Victory-9.jpg",
+      "title": "C. P. Stacey: The Victory Campaign, 1960, map 9",
+      "locator": "the Ardennes, 16–26 December"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/maps/USA-E-Riviera-34.jpg",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993, map 34",
+      "locator": "the last German offensive"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-8.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 8"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-14.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 14"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-18.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 18"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Western Europe, 1–11 January 1945"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "defender"
+      }
+    ],
+    "advance": {
+      "actor": "state:german-reich",
+      "against": ["state:united-states"],
+      "theatre": {
+        "dataset": "borders-europe-1936",
+        "entities": ["france", "belgium", "luxembourg", "netherlands"],
+        "at": "1940-05-09",
+        "bbox": [-5.3, 42.25, 8.3, 53.75]
+      },
+      "origin": [
+        {
+          "t": "1944-12-16T05:30+01:00",
+          "line": [
+            [6.341, 50.489],
+            [6.378, 50.255],
+            [6.366, 50.208],
+            [6.312, 50.174],
+            [6.258, 50.167],
+            [6.185, 50.111],
+            [6.118, 49.999],
+            [6.139, 49.952],
+            [6.245, 49.869],
+            [6.43, 49.79]
+          ]
+        },
+        {
+          "t": "1945-01-01",
+          "line": [[7.2, 49.13], [7.35, 49.1], [7.5, 49.09], [7.62, 49.1]]
+        },
+        {
+          "t": "1945-01-02",
+          "line": [[7.75, 49.06], [7.95, 49.04], [8.2, 48.98]]
+        },
+        {
+          "t": "1945-01-05",
+          "line": [[8.0, 48.74], [7.94, 48.68]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-12-17",
+          "at": [6.285, 50.3808],
+          "place": "Honsfeld",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-11.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 11, p. 260"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-17",
+          "at": [6.0545, 50.3754],
+          "place": "Ligneuville",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-11.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 11, p. 260"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-18",
+          "at": [6.25, 50.4],
+          "place": "Büllingen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 18 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-18",
+          "at": [6.0255, 50.0562],
+          "place": "Clervaux",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-8.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 8, p. 191"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-19",
+          "at": [6.1531, 49.8707],
+          "place": "Diekirch",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 19 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-19",
+          "at": [5.7894, 50.132],
+          "place": "Houffalize",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-14.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 14, p. 316"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-19",
+          "at": [5.9372, 49.9623],
+          "place": "Wiltz",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 19 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-20",
+          "at": [6.4136, 49.8148],
+          "place": "Echternach",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-10.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 10, p. 256"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-21",
+          "at": [6.117, 50.267],
+          "place": "Sankt Vith",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 21 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-23",
+          "at": [5.9179, 50.286],
+          "place": "Vielsalm",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-17.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 17, p. 418"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-24",
+          "at": [5.0072, 50.2308],
+          "place": "Celles",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-18.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 18, p. 440"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-24",
+          "at": [5.6592, 50.2913],
+          "place": "Manhay",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 24 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-24",
+          "at": [5.2218, 50.159],
+          "place": "Rochefort",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-18.html",
+              "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+              "locator": "ch. 18, p. 438"
+            }
+          ]
+        },
+        {
+          "t": "1945-01-09",
+          "at": [7.98, 48.9],
+          "place": "Hatten",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Western Europe, 9 January 1945"
+            }
+          ]
+        }
+      ],
+      "limit": [
+        [8.5, 50.7],
+        [6.35, 50.66],
+        [6.22, 50.6],
+        [6.243, 50.436],
+        [6.201, 50.416],
+        [6.202, 50.381],
+        [6.122, 50.386],
+        [6.053, 50.411],
+        [5.941, 50.38],
+        [5.85, 50.371],
+        [5.741, 50.306],
+        [5.682, 50.324],
+        [5.63, 50.322],
+        [5.576, 50.252],
+        [5.375, 50.193],
+        [5.27, 50.177],
+        [5.224, 50.195],
+        [5.177, 50.18],
+        [5.166, 50.211],
+        [5.118, 50.239],
+        [5.039, 50.261],
+        [4.987, 50.264],
+        [4.953, 50.238],
+        [4.964, 50.202],
+        [5.181, 50.112],
+        [5.364, 49.981],
+        [5.447, 49.96],
+        [5.647, 49.951],
+        [5.669, 49.972],
+        [5.655, 50.005],
+        [5.666, 50.029],
+        [5.72, 50.041],
+        [5.775, 50.031],
+        [5.793, 50.012],
+        [5.785, 49.986],
+        [5.727, 49.942],
+        [5.719, 49.918],
+        [5.784, 49.888],
+        [5.802, 49.864],
+        [5.827, 49.864],
+        [5.899, 49.888],
+        [5.972, 49.899],
+        [6.018, 49.894],
+        [6.043, 49.878],
+        [6.061, 49.847],
+        [6.096, 49.823],
+        [6.118, 49.843],
+        [6.17, 49.836],
+        [6.207, 49.861],
+        [6.204, 49.846],
+        [6.329, 49.829],
+        [6.3, 49.86],
+        [6.358, 49.818],
+        [6.38, 49.786],
+        [6.5, 49.78],
+        [6.42, 49.6],
+        [6.55, 49.45],
+        [6.75, 49.3],
+        [6.95, 49.2],
+        [7.075, 49.115],
+        [7.12, 49.132],
+        [7.159, 49.115],
+        [7.191, 49.086],
+        [7.236, 49.076],
+        [7.3, 49.09],
+        [7.371, 49.068],
+        [7.384, 49.047],
+        [7.387, 48.968],
+        [7.415, 48.95],
+        [7.493, 48.944],
+        [7.532, 48.955],
+        [7.558, 48.972],
+        [7.638, 48.975],
+        [7.72, 48.995],
+        [7.772, 48.995],
+        [7.921, 48.935],
+        [7.933, 48.881],
+        [7.979, 48.864],
+        [8.026, 48.88],
+        [8.045, 48.901],
+        [8.144, 48.91],
+        [8.12, 48.86],
+        [8.07, 48.8],
+        [7.909, 48.738],
+        [7.872, 48.689],
+        [7.885, 48.676],
+        [7.924, 48.689],
+        [7.88, 48.62],
+        [7.84, 48.5],
+        [7.8, 48.3],
+        [7.62, 47.0]
+      ],
+      "heldUntil": "1945-01-12"
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:hurtgen-forest",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht im Hürtgenwald",
+    "en": "The Battle of Hürtgen Forest"
+  },
+  "summary": {
+    "de": "Drei Monate kämpfen Amerikaner um einen dunklen Wald südlich von Aachen. Granaten zerreißen die Baumkronen und regnen auf sie herab.",
+    "en": "For three months Americans fight for a dark forest south of Aachen. Shells tear apart the treetops and rain down on them."
+  },
+  "time": {
+    "start": "1944-09-19",
+    "end": "1944-12-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162287",
+    "wikipedia": {
+      "de": "Schlacht im Hürtgenwald",
+      "en": "Battle of Hürtgen Forest"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hürtgen_Forest",
+      "title": "Wikipedia (en): Battle of Hürtgen Forest"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-14.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 14"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Siegfried/USA-E-Siegfried-15.html",
+      "title": "Charles B. MacDonald: The Siegfried Line Campaign, 1963",
+      "locator": "ch. 15, p. 349"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.3628, 50.7086],
+      "name": {
+        "de": "Hürtgenwald, Deutschland",
+        "en": "Hürtgen Forest, Germany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eigentlich sollte der Wald nur die Flanke des Angriffs auf Aachen sichern. Dann wurde daraus die längste Schlacht auf deutschem Boden, 88 Tage.\n\nZwischen dichten Tannen halfen weder Panzer noch Flugzeuge. Im Boden lagen Minen, dazwischen Bunker. Granaten explodierten in den Wipfeln, und Splitter von Stahl und Holz fielen von oben. Anfang November nahm eine Division das Dorf Schmidt und verlor es am nächsten Tag wieder.\n\nMindestens 33.000 Amerikaner und 28.000 Deutsche waren am Ende tot, verwundet oder krank. Dann begann nebenan die Schlacht in den Ardennen.",
+        "en": "At first the forest was only meant to secure the flank of the attack on Aachen. Then it turned into the longest battle on German soil, 88 days.\n\nAmong dense firs neither tanks nor aircraft were of help. There were mines in the ground and bunkers in between. Shells exploded in the treetops, and splinters of steel and wood fell from above. In early November a division took the village of Schmidt and lost it again the next day.\n\nIn the end at least 33,000 Americans and 28,000 Germans were dead, wounded or sick. Then the battle in the Ardennes began next door."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jeep in sea of mud in the Hürtgen Forest.jpg",
+        "caption": {
+          "de": "Ein Jeep im Schlamm des Hürtgenwalds, 1944.",
+          "en": "A jeep in the mud of the Hürtgen Forest, 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Artillery-damaged trees in the Hürtgen Forest.jpg",
+        "caption": {
+          "de": "Von Granaten zerrissene Bäume.",
+          "en": "Trees torn apart by shells."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "low": 33000,
+        "high": 55000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:german-reich",
+        "best": 28000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:american-front-in-germany-1944"
+      }
+    ]
+  }
+}

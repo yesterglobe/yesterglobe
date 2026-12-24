@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sigmaringen",
+  "kind": "event.politics",
+  "title": {
+    "de": "Eine Regierung im Schloss",
+    "en": "A government in a castle"
+  },
+  "summary": {
+    "de": "Die Wehrmacht nimmt Marschall Pétain mit nach Deutschland. In Sigmaringen spielt der Rest des Vichy-Regimes noch acht Monate lang Regierung.",
+    "en": "The Germans take Marshal Pétain with them to Germany. In Sigmaringen what is left of the Vichy regime plays at governing for eight more months."
+  },
+  "time": {
+    "start": "1944-08-20",
+    "end": "1945-04-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2544916",
+    "wikipedia": {
+      "de": "Commission gouvernementale de Sigmaringen",
+      "en": "Sigmaringen enclave"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sigmaringen_enclave",
+      "title": "Wikipedia (en): Sigmaringen enclave"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.2169, 48.0878],
+      "name": {
+        "de": "Sigmaringen, Deutschland",
+        "en": "Sigmaringen, Germany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:vichy-france",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1940 hatte Philippe Pétain in Vichy regiert und mit Deutschland zusammengearbeitet. Am 20. August 1944 holten ihn deutsche Soldaten gegen seinen Willen ab. Am 8. September kam er in Sigmaringen an.\n\nIm Schloss der Hohenzollern wohnten nun Pétain, sein früherer Regierungschef Pierre Laval und einige Minister. Es gab Botschaften, eine Zeitung und ein Radio. Pétain und Laval wollten nicht mehr mitmachen. Etwa 6000 Franzosen lebten in der kleinen Stadt, viele in Schulen und Turnhallen.\n\nEnde April 1945 kamen die Alliierten. Laval floh nach Spanien. Pétain fuhr nach Frankreich und ließ sich festnehmen. Mehrere der anderen wurden später verurteilt und hingerichtet.",
+        "en": "Since 1940 Philippe Pétain had governed in Vichy and worked with Germany. On 20 August 1944 German soldiers took him away against his will. On 8 September he arrived in Sigmaringen.\n\nPétain, his former head of government Pierre Laval and some ministers now lived in the castle of the Hohenzollerns. There were embassies, a newspaper and a radio station. Pétain and Laval no longer wanted to take part. About 6,000 French people lived in the small town, many of them in schools and gyms.\n\nAt the end of April 1945 the Allies arrived. Laval fled to Spain. Pétain went to France and was arrested there. Several of the others were later tried and executed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schloss Sigmaringen.jpg",
+        "caption": {
+          "de": "Das Schloss Sigmaringen, 2005.",
+          "en": "Sigmaringen Castle, 2005."
+        },
+        "credit": "Roland Nonnenmacher",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

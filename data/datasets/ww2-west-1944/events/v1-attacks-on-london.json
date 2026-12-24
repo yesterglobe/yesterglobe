@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:v1-attacks-on-london",
+  "kind": "event.bombing",
+  "title": {
+    "de": "V1: Die fliegenden Bomben",
+    "en": "V-1: The flying bombs"
+  },
+  "summary": {
+    "de": "Seit dem 13. Juni 1944 fliegen Bomben ohne Piloten nach London. Solange sie brummen, ist es gut. Wenn es still wird, stürzen sie ab.",
+    "en": "From 13 June 1944 bombs without pilots fly to London. As long as they buzz, all is well. When they go silent, they fall."
+  },
+  "time": {
+    "start": "1944-06-13",
+    "end": "1945-03-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/V-1_flying_bomb",
+      "title": "Wikipedia (en): V-1 flying bomb"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1276, 51.5072],
+      "name": {
+        "de": "London",
+        "en": "London"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine Woche nach der Landung in der Normandie schoss die Wehrmacht die ersten V1 von der französischen Küste ab. „V“ stand für Vergeltung, so nannte es die deutsche Propaganda. Die V1 war ein kleines Flugzeug aus Blech mit einer Bombe in der Spitze. Ein Autopilot hielt den Kurs.\n\nGenau zielen konnte sie nicht. Sie traf Häuser, Läden, Kirchen. An manchen Tagen kamen mehr als hundert. Flugzeuge und Kanonen mit neuen Zündern schossen viele ab.\n\nAls die Alliierten die Küste erreichten, wurde es in London ruhiger. Dafür fielen die Bomben nun auf Antwerpen.",
+        "en": "One week after the landing in Normandy the Germans launched the first V-1s from the French coast. “V” stood for “Vergeltung”, retaliation, as German propaganda called it. The V-1 was a small aircraft made of sheet metal with a bomb in its nose. An autopilot kept it on course.\n\nIt could not aim precisely. It hit houses, shops and churches. On some days more than a hundred came. Aircraft and guns with new fuses shot down many of them.\n\nWhen the Allies reached the coast, London became quieter. Now the bombs fell on Antwerp instead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Flying Bomb- V1 Bomb Damage in London, England, UK, 1944 D21237.jpg",
+        "caption": {
+          "de": "Nach einem Einschlag in London suchen Helfer nach Verschütteten, 1944.",
+          "en": "After a hit in London rescuers search for people buried under the rubble, 1944."
+        },
+        "credit": "Ministry of Information",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Spitfire Tipping V-1 Flying Bomb.jpg",
+        "caption": {
+          "de": "Ein britischer Jäger drängt eine V1 aus ihrer Bahn, 1944.",
+          "en": "A British fighter pushes a V-1 off its course, 1944."
+        },
+        "credit": "Walton",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 6184,
+        "note": {
+          "de": "Im Raum London.",
+          "en": "In the London area."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 24165,
+        "note": {
+          "de": "Tote und Verletzte im Raum London.",
+          "en": "Dead and injured in the London area."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

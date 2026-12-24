@@ -110,6 +110,12 @@ const VISTULA: Scene = {
   center: [24.6, 53.2],
   zoom: 4.9,
 };
+const NORMANDY: Scene = {
+  t: fromCivil(1944, 8, 24),
+  span: 60,
+  center: [2.4, 48.6],
+  zoom: 5.6,
+};
 const MEZZOGIORNO: Scene = {
   t: fromCivil(1943, 9, 13),
   span: 60,
@@ -242,6 +248,11 @@ const STORIES = {
     scene: VISTULA,
     de: ['Von Leningrad bis Budapest', '1944–1945'],
     en: ['From Leningrad to Budapest', '1944–1945'],
+  },
+  'ww2-from-normandy-to-the-ardennes': {
+    scene: NORMANDY,
+    de: ['Von der Normandie bis zu den Ardennen', '1944–1945'],
+    en: ['From Normandy to the Ardennes', '1944–1945'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -381,6 +392,11 @@ function cards(): Map<string, Card> {
     scene: VISTULA,
     title: l === 'de' ? 'Krieg im Osten 1944' : 'The war in the East, 1944',
     line: l === 'de' ? 'Von Leningrad bis Budapest' : 'From Leningrad to Budapest',
+  }));
+  both('topic-ww2-west-1944', (l) => ({
+    scene: NORMANDY,
+    title: l === 'de' ? 'Krieg im Westen 1944' : 'The war in the West, 1944',
+    line: l === 'de' ? 'Von der Normandie bis zu den Ardennen' : 'From Normandy to the Ardennes',
   }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:mortain-counterattack",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Gegenangriff bei Mortain",
+    "en": "The counterattack at Mortain"
+  },
+  "summary": {
+    "de": "Hitler will die Lücke in der Normandie wieder schließen und schickt seine Panzer nach Westen. So fahren sie tiefer in die Falle.",
+    "en": "Hitler wants to close the gap in Normandy again and sends his tanks west. This takes them deeper into the trap."
+  },
+  "time": {
+    "start": "1944-08-07",
+    "end": "1944-08-13"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q698220",
+    "wikipedia": {
+      "de": "Unternehmen Lüttich",
+      "en": "Operation Lüttich"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Lüttich",
+      "title": "Wikipedia (en): Operation Lüttich"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-24.html",
+      "title": "Martin Blumenson: Breakout and Pursuit, 1961",
+      "locator": "ch. 24"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.9397, 48.6486],
+      "name": {
+        "de": "Mortain, Frankreich",
+        "en": "Mortain, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Amerikaner strömten durch die Lücke bei Avranches. Feldmarschall Günther von Kluge wollte sich an die Seine zurückziehen. Hitler verbot es und befahl einen Angriff bis zur Küste.\n\nKurz nach Mitternacht begann am 7. August 1944 der Angriff. Auf einem Hügel über Mortain hielten 700 Amerikaner aus, eingeschlossen, versorgt aus der Luft. Mehr als 300 von ihnen wurden getötet oder verwundet. Als der Morgennebel verschwand, kamen die Flugzeuge der Alliierten.\n\nNach einem Tag war der Angriff gescheitert. Die Panzer standen nun weit im Westen, während die Alliierten sie im Süden und Norden umgingen.",
+        "en": "The Americans poured through the gap at Avranches. Field Marshal Günther von Kluge wanted to withdraw to the Seine. Hitler forbade it and ordered an attack all the way to the coast.\n\nShortly after midnight on 7 August 1944 the attack began. On a hill above Mortain 700 Americans held out, surrounded and supplied from the air. More than 300 of them were killed or wounded. When the morning fog lifted, the Allied aircraft came.\n\nAfter one day the attack had failed. The tanks now stood far to the west, while the Allies went around them in the south and the north."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Mortain - Devastated German Tank.jpg",
+        "caption": {
+          "de": "Zerstörte deutsche Fahrzeuge bei Mortain, August 1944.",
+          "en": "Destroyed German vehicles near Mortain, August 1944."
+        },
+        "credit": "Archives Normandie 1939–45",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:allied-front-in-the-west-1944"
+      }
+    ]
+  }
+}

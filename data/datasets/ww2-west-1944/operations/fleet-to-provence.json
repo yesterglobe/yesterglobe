@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fleet-to-provence",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte in die Provence",
+    "en": "The fleet to Provence"
+  },
+  "summary": {
+    "de": "In Neapel gehen die Soldaten an Bord, in Korsika sammelt sich die Flotte. Am Morgen des 15. August liegt sie vor der Küste der Provence.",
+    "en": "In Naples the soldiers go on board, off Corsica the fleet gathers. On the morning of 15 August it lies off the coast of Provence."
+  },
+  "time": {
+    "start": "1944-08-12",
+    "end": "1944-08-15"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-5.html",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+      "locator": "ch. 5, p. 90"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-7.html",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+      "locator": "ch. 7"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-08-12T12:00+02:00",
+          "at": [14.26, 40.83],
+          "place": "Neapel",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-5.html",
+              "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+              "locator": "ch. 5, p. 90"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-08-14T06:00+02:00",
+          "at": [8.5, 41.95],
+          "place": "Ajaccio",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-5.html",
+              "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+              "locator": "ch. 5, p. 90"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-08-14T22:00+02:00",
+          "at": [7.2, 42.9],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-7.html",
+              "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+              "locator": "ch. 7"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-08-15T08:00+02:00",
+          "at": [6.66, 43.24],
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-7.html",
+              "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+              "locator": "ch. 7"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-in-provence"
+      }
+    ]
+  }
+}

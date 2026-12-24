@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:atlantic-pockets",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die vergessenen Festungen am Atlantik",
+    "en": "The forgotten fortresses on the Atlantic"
+  },
+  "summary": {
+    "de": "Frankreich ist frei, nur ein paar Häfen nicht. In Lorient, Saint-Nazaire, La Rochelle und Dünkirchen sitzen Deutsche bis zum letzten Tag.",
+    "en": "France is free, except for a few ports. In Lorient, Saint-Nazaire, La Rochelle and Dunkirk Germans stay until the last day."
+  },
+  "time": {
+    "start": "1944-08",
+    "end": "1945-05-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q756540",
+    "wikipedia": {
+      "de": "Atlantikfestung",
+      "en": "Atlantic pockets"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Atlantic_pockets",
+      "title": "Wikipedia (en): Atlantic pockets"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Poches_de_l'Atlantique",
+      "title": "Wikipedia (fr): Poches de l'Atlantique"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Breakout/USA-E-Breakout-30.html",
+      "title": "Martin Blumenson: Breakout and Pursuit, 1961",
+      "locator": "ch. 30, p. 654"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Dunkirk_(1944–1945)",
+      "title": "Wikipedia (en): Siege of Dunkirk (1944–1945)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.2137, 47.2735],
+      "name": {
+        "de": "Saint-Nazaire und andere Häfen, Frankreich",
+        "en": "Saint-Nazaire and other ports, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:czechoslovakia",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hitler hatte die Häfen am Atlantik zu Festungen erklärt. Um Brest wurde im September 1944 so hart gekämpft, dass von der Stadt fast nichts blieb. Danach verzichteten die Alliierten auf weitere Angriffe und schlossen die übrigen Häfen nur ein.\n\nVor den Festungen lagen meist Franzosen aus der Résistance, vor Dünkirchen eine tschechoslowakische Brigade. Drinnen lebten auch viele Bewohner, monatelang abgeschnitten.\n\nRoyan wurde noch im April 1945 bombardiert und gestürmt. Die Garnison von Saint-Nazaire ergab sich erst am 11. Mai 1945, drei Tage nach dem Ende des Krieges in Europa.",
+        "en": "Hitler had declared the ports on the Atlantic to be fortresses. In September 1944 the fighting for Brest was so hard that almost nothing was left of the city. After that the Allies gave up further attacks and only surrounded the other ports.\n\nMost of those who lay outside the fortresses were Frenchmen from the Resistance, outside Dunkirk it was a Czechoslovak brigade. Many inhabitants lived inside too, cut off for months.\n\nRoyan was bombed and stormed as late as April 1945. The garrison of Saint-Nazaire surrendered only on 11 May 1945, three days after the end of the war in Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Monument de la reddition - Bouvron - 01.jpg",
+        "caption": {
+          "de": "Das Denkmal in Bouvron, wo sich die Deutschen von Saint-Nazaire ergaben.",
+          "en": "The memorial in Bouvron, where the Germans of Saint-Nazaire surrendered."
+        },
+        "credit": "Alonso",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

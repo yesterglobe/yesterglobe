@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:malmedy-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker bei Malmedy",
+    "en": "The Malmedy massacre"
+  },
+  "summary": {
+    "de": "An einer Straßenkreuzung in Belgien schießt die Waffen-SS auf amerikanische Gefangene, die auf einer Wiese stehen. 84 Männer sterben.",
+    "en": "At a crossroads in Belgium the Waffen-SS opens fire on American prisoners standing in a meadow. 84 men die."
+  },
+  "time": "1944-12-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162228",
+    "wikipedia": {
+      "de": "Malmedy-Massaker",
+      "en": "Malmedy massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Malmedy_massacre",
+      "title": "Wikipedia (en): Malmedy massacre"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-11.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 11, p. 261"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.0662, 50.4039],
+      "name": {
+        "de": "Baugnez bei Malmedy, Belgien",
+        "en": "Baugnez near Malmedy, Belgium"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Kampfgruppe des SS-Offiziers Joachim Peiper sollte als Erste an der Maas sein. Am zweiten Tag der Offensive traf sie bei Baugnez auf eine amerikanische Kolonne, die sich nach kurzem Kampf ergab.\n\nDie SS stellte die Gefangenen auf ein Feld und schoss mit Maschinengewehren. Dann gingen Soldaten durch die Reihen und töteten, wer noch atmete. 43 Männer hatten sich tot gestellt oder waren weggelaufen und erreichten Malmedy.\n\nPeipers Truppe mordete weiter: nach amerikanischer Zählung etwa 350 Gefangene und mindestens 100 belgische Zivilisten, an zwölf Orten.",
+        "en": "The battle group of the SS officer Joachim Peiper was to be the first at the Meuse. On the second day of the offensive it met an American column near Baugnez that surrendered after a short fight.\n\nThe SS put the prisoners in a field and fired machine guns at them. Then soldiers went through the rows and killed those who were still breathing. 43 men who had played dead or run away reached Malmedy.\n\nPeiper’s troops went on murdering: by the American count about 350 prisoners and at least 100 Belgian civilians, at twelve places."
+      },
+      "significance": {
+        "de": "1946 wurden die Täter in Dachau verurteilt. Hingerichtet wurde keiner von ihnen.",
+        "en": "In 1946 the perpetrators were convicted in Dachau. None of them was executed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Malmedy Massacre b.jpg",
+        "caption": {
+          "de": "Wochen später gibt der Schnee die Ermordeten frei. Ein amerikanischer Soldat steht am Feld.",
+          "en": "Weeks later the snow gives up the murdered. An American soldier stands at the field."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "best": 84
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ardennes-offensive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:thiaroye-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Thiaroye",
+    "en": "The Thiaroye massacre"
+  },
+  "summary": {
+    "de": "Westafrikanische Soldaten kommen aus deutscher Gefangenschaft heim und verlangen ihren Sold. Die französische Armee schießt auf sie.",
+    "en": "West African soldiers come home from German captivity and ask for their pay. The French army opens fire on them."
+  },
+  "time": "1944-12-01",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q303059",
+    "wikipedia": {
+      "de": "Thiaroye-Massaker",
+      "en": "Thiaroye massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thiaroye_massacre",
+      "title": "Wikipedia (en): Thiaroye massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-17.377, 14.756],
+      "name": {
+        "de": "Thiaroye bei Dakar, Senegal",
+        "en": "Thiaroye near Dakar, Senegal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-provisional-government",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sie hatten 1940 für Frankreich gekämpft und vier Jahre in deutschen Lagern gesessen. Im November 1944 brachte ein Schiff mehr als tausend von ihnen nach Dakar. Den Sold für die Zeit im Lager hatte man ihnen versprochen, aber nicht gezahlt.\n\nSie wollten ohne das Geld nicht weiterfahren und hielten einen General fest. Am Morgen des 1. Dezember umstellten Soldaten das Lager und schossen.\n\nDie Armee meldete zuerst 35 Tote und sprach von Meuterei. Ein Bericht vom selben Monat nennt 70, Überlebende sprachen von bis zu 300. 34 Männer kamen ins Gefängnis. Erst 2024 nannte ein französischer Präsident es ein Massaker.",
+        "en": "They had fought for France in 1940 and spent four years in German camps. In November 1944 a ship took more than a thousand of them to Dakar. The pay for their time in the camps had been promised but not paid.\n\nThey did not want to travel on without the money and held a general. On the morning of 1 December soldiers surrounded the camp and opened fire.\n\nThe army first reported 35 dead and spoke of a mutiny. A report from the same month gives 70, survivors spoke of up to 300. 34 men went to prison. Only in 2024 did a French president call it a massacre."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Thiaroye Mural DSCN1029.jpg",
+        "caption": {
+          "de": "Ein Wandbild in Dakar erinnert an das Massaker, 2006.",
+          "en": "A mural in Dakar recalls the massacre, 2006."
+        },
+        "credit": "Erica Kowal",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 35,
+        "high": 300,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

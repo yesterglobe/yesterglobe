@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-bastogne",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung von Bastogne",
+    "en": "The siege of Bastogne"
+  },
+  "summary": {
+    "de": "Sieben Straßen treffen sich in Bastogne. Die Amerikaner sind eingeschlossen, frieren und sollen sich ergeben. Ihre Antwort ist ein einziges Wort.",
+    "en": "Seven roads meet in Bastogne. The Americans are surrounded and freezing and are told to surrender. Their reply is a single word."
+  },
+  "time": {
+    "start": "1944-12-20",
+    "end": "1944-12-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q708181",
+    "wikipedia": {
+      "de": "Belagerung von Bastogne",
+      "en": "Siege of Bastogne"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Bastogne",
+      "title": "Wikipedia (en): Siege of Bastogne"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-19.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 19"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Ardennes/USA-E-Ardennes-21.html",
+      "title": "Hugh M. Cole: The Ardennes: Battle of the Bulge, 1965",
+      "locator": "ch. 21"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.7181, 50.0003],
+      "name": {
+        "de": "Bastogne, Belgien",
+        "en": "Bastogne, Belgium"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 19. Dezember 1944 kamen Lastwagen mit Fallschirmjägern der 101. Division in Bastogne an, kurz vor den Deutschen. Zwei Tage später war die Stadt umstellt. Es fehlten Wintermäntel, Munition und Ärzte.\n\nAm 22. Dezember forderte ein deutscher General die Übergabe. Der amerikanische Befehlshaber Anthony McAuliffe schrieb zurück: „Nuts!“ Das heißt etwa: Ihr spinnt wohl.\n\nAm nächsten Tag klarte es auf, und Flugzeuge warfen Munition, Essen und Medizin ab. Am 26. Dezember um 16:50 Uhr erreichte der erste Panzer aus Pattons Armee die Stadt.",
+        "en": "On the night of 18 December 1944 lorries with paratroopers of the 101st Division arrived in Bastogne, just ahead of the Germans. Two days later the town was surrounded. There was a lack of winter coats, ammunition and doctors.\n\nOn 22 December a German general demanded surrender. The American commander Anthony McAuliffe wrote back: “Nuts!”\n\nThe next day the sky cleared, and aircraft dropped ammunition, food and medicine. On 26 December at 4:50 in the afternoon the first tank of Patton’s army reached the town."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bastogne resupply1944 sm.jpg",
+        "caption": {
+          "de": "Flugzeuge werfen Nachschub über Bastogne ab, 26. Dezember 1944.",
+          "en": "Aircraft drop supplies over Bastogne, 26 December 1944."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "1944 Cobra King first in Bastogne.jpg",
+        "caption": {
+          "de": "Der erste Panzer, der die Stadt erreichte, mit seiner Besatzung.",
+          "en": "The first tank to reach the town, with its crew."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:ardennes-offensive"
+      }
+    ]
+  }
+}

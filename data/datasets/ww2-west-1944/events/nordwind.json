@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:nordwind",
+  "kind": "event.battle",
+  "title": {
+    "de": "Straßburg soll geräumt werden",
+    "en": "Strasbourg is to be given up"
+  },
+  "summary": {
+    "de": "In der Neujahrsnacht greift die Wehrmacht im Elsass an. Eisenhower will Straßburg räumen. De Gaulle weigert sich und droht mit dem Bruch.",
+    "en": "On New Year’s Eve the Wehrmacht attacks in Alsace. Eisenhower wants to give up Strasbourg. De Gaulle refuses and threatens to break away."
+  },
+  "time": {
+    "start": "1944-12-31",
+    "end": "1945-01-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q327044",
+    "wikipedia": {
+      "de": "Unternehmen Nordwind",
+      "en": "Operation Northwind (1944)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Nordwind",
+      "title": "Wikipedia (en): Operation Nordwind"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-27.html",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+      "locator": "ch. 27, p. 496"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-E-Riviera/USA-E-Riviera-28.html",
+      "title": "Jeffrey J. Clarke, Robert Ross Smith: Riviera to the Rhine, 1993",
+      "locator": "ch. 28"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.76, 48.82],
+      "name": {
+        "de": "Nördliches Elsass, Frankreich",
+        "en": "Northern Alsace, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Amerikaner hatten Truppen in die Ardennen geschickt, und ihre Linie im Elsass war dünn. Das nutzte Hitler für den letzten großen Angriff im Westen.\n\nEisenhower wollte sich auf die Vogesen zurückziehen. Für die Menschen in Straßburg hätte das Rache bedeutet. De Gaulle ließ ausrichten, dann werde seine Armee eben allein kämpfen. Am 3. Januar 1945 gab Eisenhower nach. Französische Soldaten übernahmen die Stadt.\n\nZwei Wochen lang wurde in den Dörfern Hatten und Rittershoffen von Haus zu Haus gekämpft, während die Bewohner im Keller saßen. Am 25. Januar endete der Angriff vor Hagenau.",
+        "en": "The Americans had sent troops to the Ardennes, and their line in Alsace was thin. Hitler used this for the last big attack in the west.\n\nEisenhower wanted to withdraw to the Vosges. For the people of Strasbourg this would have meant revenge. De Gaulle sent word that in that case his army would fight on its own. On 3 January 1945 Eisenhower gave way. French soldiers took over the city.\n\nFor two weeks there was fighting from house to house in the villages of Hatten and Rittershoffen, while the people sat in their cellars. On 25 January the attack ended outside Haguenau."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "US-TankmovementDrusenheim.jpg",
+        "caption": {
+          "de": "Amerikanische Panzer im Elsass, Januar 1945.",
+          "en": "American tanks in Alsace, January 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:german-winter-offensives-1944"
+      }
+    ]
+  }
+}
