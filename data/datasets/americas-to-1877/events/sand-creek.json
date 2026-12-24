@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:sand-creek",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker am Sand Creek",
+    "en": "The Sand Creek massacre"
+  },
+  "summary": {
+    "de": "Über dem Zelt von Black Kettle weht die Fahne der USA, darunter eine weiße. 675 Soldaten greifen das Lager trotzdem an. Die meisten Toten sind Frauen und Kinder.",
+    "en": "Above the tent of Black Kettle flies the flag of the United States, below it a white one. 675 soldiers attack the camp all the same. Most of the dead are women and children."
+  },
+  "time": "1864-11-29",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2164344",
+    "wikipedia": {
+      "de": "Sand-Creek-Massaker",
+      "en": "Sand Creek massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sand_Creek_massacre",
+      "title": "Wikipedia (en): Sand Creek massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Silas_Soule",
+      "title": "Wikipedia (en): Silas Soule"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Chivington",
+      "title": "Wikipedia (en): John Chivington"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-102.5286, 38.5408],
+      "name": {
+        "de": "Sand Creek, Colorado",
+        "en": "Sand Creek, Colorado"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cheyenne",
+        "role": "victim"
+      },
+      {
+        "actor": "people:arapaho",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Cheyenne und Arapaho lagerten dort, weil man ihnen in Fort Lyon Schutz versprochen hatte. Die meisten Jäger waren unterwegs.\n\nOberst John Chivington, vorher Prediger, ließ den ganzen Tag schießen. Seine Männer schnitten den Toten Teile des Körpers ab und zeigten sie in Denver vor.\n\nHauptmann Silas Soule befahl seinen Leuten, nicht zu schießen, und schrieb auf, was er gesehen hatte. Er sagte gegen Chivington aus und wurde wenige Wochen später auf der Straße ermordet. Bestraft wurde für das Massaker niemand.",
+        "en": "The Cheyenne and Arapaho were camping there because they had been promised protection at Fort Lyon. Most of the hunters were away.\n\nColonel John Chivington, formerly a preacher, had them fired on all day long. His men cut parts of the body off the dead and showed them around in Denver.\n\nCaptain Silas Soule ordered his men not to fire and wrote down what he had seen. He testified against Chivington and was murdered in the street a few weeks later. Nobody was punished for the massacre."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Camp Weld Conference.jpg",
+        "caption": {
+          "de": "28. September 1864: Black Kettle und andere kommen nach Denver, um Frieden zu schließen. Zwei Monate später folgt der Überfall.",
+          "en": "28 September 1864: Black Kettle and others come to Denver to make peace. The attack follows two months later."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Captain Silas S. Soule (cropped).jpg",
+        "caption": {
+          "de": "Silas Soule. Er verbot seinen Männern zu schießen und sagte später aus.",
+          "en": "Silas Soule. He forbade his men to shoot and later testified."
+        },
+        "credit": "Denver Public Library",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 70,
+        "best": 150,
+        "high": 600,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die meisten Quellen nennen etwa 150 Tote, zwei Drittel davon Frauen und Kinder. Ein Augenzeuge sprach von 70 bis 80, Chivington selbst von 500 bis 600.",
+          "en": "Most sources name about 150 dead, two thirds of them women and children. An eyewitness spoke of 70 to 80, Chivington himself of 500 to 600."
+        }
+      }
+    ]
+  }
+}

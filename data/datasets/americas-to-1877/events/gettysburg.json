@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:gettysburg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Gettysburg: Drei Tage, die Lee nicht mehr aufholt",
+    "en": "Gettysburg: three days from which Lee never recovers"
+  },
+  "summary": {
+    "de": "Lee trägt den Krieg in den Norden. Am dritten Tag schickt er 12.000 Männer über ein offenes Feld. Die Hälfte kommt nicht zurück.",
+    "en": "Lee carries the war into the North. On the third day he sends 12,000 men across an open field. Half of them do not come back."
+  },
+  "time": {
+    "start": "1863-07-01",
+    "end": "1863-07-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q33132",
+    "wikipedia": {
+      "de": "Schlacht von Gettysburg",
+      "en": "Battle of Gettysburg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+      "title": "Wikipedia (en): Battle of Gettysburg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pickett's_Charge",
+      "title": "Wikipedia (en): Pickett's Charge"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.22583333, 39.81138889],
+      "name": {
+        "de": "Gettysburg, Pennsylvania",
+        "en": "Gettysburg, Pennsylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Niemand hatte den Ort gewählt. Zwei Vorhuten trafen aufeinander, und beide holten Hilfe. Am Abend des ersten Tages stand die Union auf den Hügeln südlich der Stadt. Dort blieb sie, unter ihrem neuen Befehlshaber George Meade.\n\nAm zweiten Tag griff Lee die Flanken an, am dritten die Mitte. Dieser Sturm heißt heute „Pickett’s Charge“. Er zerbrach vor einer niedrigen Mauer.\n\nAuf dem Weg nach Gettysburg hatte Lees Heer freie Schwarze in Pennsylvania aufgegriffen und in die Sklaverei nach Süden verschleppt.\n\nAm 4. Juli zog Lee im Regen ab. Er griff den Norden nie wieder an.",
+        "en": "Nobody had chosen the place. Two advance guards met, and both called for help. On the evening of the first day the Union stood on the hills south of the town. There it stayed, under its new commander George Meade.\n\nOn the second day Lee attacked the flanks, on the third the centre. This assault is called Pickett’s Charge today. It broke in front of a low wall.\n\nOn the way to Gettysburg Lee’s army had seized free Black people in Pennsylvania and carried them off into slavery in the South.\n\nOn 4 July Lee withdrew in the rain. He never attacked the North again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Gettysburg.jpg",
+        "caption": {
+          "de": "Gefallene bei Gettysburg, aufgenommen wenige Tage nach der Schlacht.",
+          "en": "Dead at Gettysburg, photographed a few days after the battle."
+        },
+        "credit": "Timothy H. O'Sullivan",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Union breastworks Culp's Hill Gettysburg.jpg",
+        "caption": {
+          "de": "Schanzen der Union auf Culp’s Hill, um 1863.",
+          "en": "Union breastworks on Culp’s Hill, around 1863."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 3155
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 4708,
+        "note": {
+          "de": "Zählung von Busey und Martin.",
+          "en": "Count by Busey and Martin."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 23049
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "low": 23000,
+        "best": 23231,
+        "high": 28000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Verluste sind Tote, Verwundete, Gefangene und Vermisste zusammen.",
+          "en": "Casualties are the dead, wounded, captured and missing together."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

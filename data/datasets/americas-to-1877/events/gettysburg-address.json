@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:gettysburg-address",
+  "kind": "event.politics",
+  "title": {
+    "de": "271 Wörter in Gettysburg",
+    "en": "271 words at Gettysburg"
+  },
+  "summary": {
+    "de": "Vor den frischen Gräbern spricht Lincoln zwei Minuten lang. Er sagt, wofür die Toten gestorben sind: für einen Staat, in dem alle gleich sind.",
+    "en": "In front of the fresh graves Lincoln speaks for two minutes. He says what the dead have died for: for a nation in which all are equal."
+  },
+  "time": "1863-11-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q214524",
+    "wikipedia": {
+      "de": "Gettysburg Address",
+      "en": "Gettysburg Address"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://avalon.law.yale.edu/19th_century/gettyb.asp",
+      "title": "The Gettysburg Address (Avalon Project, Yale Law School)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gettysburg_Address",
+      "title": "Wikipedia (en): Gettysburg Address"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.2319, 39.8172],
+      "name": {
+        "de": "Friedhof von Gettysburg, Pennsylvania",
+        "en": "Gettysburg cemetery, Pennsylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Hauptredner Edward Everett hatte zwei Stunden gesprochen. Lincoln sollte nur noch ein paar Worte zur Einweihung sagen. Etwa 15.000 Menschen waren gekommen.\n\nEr begann nicht bei der Verfassung, die die Sklaverei erlaubt hatte, sondern bei der Unabhängigkeitserklärung von 1776: Alle Menschen seien gleich geschaffen. Das Land solle neu geboren werden, in Freiheit.\n\nEverett schrieb ihm am nächsten Tag, er wäre froh, wenn er in zwei Stunden der Sache so nahe gekommen wäre wie Lincoln in zwei Minuten.",
+        "en": "The main speaker, Edward Everett, had spoken for two hours. Lincoln was only meant to add a few words for the dedication. About 15,000 people had come.\n\nHe did not begin with the constitution, which had allowed slavery, but with the Declaration of Independence of 1776: all men are created equal. The country should be born again, in freedom.\n\nThe next day Everett wrote to him that he would be glad if in two hours he had come as close to the matter as Lincoln had in two minutes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Crowd of citizens, soldiers, and etc. with Lincoln at Gettysburg. - NARA - 529085 -crop.jpg",
+        "caption": {
+          "de": "Gettysburg am 19. November 1863. Lincoln steht ohne Hut in der Menge.",
+          "en": "Gettysburg on 19 November 1863. Lincoln stands in the crowd without a hat."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Gettysburg Address Bliss copy.jpg",
+        "caption": {
+          "de": "Die Rede in Lincolns Handschrift, Abschrift vom März 1864.",
+          "en": "The speech in Lincoln’s handwriting, copy of March 1864."
+        },
+        "credit": "Abraham Lincoln",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

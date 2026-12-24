@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:dakota-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Dakota hungern und greifen an",
+    "en": "The Dakota starve and attack"
+  },
+  "summary": {
+    "de": "Das Geld aus den Verträgen kommt nicht, und der Händler gibt nichts mehr auf Kredit. Der Krieg dauert sechs Wochen. Danach werden 38 Männer an einem Tag gehängt.",
+    "en": "The money from the treaties does not come, and the trader gives no more credit. The war lasts six weeks. Afterwards 38 men are hanged in one day."
+  },
+  "time": {
+    "start": "1862-08-18",
+    "end": "1862-12-26"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1851858",
+    "wikipedia": {
+      "de": "Sioux-Aufstand",
+      "en": "Dakota War of 1862"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dakota_War_of_1862",
+      "title": "Wikipedia (en): Dakota War of 1862"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1862_Mankato_mass_execution",
+      "title": "Wikipedia (en): 1862 Mankato mass execution"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-94.0139, 44.1647],
+      "name": {
+        "de": "Mankato, Minnesota",
+        "en": "Mankato, Minnesota"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:dakota",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Dakota hatten fast ihr ganzes Land in Minnesota abgetreten. Dafür sollten sie jedes Jahr Geld und Lebensmittel bekommen. Nach einer verdorbenen Ernte und einem harten Winter kam das Geld zu spät. Das Mehl lag im Lager, aber der Beauftragte der Regierung gab es nicht heraus.\n\nEin Teil der Krieger unter Little Crow griff Siedler an. 358 Zivilisten starben, auch Frauen und Kinder. Andere Dakota waren gegen den Krieg und halfen, Gefangene zu befreien.\n\nEin Militärgericht verurteilte 303 Männer zum Tod, manche nach wenigen Minuten. Lincoln ließ 38 Urteile vollstrecken. Es ist die größte Hinrichtung in der Geschichte der USA. Die anderen Dakota, meist Frauen, Kinder und Alte, wurden eingesperrt und 1863 aus Minnesota vertrieben.",
+        "en": "The Dakota had given up almost all their land in Minnesota. In return they were to receive money and food every year. After a failed harvest and a hard winter the money came late. The flour lay in the storehouse, but the government’s agent did not hand it out.\n\nSome of the warriors under Little Crow attacked settlers. 358 civilians died, women and children among them. Other Dakota were against the war and helped to free captives.\n\nA military court sentenced 303 men to death, some of them after a few minutes. Lincoln had 38 sentences carried out. It is the largest execution in the history of the United States. The other Dakota, mostly women, children and old people, were locked up and driven out of Minnesota in 1863."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Chief Little Crow Taoyateduta in DC 1858.png",
+        "caption": {
+          "de": "Taoyateduta, genannt Little Crow, 1858 in Washington.",
+          "en": "Taoyateduta, called Little Crow, in Washington in 1858."
+        },
+        "credit": "Julian Vannerson",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Dakota-Interment-Pike Island.jpg",
+        "caption": {
+          "de": "Das Lager der gefangenen Dakota unter Fort Snelling, Winter 1862.",
+          "en": "The camp of the imprisoned Dakota below Fort Snelling, winter of 1862."
+        },
+        "credit": "Benjamin Franklin Upton",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 358,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Zivilisten unter den Siedlern. Wie viele Dakota im Krieg und in der Haft starben, ist nicht sicher bekannt.",
+          "en": "Civilians killed among the settlers. How many Dakota died in the war and in captivity is not known for certain."
+        }
+      }
+    ]
+  }
+}

@@ -35,32 +35,33 @@ run it on a server: [Hosting](docs/hosting.md).
 
 ## What is in it
 
-| Dataset                  | Content                                                                  | Origin                         | Licence   |
-| ------------------------ | ------------------------------------------------------------------------ | ------------------------------ | --------- |
-| `borders-world`          | 1,600 states and empires, 3400 BCE to today                              | Cliopatria                     | CC BY 4.0 |
-| `borders-europe-1936`    | Borders in Europe by day, 1936 to February 1943                          | OpenHistoricalMap              | CC0       |
-| `borders-pacific-1937`   | Colonies in Southeast Asia and the Pacific by day, 1937 to 1943          | Cliopatria, dates curated here | CC BY 4.0 |
-| `borders-africa-1936`    | Libya, Egypt and Tunisia by day, 1936 to 1943                            | Cliopatria, dates curated here | CC BY 4.0 |
-| `borders-united-states`  | States and territories of the United States by day, 1783 to today        | OpenHistoricalMap              | CC0       |
-| `lands-united-states`    | Whose land it was until each treaty, and reservations today, 82 peoples  | US Forest Service, US Census   | CC0       |
-| `world-events`           | 1,400 well-known events, imported and not reviewed one by one            | Wikidata                       | CC0       |
-| `rome`                   | Rome from the founding to the last emperor of the west, with daily life  | Curated here                   | CC BY 4.0 |
-| `americas-to-1600`       | The Americas before and after Columbus, from Caral in Peru to 1600       | Curated here                   | CC BY 4.0 |
-| `americas-to-1783`       | Colonies, slavery and independence, from Jamestown to the Peace of Paris | Curated here                   | CC BY 4.0 |
-| `americas-to-1860`       | The way west, wars and slavery, from the Peace of Paris to 1860          | Curated here                   | CC BY 4.0 |
-| `ww2-1939`               | The road to war and the invasion of Poland, with sources                 | Curated here                   | CC BY 4.0 |
-| `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy             | Curated here                   | CC BY 4.0 |
-| `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz       | Curated here                   | CC BY 4.0 |
-| `ww2-italy-1940`         | Italy's war in Africa and Greece, from Malta to Beda Fomm                | Curated here                   | CC BY 4.0 |
-| `ww2-spring-1941`        | The Balkans, Crete and Africa, from Keren to the Halfaya Pass            | Curated here                   | CC BY 4.0 |
-| `ww2-east-1941`          | The invasion of the Soviet Union, June 1941 to January 1942              | Curated here                   | CC BY 4.0 |
-| `ww2-pacific-1941`       | Pearl Harbor and the war in the Pacific, until Midway in June 1942       | Curated here                   | CC BY 4.0 |
-| `ww2-east-1942`          | The war in the East in 1942 and Stalingrad, until February 1943          | Curated here                   | CC BY 4.0 |
-| `ww2-mediterranean-1942` | The desert, Malta, Vichy France and Tunisia, November 1941 to May 1943   | Curated here                   | CC BY 4.0 |
-| `ww2-south-pacific-1942` | Guadalcanal, the Kokoda Track and Buna, March 1942 to February 1943      | Curated here                   | CC BY 4.0 |
-| `milestones`             | Inventions, discoveries, medicine, space flight, exploration             | Curated here                   | CC BY 4.0 |
-| `weather-1939-09`        | Clouds, rain and wind, September 1939                                    | NOAA 20CRv3                    | CC BY 4.0 |
-| `weather-1940-05`        | The same for May and June 1940                                           | NOAA 20CRv3                    | CC BY 4.0 |
+| Dataset                  | Content                                                                   | Origin                         | Licence   |
+| ------------------------ | ------------------------------------------------------------------------- | ------------------------------ | --------- |
+| `borders-world`          | 1,600 states and empires, 3400 BCE to today                               | Cliopatria                     | CC BY 4.0 |
+| `borders-europe-1936`    | Borders in Europe by day, 1936 to February 1943                           | OpenHistoricalMap              | CC0       |
+| `borders-pacific-1937`   | Colonies in Southeast Asia and the Pacific by day, 1937 to 1943           | Cliopatria, dates curated here | CC BY 4.0 |
+| `borders-africa-1936`    | Libya, Egypt and Tunisia by day, 1936 to 1943                             | Cliopatria, dates curated here | CC BY 4.0 |
+| `borders-united-states`  | States and territories of the United States by day, 1783 to today         | OpenHistoricalMap              | CC0       |
+| `lands-united-states`    | Whose land it was until each treaty, and reservations today, 82 peoples   | US Forest Service, US Census   | CC0       |
+| `world-events`           | 1,400 well-known events, imported and not reviewed one by one             | Wikidata                       | CC0       |
+| `rome`                   | Rome from the founding to the last emperor of the west, with daily life   | Curated here                   | CC BY 4.0 |
+| `americas-to-1600`       | The Americas before and after Columbus, from Caral in Peru to 1600        | Curated here                   | CC BY 4.0 |
+| `americas-to-1783`       | Colonies, slavery and independence, from Jamestown to the Peace of Paris  | Curated here                   | CC BY 4.0 |
+| `americas-to-1860`       | The way west, wars and slavery, from the Peace of Paris to 1860           | Curated here                   | CC BY 4.0 |
+| `americas-to-1877`       | The Civil War with its fronts, emancipation and what followed, until 1877 | Curated here                   | CC BY 4.0 |
+| `ww2-1939`               | The road to war and the invasion of Poland, with sources                  | Curated here                   | CC BY 4.0 |
+| `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy              | Curated here                   | CC BY 4.0 |
+| `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz        | Curated here                   | CC BY 4.0 |
+| `ww2-italy-1940`         | Italy's war in Africa and Greece, from Malta to Beda Fomm                 | Curated here                   | CC BY 4.0 |
+| `ww2-spring-1941`        | The Balkans, Crete and Africa, from Keren to the Halfaya Pass             | Curated here                   | CC BY 4.0 |
+| `ww2-east-1941`          | The invasion of the Soviet Union, June 1941 to January 1942               | Curated here                   | CC BY 4.0 |
+| `ww2-pacific-1941`       | Pearl Harbor and the war in the Pacific, until Midway in June 1942        | Curated here                   | CC BY 4.0 |
+| `ww2-east-1942`          | The war in the East in 1942 and Stalingrad, until February 1943           | Curated here                   | CC BY 4.0 |
+| `ww2-mediterranean-1942` | The desert, Malta, Vichy France and Tunisia, November 1941 to May 1943    | Curated here                   | CC BY 4.0 |
+| `ww2-south-pacific-1942` | Guadalcanal, the Kokoda Track and Buna, March 1942 to February 1943       | Curated here                   | CC BY 4.0 |
+| `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
+| `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |
+| `weather-1940-05`        | The same for May and June 1940                                            | NOAA 20CRv3                    | CC BY 4.0 |
 
 September 1939 and the summer of 1940 are the showcase. They show how detailed the atlas can become for
 any other time.

@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:grant-to-shiloh",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Grant zieht den Tennessee hinauf",
+    "en": "Grant moves up the Tennessee"
+  },
+  "summary": {
+    "de": "Von Cairo aus fahren Grants Männer mit Dampfern nach Süden. In zwei Monaten nehmen sie zwei Forts und stehen fast in Mississippi.",
+    "en": "From Cairo Grant’s men sail south on steamers. In two months they take two forts and stand almost in Mississippi."
+  },
+  "time": {
+    "start": "1862-02-02",
+    "end": "1862-05-30"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Henry",
+      "title": "Wikipedia (en): Battle of Fort Henry"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Donelson",
+      "title": "Wikipedia (en): Battle of Fort Donelson"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Shiloh",
+      "title": "Wikipedia (en): Battle of Shiloh"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Corinth",
+      "title": "Wikipedia (en): Siege of Corinth"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters XXI to XXVI"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1862-02-02",
+          "at": [-89.18, 37.013],
+          "place": "Cairo",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1862-02-06",
+          "at": [-88.039, 36.519],
+          "place": "Fort Henry"
+        },
+        {
+          "t": "1862-02-12",
+          "at": [-87.95, 36.49],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1862-02-16",
+          "at": [-87.855, 36.493],
+          "place": "Fort Donelson"
+        },
+        {
+          "t": "1862-03-17",
+          "at": [-88.237, 35.224],
+          "place": "Savannah, Tennessee"
+        },
+        {
+          "t": "1862-04-07",
+          "at": [-88.33, 35.143],
+          "place": "Shiloh"
+        },
+        {
+          "t": "1862-05-30",
+          "at": [-88.53, 34.938],
+          "place": "Corinth"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

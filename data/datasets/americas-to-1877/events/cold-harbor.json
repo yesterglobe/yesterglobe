@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cold-harbor",
+  "kind": "event.battle",
+  "title": {
+    "de": "Cold Harbor: Der Angriff, den Grant bereut",
+    "en": "Cold Harbor: the attack Grant regrets"
+  },
+  "summary": {
+    "de": "Am frühen Morgen schickt Grant drei Korps gegen Lees Gräben. In weniger als einer Stunde verliert er Tausende Männer und gewinnt nichts.",
+    "en": "In the early morning Grant sends three corps against Lee’s trenches. In less than an hour he loses thousands of men and gains nothing."
+  },
+  "time": {
+    "start": "1864-05-31",
+    "end": "1864-06-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q497797",
+    "wikipedia": {
+      "de": "Schlacht von Cold Harbor",
+      "en": "Battle of Cold Harbor"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cold_Harbor",
+      "title": "Wikipedia (en): Battle of Cold Harbor"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapter LV"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.29, 37.59],
+      "name": {
+        "de": "Cold Harbor bei Richmond, Virginia",
+        "en": "Cold Harbor near Richmond, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Offizier erzählte später, am Abend davor hätten Männer ihre Namen auf Zettel geschrieben und an die Uniform geheftet, damit man sie danach erkennt.\n\nTagelang schrieben sich Grant und Lee Briefe darüber, wie man die Verwundeten zwischen den Linien holt. Als sie sich einig waren, kam für die meisten jede Hilfe zu spät.\n\nIn seinen Erinnerungen schrieb Grant, diesen letzten Angriff habe er immer bereut. Danach ging er über den James und griff Petersburg an.",
+        "en": "An officer later told that on the evening before, men had written their names on slips of paper and pinned them to their uniforms, so that they could be recognised afterwards.\n\nFor days Grant and Lee wrote each other letters about how to fetch the wounded from between the lines. When they agreed, help came too late for most of them.\n\nIn his memoirs Grant wrote that he had always regretted this last attack. Then he crossed the James and attacked Petersburg."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "3g05970v.jpg",
+        "caption": {
+          "de": "Cold Harbor am 3. Juni 1864, gezeichnet von Alfred Waud.",
+          "en": "Cold Harbor on 3 June 1864, drawn by Alfred Waud."
+        },
+        "credit": "Alfred Waud",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1845
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 788
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 12738
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 5287
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

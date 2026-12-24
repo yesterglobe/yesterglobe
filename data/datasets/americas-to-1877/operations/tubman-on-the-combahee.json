@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:tubman-on-the-combahee",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Drei Dampfer auf dem Combahee",
+    "en": "Three steamers on the Combahee"
+  },
+  "summary": {
+    "de": "In einer Nacht fahren Harriet Tubman und 300 schwarze Soldaten von Beaufort den Fluss hinauf und kommen mit mehr als 700 Befreiten zurück.",
+    "en": "In one night Harriet Tubman and 300 Black soldiers sail up the river from Beaufort and come back with more than 700 freed people."
+  },
+  "time": {
+    "start": "1863-06-01",
+    "end": "1863-06-03"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_on_Combahee_Ferry",
+      "title": "Wikipedia (en): Raid on Combahee Ferry"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+      "title": "Wikipedia (en): Harriet Tubman"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1863-06-01",
+          "at": [-80.67, 32.43],
+          "place": "Beaufort"
+        },
+        {
+          "t": "1863-06-02",
+          "at": [-80.683, 32.652],
+          "place": "Combahee Ferry"
+        },
+        {
+          "t": "1863-06-03",
+          "at": [-80.67, 32.43],
+          "place": "Beaufort",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:combahee"
+      }
+    ]
+  }
+}

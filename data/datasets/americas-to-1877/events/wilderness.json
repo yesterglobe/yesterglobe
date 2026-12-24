@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:wilderness",
+  "kind": "event.battle",
+  "title": {
+    "de": "Grant kehrt nicht mehr um",
+    "en": "Grant no longer turns back"
+  },
+  "summary": {
+    "de": "Im dichten Wald sehen die Männer den Feind kaum, und Verwundete verbrennen im Unterholz. Nach solchen Verlusten kehrte die Union bisher um. Grant zieht nach Süden.",
+    "en": "In the dense forest the men hardly see the enemy, and wounded men burn in the undergrowth. After such losses the Union used to turn back. Grant marches south."
+  },
+  "time": {
+    "start": "1864-05-05",
+    "end": "1864-05-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1425882",
+    "wikipedia": {
+      "de": "Schlacht in der Wilderness",
+      "en": "Battle of the Wilderness"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Wilderness",
+      "title": "Wikipedia (en): Battle of the Wilderness"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Overland_Campaign",
+      "title": "Wikipedia (en): Overland Campaign"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters L and LI"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.75638889, 38.3175],
+      "name": {
+        "de": "Wilderness, Virginia",
+        "en": "The Wilderness, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Grant hatte einen neuen Plan: Alle Heere der Union sollten gleichzeitig angreifen, damit der Süden keine Soldaten mehr hin und her schicken kann. Und er selbst wollte Lee nicht mehr loslassen.\n\nAls die Kolonnen in der Nacht zum 8. Mai an eine Kreuzung kamen und nach Süden abbogen, jubelten die Soldaten.\n\nIn sechs Wochen kosteten diese Kämpfe die Union etwa 55.000 und den Süden über 33.000 Männer. Grant bekam neue Soldaten, Lee nicht.",
+        "en": "Grant had a new plan: all the armies of the Union should attack at the same time, so that the South could no longer send soldiers back and forth. And he himself would not let go of Lee any more.\n\nWhen the columns came to a crossroads in the night to 8 May and turned south, the soldiers cheered.\n\nIn six weeks these battles cost the Union about 55,000 men and the South more than 33,000. Grant got new soldiers, Lee did not."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of the Wilderness.png",
+        "caption": {
+          "de": "Kampf im Wald, Druck von 1887.",
+          "en": "Fighting in the forest, print of 1887."
+        },
+        "credit": "Kurz & Allison",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 2246
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 1477
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 17666
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 11033
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

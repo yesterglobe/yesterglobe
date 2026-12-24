@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:appomattox",
+  "kind": "event.politics",
+  "title": {
+    "de": "Lee ergibt sich in Appomattox",
+    "en": "Lee surrenders at Appomattox"
+  },
+  "summary": {
+    "de": "Lees Männer haben seit Tagen kaum gegessen und sind umzingelt. In einem Wohnzimmer unterschreibt er. Grant schickt ihnen Essen.",
+    "en": "Lee’s men have hardly eaten for days and are surrounded. In a parlour he signs. Grant sends them food."
+  },
+  "time": "1865-04-09",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1355391",
+    "wikipedia": {
+      "de": "Gefecht bei Appomattox Court House",
+      "en": "Battle of Appomattox Court House"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      "title": "Wikipedia (en): Battle of Appomattox Court House"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapter LXVII"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conclusion_of_the_American_Civil_War",
+      "title": "Wikipedia (en): Conclusion of the American Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-78.796, 37.3775],
+      "name": {
+        "de": "Appomattox Court House, Virginia",
+        "en": "Appomattox Court House, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lee kam in seiner besten Uniform, Grant mit schlammigen Stiefeln. Rund 28.000 Männer durften nach Hause gehen und ihre Pferde für die Aussaat behalten. Niemand wurde wegen Hochverrats angeklagt, der sich daran hielt.\n\nGrant schrieb später, er sei traurig gewesen über den Fall eines Feindes, der so lange und tapfer gekämpft habe, für eine der schlechtesten Sachen, für die je ein Volk kämpfte.\n\nDie Bedingungen schrieb Ely Parker ab, ein Seneca. Als seine Männer jubelten, ließ Grant sie aufhören.\n\nDie anderen Heere des Südens gaben in den nächsten Wochen auf, das letzte an Land im Juni: das von Stand Watie, einem Cherokee.",
+        "en": "Lee came in his best uniform, Grant with muddy boots. About 28,000 men were allowed to go home and keep their horses for the sowing. Nobody who kept to this was charged with treason.\n\nGrant later wrote that he had been sad at the fall of an enemy who had fought so long and bravely, for one of the worst causes for which a people ever fought.\n\nThe terms were written out by Ely Parker, a Seneca. When his men cheered, Grant made them stop.\n\nThe other armies of the South gave up in the weeks that followed, the last one on land in June: that of Stand Watie, a Cherokee."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Appomattox Court House, Va. Federal soldiers at the courthouse LOC cwpb.03908.jpg",
+        "caption": {
+          "de": "Soldaten der Union vor dem Gericht von Appomattox, 1865.",
+          "en": "Union soldiers at the courthouse of Appomattox, 1865."
+        },
+        "credit": "Timothy H. O'Sullivan",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:confederate-states",
+        "best": 28356
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

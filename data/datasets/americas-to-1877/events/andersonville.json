@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:andersonville",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Andersonville: 13.000 Tote in vierzehn Monaten",
+    "en": "Andersonville: 13,000 dead in fourteen months"
+  },
+  "summary": {
+    "de": "Im größten Gefangenenlager des Südens gibt es kein Dach und kaum sauberes Wasser. Von 45.000 Männern stirbt mehr als jeder vierte.",
+    "en": "In the largest prison camp of the South there is no roof and hardly any clean water. Of 45,000 men more than one in four dies."
+  },
+  "time": {
+    "start": "1864-02",
+    "end": "1865-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q491712",
+    "wikipedia": {
+      "de": "Andersonville National Historic Site",
+      "en": "Andersonville Prison"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Andersonville_Prison",
+      "title": "Wikipedia (en): Andersonville Prison"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-84.1289, 32.1947],
+      "name": {
+        "de": "Andersonville, Georgia",
+        "en": "Andersonville, Georgia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatten beide Seiten ihre Gefangenen ausgetauscht. Das endete, weil der Süden schwarze Soldaten nicht wie Gefangene behandeln wollte, sondern wie entlaufene Sklaven.\n\nDas Lager war für ein Viertel der Männer gebaut, die dort zusammengedrängt wurden. Sie starben an Skorbut, Durchfall und Ruhr. Auch in Lagern der Union starben Tausende.\n\nDer Kommandant Henry Wirz wurde nach dem Krieg als Kriegsverbrecher gehängt.",
+        "en": "For a long time both sides had exchanged their prisoners. This ended because the South did not want to treat Black soldiers as prisoners but as runaway slaves.\n\nThe camp was built for a quarter of the men who were crowded into it. They died of scurvy, diarrhoea and dysentery. In the camps of the Union too thousands died.\n\nThe commander Henry Wirz was hanged as a war criminal after the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Andersonville pow tents photo.jpg",
+        "caption": {
+          "de": "Zelte der Gefangenen in Andersonville, 17. August 1864.",
+          "en": "Tents of the prisoners at Andersonville, 17 August 1864."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 13000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

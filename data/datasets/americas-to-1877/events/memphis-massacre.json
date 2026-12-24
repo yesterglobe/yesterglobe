@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:memphis-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Weiße Polizisten morden in Memphis",
+    "en": "White policemen murder in Memphis"
+  },
+  "summary": {
+    "de": "Drei Tage lang überfallen Polizisten und andere Weiße das Viertel der Schwarzen. Sie töten 46 Menschen und verbrennen jede Kirche und jede Schule.",
+    "en": "For three days policemen and other white people raid the Black quarter. They kill 46 people and burn every church and every school."
+  },
+  "time": {
+    "start": "1866-05-01",
+    "end": "1866-05-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6815868",
+    "wikipedia": {
+      "en": "Memphis massacre of 1866"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Memphis_massacre_of_1866",
+      "title": "Wikipedia (en): Memphis massacre of 1866"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Codes_(United_States)",
+      "title": "Wikipedia (en): Black Codes (United States)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ku_Klux_Klan",
+      "title": "Wikipedia (en): Ku Klux Klan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-90.049, 35.1495],
+      "name": {
+        "de": "Memphis, Tennessee",
+        "en": "Memphis, Tennessee"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es begann mit einem Streit zwischen weißen Polizisten und schwarzen Soldaten, die gerade entlassen worden waren. Fünf Frauen wurden vergewaltigt. Sie sagten danach vor dem Kongress aus. Verurteilt wurde niemand.\n\nIm Winter davor hatten Staaten des Südens Gesetze erlassen, die Schwarze zwangen, Arbeitsverträge zu unterschreiben, und sie sonst verhaften ließen. In Tennessee gründeten Offiziere des Südens den Ku-Klux-Klan.\n\nIm Norden wuchs die Wut. Bei der Wahl im Herbst gewannen die, die Schwarzen gleiche Rechte geben wollten.",
+        "en": "It began with a quarrel between white policemen and Black soldiers who had just been discharged. Five women were raped. Afterwards they testified before Congress. Nobody was convicted.\n\nIn the winter before, southern states had passed laws that forced Black people to sign labour contracts and had them arrested otherwise. In Tennessee officers of the South founded the Ku Klux Klan.\n\nIn the North anger grew. In the autumn election those won who wanted to give Black people equal rights."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Black Americans attacked in Memphis Riot of 1866.jpg",
+        "caption": {
+          "de": "Der Überfall auf schwarze Bewohner von Memphis. Zeichnung vom Mai 1866.",
+          "en": "The attack on Black residents of Memphis. Drawing of May 1866."
+        },
+        "credit": "Alfred Waud",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 48,
+        "note": {
+          "de": "46 Schwarze und zwei Weiße.",
+          "en": "46 Black people and two white people."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:reconstruction"
+      }
+    ]
+  }
+}

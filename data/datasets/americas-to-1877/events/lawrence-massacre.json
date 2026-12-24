@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lawrence-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Überfall auf Lawrence",
+    "en": "The raid on Lawrence"
+  },
+  "summary": {
+    "de": "Im Morgengrauen reiten 400 Männer in die Stadt der Sklavereigegner in Kansas. Sie haben Listen dabei. Rund 160 Männer und Jungen werden erschossen.",
+    "en": "At dawn 400 men ride into the town of the opponents of slavery in Kansas. They carry lists. About 160 men and boys are shot."
+  },
+  "time": "1863-08-21",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q460143",
+    "wikipedia": {
+      "de": "Massaker von Lawrence",
+      "en": "Lawrence Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lawrence_massacre",
+      "title": "Wikipedia (en): Lawrence massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/General_Order_No._11_(1863)",
+      "title": "Wikipedia (en): General Order No. 11 (1863)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-95.2642, 38.9597],
+      "name": {
+        "de": "Lawrence, Kansas",
+        "en": "Lawrence, Kansas"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Kansas und Missouri kämpften nicht Heere, sondern Banden, seit 1854 schon. William Quantrill führte eine, die für den Süden ritt.\n\nVier Stunden lang holten sie Männer aus den Häusern und töteten sie vor den Augen ihrer Familien. Ein Viertel der Häuser brannte.\n\nZur Vergeltung ließ die Union vier Bezirke in Missouri räumen, wo die Banden Hilfe fanden. Tausende Menschen verloren ihr Zuhause.",
+        "en": "In Kansas and Missouri it was not armies that fought but gangs, ever since 1854. William Quantrill led one that rode for the South.\n\nFor four hours they fetched men from the houses and killed them before the eyes of their families. A quarter of the houses burned.\n\nIn retaliation the Union had four counties in Missouri cleared where the gangs found help. Thousands of people lost their homes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lawrence massacre ruins.jpg",
+        "caption": {
+          "de": "Das zerstörte Lawrence auf einer Zeichnung von 1863.",
+          "en": "Lawrence in ruins on a drawing of 1863."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 164
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:vicksburg",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Vicksburg fällt, der Süden ist geteilt",
+    "en": "Vicksburg falls, the South is divided"
+  },
+  "summary": {
+    "de": "47 Tage lang wohnen die Menschen in Höhlen und essen am Ende Maultiere. Am 4. Juli gibt die Stadt auf. Fünf Tage später gehört der ganze Mississippi der Union.",
+    "en": "For 47 days people live in caves and in the end eat mules. On 4 July the city gives up. Five days later the whole Mississippi belongs to the Union."
+  },
+  "time": {
+    "start": "1863-05-18",
+    "end": "1863-07-04"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1066253",
+    "wikipedia": {
+      "de": "Schlacht um Vicksburg",
+      "en": "Siege of Vicksburg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Vicksburg",
+      "title": "Wikipedia (en): Siege of Vicksburg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vicksburg_campaign",
+      "title": "Wikipedia (en): Vicksburg campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Milliken's_Bend",
+      "title": "Wikipedia (en): Battle of Milliken's Bend"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapters XXXIII to XXXVIII"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-90.85111111, 32.34361111],
+      "name": {
+        "de": "Vicksburg, Mississippi",
+        "en": "Vicksburg, Mississippi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vicksburg lag auf einem Hügel über einer Biegung des Flusses und war vom Norden her nicht zu nehmen. Monatelang versuchte Grant es trotzdem.\n\nIm April ließ er Schiffe nachts an den Kanonen vorbeifahren, setzte südlich der Stadt über und schnitt sich vom eigenen Nachschub ab. In drei Wochen gewann er fünf Schlachten. Dann schloss er die Stadt ein.\n\nWährend der Belagerung verteidigten schwarze Soldaten bei Milliken’s Bend den Fluss, viele von ihnen erst seit Wochen frei.\n\nFast 30.000 Männer ergaben sich, einen Tag nach Gettysburg. Arkansas, Louisiana und Texas waren nun vom Rest des Südens abgeschnitten.",
+        "en": "Vicksburg lay on a hill above a bend of the river and could not be taken from the north. For months Grant tried it all the same.\n\nIn April he had ships run past the guns at night, crossed south of the city and cut himself off from his own supplies. In three weeks he won five battles. Then he closed the city in.\n\nDuring the siege Black soldiers defended the river at Milliken’s Bend, many of them free only for weeks.\n\nAlmost 30,000 men surrendered, one day after Gettysburg. Arkansas, Louisiana and Texas were now cut off from the rest of the South."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ShirleysWhiteHouseVicksburg1863.jpg",
+        "caption": {
+          "de": "Unterstände der Belagerer an einem Haus vor Vicksburg, 1863.",
+          "en": "Shelters of the besiegers by a house outside Vicksburg, 1863."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 766
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 4835
+      },
+      {
+        "measure": "captured",
+        "of": "state:confederate-states",
+        "best": 29495
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

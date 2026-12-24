@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:bull-run",
+  "kind": "event.battle",
+  "title": {
+    "de": "Bull Run: Der kurze Krieg fällt aus",
+    "en": "Bull Run: there will be no short war"
+  },
+  "summary": {
+    "de": "Aus Washington fahren Leute mit Picknickkörben zur ersten großen Schlacht. Am Abend laufen sie zusammen mit den Soldaten um ihr Leben.",
+    "en": "People drive out from Washington with picnic baskets to the first great battle. In the evening they run for their lives together with the soldiers."
+  },
+  "time": "1861-07-21",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q221469",
+    "wikipedia": {
+      "de": "Erste Schlacht am Bull Run",
+      "en": "First Battle of Bull Run"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run",
+      "title": "Wikipedia (en): First Battle of Bull Run"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.5225, 38.815],
+      "name": {
+        "de": "Bull Run bei Manassas, Virginia",
+        "en": "Bull Run near Manassas, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Beide Seiten glaubten, nach einem Sieg sei alles vorbei. Die meisten Soldaten waren erst seit Wochen dabei.\n\nAm Mittag sah es nach einem Sieg der Union aus. Dann hielt eine Brigade unter Thomas Jackson auf einem Hügel stand, und mit der Bahn kam Verstärkung. Jackson hieß seitdem „Stonewall“, Steinmauer.\n\nAm nächsten Tag unterschrieb Lincoln ein Gesetz für Hunderttausende neuer Soldaten, und zwar für drei Jahre.",
+        "en": "Both sides believed that after one victory everything would be over. Most of the soldiers had only been there for weeks.\n\nAt noon it looked like a victory for the Union. Then a brigade under Thomas Jackson held its ground on a hill, and reinforcements arrived by train. From then on Jackson was called “Stonewall”.\n\nThe next day Lincoln signed a law for hundreds of thousands of new soldiers, and for three years."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 481
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 387
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 2708
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 1982
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

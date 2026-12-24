@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:antietam",
+  "kind": "event.battle",
+  "title": {
+    "de": "Antietam: Der blutigste Tag der USA",
+    "en": "Antietam: the bloodiest day of the United States"
+  },
+  "summary": {
+    "de": "Von Sonnenaufgang bis zum Abend werden fast 23.000 Männer getötet, verwundet oder vermisst. Lee muss umkehren. Darauf hat Lincoln gewartet.",
+    "en": "From sunrise to evening almost 23,000 men are killed, wounded or missing. Lee has to turn back. This is what Lincoln has been waiting for."
+  },
+  "time": "1862-09-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q719252",
+    "wikipedia": {
+      "de": "Schlacht am Antietam",
+      "en": "Battle of Antietam"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Antietam",
+      "title": "Wikipedia (en): Battle of Antietam"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Clara_Barton",
+      "title": "Wikipedia (en): Clara Barton"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mathew_Brady",
+      "title": "Wikipedia (en): Mathew Brady"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.74472222, 39.47333333],
+      "name": {
+        "de": "Sharpsburg, Maryland",
+        "en": "Sharpsburg, Maryland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lee wollte einen Sieg im Norden, damit Großbritannien den Süden anerkennt. Vier Tage vor der Schlacht fanden Soldaten der Union seinen Plan, um drei Zigarren gewickelt.\n\nGekämpft wurde in einem Maisfeld, in einem Hohlweg und an einer Brücke. Clara Barton brachte Verbandszeug bis an die Front und nahm, als es ausging, Maisblätter.\n\nZwei Tage später fotografierte Alexander Gardner die Toten. In einer Galerie in New York sahen viele Menschen zum ersten Mal auf Fotos, wie ein Schlachtfeld aussieht.",
+        "en": "Lee wanted a victory in the North so that Britain would recognise the South. Four days before the battle soldiers of the Union found his plan, wrapped around three cigars.\n\nThe fighting was in a cornfield, in a sunken road and at a bridge. Clara Barton brought bandages right up to the front and, when they ran out, used corn husks.\n\nTwo days later Alexander Gardner photographed the dead. In a gallery in New York many people saw in photographs for the first time what a battlefield looks like."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bodies on the battlefield at antietam.jpg",
+        "caption": {
+          "de": "Gefallene des Südens an einem Zaun bei Antietam, September 1862.",
+          "en": "Southern dead by a fence at Antietam, September 1862."
+        },
+        "credit": "Alexander Gardner",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Lincoln and McClellan 1862-10-03.jpg",
+        "caption": {
+          "de": "Lincoln bei General McClellan in Antietam, 3. Oktober 1862.",
+          "en": "Lincoln with General McClellan at Antietam, 3 October 1862."
+        },
+        "credit": "Alexander Gardner",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 2108
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 1546
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 12410
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 10316
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fredericksburg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Fredericksburg: Vergeblich den Hügel hinauf",
+    "en": "Fredericksburg: up the hill in vain"
+  },
+  "summary": {
+    "de": "Welle um Welle laufen Soldaten der Union auf eine Steinmauer zu. Keine erreicht sie. In der Nacht liegen Tausende Verwundete in der Kälte.",
+    "en": "Wave after wave soldiers of the Union run towards a stone wall. None reaches it. In the night thousands of wounded lie in the cold."
+  },
+  "time": {
+    "start": "1862-12-11",
+    "end": "1862-12-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q751186",
+    "wikipedia": {
+      "de": "Schlacht von Fredericksburg",
+      "en": "Battle of Fredericksburg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fredericksburg",
+      "title": "Wikipedia (en): Battle of Fredericksburg"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.47, 38.295],
+      "name": {
+        "de": "Fredericksburg, Virginia",
+        "en": "Fredericksburg, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ambrose Burnside hatte schnell über den Fluss gewollt. Aber die Brücken kamen Wochen zu spät, und Lee hatte Zeit, sich über der Stadt einzugraben.\n\nLee sah von oben zu. Es sei gut, soll er gesagt haben, dass der Krieg so schrecklich sei, sonst gefiele er uns zu sehr.\n\nIm Norden wuchs der Zweifel. In zwei Wochen sollte die Befreiung der Versklavten in Kraft treten.",
+        "en": "Ambrose Burnside had wanted to cross the river quickly. But the bridges came weeks late, and Lee had time to dig in above the town.\n\nLee watched from above. It was well that war was so terrible, he is said to have remarked, or we would grow too fond of it.\n\nIn the North doubt was growing. In two weeks the liberation of the enslaved was to take effect."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cobb's and Kershaw's troops behind the stone wall.jpg",
+        "caption": {
+          "de": "Truppen des Südens hinter der Steinmauer. Zeichnung aus einem Buch der 1880er Jahre.",
+          "en": "Southern troops behind the stone wall. Drawing from a book of the 1880s."
+        },
+        "credit": "Allen C. Redwood",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1284
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 608
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 12653
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 5377
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

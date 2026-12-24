@@ -26,9 +26,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       borders by day in Europe after 3 February. The yearly ones show Northern Transylvania as
       Romanian although it was Hungarian until 1944. China needs fronts of its own: the yearly borders show the land that
       Japan held there only roughly
-- [ ] **The history of the Americas**, told in four parts. Done: before and after Columbus until 1600, the
-      colonies, the slave trade and independence until 1783, and the way west until 1860. Next: the Civil War, with
-      fronts from 1861 to 1865
+- [ ] **The history of the Americas**. Told in four parts until 1877: before and after Columbus until 1600, the
+      colonies, the slave trade and independence until 1783, the way west until 1860, and the Civil War with its
+      fronts and what came after it. The time since then is still missing
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in

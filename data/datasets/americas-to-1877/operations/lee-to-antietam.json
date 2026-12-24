@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lee-to-antietam",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lee geht zum ersten Mal nach Norden",
+    "en": "Lee goes north for the first time"
+  },
+  "summary": {
+    "de": "Lee überquert den Potomac und teilt sein Heer in Maryland. Ein verlorener Zettel verrät seinen Plan. Zwei Wochen später muss er zurück.",
+    "en": "Lee crosses the Potomac and divides his army in Maryland. A lost sheet of paper gives away his plan. Two weeks later he has to go back."
+  },
+  "time": {
+    "start": "1862-09-02",
+    "end": "1862-09-24"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maryland_campaign",
+      "title": "Wikipedia (en): Maryland campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Antietam",
+      "title": "Wikipedia (en): Battle of Antietam"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:confederate-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1862-09-02",
+          "at": [-77.52, 38.81],
+          "place": "Manassas",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1862-09-04",
+          "at": [-77.564, 39.116],
+          "place": "Leesburg"
+        },
+        {
+          "t": "1862-09-07",
+          "at": [-77.397, 39.431],
+          "place": "Frederick"
+        },
+        {
+          "t": "1862-09-11",
+          "at": [-77.737, 39.623],
+          "place": "Hagerstown",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1862-09-15",
+          "at": [-77.748, 39.457],
+          "place": "Sharpsburg"
+        },
+        {
+          "t": "1862-09-17",
+          "at": [-77.747, 39.473],
+          "place": "Antietam"
+        },
+        {
+          "t": "1862-09-19",
+          "at": [-77.805, 39.432],
+          "place": "Shepherdstown"
+        },
+        {
+          "t": "1862-09-24",
+          "at": [-78.05, 39.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Tag und Ort sind geschätzt.",
+            "en": "Day and place are estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:seven-days",
+  "kind": "event.battle",
+  "title": {
+    "de": "Sieben Tage vor Richmond",
+    "en": "Seven days outside Richmond"
+  },
+  "summary": {
+    "de": "Das größte Heer der Union steht vor der Hauptstadt des Südens. Dann übernimmt Robert E. Lee das Kommando und drängt es in einer Woche zurück an den Fluss.",
+    "en": "The largest army of the Union stands outside the capital of the South. Then Robert E. Lee takes command and pushes it back to the river within a week."
+  },
+  "time": {
+    "start": "1862-06-25",
+    "end": "1862-07-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q492324",
+    "wikipedia": {
+      "de": "Sieben-Tage-Schlacht",
+      "en": "Seven Days Battles"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Seven_Days_Battles",
+      "title": "Wikipedia (en): Seven Days Battles"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peninsula_campaign",
+      "title": "Wikipedia (en): Peninsula campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.4367, 37.5408],
+      "name": {
+        "de": "Vor Richmond, Virginia",
+        "en": "Outside Richmond, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:confederate-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "George McClellan hatte über 100.000 Männer mit Schiffen auf die Halbinsel vor Richmond gebracht. Er glaubte, der Feind sei weit stärker als er.\n\nLee hatte erst seit gut drei Wochen das Kommando. Er griff fast jeden Tag an und verlor dabei mehr Männer als McClellan. Aber McClellan wich zurück bis zum James.\n\nHätte die Union Richmond damals genommen, wäre der Krieg vielleicht zu Ende gewesen, und die Sklaverei hätte überlebt.",
+        "en": "George McClellan had brought more than 100,000 men by ship to the peninsula outside Richmond. He believed that the enemy was far stronger than he was.\n\nLee had been in command for little more than three weeks. He attacked almost every day and lost more men than McClellan did. But McClellan drew back as far as the James.\n\nHad the Union taken Richmond then, the war might have been over, and slavery would have survived."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1734
+      },
+      {
+        "measure": "killed",
+        "of": "state:confederate-states",
+        "best": 3494
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 15855
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 20204
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

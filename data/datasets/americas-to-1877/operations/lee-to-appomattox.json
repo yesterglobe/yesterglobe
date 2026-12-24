@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:lee-to-appomattox",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lees letzter Marsch",
+    "en": "Lee’s last march"
+  },
+  "summary": {
+    "de": "Lee will nach Süden durchkommen. In Amelia liegt viel zu wenig Essen, am Sailor’s Creek verliert er 7.700 Männer. Nach einer Woche ist der Weg zu.",
+    "en": "Lee wants to break through to the south. At Amelia there is far too little food, at Sailor’s Creek he loses 7,700 men. After a week the way is closed."
+  },
+  "time": {
+    "start": "1865-04-02",
+    "end": "1865-04-09"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Appomattox_campaign",
+      "title": "Wikipedia (en): Appomattox campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House",
+      "title": "Wikipedia (en): Battle of Appomattox Court House"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:confederate-states",
+      "means": "army",
+      "path": [
+        {
+          "t": "1865-04-02",
+          "at": [-77.392, 37.213],
+          "place": "Petersburg"
+        },
+        {
+          "t": "1865-04-04",
+          "at": [-77.981, 37.342],
+          "place": "Amelia Court House"
+        },
+        {
+          "t": "1865-04-06",
+          "at": [-78.228, 37.306],
+          "place": "Sailor’s Creek"
+        },
+        {
+          "t": "1865-04-07",
+          "at": [-78.396, 37.298],
+          "place": "Farmville"
+        },
+        {
+          "t": "1865-04-09",
+          "at": [-78.796, 37.377],
+          "place": "Appomattox Court House"
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

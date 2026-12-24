@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:petersburg",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Neun Monate in den Gräben von Petersburg",
+    "en": "Nine months in the trenches of Petersburg"
+  },
+  "summary": {
+    "de": "Wer Petersburg hat, schneidet Richmond die Bahnen ab. Lee gräbt sich ein. Die Gräben werden am Ende fast fünfzig Kilometer lang.",
+    "en": "Whoever holds Petersburg cuts the railways to Richmond. Lee digs in. In the end the trenches are almost fifty kilometres long."
+  },
+  "time": {
+    "start": "1864-06-15",
+    "end": "1865-04-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815195",
+    "wikipedia": {
+      "de": "Belagerung von Petersburg",
+      "en": "Siege of Petersburg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Petersburg",
+      "title": "Wikipedia (en): Siege of Petersburg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Crater",
+      "title": "Wikipedia (en): Battle of the Crater"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fort_Pillow_massacre",
+      "title": "Wikipedia (en): Fort Pillow massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.37777778, 37.21833333],
+      "name": {
+        "de": "Petersburg, Virginia",
+        "en": "Petersburg, Virginia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 30. Juli sprengten Bergleute aus Pennsylvania mit 3,6 Tonnen Pulver ein Loch in Lees Linie. Die Soldaten der Union liefen in den Krater hinein und kamen nicht mehr heraus. Schwarze Soldaten, die sich dort ergaben, wurden ermordet.\n\nDanach bestimmten Hunger, Krankheit und Heckenschützen das Leben in den Gräben. Aus Lees Heer liefen immer mehr Männer davon.\n\nAm 2. April 1865 brach die Linie. Noch am selben Abend floh die Regierung des Südens aus Richmond.",
+        "en": "On 30 July miners from Pennsylvania blew a hole in Lee’s line with 3.6 tonnes of powder. The soldiers of the Union ran into the crater and could not get out again. Black soldiers who surrendered there were murdered.\n\nAfter that hunger, disease and snipers ruled life in the trenches. More and more men ran away from Lee’s army.\n\nOn 2 April 1865 the line broke. That same evening the government of the South fled from Richmond."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dictator at Petersburg.jpg",
+        "caption": {
+          "de": "Der Mörser „Dictator“ vor Petersburg, 1864.",
+          "en": "The mortar “Dictator” outside Petersburg, 1864."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 42000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verluste sind Tote, Verwundete, Gefangene und Vermisste zusammen.",
+          "en": "Casualties are the dead, wounded, captured and missing together."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:confederate-states",
+        "best": 28000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verluste sind Tote, Verwundete, Gefangene und Vermisste zusammen.",
+          "en": "Casualties are the dead, wounded, captured and missing together."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}

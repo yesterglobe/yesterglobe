@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:fort-donelson",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Grant nimmt Fort Donelson und öffnet den Süden",
+    "en": "Grant takes Fort Donelson and opens the South"
+  },
+  "summary": {
+    "de": "Zwei Flüsse führen mitten in den Süden, zwei Forts sperren sie. In zehn Tagen nimmt Ulysses Grant beide. Neun Tage später fällt Nashville.",
+    "en": "Two rivers lead into the middle of the South, two forts bar them. In ten days Ulysses Grant takes both. Nine days later Nashville falls."
+  },
+  "time": {
+    "start": "1862-02-06",
+    "end": "1862-02-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q601359",
+    "wikipedia": {
+      "de": "Schlacht um Fort Donelson",
+      "en": "Battle of Fort Donelson"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Donelson",
+      "title": "Wikipedia (en): Battle of Fort Donelson"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Henry",
+      "title": "Wikipedia (en): Battle of Fort Henry"
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/4367",
+      "title": "Ulysses S. Grant: Personal Memoirs (1885) (Project Gutenberg)",
+      "locator": "chapter XXII"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-87.85611111, 36.49305556],
+      "name": {
+        "de": "Fort Donelson am Cumberland, Tennessee",
+        "en": "Fort Donelson on the Cumberland, Tennessee"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:confederate-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Grant war ein Jahr zuvor noch Verkäufer im Lederladen seines Vaters gewesen. Er kam mit Kanonenbooten aus Eisen und Holz.\n\nAls der Befehlshaber des Forts nach Bedingungen fragte, schrieb Grant, er nehme nur die sofortige Kapitulation ohne Bedingungen an. Etwa 12.000 Männer gingen in Gefangenschaft.\n\nDer Süden verlor damit Kentucky und den Westen von Tennessee.",
+        "en": "A year earlier Grant had still been a clerk in his father’s leather shop. He came with gunboats of iron and wood.\n\nWhen the commander of the fort asked for terms, Grant wrote that he would accept nothing but immediate surrender without conditions. About 12,000 men went into captivity.\n\nWith this the South lost Kentucky and western Tennessee."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "\"The Gun-Boat Attack on the Water Batteries at Fort Donelson.\".jpg",
+        "caption": {
+          "de": "Kanonenboote vor Fort Donelson, Zeichnung aus der Zeit des Krieges.",
+          "en": "Gunboats off Fort Donelson, drawing from the time of the war."
+        },
+        "credit": "Alexander Simplot",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "of": "state:confederate-states",
+        "best": 12392
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:civil-war"
+      }
+    ]
+  }
+}
