@@ -63,6 +63,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `ww2-italy-1943`         | Sicily, Salerno, the armistice and the Balkans, May 1943 to January 1944  | Curated here                   | CC BY 4.0 |
 | `ww2-east-1944`          | The war in the East from Leningrad to Budapest, January 1944 to 1945      | Curated here                   | CC BY 4.0 |
 | `ww2-west-1944`          | The war in the West from Normandy to the Ardennes, 1944 to January 1945   | Curated here                   | CC BY 4.0 |
+| `ww2-mediterranean-1944` | Cassino, Rome, Athens and the Adriatic coast, 1944 to January 1945        | Curated here                   | CC BY 4.0 |
 | `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
 | `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |
 | `weather-1940-05`        | The same for May and June 1940                                            | NOAA 20CRv3                    | CC BY 4.0 |
