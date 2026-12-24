@@ -1,6 +1,6 @@
 import type { Territory } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { change, endOf, giveWay, handOver } from './openhistoricalmap.ts';
+import { change, endOf, giveWay, handOver, repeat } from './openhistoricalmap.ts';
 
 const box = (
   entity: string,
@@ -125,6 +125,23 @@ describe('two states drawn over each other', () => {
     expect(slices.map((f) => [f.properties.from, f.properties.to, ...extent(f)])).toEqual([
       ['1940', '1944', 0, 7],
     ]);
+  });
+});
+
+describe('a border that comes back', () => {
+  const old = box('land', [0, 4], '1940', '1941');
+  old.properties.source = 'https://www.openhistoricalmap.org/relation/7';
+  const order = { id: 7, from: '1944', to: '1945', because: 'x' };
+
+  it('has the shape of the first time', () => {
+    const [second] = repeat([old], [order]);
+    expect(second?.properties).toMatchObject({ entity: 'land', from: '1944', to: '1945' });
+    expect(second?.geometry).toEqual(old.geometry);
+    expect(old.properties.to).toBe('1941');
+  });
+
+  it('has to be known', () => {
+    expect(() => repeat([old], [{ ...order, id: 70 }])).toThrow('There is no 70');
   });
 });
 

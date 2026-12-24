@@ -32,6 +32,10 @@ const Config = z.object({
       z.object({ from: z.string().optional(), to: z.string().optional(), because: z.string() }),
     )
     .default({}),
+  /** Relations whose shape was valid a second time, which the source has only for the first. */
+  again: z
+    .array(z.object({ id: z.number(), from: z.string(), to: z.string(), because: z.string() }))
+    .default([]),
   /** Relations that reach into neighbours, by relation id. They give way to them. */
   overlaps: z
     .record(z.string(), z.object({ with: z.array(z.string()), because: z.string() }))
@@ -155,6 +159,7 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
       geometry: { type: 'MultiPolygon', coordinates: polygons },
     });
   }
+  features.push(...repeat(features, config.again));
   for (const [id, { with: neighbours }] of Object.entries(config.overlaps))
     giveWay(features, id, neighbours);
   const outlines = new Map<string, Geom>();
@@ -186,6 +191,15 @@ type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
 
 const around = ([west, south, east, north]: [number, number, number, number]) =>
   `${south},${west},${north},${east}`;
+
+/** Shapes that return, such as a border that a treaty restores after a war. */
+export function repeat(features: Shape[], orders: z.infer<typeof Config>['again']): Shape[] {
+  return orders.map(({ id, from, to }) => {
+    const first = features.find((f) => f.properties.source?.endsWith(`/${id}`));
+    if (!first) throw new Error(`There is no ${id} to repeat`);
+    return { ...first, properties: { ...first.properties, from, to } };
+  });
+}
 
 /** The day after, if something begins then and nothing on the day itself. */
 export function endOf(

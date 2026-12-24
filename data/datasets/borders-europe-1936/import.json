@@ -1,12 +1,12 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1944-01-14",
+  "to": "1945-01-12",
   "include": [
     2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264, 2693263, 2696481,
-    2696482, 2693265, 2693266
+    2696482, 2693265, 2693266, 2855621, 2696301
   ],
-  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2923084, 2956707, 2956734],
+  "exclude": [2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2956707, 2956734, 2957472],
   "toleranceDegrees": 0.004,
   "dates": {
     "2692357": {
@@ -55,7 +55,8 @@
     },
     "2920398": {
       "from": "1941-04-20",
-      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April."
+      "because": "Bulgarian troops entered Yugoslavia on 19 April and Greece on 20 April 1941. The source shows the change on 30 April. For the end: German troops left Athens on 12 October 1944 and the mainland by the end of the month, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes on 26 August already.",
+      "to": "1944-10-12"
     },
     "2693109": {
       "from": "1941-07-25",
@@ -71,11 +72,13 @@
     },
     "2693262": {
       "from": "1941-10-20",
-      "because": "The district of Zhytomyr was added on 20 October 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine."
+      "because": "The district of Zhytomyr was added on 20 October 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held.",
+      "to": "1944-01-14"
     },
     "2693264": {
       "from": "1941-11-15",
-      "because": "The area up to the Dnieper was added on 15 November 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine."
+      "because": "The area up to the Dnieper was added on 15 November 1941, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held.",
+      "to": "1944-01-14"
     },
     "2693263": {
       "from": "1941-10-20",
@@ -84,8 +87,8 @@
     },
     "2696482": {
       "from": "1942-09-01",
-      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left.",
-      "to": "1944-11-09"
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held.",
+      "to": "1944-01-14"
     },
     "2696481": {
       "from": "1941-11-15",
@@ -94,8 +97,8 @@
     },
     "2693265": {
       "from": "1942-09-01",
-      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left.",
-      "to": "1944-11-09"
+      "because": "The last extension was on 1 September 1942, see https://de.wikipedia.org/wiki/Reichskommissariat_Ukraine. The source gives only the year. For the end: The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held.",
+      "to": "1944-01-14"
     },
     "2747832": {
       "to": "1943-09-10",
@@ -112,17 +115,66 @@
     },
     "2800536": {
       "from": "1943-08-17",
-      "because": "The fighting on Sicily ended on 17 August 1943, see https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily. The source begins a month later."
+      "because": "The fighting on Sicily ended on 17 August 1943, see https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily. The source begins a month later. For the end: The Allies returned Sicily and the south to the Italian government on 11 February 1944, see https://it.wikipedia.org/wiki/Governo_militare_alleato_dei_territori_occupati. The source gives only the month.",
+      "to": "1944-02-11"
     },
     "2692359": {
-      "to": "1944-03-19",
-      "because": "German troops occupied Hungary on 19 March 1944, see https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944). The source gives only the year."
+      "to": "1945-02-01",
+      "because": "The source gives only the year of the German invasion and has nothing until the republic of 1945. The kingdom had governments of its own under German occupation, see https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)."
     },
     "2693266": {
-      "to": "1944-11-09",
-      "because": "The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. The fronts show how much of it was left."
+      "to": "1944-01-14",
+      "because": "The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held."
+    },
+    "2852346": {
+      "to": "1945-08-01",
+      "because": "The next version adds Tuva on 11 October 1944, far outside of this map."
+    },
+    "2693261": {
+      "to": "1944-01-14",
+      "because": "The source gives only the year. On paper the Reichskommissariat existed until 10 November 1944, see https://en.wikipedia.org/wiki/Reichskommissariat_Ukraine. By 14 January 1944 the Red Army had freed most of its east. From that day on the fronts of the dataset ww2-east-1944 show what Germany still held."
+    },
+    "2693255": {
+      "to": "1944-09-12",
+      "because": "The source ends this Romania in April 1944 and has nothing until March 1945. The state changed sides on 23 August 1944 and gave up Bessarabia and northern Bukovina in the armistice of 12 September 1944, see https://en.wikipedia.org/wiki/1944_Romanian_coup_d%27%C3%A9tat. The fronts show what was lost before."
+    },
+    "2920397": {
+      "to": "1944-10-25",
+      "because": "Bulgaria gave back Macedonia first and began to leave Greek Thrace on 10 October 1944, two weeks later it was gone, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes the border on 26 August already."
+    },
+    "2848877": {
+      "from": "1944-10-25",
+      "because": "Bulgaria gave back Macedonia first and began to leave Greek Thrace on 10 October 1944, two weeks later it was gone, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes the border on 26 August already."
+    },
+    "2920399": {
+      "from": "1944-10-12",
+      "because": "German troops left Athens on 12 October 1944 and the mainland by the end of the month, see https://en.wikipedia.org/wiki/Axis_occupation_of_Greece. The source changes on 26 August already."
+    },
+    "2923084": {
+      "from": "1944-09-09",
+      "because": "The state was proclaimed on 29 November 1943 in a country that was still occupied. The map shows it from the day Bulgaria changed sides and began to leave Macedonia, first as occupied, see below."
+    },
+    "2692857": {
+      "from": "1944-09-03",
+      "because": "Brussels was freed on 3 September 1944, see https://en.wikipedia.org/wiki/Liberation_of_Belgium. The source gives only 1945."
+    },
+    "2692839": {
+      "from": "1944-09-10",
+      "because": "The capital was freed on 10 September 1944, see https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II. The source gives only 1945."
+    },
+    "2696301": {
+      "from": "1944-08-25",
+      "because": "Paris was freed on 25 August 1944, see https://en.wikipedia.org/wiki/Provisional_Government_of_the_French_Republic. The source begins in April 1945."
     }
   },
+  "again": [
+    {
+      "id": 2693256,
+      "from": "1944-09-12",
+      "to": "1945-03-09",
+      "because": "The armistice of 12 September 1944 restored the border of 1940 with the Soviet Union. Northern Transylvania came back on 9 March 1945, see https://en.wikipedia.org/wiki/1944_Romanian_coup_d%27%C3%A9tat."
+    }
+  ],
   "overlaps": {
     "2695478": {
       "with": ["greece"],
@@ -144,6 +196,34 @@
     "2794960": {
       "with": ["allied-military-government"],
       "because": "The source draws Sicily under the military government of the Allies on top of the kingdom."
+    },
+    "2852346": {
+      "with": ["german-reich", "romania", "reichskommissariat-ostland"],
+      "because": "The source keeps the Soviet Union as it was in law and draws the areas under German and Romanian administration on top of it."
+    },
+    "2692712": {
+      "with": ["luxembourg"],
+      "because": "The source keeps Luxembourg in the Reich until the end of the war."
+    },
+    "2696301": {
+      "with": ["german-reich", "belgium-occupied"],
+      "because": "Alsace and Lorraine were annexed, the north was under the administration in Brussels."
+    },
+    "2692857": {
+      "with": ["german-reich"],
+      "because": "Eupen and Malmedy were annexed."
+    },
+    "2920397": {
+      "with": ["yugoslavia"],
+      "because": "Bulgarian troops left Macedonia in September 1944 and Thrace only in October."
+    },
+    "2920399": {
+      "with": ["bulgaria"],
+      "because": "Bulgarian troops stayed in Thrace until 25 October 1944."
+    },
+    "2923084": {
+      "with": ["german-reich", "croatia", "serbia-occupied", "hungary", "bulgaria", "albania"],
+      "because": "The state claimed all of Yugoslavia while others still held most of it."
     }
   },
   "handovers": [
@@ -175,7 +255,7 @@
         "en": "German-occupied Denmark"
       },
       "from": "1940-04-09",
-      "until": "1944-01-14",
+      "until": "1944-06-17",
       "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
     },
     {
@@ -198,7 +278,7 @@
         "en": "German-occupied Netherlands"
       },
       "from": "1940-05-15",
-      "until": "1944-01-14",
+      "until": "1945-05-05",
       "source": "https://de.wikipedia.org/wiki/Reichskommissariat_Niederlande"
     },
     {
@@ -210,7 +290,7 @@
         "en": "German-occupied Norway"
       },
       "from": "1940-06-10",
-      "until": "1944-01-14",
+      "until": "1945-05-08",
       "source": "https://de.wikipedia.org/wiki/Norwegen_unter_deutscher_Besatzung"
     },
     {
@@ -246,7 +326,7 @@
         "en": "German-occupied Guernsey"
       },
       "from": "1940-06-30",
-      "until": "1944-01-14",
+      "until": "1945-05-09",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -257,7 +337,7 @@
         "en": "German-occupied Jersey"
       },
       "from": "1940-07-01",
-      "until": "1944-01-14",
+      "until": "1945-05-09",
       "source": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
     },
     {
@@ -326,7 +406,7 @@
         "en": "Italian-occupied Montenegro"
       },
       "from": "1941-06-07",
-      "until": "1944-01-14",
+      "until": "1943-09-12",
       "source": "https://en.wikipedia.org/wiki/World_War_II_in_Yugoslavia"
     },
     {
@@ -338,7 +418,7 @@
         "en": "Occupied Greece"
       },
       "from": "1941-04-30",
-      "until": "1944-01-14",
+      "until": "1944-10-12",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -350,7 +430,7 @@
         "en": "Occupied Crete"
       },
       "from": "1941-06-01",
-      "until": "1944-01-14",
+      "until": "1944-10-12",
       "source": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
     },
     {
@@ -362,7 +442,7 @@
         "en": "Italian-occupied France"
       },
       "from": "1942-11-11",
-      "until": "1944-01-14",
+      "until": "1944-08-25",
       "source": "https://fr.wikipedia.org/wiki/Zone_d%27occupation_italienne_en_France"
     },
     {
@@ -374,7 +454,7 @@
         "en": "German-occupied France"
       },
       "from": "1942-11-11",
-      "until": "1944-01-14",
+      "until": "1944-08-25",
       "source": "https://en.wikipedia.org/wiki/Case_Anton"
     },
     {
@@ -386,8 +466,68 @@
         "en": "French Committee of National Liberation"
       },
       "from": "1943-10-04",
-      "until": "1944-03",
+      "until": "1944-02-11",
       "source": "https://en.wikipedia.org/wiki/Italian_occupation_of_Corsica"
+    },
+    {
+      "area": "denmark",
+      "within": [7.5, 54.4, 15.6, 58],
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Dänemark",
+        "en": "German-occupied Denmark"
+      },
+      "from": "1944-06-17",
+      "until": "1945-05-05",
+      "source": "https://de.wikipedia.org/wiki/D%C3%A4nemark_unter_deutscher_Besatzung"
+    },
+    {
+      "area": "italy",
+      "within": [8.4, 41.32, 9.7, 43.1],
+      "to": "france-vichy",
+      "name": {
+        "de": "Französisches Komitee für die Nationale Befreiung",
+        "en": "French Committee of National Liberation"
+      },
+      "from": "1944-02-11",
+      "until": "1944-08-25",
+      "source": "https://en.wikipedia.org/wiki/Italian_occupation_of_Corsica"
+    },
+    {
+      "area": "greece",
+      "within": [23.4, 34.8, 24.35, 35.75],
+      "to": "german-reich",
+      "name": {
+        "de": "Besetztes Westkreta",
+        "en": "Occupied western Crete"
+      },
+      "from": "1944-10-12",
+      "until": "1944-10-25",
+      "source": "https://en.wikipedia.org/wiki/Fortress_Crete"
+    },
+    {
+      "area": "greece",
+      "within": [23.4, 34.8, 24.35, 35.75],
+      "to": "german-reich",
+      "name": {
+        "de": "Besetztes Westkreta",
+        "en": "Occupied western Crete"
+      },
+      "from": "1944-10-25",
+      "until": "1945-05-09",
+      "source": "https://en.wikipedia.org/wiki/Fortress_Crete"
+    },
+    {
+      "area": "yugoslavia",
+      "within": [20.3, 40.8, 23.2, 42.42],
+      "to": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Mazedonien",
+        "en": "German-occupied Macedonia"
+      },
+      "from": "1944-10-22",
+      "until": "1944-11-13",
+      "source": "https://en.wikipedia.org/wiki/Independent_Macedonia_(1944)"
     }
   ],
   "under": [
@@ -414,6 +554,17 @@
       "source": "https://en.wikipedia.org/wiki/French_Committee_of_National_Liberation"
     },
     {
+      "areas": ["Vichy France", "French Committee of National Liberation"],
+      "entity": "france",
+      "name": {
+        "de": "Provisorische Regierung der Französischen Republik",
+        "en": "Provisional Government of the French Republic"
+      },
+      "from": "1944-06-03",
+      "until": "1944-08-25",
+      "source": "https://en.wikipedia.org/wiki/Provisional_Government_of_the_French_Republic"
+    },
+    {
       "areas": ["Italian Social Republic"],
       "entity": "german-reich",
       "name": {
@@ -432,19 +583,8 @@
         "en": "German-occupied France"
       },
       "from": "1943-09-10",
-      "until": "1944-01-14",
+      "until": "1944-08-25",
       "source": "https://en.wikipedia.org/wiki/Italian_occupation_of_France"
-    },
-    {
-      "areas": ["Italian-occupied Montenegro"],
-      "entity": "german-reich",
-      "name": {
-        "de": "Deutsch besetztes Montenegro",
-        "en": "German-occupied Montenegro"
-      },
-      "from": "1943-09-12",
-      "until": "1944-01-14",
-      "source": "https://en.wikipedia.org/wiki/German-occupied_territory_of_Montenegro"
     },
     {
       "areas": ["Italian Aegean Islands"],
@@ -456,6 +596,28 @@
       "from": "1943-09-11",
       "until": "1945-05-08",
       "source": "https://en.wikipedia.org/wiki/Dodecanese_campaign"
+    },
+    {
+      "areas": ["Hungary"],
+      "entity": "hungary",
+      "name": {
+        "de": "Deutsch besetztes Ungarn",
+        "en": "German-occupied Hungary"
+      },
+      "from": "1944-03-19",
+      "until": "1945-02-01",
+      "source": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+    },
+    {
+      "areas": ["Democratic Federal Yugoslavia"],
+      "entity": "german-reich",
+      "name": {
+        "de": "Deutsch besetztes Mazedonien",
+        "en": "German-occupied Macedonia"
+      },
+      "from": "1944-09-09",
+      "until": "1944-10-22",
+      "source": "https://en.wikipedia.org/wiki/Independent_Macedonia_(1944)"
     }
   ],
   "entities": {
@@ -858,6 +1020,31 @@
       "key": "italy",
       "de": "Königreich Italien",
       "en": "Kingdom of Italy"
+    },
+    "Q17015178": {
+      "key": "belgium-occupied",
+      "de": "Reichskommissariat Belgien-Nordfrankreich",
+      "en": "Reichskommissariat of Belgium and Northern France"
+    },
+    "Q69829": {
+      "key": "france",
+      "de": "Provisorische Regierung der Französischen Republik",
+      "en": "Provisional Government of the French Republic"
+    },
+    "Q12100005": {
+      "key": "albania",
+      "de": "Albanien",
+      "en": "Albania"
+    },
+    "Q1277557": {
+      "key": "yugoslavia",
+      "de": "Demokratisches Föderatives Jugoslawien",
+      "en": "Democratic Federal Yugoslavia"
+    },
+    "Q16838852": {
+      "key": "german-reich",
+      "de": "Deutsch besetztes Montenegro",
+      "en": "German-occupied Montenegro"
     }
   }
 }
