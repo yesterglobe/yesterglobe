@@ -8,6 +8,7 @@ import { About } from './About.tsx';
 import { AtlasContext, useAtlas, useLocale, useValue } from './context.ts';
 import { DateReadout } from './DateReadout.tsx';
 import { Detail } from './Detail.tsx';
+import { Instruments, Log } from './Flight.tsx';
 import { dictionaries, preferredLocale } from './i18n.ts';
 import { Icon } from './icons.tsx';
 import { REPOSITORY } from './links.ts';
@@ -102,6 +103,7 @@ function Interface() {
   const { t, locale } = useLocale();
   const ready = useValue(atlas.ready);
   const selection = useValue(atlas.selection);
+  const aboard = useValue(atlas.aboard) !== null;
   const [link] = useState(() => permalink.read());
   const [mode, setMode] = useState<Mode>(() => {
     const { locale: _, story, ...place } = link;
@@ -125,7 +127,9 @@ function Interface() {
       atlas.focusTime(link.time, link.span ?? 365 * 30);
       atlas.clock.seek(link.time);
     }
-    if (link.record) {
+    if (link.fly !== undefined && atlas.flies(link.record)) {
+      void atlas.join(link.record, link.fly);
+    } else if (link.record) {
       if (link.time === undefined) void atlas.visit(link.record);
       else atlas.select(link.record);
     }
@@ -176,6 +180,7 @@ function Interface() {
       data-mode={mode.type}
       data-ready={ready}
       data-detail={selection !== null}
+      data-aboard={aboard}
     >
       <div className="shade" />
       <header className="masthead">
@@ -188,8 +193,9 @@ function Interface() {
         </button>
       </header>
       <Tools onAbout={() => setDialog('about')} />
-      {mode.type === 'explore' && <Now />}
+      {mode.type === 'explore' && (aboard ? <Log /> : <Now />)}
       {mode.type === 'explore' && <Detail />}
+      {mode.type !== 'intro' && <Instruments />}
       {mode.type === 'story' && (
         <Story
           key={mode.id}
@@ -256,9 +262,11 @@ function Interface() {
 /** What stripes and lights on the map mean, for as long as there are any. */
 function Legend() {
   const { t } = useLocale();
-  const { peopled, staged } = useAtlas();
+  const { peopled, staged, aboard } = useAtlas();
   const striped = useValue(peopled);
   const lit = useValue(staged);
+  const flying = useValue(aboard);
+  if (flying) return <p className="legend plain">{t.flight.legend}</p>;
   if (!striped && !lit) return null;
   return <p className={lit ? 'legend lit' : 'legend'}>{lit ? t.staged : t.peopled}</p>;
 }
@@ -333,7 +341,7 @@ function useKeys(active: boolean, onSearch: () => void, onType: () => void) {
         p: () => atlas.step(-1),
         g: () => atlas.setFlat(!atlas.flat.get()),
         '/': onSearch,
-        Escape: () => atlas.select(null),
+        Escape: () => (atlas.aboard.get() ? atlas.disembark() : atlas.select(null)),
       };
       const action = actions[event.key];
       // A focused button keeps the space bar for itself.

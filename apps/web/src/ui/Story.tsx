@@ -89,7 +89,11 @@ export function Story({
     }
     atlas.clock.pause();
     // Whoever is close enough to see streets also wants to see the hours.
-    const least = step.view.zoom > NEAREST.anywhere ? SHORTEST : 12;
+    const flight = atlas.flies(step.focus);
+    const least = flight ? 0 : step.view.zoom > NEAREST.anywhere ? SHORTEST : 12;
+    if (flight)
+      void atlas.board(step.focus as string, start, ((end - start) * 86_400) / step.seconds);
+    else atlas.disembark();
     atlas.focusTime((start + end) / 2, Math.max(least, (end - start) * 1.7));
     atlas.clock.seek(start);
     atlas.fly(
@@ -162,10 +166,29 @@ export function Story({
     return () => window.removeEventListener('keydown', onKey, true);
   }, [go, index, last, onExit, toggle, audible, reading]);
 
+  // The picture belongs above the text on a phone, and every page has a different length.
+  const article = useCallback(
+    (element: HTMLElement | null) => {
+      if (!element) return;
+      const observer = new ResizeObserver(() => atlas.setText(element.getBoundingClientRect().top));
+      observer.observe(element);
+      return () => {
+        observer.disconnect();
+        atlas.setText(null);
+      };
+    },
+    [atlas],
+  );
+
   if (!detail || !step) return null;
   // A screen reader stays quiet while the atlas itself is speaking.
   return (
-    <article className="story" aria-live={reading ? 'off' : 'polite'} data-reading={reading}>
+    <article
+      ref={article}
+      className="story"
+      aria-live={reading ? 'off' : 'polite'}
+      data-reading={reading}
+    >
       <div className="progress">
         {steps.map((s, i) => (
           <button

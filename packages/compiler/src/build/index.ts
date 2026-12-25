@@ -35,6 +35,7 @@ import { buildBasemap } from './basemap.ts';
 import { buildFront, chapterOf, winsBack } from './front.ts';
 import { buildScene } from './scene.ts';
 import { buildTerritories, type TerritoryBuild, type TerritoryRow } from './territories.ts';
+import { buildVoyage } from './voyage.ts';
 
 interface AssetFile {
   name: string;
@@ -67,7 +68,7 @@ export async function build(): Promise<boolean> {
     end: Instant | null,
   ) {
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
-    const json = type === 'basemap' || type === 'scene';
+    const json = type === 'basemap' || type === 'scene' || type === 'voyage';
     const name = `${id}.${hash}.${json ? 'json' : 'apk'}`;
     const file = path.join(target, 'assets', name);
     // Compression at this level is slow and its result only depends on the content.
@@ -134,6 +135,26 @@ export async function build(): Promise<boolean> {
     const bytes = new TextEncoder().encode(JSON.stringify(file));
     const id = `scene-${file.record.replace(':', '-')}`;
     jobs.push(emit(id, 'scene', bytes, file.start, file.end));
+  }
+  /** Copies a picture and tells its address. A picture is compressed already. */
+  const publish = async (file: string) => {
+    const bytes = await readFile(file);
+    const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
+    const { name: base, ext } = path.parse(file);
+    const name = `picture-${base}.${hash}${ext}`;
+    if (!files.some((f) => f.name === name)) {
+      files.push({ name, mime: 'image/webp', packed: false });
+      await writeFile(path.join(target, 'assets', name), bytes);
+    }
+    return `/v1/assets/${name}`;
+  };
+  for (const loaded of atlas.records) {
+    if (loaded.record.components['x-voyage'] === undefined) continue;
+    const file = await buildVoyage(loaded, publish);
+    const bytes = new TextEncoder().encode(JSON.stringify(file));
+    jobs.push(
+      emit(`voyage-${file.record.replace(':', '-')}`, 'voyage', bytes, file.start, file.end),
+    );
   }
   for (const dataset of atlas.datasets) {
     for (const content of dataset.contents) {

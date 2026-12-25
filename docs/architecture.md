@@ -96,7 +96,8 @@ pictures for messengers and networks are taken from the atlas with `npm run pict
 [ADR 10](adr/0010-pages-from-the-same-records.md).
 
 The address of the atlas describes what is on screen: `t` is the time, `s` the days on the timeline, `at`
-latitude, longitude and zoom, `r` the open record, `story` a story to play, `lang` the language.
+latitude, longitude and zoom, `r` the open record, `story` a story to play, `lang` the language. On board
+of a voyage `fly` says how long after the start, as in `r=milestone:apollo-11&fly=102:45:40`.
 
 The engine keeps one clock. Every frame it asks each layer to `update`, and layers that changed are
 drawn. A layer reads components and draws them; it does not know other layers or the interface. The
@@ -125,6 +126,11 @@ layers inside its render loop:
 Close to a scene the rules change a little: the camera may come nearer, the timeline can show six hours, streets and
 water appear, and the ground darkens when the sun is down there (`engine/sun.ts`). Every light follows from the time
 alone (`engine/crowd.ts`), so a scene also runs backwards. See [ADR 16](adr/0016-scenes-seen-from-close-by.md).
+
+A voyage leaves the map (`engine/voyage`). It has a canvas and a camera of its own, counts in kilometres and is loaded
+with the first record that has `x-voyage`. `director.ts` decides from the time alone where the camera is, `globes.ts`
+draws Earth and Moon, `forms.ts` holds the models of the ships. What lies between the stated points is worked out by
+the compiler (`packages/compiler/src/voyage`). See [ADR 17](adr/0017-a-voyage-leaves-the-map.md).
 
 ## How to extend it
 

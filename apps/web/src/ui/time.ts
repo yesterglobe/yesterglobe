@@ -78,7 +78,7 @@ const YEAR_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
 const MONTH_STEPS = [1, 3, 6];
 const DAY_STEPS = [1, 2, 5, 10];
 /** Minutes. */
-const CLOCK_STEPS = [5, 10, 15, 30, 60, 120, 180, 360, 720];
+const CLOCK_STEPS = [1, 2, 5, 10, 15, 30, 60, 120, 180, 360, 720];
 
 /** Year and month of a count of months, which is negative before our era. */
 function monthOf(count: number): [year: number, month: number] {

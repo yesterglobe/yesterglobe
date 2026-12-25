@@ -4,9 +4,10 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **More staged scenes**: the night in which the Berlin Wall fell can be seen from close by, crossing by crossing.
-      A second one would show what every scene needs, and `x-scene` could become part of the format. It takes an event
-      that was decided in streets, somebody who counted, and an open map of the place
+- [ ] **More staged scenes**: the night in which the Berlin Wall fell can be seen from close by, crossing by crossing,
+      and one can fly along with Apollo 11. The next one should do with one of the two components, `x-scene` or
+      `x-voyage`, to show whether they are ready to become part of the format. A scene takes an event that was decided in
+      streets, somebody who counted, and an open map of the place. A voyage takes a ship whose way was measured
 - [ ] **Better sources for the imported events**: 1,418 events from Wikidata. Titles, dates and places were compared
       with Wikipedia in December 2026, and about 340 were set right. No other source was used yet, and nobody who
       studied history has read them

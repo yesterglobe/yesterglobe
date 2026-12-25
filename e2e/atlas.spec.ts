@@ -469,6 +469,22 @@ test('the scene of the Berlin Wall opens its crossings one after the other', asy
   expect(problems).toEqual([]);
 });
 
+test('one can fly along to the Moon and get off again', async ({ page }) => {
+  await open(page, '#r=milestone:apollo-11&fly=102:45:20');
+  const instruments = page.getByRole('region', { name: 'Instrumente' });
+  const log = page.getByRole('region', { name: 'Bordbuch' });
+  await expect(instruments).toContainText('Landeanflug', { timeout: 60_000 });
+  await expect(log.getByRole('button').first()).toContainText('Noch 60 Sekunden');
+  await page.getByRole('button', { name: 'Abspielen', exact: true }).click();
+  await expect(log).toContainText('Eagle steht auf dem Mond', { timeout: 60_000 });
+  expect(await page.evaluate(() => location.hash)).toContain('fly=102:4');
+
+  await instruments.getByRole('button', { name: 'Zurück zur Karte' }).click();
+  await expect(instruments).toBeHidden();
+  await expect(page.getByRole('navigation', { name: 'Ebenen' })).toBeVisible();
+  expect(problems).toEqual([]);
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();

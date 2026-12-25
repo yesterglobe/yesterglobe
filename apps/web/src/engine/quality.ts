@@ -7,7 +7,8 @@ const REST = 0.4;
  * Trades sharpness for smoothness while something moves. A dense screen has pixels to spare,
  * so a device that cannot keep up gets fewer of them instead of a stuttering globe.
  * Whoever stops to look sees everything sharp, and no screen shows less than its own pixels:
- * names would blur, and a slow device hardly gets faster by it.
+ * names would blur, and a slow device hardly gets faster by it. A picture without names in it
+ * may say that it can do with `least` of them.
  */
 export class Quality {
   ratio: number;
@@ -19,7 +20,10 @@ export class Quality {
   #frames = 0;
   #rest = 0;
 
-  constructor(devicePixelRatio: number) {
+  readonly #least: number;
+
+  constructor(devicePixelRatio: number, least = 1) {
+    this.#least = least;
     this.ratio = best(devicePixelRatio);
   }
 
@@ -46,7 +50,7 @@ export class Quality {
     this.#frames++;
     const mean = this.#sum / this.#frames;
     if (this.#frames >= 40 && mean > SLOW) {
-      this.#limit = Math.max(Math.min(1, top), Math.min(top, this.#limit) * 0.8);
+      this.#limit = Math.max(Math.min(this.#least, top), Math.min(top, this.#limit) * 0.8);
       this.#patience = Math.min(5000, this.#patience * 2);
       this.#restart();
     } else if (this.#frames >= this.#patience) {

@@ -12,6 +12,18 @@ export const RecordId = z
 
 export const Slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'expected kebab-case');
 
+/**
+ * A file that lies in the folder of its dataset. Data comes from everywhere, so a path never leads
+ * out of there.
+ */
+export const fileIn = (ending: 'json' | 'geojson' | 'webp') =>
+  z
+    .string()
+    .regex(
+      new RegExp(`^(?:[a-z0-9][a-z0-9-]*/)*[a-z0-9][a-z0-9-]*\\.${ending}$`),
+      `expected a .${ending} file inside of the dataset`,
+    );
+
 export const KindPath = z
   .string()
   .regex(/^[a-z]+(?:\.[a-z-]+)*$/, 'expected a dotted path')

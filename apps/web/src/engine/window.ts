@@ -9,12 +9,25 @@ export interface TimeWindow {
 const YEAR = 365.2425;
 /** Days. Six hours: the length of an evening that changes everything. */
 export const SHORTEST = 0.25;
+/** The same on board of a voyage, where the last minutes of a landing count. */
+export const ABOARD = 6 / 1440;
 /** Air on both sides of the window, so that the first and the last day do not stick to the edge. */
 const MARGIN = 0.02;
 /** Spans that one step of the zoom leads to: round numbers, each two to four times the last. */
-const STOPS = [0.5, 1, 2, 5, 14, YEAR / 12, YEAR / 4, YEAR / 2, YEAR].concat(
-  [3, 10, 30, 100, 300, 1000, 3000].map((years) => years * YEAR),
-);
+const STOPS = [
+  15 / 1440,
+  1 / 24,
+  0.125,
+  0.5,
+  1,
+  2,
+  5,
+  14,
+  YEAR / 12,
+  YEAR / 4,
+  YEAR / 2,
+  YEAR,
+].concat([3, 10, 30, 100, 300, 1000, 3000].map((years) => years * YEAR));
 
 export const spanOf = ({ start, end }: TimeWindow): number => end - start;
 
@@ -24,9 +37,13 @@ export const around = (center: Instant, span: number): TimeWindow => ({
 });
 
 /** The nearest window that is neither too short nor outside of history. */
-export function fit({ start, end }: TimeWindow, extent: TimeWindow): TimeWindow {
+export function fit(
+  { start, end }: TimeWindow,
+  extent: TimeWindow,
+  shortest = SHORTEST,
+): TimeWindow {
   const whole = spanOf(extent);
-  const span = Math.max(SHORTEST, Math.min(whole * (1 + 2 * MARGIN), end - start));
+  const span = Math.max(shortest, Math.min(whole * (1 + 2 * MARGIN), end - start));
   // All of history sits in the middle.
   const margin = span < whole ? Math.min(span * MARGIN, whole - span) : (span - whole) / 2;
   const low = extent.start - margin;
@@ -41,8 +58,13 @@ export function zoomed({ start, end }: TimeWindow, factor: number, center: Insta
 }
 
 /** The next round span, or null for all of history. */
-export function nextSpan(span: number, direction: 'in' | 'out'): number | null {
-  if (direction === 'in') return STOPS.findLast((stop) => stop < span / 1.2) ?? SHORTEST;
+export function nextSpan(
+  span: number,
+  direction: 'in' | 'out',
+  shortest = SHORTEST,
+): number | null {
+  if (direction === 'in')
+    return Math.max(shortest, STOPS.findLast((stop) => stop < span / 1.2) ?? shortest);
   return STOPS.find((stop) => stop > span * 1.2) ?? null;
 }
 

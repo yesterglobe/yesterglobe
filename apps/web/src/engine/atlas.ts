@@ -6,6 +6,7 @@ import type {
   RecordDetail,
   RecordSummary,
   SceneFile,
+  VoyageFile,
   WeatherMeta,
 } from '@atlas/format';
 import { type GeoJSONSource, Map as MapLibre, setWorkerUrl } from 'maplibre-gl';
@@ -28,7 +29,11 @@ import { WeatherLayer } from './layers/weather.ts';
 import { Quality } from './quality.ts';
 import { createStyle, NAMES, paintEra, paintGround } from './style.ts';
 import { darkness } from './sun.ts';
+import type { Part } from './voyage/director.ts';
+import { missionTime, secondsOf } from './voyage/time.ts';
+import type { Flight, Voyage } from './voyage/voyage.ts';
 import {
+  ABOARD,
   around,
   between,
   fit,
@@ -94,6 +99,13 @@ export class Atlas {
   /** The gates of that scene, and how it stands with them. */
   readonly gates = new Observable<GateLabel[]>([]);
   #news = '';
+  /** The voyage that is being flown, and what its instruments show. */
+  readonly aboard = new Observable<VoyageFile | null>(null);
+  readonly flight = new Observable<Flight | null>(null);
+  #voyages = new Map<string, Promise<Voyage | null>>();
+  #voyage: Voyage | null = null;
+  #boarding: string | null = null;
+  #part: Part | null = null;
   readonly selection = new Observable<string | null>(null);
   readonly hover = new Observable<{ x: number; y: number; title: string; detail: string } | null>(
     null,
@@ -138,6 +150,8 @@ export class Atlas {
   #running = true;
   #showcase = false;
   #padding = { top: 0, right: 0, bottom: 0, left: 0 };
+  /** Where the text of a story begins, from the top. */
+  #telling: number | null = null;
   #flight: { view: View; until: number } | null = null;
   #travel: { from: TimeWindow; to: TimeWindow; elapsed: number } | null = null;
   /** Where the window began one frame ago. */
@@ -262,6 +276,7 @@ export class Atlas {
 
   dispose(): void {
     this.#running = false;
+    for (const voyage of this.#voyages.values()) void voyage.then((v) => v?.dispose());
     this.map.remove();
   }
 
@@ -273,13 +288,126 @@ export class Atlas {
   }
 
   /** Goes to where a scene is played, and to the moment before it begins. */
-  stage({ summary, record }: RecordDetail): void {
+  async stage({ summary, record }: RecordDetail): Promise<void> {
     const { start, end, at } = summary;
+    if (record.components['x-voyage'] !== undefined) {
+      this.clock.pause();
+      this.select(null);
+      this.clock.seek(start);
+      // The map shows where it begins, before it stays behind.
+      const seconds = this.#frame.still || !at ? 0 : 2.4;
+      if (at) this.fly({ center: at, zoom: 9 }, seconds);
+      const loading = this.#load(record.id);
+      await new Promise((done) => setTimeout(done, seconds * 900));
+      await loading;
+      return this.board(record.id, start);
+    }
     this.glideWindow(around((start + end) / 2, Math.max(SHORTEST, (end - start) * 1.15)));
     this.clock.seek(start);
     this.select(record.id);
     const zoom = Math.max(this.fitZoom(12.2), CLOSE + 1);
     if (at) this.fly({ center: at, zoom, pitch: 55, bearing: -20 }, 4);
+  }
+
+  /** Whether a record is a voyage that can be flown. */
+  flies(id: string | undefined): id is string {
+    return id !== undefined && this.#hangar(id) !== undefined;
+  }
+  #hangar(id: string): AssetInfo | undefined {
+    return this.manifest.assets.find(
+      (asset) => asset.type === 'voyage' && asset.id === `voyage-${id.replace(':', '-')}`,
+    );
+  }
+  /** The part of the program that knows how to fly comes with the first voyage. */
+  #load(id: string): Promise<Voyage | null> {
+    const known = this.#voyages.get(id);
+    if (known) return known;
+    const asset = this.#hangar(id);
+    const voyage = (async () => {
+      if (!asset) return null;
+      const [{ Voyage }, file] = await Promise.all([
+        import('./voyage/voyage.ts'),
+        api.voyage(asset),
+      ]);
+      return new Voyage(this.map.getContainer(), file, this.flight);
+    })().catch((error: unknown) => {
+      // Without it the map still tells the story.
+      console.warn(error);
+      this.#voyages.delete(id);
+      return null;
+    });
+    this.#voyages.set(id, voyage);
+    return voyage;
+  }
+
+  /**
+   * Leaves the map and flies along from a moment on. `pace` is how many seconds of the voyage will
+   * pass in one second, for whoever knows it already.
+   */
+  async board(id: string, at: Instant, pace?: number): Promise<void> {
+    this.#boarding = id;
+    const voyage = await this.#load(id);
+    // Somebody may have turned the page in the meantime.
+    if (this.#boarding !== id) return;
+    if (!voyage) {
+      this.disembark();
+      return;
+    }
+    if (this.#voyage !== voyage) this.#voyage?.leave();
+    this.#voyage = voyage;
+    this.#part = null;
+    this.hover.set(null);
+    this.select(null);
+    voyage.board(pace);
+    this.aboard.set(voyage.file);
+    if (pace === undefined) {
+      this.clock.seek(at);
+      this.#keepPace(true);
+    }
+  }
+  /** Comes on board in the middle of a voyage. */
+  async join(id: string, seconds: number): Promise<void> {
+    const voyage = await this.#load(id);
+    if (voyage) await this.board(id, voyage.instant(seconds));
+  }
+  /** Goes to a second of the voyage. */
+  flyTo(seconds: number): void {
+    if (!this.#voyage?.aboard) return;
+    this.clock.seek(this.#voyage.instant(seconds));
+    this.#part = null;
+    this.#keepPace(true);
+  }
+  /** Back to the map, at the same moment. */
+  disembark(): void {
+    this.#boarding = null;
+    if (!this.#voyage?.aboard) return;
+    this.#voyage.leave();
+    this.aboard.set(null);
+    this.setWindow(this.window.get());
+  }
+
+  /** Each part of a voyage has a pace of its own, and the timeline follows it. */
+  #keepPace(now = false): void {
+    const voyage = this.#voyage;
+    if (!voyage?.aboard) return;
+    const { clock } = this;
+    const { playing } = clock.state.get();
+    const { start, end } = voyage.file;
+    if (playing && clock.now >= end) {
+      clock.pause();
+      clock.seek(end - 1e-7);
+    }
+    // Who goes on to another year has left the ship.
+    if (clock.now < start - 0.02 || clock.now > end + 0.02) {
+      this.disembark();
+      return;
+    }
+    const part = voyage.part(clock.now);
+    if (part === this.#part || !(playing || now)) return;
+    this.#part = part;
+    if (!this.autoRate.get()) return;
+    const span = (part.pace * 50) / 86_400;
+    this.glideWindow({ start: clock.now - span * 0.3, end: clock.now + span * 0.7 });
   }
 
   /** Goes to a record: time, place and details. */
@@ -352,6 +480,21 @@ export class Atlas {
       this.map.easeTo({ padding: this.#padding, duration: this.#frame.still ? 0 : 700 });
   }
 
+  /** Where the text of a story begins, or that there is none. */
+  setText(top: number | null): void {
+    this.#telling = top;
+  }
+
+  /** What is free on board, between the instruments, the date and the text of a story. */
+  #berth() {
+    const { left, right } = this.#padding;
+    const { clientWidth: width, clientHeight: height } = this.map.getContainer();
+    const text = this.#telling;
+    if (width > 900) return { top: 56, bottom: text === null ? 190 : 110, left, right };
+    if (text === null) return { top: 185, bottom: 190, left: 0, right: 0 };
+    return { top: 125, bottom: height - text, left: 0, right: 0 };
+  }
+
   /** The part of the map that carries text of the interface, in pixels. */
   setCover(box: Box | null): void {
     this.#cover = box;
@@ -369,6 +512,7 @@ export class Atlas {
   showcase(on: boolean): void {
     this.#showcase = on;
     if (!on) return;
+    this.disembark();
     this.select(null);
     this.setFlat(false);
     this.setWindow(this.manifest.extent);
@@ -408,6 +552,17 @@ export class Atlas {
 
   /** The next or previous event that is important enough for the current scale. */
   step(direction: 1 | -1): void {
+    const voyage = this.#voyage;
+    if (voyage?.aboard) {
+      const t = voyage.seconds(this.clock.now);
+      const times = voyage.log.map((entry) => entry.t);
+      const next =
+        direction === 1 ? times.find((x) => x > t + 0.5) : times.findLast((x) => x < t - 3);
+      if (next === undefined) return;
+      this.clock.seek(voyage.instant(next));
+      this.#carry();
+      return;
+    }
     const { start, end } = this.window.get();
     const least = this.marks.least(end - start, 9);
     const { now } = this.clock;
@@ -447,12 +602,15 @@ export class Atlas {
   }
   setWindow(window: TimeWindow): void {
     this.#travel = null;
-    this.window.set(fit(window, this.manifest.extent));
+    this.window.set(fit(window, this.manifest.extent, this.#shortest));
+  }
+  get #shortest(): number {
+    return this.#boarding ? ABOARD : SHORTEST;
   }
   /** Changes the window so that the eye can follow. */
   glideWindow(window: TimeWindow): void {
     const from = this.window.get();
-    const to = fit(window, this.manifest.extent);
+    const to = fit(window, this.manifest.extent, this.#shortest);
     const way = Math.abs(to.start + to.end - from.start - from.end) / 2;
     // From one century into another there is nothing to follow.
     const far = way > 4 * Math.max(spanOf(from), spanOf(to));
@@ -478,7 +636,7 @@ export class Atlas {
   }
   /** One step of the zoom, to the next round span. */
   zoomStep(direction: 'in' | 'out'): void {
-    const span = nextSpan(spanOf(this.aim), direction);
+    const span = nextSpan(spanOf(this.aim), direction, this.#shortest);
     if (span === null) this.resizeWindow(this.manifest.extent, true);
     else this.zoom(span / spanOf(this.aim), this.#focus, true);
   }
@@ -581,6 +739,7 @@ export class Atlas {
       if (Math.abs(rate / this.clock.state.get().rate - 1) > 0.02) this.clock.setRate(rate);
     }
     this.clock.tick(dt);
+    this.#keepPace();
     if (this.#showcase && !this.#frame.still && this.ready.get()) this.#turn(dt);
     const changed = this.clock.now !== this.#frame.now;
     this.#frame = {
@@ -596,6 +755,20 @@ export class Atlas {
     for (const listener of this.#frameListeners) listener(this.#frame);
     if (!this.ready.get()) return;
 
+    const voyage = this.#voyage;
+    if (voyage?.visible || voyage?.aboard) {
+      voyage.update(this.#frame, elapsed, this.#berth(), this.locale.get());
+      if (voyage.covers) {
+        if (changed) this.#follow(dt);
+        if (this.#frame.wall >= this.#labelsDue) {
+          this.#labelsDue = this.#frame.wall + 0.05;
+          this.time.set(this.clock.now);
+          voyage.measure(this.clock.now);
+        }
+        // Below it nobody sees the map.
+        return;
+      }
+    }
     let animating = changed;
     for (const layer of this.#order) animating = layer.update(this.#frame) || animating;
     if (changed) this.#follow(dt);
@@ -648,7 +821,9 @@ export class Atlas {
       shift = Math.max(lag * Math.min(1, dt * 6), now - end + span * 0.02);
     else if (now < start) shift = now - start - span * 0.2;
     if (shift === 0) return;
-    this.window.set(fit({ start: start + shift, end: end + shift }, this.manifest.extent));
+    this.window.set(
+      fit({ start: start + shift, end: end + shift }, this.manifest.extent, this.#shortest),
+    );
   }
 
   #mount(layer: Layer): void {
@@ -1009,6 +1184,8 @@ export const permalink = {
     flat?: boolean;
     story?: string;
     locale?: Locale;
+    /** Seconds since the start of a voyage. */
+    fly?: number;
   } {
     const p = new URLSearchParams(location.hash.slice(1));
     const [lat, lon, zoom] = (p.get('at') ?? '').split(',').map(Number);
@@ -1026,6 +1203,9 @@ export const permalink = {
       ...(ok ? { view: { center: [lon as number, lat as number], zoom: zoom as number } } : {}),
       ...(p.get('r') ? { record: p.get('r') as string } : {}),
       ...(p.get('map') === 'flat' ? { flat: true } : {}),
+      ...(/^\d+:\d\d:\d\d$/.test(p.get('fly') ?? '')
+        ? { fly: secondsOf(p.get('fly') as string) }
+        : {}),
       ...(p.get('story') ? { story: p.get('story') as string } : {}),
       ...(p.get('lang') === 'de' || p.get('lang') === 'en'
         ? { locale: p.get('lang') as Locale }
@@ -1045,8 +1225,10 @@ export const permalink = {
     if (atlas.flat.get()) parts.push('map=flat');
     const browser = navigator.language.toLowerCase().startsWith('de') ? 'de' : 'en';
     if (atlas.locale.get() !== browser) parts.push(`lang=${atlas.locale.get()}`);
-    const id = atlas.selection.get();
+    const flight = atlas.flight.get();
+    const id = atlas.aboard.get()?.record ?? atlas.selection.get();
     if (id) parts.push(`r=${id}`);
+    if (atlas.aboard.get() && flight) parts.push(`fly=${missionTime(flight.t)}`);
     history.replaceState(null, '', `#${parts.join('&')}`);
   },
 };

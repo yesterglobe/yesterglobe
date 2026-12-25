@@ -22,6 +22,10 @@ describe('quality', () => {
     expect(move(new Quality(1), 2000, 1 / 20, 1)).toBe(1);
     expect(move(new Quality(0.8), 2000, 1 / 20, 0.8)).toBe(0.8);
   });
+  it('goes below the pixels of the screen where no names are in the picture', () => {
+    expect(move(new Quality(1, 0.6), 2000, 1 / 20, 1)).toBe(0.6);
+    expect(move(new Quality(2, 0.6), 2000, 1 / 20)).toBe(0.6);
+  });
   it('is sharp again as soon as the picture rests', () => {
     const quality = new Quality(2);
     move(quality, 2000, 1 / 20);
