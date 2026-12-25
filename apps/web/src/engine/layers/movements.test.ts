@@ -1,5 +1,6 @@
+import { parseDate } from '@atlas/chronology';
 import { describe, expect, it } from 'vitest';
-import { cutAtTheEdge, paceOf, theShortWay } from './movements.ts';
+import { cutAtTheEdge, dayAndPart, paceOf, theShortWay } from './movements.ts';
 
 const way = (...xs: number[]) =>
   theShortWay(xs.map((x, t) => ({ t, m: [x, 0.4] }))).map(({ m }) => Number(m[0].toFixed(3)));
@@ -50,5 +51,21 @@ describe('the trail behind a march', () => {
     const [months, years] = [paceOf([-174_000, -173_776]), paceOf([-173_600, -172_610])];
     expect(months).toBeGreaterThan(5);
     expect(years).toBeGreaterThan(months);
+  });
+});
+
+describe('the clock of a march', () => {
+  /** Minutes from one moment to the next, the way the graphics card works them out. */
+  const minutes = (from: string, to: string) => {
+    const [a, b] = [from, to].map((t) => dayAndPart(parseDate(t).earliest).map(Math.fround));
+    const [day = 0, part = 0] = a ?? [];
+    const [later = 0, rest = 0] = b ?? [];
+    return Math.fround(later - day + Math.fround(rest - part)) * 1440;
+  };
+
+  it('is exact to the minute, for a flight of a few hours as for a voyage long before', () => {
+    expect(minutes('1943-07-28T01:00+02:00', '1943-07-28T01:01+02:00')).toBeCloseTo(1, 1);
+    expect(minutes('1943-07-27T23:50+02:00', '1943-07-28T04:00+02:00')).toBeCloseTo(250, 1);
+    expect(minutes('-0479-09-27T06:00+00:00', '-0479-09-27T06:07+00:00')).toBeCloseTo(7, 1);
   });
 });
