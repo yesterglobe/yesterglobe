@@ -31,7 +31,8 @@ export class Memory {
   }
 
   read(file: string, { size, mtimeMs }: Stamp, packed: boolean): Promise<Buffer<ArrayBuffer>> {
-    const key = packed ? `${file}.br` : file;
+    // No path has this sign in it. With an ending it could be the name of another file.
+    const key = packed ? `${file}\0` : file;
     const known = this.#kept.get(key);
     if (known) this.#drop(key, known.size);
     // Whoever comes while the file is still being read waits for the same reading.
