@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-front-on-sakhalin-1945",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Der sowjetische Angriff auf Südsachalin",
+    "en": "The Soviet attack on southern Sakhalin"
+  },
+  "summary": {
+    "de": "Ab dem 11. August 1945 greift die Rote Armee den japanischen Süden der Insel an. Gekämpft wird bis eine Woche nach der Rede des Kaisers.",
+    "en": "From 11 August 1945 the Red Army attacks the Japanese south of the island. The fighting goes on for a week after the emperor’s speech."
+  },
+  "time": {
+    "start": "1945-08-11",
+    "end": "1945-08-25"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+      "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Karafuto_Prefecture",
+      "title": "Wikipedia (en): Karafuto Prefecture"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Süden der Insel lebten seit Jahrzehnten Menschen aus Japan, dazu viele aus Korea. Viele versuchten, in den Häfen noch ein Schiff nach Hokkaido zu bekommen.",
+        "en": "People from Japan had lived in the south of the island for decades, and many from Korea too. Many tried to get a ship to Hokkaido in the harbours."
+      }
+    },
+    "advance": {
+      "actor": "state:soviet-union",
+      "against": ["state:japan"],
+      "theatre": {
+        "dataset": "borders-world",
+        "entities": ["empire-of-japan"],
+        "at": "1945-08-08",
+        "bbox": [141.5, 45.8, 145.0, 50.3]
+      },
+      "origin": [
+        {
+          "t": "1945-08-11",
+          "line": [[142.0, 49.99], [143.0, 49.99], [143.9, 49.99]]
+        },
+        {
+          "t": "1945-08-20",
+          "line": [[142.03, 47.04], [142.07, 47.06]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1945-08-16",
+          "at": [142.15, 49.15],
+          "place": "Toro",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+              "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1945-08-19",
+          "at": [142.8, 49.95],
+          "place": "Koton",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+              "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1945-08-20",
+          "at": [142.05, 47.05],
+          "place": "Maoka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+              "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+            }
+          ]
+        },
+        {
+          "t": "1945-08-25",
+          "at": [142.7333, 46.9667],
+          "place": "Toyohara",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+              "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1945-08-12",
+          "until": "1945-08-18",
+          "line": [[141.8, 49.93], [142.6, 49.93], [144.0, 49.93]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+              "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+            }
+          ],
+          "note": {
+            "de": "Die Stellungen von Koton.",
+            "en": "The positions of Koton."
+          }
+        }
+      ],
+      "heldUntil": "1945-09-02",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-invasion-of-manchuria"
+      }
+    ]
+  }
+}

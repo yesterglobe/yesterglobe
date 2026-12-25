@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:unit-731",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Einheit 731: Versuche an Menschen",
+    "en": "Unit 731: experiments on people"
+  },
+  "summary": {
+    "de": "Ärzte der japanischen Armee infizieren Gefangene mit Pest und Cholera. Kein Gefangener überlebt. Bestraft werden nach dem Krieg nur wenige.",
+    "en": "Doctors of the Japanese army infect prisoners with plague and cholera. No prisoner survives. Only a few are punished after the war."
+  },
+  "time": {
+    "start": "1936",
+    "end": "1945-08-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q378835",
+    "wikipedia": {
+      "de": "Einheit 731",
+      "en": "Unit 731"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unit_731",
+      "title": "Wikipedia (en): Unit 731"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.632, 45.609],
+      "name": {
+        "de": "Pingfang bei Harbin, Mandschurei",
+        "en": "Pingfang near Harbin, Manchuria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Pingfang bei Harbin leitete der Arzt Shiro Ishii ein geheimes Institut der Armee. Es suchte nach Krankheiten, die sich als Waffe eignen. Die meisten Gefangenen waren Chinesen, andere Russen und Koreaner, auch Kinder. Das Personal nannte sie „Holzklötze“.\n\nMan steckte sie an, ließ ihnen Arme und Beine erfrieren und schnitt sie bei lebendigem Leib auf. Flugzeuge warfen infizierte Flöhe über chinesischen Städten ab.\n\nNach dem Krieg gaben die USA den Tätern Straffreiheit, im Tausch gegen ihre Aufzeichnungen. Zwölf Männer verurteilte ein Gericht der Sowjetunion.",
+        "en": "In Pingfang near Harbin the doctor Shiro Ishii led a secret institute of the army. It looked for diseases that could serve as a weapon. Most of the prisoners were Chinese, others Russians and Koreans, children too. The staff called them “logs”.\n\nThey were infected, their arms and legs were frozen, and they were cut open alive. Aircraft dropped infected fleas over Chinese cities.\n\nAfter the war the USA gave the perpetrators immunity in exchange for their records. A court of the Soviet Union convicted twelve men."
+      },
+      "note": {
+        "de": "Die Zahlen gehen weit auseinander: mehr als 3.000 Tote im Lager selbst, Schätzungen von bis zu 14.000, und vielleicht 200.000 durch Seuchen in ganz China.",
+        "en": "The numbers differ widely: more than 3,000 dead in the camp itself, estimates of up to 14,000, and perhaps 200,000 through epidemics in all of China."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Unit 731 Complex.jpg",
+        "caption": {
+          "de": "Das Gelände der Einheit 731 bei Harbin aus der Luft.",
+          "en": "The site of Unit 731 near Harbin from the air."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Main entrance of Harbin's Unit 731 Museum.jpg",
+        "caption": {
+          "de": "Der Eingang des Museums am Ort der Verbrechen, 2021.",
+          "en": "The entrance of the museum at the site of the crimes, 2021."
+        },
+        "credit": "X20106301",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:china",
+        "low": 3000,
+        "high": 14000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Im Lager bei Harbin.",
+          "en": "In the camp near Harbin."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:kalagon-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Kalagon",
+    "en": "The Kalagon massacre"
+  },
+  "summary": {
+    "de": "Soldaten umstellen ein Dorf in Birma, weil dort Partisanen sein sollen. Am Abend sind 600 bis 1.000 Menschen tot.",
+    "en": "Soldiers surround a village in Burma because guerrillas are said to be there. By evening 600 to 1,000 people are dead."
+  },
+  "time": "1945-07-07",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15232829",
+    "wikipedia": {
+      "en": "Kalagon massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kalagon_massacre",
+      "title": "Wikipedia (en): Kalagon massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [97.7294, 16.5492],
+      "name": {
+        "de": "Kalagon, Birma",
+        "en": "Kalagon, Burma"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Juli 1945 zog sich die japanische Armee aus Birma nach Osten zurück. Britische Kommandotrupps und Partisanen griffen sie an.\n\nAm 7. Juli besetzten Truppen und die Militärpolizei Kempeitai das Dorf Kalagon. Sie brachten die Bewohner in verschiedene Gebäude, verhörten sie, schlugen und vergewaltigten. Dann führten sie die Menschen mit verbundenen Augen in kleinen Gruppen zu den Brunnen und töteten sie dort mit Bajonetten.\n\nZehn Frauen nahmen sie mit, nur zwei entkamen. Andere überlebten verletzt und sagten nach dem Krieg vor Gericht aus.",
+        "en": "In July 1945 the Japanese army withdrew east from Burma. British commandos and guerrillas attacked it.\n\nOn 7 July troops and the military police Kempeitai occupied the village of Kalagon. They took the inhabitants to different buildings, questioned, beat and raped them. Then they led the people blindfolded to the wells in small groups and killed them there with bayonets.\n\nThey took ten women with them, only two escaped. Others survived wounded and testified in court after the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Burma War Crimes Trial.jpg",
+        "caption": {
+          "de": "Die Angeklagten vor Gericht in Rangun, 22. März 1946.",
+          "en": "The accused in court in Rangoon, 22 March 1946."
+        },
+        "credit": "Sgt W. A. Morris, No. 9 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 600,
+        "high": 1000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

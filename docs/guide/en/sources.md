@@ -20,7 +20,7 @@ A map always looks more certain than history is. That is why we say openly here 
 | Time                                         | Precision   | Origin                                                                                   |
 | -------------------------------------------- | ----------- | ---------------------------------------------------------------------------------------- |
 | Europe, 1936 to 1992                         | to the day  | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                   |
-| Southeast Asia and the Pacific, 1937 to 1942 | to the day  | Outlines from Cliopatria, the days from the sources in the dataset                       |
+| Southeast Asia and the Pacific, 1937 to 1952 | to the day  | Outlines from Cliopatria, the days from the sources in the dataset                       |
 | Libya, Egypt and Tunisia, 1936 to 1943       | to the day  | Outlines from Cliopatria and OpenHistoricalMap, the days from the sources in the dataset |
 | World, 3400 BCE to 2024                      | to the year | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars         |
 

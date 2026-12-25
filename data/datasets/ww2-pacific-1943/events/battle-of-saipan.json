@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-saipan",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Saipan",
+    "en": "The Battle of Saipan"
+  },
+  "summary": {
+    "de": "Von dieser Insel aus können Bomber Japan erreichen. Nach drei Wochen sind fast alle Soldaten tot und Tausende Zivilisten.",
+    "en": "From this island bombers can reach Japan. After three weeks almost all the soldiers are dead, and thousands of civilians."
+  },
+  "time": {
+    "start": "1944-06-15",
+    "end": "1944-07-09"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700705",
+    "wikipedia": {
+      "de": "Schlacht um Saipan",
+      "en": "Battle of Saipan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
+      "title": "Wikipedia (en): Battle of Saipan"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Pacific Ocean Areas, 15 June 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [145.75, 15.19],
+      "name": {
+        "de": "Saipan, Marianen",
+        "en": "Saipan, Mariana Islands"
+      },
+      "radiusKm": 15
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Neun Tage nach der Landung in der Normandie begann am anderen Ende der Welt eine zweite. 500 Schiffe brachten Marineinfanteristen und Soldaten nach Saipan. Auf der Insel lebten mehr als 25.000 Zivilisten, die meisten aus Okinawa, dazu Koreaner und Chamorro.\n\nDie Verteidiger wurden nach Norden gedrängt. Am 7. Juli stürmten mindestens 3.000 von ihnen in einem letzten Angriff in den Tod.\n\nDie Propaganda hatte den Zivilisten gesagt, die Amerikaner würden sie foltern. An den Klippen im Norden stürzten sich Familien hinab. Manche wurden gestoßen.",
+        "en": "Nine days after the landing in Normandy a second one began at the other end of the world. 500 ships brought Marines and soldiers to Saipan. More than 25,000 civilians lived on the island, most of them from Okinawa, with Koreans and Chamorro.\n\nThe defenders were pushed north. On 7 July at least 3,000 of them charged to their death in a last attack.\n\nPropaganda had told the civilians that the Americans would torture them. At the cliffs in the north families threw themselves down. Some were pushed."
+      },
+      "significance": {
+        "de": "Mit Saipan war Japans innerer Verteidigungsring durchbrochen. Ministerpräsident Tojo trat zurück.",
+        "en": "With Saipan Japan’s inner ring of defence was broken. Prime minister Tojo resigned."
+      },
+      "note": {
+        "de": "Etwa 1.000 Zivilisten nahmen sich in den letzten Tagen das Leben. Viel mehr starben durch Bomben und Granaten und in Höhlen, die gesprengt wurden.",
+        "en": "About 1,000 civilians took their own lives in the last days. Many more died from bombs and shells, and in caves that were blown up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A member of a Marine patrol on Saipan found this family of Japs hiding in a hillside cave. The mother, four children an - NARA - 532380.jpg",
+        "caption": {
+          "de": "Leutnant Robert Sheeks spricht Japanisch. Er überredet eine Familie, ihr Versteck zu verlassen, 21. Juni 1944.",
+          "en": "Lieutenant Robert Sheeks speaks Japanese. He persuades a family to leave its hiding place, 21 June 1944."
+        },
+        "credit": "Cpl Angus Robertson, U.S. Marine Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Banzai Cliff Cenotaphs2.JPG",
+        "caption": {
+          "de": "Denkmäler an den Klippen im Norden von Saipan, 2010.",
+          "en": "Memorials at the cliffs in the north of Saipan, 2010."
+        },
+        "credit": "Abasaa",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 3100,
+        "high": 3225
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 25144,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis Mitte August begrabene Soldaten.",
+          "en": "Soldiers buried by the middle of August."
+        }
+      },
+      {
+        "measure": "victims",
+        "low": 8000,
+        "high": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten auf Saipan.",
+          "en": "Civilians on Saipan."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

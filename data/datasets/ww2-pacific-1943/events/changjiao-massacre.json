@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:changjiao-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Changjiao",
+    "en": "The Changjiao massacre"
+  },
+  "summary": {
+    "de": "In vier Tagen ermorden japanische Soldaten in einer kleinen Stadt am Dongting-See etwa 30.000 Menschen, die meisten Zivilisten.",
+    "en": "In four days Japanese soldiers murder about 30,000 people in a small town on Lake Dongting, most of them civilians."
+  },
+  "time": {
+    "start": "1943-05-09",
+    "end": "1943-05-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q716629",
+    "wikipedia": {
+      "de": "Massaker von Changjiao",
+      "en": "Changjiao massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Changjiao_massacre",
+      "title": "Wikipedia (en): Changjiao massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [112.42, 29.4],
+      "name": {
+        "de": "Changjiao, Hunan, China",
+        "en": "Changjiao, Hunan, China"
+      },
+      "radiusKm": 15
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Mai 1943 stieß die japanische Armee am Dongting-See vor. In Changjiao saßen Tausende Menschen fest, die vor ihr geflohen waren, dazu chinesische Soldaten, die keinen Ausweg mehr hatten.\n\nVom 9. bis zum 12. Mai töteten die Truppen in der Stadt und in den Dörfern ringsum. Unter den Toten waren nach chinesischen Angaben 7.000 Einwohner, 12.000 Flüchtlinge, mehr als 6.000 Menschen aus der Umgebung und 5.000 Soldaten.",
+        "en": "In May 1943 the Japanese army pushed forward at Lake Dongting. In Changjiao thousands of people were trapped who had fled from it, with Chinese soldiers who had no way out left.\n\nFrom 9 to 12 May the troops killed in the town and in the villages around it. Among the dead, according to Chinese accounts, were 7,000 inhabitants, 12,000 refugees, more than 6,000 people from the surroundings and 5,000 soldiers."
+      },
+      "note": {
+        "de": "Die Zahlen stammen aus chinesischen Untersuchungen. Andere Zählungen gibt es kaum.",
+        "en": "The numbers come from Chinese investigations. There are hardly any other counts."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "厂窖惨案遇难同胞纪念碑.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Opfer in Changjiao, 2024.",
+          "en": "The monument to the victims in Changjiao, 2024."
+        },
+        "credit": "Foklnwpx",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:china",
+        "best": 30000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

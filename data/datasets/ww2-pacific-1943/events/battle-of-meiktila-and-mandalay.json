@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-meiktila-and-mandalay",
+  "kind": "event.battle",
+  "title": {
+    "de": "Meiktila und Mandalay",
+    "en": "Meiktila and Mandalay"
+  },
+  "summary": {
+    "de": "General Slim täuscht einen Angriff im Norden vor. In Wahrheit fahren seine Panzer im Süden über den Irawadi, mitten in den Nachschub.",
+    "en": "General Slim fakes an attack in the north. In fact his tanks cross the Irrawaddy in the south, right into the supply lines."
+  },
+  "time": {
+    "start": "1945-01-14",
+    "end": "1945-03-28"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q371298",
+    "wikipedia": {
+      "de": "Schlacht um Meiktila und Mandalay",
+      "en": "Battle of Meiktila and Mandalay"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Meiktila_and_Mandalay",
+      "title": "Wikipedia (en): Battle of Meiktila and Mandalay"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Burma, 20 March 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [95.87, 20.88],
+      "name": {
+        "de": "Meiktila, Birma",
+        "en": "Meiktila, Burma"
+      },
+      "radiusKm": 70
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Irawadi ist der große Fluss Birmas. Dahinter wollten die Japaner im Frühjahr 1945 auf den Angriff warten.\n\nWilliam Slim ließ einen Teil der 14. Armee nördlich von Mandalay übersetzen, so laut wie möglich. Weit im Süden schlich sich ein anderer Teil durch ein Tal an den Fluss. Dann stießen Panzer nach Meiktila vor. Über diese Stadt lief der Nachschub der Japaner. Nach vier Tagen war sie genommen.\n\nDie Japaner versuchten alles, um sie zurückzubekommen. Dabei zerbrach ihre Armee. Am 20. März fiel Mandalay.",
+        "en": "The Irrawaddy is the great river of Burma. Behind it the Japanese wanted to wait for the attack in the spring of 1945.\n\nWilliam Slim had one part of the 14th Army cross north of Mandalay, as loudly as possible. Far in the south another part crept through a valley to the river. Then tanks pushed forward to Meiktila. The supplies of the Japanese ran through this town. After four days it was taken.\n\nThe Japanese tried everything to get it back. In doing so their army broke. On 20 March Mandalay fell."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The War in the Far East- the Burma Campaign 1941-1945 IND4457.jpg",
+        "caption": {
+          "de": "Indische Soldaten im Kampf um Mandalay, März 1945.",
+          "en": "Indian soldiers fighting for Mandalay, March 1945."
+        },
+        "credit": "No. 9 Army Film & Photographic Unit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "SE 003071 Shermans driving on Meiktila.jpg",
+        "caption": {
+          "de": "Panzer und Lastwagen auf dem Weg nach Meiktila, 1945.",
+          "en": "Tanks and trucks on the way to Meiktila, 1945."
+        },
+        "credit": "Sgt R. Stubbs, No. 9 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 2307,
+        "note": {
+          "de": "Briten und Inder.",
+          "en": "British and Indians."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 6513,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

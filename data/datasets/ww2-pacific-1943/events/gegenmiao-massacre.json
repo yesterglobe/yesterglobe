@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:gegenmiao-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Gegenmiao",
+    "en": "The Gegenmiao massacre"
+  },
+  "summary": {
+    "de": "Japanische Familien fliehen zu Fuß durch die Mandschurei. Sowjetische Panzer holen sie ein. Mehr als 1.000 Menschen sterben.",
+    "en": "Japanese families flee on foot through Manchuria. Soviet tanks catch up with them. More than 1,000 people die."
+  },
+  "time": "1945-08-14",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q11620962",
+    "wikipedia": {
+      "en": "Gegenmiao massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gegenmiao_massacre",
+      "title": "Wikipedia (en): Gegenmiao massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [121.9, 45.93],
+      "name": {
+        "de": "Gegenmiao, Innere Mongolei",
+        "en": "Gegenmiao, Inner Mongolia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als die Rote Armee kam, zog die japanische Armee aus der Stadt Xing’an ab und sagte nicht einmal den Behörden Bescheid. Die Bewohner blieben zurück.\n\nEtwa 1.800 Menschen, vor allem Frauen und Kinder, flohen zu Fuß in Richtung eines Klosters. Am Vormittag des 14. August trafen sie auf 14 Panzer und 20 Lastwagen. Soldaten schossen in die Menge und überfuhren Menschen. Nach zwei Stunden waren mehr als 1.000 tot. Viele nahmen sich selbst das Leben.\n\nAuch chinesische Zivilisten griffen die Fliehenden an, voller Wut auf die Besatzer. Fast 200 der Toten waren Kinder von einer einzigen Schule.",
+        "en": "When the Red Army came, the Japanese army withdrew from the town of Xing’an and did not even tell the authorities. The inhabitants were left behind.\n\nAbout 1,800 people, above all women and children, fled on foot towards a monastery. In the late morning of 14 August they met 14 tanks and 20 lorries. Soldiers fired into the crowd and ran people over. After two hours more than 1,000 were dead. Many took their own lives.\n\nChinese civilians too attacked the people in flight, full of anger at the occupiers. Almost 200 of the dead were children from a single school."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "39th army HQ report, 14 august, 1945.jpg",
+        "caption": {
+          "de": "Ein Bericht vom Stab der sowjetischen 39. Armee, 14. August 1945.",
+          "en": "A report from the staff of the Soviet 39th Army, 14 August 1945."
+        },
+        "credit": "TsAMO RF",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "best": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mindestens.",
+          "en": "At least."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-invasion-of-manchuria"
+      }
+    ]
+  }
+}

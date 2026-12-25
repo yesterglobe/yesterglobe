@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-admin-box",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um die Admin Box",
+    "en": "The battle of the Admin Box"
+  },
+  "summary": {
+    "de": "Ein Nachschublager im Dschungel wird umzingelt. Diesmal weichen die eingeschlossenen Truppen in Birma nicht zurück.",
+    "en": "A supply camp in the jungle is surrounded. This time the troops trapped in Burma do not give way."
+  },
+  "time": {
+    "start": "1944-02-05",
+    "end": "1944-02-23"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4872826",
+    "wikipedia": {
+      "de": "Operation Ha-gō",
+      "en": "Battle of the Admin Box"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Admin_Box",
+      "title": "Wikipedia (en): Battle of the Admin Box"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [92.45, 20.93],
+      "name": {
+        "de": "Sinzweya, Arakan, Birma",
+        "en": "Sinzweya, Arakan, Burma"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis dahin hatte die japanische Armee in Birma fast immer gleich gesiegt: Sie ging durch den Dschungel um die Briten herum und sperrte ihnen den Weg nach hinten. Dann flohen sie.\n\nIm Februar 1944 schloss sie so die 7. Indische Division ein. Diesmal blieben die Truppen, wo sie waren. Panzer verteidigten das Lager, und Flugzeuge warfen Essen und Munition ab. Nach zwei Wochen hatten die Angreifer selbst nichts mehr zu essen und zogen ab.\n\nIm Feldlazarett hatten sie vorher 35 Ärzte, Sanitäter und Verwundete ermordet.",
+        "en": "Until then the Japanese army had almost always won in the same way in Burma: it went through the jungle around the British and blocked their way back. Then they fled.\n\nIn February 1944 it surrounded the 7th Indian Division in this way. This time the troops stayed where they were. Tanks defended the camp, and aircraft dropped food and ammunition. After two weeks the attackers themselves had nothing left to eat and withdrew.\n\nIn the field hospital they had murdered 35 doctors, orderlies and wounded men before."
+      },
+      "significance": {
+        "de": "Versorgung aus der Luft wurde zum Schlüssel für ganz Birma.",
+        "en": "Supply from the air became the key to all of Burma."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Douglas Dakota air drop Admin Box 1944.jpg",
+        "caption": {
+          "de": "Ein Flugzeug wirft Vorräte für die eingeschlossenen Truppen ab, Februar 1944.",
+          "en": "An aircraft drops supplies for the trapped troops, February 1944."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

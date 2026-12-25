@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-tsushima-maru",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Kinder der Tsushima Maru",
+    "en": "The children of the Tsushima Maru"
+  },
+  "summary": {
+    "de": "Schulkinder aus Okinawa sollen in Sicherheit gebracht werden. Ein U-Boot versenkt ihr Schiff. Fast 800 von ihnen ertrinken.",
+    "en": "Schoolchildren from Okinawa are to be taken to safety. A submarine sinks their ship. Almost 800 of them drown."
+  },
+  "time": "1944-08-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1117817",
+    "wikipedia": {
+      "en": "Tsushima Maru"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tsushima_Maru",
+      "title": "Wikipedia (en): Tsushima Maru"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [129.55, 29.55],
+      "name": {
+        "de": "Bei der Insel Akuseki, Japan",
+        "en": "Near the island of Akuseki, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Fall von Saipan rechnete Japan mit einem Angriff auf Okinawa. Die Regierung ordnete an, Kinder, Frauen und Alte auf die großen Inseln zu bringen.\n\nAuf der Tsushima Maru fuhren etwa 1.800 Menschen, darunter mehr als 800 Schulkinder mit ihren Lehrerinnen und Lehrern. In der Nacht des 22. August traf ein Torpedo des amerikanischen U-Boots Bowfin das Schiff.\n\nNur 59 von ihnen überlebten. Die Regierung verbot, über den Untergang zu sprechen.",
+        "en": "After the fall of Saipan Japan expected an attack on Okinawa. The government ordered that children, women and old people be taken to the large islands.\n\nOn the Tsushima Maru about 1,800 people were travelling, among them more than 800 schoolchildren with their teachers. In the night of 22 August a torpedo of the American submarine Bowfin hit the ship.\n\nOnly 59 of them survived. The government forbade people to speak about the sinking."
+      },
+      "note": {
+        "de": "Die Angaben über die Zahl der Passagiere und der Toten weichen leicht voneinander ab.",
+        "en": "The figures for the number of passengers and of dead differ slightly."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tsushima Maru 1944.jpg",
+        "caption": {
+          "de": "Die Tsushima Maru.",
+          "en": "The Tsushima Maru."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Funakoshi beach (2024).jpg",
+        "caption": {
+          "de": "Ein Denkmal für die Opfer am Strand von Funakoshi auf Amami Oshima, 2024.",
+          "en": "A memorial to the victims at Funakoshi beach on Amami Oshima, 2024."
+        },
+        "credit": "Shenriquesbio",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "best": 1534,
+        "confidence": "approximate",
+        "note": {
+          "de": "Davon etwa 780 Schulkinder.",
+          "en": "About 780 of them schoolchildren."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

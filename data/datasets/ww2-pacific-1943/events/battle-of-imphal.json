@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-imphal",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Imphal",
+    "en": "The Battle of Imphal"
+  },
+  "summary": {
+    "de": "Japan greift Indien an und nimmt nur für drei Wochen Essen mit. Es wird die größte Niederlage seiner Armee bis dahin.",
+    "en": "Japan attacks India and takes food for only three weeks. It becomes the greatest defeat of its army up to then."
+  },
+  "time": {
+    "start": "1944-03-08",
+    "end": "1944-07-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q707238",
+    "wikipedia": {
+      "de": "Schlacht um Imphal",
+      "en": "Battle of Imphal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+      "title": "Wikipedia (en): Battle of Imphal"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_U-Go",
+      "title": "Wikipedia (en): Operation U-Go"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Indian_National_Army",
+      "title": "Wikipedia (en): Indian National Army"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [93.95, 24.8167],
+      "name": {
+        "de": "Imphal, Manipur, Indien",
+        "en": "Imphal, Manipur, India"
+      },
+      "radiusKm": 45
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Renya Mutaguchi wollte einem Angriff der Briten zuvorkommen. Im März 1944 gingen drei Divisionen über den Chindwin und schlossen die Stadt Imphal ein. Mit ihnen kamen Soldaten der Indischen Nationalarmee. Ihr Führer Subhas Chandra Bose wollte Indien von den Briten befreien.\n\nDie Vorräte der Verteidiger sollten den Angreifern als Nachschub dienen. Doch die Briten und Inder zogen sich geordnet zurück, und Flugzeuge versorgten die eingeschlossene Ebene. Dann kam der Monsun.\n\nErst im Juli gab Mutaguchi auf. Auf dem Rückweg starben Tausende an Hunger und Krankheiten.",
+        "en": "General Renya Mutaguchi wanted to forestall an attack by the British. In March 1944 three divisions crossed the Chindwin and surrounded the city of Imphal. With them came soldiers of the Indian National Army. Their leader Subhas Chandra Bose wanted to free India from the British.\n\nThe stocks of the defenders were to serve the attackers as supplies. But the British and Indians withdrew in good order, and aircraft supplied the surrounded plain. Then the monsoon came.\n\nOnly in July did Mutaguchi give up. On the way back thousands died of hunger and disease."
+      },
+      "significance": {
+        "de": "Danach konnte Japan Birma nicht mehr halten.",
+        "en": "After that Japan could no longer hold Burma."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gurkhas advancing with Lee tanks to clear the Japanese from Imphal-Kohima road.jpg",
+        "caption": {
+          "de": "Gurkhas und Panzer auf der Straße von Imphal nach Kohima, 1944.",
+          "en": "Gurkhas and tanks on the road from Imphal to Kohima, 1944."
+        },
+        "credit": "British Information Service",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "IND 003714 Battlefield on Scraggy Hill at Shenam.jpg",
+        "caption": {
+          "de": "Zerstörte Stellungen auf einem Hügel bei Shenam, südöstlich von Imphal, 1944.",
+          "en": "Destroyed positions on a hill near Shenam, south-east of Imphal, 1944."
+        },
+        "credit": "No. 9 Army Film & Photographic Unit",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:japan",
+        "best": 54879,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mit Kohima, davon 13.376 Tote.",
+          "en": "Including Kohima, 13,376 of them dead."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 12603,
+        "note": {
+          "de": "Briten und Inder bei Imphal.",
+          "en": "British and Indians at Imphal."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

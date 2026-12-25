@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:borneo-campaign-1945",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Australier auf Borneo",
+    "en": "The Australians on Borneo"
+  },
+  "summary": {
+    "de": "Drei Landungen bringen Ölfelder und Häfen zurück. Im Bergland kämpfen Dayak mit. Schon damals ist umstritten, wozu das noch nötig ist.",
+    "en": "Three landings win back oil fields and harbours. In the highlands Dayak fight along. Even then it is disputed what it is still needed for."
+  },
+  "time": {
+    "start": "1945-05-01",
+    "end": "1945-08-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2156895",
+    "wikipedia": {
+      "de": "Operation Oboe",
+      "en": "Borneo campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Borneo_campaign_(1945)",
+      "title": "Wikipedia (en): Borneo campaign (1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tarakan_(1945)",
+      "title": "Wikipedia (en): Battle of Tarakan (1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Balikpapan_(1945)",
+      "title": "Wikipedia (en): Battle of Balikpapan (1945)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [115.6, 3.2],
+      "name": {
+        "de": "Borneo",
+        "en": "Borneo"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 1. Mai 1945 landeten Australier auf der Ölinsel Tarakan, im Juni an der Bucht von Brunei, am 1. Juli in Balikpapan. Es war der letzte große Feldzug der Alliierten im Südwestpazifik.\n\nSchon vorher waren kleine Gruppen der Alliierten ins Bergland gegangen. Sie erkundeten das Land, gaben den Dayak Waffen und kämpften mit ihnen gegen die Besatzung.\n\nDie Bomben zerstörten dabei auch die Ölanlagen, die man haben wollte. Am Ausgang des Kriegs änderte der Feldzug fast nichts. Für die Menschen auf Borneo endete aber eine harte Zeit der Zwangsarbeit und des Hungers.",
+        "en": "On 1 May 1945 Australians landed on the oil island of Tarakan, in June at Brunei Bay, on 1 July at Balikpapan. It was the last large campaign of the Allies in the South West Pacific.\n\nSmall groups of the Allies had gone into the highlands before. They scouted the country, gave weapons to the Dayak and fought with them against the occupiers.\n\nThe bombs also destroyed the oil plants that were wanted. The campaign changed almost nothing about the outcome of the war. But for the people of Borneo a hard time of forced labour and hunger came to an end."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Infantry Balikpapan (AWM 110383).jpg",
+        "caption": {
+          "de": "Australische Soldaten vor brennendem Öl in Balikpapan, 1. Juli 1945.",
+          "en": "Australian soldiers in front of burning oil at Balikpapan, 1 July 1945."
+        },
+        "credit": "Australian War Memorial",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Armed Dayak men in Brunei during June 1945.jpg",
+        "caption": {
+          "de": "Bewaffnete Dayak in Brunei, 17. Juni 1945.",
+          "en": "Armed Dayak men in Brunei, 17 June 1945."
+        },
+        "credit": "Robert Eric Donaldson",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:australia",
+        "best": 2100,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "casualties",
+        "of": "state:japan",
+        "best": 4700,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

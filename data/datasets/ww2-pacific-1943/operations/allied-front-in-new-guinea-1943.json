@@ -1,0 +1,664 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:allied-front-in-new-guinea-1943",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Neuguinea: von Salamaua bis zum Vogelkop",
+    "en": "New Guinea: from Salamaua to the Vogelkop"
+  },
+  "summary": {
+    "de": "Australier kämpfen sich durch Dschungel und Gebirge, Amerikaner springen von Landung zu Landung nach Westen. Große Garnisonen bleiben einfach zurück.",
+    "en": "Australians fight their way through jungle and mountains, Americans leap west from landing to landing. Large garrisons are simply left behind."
+  },
+  "time": {
+    "start": "1943-06-30",
+    "end": "1945-09-02"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_campaign",
+      "title": "Wikipedia (en): New Guinea campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Salamaua–Lae_campaign",
+      "title": "Wikipedia (en): Salamaua–Lae campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Finisterre_Range_campaign",
+      "title": "Wikipedia (en): Finisterre Range campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+      "title": "Wikipedia (en): Aitape–Wewak campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+      "title": "Wikipedia (en): Western New Guinea campaign"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gezeigt sind die Tage, an denen Orte an der Küste genommen wurden. Umgangene japanische Garnisonen blieben bis zur Kapitulation. Ihre Größe auf der Karte ist geschätzt, ebenso alles im Landesinneren.",
+        "en": "Shown are the days on which places on the coast were taken. Japanese garrisons that were passed by stayed until the surrender. Their size on the map is estimated, and so is everything inland."
+      }
+    },
+    "advance": {
+      "actor": "state:australia",
+      "against": ["state:japan"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["australian-new-guinea", "dutch-east-indies"],
+        "at": "1941-12-07",
+        "bbox": [130.3, -9.6, 148.2, 0.3]
+      },
+      "origin": [
+        {
+          "t": "1943-06-30",
+          "line": [[147.3, -7.36], [147.16, -7.38], [147.0, -7.3], [146.88, -7.18]]
+        },
+        {
+          "t": "1943-09-05",
+          "line": [[146.78, -6.62], [146.68, -6.6]]
+        },
+        {
+          "t": "1943-09-22",
+          "line": [[147.83, -6.5], [147.86, -6.55]]
+        },
+        {
+          "t": "1944-01-02",
+          "line": [[146.4275, -5.6275], [146.4875, -5.6275]]
+        },
+        {
+          "t": "1944-04-22",
+          "line": [[142.32, -3.1333], [142.38, -3.1333]]
+        },
+        {
+          "t": "1944-04-22",
+          "line": [[140.687, -2.533], [140.747, -2.533]]
+        },
+        {
+          "t": "1944-05-17",
+          "line": [[139.0, -2.02], [139.05, -2.03]]
+        },
+        {
+          "t": "1944-05-27",
+          "line": [[136.2, -1.17], [136.3, -1.18]]
+        },
+        {
+          "t": "1944-07-02",
+          "line": [[134.83, -1.0], [134.86, -1.0]]
+        },
+        {
+          "t": "1944-07-30",
+          "line": [[132.1, -0.38], [132.2, -0.38]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1943-07-13",
+          "at": [147.0, -7.24],
+          "place": "Mubo",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 13 July 1943"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1943-09-05",
+          "at": [146.7, -6.55],
+          "place": "Nadzab",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 5 September 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-09-11",
+          "at": [147.0667, -7.0333],
+          "place": "Salamaua",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 11 September 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-09-16",
+          "at": [147.0008, -6.7303],
+          "place": "Lae",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 16 September 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-09-20",
+          "at": [146.2667, -6.2667],
+          "place": "Kaiapit",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 19 September 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-10-02",
+          "at": [147.85, -6.6],
+          "place": "Finschhafen",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 2 October 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-10-04",
+          "at": [145.7333, -5.8833],
+          "place": "Dumpu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Finisterre_Range_campaign",
+              "title": "Wikipedia (en): Finisterre Range campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1943-11-25",
+          "at": [147.7667, -6.4864],
+          "place": "Sattelberg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Sattelberg",
+              "title": "Wikipedia (en): Battle of Sattelberg"
+            }
+          ]
+        },
+        {
+          "t": "1943-12-08",
+          "at": [147.7833, -6.45],
+          "place": "Wareo",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 8 December 1943"
+            }
+          ]
+        },
+        {
+          "t": "1944-01-02",
+          "at": [146.4575, -5.6275],
+          "place": "Saidor",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 2 January 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-01-15",
+          "at": [147.37, -5.955],
+          "place": "Sio",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 15 January 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-01-26",
+          "at": [145.83, -5.75],
+          "place": "Kankiryo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Shaggy_Ridge",
+              "title": "Wikipedia (en): Battle of Shaggy Ridge"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-04-13",
+          "at": [145.7366, -5.4566],
+          "place": "Bogadjim",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 13 April 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-22",
+          "at": [142.35, -3.1333],
+          "place": "Aitape",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 22 April 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-22",
+          "at": [140.717, -2.533],
+          "place": "Hollandia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 22 April 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-24",
+          "at": [145.8, -5.2167],
+          "place": "Madang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Finisterre_Range_campaign",
+              "title": "Wikipedia (en): Finisterre Range campaign"
+            }
+          ]
+        },
+        {
+          "t": "1944-04-26",
+          "at": [140.5083, -2.5442],
+          "place": "Sentani",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 26 April 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-05-20",
+          "at": [139.0167, -1.9333],
+          "place": "Wakde",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 20 May 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-15",
+          "at": [144.8661, -4.1722],
+          "place": "Hansa Bay",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Finisterre_Range_campaign",
+              "title": "Wikipedia (en): Finisterre Range campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-06-22",
+          "at": [136.08, -1.19],
+          "place": "Biak",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 22 June 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-07-07",
+          "at": [134.88, -1.03],
+          "place": "Noemfoor",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 6 July 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-07-31",
+          "at": [132.0822, -0.5031],
+          "place": "Sansapor",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "New Guinea, 31 July 1944"
+            }
+          ]
+        },
+        {
+          "t": "1945-03-16",
+          "at": [143.23, -3.4],
+          "place": "But",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1945-04-23",
+          "at": [143.0514, -3.6269],
+          "place": "Maprik",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ]
+        },
+        {
+          "t": "1945-05-11",
+          "at": [143.6333, -3.55],
+          "place": "Wewak",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ]
+        }
+      ],
+      "halts": [
+        {
+          "from": "1943-07-14",
+          "until": "1943-08-20",
+          "line": [[147.35, -7.25], [147.1, -7.2], [146.95, -7.12], [146.82, -7.0]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Salamaua–Lae_campaign",
+              "title": "Wikipedia (en): Salamaua–Lae campaign"
+            }
+          ],
+          "note": {
+            "de": "Die Linie vor Salamaua ist geschätzt.",
+            "en": "The line before Salamaua is estimated."
+          }
+        },
+        {
+          "from": "1943-10-05",
+          "until": "1944-01-19",
+          "line": [
+            [145.45, -5.98],
+            [145.7, -5.88],
+            [145.95, -5.85],
+            [146.2, -5.95],
+            [146.6, -6.15]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Finisterre_Range_campaign",
+              "title": "Wikipedia (en): Finisterre Range campaign"
+            }
+          ],
+          "note": {
+            "de": "Die Linie am Shaggy Ridge ist geschätzt.",
+            "en": "The line at Shaggy Ridge is estimated."
+          }
+        },
+        {
+          "from": "1944-04-28",
+          "until": "1944-05-17",
+          "line": [[139.95, -1.6], [139.85, -3.0], [139.6, -5.0]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ],
+          "note": {
+            "de": "Westlich von Hollandia. Die Linie ist geschätzt.",
+            "en": "West of Hollandia. The line is estimated."
+          }
+        },
+        {
+          "from": "1944-05-21",
+          "until": "1944-06-30",
+          "line": [[138.4, -1.2], [138.3, -3.0], [138.2, -4.9]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ],
+          "note": {
+            "de": "Westlich von Wakde. Die Linie ist geschätzt.",
+            "en": "West of Wakde. The line is estimated."
+          }
+        },
+        {
+          "from": "1944-06-20",
+          "until": "1945-09-02",
+          "line": [[144.95, -3.7], [144.7, -4.05], [144.3, -4.35], [143.7, -4.45], [143.0, -4.5]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ],
+          "note": {
+            "de": "Bis zum Sepik kamen von Osten nur Patrouillen. Die Linie ist geschätzt.",
+            "en": "From the east only patrols came as far as the Sepik. The line is estimated."
+          }
+        },
+        {
+          "from": "1944-05-10",
+          "until": "1944-12-18",
+          "line": [
+            [142.8, -3.0],
+            [142.72, -3.25],
+            [142.6, -3.5],
+            [142.3, -3.75],
+            [141.9, -3.9],
+            [141.4, -4.1]
+          ],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ],
+          "note": {
+            "de": "Am Fluss Driniumor bei Aitape. Der Verlauf im Landesinneren ist geschätzt.",
+            "en": "On the river Driniumor near Aitape. The line inland is estimated."
+          }
+        }
+      ],
+      "limit": [
+        [148.2, -6.9],
+        [147.55, -7.3],
+        [147.2, -7.42],
+        [147.0, -7.36],
+        [146.92, -7.22],
+        [146.8, -7.02],
+        [146.6, -6.8],
+        [146.35, -6.6],
+        [146.1, -6.35],
+        [145.8, -6.1],
+        [145.4, -5.95],
+        [145.0, -5.55],
+        [144.5, -5.0],
+        [143.9, -4.6],
+        [143.0, -4.35],
+        [142.0, -4.2],
+        [141.3, -4.35],
+        [140.95, -4.95],
+        [134.5, -4.15],
+        [133.9, -4.15],
+        [133.0, -4.25],
+        [131.0, -3.7],
+        [130.3, -3.6]
+      ],
+      "heldUntil": "1945-09-02",
+      "pockets": [
+        {
+          "place": "Wewak inland",
+          "at": [143.5, -3.82],
+          "radiusKm": 34,
+          "encircled": "1945-05-15",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+              "title": "Wikipedia (en): Aitape–Wewak campaign"
+            }
+          ]
+        },
+        {
+          "place": "Sarmi",
+          "at": [138.72, -1.95],
+          "radiusKm": 32,
+          "encircled": "1944-05-20",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ]
+        },
+        {
+          "place": "Manokwari",
+          "at": [134.0, -1.1],
+          "radiusKm": 62,
+          "encircled": "1944-07-08",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ]
+        },
+        {
+          "place": "Sorong",
+          "at": [131.35, -1.0],
+          "radiusKm": 45,
+          "encircled": "1944-08-01",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ]
+        },
+        {
+          "place": "Babo",
+          "at": [133.4, -2.6],
+          "radiusKm": 70,
+          "encircled": "1944-08-15",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ]
+        },
+        {
+          "place": "Fakfak",
+          "at": [132.5, -3.0],
+          "radiusKm": 45,
+          "encircled": "1944-08-15",
+          "fell": "1945-09-02",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+              "title": "Wikipedia (en): Western New Guinea campaign"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:new-guinea-campaign-1943-to-1945"
+      }
+    ]
+  }
+}

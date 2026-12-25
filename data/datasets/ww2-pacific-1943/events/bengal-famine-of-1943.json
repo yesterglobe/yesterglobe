@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bengal-famine-of-1943",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Hungersnot in Bengalen",
+    "en": "The Bengal famine"
+  },
+  "summary": {
+    "de": "In Britisch-Indien verhungern Millionen Menschen oder sterben an Krankheiten. Es gibt Reis im Land, aber sie können ihn nicht bezahlen.",
+    "en": "In British India millions of people starve or die of disease. There is rice in the country, but they cannot pay for it."
+  },
+  "time": {
+    "start": "1943-01",
+    "end": "1944-12"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q522837",
+    "wikipedia": {
+      "de": "Hungersnot in Bengalen 1943",
+      "en": "Bengal famine of 1943"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bengal_famine_of_1943",
+      "title": "Wikipedia (en): Bengal famine of 1943"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [88.36, 22.57],
+      "name": {
+        "de": "Kalkutta und Bengalen, Britisch-Indien",
+        "en": "Calcutta and Bengal, British India"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:british-india",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als Japan Birma eroberte, kam von dort kein Reis mehr. Aus Angst vor einer Landung ließen die Briten an der Küste Boote und Vorräte wegbringen oder zerstören. Im Oktober 1942 verwüstete ein Wirbelsturm Teile Bengalens. Dazu kam der Krieg: Die Armee und die Fabriken kauften ein, und die Preise stiegen, bis Landarbeiter sich kein Essen mehr leisten konnten.\n\nFamilien verkauften ihr Land, dann ihre Töpfe. Viele zogen nach Kalkutta und starben dort auf der Straße. Die Provinz rief nie offiziell eine Hungersnot aus. Hilfe von außen kam spät und reichte nicht.",
+        "en": "When Japan conquered Burma, no more rice came from there. For fear of a landing the British had boats and stocks on the coast removed or destroyed. In October 1942 a cyclone laid waste parts of Bengal. Then there was the war: the army and the factories were buying, and prices rose until farm workers could no longer afford food.\n\nFamilies sold their land, then their pots. Many went to Calcutta and died there in the street. The province never officially declared a famine. Help from outside came late and was not enough."
+      },
+      "note": {
+        "de": "Wie groß der Anteil von Sturm, Händlern, Provinz und der Regierung Churchill in London war, ist bis heute umstritten.",
+        "en": "How large the share of the storm, the traders, the province and Churchill’s government in London was is disputed to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "OrphansWhoSurvivedBengalFamine1943.jpg",
+        "caption": {
+          "de": "Waisenkinder, die die Hungersnot überlebt haben. Veröffentlicht 1944 in Bengalen.",
+          "en": "Orphans who survived the famine. Published in Bengal in 1944."
+        },
+        "credit": "Kalyani Bhattacharyee, Manoj Sarbadhikar",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Destitute mother and child Bengal famine 1943.jpg",
+        "caption": {
+          "de": "Eine Mutter mit ihrem Kind auf einem Gehweg in Kalkutta. Veröffentlicht 1944.",
+          "en": "A mother with her child on a pavement in Calcutta. Published in 1944."
+        },
+        "credit": "Kalyani Bhattacharyee, Manoj Sarbadhikar",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:british-india",
+        "low": 800000,
+        "high": 3800000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote durch Hunger und Krankheiten.",
+          "en": "Deaths from hunger and disease."
+        }
+      }
+    ]
+  }
+}

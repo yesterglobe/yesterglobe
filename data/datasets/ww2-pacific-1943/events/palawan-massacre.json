@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:palawan-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Palawan",
+    "en": "The Palawan massacre"
+  },
+  "summary": {
+    "de": "Bewacher jagen 150 Kriegsgefangene mit falschem Luftalarm in Schutzgräben und zünden sie an. Elf Männer überleben.",
+    "en": "Guards drive 150 prisoners of war into shelter trenches with a false air raid alarm and set them on fire. Eleven men survive."
+  },
+  "time": "1944-12-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7126934",
+    "wikipedia": {
+      "de": "Palawan-Massaker",
+      "en": "Palawan massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Palawan_massacre",
+      "title": "Wikipedia (en): Palawan massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_at_Cabanatuan",
+      "title": "Wikipedia (en): Raid at Cabanatuan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.76, 9.74],
+      "name": {
+        "de": "Puerto Princesa, Palawan, Philippinen",
+        "en": "Puerto Princesa, Palawan, Philippines"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwei Jahre lang hatten amerikanische Gefangene auf Palawan mit Hacken und Schubkarren einen Flugplatz gebaut. Im Dezember 1944 rechneten die Bewacher mit einer Landung der Amerikaner. Die Gefangenen sollten nicht befreit werden.\n\nAm 14. Dezember gaben sie Luftalarm. Als alle in den Gräben saßen, gossen Soldaten Benzin hinein und zündeten es an. Wer herauskam, wurde erschossen.\n\nElf Männer entkamen. Filipinische Partisanen brachten sie in Sicherheit.",
+        "en": "For two years American prisoners on Palawan had built an airfield with picks and wheelbarrows. In December 1944 the guards expected the Americans to land. The prisoners were not to be freed.\n\nOn 14 December they sounded an air raid alarm. When everyone was in the trenches, soldiers poured in petrol and lit it. Those who got out were shot.\n\nEleven men escaped. Filipino guerrillas brought them to safety."
+      },
+      "significance": {
+        "de": "Als ihr Bericht ankam, beeilte sich die Armee, andere Lager zu befreien.",
+        "en": "When their report arrived, the army hurried to free other camps."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Palawan Massacre POW Burial Site 1945.jpg",
+        "caption": {
+          "de": "Das Grab der Ermordeten in Puerto Princesa, März 1945.",
+          "en": "The grave of the murdered men in Puerto Princesa, March 1945."
+        },
+        "credit": "Bob Meza",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Plaza Cuartel, Puerta Princesa.jpg",
+        "caption": {
+          "de": "Das Tor des ehemaligen Lagers in Puerto Princesa, 2019.",
+          "en": "The gate of the former camp in Puerto Princesa, 2019."
+        },
+        "credit": "Pi3.124",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "best": 139
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

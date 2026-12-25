@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-landings-on-sakhalin-and-the-kurils",
+  "kind": "event.battle",
+  "title": {
+    "de": "Sachalin und die Kurilen",
+    "en": "Sakhalin and the Kurils"
+  },
+  "summary": {
+    "de": "Der Kaiser hat den Krieg schon beendet, da landet die Rote Armee noch auf Inseln im Norden Japans.",
+    "en": "The emperor has already ended the war when the Red Army is still landing on islands in the north of Japan."
+  },
+  "time": {
+    "start": "1945-08-11",
+    "end": "1945-09-05"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q709370",
+    "wikipedia": {
+      "en": "Soviet invasion of the Kuril Islands"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_the_Kuril_Islands",
+      "title": "Wikipedia (en): Invasion of the Kuril Islands"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_assault_on_Maoka",
+      "title": "Wikipedia (en): Soviet assault on Maoka"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_South_Sakhalin",
+      "title": "Wikipedia (en): Soviet invasion of South Sakhalin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [156.4, 50.75],
+      "name": {
+        "de": "Schumschu, Kurilen",
+        "en": "Shumshu, Kuril Islands"
+      },
+      "radiusKm": 80
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalin hatte sich in Jalta den Süden von Sachalin und die Kurilen zusagen lassen. Am 18. August landeten seine Truppen auf Schumschu, der nördlichsten Insel. Die Japaner wehrten sich, obwohl ihr Land schon aufgegeben hatte. Fast 1.000 sowjetische Soldaten starben.\n\nIn der Hafenstadt Maoka auf Sachalin beschossen Schiffe am 20. August auch Zivilisten, die auf ihre Rettung warteten. 600 bis 1.000 von ihnen starben.\n\nÜber die südlichen Inseln streiten Russland und Japan bis heute.",
+        "en": "At Yalta Stalin had been promised the south of Sakhalin and the Kurils. On 18 August his troops landed on Shumshu, the northernmost island. The Japanese fought back although their country had already given up. Almost 1,000 Soviet soldiers died.\n\nIn the port of Maoka on Sakhalin ships on 20 August also shelled civilians who were waiting to be evacuated. 600 to 1,000 of them died.\n\nRussia and Japan argue over the southern islands to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Honcho in Maoka.JPG",
+        "caption": {
+          "de": "Eine Straße in Maoka auf Südsachalin, vor 1945.",
+          "en": "A street in Maoka on southern Sakhalin, before 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 962,
+        "note": {
+          "de": "Auf den Kurilen, mindestens.",
+          "en": "In the Kurils, at least."
+        }
+      },
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "low": 600,
+        "high": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten in Maoka.",
+          "en": "Civilians at Maoka."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:soviet-invasion-of-manchuria"
+      }
+    ]
+  }
+}

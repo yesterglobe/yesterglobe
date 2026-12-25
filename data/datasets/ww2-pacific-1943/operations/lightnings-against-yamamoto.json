@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:lightnings-against-yamamoto",
+  "kind": "operation.movement",
+  "title": {
+    "de": "18 Jäger warten auf einen Admiral",
+    "en": "18 fighters lie in wait for an admiral"
+  },
+  "summary": {
+    "de": "Amerikanische Jäger starten auf Guadalcanal und fliegen einen weiten Bogen dicht über dem Meer. Um 9:34 Uhr sind sie am Ziel.",
+    "en": "American fighters take off from Guadalcanal and fly a wide curve close above the sea. At 9:34 a.m. they reach their target."
+  },
+  "time": {
+    "start": "1943-04-18",
+    "end": "1943-04-18"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+      "title": "Wikipedia (en): Operation Vengeance"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1943-04-18T07:25+11:00",
+          "at": [160.03, -9.43],
+          "place": "Guadalcanal",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+              "title": "Wikipedia (en): Operation Vengeance"
+            }
+          ]
+        },
+        {
+          "t": "1943-04-18T08:20+11:00",
+          "at": [156.9, -9.1],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+              "title": "Wikipedia (en): Operation Vengeance"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-18T09:05+11:00",
+          "at": [154.9, -7.7],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+              "title": "Wikipedia (en): Operation Vengeance"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-18T09:34+11:00",
+          "at": [155.45, -6.85],
+          "place": "Bougainville",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+              "title": "Wikipedia (en): Operation Vengeance"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:death-of-yamamoto"
+      }
+    ]
+  }
+}

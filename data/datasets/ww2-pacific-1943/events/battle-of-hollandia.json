@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-hollandia",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der große Sprung nach Hollandia",
+    "en": "The great leap to Hollandia"
+  },
+  "summary": {
+    "de": "MacArthur umgeht eine ganze japanische Armee und landet mehr als 600 Kilometer hinter ihr. Fast niemand wehrt sich.",
+    "en": "MacArthur passes by a whole Japanese army and lands more than 600 kilometres behind it. Hardly anyone resists."
+  },
+  "time": {
+    "start": "1944-04-22",
+    "end": "1944-04-26"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16844223",
+    "wikipedia": {
+      "de": "Operation Reckless",
+      "en": "Battle of Hollandia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hollandia",
+      "title": "Wikipedia (en): Battle of Hollandia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Landing_at_Aitape",
+      "title": "Wikipedia (en): Landing at Aitape"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [140.7, -2.53],
+      "name": {
+        "de": "Hollandia, heute Jayapura, Neuguinea",
+        "en": "Hollandia, today Jayapura, New Guinea"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Alliierten lasen den japanischen Funk. Sie wussten, dass die 18. Armee sie bei Wewak und Hansa Bay erwartete. In Hollandia, weit dahinter, standen fast nur Nachschubtruppen.\n\nZuerst zerstörten Bomber dort 340 Flugzeuge am Boden. Am 22. April landeten zwei Divisionen, und am selben Tag eine weitere Truppe bei Aitape. Nach vier Tagen hatten sie die Flugplätze.\n\nDie 18. Armee saß fest. Viele Japaner versuchten, durch den Dschungel nach Westen zu entkommen. Von 7.200, die von Hollandia nach Sarmi zogen, kamen nur etwa 1.000 an.",
+        "en": "The Allies read the Japanese radio messages. They knew that the 18th Army expected them at Wewak and Hansa Bay. At Hollandia, far behind, there were hardly any but supply troops.\n\nFirst bombers destroyed 340 aircraft on the ground there. On 22 April two divisions landed, and another force at Aitape on the same day. After four days they had the airfields.\n\nThe 18th Army was stuck. Many Japanese tried to escape west through the jungle. Of 7,200 who marched from Hollandia to Sarmi only about 1,000 arrived."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "LVTs head for the invasion beaches at Humboldt Bay, New Guinea, on 22 April 1944 (SC 264436).jpg",
+        "caption": {
+          "de": "Amphibische Fahrzeuge fahren auf die Küste bei Hollandia zu, 22. April 1944.",
+          "en": "Amphibious vehicles head for the coast near Hollandia, 22 April 1944."
+        },
+        "credit": "Henry C. Manger, U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 3300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kampf. Viele weitere starben beim Rückzug.",
+          "en": "In combat. Many more died in the retreat."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:new-guinea-campaign-1943-to-1945"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-hengyang",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Hengyang hält 47 Tage",
+    "en": "Hengyang holds for 47 days"
+  },
+  "summary": {
+    "de": "Eine Armee von 16.000 Mann hält eine Stadt gegen mehr als 100.000. Der Rest Chinas schaut gebannt zu, aber Hilfe kommt nicht durch.",
+    "en": "An army of 16,000 holds a city against more than 100,000. The rest of China follows it day by day, but help does not get through."
+  },
+  "time": {
+    "start": "1944-06-23",
+    "end": "1944-08-08"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5251446",
+    "wikipedia": {
+      "en": "Battle of Hengyang"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Defense_of_Hengyang",
+      "title": "Wikipedia (en): Defense of Hengyang"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [112.57, 26.89],
+      "name": {
+        "de": "Hengyang, Hunan, China",
+        "en": "Hengyang, Hunan, China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:china",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hengyang war ein Knotenpunkt der Eisenbahn und hatte einen amerikanischen Flugplatz. General Fang Xianjue ließ alle Einwohner aus der Stadt bringen. Tausende Männer blieben freiwillig, um zu bauen, zu löschen und Verwundete zu tragen.\n\nDie Japaner griffen mit Bomben, Brandmunition und Giftgas an. Vor jedem Hügel lagen bald Hunderte Tote. Drei Mal mussten sie neu ansetzen.\n\nAm 8. August war die Stadt am Ende. Fang ergab sich, weil es für seine Verwundeten keine Hilfe mehr gab.",
+        "en": "Hengyang was a railway junction and had an American airfield. General Fang Xianjue had all the inhabitants taken out of the city. Thousands of men stayed as volunteers, to build, to put out fires and to carry the wounded.\n\nThe Japanese attacked with bombs, incendiaries and poison gas. Soon hundreds of dead lay before every hill. Three times they had to start again.\n\nOn 8 August the city was at its end. Fang surrendered because there was no help left for his wounded."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hengyang Memorial.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Schlacht in Hengyang, 2024.",
+          "en": "The memorial to the battle in Hengyang, 2024."
+        },
+        "credit": "Sgrmfox",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:japan",
+        "low": 19000,
+        "high": 60000,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "strength",
+        "of": "state:china",
+        "best": 16275
+      },
+      {
+        "measure": "killed",
+        "of": "state:china",
+        "best": 3174,
+        "note": {
+          "de": "Nur die zivilen Helfer.",
+          "en": "Only the civilian helpers."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-ichi-go"
+      }
+    ]
+  }
+}

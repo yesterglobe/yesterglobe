@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-on-bougainville",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Landung auf Bougainville",
+    "en": "The landing on Bougainville"
+  },
+  "summary": {
+    "de": "Am 1. November 1943 landen Marineinfanteristen dort, wo sie kaum jemand erwartet, und bauen Flugplätze gegen Rabaul.",
+    "en": "On 1 November 1943 Marines land where hardly anyone expects them, and build airfields against Rabaul."
+  },
+  "time": {
+    "start": "1943-11-01",
+    "end": "1944-03-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q704785",
+    "wikipedia": {
+      "de": "Bougainville-Kampagne",
+      "en": "Bougainville campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Landings_at_Cape_Torokina",
+      "title": "Wikipedia (en): Landings at Cape Torokina"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bougainville_campaign",
+      "title": "Wikipedia (en): Bougainville campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [155.05, -6.23],
+      "name": {
+        "de": "Kap Torokina, Bougainville",
+        "en": "Cape Torokina, Bougainville"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf Bougainville standen Zehntausende Japaner, die meisten im Süden und im Norden. Die Amerikaner landeten in der Mitte, an einer sumpfigen Bucht. Dort lagen nur 270 Verteidiger.\n\nSie wollten nicht die ganze Insel, nur Platz für drei Flugplätze und einen Ring aus Stellungen darum. Von dort lag Rabaul in Reichweite kleiner Bomber.\n\nIm März 1944 griffen die Japaner den Ring mit aller Kraft an und scheiterten. Danach wurde es still. Ende 1944 übernahmen Australier die Stellungen und begannen, auch den Rest der Insel zu erobern.",
+        "en": "Tens of thousands of Japanese stood on Bougainville, most of them in the south and in the north. The Americans landed in the middle, on a swampy bay. Only 270 defenders were there.\n\nThey did not want the whole island, only room for three airfields and a ring of positions around them. From there Rabaul was within reach of small bombers.\n\nIn March 1944 the Japanese attacked the ring with all their strength and failed. After that it grew quiet. At the end of 1944 Australians took over the positions and began to conquer the rest of the island too."
+      },
+      "note": {
+        "de": "Für die Menschen auf Bougainville war der Krieg eine Katastrophe. Nach einer Schätzung verlor die Insel ab 1943 ein Viertel ihrer etwa 52.000 Einwohner.",
+        "en": "For the people of Bougainville the war was a catastrophe. By one estimate the island lost a quarter of its about 52,000 inhabitants from 1943 on."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "U.S. Soldiers at Bougainville (Solomon Islands) March 1944.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten hinter einem Panzer auf Bougainville, März 1944.",
+          "en": "American soldiers behind a tank on Bougainville, March 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 78,
+        "note": {
+          "de": "In den ersten drei Tagen.",
+          "en": "In the first three days."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 8200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Kampf bis Ende 1944. Weitere 16.600 starben an Krankheiten und Hunger.",
+          "en": "In combat until late 1944. Another 16,600 died of disease and hunger."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:neutralisation-of-rabaul"
+      }
+    ]
+  }
+}

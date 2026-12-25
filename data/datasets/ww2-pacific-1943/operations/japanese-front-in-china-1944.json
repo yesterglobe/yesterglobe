@@ -1,0 +1,310 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-front-in-china-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Operation Ichi-gō: der Marsch durch China 1944",
+    "en": "Operation Ichi-Go: the march through China, 1944"
+  },
+  "summary": {
+    "de": "Rund 500.000 japanische Soldaten marschieren vom Gelben Fluss bis an die Grenze Indochinas. Es ist Japans größter Feldzug des ganzen Kriegs.",
+    "en": "About 500,000 Japanese soldiers march from the Yellow River to the border of Indochina. It is the largest Japanese campaign of the whole war."
+  },
+  "time": {
+    "start": "1944-04-17",
+    "end": "1944-12-10"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go",
+      "title": "Wikipedia (en): Operation Ichi-Go"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Guilin–Liuzhou",
+      "title": "Wikipedia (en): Battle of Guilin–Liuzhou"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Changsha_(1944)",
+      "title": "Wikipedia (en): Battle of Changsha (1944)"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:china",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan wollte eine Landverbindung nach Indochina und die Flugplätze der Amerikaner in Südchina. Die Orte sind belegt. Wie breit der Streifen war, den Japan wirklich beherrschte, ist geschätzt.",
+        "en": "Japan wanted a land link to Indochina and the airfields of the Americans in southern China. The places are documented. How wide the strip was that Japan really controlled is estimated."
+      }
+    },
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:china", "state:united-states"],
+      "theatre": {
+        "dataset": "borders-world",
+        "entities": ["republic-of-china"],
+        "at": "1944-04-16",
+        "bbox": [105.8, 20.8, 117.5, 36.0]
+      },
+      "origin": [
+        {
+          "t": "1944-04-17",
+          "line": [[113.4, 35.0], [113.8, 34.97], [114.2, 34.93]]
+        },
+        {
+          "t": "1944-04-19",
+          "line": [[114.05, 32.2], [114.3, 32.1]]
+        },
+        {
+          "t": "1944-05-27",
+          "line": [[112.6, 29.6], [113.1, 29.45], [113.6, 29.4], [114.2, 29.5]]
+        },
+        {
+          "t": "1944-09-08",
+          "line": [[112.4, 23.05], [112.7, 23.3]]
+        },
+        {
+          "t": "1944-11-28",
+          "line": [[106.55, 21.7], [106.7, 21.9]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-04-20",
+          "at": [113.684, 34.764],
+          "place": "Zhengzhou",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Central_Henan",
+              "title": "Wikipedia (en): Battle of Central Henan"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1944-05-01",
+          "at": [113.852, 34.037],
+          "place": "Xuchang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Central_Henan",
+              "title": "Wikipedia (en): Battle of Central Henan"
+            }
+          ]
+        },
+        {
+          "t": "1944-05-25",
+          "at": [112.4539, 34.6197],
+          "place": "Luoyang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go",
+              "title": "Wikipedia (en): Operation Ichi-Go"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-14",
+          "at": [113.6378, 28.1672],
+          "place": "Liuyang",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 14 June 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-18",
+          "at": [112.939, 28.228],
+          "place": "Changsha",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 18 June 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-08",
+          "at": [112.572, 26.894],
+          "place": "Hengyang",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 8 August 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-09-08",
+          "at": [111.6169, 26.2215],
+          "place": "Lingling",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 8 September 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-10",
+          "at": [110.296, 25.275],
+          "place": "Guilin",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 10 November 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-10",
+          "at": [109.4278, 24.3278],
+          "place": "Liuzhou",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 10 November 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-11-24",
+          "at": [108.3275, 22.8167],
+          "place": "Nanning",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 24 November 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-02",
+          "at": [107.545, 25.8221],
+          "place": "Dushan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 2 December 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-12-10",
+          "at": [106.8542, 22.345],
+          "place": "Longzhou",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "China, 10 December 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-06-20",
+          "until": "1944-08-07",
+          "line": [[112.3, 27.3], [112.45, 27.05], [112.6, 27.0], [112.9, 27.05], [113.4, 27.3]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hengyang",
+              "title": "Wikipedia (en): Battle of Hengyang"
+            }
+          ],
+          "note": {
+            "de": "Vor Hengyang, geschätzt.",
+            "en": "Before Hengyang, estimated."
+          }
+        }
+      ],
+      "limit": [
+        [110.85, 35.2],
+        [110.95, 34.5],
+        [111.6, 34.1],
+        [112.6, 33.5],
+        [113.3, 33.0],
+        [113.55, 32.4],
+        [113.45, 31.6],
+        [113.1, 30.7],
+        [112.9, 29.4],
+        [112.6, 28.5],
+        [112.5, 27.6],
+        [112.15, 26.95],
+        [111.4, 26.5],
+        [110.7, 25.95],
+        [109.9, 25.4],
+        [109.0, 24.85],
+        [108.1, 25.1],
+        [107.75, 26.0],
+        [107.3, 25.95],
+        [107.4, 25.2],
+        [108.2, 24.4],
+        [108.7, 23.7],
+        [108.0, 23.05],
+        [107.0, 22.55],
+        [106.3, 22.3],
+        [106.3, 21.3],
+        [107.2, 21.95],
+        [108.5, 22.45],
+        [109.0, 23.3],
+        [109.9, 23.0],
+        [111.4, 23.15],
+        [112.9, 22.7],
+        [113.0, 23.6],
+        [111.6, 23.75],
+        [110.4, 23.85],
+        [110.0, 24.5],
+        [110.8, 25.1],
+        [111.85, 25.85],
+        [112.8, 26.4],
+        [113.2, 27.2],
+        [113.8, 27.8],
+        [113.95, 28.5],
+        [113.9, 29.6],
+        [114.5, 29.9]
+      ],
+      "heldUntil": "1944-12-10",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-ichi-go"
+      }
+    ]
+  }
+}

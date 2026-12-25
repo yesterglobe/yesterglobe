@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tarawa",
+  "kind": "event.battle",
+  "title": {
+    "de": "Tarawa: 76 Stunden um eine Sandbank",
+    "en": "Tarawa: 76 hours for a strip of sand"
+  },
+  "summary": {
+    "de": "Das Wasser steht zu niedrig, die Boote bleiben am Riff hängen. Marineinfanteristen waten Hunderte Meter durch das Feuer.",
+    "en": "The water is too low, the boats get stuck on the reef. Marines wade for hundreds of metres through the fire."
+  },
+  "time": {
+    "start": "1943-11-20",
+    "end": "1943-11-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q250309",
+    "wikipedia": {
+      "de": "Schlacht um die Gilbertinseln",
+      "en": "Battle of Tarawa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tarawa",
+      "title": "Wikipedia (en): Battle of Tarawa"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Makin",
+      "title": "Wikipedia (en): Battle of Makin"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [172.93, 1.357],
+      "name": {
+        "de": "Betio, Tarawa, Gilbertinseln",
+        "en": "Betio, Tarawa, Gilbert Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im November 1943 begann der Vormarsch durch den mittleren Pazifik, von einer Insel zur nächsten. Zuerst kamen die Gilbertinseln, vor allem Betio: winzig, flach und voller Bunker.\n\nAm 20. November blieb die Flut aus. Nur Fahrzeuge mit Ketten kamen über das Riff. Die anderen Männer stiegen aus und gingen durch brusttiefes Wasser auf die Gewehre zu. Viele erreichten den Strand nie.\n\nNach drei Tagen war die Insel erobert. Von über 4.500 Verteidigern lebten noch 17 Japaner und 129 koreanische Arbeiter. In den USA erschraken viele, als sie Fotos und einen Film mit den Toten sahen.",
+        "en": "In November 1943 the advance through the central Pacific began, from one island to the next. First came the Gilbert Islands, above all Betio: tiny, flat and full of bunkers.\n\nOn 20 November the tide did not come. Only vehicles with tracks got over the reef. The other men climbed out and walked through chest-deep water towards the guns. Many never reached the beach.\n\nAfter three days the island was conquered. Of more than 4,500 defenders 17 Japanese and 129 Korean workers were still alive. In the USA many were shocked when they saw photos and a film with the dead."
+      },
+      "significance": {
+        "de": "Aus den Fehlern lernte die Marine schnell. Auf Kwajalein machte sie zwei Monate später vieles besser.",
+        "en": "The navy learned quickly from the mistakes. On Kwajalein, two months later, it did many things better."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marines take cover behind seawall at Red Beach no. 3, Tarawa.JPEG",
+        "caption": {
+          "de": "Marinesoldaten suchen Deckung hinter der Mauer am Strand, November 1943.",
+          "en": "Marines take cover behind the wall on the beach, November 1943."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Cemetery at Tarawa.jpg",
+        "caption": {
+          "de": "Ein Soldatenfriedhof auf Tarawa.",
+          "en": "A military cemetery on Tarawa."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1009
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 4690,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten und Arbeiter, darunter etwa 1.070 aus Korea.",
+          "en": "Soldiers and workers, about 1,070 of them from Korea."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

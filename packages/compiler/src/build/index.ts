@@ -9,6 +9,7 @@ import {
   fromGregorian,
   type Instant,
   type Locale,
+  parseDate,
   parseSpan,
   type SpanInput,
 } from '@atlas/chronology';
@@ -32,7 +33,7 @@ import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
 import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
 import { buildFront, chapterOf, winsBack } from './front.ts';
-import { buildTerritories, type TerritoryBuild } from './territories.ts';
+import { buildTerritories, type TerritoryBuild, type TerritoryRow } from './territories.ts';
 
 interface AssetFile {
   name: string;
@@ -230,6 +231,12 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
       }
     }
   }
+  // Only theatres need polygons later. Of the whole world just the rows they name are kept.
+  const own = new Set(atlas.datasets.filter((d) => d.priority > 0).map((d) => d.id));
+  const wide = atlas.records
+    .flatMap(({ record }) => record.components.advance?.theatre ?? [])
+    .filter((theatre) => !own.has(theatre.dataset));
+  hash.update(JSON.stringify(wide.map((t) => [t.dataset, t.entities, t.at])));
   const folder = path.join(CACHE_DIR, 'territories', hash.digest('hex').slice(0, 24));
   try {
     const rest = JSON.parse(await readFile(path.join(folder, 'build.json'), 'utf8')) as Omit<
@@ -239,14 +246,24 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     return { ...rest, pack: new Uint8Array(await readFile(path.join(folder, 'pack.apk'))) };
   } catch {
     const { pack, ...rest } = await buildTerritories(atlas);
-    // Only theatres need polygons later, and those come from datasets of our own format.
-    const own = new Set(atlas.datasets.filter((d) => d.priority > 0).map((d) => d.id));
-    const slim = { ...rest, rows: rest.rows.filter((r) => own.has(r.dataset)) };
+    const slim = { ...rest, rows: rest.rows.filter((r) => own.has(r.dataset) || isStage(r, wide)) };
     await mkdir(folder, { recursive: true });
     await writeFile(path.join(folder, 'pack.apk'), pack);
     await writeFile(path.join(folder, 'build.json'), JSON.stringify(slim));
     return { pack, ...slim };
   }
+}
+
+/** Whether a front is fought on this land, on the day whose borders it names. */
+export function isStage(
+  row: Pick<TerritoryRow, 'dataset' | 'entity' | 'from' | 'to'>,
+  theatres: { dataset: string; entities: string[]; at: string }[],
+): boolean {
+  return theatres.some(({ dataset, entities, at }) => {
+    if (dataset !== row.dataset || !entities.includes(row.entity)) return false;
+    const when = parseDate(at).earliest;
+    return row.from <= when && when < row.to;
+  });
 }
 
 function summarise({ record, dataset }: LoadedRecord): RecordSummary {

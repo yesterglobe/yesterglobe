@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:flight-of-the-enola-gay",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Enola Gay fliegt nach Hiroshima",
+    "en": "The Enola Gay flies to Hiroshima"
+  },
+  "summary": {
+    "de": "Um 2:45 Uhr startet auf Tinian ein einzelner Bomber mit einer einzigen Bombe. Über Iwojima treffen ihn zwei Begleiter.",
+    "en": "At 2:45 a.m. a single bomber with a single bomb takes off on Tinian. Two companions meet it above Iwo Jima."
+  },
+  "time": {
+    "start": "1945-08-06",
+    "end": "1945-08-06"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+      "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1945-08-06T02:45+10:00",
+          "at": [145.63, 15.07],
+          "place": "Tinian",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+              "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki"
+            }
+          ]
+        },
+        {
+          "t": "1945-08-06T05:55+10:00",
+          "at": [141.32, 24.78],
+          "place": "Iwojima",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+              "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki"
+            }
+          ]
+        },
+        {
+          "t": "1945-08-06T08:15+09:00",
+          "at": [132.4536, 34.3947],
+          "place": "Hiroshima",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+              "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:atomic-bombing-of-hiroshima"
+      }
+    ]
+  }
+}

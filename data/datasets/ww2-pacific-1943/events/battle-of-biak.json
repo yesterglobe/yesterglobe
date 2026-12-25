@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-biak",
+  "kind": "event.battle",
+  "title": {
+    "de": "Biak: Krieg in den Höhlen",
+    "en": "Biak: war in the caves"
+  },
+  "summary": {
+    "de": "Die Landung ist leicht, denn der japanische Kommandeur lässt die Amerikaner kommen. Er wartet in Höhlen über dem Flugplatz.",
+    "en": "The landing is easy, because the Japanese commander lets the Americans come. He waits in caves above the airfield."
+  },
+  "time": {
+    "start": "1944-05-27",
+    "end": "1944-08-17"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q712181",
+    "wikipedia": {
+      "de": "Schlacht um Biak",
+      "en": "Battle of Biak"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Biak",
+      "title": "Wikipedia (en): Battle of Biak"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+      "title": "Wikipedia (en): Western New Guinea campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [136.1, -1.18],
+      "name": {
+        "de": "Biak, Neuguinea",
+        "en": "Biak, New Guinea"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf der Koralleninsel Biak gab es Flugplätze, die MacArthur für den Weg zu den Philippinen brauchte. Oberst Naoyuki Kuzume hatte 11.000 Leute, viele davon Arbeiter und Bodenpersonal. Er verteidigte nicht den Strand. Er versteckte sie in Höhlen, die durch Tunnel verbunden waren, mit Blick auf die Landebahn.\n\nEs dauerte fast einen Monat, bis die Amerikaner alle Flugplätze hatten. Am 22. Juni verbrannte Kuzume die Fahne seines Regiments und tötete sich.\n\nDie Angreifer erst landen lassen und dann aus der Tiefe kämpfen: So verteidigte Japan bald auch Peleliu und Okinawa.",
+        "en": "On the coral island of Biak there were airfields that MacArthur needed for the way to the Philippines. Colonel Naoyuki Kuzume had 11,000 people, many of them workers and ground crew. He did not defend the beach. He hid them in caves connected by tunnels, overlooking the runway.\n\nIt took almost a month until the Americans had all the airfields. On 22 June Kuzume burned the flag of his regiment and killed himself.\n\nLet the attackers land first and then fight from the depths: soon Japan defended Peleliu and Okinawa in this way too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "US Infantry moving up on Biak.jpg",
+        "caption": {
+          "de": "Amerikanische Infanterie auf Biak, Juni 1944.",
+          "en": "American infantry on Biak, June 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 438
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 4700,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:new-guinea-campaign-1943-to-1945"
+      }
+    ]
+  }
+}

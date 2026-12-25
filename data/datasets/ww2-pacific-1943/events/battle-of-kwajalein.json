@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kwajalein",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kwajalein und die Marshallinseln",
+    "en": "Kwajalein and the Marshall Islands"
+  },
+  "summary": {
+    "de": "Zwei Monate nach Tarawa hat die Marine dazugelernt. In vier Tagen fällt das erste Gebiet, das Japan schon vor dem Krieg gehörte.",
+    "en": "Two months after Tarawa the navy has learned. In four days the first territory falls that was Japan’s even before the war."
+  },
+  "time": {
+    "start": "1944-01-31",
+    "end": "1944-02-04"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1789376",
+    "wikipedia": {
+      "de": "Schlacht um Kwajalein",
+      "en": "Battle of Kwajalein"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kwajalein",
+      "title": "Wikipedia (en): Battle of Kwajalein"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Eniwetok",
+      "title": "Wikipedia (en): Battle of Eniwetok"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign",
+      "title": "Wikipedia (en): Gilbert and Marshall Islands campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [167.7333, 8.7167],
+      "name": {
+        "de": "Kwajalein, Marshallinseln",
+        "en": "Kwajalein, Marshall Islands"
+      },
+      "radiusKm": 40
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Marshallinseln hatte Japan 1914 von Deutschland übernommen. Alle rechneten mit einem Angriff auf den äußeren Inseln. Die Amerikaner fuhren an ihnen vorbei und landeten mitten im Atoll Kwajalein.\n\nDiesmal beschossen Schiffe und Flugzeuge die Ziele viel länger und genauer, und mehr Fahrzeuge konnten über das Riff rollen. Auf Roi-Namur überlebten von etwa 3.500 Verteidigern nur 51.\n\nDrei Wochen später war auch Eniwetok erobert. Die anderen japanischen Stützpunkte blieben ohne Nachschub zurück.",
+        "en": "Japan had taken over the Marshall Islands from Germany in 1914. Everyone expected an attack on the outer islands. The Americans sailed past them and landed in the middle, in the atoll of Kwajalein.\n\nThis time ships and aircraft shelled the targets much longer and more precisely, and more vehicles could roll over the reef. On Roi-Namur only 51 of about 3,500 defenders survived.\n\nThree weeks later Eniwetok was taken too. The other Japanese bases were left behind without supplies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kwajalein-Invasion 1944.jpg",
+        "caption": {
+          "de": "Soldaten in einem Landungsboot vor Kwajalein, Februar 1944.",
+          "en": "Soldiers in a landing craft off Kwajalein, February 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 348
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 7800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten und Arbeiter auf Kwajalein und Roi-Namur.",
+          "en": "Soldiers and workers on Kwajalein and Roi-Namur."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

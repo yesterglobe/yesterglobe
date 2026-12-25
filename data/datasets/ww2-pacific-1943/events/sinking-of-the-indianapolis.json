@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-indianapolis",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Der Untergang der Indianapolis",
+    "en": "The sinking of the Indianapolis"
+  },
+  "summary": {
+    "de": "Der Kreuzer hat Teile der Atombombe geliefert. Dann versenkt ihn ein U-Boot, und vier Tage lang vermisst ihn niemand.",
+    "en": "The cruiser has delivered parts of the atomic bomb. Then a submarine sinks it, and for four days nobody misses it."
+  },
+  "time": {
+    "start": "1945-07-30",
+    "end": "1945-08-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+      "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [134.8, 12.03],
+      "name": {
+        "de": "Philippinensee",
+        "en": "Philippine Sea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 26. Juli brachte die Indianapolis Uran nach Tinian. Auf der Weiterfahrt trafen sie kurz nach Mitternacht zwei Torpedos des U-Boots I-58. In zwölf Minuten war sie verschwunden, mit etwa 300 Männern.\n\nFast 900 trieben im Meer, viele ohne Boot. Am Tag brannte die Sonne, nachts war es kalt. Sie hatten kein Wasser zum Trinken, und Haie griffen an. Die Marine merkte nicht, dass das Schiff fehlte.\n\nErst am vierten Tag sah ein Pilot zufällig die Männer. 316 überlebten.",
+        "en": "On 26 July the Indianapolis brought uranium to Tinian. On the way onward two torpedoes of the submarine I-58 hit it shortly after midnight. In twelve minutes it was gone, with about 300 men.\n\nAlmost 900 drifted in the sea, many without a boat. By day the sun burned, at night it was cold. They had no water to drink, and sharks attacked. The navy did not notice that the ship was missing.\n\nOnly on the fourth day did a pilot see the men by chance. 316 survived."
+      },
+      "note": {
+        "de": "Kapitän Charles McVay wurde verurteilt, weil er nicht im Zickzack gefahren war. 2000 stellte der Kongress fest, dass ihn keine Schuld traf.",
+        "en": "Captain Charles McVay was convicted because he had not sailed a zigzag course. In 2000 Congress found that he was not to blame."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "USS Indianapolis (CA-35) off the Mare Island Naval Shipyard on 10 July 1945 (19-N-86911).jpg",
+        "caption": {
+          "de": "Die Indianapolis vor Kalifornien, 10. Juli 1945.",
+          "en": "The Indianapolis off California, 10 July 1945."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "USS Indianapolis-survivors on Guam.jpg",
+        "caption": {
+          "de": "Überlebende werden auf Guam versorgt, August 1945.",
+          "en": "Survivors are cared for on Guam, August 1945."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 879
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

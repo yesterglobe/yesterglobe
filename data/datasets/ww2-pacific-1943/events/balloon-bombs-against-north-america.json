@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:balloon-bombs-against-north-america",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Ballonbomben über dem Pazifik",
+    "en": "Balloon bombs across the Pacific"
+  },
+  "summary": {
+    "de": "Schülerinnen kleben in Japan Ballons aus Papier. Der Wind trägt sie mit Bomben nach Amerika. In Oregon sterben fünf Kinder und eine Frau.",
+    "en": "Schoolgirls in Japan glue balloons out of paper. The wind carries them to America with bombs. In Oregon five children and a woman die."
+  },
+  "time": {
+    "start": "1944-11-03",
+    "end": "1945-05-05"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q695154",
+    "wikipedia": {
+      "de": "Fu-Go-Ballon",
+      "en": "Fu-Go balloon bomb"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fu-Go_balloon_bomb",
+      "title": "Wikipedia (en): Fu-Go balloon bomb"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-120.87, 42.43],
+      "name": {
+        "de": "Bly, Oregon",
+        "en": "Bly, Oregon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      },
+      {
+        "actor": "state:canada",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hoch über Japan weht im Winter ein starker Wind nach Osten, der Jetstream. Die Armee wollte ihn als Waffe nutzen. Tausende Mädchen aus Oberschulen klebten Ballons aus Maulbeerpapier, zehn Meter groß. Jeder trug Bomben und einen Mechanismus, der Sandsäcke abwarf, damit er oben blieb.\n\nEtwa 9.300 stiegen auf, rund 300 wurden in Nordamerika gefunden. Große Waldbrände gab es nicht. Die Zeitungen schwiegen auf Bitten der Regierung.\n\nAm 5. Mai 1945 fand eine Gruppe beim Picknick in Oregon einen Ballon. Er explodierte.",
+        "en": "High above Japan a strong wind blows east in winter, the jet stream. The army wanted to use it as a weapon. Thousands of girls from high schools glued balloons of mulberry paper, ten metres across. Each carried bombs and a mechanism that dropped sandbags so that it stayed up.\n\nAbout 9,300 went up, around 300 were found in North America. There were no great forest fires. The newspapers kept silent at the request of the government.\n\nOn 5 May 1945 a group on a picnic in Oregon found a balloon. It exploded."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese fire balloon Moffett.jpg",
+        "caption": {
+          "de": "Ein abgefangener Ballon aus Papier, in Kalifornien wieder aufgeblasen, Januar 1945.",
+          "en": "A captured paper balloon, inflated again in California, January 1945."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Mitchell Monument, Bly, Oregon (6149865447).jpg",
+        "caption": {
+          "de": "Das Denkmal für die sechs Toten bei Bly in Oregon, 2011.",
+          "en": "The monument to the six dead near Bly in Oregon, 2011."
+        },
+        "credit": "Michael McCullough",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "best": 6
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

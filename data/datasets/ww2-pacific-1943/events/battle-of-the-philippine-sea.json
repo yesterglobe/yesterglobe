@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-philippine-sea",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Schlacht in der Philippinensee",
+    "en": "The Battle of the Philippine Sea"
+  },
+  "summary": {
+    "de": "Die größte Schlacht zwischen Flugzeugträgern der Geschichte. Danach hat Japan noch Träger, aber kaum noch Piloten.",
+    "en": "The largest battle between aircraft carriers in history. After it Japan still has carriers, but hardly any pilots."
+  },
+  "time": {
+    "start": "1944-06-19",
+    "end": "1944-06-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q504347",
+    "wikipedia": {
+      "de": "Schlacht in der Philippinensee",
+      "en": "Battle of the Philippine Sea"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea",
+      "title": "Wikipedia (en): Battle of the Philippine Sea"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [142.0, 14.5],
+      "name": {
+        "de": "Philippinensee, westlich der Marianen",
+        "en": "Philippine Sea, west of the Mariana Islands"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um Saipan zu retten, schickte Japan alles, was von seiner Trägerflotte noch da war. 24 Träger standen sich gegenüber, 15 davon amerikanische.\n\nDie japanischen Piloten waren jung und hatten wenig geübt. Die Amerikaner sahen sie auf dem Radar kommen und warteten in der Luft. Am ersten Tag schossen sie mehr als 350 Flugzeuge ab. U-Boote versenkten zwei große Träger, einer davon war das neue Flaggschiff Taiho.\n\nAm nächsten Abend griffen die Amerikaner selbst an, weit entfernt. Auf dem Rückweg wurde es Nacht, und vielen ging das Benzin aus. 80 Flugzeuge gingen verloren.",
+        "en": "To save Saipan Japan sent everything that was left of its carrier fleet. 24 carriers faced each other, 15 of them American.\n\nThe Japanese pilots were young and had trained little. The Americans saw them coming on radar and waited in the air. On the first day they shot down more than 350 aircraft. Submarines sank two large carriers, one of them the new flagship Taiho.\n\nThe next evening the Americans attacked in their turn, far away. On the way back night fell, and many ran out of petrol. 80 aircraft were lost."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fighter plane contrails in the sky.jpg",
+        "caption": {
+          "de": "Spuren der Jagdflugzeuge am Himmel über der amerikanischen Flotte, 19. Juni 1944.",
+          "en": "Trails of fighter planes in the sky above the American fleet, 19 June 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Japanese aircraft carrier Zuikaku and two destroyers under attack on 20 June 1944 (80-G-238025).jpg",
+        "caption": {
+          "de": "Der japanische Träger Zuikaku und zwei Zerstörer weichen Bomben aus, 20. Juni 1944.",
+          "en": "The Japanese carrier Zuikaku and two destroyers dodge bombs, 20 June 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 2987,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 109,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

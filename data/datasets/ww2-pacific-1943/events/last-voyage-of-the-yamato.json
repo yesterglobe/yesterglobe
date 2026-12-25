@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-voyage-of-the-yamato",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die letzte Fahrt der Yamato",
+    "en": "The last voyage of the Yamato"
+  },
+  "summary": {
+    "de": "Das größte Schlachtschiff der Welt fährt ohne Schutz aus der Luft nach Okinawa. Es soll nicht zurückkommen. Es kommt nicht einmal an.",
+    "en": "The largest battleship in the world sails to Okinawa without cover from the air. It is not meant to come back. It does not even arrive."
+  },
+  "time": {
+    "start": "1945-04-06",
+    "end": "1945-04-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q379433",
+    "wikipedia": {
+      "de": "Operation Ten-gō",
+      "en": "Operation Kikusui I"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+      "title": "Wikipedia (en): Operation Ten-Go"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato",
+      "title": "Wikipedia (en): Japanese battleship Yamato"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [128.07, 30.37],
+      "name": {
+        "de": "Südwestlich von Kyushu, Japan",
+        "en": "South-west of Kyushu, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Yamato und neun Begleiter sollten vor Okinawa auf Strand laufen und dort kämpfen, bis sie zerstört waren. Viele Offiziere hielten das für eine Verschwendung von Menschenleben, auch der Admiral, der den Befehl bekam.\n\nAm Mittag des 7. April kamen die ersten von mehreren hundert Flugzeugen. In zwei Stunden trafen mindestens elf Torpedos und sechs Bomben das Schiff. Als es kenterte, explodierte die Munition. Die Wolke war noch in Kagoshima zu sehen.\n\nMehr als 4.000 Seeleute der Flotte starben. Die Amerikaner verloren zehn Flugzeuge.",
+        "en": "The Yamato and nine escorts were to run aground off Okinawa and fight there until they were destroyed. Many officers thought it a waste of human life, among them the admiral who was given the order.\n\nAt noon on 7 April came the first of several hundred aircraft. In two hours at least eleven torpedoes and six bombs hit the ship. When it capsized, the ammunition exploded. The cloud could be seen as far away as Kagoshima.\n\nMore than 4,000 sailors of the fleet died. The Americans lost ten aircraft."
+      },
+      "significance": {
+        "de": "Die Zeit der Schlachtschiffe war vorbei.",
+        "en": "The age of the battleships was over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Explosion of the Japanese battleship Yamato on 7 April 1945 (80-G-413914).jpg",
+        "caption": {
+          "de": "Rauch über der Stelle, an der die Yamato explodiert ist, 7. April 1945.",
+          "en": "Smoke above the place where the Yamato exploded, 7 April 1945."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 4137,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-okinawa"
+      }
+    ]
+  }
+}

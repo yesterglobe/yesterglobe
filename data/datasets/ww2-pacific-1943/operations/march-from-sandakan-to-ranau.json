@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:march-from-sandakan-to-ranau",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Sandakan nach Ranau",
+    "en": "From Sandakan to Ranau"
+  },
+  "summary": {
+    "de": "Ende Mai 1945 treiben die Bewacher 536 Gefangene in den Dschungel. Nach 26 Tagen kommen 183 in Ranau an.",
+    "en": "At the end of May 1945 the guards drive 536 prisoners into the jungle. After 26 days 183 arrive at Ranau."
+  },
+  "time": {
+    "start": "1945-05-29",
+    "end": "1945-06-24"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sandakan_Death_Marches",
+      "title": "Wikipedia (en): Sandakan Death Marches"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "person",
+      "path": [
+        {
+          "t": "1945-05-29T18:00+08:00",
+          "at": [118.05, 5.87],
+          "place": "Sandakan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sandakan_Death_Marches",
+              "title": "Wikipedia (en): Sandakan Death Marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-06-10T12:00+08:00",
+          "at": [117.45, 5.8],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sandakan_Death_Marches",
+              "title": "Wikipedia (en): Sandakan Death Marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-06-24T18:00+08:00",
+          "at": [116.664, 5.953],
+          "place": "Ranau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sandakan_Death_Marches",
+              "title": "Wikipedia (en): Sandakan Death Marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sandakan-death-marches"
+      }
+    ]
+  }
+}

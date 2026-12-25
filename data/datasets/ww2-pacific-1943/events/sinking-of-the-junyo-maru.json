@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-junyo-maru",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Höllenschiffe: der Untergang der Jun’yo Maru",
+    "en": "The hell ships: the sinking of the Jun’yo Maru"
+  },
+  "summary": {
+    "de": "6.500 Gefangene und Zwangsarbeiter sind in den Laderäumen. Ein britisches U-Boot versenkt das Schiff.",
+    "en": "6,500 prisoners and forced labourers are in the holds. A British submarine sinks the ship."
+  },
+  "time": "1944-09-18",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1651452",
+    "wikipedia": {
+      "de": "Jun’yō Maru",
+      "en": "Jun'yō Maru"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jun'yō_Maru",
+      "title": "Wikipedia (en): Jun'yō Maru"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hell_ship",
+      "title": "Wikipedia (en): Hell ship"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [101.18, -2.88],
+      "name": {
+        "de": "Vor der Westküste von Sumatra",
+        "en": "Off the west coast of Sumatra"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan brachte Gefangene auf Frachtern dorthin, wo es Arbeiter brauchte. In den Laderäumen gab es kaum Luft und Wasser. Die Schiffe trugen kein Zeichen, dass Gefangene an Bord waren. Die Männer nannten sie Höllenschiffe.\n\nAuf der Jun’yo Maru drängten sich 4.200 Zwangsarbeiter aus Java und 2.300 Kriegsgefangene, die meisten Niederländer. Sie sollten auf Sumatra eine Eisenbahn bauen.\n\nAm 18. September trafen zwei Torpedos das Schiff. Es hatte nur zwei Rettungsboote. Mehr als 5.000 Menschen starben. Die Überlebenden mussten an die Bahn.",
+        "en": "Japan took prisoners on freighters to where it needed workers. In the holds there was hardly any air or water. The ships carried no sign that prisoners were on board. The men called them hell ships.\n\nOn the Jun’yo Maru 4,200 forced labourers from Java and 2,300 prisoners of war were crammed together, most of the latter Dutch. They were to build a railway on Sumatra.\n\nOn 18 September two torpedoes hit the ship. It had only two lifeboats. More than 5,000 people died. The survivors had to go to the railway."
+      },
+      "note": {
+        "de": "Mehr als 20.000 Kriegsgefangene der Alliierten starben auf solchen Schiffen, als die eigene Seite sie versenkte.",
+        "en": "More than 20,000 Allied prisoners of war died on such ships when their own side sank them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Junyo Maru.jpg",
+        "caption": {
+          "de": "Die Jun’yō Maru, 1933.",
+          "en": "The Jun’yō Maru, 1933."
+        },
+        "credit": "Walter Edwin Frost",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 5000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zwangsarbeiter und Kriegsgefangene, mindestens.",
+          "en": "Forced labourers and prisoners of war, at least."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

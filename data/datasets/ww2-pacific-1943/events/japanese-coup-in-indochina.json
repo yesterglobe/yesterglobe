@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-coup-in-indochina",
+  "kind": "event.politics",
+  "title": {
+    "de": "Japan übernimmt Indochina",
+    "en": "Japan takes over Indochina"
+  },
+  "summary": {
+    "de": "Fünf Jahre hatten Franzosen und Japaner gemeinsam geherrscht. In einer Nacht schaltet Japan die Franzosen aus.",
+    "en": "For five years French and Japanese had ruled together. In one night Japan removes the French."
+  },
+  "time": {
+    "start": "1945-03-09",
+    "end": "1945-05-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2633177",
+    "wikipedia": {
+      "de": "Zweite japanische Französisch-Indochina-Kampagne",
+      "en": "Japanese coup d'état in French Indochina"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_coup_d'état_in_French_Indochina",
+      "title": "Wikipedia (en): Japanese coup d'état in French Indochina"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [105.85, 21.03],
+      "name": {
+        "de": "Hanoi, Indochina",
+        "en": "Hanoi, Indochina"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1940 standen japanische Truppen in Indochina, die Verwaltung aber war französisch geblieben. Nach der Befreiung von Paris traute Japan ihr nicht mehr.\n\nAm Abend des 9. März 1945 griffen japanische Truppen alle Garnisonen an. In Lang Son weigerte sich General Émile Lemonnier, die Kapitulation zu unterschreiben. Er wurde enthauptet, viele Gefangene wurden ermordet.\n\nVietnam, Kambodscha und Laos mussten sich für unabhängig erklären, unter japanischer Aufsicht. Fünf Monate später war Japan besiegt, und niemand war mehr da, der regierte.",
+        "en": "Japanese troops had stood in Indochina since 1940, but the administration had stayed French. After the liberation of Paris Japan no longer trusted it.\n\nOn the evening of 9 March 1945 Japanese troops attacked all the garrisons. At Lang Son General Émile Lemonnier refused to sign the surrender. He was beheaded, and many prisoners were murdered.\n\nVietnam, Cambodia and Laos had to declare themselves independent, under Japanese supervision. Five months later Japan was defeated, and nobody was left to govern."
+      },
+      "significance": {
+        "de": "Diese Lücke nutzten im August die Viet Minh.",
+        "en": "In August the Viet Minh used this gap."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "French retreat to China.jpg",
+        "caption": {
+          "de": "Französische Kolonialtruppen fliehen zur chinesischen Grenze, März 1945.",
+          "en": "French colonial troops flee to the Chinese border, March 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:french-provisional-government",
+        "best": 4200,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

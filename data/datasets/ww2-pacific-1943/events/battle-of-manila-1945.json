@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-manila-1945",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Manila",
+    "en": "The Battle of Manila"
+  },
+  "summary": {
+    "de": "Einen Monat lang wird um jedes Haus gekämpft. 100.000 Einwohner sterben, und das alte Manila gibt es danach nicht mehr.",
+    "en": "For a month every house is fought over. 100,000 inhabitants die, and afterwards old Manila is no more."
+  },
+  "time": {
+    "start": "1945-02-03",
+    "end": "1945-03-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696931",
+    "wikipedia": {
+      "de": "Schlacht um Manila (1945)",
+      "en": "Battle of Manila (1945)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1945)",
+      "title": "Wikipedia (en): Battle of Manila (1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santo_Tomas_Internment_Camp",
+      "title": "Wikipedia (en): Santo Tomas Internment Camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.98, 14.59],
+      "name": {
+        "de": "Manila, Philippinen",
+        "en": "Manila, Philippines"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Yamashita wollte die Stadt räumen. Admiral Sanji Iwabuchi hielt sich nicht daran. Mit etwa 17.000 Mann sprengte er Brücken und machte aus Banken, Schulen und Kirchen Festungen.\n\nAm 3. Februar befreiten amerikanische Truppen die Universität Santo Tomas. Dort waren mehr als 3.000 Zivilisten gefangen gewesen. Dann begann der Kampf Haus um Haus. Zuerst wollten die Amerikaner Manila schonen. Später schossen sie mit schweren Kanonen auf alles, wo sich jemand verteidigte.\n\nAm Ende stand in der Altstadt Intramuros noch eine einzige Kirche.",
+        "en": "General Yamashita wanted to give up the city. Admiral Sanji Iwabuchi did not obey. With about 17,000 men he blew up bridges and turned banks, schools and churches into fortresses.\n\nOn 3 February American troops freed the University of Santo Tomas. More than 3,000 civilians had been imprisoned there. Then the fighting began, house by house. At first the Americans wanted to spare Manila. Later they fired heavy guns at everything that was defended.\n\nIn the end a single church was left standing in the old town of Intramuros."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "80-G-273411.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten suchen in der Altstadt Haus für Haus, 23. Februar 1945.",
+          "en": "American soldiers search the old town house by house, 23 February 1945."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Manila Walled City Destruction May 1945.jpg",
+        "caption": {
+          "de": "Die zerstörte Altstadt von Manila, Mai 1945.",
+          "en": "The ruined old town of Manila, May 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1010
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 16000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "of": "state:philippines",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Durch Morde und durch Beschuss.",
+          "en": "Through murder and through shelling."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

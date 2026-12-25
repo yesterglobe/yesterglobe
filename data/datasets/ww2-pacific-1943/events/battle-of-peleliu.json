@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-peleliu",
+  "kind": "event.battle",
+  "title": {
+    "de": "Peleliu: eine Schlacht, die keiner brauchte",
+    "en": "Peleliu: a battle that nobody needed"
+  },
+  "summary": {
+    "de": "Vier Tage soll es dauern, sagt der General. Es werden mehr als zwei Monate, um einen Flugplatz, der danach kaum zählt.",
+    "en": "It will take four days, says the general. It becomes more than two months, for an airfield that hardly matters afterwards."
+  },
+  "time": {
+    "start": "1944-09-15",
+    "end": "1944-11-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q609030",
+    "wikipedia": {
+      "de": "Schlacht um Peleliu",
+      "en": "Battle of Peleliu"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Peleliu",
+      "title": "Wikipedia (en): Battle of Peleliu"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [134.25, 7],
+      "name": {
+        "de": "Peleliu, Palau",
+        "en": "Peleliu, Palau"
+      },
+      "radiusKm": 15
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf der kleinen Koralleninsel Peleliu hatte Oberst Kunio Nakagawa Hunderte Höhlen ausbauen lassen. Seine Leute sollten nicht mehr in den Tod stürmen, sondern so lange wie möglich durchhalten.\n\nDie 1. Marineinfanteriedivision landete am 15. September. Es war glühend heiß, und das Trinkwasser schmeckte nach Öl. Nach und nach lösten Soldaten der Armee sie ab, so hoch waren die Verluste.\n\nErst Ende November war Ruhe. Nakagawa hatte sich da schon getötet. Der Flugplatz spielte später keine wichtige Rolle.",
+        "en": "On the small coral island of Peleliu Colonel Kunio Nakagawa had had hundreds of caves fortified. His men were no longer to charge to their death but to hold out as long as possible.\n\nThe 1st Marine Division landed on 15 September. It was blazing hot, and the drinking water tasted of oil. Bit by bit soldiers of the army relieved it, so high were its losses.\n\nOnly at the end of November was it quiet. By then Nakagawa had killed himself. The airfield did not play an important part later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marines wait in their foxholes - Peleliu.jpg",
+        "caption": {
+          "de": "Marinesoldaten warten in ihren Löchern auf Peleliu, September 1944.",
+          "en": "Marines wait in their foxholes on Peleliu, September 1944."
+        },
+        "credit": "U.S. Marine Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Resting on Peleliu Island.jpg",
+        "caption": {
+          "de": "Zwei Marinesoldaten ruhen sich auf Peleliu aus, September 1944.",
+          "en": "Two marines rest on Peleliu, September 1944."
+        },
+        "credit": "U.S. Marine Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "low": 1989,
+        "high": 2143,
+        "note": {
+          "de": "Auf allen Palau-Inseln.",
+          "en": "On all the Palau islands."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 12033,
+        "confidence": "approximate",
+        "note": {
+          "de": "Auf allen Palau-Inseln.",
+          "en": "On all the Palau islands."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

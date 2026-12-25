@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:invasion-fleet-to-leyte",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte fährt nach Leyte",
+    "en": "The fleet sails to Leyte"
+  },
+  "summary": {
+    "de": "Von Neuguinea bis zu den Philippinen sind es sieben Tage auf See. Am 20. Oktober 1944 watet MacArthur bei Palo an Land.",
+    "en": "From New Guinea to the Philippines it is seven days at sea. On 20 October 1944 MacArthur wades ashore near Palo."
+  },
+  "time": {
+    "start": "1944-10-13",
+    "end": "1944-10-20"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+      "title": "Wikipedia (en): Battle of Leyte"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "SWPA, 13 October 1944"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1944-10-13T16:00+09:00",
+          "at": [140.72, -2.5],
+          "place": "Hollandia",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "SWPA, 13 October 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-10-16T12:00+09:00",
+          "at": [134.6, 3.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+              "title": "Wikipedia (en): Battle of Leyte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-10-19T18:00+09:00",
+          "at": [127.4, 9.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+              "title": "Wikipedia (en): Battle of Leyte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-10-20T01:00+09:00",
+          "at": [125.75, 10.75],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+              "title": "Wikipedia (en): Battle of Leyte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-10-20T10:00+09:00",
+          "at": [125.03, 11.17],
+          "place": "Leyte",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+              "title": "Wikipedia (en): Battle of Leyte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:landing-on-leyte"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-kohima",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Kohima: Kampf um einen Tennisplatz",
+    "en": "Kohima: fighting for a tennis court"
+  },
+  "summary": {
+    "de": "Auf einem Bergrücken in Nagaland halten 2.500 Menschen eine ganze Division auf. Zwischen den Gräben liegt ein Tennisplatz.",
+    "en": "On a mountain ridge in Nagaland 2,500 people hold up a whole division. Between the trenches lies a tennis court."
+  },
+  "time": {
+    "start": "1944-04-04",
+    "end": "1944-06-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q383614",
+    "wikipedia": {
+      "de": "Schlacht um Kohima",
+      "en": "Battle of Kohima"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kohima",
+      "title": "Wikipedia (en): Battle of Kohima"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+      "title": "Wikipedia (en): Battle of Imphal"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [94.1004, 25.6664],
+      "name": {
+        "de": "Kohima, Nagaland, Indien",
+        "en": "Kohima, Nagaland, India"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Durch Kohima führte die einzige Straße nach Imphal. Am 6. April schloss die japanische 31. Division den Ort ein. In der Garnison waren etwa 1.000 der 2.500 Leute gar keine Kampftruppen.\n\nAm schlimmsten war es am Haus des britischen Beamten. Die Gegner lagen sich am Rand seines Tennisplatzes so nah gegenüber, dass sie Handgranaten warfen. Wasser war knapp. Am 20. April wurden die Verteidiger abgelöst.\n\nWochen später zog der japanische General Kotoku Sato gegen seinen Befehl ab, weil seine Leute verhungerten. Am 22. Juni war die Straße nach Imphal wieder frei.",
+        "en": "The only road to Imphal ran through Kohima. On 6 April the Japanese 31st Division surrounded the place. Of the 2,500 people in the garrison about 1,000 were not fighting troops at all.\n\nIt was worst at the house of the British official. At the edge of his tennis court the enemies lay so close to each other that they threw grenades. Water was scarce. On 20 April the defenders were relieved.\n\nWeeks later the Japanese general Kotoku Sato withdrew against his orders because his men were starving. On 22 June the road to Imphal was open again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "IND 003698 Garrison Hill Kohima.jpg",
+        "caption": {
+          "de": "Der umkämpfte Hügel von Kohima nach der Schlacht, 1944.",
+          "en": "The contested hill of Kohima after the battle, 1944."
+        },
+        "credit": "No. 9 Army Film & Photographic Unit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Kohima War Cemetery, Kohima, Nagaland (89).jpeg",
+        "caption": {
+          "de": "Der Soldatenfriedhof von Kohima mit seiner berühmten Inschrift, 2013.",
+          "en": "The war cemetery at Kohima with its famous inscription, 2013."
+        },
+        "credit": "PP Yoonus",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 4064,
+        "note": {
+          "de": "Briten und Inder.",
+          "en": "British and Indians."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:japan",
+        "low": 5764,
+        "high": 7000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nur im Kampf. Mehr starben an Krankheiten und Hunger.",
+          "en": "In combat only. More died of disease and hunger."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

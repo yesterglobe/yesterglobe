@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-tokyo-1945",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Feuersturm von Tokio",
+    "en": "The firestorm of Tokyo"
+  },
+  "summary": {
+    "de": "In einer Nacht sterben etwa 100.000 Menschen, mehr als eine Million verliert ihr Zuhause. Kein Luftangriff der Geschichte tötete mehr.",
+    "en": "In one night about 100,000 people die, more than a million lose their homes. No air raid in history killed more."
+  },
+  "time": {
+    "start": "1945-03-09",
+    "end": "1945-03-10"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q51881408",
+    "wikipedia": {
+      "en": "Bombing of Tokyo (10 March 1945)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+      "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+      "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki",
+      "locator": "Air raids on Japan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [139.8, 35.7],
+      "name": {
+        "de": "Tokio, Japan",
+        "en": "Tokyo, Japan"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Curtis LeMay war unzufrieden: Aus großer Höhe trafen seine Bomber kaum. Also schickte er sie nachts und tief, beladen mit Napalm. Das Ziel war der Osten Tokios, wo Arbeiter und kleine Handwerker eng in Häusern aus Holz und Papier wohnten.\n\nIn der Nacht zum 10. März warfen 279 Flugzeuge ihre Last ab. Der Wind machte aus vielen Bränden einen einzigen. Menschen flohen zu den Kanälen und Brücken und verbrannten oder ertranken dort.\n\n267.000 Häuser waren zerstört.",
+        "en": "General Curtis LeMay was not satisfied: from a great height his bombers hardly hit anything. So he sent them at night and low, loaded with napalm. The target was the east of Tokyo, where workers and small craftsmen lived close together in houses of wood and paper.\n\nIn the night to 10 March 279 aircraft dropped their load. The wind turned many fires into one. People fled to the canals and bridges and burned or drowned there.\n\n267,000 buildings were destroyed."
+      },
+      "significance": {
+        "de": "Bis August zerstörten Bomben auf diese Weise 64 japanische Städte.",
+        "en": "By August bombs had devastated 64 Japanese cities in this way."
+      },
+      "note": {
+        "de": "Ob solche Angriffe ein Verbrechen waren, wird bis heute diskutiert.",
+        "en": "Whether such raids were a crime is debated to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tokyo kushu 1945-4.jpg",
+        "caption": {
+          "de": "Menschen gehen durch das verbrannte Tokio, um den 10. März 1945. Der Polizist Koyo Ishikawa hat es fotografiert.",
+          "en": "People walk through burnt Tokyo, around 10 March 1945. The policeman Koyo Ishikawa took the picture."
+        },
+        "credit": "Koyo Ishikawa",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "USAAF photo of Tokyo after the 10 March air raid.jpg",
+        "caption": {
+          "de": "Der Osten Tokios nach dem Angriff aus der Luft gesehen, März 1945.",
+          "en": "The east of Tokyo from the air after the raid, March 1945."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "low": 90000,
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Andere Schätzungen liegen darüber und darunter.",
+          "en": "Other estimates are higher and lower."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

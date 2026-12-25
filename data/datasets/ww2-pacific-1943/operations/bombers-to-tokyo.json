@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombers-to-tokyo",
+  "kind": "operation.movement",
+  "title": {
+    "de": "325 Bomber fliegen nach Tokio",
+    "en": "325 bombers fly to Tokyo"
+  },
+  "summary": {
+    "de": "Der Start allein dauert fast drei Stunden. Kurz nach Mitternacht erreichen die ersten Flugzeuge die Stadt.",
+    "en": "The take-off alone takes almost three hours. Shortly after midnight the first aircraft reach the city."
+  },
+  "time": {
+    "start": "1945-03-09",
+    "end": "1945-03-10"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+      "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1945-03-09T17:35+10:00",
+          "at": [145.73, 15.12],
+          "place": "Saipan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+              "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+            }
+          ]
+        },
+        {
+          "t": "1945-03-09T21:00+10:00",
+          "at": [142.9, 25.5],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+              "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-03-10T00:08+09:00",
+          "at": [139.8, 35.7],
+          "place": "Tokio",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+              "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-03-10T01:10+09:00",
+          "at": [141.3, 34.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+              "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-03-10T08:30+10:00",
+          "at": [145.73, 15.12],
+          "place": "Saipan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bombing_of_Tokyo_(10_March_1945)",
+              "title": "Wikipedia (en): Bombing of Tokyo (10 March 1945)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-of-tokyo-1945"
+      }
+    ]
+  }
+}

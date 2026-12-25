@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:liberation-of-the-philippines",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Befreiung der Philippinen",
+    "en": "The liberation of the Philippines"
+  },
+  "summary": {
+    "de": "Zehn Monate kämpfen Amerikaner und philippinische Partisanen um das Land. Am Ende liegt die Hauptstadt Manila in Trümmern.",
+    "en": "For ten months Americans and Filipino guerrillas fight for the country. In the end the capital Manila lies in ruins."
+  },
+  "time": {
+    "start": "1944-10-20",
+    "end": "1945-08-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philippines_campaign_(1944–1945)",
+      "title": "Wikipedia (en): Philippines campaign (1944–1945)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Luzon",
+      "title": "Wikipedia (en): Battle of Luzon"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [122.3, 12.5],
+      "name": {
+        "de": "Philippinen",
+        "en": "Philippines"
+      },
+      "radiusKm": 450
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als General Douglas MacArthur 1942 fliehen musste, hatte er versprochen zurückzukommen. In der Zwischenzeit führten Partisanen auf fast allen Inseln Krieg gegen die Besatzer.\n\nAm 20. Oktober 1944 landeten die Amerikaner auf Leyte, im Januar 1945 auf Luzon. General Tomoyuki Yamashita zog sich mit seinen Truppen in die Berge zurück. Dort hielt er bis zum Ende des Kriegs aus.\n\nEtwa 420.000 japanische Soldaten starben oder blieben vermisst, viele verhungerten. Auf Luzon allein kamen über 150.000 Filipinos ums Leben, die meisten durch Morde.",
+        "en": "When General Douglas MacArthur had to flee in 1942, he had promised to come back. In the meantime guerrillas on almost all the islands waged war against the occupiers.\n\nOn 20 October 1944 the Americans landed on Leyte, in January 1945 on Luzon. General Tomoyuki Yamashita withdrew into the mountains with his troops. There he held out until the end of the war.\n\nAbout 420,000 Japanese soldiers died or stayed missing, many starved. On Luzon alone over 150,000 Filipinos lost their lives, most of them murdered."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Photograph of Soliders Giving Christmas Candy to Filipino children in San Jose, Mindoro Island.jpg",
+        "caption": {
+          "de": "Zwei amerikanische Soldaten verschenken an Weihnachten Süßigkeiten auf Mindoro, 1944.",
+          "en": "Two American soldiers give away sweets on Mindoro at Christmas 1944."
+        },
+        "credit": "Ben Gross, U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

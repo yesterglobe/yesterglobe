@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ledo-road-opened",
+  "kind": "event",
+  "title": {
+    "de": "Die Straße nach China ist wieder offen",
+    "en": "The road to China is open again"
+  },
+  "summary": {
+    "de": "Fast drei Jahre lang kam Hilfe für China nur durch die Luft. Am 4. Februar 1945 erreicht der erste Lastwagenzug Kunming.",
+    "en": "For almost three years help for China came only by air. On 4 February 1945 the first convoy of trucks reaches Kunming."
+  },
+  "time": {
+    "start": "1945-01-12",
+    "end": "1945-02-04"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q716640",
+    "wikipedia": {
+      "de": "Ledo-Straße",
+      "en": "Ledo Road"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ledo_Road",
+      "title": "Wikipedia (en): Ledo Road"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Hump",
+      "title": "Wikipedia (en): The Hump"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [102.71, 25.04],
+      "name": {
+        "de": "Von Ledo in Indien nach Kunming, China",
+        "en": "From Ledo in India to Kunming, China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:china",
+        "role": "participant"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Japan 1942 die Birmastraße gesperrt hatte, flogen Flugzeuge alles über den Himalaja. Die Piloten nannten die Strecke „den Buckel“. Hunderte stürzten ab.\n\nZugleich bauten 15.000 amerikanische Soldaten, die meisten von ihnen Schwarze, und 35.000 Einheimische eine neue Straße, durch Dschungel, Schlamm und über Pässe. Chinesische Truppen kämpften den Weg frei.\n\nAm 12. Januar 1945 fuhren 113 Fahrzeuge in Ledo los. Drei Wochen später feierte Kunming ihre Ankunft.",
+        "en": "Since Japan had closed the Burma Road in 1942, aircraft had flown everything over the Himalayas. The pilots called the route “the Hump”. Hundreds crashed.\n\nAt the same time 15,000 American soldiers, most of them Black, and 35,000 local people built a new road, through jungle and mud and over passes. Chinese troops fought to clear the way.\n\nOn 12 January 1945 113 vehicles set out from Ledo. Three weeks later Kunming celebrated their arrival."
+      },
+      "note": {
+        "de": "Die Straße kam spät. Durch die Luft wurde bis zum Kriegsende viel mehr geliefert als über sie.",
+        "en": "The road came late. Until the end of the war much more was delivered by air than over it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "African-americans-wwii-009.jpg",
+        "caption": {
+          "de": "Lastwagen auf der Ledo-Straße in den Bergen.",
+          "en": "Trucks on the Ledo Road in the mountains."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

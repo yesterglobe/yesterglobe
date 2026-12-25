@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-bismarck-sea",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Schlacht in der Bismarcksee",
+    "en": "The Battle of the Bismarck Sea"
+  },
+  "summary": {
+    "de": "Acht japanische Schiffe sollen 6.900 Soldaten nach Lae bringen. Flugzeuge versenken sie alle. Danach schießen sie auf die Männer im Wasser.",
+    "en": "Eight Japanese ships are to bring 6,900 soldiers to Lae. Aircraft sink them all. Afterwards they fire on the men in the water."
+  },
+  "time": {
+    "start": "1943-03-02",
+    "end": "1943-03-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1753578",
+    "wikipedia": {
+      "de": "Schlacht in der Bismarcksee",
+      "en": "Battle of the Bismarck Sea"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bismarck_Sea",
+      "title": "Wikipedia (en): Battle of the Bismarck Sea"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [148.23, -6.93],
+      "name": {
+        "de": "Huongolf und Bismarcksee",
+        "en": "Huon Gulf and Bismarck Sea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der Niederlage auf Guadalcanal wollte Japan wenigstens Neuguinea halten. Acht Frachter und acht Zerstörer fuhren von Rabaul nach Lae.\n\nDie Alliierten wussten es aus entschlüsselten Funksprüchen. Ihre Piloten hatten eine neue Methode geübt: Sie flogen dicht über dem Wasser und ließen die Bomben wie flache Steine über die Wellen springen. Am Ende waren alle acht Frachter und vier Zerstörer versenkt.\n\nIn den Tagen danach beschossen Flugzeuge und Schnellboote die Rettungsboote und die Männer im Wasser.",
+        "en": "After the defeat on Guadalcanal Japan wanted at least to hold New Guinea. Eight freighters and eight destroyers sailed from Rabaul to Lae.\n\nThe Allies knew it from decoded radio messages. Their pilots had practised a new method: they flew low over the water and let the bombs skip across the waves like flat stones. In the end all eight freighters and four destroyers were sunk.\n\nIn the days that followed, aircraft and torpedo boats fired on the lifeboats and on the men in the water."
+      },
+      "note": {
+        "de": "Begründet wurden die Schüsse auf Schiffbrüchige damit, dass sie sonst an Land wieder gekämpft hätten. Auch hatten japanische Jäger vorher auf Flieger an Fallschirmen geschossen.",
+        "en": "The firing on shipwrecked men was justified by saying that otherwise they would have fought again on land. Japanese fighters had also shot at airmen on parachutes before."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese transport under attack during the Battle of the Bismarck Sea, 3 March 1943 (128159).jpg",
+        "caption": {
+          "de": "Ein japanischer Transporter wird angegriffen, 3. März 1943.",
+          "en": "A Japanese transport is attacked, 3 March 1943."
+        },
+        "credit": "Australian armed forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "RAAF pilot in his Bristol Beaufighter during the Battle of the Bismarck Sea, 3 March 1943 (AWM 127968).jpg",
+        "caption": {
+          "de": "Ein australischer Pilot trinkt nach dem Angriff aus seiner Feldflasche, 3. März 1943.",
+          "en": "An Australian pilot drinks from his water bottle, 3 March 1943."
+        },
+        "credit": "Damien Parer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 2890,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten und Seeleute.",
+          "en": "Soldiers and sailors."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 13,
+        "note": {
+          "de": "Amerikaner und Australier zusammen.",
+          "en": "Americans and Australians together."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:new-guinea-campaign-1943-to-1945"
+      }
+    ]
+  }
+}

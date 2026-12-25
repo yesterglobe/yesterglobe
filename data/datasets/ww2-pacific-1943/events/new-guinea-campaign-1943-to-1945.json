@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:new-guinea-campaign-1943-to-1945",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Krieg auf Neuguinea 1943 bis 1945",
+    "en": "The war in New Guinea, 1943 to 1945"
+  },
+  "summary": {
+    "de": "Sprung für Sprung geht es an der Küste nach Westen. Ganze japanische Armeen bleiben abgeschnitten zurück. Die meisten ihrer Soldaten verhungern.",
+    "en": "Leap by leap it goes west along the coast. Whole Japanese armies are left behind, cut off. Most of their soldiers starve."
+  },
+  "time": {
+    "start": "1943-03-02",
+    "end": "1945-09-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_campaign",
+      "title": "Wikipedia (en): New Guinea campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign",
+      "title": "Wikipedia (en): Western New Guinea campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aitape–Wewak_campaign",
+      "title": "Wikipedia (en): Aitape–Wewak campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [143.6, -4.2],
+      "name": {
+        "de": "Neuguinea",
+        "en": "New Guinea"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "state:australia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Neuguinea ist riesig, gebirgig und hatte fast keine Straßen. Hier kämpften Australier und Amerikaner von 1942 bis zum letzten Tag des Kriegs.\n\n1943 eroberten Australier Salamaua, Lae und Finschhafen. 1944 übersprangen die Amerikaner die großen Garnisonen: Sie landeten in Hollandia, mehr als 600 Kilometer weiter westlich, dann auf Biak und am Vogelkop. In fünf Monaten waren sie am Ende der Insel.\n\nHinter ihnen blieben Zehntausende Japaner ohne Nachschub. Hunger und Krankheiten töteten mehr von ihnen als die Kämpfe. Ab Ende 1944 griffen Australier sie bei Wewak noch einmal an.",
+        "en": "New Guinea is huge, mountainous and had almost no roads. Here Australians and Americans fought from 1942 to the last day of the war.\n\nIn 1943 Australians conquered Salamaua, Lae and Finschhafen. In 1944 the Americans leapt over the large garrisons: they landed at Hollandia, more than 600 kilometres further west, then on Biak and at the Vogelkop. Within five months they were at the end of the island.\n\nBehind them tens of thousands of Japanese were left without supplies. Hunger and disease killed more of them than the fighting. From late 1944 Australians attacked them once more near Wewak."
+      },
+      "note": {
+        "de": "Die Menschen der Insel trugen Lasten und Verwundete für beide Seiten. Viele Dörfer wurden bombardiert oder von hungernden Soldaten geplündert. Gezählt hat ihre Toten niemand.",
+        "en": "The people of the island carried loads and wounded men for both sides. Many villages were bombed or plundered by starving soldiers. Nobody counted their dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aust soldiers Finisterres.jpg",
+        "caption": {
+          "de": "Australische Soldaten ruhen sich im Finisterre-Gebirge aus, März 1944.",
+          "en": "Australian soldiers rest in the Finisterre Range, March 1944."
+        },
+        "credit": "Reg J. Edwards",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

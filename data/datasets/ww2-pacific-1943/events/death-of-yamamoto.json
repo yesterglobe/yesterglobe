@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:death-of-yamamoto",
+  "kind": "event.battle",
+  "title": {
+    "de": "Admiral Yamamoto wird abgeschossen",
+    "en": "Admiral Yamamoto is shot down"
+  },
+  "summary": {
+    "de": "Amerikanische Codeknacker lesen den Reiseplan des Mannes, der Pearl Harbor geplant hat. 18 Jagdflugzeuge warten auf ihn.",
+    "en": "American codebreakers read the travel plan of the man who planned Pearl Harbor. 18 fighter planes wait for him."
+  },
+  "time": "1943-04-18",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700547",
+    "wikipedia": {
+      "de": "Operation Vengeance",
+      "en": "Operation Vengeance"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Vengeance",
+      "title": "Wikipedia (en): Operation Vengeance"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Isoroku_Yamamoto",
+      "title": "Wikipedia (en): Isoroku Yamamoto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [155.55, -6.75],
+      "name": {
+        "de": "Bougainville, Salomonen",
+        "en": "Bougainville, Solomon Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Isoroku Yamamoto führte die japanische Flotte. Er hatte in den USA studiert und lange vor einem Krieg gegen sie gewarnt. Als er beschlossen war, plante er den Angriff auf Pearl Harbor.\n\nIm April 1943 wollte er seine Leute auf Bougainville besuchen. Ein Funkspruch nannte die genauen Zeiten, und die Amerikaner konnten ihn lesen. Am Morgen des 18. April flogen 18 Jagdflugzeuge von Guadalcanal in weitem Bogen dicht über dem Meer. Sie trafen fast auf die Minute genau ein.\n\nZwei japanische Bomber stürzten ab. In einem saß Yamamoto.",
+        "en": "Isoroku Yamamoto led the Japanese fleet. He had studied in the USA and had long warned against a war with them. When it was decided on, he planned the attack on Pearl Harbor.\n\nIn April 1943 he wanted to visit his men on Bougainville. A radio message gave the exact times, and the Americans could read it. On the morning of 18 April 18 fighter planes flew from Guadalcanal in a wide curve low over the sea. They arrived almost to the minute.\n\nTwo Japanese bombers crashed. Yamamoto was in one of them."
+      },
+      "significance": {
+        "de": "Der Tod des bekanntesten Admirals traf die Stimmung in Japan schwer.",
+        "en": "The death of the best-known admiral was a heavy blow to the mood in Japan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Yamamoto's airplane crash.jpg",
+        "caption": {
+          "de": "Das Wrack des Bombers, in dem Yamamoto saß, auf Bougainville, 1943.",
+          "en": "The wreck of the bomber that carried Yamamoto, on Bougainville, 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Yamamoto's ashes on Musashi.jpg",
+        "caption": {
+          "de": "Seeleute tragen Yamamotos Asche vom Schlachtschiff Musashi, 23. Mai 1943.",
+          "en": "Sailors carry Yamamoto’s ashes from the battleship Musashi, 23 May 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 20
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

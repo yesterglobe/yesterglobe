@@ -1,0 +1,148 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:voyage-of-the-indianapolis",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der Indianapolis",
+    "en": "The voyage of the Indianapolis"
+  },
+  "summary": {
+    "de": "In zehn Tagen bringt der Kreuzer Teile der Atombombe von San Francisco nach Tinian. Vier Tage später ist er gesunken.",
+    "en": "In ten days the cruiser takes parts of the atomic bomb from San Francisco to Tinian. Four days later it has been sunk."
+  },
+  "time": {
+    "start": "1945-07-16",
+    "end": "1945-07-30"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+      "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1945-07-16T08:00-07:00",
+          "at": [-122.4, 37.73],
+          "place": "San Francisco",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-07-19T10:30-10:00",
+          "at": [-157.95, 21.33],
+          "place": "Pearl Harbor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-07-20T06:00-10:00",
+          "at": [-157.95, 21.33],
+          "place": "Pearl Harbor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-07-26T10:00+10:00",
+          "at": [145.62, 14.96],
+          "place": "Tinian",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-07-27T10:00+10:00",
+          "at": [144.65, 13.45],
+          "place": "Guam",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1945-07-28T09:00+10:00",
+          "at": [144.65, 13.45],
+          "place": "Guam",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1945-07-30T00:15+10:00",
+          "at": [134.8, 12.03],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/USS_Indianapolis_(CA-35)",
+              "title": "Wikipedia (en): USS Indianapolis (CA-35)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-indianapolis"
+      },
+      {
+        "type": "part-of",
+        "to": "ww2:atomic-bombing-of-hiroshima"
+      }
+    ]
+  }
+}
