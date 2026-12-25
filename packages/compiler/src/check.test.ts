@@ -159,3 +159,47 @@ describe('checks', () => {
     expect(taken('1941-06-28', '1941-07-16', '1943-02-03')).toContain('outside the time');
   });
 });
+
+describe('checks of a scene', () => {
+  const at: [number, number] = [13.4, 52.5];
+  const way = [at, [13.39, 52.5]];
+  const name = { de: 'Nordtor', en: 'North gate' };
+  const errors = (scene: object) =>
+    inspect(
+      only({
+        ...record,
+        components: {
+          ...record.components,
+          'x-scene': { time: '1989', ground: 'ground.geojson', ...scene },
+        },
+      }),
+    ).errors.join();
+  const gate = (times: object) => errors({ gates: [{ name, at, way, ...times }] });
+
+  it('accepts a gate that lets some through before it opens to all', () => {
+    const times = {
+      checked: { t: '1989-11-09T21:20+01:00' },
+      opened: { t: '1989-11-09T23:30+01:00' },
+      passed: [{ time: '1989-11-09T21:20+01:00', people: 100 }],
+    };
+    expect(gate(times)).toBe('');
+  });
+  it('lets nobody through a gate that is still shut', () => {
+    const opened = { t: '1989-11-09T23:30+01:00' };
+    const early = [{ time: '1989-11-09T23:00+01:00', people: 100 }];
+    expect(gate({ opened, passed: early })).toContain('people pass North gate before it opens');
+    expect(gate({ opened, checked: { t: '1989-11-10' } })).toContain('North gate opens before');
+  });
+  it('wants a crowd counted in order', () => {
+    const counts = [
+      { t: '1989-11-09T21:30+01:00', people: 750 },
+      { t: '1989-11-09T20:30+01:00', people: 100 },
+    ];
+    const crowd = { at, along: at, counts, until: '1989-11-09T23:35+01:00' };
+    expect(errors({ crowds: [crowd] })).toContain('a crowd goes back in time');
+    expect(errors({ crowds: [{ ...crowd, counts: counts.slice(0, 1) }] })).toBe('');
+  });
+  it('names the field that is wrong', () => {
+    expect(errors({ gates: [{ name, at, way }] })).toContain('x-scene.gates.0.opened');
+  });
+});

@@ -66,9 +66,11 @@ export function paged(window: TimeWindow, direction: 1 | -1): TimeWindow {
 
 /** Where one step with an arrow key leads: the next day, month, year … that can be seen. */
 export function stepped(t: Instant, span: number, direction: 1 | -1, large = false): Instant {
-  const steps = [1 / 24, 1, 'month', 'year', 'decade', 'century', 'millennium'] as const;
-  const fine = [9, 400, MONTH * 400, YEAR * 400, YEAR * 4000].findIndex((most) => span <= most);
-  const step = steps[(fine < 0 ? 5 : fine) + (large ? 1 : 0)] ?? 'century';
+  const steps = [1 / 288, 1 / 24, 1, 'month', 'year', 'decade', 'century', 'millennium'] as const;
+  const fine = [0.6, 9, 400, MONTH * 400, YEAR * 400, YEAR * 4000].findIndex(
+    (most) => span <= most,
+  );
+  const step = steps[(fine < 0 ? 6 : fine) + (large ? 1 : 0)] ?? 'century';
   if (typeof step === 'number') return t + step * direction;
   const { start, end } = periodOf(step, t);
   if (direction === 1) return end;
@@ -76,22 +78,25 @@ export function stepped(t: Instant, span: number, direction: 1 | -1, large = fal
 }
 
 const COUNT = {
+  hour: { de: ['Stunde', 'Stunden'], en: ['hour', 'hours'] },
   day: { de: ['Tag', 'Tage'], en: ['day', 'days'] },
   month: { de: ['Monat', 'Monate'], en: ['month', 'months'] },
   year: { de: ['Jahr', 'Jahre'], en: ['year', 'years'] },
 } as const;
 
-/** "12 Tage", "3 Monate", "2,5 Jahre": how much time a window shows. */
+/** "6 Stunden", "12 Tage", "3 Monate", "2,5 Jahre": how much time a window shows. */
 export function spanLabel(days: number, locale: Locale): string {
   const years = days / YEAR;
   const [n, unit] =
     days >= 28 && days < 31.6
       ? ([1, 'month'] as const)
-      : days < 60
-        ? ([Math.round(days), 'day'] as const)
-        : years < 0.98
-          ? ([Math.round(days / MONTH), 'month'] as const)
-          : ([years < 9.95 ? Math.round(years * 10) / 10 : Math.round(years), 'year'] as const);
+      : days < 0.98
+        ? ([Math.round(days * 24), 'hour'] as const)
+        : days < 60
+          ? ([Math.round(days), 'day'] as const)
+          : years < 0.98
+            ? ([Math.round(days / MONTH), 'month'] as const)
+            : ([years < 9.95 ? Math.round(years * 10) / 10 : Math.round(years), 'year'] as const);
   return `${n.toLocaleString(locale)} ${COUNT[unit][locale][n === 1 ? 0 : 1]}`;
 }
 

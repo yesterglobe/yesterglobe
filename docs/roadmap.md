@@ -4,8 +4,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
-      Berlin Wall
+- [ ] **More staged scenes**: the night in which the Berlin Wall fell can be seen from close by, crossing by crossing.
+      A second one would show what every scene needs, and `x-scene` could become part of the format. It takes an event
+      that was decided in streets, somebody who counted, and an open map of the place
 - [ ] **Better sources for the imported events**: 1,418 events from Wikidata. Titles, dates and places were compared
       with Wikipedia in December 2026, and about 340 were set right. No other source was used yet, and nobody who
       studied history has read them

@@ -1,5 +1,5 @@
 import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
-import type { CitationInput, LonLat } from '@atlas/format';
+import { type CitationInput, type LonLat, Scene } from '@atlas/format';
 import type { Atlas, LoadedRecord } from './load.ts';
 import { takes } from './voice/takes.ts';
 
@@ -97,6 +97,12 @@ export function inspect(atlas: Atlas): Report {
         }
       }
     }
+    if (components['x-scene'] !== undefined) {
+      const { success, data, error: wrong } = Scene.safeParse(components['x-scene']);
+      for (const { path, message } of wrong?.issues ?? [])
+        error(`x-scene.${path.join('.')}: ${message}`);
+      if (success) for (const problem of ordered(data)) error(problem);
+    }
     if (track) {
       refer(track.actor, 'track.actor');
       let previous: { t: Instant; at: LonLat } | null = null;
@@ -137,6 +143,24 @@ export function check(atlas: Atlas): boolean {
     `${count(atlas.records.length, 'record')} in ${count(atlas.datasets.length, 'dataset')}, ${count(errors.length, 'error')}, ${count(warnings.length, 'warning')}`,
   );
   return errors.length === 0;
+}
+
+/** Nobody walks through a gate before it opens. */
+function ordered({ gates, crowds }: Scene): string[] {
+  const problems: string[] = [];
+  for (const { name, checked, opened, passed } of gates) {
+    const from = parseDate((checked ?? opened).t).earliest;
+    if (from > parseDate(opened.t).earliest)
+      problems.push(`x-scene: ${name.en} opens before anybody is checked there`);
+    if (passed.some(({ time }) => parseSpan(time).start.earliest < from))
+      problems.push(`x-scene: people pass ${name.en} before it opens`);
+  }
+  for (const { counts, until } of crowds) {
+    const times = [...counts.map(({ t }) => t), until].map((t) => parseDate(t).earliest);
+    if (times.some((t, i) => t < (times[i - 1] ?? t)))
+      problems.push(`x-scene: a crowd goes back in time at ${counts[0]?.t}`);
+  }
+  return problems;
 }
 
 /** A kind inherits what its parents require. */

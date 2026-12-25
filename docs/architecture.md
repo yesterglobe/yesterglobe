@@ -118,12 +118,17 @@ layers inside its render loop:
 | `fronts`      | `advance`        | The front, its glow, earlier positions           |
 | `movements`   | `track`          | Growing ribbons with an arrow head               |
 | `marks`       | `place`          | Events as pulses, impacts, clashes               |
+| `scene`       | `x-scene`        | A place from close by: walls, gates, people      |
 | `weather`     | weather pack     | Clouds, rain and wind                            |
 | `atmosphere`  | nothing          | The rim of the globe and the stars               |
 
+Close to a scene the rules change a little: the camera may come nearer, the timeline can show six hours, streets and
+water appear, and the ground darkens when the sun is down there (`engine/sun.ts`). Every light follows from the time
+alone (`engine/crowd.ts`), so a scene also runs backwards. See [ADR 16](adr/0016-scenes-seen-from-close-by.md).
+
 ## How to extend it
 
-**A new dimension, for example people walking through a city**
+**A new dimension, for example how a city grew**
 
 1. Add a component to `packages/format/src/components`, with descriptions.
 2. Add records that use it.
@@ -150,6 +155,7 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
   names the day on which a state became another one within the same borders. Some gaps in the source are
   still open, such as northern China and Mongolia from 1917 to 1927.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
+- Scenes show the streets and the water of today, and their clock is Central European Time.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need
   packs per region; the asset list in the manifest is made for that.

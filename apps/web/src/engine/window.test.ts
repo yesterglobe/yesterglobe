@@ -19,7 +19,7 @@ describe('the window of the timeline', () => {
     expect(early.start).toBeGreaterThan(extent.start - 100);
   });
 
-  it('holds all of history, and not less than a day', () => {
+  it('holds all of history, and not less than an evening', () => {
     const all = fit({ start: -1e9, end: 1e9 }, extent);
     expect(all.start).toBeLessThan(extent.start);
     expect(all.end).toBeGreaterThan(extent.end);
@@ -44,14 +44,14 @@ describe('the window of the timeline', () => {
 });
 
 describe('steps of the zoom', () => {
-  it('leads from a few days to all of history and back', () => {
+  it('leads from an evening to all of history and back', () => {
     let span: number | null = SHORTEST;
     const out: number[] = [];
     while (span !== null) {
       span = nextSpan(span, 'out');
       if (span !== null) out.push(span);
     }
-    expect(out).toHaveLength(14);
+    expect(out).toHaveLength(16);
     span = spanOf(extent);
     const back: number[] = [];
     while (span > SHORTEST) {

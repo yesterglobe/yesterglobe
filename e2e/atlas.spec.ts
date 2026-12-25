@@ -7,7 +7,7 @@ interface AtlasHandle {
   ready: { get(): boolean };
   flat: { get(): boolean };
   selection: { get(): string | null };
-  clock: { now: number; playing: { get(): boolean }; seek(day: number): void };
+  clock: { now: number; seek(day: number): void };
   window: { get(): { start: number; end: number } };
   map: {
     getZoom(): number;
@@ -453,6 +453,20 @@ test('whoever takes hold of the timeline on the start page explores', async ({ p
   await expect(page.locator('.date-main')).toContainText(/^14\d\d$/);
   await page.getByRole('button', { name: 'Kürzeres Zeitfenster' }).click();
   await expect(page.getByRole('button', { name: 'Zeitfenster: 3.000 Jahre' })).toBeVisible();
+});
+
+test('the scene of the Berlin Wall opens its crossings one after the other', async ({ page }) => {
+  await open(page, '#r=event:fall-of-the-berlin-wall');
+  const crossings = page.getByRole('region', { name: 'Übergänge' });
+  await expect(crossings).toContainText('noch alle geschlossen', { timeout: 30_000 });
+  await page.getByRole('button', { name: 'Szene abspielen' }).click();
+  await page.getByRole('button', { name: 'Anhalten', exact: true }).click();
+
+  // Half past midnight: the barrier in Bornholmer Straße has been up for an hour.
+  await page.evaluate(() => window.atlas?.clock.seek(Date.UTC(1989, 10, 9, 23, 30) / 86_400_000));
+  await expect(crossings).not.toContainText('noch alle geschlossen');
+  await expect(crossings.getByRole('button').first()).toContainText('offen für alle');
+  expect(problems).toEqual([]);
 });
 
 test('language and projection can be changed', async ({ page }) => {

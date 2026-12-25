@@ -29,8 +29,11 @@ function Readout({ onType }: { onType: Typing | undefined }) {
     let last = '';
     return atlas.onFrame(({ now, span, speed }) => {
       const resolution = resolutionFor(span, speed);
-      const civil = toCivil(now + (resolution === 'minute' ? ZONE_MINUTES / 1440 : 0));
+      const local = now + (resolution === 'minute' ? ZONE_MINUTES / 1440 : 0);
+      const civil = toCivil(local);
       const { year, month, day, hour, minute } = civil;
+      // On an evening every minute counts, in a week they would only flicker.
+      const coarse = span < 1.1 ? 1 : 5;
       let big = '';
       let small = '';
       const { lng, lat } = atlas.map.getCenter();
@@ -41,7 +44,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
       } else {
         const name = monthName(month, locale);
         const y = formatYear(year, locale);
-        const weekday = WEEKDAYS[locale][(((Math.floor(now) + 3) % 7) + 7) % 7] ?? '';
+        const weekday = WEEKDAYS[locale][(((Math.floor(local) + 3) % 7) + 7) % 7] ?? '';
         big =
           resolution === 'month'
             ? `${name} ${y}`
@@ -50,7 +53,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
               : `${day} ${name} ${y}`;
         if (resolution !== 'month') small = weekday;
         if (resolution === 'minute')
-          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % 5)).padStart(2, '0')}`;
+          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')}`;
         if (campaign && resolution !== 'month') small += ` · ${t.day} ${campaign}`;
         if (resolution === 'month') small = atlas.eraName(locale);
       }

@@ -11,6 +11,13 @@
     2856522, 2899607, 2852444, 2855433, 2959437, 2959438
   ],
   "toleranceDegrees": 0.004,
+  "fine": [
+    {
+      "bbox": [13.0, 52.3, 13.8, 52.7],
+      "toleranceDegrees": 0.0003,
+      "because": "The scene of the Berlin Wall shows the city from close by."
+    }
+  ],
   "dates": {
     "2692357": {
       "from": "1941-04-18",
@@ -597,11 +604,13 @@
     },
     "2695015": {
       "with": ["west-berlin"],
-      "because": "The source draws West Berlin on top of both German states."
+      "filled": true,
+      "because": "The source leaves two tiny holes next to West Berlin."
     },
     "2692241": {
       "with": ["west-berlin"],
-      "because": "The source draws West Berlin on top of both German states."
+      "filled": true,
+      "because": "The source draws the German Democratic Republic with the hole that West Berlin had after the two sides exchanged land in 1972 and 1988."
     },
     "2692237": {
       "with": ["west-berlin"],

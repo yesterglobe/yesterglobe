@@ -1,4 +1,4 @@
-import type { AssetInfo } from '@atlas/format';
+import type { AssetInfo, Ground } from '@atlas/format';
 import type {
   ColorSpecification,
   ExpressionSpecification,
@@ -55,6 +55,9 @@ export function createStyle(
       'rivers-low': shape('basemap-rivers-low'),
       'rivers-high': shape('basemap-rivers-high'),
       seas: shape('basemap-seas'),
+      ground: empty,
+      gates: empty,
+      landmarks: empty,
       states: empty,
       towns: empty,
       marks: empty,
@@ -65,9 +68,11 @@ export function createStyle(
 }
 
 const SPLIT = 4.4;
+/** From here on only the ground of a scene is exact enough. */
+const COARSE = 10.7;
 
 /** Layers with names that step back where the interface has text of its own. */
-export const NAMES = ['label-people', 'label-state', 'town', 'unit', 'mark'];
+export const NAMES = ['label-people', 'label-state', 'landmark', 'town', 'unit', 'gate', 'mark'];
 const COVERED: ExpressionSpecification = ['boolean', ['feature-state', 'covered'], false];
 const unlessCovered = (opacity: number): ExpressionSpecification => ['case', COVERED, 0, opacity];
 
@@ -113,7 +118,13 @@ function layers(c: Colors): LayerSpecification[] {
       source: 'relief',
       paint: { 'color-relief-color': seaRamp(c) },
     },
-    { id: 'lake', type: 'fill', source: 'lakes', paint: { 'fill-color': c.shelf } },
+    {
+      id: 'lake',
+      type: 'fill',
+      source: 'lakes',
+      maxzoom: COARSE,
+      paint: { 'fill-color': c.shelf },
+    },
     {
       id: 'river',
       type: 'line',
@@ -131,6 +142,7 @@ function layers(c: Colors): LayerSpecification[] {
       type: 'line',
       source: 'rivers-high',
       minzoom: SPLIT,
+      maxzoom: COARSE,
       layout: { 'line-cap': 'round', 'line-join': 'round' },
       paint: {
         'line-color': c.river,
@@ -160,6 +172,7 @@ function layers(c: Colors): LayerSpecification[] {
       minzoom: SPLIT,
       paint: { 'line-color': c.coast, 'line-width': 0.9, 'line-opacity': 0.6 },
     },
+    ...ground(c),
     {
       id: 'label-sea',
       type: 'symbol',
@@ -237,6 +250,25 @@ function layers(c: Colors): LayerSpecification[] {
       },
     },
     {
+      id: 'landmark',
+      type: 'symbol',
+      source: 'landmarks',
+      minzoom: 10.8,
+      layout: {
+        'text-field': ['get', 'name'],
+        'text-font': [`${SERIF} Italic`, SERIF],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 11, 11.5, 14, 15],
+        'text-max-width': 8,
+        'text-padding': 3,
+      },
+      paint: {
+        'text-color': c.ink,
+        'text-opacity': unlessCovered(0.9),
+        'text-halo-color': 'rgba(8, 11, 15, 0.85)',
+        'text-halo-width': 1.5,
+      },
+    },
+    {
       id: 'town-dot',
       type: 'circle',
       source: 'towns',
@@ -291,6 +323,45 @@ function layers(c: Colors): LayerSpecification[] {
       },
     },
     {
+      id: 'gate',
+      type: 'symbol',
+      source: 'gates',
+      minzoom: 10.6,
+      layout: {
+        'text-field': [
+          'format',
+          ['get', 'name'],
+          {},
+          ['case', ['==', ['get', 'clock'], ''], '', ['concat', '\n', ['get', 'clock']]],
+          { 'font-scale': 1.15 },
+        ],
+        'text-font': [`${SANS} SemiBold`, SANS],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 10.6, 10.5, 14, 14],
+        'text-variable-anchor': ['left', 'right', 'top', 'bottom'],
+        'text-radial-offset': 1.1,
+        'text-justify': 'auto',
+        'text-max-width': 12,
+        'text-line-height': 1.2,
+        'text-padding': 2,
+        'symbol-sort-key': ['match', ['get', 'state'], 'open', 0, 'checked', 1, 2],
+      },
+      paint: {
+        'text-color': [
+          'match',
+          ['get', 'state'],
+          'open',
+          '#ffe2b0',
+          'checked',
+          '#f2b56b',
+          'rgba(233, 235, 230, 0.75)',
+        ],
+        'text-opacity': unlessCovered(1),
+        'text-halo-color': 'rgba(8, 11, 15, 0.92)',
+        'text-halo-width': 1.7,
+        'text-halo-blur': 0.6,
+      },
+    },
+    {
       id: 'mark',
       type: 'symbol',
       source: 'marks',
@@ -322,6 +393,103 @@ function layers(c: Colors): LayerSpecification[] {
       layout: { 'icon-image': 'room', 'icon-allow-overlap': true, 'icon-padding': 0 },
     },
   ];
+}
+
+/** Streets, water and walls of a scene. Invisible until there is one, see `paintGround`. */
+function ground(c: Colors): LayerSpecification[] {
+  const only = (what: Ground['what']): ExpressionSpecification => ['==', ['get', 'what'], what];
+  const width = (thin: number, wide: number): ExpressionSpecification => [
+    'interpolate',
+    ['exponential', 1.6],
+    ['zoom'],
+    10,
+    thin,
+    15,
+    wide,
+  ];
+  const round = { 'line-cap': 'round', 'line-join': 'round' } as const;
+  return [
+    {
+      id: 'night',
+      type: 'background',
+      paint: { 'background-color': '#04070f', 'background-opacity': 0 },
+    },
+    {
+      id: 'ground-water',
+      type: 'fill',
+      source: 'ground',
+      filter: only('water'),
+      paint: { 'fill-color': c.shelf, 'fill-opacity': 0 },
+    },
+    {
+      id: 'ground-street-glow',
+      type: 'line',
+      source: 'ground',
+      filter: only('street'),
+      layout: round,
+      paint: {
+        'line-color': '#e9b77a',
+        'line-width': width(3, 26),
+        'line-blur': width(3, 24),
+        'line-opacity': 0,
+      },
+    },
+    {
+      id: 'ground-street',
+      type: 'line',
+      source: 'ground',
+      filter: only('street'),
+      layout: round,
+      paint: { 'line-color': '#f0d2a4', 'line-width': width(0.4, 3), 'line-opacity': 0 },
+    },
+    {
+      id: 'ground-strip',
+      type: 'fill',
+      source: 'ground',
+      filter: only('strip'),
+      paint: { 'fill-color': '#0b0d10', 'fill-opacity': 0 },
+    },
+    {
+      id: 'ground-inner-wall',
+      type: 'line',
+      source: 'ground',
+      filter: only('inner-wall'),
+      layout: round,
+      paint: { 'line-color': '#b9bdba', 'line-width': width(0.5, 2.4), 'line-opacity': 0 },
+    },
+  ];
+}
+
+/** How strong each part of the ground is once it is there and close enough to be told apart. */
+type Opacity = 'fill-opacity' | 'line-opacity';
+const GROUND_PAINT: [string, Ground['what'], Opacity, strength: number][] = [
+  ['ground-water', 'water', 'fill-opacity', 0.92],
+  ['ground-street-glow', 'street', 'line-opacity', 0.2],
+  ['ground-street', 'street', 'line-opacity', 0.42],
+  ['ground-strip', 'strip', 'fill-opacity', 0.62],
+  ['ground-inner-wall', 'inner-wall', 'line-opacity', 0.7],
+];
+
+/** Near a scene the map knows day and night. At night the lamps in the streets are on. */
+export function paintGround(
+  map: MapLibre,
+  shown: Partial<Record<Ground['what'], number>>,
+  dark: number,
+): void {
+  const near = (full: number): ExpressionSpecification => [
+    'interpolate',
+    ['linear'],
+    ['zoom'],
+    9.8,
+    0,
+    11,
+    full,
+  ];
+  map.setPaintProperty('night', 'background-opacity', near(0.54 * dark));
+  for (const [layer, what, property, strength] of GROUND_PAINT) {
+    const lamps = what === 'street' ? 0.45 + 0.55 * dark : 1;
+    map.setPaintProperty(layer, property, near(strength * (shown[what] ?? 0) * lamps));
+  }
 }
 
 /** `s` is the size at zoom 0; it doubles with every level, like the ground does. */
@@ -401,11 +569,11 @@ export function paintEra(map: MapLibre, c: Colors): void {
   map.setPaintProperty('base', 'background-color', c.lowland);
   map.setPaintProperty('relief-land', 'color-relief-color', landRamp(c));
   map.setPaintProperty('relief-sea', 'color-relief-color', seaRamp(c));
-  for (const id of ['ocean-low', 'ocean-high', 'lake'])
+  for (const id of ['ocean-low', 'ocean-high', 'lake', 'ground-water'])
     map.setPaintProperty(id, 'fill-color', c.shelf);
   for (const id of ['river', 'river-high']) map.setPaintProperty(id, 'line-color', c.river);
   for (const id of ['coast-low', 'coast-high']) map.setPaintProperty(id, 'line-color', c.coast);
   map.setPaintProperty('label-sea', 'text-color', mixCss(c.river, c.coast, 0.45));
-  for (const id of ['label-people', 'label-state', 'town'])
+  for (const id of ['label-people', 'label-state', 'landmark', 'town'])
     map.setPaintProperty(id, 'text-color', c.ink);
 }

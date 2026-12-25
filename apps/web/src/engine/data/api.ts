@@ -1,5 +1,5 @@
 import type { Instant, parseSpan } from '@atlas/chronology';
-import type { AssetInfo, Manifest, RecordDetail, RecordSummary } from '@atlas/format';
+import type { AssetInfo, Manifest, RecordDetail, RecordSummary, SceneFile } from '@atlas/format';
 import { decodePack, type Pack } from '@atlas/format/pack';
 
 async function get(url: string, signal?: AbortSignal): Promise<Response> {
@@ -22,6 +22,9 @@ export const api = {
   },
   async pack<M>(asset: AssetInfo): Promise<Pack<M>> {
     return decodePack<M>(await (await get(asset.url)).arrayBuffer());
+  },
+  async scene(asset: AssetInfo): Promise<SceneFile> {
+    return (await get(asset.url)).json() as Promise<SceneFile>;
   },
   async window(from: Instant, to: Instant, salience: number): Promise<RecordSummary[]> {
     const body = await (await get(`/v1/records?from=${from}&to=${to}&salience=${salience}`)).json();

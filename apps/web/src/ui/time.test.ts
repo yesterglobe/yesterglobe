@@ -48,6 +48,43 @@ describe('scale', () => {
   });
 });
 
+describe('the scale of an evening', () => {
+  const start = parseDate('1989-11-09T18:00+01:00').earliest;
+  const labels = (hours: number, width: number) =>
+    ticks(start, start + hours / 24, width, 96, 'de').map(({ label }) => label);
+
+  it('shows full hours in Central European Time, and the date at midnight', () => {
+    expect(labels(8, 1000)).toEqual([
+      '18:00',
+      '19:00',
+      '20:00',
+      '21:00',
+      '22:00',
+      '23:00',
+      '10. Nov.',
+      '01:00',
+      '02:00',
+    ]);
+  });
+
+  it('shows parts of an hour where there is room, and fewer hours on a phone', () => {
+    expect(labels(1, 600)).toEqual(['18:00', '18:10', '18:20', '18:30', '18:40', '18:50', '19:00']);
+    expect(labels(8, 340)).toEqual(['18:00', '21:00', '10. Nov.']);
+  });
+
+  it('goes back to days as soon as there are enough of them', () => {
+    expect(ticks(start, start + 10, 1000, 96, 'de').some(({ label }) => label.includes(':'))).toBe(
+      false,
+    );
+  });
+});
+
+it('writes a moment into a link and reads it again', () => {
+  const t = parseDate('1989-11-09T23:30+01:00').earliest;
+  expect(toIso(t, true)).toBe('1989-11-09T22:30Z');
+  expect(parseDate(toIso(t, true)).earliest).toBeCloseTo(t, 6);
+});
+
 describe('dates of records', () => {
   it('never claims more than is known', () => {
     const { earliest, precision } = parseDate('0722');

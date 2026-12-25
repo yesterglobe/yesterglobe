@@ -1,7 +1,8 @@
-import type { Locale } from '@atlas/chronology';
+import { type Instant, type Locale, monthName, toCivil } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import type { ActiveRow, Entity } from './data/territories.ts';
 import { fromMercator } from './gl.ts';
+import type { GateLabel } from './layers/scene.ts';
 
 export interface StateLabel {
   at: [number, number];
@@ -93,3 +94,22 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
 
 const id = (entity: Entity) => `${entity.dataset} ${entity.key}`;
 const room = (s: number) => Math.log2(9.5 / s) - 0.5;
+
+/** Berlin, and most of the places with a scene so far, had this time. */
+const ZONE = 60;
+
+/** "23:30", "gegen 23:30", "9. Nov., 23:30" from the next evening on, or only the day. */
+export function gateClock(
+  { since, vague }: Pick<GateLabel, 'since' | 'vague'>,
+  now: Instant,
+  locale: Locale,
+): string {
+  const { month, day, hour, minute } = toCivil(since + ZONE / 1440 + 1e-6);
+  const name = monthName(month, locale, true);
+  const date = locale === 'de' ? `${day}. ${name}` : `${day} ${name}`;
+  if (vague === 'day') return date;
+  const two = (n: number) => String(n).padStart(2, '0');
+  const about = vague === 'about' ? { de: 'gegen ', en: 'about ' }[locale] : '';
+  const clock = `${about}${two(hour)}:${two(minute)}`;
+  return now - since < 0.6 ? clock : `${date}, ${clock}`;
+}

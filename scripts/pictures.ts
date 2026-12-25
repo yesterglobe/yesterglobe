@@ -25,6 +25,7 @@ interface Scene {
   center: [number, number];
   zoom: number;
   pitch?: number;
+  bearing?: number;
   names?: boolean;
   /** Shows ships, aircraft and marches on their way. */
   paths?: boolean;
@@ -37,8 +38,8 @@ interface Handle {
   setLayer(name: string, on: boolean): void;
   showcase(on: boolean): void;
   setInset(side: null): void;
+  place(view: object): void;
   map: {
-    jumpTo(view: object): void;
     setLayoutProperty(layer: string, name: string, value: string): void;
     areTilesLoaded(): boolean;
   };
@@ -220,6 +221,15 @@ const OREGON: Scene = {
   zoom: 2.1,
   paths: true,
 };
+/** Berlin at twenty past midnight, with all crossings open. */
+const BERLIN: Scene = {
+  t: fromCivil(1989, 11, 9) + 23.33 / 24,
+  span: 0.3,
+  center: [13.385, 52.519],
+  zoom: 12.7,
+  pitch: 56,
+  bearing: -20,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -342,6 +352,11 @@ const STORIES = {
     scene: HOLOCAUST,
     de: ['Der Holocaust', 'Vom ersten Gesetz bis heute'],
     en: ['The Holocaust', 'From the first law to today'],
+  },
+  'berlin-wall-the-night-it-opened': {
+    scene: BERLIN,
+    de: ['Die Nacht, in der die Mauer fiel', 'Berlin, 9. November 1989'],
+    en: ['The night the Wall fell', 'Berlin, 9 November 1989'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -517,6 +532,11 @@ function cards(): Map<string, Card> {
     title: l === 'de' ? 'Der Krieg im Atlantik' : 'The war in the Atlantic',
     line: l === 'de' ? 'Von Scapa Flow bis New York' : 'From Scapa Flow to New York',
   }));
+  both('topic-berlin-wall', (l) => ({
+    scene: BERLIN,
+    title: l === 'de' ? 'Die Berliner Mauer' : 'The Berlin Wall',
+    line: '1961–1990',
+  }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,
     title: l === 'de' ? 'Der Holocaust 1933–1945' : 'The Holocaust, 1933–1945',
@@ -584,7 +604,8 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
       for (const name of ['territories', 'fronts', 'marks', 'movements', 'weather'])
         atlas.setLayer(name, on.includes(name) || (name === 'movements' && s.paths === true));
       // Names on the map would be in one language only.
-      for (const id of ['label-sea', 'unit']) atlas.map.setLayoutProperty(id, 'visibility', 'none');
+      for (const id of ['label-sea', 'unit', 'gate', 'landmark'])
+        atlas.map.setLayoutProperty(id, 'visibility', 'none');
       for (const id of ['label-state', 'town'])
         atlas.map.setLayoutProperty(id, 'visibility', s.names ? 'visible' : 'none');
       const span = s.span ?? 36500;
@@ -592,11 +613,11 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
       atlas.clock.pause();
       atlas.clock.seek(s.t);
       const padding = { top: 0, bottom: 0, left: 0, right: 0 };
-      atlas.map.jumpTo({
+      atlas.place({
         center: s.center,
         zoom: s.zoom,
         pitch: s.pitch ?? 0,
-        bearing: 0,
+        bearing: s.bearing ?? 0,
         padding,
       });
     },

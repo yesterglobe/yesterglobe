@@ -96,6 +96,20 @@ function Body({ detail }: { detail: RecordDetail }) {
 
   return (
     <>
+      {record.components['x-scene'] !== undefined && (
+        <button
+          type="button"
+          className="solid play-scene"
+          onClick={() => {
+            atlas.stage(detail);
+            atlas.autoRate.set(true);
+            atlas.clock.play();
+          }}
+        >
+          <Icon name="play" />
+          {t.playScene}
+        </button>
+      )}
       <figure className="picture">
         {picture ? (
           <img

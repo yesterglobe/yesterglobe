@@ -85,6 +85,8 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'americas:eruption-of-mount-pelee': ['de'],
   'americas:founding-of-the-naacp': ['de'],
   'americas:maximilian': ['de', 'en'],
+  'event:building-of-the-berlin-wall': ['de', 'en'],
+  'event:fall-of-the-berlin-wall': ['de'],
   'americas:sinking-of-the-maine': ['en'],
   'americas:women-in-the-war-factories': ['de', 'en'],
   'milestone:columbus-landfall': ['de', 'en'],

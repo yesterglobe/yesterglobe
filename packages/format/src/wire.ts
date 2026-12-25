@@ -44,7 +44,7 @@ export type StoryVoice = Record<Locale, (string | null)[][]>;
 
 export interface AssetInfo {
   id: string;
-  type: 'territories' | 'front' | 'weather' | 'basemap';
+  type: 'territories' | 'front' | 'weather' | 'basemap' | 'scene';
   url: string;
   bytes: number;
   start: Instant | null;

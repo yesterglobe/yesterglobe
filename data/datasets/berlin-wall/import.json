@@ -1,0 +1,53 @@
+{
+  "layers": [
+    {
+      "what": "water",
+      "service": "https://gdi.berlin.de/services/wfs/gewaesserkarte",
+      "type": "gewaesserkarte:e_gew_gewaesser_fl",
+      "filter": "gewordng = '1. Ordnung'",
+      "toleranceDegrees": 0.00006,
+      "smallest": 0.000006,
+      "because": "As it is today. Rivers and canals of the first order had the same course in 1989."
+    },
+    {
+      "what": "street",
+      "service": "https://gdi.berlin.de/services/wfs/detailnetz",
+      "type": "detailnetz:c_strassenabschnitte",
+      "filter": "strassenklasse1 IN ('I','II') AND strassenklasse2 = 'STRA' AND verkehrsebene = 0",
+      "join": "strassenname",
+      "toleranceDegrees": 0.00006,
+      "smallest": 0.002,
+      "because": "Main streets as they are today, without motorways and tunnels, because many of these are younger than the Wall."
+    },
+    {
+      "what": "strip",
+      "service": "https://gdi.berlin.de/services/wfs/berlinermauer",
+      "type": "berlinermauer:d_grenzstreifen",
+      "toleranceDegrees": 0.00002,
+      "from": "1989-04-25",
+      "leaves": "1990-06-13",
+      "to": "1990-11-30",
+      "because": "Drawn by the city from aerial photographs taken on 25 April 1989. How wide it was before is another question."
+    },
+    {
+      "what": "inner-wall",
+      "service": "https://gdi.berlin.de/services/wfs/berlinermauer",
+      "type": "berlinermauer:b_hinterlandmauer",
+      "toleranceDegrees": 0.00002,
+      "from": "1989-04-25",
+      "leaves": "1990-06-13",
+      "to": "1990-11-30"
+    },
+    {
+      "what": "wall",
+      "service": "https://gdi.berlin.de/services/wfs/berlinermauer",
+      "type": "berlinermauer:a_grenzmauer",
+      "filter": "objekt = 'Vorderlandmauer'",
+      "toleranceDegrees": 0.00002,
+      "from": "1961-08-13",
+      "leaves": "1990-06-13",
+      "to": "1990-11-30",
+      "because": "Its course on 25 April 1989. Apart from a few exchanges of land it followed the border of 1961."
+    }
+  ]
+}

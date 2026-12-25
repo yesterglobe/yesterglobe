@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:opening-of-the-brandenburg-gate",
+  "kind": "event.politics",
+  "title": {
+    "de": "Das Brandenburger Tor geht auf",
+    "en": "The Brandenburg Gate opens"
+  },
+  "summary": {
+    "de": "Sechs Wochen nach der Nacht des Mauerfalls eröffnen Hans Modrow und Helmut Kohl am Tor einen Übergang.",
+    "en": "Six weeks after the night in which the Wall fell, Hans Modrow and Helmut Kohl open a crossing at the gate."
+  },
+  "time": {
+    "start": "1989-12-22"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.chronik-der-mauer.de/chronik/_year1989/_month12/?language=de&year=1989&month=12&moc=1",
+      "title": "Chronik der Mauer: 1989",
+      "locator": "22. Dezember"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.37778, 52.51639],
+      "name": {
+        "de": "Brandenburger Tor, Berlin",
+        "en": "Brandenburg Gate, Berlin"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "In der Nacht des 9. November hatten Menschen auf der breiten Mauer vor dem Tor getanzt. Ein Übergang war hier aber nicht.\n\nIn der Nacht zum 22. Dezember lösten Soldaten der DDR Teile aus der Mauer. Dann eröffneten der Ministerpräsident der DDR, Hans Modrow, und Bundeskanzler Helmut Kohl einen Übergang für Fußgänger. Zwei Tage später durften auch die Menschen aus dem Westen ohne Visum in die DDR.",
+        "en": "In the night of 9 November people had danced on the wide Wall in front of the gate. But there was no crossing here.\n\nIn the night to 22 December soldiers of the GDR took pieces out of the Wall. Then the prime minister of the GDR, Hans Modrow, and Chancellor Helmut Kohl opened a crossing for people on foot. Two days later people from the West could enter the GDR without a visa as well."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1989-1222-016, Berlin, Grenzöffnung Brandenburger Tor.jpg",
+        "caption": {
+          "de": "Soldaten der DDR lösen in der Nacht zum 22. Dezember 1989 Teile aus der Mauer vor dem Tor.",
+          "en": "Soldiers of the GDR take pieces out of the Wall in front of the gate in the night to 22 December 1989."
+        },
+        "credit": "Bundesarchiv, Bild 183-1989-1222-016 / Peer Grimm",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "event:fall-of-the-berlin-wall"
+      }
+    ]
+  }
+}
