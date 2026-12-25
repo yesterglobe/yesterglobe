@@ -212,6 +212,14 @@ const CIVIL_WAR: Scene = {
   zoom: 4.5,
   pitch: 25,
 };
+/** The voyage of the Oregon around South America, for want of a canal. */
+const OREGON: Scene = {
+  t: fromCivil(1898, 5, 20),
+  span: 160,
+  center: [-80, 6],
+  zoom: 2.1,
+  paths: true,
+};
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
@@ -239,6 +247,11 @@ const STORIES = {
     scene: CIVIL_WAR,
     de: ['Der Krieg um die Sklaverei', '1857–1877'],
     en: ['The war over slavery', '1857–1877'],
+  },
+  'americas-freedom-and-power': {
+    scene: OREGON,
+    de: ['Amerika zwischen Freiheit und Macht', '1877–1945'],
+    en: ['The Americas between freedom and power', '1877–1945'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -402,6 +415,11 @@ function cards(): Map<string, Card> {
     scene: CIVIL_WAR,
     title: l === 'de' ? 'Amerika 1857 bis 1877' : 'The Americas 1857 to 1877',
     line: l === 'de' ? 'Der Bürgerkrieg und seine Folgen' : 'The Civil War and what followed',
+  }));
+  both('topic-americas-to-1945', (l) => ({
+    scene: OREGON,
+    title: l === 'de' ? 'Amerika 1877 bis 1945' : 'The Americas 1877 to 1945',
+    line: l === 'de' ? 'Land, Arbeit und Rechte' : 'Land, work and rights',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

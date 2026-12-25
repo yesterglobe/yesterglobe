@@ -26,9 +26,10 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       the last submarines. The land that partisans held in the mountains of Bosnia, Greece and northern Italy is
       still missing on the map. China has a front by day only for 1944. Before that the yearly borders show the
       land that Japan held there only roughly
-- [ ] **The history of the Americas**. Told in four parts until 1877: before and after Columbus until 1600, the
-      colonies, the slave trade and independence until 1783, the way west until 1860, and the Civil War with its
-      fronts and what came after it. The time since then is still missing
+- [ ] **The history of the Americas**. Told in five parts until 1945: before and after Columbus until 1600, the
+      colonies, the slave trade and independence until 1783, the way west until 1860, the Civil War with its
+      fronts and what came after it, and the time from 1877 to 1945 between Alaska and Tierra del Fuego. The time
+      since then is still missing
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in

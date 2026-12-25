@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:halifax-explosion",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Explosion von Halifax",
+    "en": "The Halifax explosion"
+  },
+  "summary": {
+    "de": "Im Hafen stoßen zwei Schiffe zusammen, eines ist voller Sprengstoff. Ein Teil der Stadt verschwindet, fast 2.000 Menschen sterben.",
+    "en": "Two ships collide in the harbour, one of them full of explosives. Part of the city disappears, almost 2,000 people die."
+  },
+  "time": "1917-12-06",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q502073",
+    "wikipedia": {
+      "de": "Halifax-Explosion",
+      "en": "Halifax Explosion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Halifax_Explosion",
+      "title": "Wikipedia (en): Halifax Explosion"
+    },
+    {
+      "url": "https://parks.canada.ca/culture/designation/evenement-event/halifax-explosion",
+      "title": "Parks Canada: Halifax Explosion National Historic Event",
+      "locator": "Twenty minutes of fire, the wave, some 2,000 dead, injuries to eyes"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-63.591, 44.6696],
+      "name": {
+        "de": "Halifax",
+        "en": "Halifax"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Mont-Blanc aus Frankreich wollte zum Geleitzug nach Europa. Nach dem Zusammenstoß mit der norwegischen Imo brannte sie zwanzig Minuten lang. Viele Leute standen an den Fenstern und sahen zu, als sie explodierte. Tausende wurden verletzt, viele an den Augen.\n\nDer Eisenbahner Vince Coleman hätte fliehen können. Er blieb am Telegrafen, um einen Zug voller Menschen zu warnen, und starb.\n\nEine Welle löschte am anderen Ufer eine Siedlung der Mi’kmaq aus. Eine größere Explosion hatten Menschen bis dahin nie ausgelöst.",
+        "en": "The Mont-Blanc from France wanted to join the convoy to Europe. After the collision with the Norwegian Imo she burned for twenty minutes. Many people stood at their windows and watched when she exploded. Thousands were injured, many in the eyes.\n\nThe railwayman Vince Coleman could have fled. He stayed at the telegraph to warn a train full of people, and died.\n\nOn the other shore a wave wiped out a settlement of the Mi’kmaq. Until then humans had never caused a bigger explosion."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Halifax Explosion blast cloud restored.jpg",
+        "caption": {
+          "de": "Die Wolke über Halifax, 6. Dezember 1917.",
+          "en": "The cloud over Halifax, 6 December 1917."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Halifax Explosion - harbour view - restored.jpg",
+        "caption": {
+          "de": "Blick über die zerstörte Stadt zum Hafen, Dezember 1917.",
+          "en": "View across the destroyed town to the harbour, December 1917."
+        },
+        "credit": "William James",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1782
+      }
+    ]
+  }
+}

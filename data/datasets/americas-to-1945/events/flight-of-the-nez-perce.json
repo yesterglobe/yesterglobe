@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:flight-of-the-nez-perce",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Flucht der Nez Perce",
+    "en": "The flight of the Nez Perce"
+  },
+  "summary": {
+    "de": "Etwa 750 Menschen fliehen vier Monate lang vor der Armee, quer durch die Rocky Mountains. 60 Kilometer vor Kanada werden sie eingeholt.",
+    "en": "About 750 people flee from the army for four months, right across the Rocky Mountains. 60 kilometres short of Canada they are caught."
+  },
+  "time": {
+    "start": "1877-06-14",
+    "end": "1877-10-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1456086",
+    "wikipedia": {
+      "de": "Nez-Percé-Krieg",
+      "en": "Nez Perce War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nez_Perce_War",
+      "title": "Wikipedia (en): Nez Perce War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chief_Joseph",
+      "title": "Wikipedia (en): Chief Joseph"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-109.2114, 48.3775],
+      "name": {
+        "de": "Bear Paw, Montana",
+        "en": "Bear Paw, Montana"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:nez-perce",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Vertrag von 1855 hatte den Nez Perce ihr Land im Nordwesten zugesichert. 1863 nahm die Regierung ihnen neun Zehntel davon. Wer nicht unterschrieben hatte, blieb trotzdem. 1877 sollten auch sie ins Reservat.\n\nNach den ersten Kämpfen zogen sie mit Kindern, Alten und Pferden nach Osten und dann nach Norden, zu den Lakota, die schon in Kanada waren. Fünf Tage dauerte die letzte Schlacht. Am 5. Oktober ergab sich Joseph mit etwa 400 Menschen. Einige entkamen über die Grenze.\n\nMan hatte ihnen die Heimkehr versprochen. Stattdessen brachte man sie in ungeheizten Eisenbahnwagen nach Kansas und später nach Oklahoma, wo viele an Krankheiten starben.",
+        "en": "A treaty of 1855 had guaranteed the Nez Perce their land in the north-west. In 1863 the government took nine tenths of it away. Those who had not signed stayed all the same. In 1877 they too were to go to the reservation.\n\nAfter the first fights they moved east with children, old people and horses and then north, towards the Lakota who were already in Canada. The last battle lasted five days. On 5 October Joseph surrendered with about 400 people. Some escaped across the border.\n\nThey had been promised that they could go home. Instead they were taken to Kansas in unheated railway wagons and later to Oklahoma, where many died of diseases."
+      },
+      "significance": {
+        "de": "Joseph durfte nie in sein Tal zurück. Er starb 1904 im Reservat Colville.",
+        "en": "Joseph was never allowed to return to his valley. He died in 1904 on the Colville Reservation."
+      },
+      "note": {
+        "de": "Berühmt ist seine Rede bei der Übergabe. Ob er sie so gehalten hat, ist umstritten.",
+        "en": "His speech at the surrender is famous. Whether he gave it like that is disputed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Chief Joseph-3 weeks after surrender-Oct.1877.jpg",
+        "caption": {
+          "de": "Häuptling Joseph drei Wochen nach der Kapitulation, Oktober 1877.",
+          "en": "Chief Joseph three weeks after the surrender, October 1877."
+        },
+        "credit": "John Hale Fouch",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:nez-perce",
+        "low": 103,
+        "high": 133,
+        "note": {
+          "de": "Auch Frauen und Kinder.",
+          "en": "Women and children too."
+        }
+      }
+    ]
+  }
+}

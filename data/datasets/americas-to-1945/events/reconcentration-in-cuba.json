@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:reconcentration-in-cuba",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Lager auf Kuba",
+    "en": "Camps in Cuba"
+  },
+  "summary": {
+    "de": "Spaniens General Weyler treibt die Landbevölkerung in bewachte Städte. Mindestens 170.000 Menschen sterben an Hunger und Krankheit.",
+    "en": "Spain’s General Weyler drives the country people into guarded towns. At least 170,000 people die of hunger and disease."
+  },
+  "time": {
+    "start": "1896-10-21",
+    "end": "1898"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q111942905",
+    "wikipedia": {
+      "de": "Reconcentración",
+      "en": "Reconcentration policy"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reconcentration_policy",
+      "title": "Wikipedia (en): Reconcentration policy"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cuban_War_of_Independence",
+      "title": "Wikipedia (en): Cuban War of Independence"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-82.3666, 23.1136],
+      "name": {
+        "de": "Kuba",
+        "en": "Cuba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spain",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:cuba",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Bauern sollten die Aufständischen nicht mehr mit Essen versorgen. Am 21. Oktober 1896 bekamen sie acht Tage Zeit, in befestigte Orte zu ziehen. Wer draußen blieb, galt als Feind und konnte getötet werden.\n\nIn den Lagern gab es zu wenig Nahrung, kaum Ärzte und keine Toiletten. Bis 1898 lebte ein Drittel aller Kubaner dort. Mindestens jeder zehnte Mensch auf der Insel starb.\n\nAls Weyler abberufen wurde, war es für viele zu spät. In den USA wuchs der Zorn auf Spanien.",
+        "en": "The farmers were no longer to supply the rebels with food. On 21 October 1896 they were given eight days to move to fortified places. Whoever stayed outside counted as an enemy and could be killed.\n\nIn the camps there was too little food, hardly any doctors and no toilets. By 1898 a third of all Cubans lived there. At least one in ten people on the island died.\n\nWhen Weyler was recalled, it was too late for many. In the United States anger at Spain was growing."
+      },
+      "significance": {
+        "de": "Diese Lager gelten als die ersten Konzentrationslager der neueren Geschichte.",
+        "en": "These camps are seen as the first concentration camps of modern history."
+      },
+      "note": {
+        "de": "Manche Schätzungen nennen mehr als 400.000 Tote.",
+        "en": "Some estimates give more than 400,000 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "1896-03-28, Blanco y Negro, El general Weyler y las autoridades de La Habana.jpg",
+        "caption": {
+          "de": "General Valeriano Weyler (Mitte) und die Behörden von Havanna am Tag seiner Ankunft, 1896.",
+          "en": "General Valeriano Weyler (centre) and the authorities of Havana on the day of his arrival, 1896."
+        },
+        "credit": "José Gómez de la Carrera",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:cuba",
+        "low": 170000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

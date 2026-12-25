@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:wounded-knee",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Wounded Knee",
+    "en": "The massacre of Wounded Knee"
+  },
+  "summary": {
+    "de": "Soldaten umstellen ein Lager der Lakota und wollen ihre Gewehre. Ein Schuss fällt, dann töten sie Männer, Frauen und Kinder.",
+    "en": "Soldiers surround a camp of the Lakota and want their rifles. A shot is fired, then they kill men, women and children."
+  },
+  "time": "1890-12-29",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q108413",
+    "wikipedia": {
+      "de": "Massaker von Wounded Knee",
+      "en": "Wounded Knee Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wounded_Knee_Massacre",
+      "title": "Wikipedia (en): Wounded Knee Massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sitting_Bull",
+      "title": "Wikipedia (en): Sitting Bull"
+    },
+    {
+      "url": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtID=3&psid=1101",
+      "title": "Digital History, University of Houston: Wounded Knee",
+      "locator": "Annotation: 29 December 1890, a shot while the soldiers disarm the camp, 146 to about 300 dead"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-102.3644, 43.1428],
+      "name": {
+        "de": "Wounded Knee, South Dakota",
+        "en": "Wounded Knee, South Dakota"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:lakota",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwei Wochen zuvor hatten Polizisten Sitting Bull getötet, als sie ihn verhaften wollten. Eine Gruppe von 350 Lakota unter Spotted Elk zog zum Reservat Pine Ridge. 230 von ihnen waren Frauen und Kinder. Die Armee hielt sie auf und stellte vier Schnellfeuerkanonen um das Lager.\n\nAm Morgen des 29. Dezember 1890 nahmen Soldaten den Männern die Waffen ab. Einer wollte sein Gewehr nicht hergeben, es ging los. Darauf feuerten die Soldaten von allen Seiten, auch auf die Fliehenden.\n\nNach einem Schneesturm fand man die Toten gefroren und legte sie in ein Massengrab. Vier Säuglinge lebten noch, in den Tüchern ihrer toten Mütter. Neunzehn Soldaten bekamen dafür den höchsten Orden des Landes.",
+        "en": "Two weeks earlier policemen had killed Sitting Bull when they wanted to arrest him. A group of 350 Lakota under Spotted Elk was moving to the Pine Ridge reservation. 230 of them were women and children. The army stopped them and placed four rapid-firing guns around the camp.\n\nOn the morning of 29 December 1890 soldiers took the men’s weapons away. One did not want to give up his rifle, and it went off. Then the soldiers fired from all sides, at those who fled as well.\n\nAfter a blizzard the dead were found frozen and laid in a mass grave. Four infants were still alive, in the shawls of their dead mothers. Nineteen soldiers received the highest medal of the country for it."
+      },
+      "significance": {
+        "de": "Damit endeten die Kriege der USA gegen die Völker der Prärie.",
+        "en": "With this the wars of the United States against the peoples of the plains ended."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sitting Bull by D F Barry ca 1883 Dakota Territory.jpg",
+        "caption": {
+          "de": "Sitting Bull, um 1883. Zwei Wochen vor dem Massaker wurde er erschossen.",
+          "en": "Sitting Bull, around 1883. He was shot dead two weeks before the massacre."
+        },
+        "credit": "David F. Barry",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Portrait of General L. W. Colby of Nebraska State Troops Holding Baby Girl, Zintkala Nuni (Little Lost Bird), Found On Wounded Knee Battlefield, South Dakota, 1890 n.d.jpg",
+        "caption": {
+          "de": "Zintkala Nuni überlebte in den Armen ihrer toten Mutter. General Colby nahm das Mädchen wie eine Beute mit.",
+          "en": "Zintkala Nuni survived in the arms of her dead mother. General Colby took the girl with him like booty."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:lakota",
+        "low": 250,
+        "high": 300,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

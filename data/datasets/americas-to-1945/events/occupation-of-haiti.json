@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:occupation-of-haiti",
+  "kind": "event.war",
+  "title": {
+    "de": "Die USA besetzen Haiti",
+    "en": "The United States occupies Haiti"
+  },
+  "summary": {
+    "de": "Marineinfanteristen landen in Port-au-Prince und bleiben 19 Jahre. Wer sich wehrt, wird verfolgt, viele müssen Straßen bauen.",
+    "en": "Marines land in Port-au-Prince and stay for 19 years. Those who resist are hunted, and many are forced to build roads."
+  },
+  "time": {
+    "start": "1915-07-28",
+    "end": "1934-08-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3298759",
+    "wikipedia": {
+      "de": "Amerikanische Besetzung Haitis",
+      "en": "United States occupation of Haiti"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti",
+      "title": "Wikipedia (en): United States occupation of Haiti"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1914-1920/haiti",
+      "title": "U.S. Department of State, Office of the Historian: U.S. Invasion and Occupation of Haiti, 1915–34"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_the_Dominican_Republic_(1916–1924)",
+      "title": "Wikipedia (en): United States occupation of the Dominican Republic (1916–1924)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-72.3388, 18.5392],
+      "name": {
+        "de": "Port-au-Prince",
+        "en": "Port-au-Prince"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:haiti",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Haiti stürzte eine Regierung nach der anderen, zuletzt tötete eine Menge den Präsidenten. Banken aus New York drängten auf ein Eingreifen. Die USA übernahmen Zoll, Bank und Polizei und schrieben eine Verfassung, nach der auch Ausländer Land kaufen durften.\n\nBauern wurden zum Straßenbau gezwungen, manche in Fesseln. Unter Charlemagne Péralte erhoben sich Tausende. 1919 wurde er erschossen.\n\nMehrere Tausend Haitianer starben. Auch die Dominikanische Republik nebenan war von 1916 bis 1924 besetzt.",
+        "en": "In Haiti one government after another fell, and in the end a crowd killed the president. Banks from New York pressed for action. The United States took over customs, bank and police and wrote a constitution under which foreigners too could buy land.\n\nFarmers were forced to build roads, some of them in chains. Under Charlemagne Péralte thousands rose up. In 1919 he was shot.\n\nSeveral thousand Haitians died. The Dominican Republic next door was occupied as well, from 1916 to 1924."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marines' base in Cap-Haïtien.jpg",
+        "caption": {
+          "de": "Das Lager der Marineinfanterie in Cap-Haïtien, 1920er Jahre.",
+          "en": "The camp of the Marines in Cap-Haïtien, 1920s."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Merced Sun-Star - Killing of Haitians is Admitted.jpg",
+        "caption": {
+          "de": "Eine Zeitung in Kalifornien meldet 1921, dass ein Offizier das Töten von Haitianern zugibt.",
+          "en": "In 1921 a newspaper in California reports that an officer admits the killing of Haitians."
+        },
+        "credit": "Merced Sun-Star",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:haiti",
+        "low": 3250,
+        "high": 15000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

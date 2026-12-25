@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:parsley-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Petersilien-Massaker",
+    "en": "The Parsley Massacre"
+  },
+  "summary": {
+    "de": "Der Diktator Rafael Trujillo lässt an der Grenze zu Haiti Tausende ermorden. Ein einziges Wort soll zeigen, wer Haitianer ist.",
+    "en": "The dictator Rafael Trujillo has thousands murdered on the border with Haiti. A single word is supposed to show who is Haitian."
+  },
+  "time": {
+    "start": "1937-10-02",
+    "end": "1937-10-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q124693",
+    "wikipedia": {
+      "de": "Petersilienmassaker",
+      "en": "Parsley massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Parsley_massacre",
+      "title": "Wikipedia (en): Parsley massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-71.7083, 19.5486],
+      "name": {
+        "de": "Dajabón, Dominikanische Republik",
+        "en": "Dajabón, Dominican Republic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:dominican-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:haiti",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Generationen lebten an der Grenze Menschen beider Länder zusammen. Trujillo hetzte gegen Haitianer und wollte sie loswerden. Im Oktober 1937 zogen Soldaten mit Macheten durch die Dörfer.\n\nEs heißt, sie hielten den Leuten Petersilie hin und ließen sie das spanische Wort sagen: perejil. Wer das R nicht richtig rollte, starb. Viele wurden im Grenzfluss getötet, als sie fliehen wollten.\n\nDie Dominikanische Republik zahlte Haiti 525.000 Dollar, etwa 30 für jeden Toten. Die Überlebenden sahen davon fast nichts.",
+        "en": "For generations people of both countries had lived together at the border. Trujillo stirred up hatred against Haitians and wanted to be rid of them. In October 1937 soldiers with machetes went through the villages.\n\nIt is said that they held up parsley and made people say the Spanish word: perejil. Those who did not roll the R properly died. Many were killed in the border river as they tried to flee.\n\nThe Dominican Republic paid Haiti 525,000 dollars, about 30 for each of the dead. The survivors saw almost nothing of it."
+      },
+      "note": {
+        "de": "Die Zahl der Toten ist umstritten. Schätzungen reichen von 14.000 bis 40.000, viele Forscher nennen etwa 20.000.",
+        "en": "The number of the dead is disputed. Estimates range from 14,000 to 40,000, and many researchers name about 20,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rafael Trujillo 1933.jpg",
+        "caption": {
+          "de": "Rafael Trujillo auf einer Briefmarke von 1933.",
+          "en": "Rafael Trujillo on a stamp from 1933."
+        },
+        "credit": "Dominican Republic",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:haiti",
+        "best": 20000,
+        "low": 14000,
+        "high": 40000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

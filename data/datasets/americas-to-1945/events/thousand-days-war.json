@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:thousand-days-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg der Tausend Tage",
+    "en": "The Thousand Days’ War"
+  },
+  "summary": {
+    "de": "In Kolumbien kämpfen Liberale und Konservative drei Jahre lang. Danach ist das Land so schwach, dass es Panama verliert.",
+    "en": "In Colombia liberals and conservatives fight for three years. After that the country is so weak that it loses Panama."
+  },
+  "time": {
+    "start": "1899-10-17",
+    "end": "1902-11-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q43378",
+    "wikipedia": {
+      "de": "Krieg der Tausend Tage",
+      "en": "Thousand Days' War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thousand_Days'_War",
+      "title": "Wikipedia (en): Thousand Days' War"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Krieg_der_Tausend_Tage",
+      "title": "Wikipedia (de): Krieg der Tausend Tage"
+    },
+    {
+      "url": "https://es.wikipedia.org/wiki/Guerra_de_los_Mil_Días",
+      "title": "Wikipedia (es): Guerra de los Mil Días"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-73.12, 7.12],
+      "name": {
+        "de": "Santander, Kolumbien",
+        "en": "Santander, Colombia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:colombia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Regierung schloss die Liberalen von der Macht aus. Dazu kam, dass der Preis für Kaffee fiel, von dem viele lebten.\n\nAuch Kinder kämpften mit. Etwa 100.000 Menschen kamen um, durch Kämpfe, Hunger und Krankheiten.\n\nDen letzten Frieden schlossen beide Seiten auf einem Kriegsschiff der USA vor Panama. Ein Jahr später gehörte Panama nicht mehr zu Kolumbien.",
+        "en": "The government shut the liberals out of power. On top of that the price of coffee fell, from which many people lived.\n\nChildren fought as well. About 100,000 people died, through fighting, hunger and diseases.\n\nBoth sides made the last peace on a warship of the United States off Panama. A year later Panama no longer belonged to Colombia."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Soldados Marchando.jpeg",
+        "caption": {
+          "de": "Soldaten im Krieg der Tausend Tage. Gemälde, um 1900.",
+          "en": "Soldiers in the Thousand Days’ War. Painting, around 1900."
+        },
+        "credit": "Eladio Rubio",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 100000,
+        "high": 180000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

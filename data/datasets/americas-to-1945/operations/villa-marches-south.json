@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:villa-marches-south",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pancho Villas Division des Nordens",
+    "en": "Pancho Villa’s Division of the North"
+  },
+  "summary": {
+    "de": "Mit Eisenbahnzügen und Reitern zieht Villa von Chihuahua bis nach Mexiko-Stadt. Bei Celaya verliert er gegen Obregón.",
+    "en": "With trains and horsemen Villa moves from Chihuahua as far as Mexico City. At Celaya he loses to Obregón."
+  },
+  "time": {
+    "start": "1914-03-16",
+    "end": "1915-04-16"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/División_del_Norte",
+      "title": "Wikipedia (en): División del Norte"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+      "title": "Wikipedia (en): Battle of Zacatecas (1914)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Celaya",
+      "title": "Wikipedia (en): Battle of Celaya"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:mexico",
+      "means": "army",
+      "path": [
+        {
+          "t": "1914-03-16",
+          "at": [-106.08, 28.64],
+          "place": "Chihuahua",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/División_del_Norte",
+              "title": "Wikipedia (en): División del Norte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1914-04-02",
+          "at": [-103.41, 25.54],
+          "place": "Torreón",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/División_del_Norte",
+              "title": "Wikipedia (en): División del Norte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1914-06-23",
+          "at": [-102.57, 22.77],
+          "place": "Zacatecas",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+              "title": "Wikipedia (en): Battle of Zacatecas (1914)"
+            }
+          ]
+        },
+        {
+          "t": "1914-12-04",
+          "at": [-99.1, 19.26],
+          "place": "Xochimilco",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/División_del_Norte",
+              "title": "Wikipedia (en): División del Norte"
+            }
+          ]
+        },
+        {
+          "t": "1914-12-06",
+          "at": [-99.13, 19.43],
+          "place": "Mexico City",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/División_del_Norte",
+              "title": "Wikipedia (en): División del Norte"
+            }
+          ]
+        },
+        {
+          "t": "1915-04-06",
+          "at": [-100.81, 20.53],
+          "place": "Celaya",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Celaya",
+              "title": "Wikipedia (en): Battle of Celaya"
+            }
+          ]
+        },
+        {
+          "t": "1915-04-16",
+          "at": [-100.81, 20.53],
+          "place": "Celaya",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Celaya",
+              "title": "Wikipedia (en): Battle of Celaya"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:mexican-revolution"
+      }
+    ]
+  }
+}

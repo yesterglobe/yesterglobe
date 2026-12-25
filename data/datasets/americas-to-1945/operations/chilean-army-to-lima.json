@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:chilean-army-to-lima",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Chiles Armee zieht nach Lima",
+    "en": "Chile’s army goes to Lima"
+  },
+  "summary": {
+    "de": "Schiffe bringen mehr als 20.000 Mann die Küste hinauf. Nach zwei Schlachten vor der Stadt fällt die Hauptstadt Perus.",
+    "en": "Ships take more than 20,000 men up the coast. After two battles outside the city the capital of Peru falls."
+  },
+  "time": {
+    "start": "1880-11-10",
+    "end": "1881-01-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+      "title": "Wikipedia (en): Lima campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+      "title": "Wikipedia (en): War of the Pacific"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:chile",
+      "means": "army",
+      "path": [
+        {
+          "t": "1880-11-10",
+          "at": [-70.35, -18.48],
+          "place": "Arica",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1880-11-16",
+          "at": [-73.5, -16.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1880-11-20",
+          "at": [-76.25, -13.72],
+          "place": "Pisco",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ]
+        },
+        {
+          "t": "1880-12-13",
+          "at": [-76.2, -13.6],
+          "place": "Pisco",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1880-12-22",
+          "at": [-76.8, -12.55],
+          "place": "Curayacu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ]
+        },
+        {
+          "t": "1880-12-25",
+          "at": [-76.87, -12.27],
+          "place": "Lurín",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ]
+        },
+        {
+          "t": "1881-01-13",
+          "at": [-77.0, -12.16],
+          "place": "San Juan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ]
+        },
+        {
+          "t": "1881-01-17",
+          "at": [-77.03, -12.05],
+          "place": "Lima",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lima_campaign",
+              "title": "Wikipedia (en): Lima campaign"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:war-of-the-pacific"
+      }
+    ]
+  }
+}

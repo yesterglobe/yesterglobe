@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:sinking-of-the-maine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Explosion der Maine",
+    "en": "The explosion of the Maine"
+  },
+  "summary": {
+    "de": "Ein Kriegsschiff der USA fliegt im Hafen von Havanna in die Luft. Zeitungen geben Spanien die Schuld, ohne einen Beweis.",
+    "en": "A warship of the United States blows up in the harbour of Havana. Newspapers blame Spain, without any proof."
+  },
+  "time": "1898-02-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q671602",
+    "wikipedia": {
+      "de": "Maine (Schiff, 1895)",
+      "en": "USS Maine (1890)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Maine_(1889)",
+      "title": "Wikipedia (en): USS Maine (1889)"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+      "title": "U.S. Department of State, Office of the Historian: The Spanish-American War, 1898"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-82.3331, 23.1356],
+      "name": {
+        "de": "Havanna",
+        "en": "Havana"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Maine sollte Bürger der USA in Kuba schützen. Am Abend des 15. Februar 1898 explodierte ihre Munition. 268 Männer starben, drei Viertel der Besatzung.\n\nEine Untersuchung der Marine meinte 1898, eine Mine sei schuld gewesen. Viel spricht heute für ein Feuer in einem Kohlenbunker des Schiffes selbst.\n\nZeitungen riefen zum Krieg. Zwei Monate später war er da.",
+        "en": "The Maine was to protect citizens of the United States in Cuba. On the evening of 15 February 1898 her ammunition exploded. 268 men died, three quarters of the crew.\n\nIn 1898 an inquiry of the navy thought that a mine was to blame. Today much points to a fire in a coal bunker of the ship itself.\n\nNewspapers called for war. Two months later it had come."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Wreck of the U.S.S. Maine, ca. 1898 - NARA - 512929.jpg",
+        "caption": {
+          "de": "Das Wrack der Maine im Hafen von Havanna, 1898.",
+          "en": "The wreck of the Maine in Havana harbour, 1898."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "18980216 Blown Up By Spain - USS Maine - The Evening Times (Washington, D.C.).jpg",
+        "caption": {
+          "de": "„Von Spanien in die Luft gesprengt“, meldet eine Zeitung am nächsten Tag. Beweise gab es nie.",
+          "en": "“Blown up by Spain”, a newspaper reports the next day. There was never any proof."
+        },
+        "credit": "The Evening Times",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 268
+      }
+    ]
+  }
+}

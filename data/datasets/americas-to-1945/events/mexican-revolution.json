@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:mexican-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Die Mexikanische Revolution",
+    "en": "The Mexican Revolution"
+  },
+  "summary": {
+    "de": "Porfirio Díaz regiert seit Jahrzehnten. Francisco Madero ruft zum Aufstand auf, und zehn Jahre lang kommt Mexiko nicht zur Ruhe.",
+    "en": "Porfirio Díaz has ruled for decades. Francisco Madero calls for a rising, and for ten years Mexico finds no peace."
+  },
+  "time": {
+    "start": "1910-11-20",
+    "end": "1920-12-01"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q214426",
+    "wikipedia": {
+      "de": "Mexikanische Revolution",
+      "en": "Mexican Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+      "title": "Wikipedia (en): Mexican Revolution"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+      "title": "Wikipedia (en): Francisco I. Madero"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-106.0691, 28.6353],
+      "name": {
+        "de": "Chihuahua, Mexiko",
+        "en": "Chihuahua, Mexico"
+      },
+      "radiusKm": 700
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Unter Díaz bekam Mexiko Eisenbahnen und Fabriken, aber das Land gehörte immer weniger Familien. Als Madero bei der Wahl 1910 gegen ihn antrat, ließ Díaz ihn verhaften. Madero floh nach Texas und rief zum Aufstand auf.\n\nIm Norden folgten ihm Männer wie Pancho Villa, im Süden Bauern um Emiliano Zapata. Im Mai 1911 ging Díaz ins Exil.\n\nDanach kämpften die Sieger gegeneinander. Etwa eine Million Menschen kam um, die meisten waren keine Soldaten. Viele flohen in die USA.",
+        "en": "Under Díaz Mexico got railways and factories, but the land belonged to fewer and fewer families. When Madero stood against him in the election of 1910, Díaz had him arrested. Madero fled to Texas and called for a rising.\n\nIn the north men like Pancho Villa followed him, in the south farmers around Emiliano Zapata. In May 1911 Díaz went into exile.\n\nAfter that the victors fought each other. About a million people were killed, most of whom were not soldiers. Many fled to the United States."
+      },
+      "significance": {
+        "de": "Sie war die erste große Revolution des 20. Jahrhunderts, in der es um Land für die Bauern ging.",
+        "en": "It was the first great revolution of the 20th century that was about land for the farmers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gral. Urbina, Gral. Villa, Gral. Emiliano Zapata. Mexico. 12-6-14 (29803803913).jpg",
+        "caption": {
+          "de": "Pancho Villa auf dem Stuhl des Präsidenten, neben ihm Emiliano Zapata mit dem großen Hut, Mexiko-Stadt, 6. Dezember 1914.",
+          "en": "Pancho Villa on the president’s chair, beside him Emiliano Zapata with the big hat, Mexico City, 6 December 1914."
+        },
+        "credit": "Unknown",
+        "license": "No restrictions"
+      },
+      {
+        "type": "image",
+        "commons": "Francisco I Madero campaigning.jpg",
+        "caption": {
+          "de": "Francisco Madero im Wahlkampf, 1910.",
+          "en": "Francisco Madero on the campaign trail, 1910."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

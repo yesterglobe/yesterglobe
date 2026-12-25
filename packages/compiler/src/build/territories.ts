@@ -326,17 +326,16 @@ async function readNames(folder: string): Promise<Record<string, Record<string, 
  * A source that knows only years shows for all of 1941 what was true after the spring. Here
  * stands the day from which its picture of a year holds. Until then the year before stays.
  * With `only` this is true for these states alone, by the name in the source. A day in a later
- * year skips a picture that is wrong.
+ * year skips a picture that is wrong. Several days for one year stand in a list, the first that
+ * fits a state counts.
  */
-const Years = z.record(
-  z.string().regex(/^-?\d+$/),
-  z.object({
-    from: z.string(),
-    only: z.array(z.string()).optional(),
-    because: z.string(),
-    source: z.url(),
-  }),
-);
+const Year = z.object({
+  from: z.string(),
+  only: z.array(z.string()).optional(),
+  because: z.string(),
+  source: z.url(),
+});
+const Years = z.record(z.string().regex(/^-?\d+$/), z.union([Year, z.array(Year)]));
 export type Years = z.infer<typeof Years>;
 
 async function readYears(folder: string): Promise<Years> {
@@ -406,9 +405,8 @@ export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): Row
   };
   if (p.Name.startsWith('(')) return null;
   const begin = (year: number) => {
-    const known = years[year];
-    if (!known || (known.only && !known.only.includes(p.Name))) return fromCivil(year);
-    return parseDate(known.from).earliest;
+    const known = [years[year] ?? []].flat().find(({ only }) => !only || only.includes(p.Name));
+    return known ? parseDate(known.from).earliest : fromCivil(year);
   };
   const astronomical = (year: number) => (year < 0 ? year + 1 : year);
   const from = begin(astronomical(p.FromYear));

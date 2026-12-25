@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:influenza-in-america",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Grippe von 1918",
+    "en": "The influenza of 1918"
+  },
+  "summary": {
+    "de": "Ein neues Virus geht um die Welt. Die ersten bekannten Fälle sind aus Kansas, und getroffen werden vor allem junge Leute.",
+    "en": "A new virus goes round the world. The first known cases are from Kansas, and it hits young people above all."
+  },
+  "time": {
+    "start": "1918-03",
+    "end": "1920"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q178275",
+    "wikipedia": {
+      "de": "Spanische Grippe",
+      "en": "Spanish flu"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+      "title": "Wikipedia (en): Spanish flu"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-96.79, 39.09],
+      "name": {
+        "de": "Camp Funston, Kansas",
+        "en": "Camp Funston, Kansas"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Im März 1918 meldeten sich in einem Militärlager in Kansas Hunderte Soldaten krank. Mit den Truppenschiffen kam das Virus nach Europa. Die kriegführenden Länder verschwiegen es. Spanien war neutral, dort schrieben die Zeitungen darüber, daher der falsche Name „Spanische Grippe“.\n\nIm Herbst wurde sie viel gefährlicher. Philadelphia hielt trotzdem eine große Parade ab, danach starben 12.000 Menschen in der Stadt.\n\nWeltweit starben nach den meisten Schätzungen 25 bis 50 Millionen Menschen, mehr als im Krieg.",
+        "en": "In March 1918 hundreds of soldiers reported sick in an army camp in Kansas. The virus came to Europe with the troop ships. The countries at war kept quiet about it. Spain was neutral, and the newspapers there wrote about it, hence the wrong name “Spanish flu”.\n\nIn autumn it became much more dangerous. Philadelphia held a big parade all the same, and after it 12,000 people died in the city.\n\nWorldwide, according to most estimates, 25 to 50 million people died, more than in the war."
+      },
+      "note": {
+        "de": "Wo das Virus herkam, ist nicht sicher.",
+        "en": "Where the virus came from is not certain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "1918 flu in Oakland.jpg",
+        "caption": {
+          "de": "Ein Saal in Oakland, Kalifornien, wird zum Krankenhaus, 1918.",
+          "en": "A hall in Oakland, California, becomes a hospital, 1918."
+        },
+        "credit": "Edward A. “Doc” Rogers",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 25000000,
+        "high": 50000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Weltweit.",
+          "en": "Worldwide."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:raid-on-columbus",
+  "kind": "event.battle",
+  "title": {
+    "de": "Villa überfällt Columbus",
+    "en": "Villa raids Columbus"
+  },
+  "summary": {
+    "de": "Pancho Villa greift nachts eine Kleinstadt in New Mexico an. Die Armee der USA jagt ihn fast ein Jahr lang, vergeblich.",
+    "en": "Pancho Villa attacks a small town in New Mexico by night. The army of the United States hunts him for almost a year, in vain."
+  },
+  "time": {
+    "start": "1916-03-09",
+    "end": "1917-02-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2488483",
+    "wikipedia": {
+      "en": "Battle of Columbus (1916)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Columbus_(1916)",
+      "title": "Wikipedia (en): Battle of Columbus (1916)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition",
+      "title": "Wikipedia (en): Pancho Villa Expedition"
+    },
+    {
+      "url": "https://www.archives.gov/publications/prologue/1997/fall/mexican-punitive-expedition-1.html",
+      "title": "Prologue, US National Archives: The Mexican Punitive Expedition, part 1",
+      "locator": "9 March 1916, eighteen people killed"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-107.6417, 31.8308],
+      "name": {
+        "de": "Columbus, New Mexico",
+        "en": "Columbus, New Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Villa brauchte Waffen und war wütend, weil die USA seinen Gegner Carranza anerkannt hatten. Am 9. März 1916 ritten seine Männer über die Grenze. Sie töteten 18 Menschen und verloren selbst mindestens 67.\n\nGeneral John Pershing folgte ihm mit etwa 10.000 Soldaten, Lastwagen und acht Flugzeugen. Villa fanden sie nicht.\n\nBeinahe wäre daraus ein Krieg mit Mexiko geworden. Anfang 1917 zog Pershing ab. Wenig später führte er die Truppen der USA in Frankreich.",
+        "en": "Villa needed weapons and was angry because the United States had recognised his rival Carranza. On 9 March 1916 his men rode across the border. They killed 18 people and lost at least 67 themselves.\n\nGeneral John Pershing followed him with about 10,000 soldiers, lorries and eight aeroplanes. They did not find Villa.\n\nIt almost turned into a war with Mexico. At the beginning of 1917 Pershing withdrew. A little later he led the troops of the United States in France."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Raid on Columbus, New Mexico.jpg",
+        "caption": {
+          "de": "Die Reste des Hotels in Columbus, März 1916.",
+          "en": "What is left of the hotel in Columbus, March 1916."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 18,
+        "note": {
+          "de": "Einwohner und Soldaten zusammen. Die Quellen teilen sie verschieden auf.",
+          "en": "Civilians and soldiers together. The sources divide them differently."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "low": 67
+      }
+    ]
+  }
+}

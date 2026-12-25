@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:mexican-repatriation",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Hunderttausende werden nach Mexiko abgeschoben",
+    "en": "Hundreds of thousands are sent to Mexico"
+  },
+  "summary": {
+    "de": "In der Krise sollen Familien mit mexikanischen Namen gehen. Viele von ihnen sind in den USA geboren und Bürger des Landes.",
+    "en": "In the crisis families with Mexican names are told to go. Many of them were born in the United States and are citizens."
+  },
+  "time": {
+    "start": "1929",
+    "end": "1939"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2245808",
+    "wikipedia": {
+      "en": "Mexican Repatriation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mexican_Repatriation",
+      "title": "Wikipedia (en): Mexican Repatriation"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-118.2437, 34.0561],
+      "name": {
+        "de": "Los Angeles",
+        "en": "Los Angeles"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mexikaner hatten Eisenbahnen gebaut und Ernten eingebracht. Nun hieß es, sie nähmen anderen die Arbeit weg. Beamte und Polizisten umstellten öffentliche Plätze und trieben die Menschen zusammen, auch in Los Angeles.\n\nStädte bezahlten Sonderzüge nach Süden. Manche gingen freiwillig, viele aus Angst. Die Kinder kamen in ein Land, das sie nicht kannten.\n\n2005 entschuldigte sich der Staat Kalifornien.",
+        "en": "Mexicans had built railways and brought in harvests. Now it was said that they took work away from others. Officials and policemen surrounded public places and herded people together, in Los Angeles too.\n\nCities paid for special trains to the south. Some went of their own accord, many out of fear. The children came to a country they did not know.\n\nIn 2005 the state of California apologised."
+      },
+      "note": {
+        "de": "Wie viele Menschen gingen, ist unsicher. Schätzungen reichen von 300.000 bis zwei Millionen.",
+        "en": "How many people went is uncertain. Estimates range from 300,000 to two million."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mexican Repatriation, 1931.jpg",
+        "caption": {
+          "de": "In Los Angeles winken Angehörige einem Zug nach Mexiko nach, 20. August 1931.",
+          "en": "In Los Angeles relatives wave after a train to Mexico, 20 August 1931."
+        },
+        "credit": "New York Daily News",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 300000,
+        "high": 2000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

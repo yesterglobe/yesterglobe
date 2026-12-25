@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:banana-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker auf den Bananenfeldern",
+    "en": "The banana massacre"
+  },
+  "summary": {
+    "de": "Arbeiter der United Fruit Company streiken in Kolumbien. In der Nacht schießt die Armee auf dem Platz von Ciénaga in die Menge.",
+    "en": "Workers of the United Fruit Company go on strike in Colombia. By night the army fires into the crowd on the square of Ciénaga."
+  },
+  "time": "1928-12-06",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1134821",
+    "wikipedia": {
+      "de": "Bananenmassaker",
+      "en": "Banana Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Banana_Massacre",
+      "title": "Wikipedia (en): Banana Massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-74.2517, 11.0108],
+      "name": {
+        "de": "Ciénaga, Kolumbien",
+        "en": "Ciénaga, Colombia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:colombia",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Firma aus den USA beherrschte den Handel mit Bananen. Die Arbeiter verlangten feste Verträge, sechs Arbeitstage in der Woche, saubere Unterkünfte und Lohn in Geld statt in Gutscheinen.\n\nDie Botschaft der USA nannte den Streik kommunistisch, und die Regierung fürchtete um den Verkauf der Bananen. General Carlos Cortés Vargas gab den Menschen auf dem Platz fünf Minuten Zeit. Dann ließ er Maschinengewehre feuern.\n\nGabriel García Márquez erzählt davon in „Hundert Jahre Einsamkeit“.",
+        "en": "The company from the United States controlled the trade in bananas. The workers demanded proper contracts, six working days a week, clean lodgings and wages in money instead of coupons.\n\nThe embassy of the United States called the strike communist, and the government feared for the sale of the bananas. General Carlos Cortés Vargas gave the people on the square five minutes. Then he had machine guns fire.\n\nGabriel García Márquez tells of it in “One Hundred Years of Solitude”."
+      },
+      "note": {
+        "de": "Der General gab 47 Tote zu. Andere Quellen sprechen von bis zu 2.000.",
+        "en": "The general admitted 47 dead. Other sources speak of up to 2,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Banana massacre photo.png",
+        "caption": {
+          "de": "Anführer des Streiks, 1928.",
+          "en": "Leaders of the strike, 1928."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Op een bananenplantage in Colombia staken de arbeiders, circa 1930, SFA002013023.jpg",
+        "caption": {
+          "de": "Arbeiter auf einer Bananenplantage in Kolumbien, um 1930.",
+          "en": "Workers on a banana plantation in Colombia, around 1930."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 47,
+        "high": 2000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:flight-of-the-spirit-of-st-louis",
+  "kind": "operation.movement",
+  "title": {
+    "de": "33 Stunden allein über dem Atlantik",
+    "en": "33 hours alone over the Atlantic"
+  },
+  "summary": {
+    "de": "Lindbergh fliegt von New York nach Paris. Schlafen darf er nicht, und nach vorn sehen kann er auch nicht.",
+    "en": "Lindbergh flies from New York to Paris. He must not sleep, and he cannot see ahead either."
+  },
+  "time": {
+    "start": "1927-05-20",
+    "end": "1927-05-21"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+      "title": "Wikipedia (en): Charles Lindbergh"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spirit_of_St._Louis",
+      "title": "Wikipedia (en): Spirit of St. Louis"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1927-05-20T07:52-04:00",
+          "at": [-73.6, 40.74],
+          "place": "Roosevelt Field",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+              "title": "Wikipedia (en): Charles Lindbergh"
+            }
+          ]
+        },
+        {
+          "t": "1927-05-20T12:00-04:00",
+          "at": [-65.5, 44],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1927-05-20T19:15-04:00",
+          "at": [-52.7, 47.56],
+          "place": "St. John’s",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+              "title": "Wikipedia (en): Charles Lindbergh"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1927-05-21T04:00-04:00",
+          "at": [-32, 51.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1927-05-21T10:50-04:00",
+          "at": [-10.3, 52],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1927-05-21T14:50-04:00",
+          "at": [-1.6, 49.65],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1927-05-21T22:22+01:00",
+          "at": [2.44, 48.95],
+          "place": "Le Bourget",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_Lindbergh",
+              "title": "Wikipedia (en): Charles Lindbergh"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:lindbergh-flight"
+      }
+    ]
+  }
+}
