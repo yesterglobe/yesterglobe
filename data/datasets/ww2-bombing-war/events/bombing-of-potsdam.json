@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-potsdam",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Nacht von Potsdam",
+    "en": "The night of Potsdam"
+  },
+  "summary": {
+    "de": "Zwei Tage vor dem sowjetischen Sturm auf Berlin greifen 490 britische Bomber Potsdam an. 1.593 Menschen sterben.",
+    "en": "Two days before the Soviet assault on Berlin 490 British bombers attack Potsdam. 1,593 people die."
+  },
+  "time": "1945-04-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1536074",
+    "wikipedia": {
+      "de": "Luftangriff auf Potsdam",
+      "en": "Bombing of Potsdam"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Potsdam",
+      "title": "Wikipedia (de): Luftangriff auf Potsdam"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Potsdam",
+      "title": "Wikipedia (en): Bombing of Potsdam"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.059, 52.396],
+      "name": {
+        "de": "Potsdam",
+        "en": "Potsdam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als Ziel galt der Bahnhof, doch getroffen wurde vor allem die alte Stadt der preußischen Könige. Das Stadtschloss und die Garnisonkirche brannten aus, etwa 60.000 Menschen verloren ihr Zuhause.\n\nGut drei Wochen später war der Krieg in Europa vorbei. Im Sommer berieten die Sieger in Potsdam über die Zukunft Deutschlands, in einem Schloss, das unversehrt geblieben war.",
+        "en": "The railway station was named as the target, but what was hit was mainly the old city of the Prussian kings. The city palace and the garrison church burned out, and about 60,000 people lost their homes.\n\nA good three weeks later the war in Europe was over. In summer the victors met in Potsdam to discuss Germany’s future, in a palace that had stayed undamaged."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 170-400, Potsdam, Stadtschloss.jpg",
+        "caption": {
+          "de": "Die Ruine des Stadtschlosses in Potsdam, nach 1945.",
+          "en": "The ruin of the city palace in Potsdam, after 1945."
+        },
+        "credit": "Max Baur / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 1593
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 60000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

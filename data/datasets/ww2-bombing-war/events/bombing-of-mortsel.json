@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-mortsel",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Vier Schulen in Mortsel",
+    "en": "Four schools in Mortsel"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber verfehlen ein Flugzeugwerk bei Antwerpen. 936 Menschen sterben, 209 von ihnen sind Kinder.",
+    "en": "American bombers miss an aircraft works near Antwerp. 936 people die, 209 of them children."
+  },
+  "time": "1943-04-05",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://nl.wikipedia.org/wiki/Bombardement_op_Mortsel",
+      "title": "Wikipedia (nl): Bombardement op Mortsel"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mortsel",
+      "title": "Wikipedia (en): Mortsel"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-10.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "chapter 10, Over Germany, Erla aircraft and aero-engine works at Antwerp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.456, 51.17],
+      "name": {
+        "de": "Mortsel bei Antwerpen",
+        "en": "Mortsel near Antwerp"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In einer alten Autofabrik in Mortsel reparierte die Firma Erla deutsche Jagdflugzeuge. Der Widerstand hatte das nach England gemeldet. Am 5. April griffen amerikanische Bomber an, deutsche Jäger störten sie. Die meisten Bomben fielen auf die Häuser rund um das Werk.\n\nVier Schulen wurden getroffen. In der Schule St. Vincentius starben 103 Kinder und drei Lehrer. Aus dem ersten, fünften und sechsten Schuljahr überlebte fast niemand. Gegenüber starben 61 Mädchen.\n\nAm Abend meldete Radio London ausgezeichnete Ergebnisse.",
+        "en": "In an old car factory in Mortsel the Erla company repaired German fighter planes. The resistance had reported this to England. On 5 April American bombers attacked, and German fighters disturbed them. Most of the bombs fell on the houses around the works.\n\nFour schools were hit. In St Vincent’s school 103 children and three teachers died. Almost nobody from the first, fifth and sixth year survived. Across the road 61 girls died.\n\nIn the evening Radio London reported excellent results."
+      },
+      "significance": {
+        "de": "Kein anderer Luftangriff in Belgien kostete im Zweiten Weltkrieg so viele Menschen das Leben.",
+        "en": "No other air raid in Belgium cost so many lives in the Second World War."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Het bombardement op Mortsel in 1943, asset L2jBOKaajnfVabQEPjFKKizY.jpg",
+        "caption": {
+          "de": "Mortsel nach dem Angriff, April 1943.",
+          "en": "Mortsel after the raid, April 1943."
+        },
+        "credit": "Otto Kropf / MAS Antwerpen",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:belgium",
+        "best": 936
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

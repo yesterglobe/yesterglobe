@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-prague",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Prag statt Dresden",
+    "en": "Prague instead of Dresden"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber verfliegen sich auf dem Weg nach Dresden und werfen ihre Bomben auf Prag. 701 Menschen sterben.",
+    "en": "American bombers lose their way to Dresden and drop their bombs on Prague. 701 people die."
+  },
+  "time": "1945-02-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q571764",
+    "wikipedia": {
+      "de": "Luftangriffe auf Prag",
+      "en": "Bombing of Prague"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Prague",
+      "title": "Wikipedia (en): Bombing of Prague",
+      "locator": "14 February 1945"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Prag",
+      "title": "Wikipedia (de): Luftangriffe auf Prag",
+      "locator": "Dritter Angriff"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.418, 50.072],
+      "name": {
+        "de": "Prag",
+        "en": "Prague"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:czechoslovakia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war Aschermittwoch. Das Radar der Flugzeuge arbeitete nicht richtig, und starker Wind trieb sie mehr als hundert Kilometer ab. Durch die Wolken sahen sie eine Stadt an einem Fluss und hielten sie für Dresden.\n\nAlle Toten waren Zivilisten. Keine einzige Fabrik wurde getroffen. Etwa hundert Häuser wurden ganz zerstört, auch die Synagoge im Stadtteil Vinohrady.",
+        "en": "It was Ash Wednesday. The radar of the aircraft was not working properly, and a strong wind carried them more than a hundred kilometres off course. Through the clouds they saw a city on a river and took it for Dresden.\n\nAll the dead were civilians. Not one factory was hit. About a hundred houses were completely destroyed, and so was the synagogue in the district of Vinohrady."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Emauzy .jpg",
+        "caption": {
+          "de": "Das Emmauskloster in Prag nach dem Angriff.",
+          "en": "The Emmaus monastery in Prague after the raid."
+        },
+        "credit": "Jaroslav Lašťovka",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:czechoslovakia",
+        "best": 701
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

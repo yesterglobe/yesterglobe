@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-the-philips-works",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Tiefflug auf Eindhoven",
+    "en": "Low-level raid on Eindhoven"
+  },
+  "summary": {
+    "de": "93 Bomber fliegen dicht über dem Meer nach Eindhoven und treffen die Philips-Werke. Auch in den Straßen daneben sterben Menschen.",
+    "en": "93 bombers skim over the sea to Eindhoven and hit the Philips works. People in the streets beside them die as well."
+  },
+  "time": "1942-12-06",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q42886508",
+    "wikipedia": {
+      "en": "Operation Oyster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Oyster",
+      "title": "Wikipedia (en): Operation Oyster"
+    },
+    {
+      "url": "https://nl.wikipedia.org/wiki/Sinterklaasbombardement",
+      "title": "Wikipedia (nl): Sinterklaasbombardement"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.474, 51.446],
+      "name": {
+        "de": "Eindhoven, Niederlande",
+        "en": "Eindhoven, Netherlands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Philips stellte Röhren für Funkgeräte her, die auch die Wehrmacht brauchte. Die Briten wählten einen Sonntag, damit möglichst wenige Arbeiter im Werk waren. Um genau zu treffen, flogen sie am Tag und so niedrig, dass Vögel zur Gefahr wurden.\n\nDie Werke brannten. 15 Flugzeuge und 62 Flieger gingen verloren. In der Stadt starben etwa 140 Einwohner. In den Niederlanden heißt der Angriff das Nikolaus-Bombardement, weil er einen Tag nach dem Nikolausfest kam.",
+        "en": "Philips made valves for radio sets, which the Wehrmacht needed too. The British chose a Sunday so that as few workers as possible would be in the works. To hit precisely they flew by day, and so low that birds became a danger.\n\nThe works burned. 15 aircraft and 62 airmen were lost. In the city about 140 inhabitants died. In the Netherlands the raid is called the St Nicholas bombing, because it came one day after the feast of St Nicholas."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Operation OYSTER - Douglas Bostons fly over the burning Emmasingel lamp and valve factory at the height of the raid.jpg",
+        "caption": {
+          "de": "Britische Bomber über den brennenden Werken in Eindhoven, 6. Dezember 1942.",
+          "en": "British bombers over the burning works in Eindhoven, 6 December 1942."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "best": 140,
+        "confidence": "approximate",
+        "note": {
+          "de": "Einwohner von Eindhoven.",
+          "en": "Inhabitants of Eindhoven."
+        }
+      },
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 62,
+        "note": {
+          "de": "Verlorene Flieger.",
+          "en": "Airmen lost."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

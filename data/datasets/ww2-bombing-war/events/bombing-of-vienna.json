@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-vienna",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Wiener Oper brennt",
+    "en": "The Vienna opera burns"
+  },
+  "summary": {
+    "de": "747 amerikanische Bomber sollen eine Raffinerie treffen. Ihre Bomben fallen auch mitten in die Stadt. Die Staatsoper brennt aus.",
+    "en": "747 American bombers are meant to hit a refinery. Their bombs also fall on the middle of the city. The State Opera burns out."
+  },
+  "time": "1945-03-12",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q891804",
+    "wikipedia": {
+      "de": "Luftangriffe auf Wien",
+      "en": "Bombing of Vienna in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Vienna_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Vienna in World War II"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Wien",
+      "title": "Wikipedia (de): Luftangriffe auf Wien"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Philipphof",
+      "title": "Wikipedia (de): Philipphof"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.369, 48.205],
+      "name": {
+        "de": "Wien",
+        "en": "Vienna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am schlimmsten traf es den Philipphof, ein großes Wohnhaus nahe der Oper. In seinen Kellern hatten viele Menschen Schutz gesucht. 200 bis 300 von ihnen starben. Viele wurden nie geborgen.\n\nHeute ist dort ein Platz mit dem Mahnmal gegen Krieg und Faschismus. Im ganzen Krieg starben in Wien fast 9.900 Menschen durch Bomben.",
+        "en": "Worst hit was the Philipphof, a large apartment house near the opera. Many people had sought shelter in its cellars. 200 to 300 of them died. Many were never recovered.\n\nToday there is a square with the Memorial against War and Fascism. In the whole war almost 9,900 people in Vienna were killed by bombs."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mahnmal gegen Krieg und Faschismus 1.jpg",
+        "caption": {
+          "de": "Das Mahnmal gegen Krieg und Faschismus steht, wo der Philipphof war.",
+          "en": "The Memorial against War and Fascism stands where the Philipphof was."
+        },
+        "credit": "Thomas Ledl",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 9872,
+        "note": {
+          "de": "Tote in Wien durch Luftangriffe im ganzen Krieg.",
+          "en": "Dead in Vienna from air raids in the whole war."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

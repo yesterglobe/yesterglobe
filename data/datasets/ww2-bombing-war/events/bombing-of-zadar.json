@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-zadar",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Zadar wird zerstört",
+    "en": "Zadar is destroyed"
+  },
+  "summary": {
+    "de": "Fast ein Jahr lang bombardieren Amerikaner und Briten die Hafenstadt an der Adria. Am Ende sind vier von fünf Häusern zerstört.",
+    "en": "For almost a year the Americans and British bomb the port on the Adriatic. In the end four out of five houses are destroyed."
+  },
+  "time": {
+    "start": "1943-11-02",
+    "end": "1944-10-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1620765",
+    "wikipedia": {
+      "en": "Bombing of Zadar in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Zadar_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Zadar in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.224, 44.115],
+      "name": {
+        "de": "Zadar, Dalmatien",
+        "en": "Zadar, Dalmatia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zadar, auf Italienisch Zara, gehörte damals zu Italien und war von deutschen Truppen besetzt. Über den Hafen liefen Lieferungen für die Wehrmacht auf dem Balkan.\n\nSchon der erste große Angriff am 2. November traf ein Waisenhaus. Im Dezember fielen Bomben auf Schutzräume. Die meisten Einwohner flohen auf die Inseln und in die Dörfer. Im Frühjahr 1944 lebten noch weniger als 4.000 Menschen in der Stadt.\n\nNach dem Krieg wurde Zadar ein Teil Jugoslawiens, viele Italiener gingen fort. Wie viele Menschen durch die Bomben starben, ist umstritten.",
+        "en": "Zadar, in Italian Zara, then belonged to Italy and was occupied by German troops. Supplies for the Wehrmacht in the Balkans passed through its port.\n\nThe very first large raid on 2 November hit an orphanage. In December bombs fell on shelters. Most of the inhabitants fled to the islands and villages. In the spring of 1944 fewer than 4,000 people still lived in the city.\n\nAfter the war Zadar became part of Yugoslavia, and many Italians left. How many people died from the bombs is disputed."
+      },
+      "note": {
+        "de": "Die Angaben reichen von weniger als 1.000 bis zu 4.000 Toten.",
+        "en": "Figures range from under 1,000 to 4,000 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Zadar bombardiran 1944.78577.jpg",
+        "caption": {
+          "de": "Bomben auf Zadar.",
+          "en": "Bombs on Zadar."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000,
+        "high": 4000,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

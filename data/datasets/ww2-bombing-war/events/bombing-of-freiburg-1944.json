@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-freiburg-1944",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Freiburg, Ziel „Tigerfish“",
+    "en": "Freiburg, target “Tigerfish”"
+  },
+  "summary": {
+    "de": "Freiburg hat kaum Rüstungswerke, nur einen Bahnknoten. In zwanzig Minuten sterben etwa 2.800 Menschen.",
+    "en": "Freiburg has hardly any war industry, only a railway junction. In twenty minutes about 2,800 people die."
+  },
+  "time": "1944-11-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2026460",
+    "wikipedia": {
+      "de": "Operation Tigerfish",
+      "en": "Operation Tigerfish"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Operation_Tigerfish",
+      "title": "Wikipedia (de): Operation Tigerfish"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Tigerfish",
+      "title": "Wikipedia (en): Operation Tigerfish"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.8522, 47.9959],
+      "name": {
+        "de": "Freiburg im Breisgau",
+        "en": "Freiburg im Breisgau"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatten die Menschen in Freiburg gehofft, verschont zu bleiben. Am Abend des 27. November kamen 292 britische Bomber. Der Name des Angriffs stammte von einem Offizier, der gern angelte: Jede Stadt auf seiner Liste hieß nach einem Fisch.\n\nGroße Teile der Altstadt wurden zerstört. Das Münster in ihrer Mitte blieb stehen und wurde nur leicht beschädigt.\n\nIm Stadtpark steht heute die Figur eines Erpels. Er soll die Menschen durch lautes Schreien gewarnt haben, noch vor den Sirenen.",
+        "en": "For a long time the people of Freiburg had hoped to be spared. On the evening of 27 November 292 British bombers came. The name of the raid came from an officer who loved fishing: every city on his list was named after a fish.\n\nLarge parts of the old town were destroyed. The minster in its middle stayed standing and was only slightly damaged.\n\nToday the figure of a drake stands in the city park. He is said to have warned the people by loud quacking, even before the sirens."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Luftbild Freiburg 1944.jpg",
+        "caption": {
+          "de": "Freiburg nach dem Angriff. Rund um das Münster ist die Altstadt zerstört.",
+          "en": "Freiburg after the raid. Around the minster the old town is destroyed."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Entendenkmal im Freiburger Stadtgarten, nach der Ursprungskeramik von Richard Bampi erneuerte Kopie 3.jpg",
+        "caption": {
+          "de": "Das Denkmal für den Erpel im Stadtgarten.",
+          "en": "The memorial to the drake in the city garden."
+        },
+        "credit": "Andreas Schwarzkopf",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 2800,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

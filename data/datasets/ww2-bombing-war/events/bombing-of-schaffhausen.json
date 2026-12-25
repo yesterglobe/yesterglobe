@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-schaffhausen",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf die neutrale Schweiz",
+    "en": "Bombs on neutral Switzerland"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber halten Schaffhausen für eine deutsche Stadt. 40 Menschen sterben, obwohl ihr Land nicht im Krieg ist.",
+    "en": "American bombers take Schaffhausen for a German city. 40 people die although their country is not at war."
+  },
+  "time": "1944-04-01",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Bombardierung_von_Schaffhausen",
+      "title": "Wikipedia (de): Bombardierung von Schaffhausen"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aerial_incidents_in_Switzerland_in_World_War_II",
+      "title": "Wikipedia (en): Aerial incidents in Switzerland in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.634, 47.697],
+      "name": {
+        "de": "Schaffhausen, Schweiz",
+        "en": "Schaffhausen, Switzerland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Ziel hieß Ludwigshafen am Rhein. Starker Wind trieb die Flugzeuge weit ab, und wie so oft hatten die Sirenen in Schaffhausen schon viele Male umsonst geheult. Viele gingen gar nicht in den Schutzraum.\n\nAuch das Museum brannte und mit ihm Bilder des Malers Tobias Stimmer. Die USA zahlten noch im selben Jahr vier Millionen Dollar. Im ganzen Krieg starben in der Schweiz 84 Menschen durch Bomben, die sie nicht treffen sollten.",
+        "en": "The target was Ludwigshafen on the Rhine. A strong wind carried the aircraft far off course, and in Schaffhausen the sirens had already wailed many times for nothing. Many people did not go to the shelters.\n\nThe museum burned as well, and with it paintings by Tobias Stimmer. The United States paid four million dollars in the same year. In the whole war 84 people in Switzerland were killed by bombs that were not meant for them."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 40
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

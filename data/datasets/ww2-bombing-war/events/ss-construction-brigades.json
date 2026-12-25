@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:ss-construction-brigades",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "KZ-Häftlinge räumen die Trümmer",
+    "en": "Concentration-camp prisoners clear the rubble"
+  },
+  "summary": {
+    "de": "Die SS schickt Gefangene in zerbombte Städte. Sie bergen Leichen, räumen Trümmer und entschärfen Bomben. Viele sterben.",
+    "en": "The SS sends prisoners into bombed cities. They recover bodies, clear rubble and defuse bombs. Many die."
+  },
+  "time": "1942-09-15",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1729293",
+    "wikipedia": {
+      "de": "SS-Baubrigade",
+      "en": "SS construction brigade"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/SS-Baubrigade",
+      "title": "Wikipedia (de): SS-Baubrigade"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.7763, 51.2254],
+      "name": {
+        "de": "Düsseldorf, Köln, Bremen und andere Städte",
+        "en": "Düsseldorf, Cologne, Bremen and other cities"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1942 stellte die SS „Baubrigaden“ aus je etwa 1.000 Gefangenen auf. Die Stadtverwaltungen gaben ihnen die Arbeit. Aus Sachsenhausen kamen Menschen nach Düsseldorf und Duisburg, aus Neuengamme nach Bremen und Osnabrück, andere nach Köln, Wuppertal und später nach Hamburg.\n\nNun sahen die Einwohner die Gefangenen mitten in ihren Straßen. Später musste ein Teil von ihnen Anlagen für die deutschen Raketen bauen. Insgesamt waren etwa 20.000 Häftlinge in solchen Einheiten. In manchen starb bis zu ein Drittel.",
+        "en": "In the autumn of 1942 the SS set up “construction brigades” of about 1,000 prisoners each. The city administrations gave them the work. People from Sachsenhausen came to Düsseldorf and Duisburg, from Neuengamme to Bremen and Osnabrück, others to Cologne, Wuppertal and later Hamburg.\n\nNow the inhabitants saw the prisoners in the middle of their streets. Later some of them had to build sites for the German rockets. In all about 20,000 prisoners were in such units. In some of them up to a third died."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Häftlinge in allen SS-Baubrigaden.",
+          "en": "Prisoners in all SS construction brigades."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

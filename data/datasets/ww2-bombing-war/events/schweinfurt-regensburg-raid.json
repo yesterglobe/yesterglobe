@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:schweinfurt-regensburg-raid",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Schweinfurt und Regensburg",
+    "en": "Schweinfurt and Regensburg"
+  },
+  "summary": {
+    "de": "376 amerikanische Bomber fliegen ohne Begleitschutz tief nach Deutschland hinein. 60 werden abgeschossen.",
+    "en": "376 American bombers fly deep into Germany without fighter escort. 60 are shot down."
+  },
+  "time": "1943-08-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q575755",
+    "wikipedia": {
+      "de": "Operation Double Strike",
+      "en": "Schweinfurt–Regensburg mission"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Schweinfurt–Regensburg_mission",
+      "title": "Wikipedia (en): Schweinfurt–Regensburg mission"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-20.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "chapter 20, Pointblank, Regensburg-Schweinfurt"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.221, 50.045],
+      "name": {
+        "de": "Schweinfurt und Regensburg",
+        "en": "Schweinfurt and Regensburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Plan sah zwei Schläge auf einmal vor. Eine Gruppe sollte in Regensburg das Werk der Messerschmitt-Jäger treffen und dann über die Alpen nach Nordafrika weiterfliegen. Die andere sollte kurz danach die Kugellager-Fabriken in Schweinfurt angreifen. Ohne Kugellager dreht sich keine Maschine.\n\nAber über England lag Nebel, und die zweite Gruppe startete Stunden später. So konnten die deutschen Jäger landen, tanken und noch einmal angreifen. Die eigenen Begleiter mussten an der deutschen Grenze umkehren, weil ihr Treibstoff nicht reichte.\n\nBeide Ziele wurden getroffen. Doch einen solchen Preis konnte die Luftflotte nicht oft zahlen.",
+        "en": "The plan was for two blows at once. One group was to hit the Messerschmitt fighter works in Regensburg and then fly on across the Alps to North Africa. The other was to attack the ball-bearing factories in Schweinfurt shortly afterwards. Without ball bearings no machine turns.\n\nBut fog lay over England, and the second group took off hours later. So the German fighters could land, refuel and attack once more. Their own escorts had to turn back near the German border because they did not have enough fuel.\n\nBoth targets were hit. But the air force could not pay such a price often."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "B-17F formation over Schweinfurt, Germany, August 17, 1943.jpg",
+        "caption": {
+          "de": "Amerikanische Bomber über Schweinfurt, 17. August 1943.",
+          "en": "American bombers over Schweinfurt, 17 August 1943."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "B-17s flying over the Alps after the Schweinfurt–Regensburg mission.jpg",
+        "caption": {
+          "de": "Nach dem Angriff auf Regensburg fliegen die Bomber über die Alpen nach Afrika.",
+          "en": "After the raid on Regensburg the bombers fly over the Alps to Africa."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 557,
+        "note": {
+          "de": "Vermisste und gefangene Flieger.",
+          "en": "Airmen missing or captured."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 203,
+        "note": {
+          "de": "Zivilisten.",
+          "en": "Civilians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

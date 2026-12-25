@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:murder-of-airmen-in-russelsheim",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Mord an den Fliegern von Rüsselsheim",
+    "en": "The murder of the airmen of Rüsselsheim"
+  },
+  "summary": {
+    "de": "Nach einer Bombennacht erschlägt eine Menge auf offener Straße sechs gefangene Amerikaner. Sie hatten die Stadt nicht bombardiert.",
+    "en": "After a night of bombs a crowd beats six captured Americans to death in the open street. They had not bombed the town."
+  },
+  "time": "1944-08-26",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16204917",
+    "wikipedia": {
+      "en": "Rüsselsheim massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rüsselsheim_massacre",
+      "title": "Wikipedia (en): Rüsselsheim massacre"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Fliegermorde",
+      "title": "Wikipedia (de): Fliegermorde"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.417, 49.989],
+      "name": {
+        "de": "Rüsselsheim",
+        "en": "Rüsselsheim"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Acht Männer eines abgeschossenen Bombers wurden durch Rüsselsheim geführt, weil die Gleise zerstört waren. In der Nacht hatten britische Bomber dort die Opel-Werke angegriffen. Einer der Gefangenen rief auf Deutsch, sie seien es nicht gewesen. Die Menge schlug mit Steinen, Hämmern und Eisenstangen auf sie ein. Zwei überlebten.\n\nDas war kein Einzelfall. Im Mai hatte Martin Bormann, der Leiter der Parteizentrale, die Partei wissen lassen, dass sie bei solchen Taten nicht eingreifen solle. Nachgewiesen sind 225 Morde an Fliegern, vermutlich waren es etwa 350. Die meisten Täter kamen aus Partei und Polizei. Nach dem Krieg wurden mehr als 150 hingerichtet.",
+        "en": "Eight men of a bomber that had been shot down were led through Rüsselsheim because the rails were destroyed. During the night British bombers had attacked the Opel works there. One of the prisoners shouted in German that it had not been them. The crowd beat them with stones, hammers and iron bars. Two survived.\n\nThis was not the only case. In May Martin Bormann, the head of the party office, had let the party know that it should not step in when such things happened. 225 murders of airmen are proven, and there were probably about 350. Most of the killers came from the party and the police. After the war more than 150 were executed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 6,
+        "note": {
+          "de": "Ermordete Flieger in Rüsselsheim.",
+          "en": "Murdered airmen in Rüsselsheim."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

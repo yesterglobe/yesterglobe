@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:big-week",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die große Woche",
+    "en": "The Big Week of the bombers"
+  },
+  "summary": {
+    "de": "Fast tausend Bomber am Tag greifen die deutschen Flugzeugwerke an. Neue Jagdflugzeuge begleiten sie bis ans Ziel.",
+    "en": "Almost a thousand bombers a day attack the German aircraft works. New fighters escort them all the way."
+  },
+  "time": {
+    "start": "1944-02-20",
+    "end": "1944-02-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q317295",
+    "wikipedia": {
+      "de": "Big Week",
+      "en": "Big Week"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/III/AAF-III-2.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 3: Europe: Argument to V-E Day, 1951",
+      "locator": "chapter 2, Big Week"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Big_Week",
+      "title": "Wikipedia (en): Big Week"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.3747, 51.3403],
+      "name": {
+        "de": "Leipzig, Braunschweig, Augsburg und andere Städte",
+        "en": "Leipzig, Braunschweig, Augsburg and other cities"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatten die Amerikaner auf klares Wetter gewartet. Am 20. Februar starteten mehr als 1.000 schwere Bomber von englischen Flugplätzen, nachts folgten die Briten.\n\nNeu war das Jagdflugzeug Mustang mit einem britischen Motor und großen Tanks. Es konnte die Bomber weit nach Deutschland begleiten. Die Verluste sanken deutlich, trotzdem gingen in dieser Woche 226 amerikanische Bomber verloren.\n\nDie Werke bauten bald wieder Flugzeuge, sogar mehr als vorher. Aber die Luftwaffe verlor ihre erfahrenen Piloten. Die konnte keine Fabrik ersetzen.",
+        "en": "For a long time the Americans had waited for clear weather. On 20 February more than 1,000 heavy bombers took off from English airfields, and at night the British followed.\n\nThe Mustang fighter, with a British engine and large tanks, was new. It could escort the bombers far into Germany. Losses fell clearly, yet 226 American bombers were lost in this week.\n\nThe works were soon building aircraft again, even more than before. But the Luftwaffe was losing its experienced pilots. No factory could replace them."
+      },
+      "significance": {
+        "de": "In diesen Wochen gewannen die Alliierten die Herrschaft in der Luft. Ohne sie wäre die Landung in der Normandie nicht möglich gewesen.",
+        "en": "In these weeks the Allies won control of the air. Without it the landing in Normandy would not have been possible."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "B-17Gs 381st BG en route to target c1944.jpg",
+        "caption": {
+          "de": "Amerikanische Bomber auf dem Weg nach Deutschland, 1944.",
+          "en": "American bombers on the way to Germany, 1944."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

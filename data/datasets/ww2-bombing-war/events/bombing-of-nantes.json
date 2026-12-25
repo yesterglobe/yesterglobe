@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-nantes",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Nantes",
+    "en": "Bombs on Nantes"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber greifen den Hafen von Nantes an und treffen die Stadt. An zwei Tagen im September sterben 1.463 Menschen.",
+    "en": "American bombers attack the port of Nantes and hit the city. On two days in September 1,463 people die."
+  },
+  "time": {
+    "start": "1943-09-16",
+    "end": "1943-09-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bombardements_de_Nantes",
+      "title": "Wikipedia (fr): Bombardements de Nantes"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_France_during_World_War_II",
+      "title": "Wikipedia (en): Bombing of France during World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.5534, 47.2133],
+      "name": {
+        "de": "Nantes",
+        "en": "Nantes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fast 400-mal hatten die Sirenen in Nantes schon geheult, und meist war nichts geschehen. Viele gingen gar nicht mehr in den Schutzraum.\n\nAm Nachmittag des 16. September kamen die Bomber wirklich. Sie sollten den Hafen und ein Schiff treffen, doch die Bomben fielen über die ganze Innenstadt. Das Krankenhaus mit 800 Kranken bekam 47 Treffer, 40 Pflegende und Ärzte starben. Eine Woche später kamen die Bomber zweimal an einem Tag.\n\nDanach verließen die meisten Einwohner die Stadt.",
+        "en": "The sirens had already wailed almost 400 times in Nantes, and mostly nothing had happened. Many people no longer went to the shelter at all.\n\nOn the afternoon of 16 September the bombers really came. They were meant to hit the port and a ship, but the bombs fell all over the city centre. The hospital with 800 patients took 47 hits, and 40 of its staff died. A week later the bombers came twice in one day.\n\nAfterwards most of the inhabitants left the city."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:vichy-france",
+        "best": 1463
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

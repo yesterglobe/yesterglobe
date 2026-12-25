@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-bucharest",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Bukarest",
+    "en": "Bombs on Bucharest"
+  },
+  "summary": {
+    "de": "Rumänien liefert Deutschland Öl. Vier Monate lang greifen Amerikaner und Briten die Bahnhöfe von Bukarest an, 5.524 Einwohner sterben.",
+    "en": "Romania supplies Germany with oil. For four months the Americans and British attack the railway yards of Bucharest, and 5,524 inhabitants die."
+  },
+  "time": {
+    "start": "1944-04-04",
+    "end": "1944-08-26"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2042421",
+    "wikipedia": {
+      "en": "Bombing of Bucharest in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Bucharest_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Bucharest in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.08, 44.445],
+      "name": {
+        "de": "Bukarest",
+        "en": "Bucharest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:romania",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Über Bukarest lief ein großer Teil des Öls aus Ploiești. Die Bomber kamen von Flugplätzen in Süditalien. Sie zielten auf die Rangierbahnhöfe, aber die lagen mitten in der Stadt. Fast 48.000 Menschen verloren ihr Zuhause.\n\nIm August wechselte Rumänien die Seite. Nun warfen deutsche Flugzeuge Bomben auf Bukarest, aus Rache.",
+        "en": "A large part of the oil from Ploiești passed through Bucharest. The bombers came from airfields in southern Italy. They aimed at the railway yards, but these lay in the middle of the city. Almost 48,000 people lost their homes.\n\nIn August Romania changed sides. Now German aircraft dropped bombs on Bucharest, in revenge."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bucharest bombed April 4, 1944 2.jpg",
+        "caption": {
+          "de": "Bomben auf den Nordbahnhof in Bukarest, 4. April 1944.",
+          "en": "Bombs on the North Station in Bucharest, 4 April 1944."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:romania",
+        "best": 5524
+      },
+      {
+        "measure": "displaced",
+        "of": "state:romania",
+        "best": 47974
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

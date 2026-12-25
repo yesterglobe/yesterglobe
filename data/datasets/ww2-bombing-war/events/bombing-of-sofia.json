@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-sofia",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Sofia",
+    "en": "Bombs on Sofia"
+  },
+  "summary": {
+    "de": "Bulgarien steht auf der Seite Deutschlands. Amerikaner und Briten bombardieren die Hauptstadt, bis sie fast leer ist.",
+    "en": "Bulgaria is on Germany’s side. The Americans and British bomb its capital until it is almost empty."
+  },
+  "time": {
+    "start": "1943-11-14",
+    "end": "1944-04-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3623111",
+    "wikipedia": {
+      "de": "Bombardierung Bulgariens im Zweiten Weltkrieg",
+      "en": "Bombing of Bulgaria in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Bombardierung_Bulgariens_im_Zweiten_Weltkrieg",
+      "title": "Wikipedia (de): Bombardierung Bulgariens im Zweiten Weltkrieg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Bulgaria_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Bulgaria in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.3219, 42.6977],
+      "name": {
+        "de": "Sofia",
+        "en": "Sofia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:bulgaria",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bulgarien hatte 1941 Großbritannien und den USA den Krieg erklärt, seine Soldaten kämpften aber nicht gegen sie. Mit Bomben wollten die Alliierten das Land aus dem Bündnis mit Hitler drängen.\n\nAm 10. Januar 1944 kamen am Tag die Amerikaner und in der Nacht die Briten. Etwa 750 Menschen starben. Danach floh der größte Teil der Einwohner. Der schwerste Angriff folgte am 30. März mit etwa 450 Bombern: Er zerstörte Tausende Häuser, doch die Stadt war schon fast leer.",
+        "en": "In 1941 Bulgaria had declared war on Britain and the United States, but its soldiers did not fight against them. With bombs the Allies wanted to push the country out of the alliance with Hitler.\n\nOn 10 January 1944 the Americans came by day and the British by night. About 750 people died. After that most of the inhabitants fled. The heaviest raid followed on 30 March with some 450 bombers: it destroyed thousands of houses, but the city was already almost empty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "BASA-45k-1-18-11-Ferdinand-Blvd-Sofia-WW2.jpg",
+        "caption": {
+          "de": "Ein zerstörtes Wohnhaus in Sofia, 1944.",
+          "en": "A ruined apartment house in Sofia, 1944."
+        },
+        "credit": "Central State Archives of Bulgaria",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "BASA-45K-1-18-19-National-Assembly-Sofia-WW2.jpg",
+        "caption": {
+          "de": "Das Parlament in Sofia nach den Angriffen, 1944.",
+          "en": "The parliament in Sofia after the raids, 1944."
+        },
+        "credit": "Central State Archives of Bulgaria",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:bulgaria",
+        "best": 750,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote am 10. Januar 1944.",
+          "en": "Dead on 10 January 1944."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

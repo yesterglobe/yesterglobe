@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-wurzburg",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Zwanzig Minuten in Würzburg",
+    "en": "Twenty minutes in Würzburg"
+  },
+  "summary": {
+    "de": "Wenige Wochen vor dem Ende des Krieges zerstören britische Bomber fast die ganze Altstadt von Würzburg.",
+    "en": "A few weeks before the end of the war British bombers destroy almost the whole old town of Würzburg."
+  },
+  "time": "1945-03-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q891852",
+    "wikipedia": {
+      "de": "Bombenangriff auf Würzburg am 16. März 1945",
+      "en": "Bombing of Würzburg in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Bombenangriff_auf_Würzburg_am_16._März_1945",
+      "title": "Wikipedia (de): Bombenangriff auf Würzburg am 16. März 1945"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Würzburg_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Würzburg in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.932, 49.793],
+      "name": {
+        "de": "Würzburg",
+        "en": "Würzburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatten viele Würzburger geglaubt, ihre Stadt der Kirchen und Krankenhäuser werde verschont. Am Abend des 16. März dauerte es zwanzig Minuten, dann brannten neun von zehn Häusern der Altstadt.\n\nEtwa 3.600 bis 4.000 Menschen starben. Viele andere retteten sich ans Ufer des Mains. Nach dem Krieg räumten vor allem Frauen die Trümmer weg.",
+        "en": "For a long time many in Würzburg had believed that their city of churches and hospitals would be spared. On the evening of 16 March it took twenty minutes, and nine out of ten houses in the old town were burning.\n\nAbout 3,600 to 4,000 people died. Many others saved themselves on the bank of the Main. After the war it was mainly women who cleared the rubble."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Us-luftbild 1945 wuerzburg stadtmitte no.7065.jpg",
+        "caption": {
+          "de": "Würzburg aus der Luft, Herbst 1945.",
+          "en": "Würzburg from the air, autumn 1945."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bayern, Würzburg, Trümmerfrauen NIK 5319.jpg",
+        "caption": {
+          "de": "Eine Lore mit Trümmern erinnert in Würzburg an die Frauen und Männer, die aufräumten.",
+          "en": "A wagon of rubble in Würzburg recalls the women and men who cleared the city."
+        },
+        "credit": "Nightflyer",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 3600,
+        "high": 5000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

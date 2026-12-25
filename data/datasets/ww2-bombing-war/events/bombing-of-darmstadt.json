@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-darmstadt",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Brandnacht von Darmstadt",
+    "en": "The night of fire in Darmstadt"
+  },
+  "summary": {
+    "de": "In weniger als einer halben Stunde setzen 234 Bomber Darmstadt in Brand. 11.500 Menschen sterben, jeder fünfte Tote ist ein Kind.",
+    "en": "In less than half an hour 234 bombers set Darmstadt on fire. 11,500 people die, one in five of the dead is a child."
+  },
+  "time": {
+    "start": "1944-09-11",
+    "end": "1944-09-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q885225",
+    "wikipedia": {
+      "de": "Luftangriff auf Darmstadt",
+      "en": "Bombing of Darmstadt in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Darmstadt",
+      "title": "Wikipedia (de): Luftangriff auf Darmstadt"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Darmstadt_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Darmstadt in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.6512, 49.8728],
+      "name": {
+        "de": "Darmstadt",
+        "en": "Darmstadt"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hier probierte die Royal Air Force etwas Neues aus. Die Bomber flogen von einem Punkt aus wie die Streben eines Fächers über die Stadt. So blieb kaum eine Lücke. Zuerst rissen Sprengbomben die Dächer auf, dann fielen mehr als 250.000 Brandbomben hinein.\n\nNach einer Stunde war daraus ein Feuersturm geworden. Selbst der Teer auf den Straßen brannte. Von 110.000 Einwohnern verloren 66.000 ihr Zuhause. Unter den Toten waren 368 Kriegsgefangene und 492 Zwangsarbeiter.",
+        "en": "Here the Royal Air Force tried out something new. From one point the bombers flew over the city like the ribs of a fan. So hardly any gap remained. First high explosives tore open the roofs, then more than 250,000 incendiaries fell inside.\n\nAfter an hour this had become a firestorm. Even the tar on the streets burned. Of 110,000 inhabitants 66,000 lost their homes. Among the dead were 368 prisoners of war and 492 forced labourers."
+      },
+      "significance": {
+        "de": "Den Fächer flog die Royal Air Force danach auch über Braunschweig, Heilbronn und Dresden.",
+        "en": "After this the Royal Air Force flew the fan over Braunschweig, Heilbronn and Dresden too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Luisenplatz Darmstadt 1944.jpg",
+        "caption": {
+          "de": "Der Luisenplatz in Darmstadt am Tag nach der Brandnacht, September 1944.",
+          "en": "Luisenplatz in Darmstadt on the day after the night of fire, September 1944."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 11500
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 66000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

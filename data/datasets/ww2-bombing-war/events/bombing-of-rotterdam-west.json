@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-rotterdam-west",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Das vergessene Bombardement von Rotterdam",
+    "en": "The forgotten bombing of Rotterdam"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber wollen eine Werft treffen und verwechseln sie mit einem anderen Hafen. Mindestens 453 Menschen in Rotterdam sterben.",
+    "en": "American bombers mean to hit a shipyard and confuse it with another harbour. At least 453 people in Rotterdam die."
+  },
+  "time": "1943-03-31",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://nl.wikipedia.org/wiki/Bombardement_op_Rotterdam-West",
+      "title": "Wikipedia (nl): Bombardement op Rotterdam-West"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.433, 51.913],
+      "name": {
+        "de": "Rotterdam-West",
+        "en": "Rotterdam West"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Ziel war die Werft Wilton-Fijenoord in Schiedam. 102 Bomber starteten. Vier der sechs Gruppen drehten wegen der dichten Wolken um. Zwei machten weiter und hielten einen anderen Hafen für die Werft. Alle warfen auf das Zeichen eines einzigen Mannes.\n\nDie Bomben fielen kurz vor halb zwei auf ein Wohnviertel. Etwa 13.000 Menschen verloren ihr Zuhause. Nach fünfzig Stunden fand ein Feuerwehrmann unter den Trümmern ein dreijähriges Mädchen, das noch lebte.\n\nEs war schon der zweite schwere Angriff auf Rotterdam, nach dem der Deutschen von 1940. Über diesen sprach lange kaum jemand. Eine Liste mit den Namen der Toten gibt es erst seit 2023.",
+        "en": "The target was the Wilton-Fijenoord shipyard in Schiedam. 102 bombers took off. Four of the six groups turned back because of the thick clouds. Two went on and took another harbour for the shipyard. All dropped their bombs on the signal of one single man.\n\nThe bombs fell on a residential district shortly before half past one. About 13,000 people lost their homes. After fifty hours a fireman found a three-year-old girl under the rubble who was still alive.\n\nIt was the second heavy raid on Rotterdam, after that of the Germans in 1940. For a long time hardly anyone spoke about this one. A list with the names of the dead has existed only since 2023."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gevolgen geallieerd bombardement op Rotterdam op 31 maart 1943.jpg",
+        "caption": {
+          "de": "Rotterdam, 2. April 1943: Nach 50 Stunden unter Trümmern wird ein dreijähriges Kind gerettet.",
+          "en": "Rotterdam, 2 April 1943: after 50 hours under the rubble a three-year-old child is saved."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Rotterdam kunstwerk vergeten bombardement.jpg",
+        "caption": {
+          "de": "„Das vergessene Bombardement“, ein Denkmal von Mathieu Ficheroux in Rotterdam.",
+          "en": "“The forgotten bombardment”, a memorial by Mathieu Ficheroux in Rotterdam."
+        },
+        "credit": "Wikifrits",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "low": 453
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

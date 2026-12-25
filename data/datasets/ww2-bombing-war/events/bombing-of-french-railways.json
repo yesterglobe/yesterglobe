@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-french-railways",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf die Bahnhöfe Frankreichs",
+    "en": "Bombs on the railways of France"
+  },
+  "summary": {
+    "de": "Vor der Landung in der Normandie zerstören die Alliierten die Bahnen in Frankreich und Belgien. Tausende Zivilisten sterben.",
+    "en": "Before the landing in Normandy the Allies destroy the railways in France and Belgium. Thousands of civilians die."
+  },
+  "time": {
+    "start": "1944-03-06",
+    "end": "1944-06-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7834891",
+    "wikipedia": {
+      "en": "Transport Plan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/III/AAF-III-3.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 3: Europe: Argument to V-E Day, 1951",
+      "locator": "chapter 3, Plan for Overlord"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Noisy-le-Sec",
+      "title": "Wikipedia (fr): Bombardement de Noisy-le-Sec"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport_Plan",
+      "title": "Wikipedia (en): Transport Plan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_France_during_World_War_II",
+      "title": "Wikipedia (en): Bombing of France during World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.46, 48.896],
+      "name": {
+        "de": "Noisy-le-Sec bei Paris",
+        "en": "Noisy-le-Sec near Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Deutsche Verstärkung sollte die Küste nicht mit dem Zug erreichen. Dafür mussten Rangierbahnhöfe und Werkstätten zerstört werden, und die lagen in bewohnten Vierteln. Churchill erschrak: Manche Schätzungen sagten bis zu 160.000 Opfer voraus. General Eisenhower bestand auf dem Plan.\n\nIn Noisy-le-Sec bei Paris warfen am 18. April 200 Bomber etwa 2.000 Bomben ab. In zwanzig Minuten starben 464 Menschen. Einen Tag später traf es Rouen, am 21. April den Norden von Paris.\n\nDer Plan ging auf. Am Tag der Landung kamen deutsche Truppen nur langsam voran.",
+        "en": "German reinforcements were not to reach the coast by train. For this, railway yards and workshops had to be destroyed, and these lay in residential districts. Churchill was shocked: some estimates predicted up to 160,000 casualties. General Eisenhower insisted on the plan.\n\nAt Noisy-le-Sec near Paris 200 bombers dropped about 2,000 bombs on 18 April. In twenty minutes 464 people died. A day later it was Rouen, on 21 April the north of Paris.\n\nThe plan worked. After the landing German troops moved forward only slowly."
+      },
+      "significance": {
+        "de": "Viele Franzosen begrüßten die Befreier und trauerten zugleich um Tote, die deren Bomben getötet hatten.",
+        "en": "Many French people welcomed the liberators and at the same time mourned the dead whom their bombs had killed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:vichy-france",
+        "best": 464,
+        "note": {
+          "de": "Tote in Noisy-le-Sec.",
+          "en": "Dead in Noisy-le-Sec."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

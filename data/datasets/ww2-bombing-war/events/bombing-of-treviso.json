@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-treviso",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Karfreitag in Treviso",
+    "en": "Good Friday in Treviso"
+  },
+  "summary": {
+    "de": "159 amerikanische Bomber zielen auf den Bahnhof und treffen die ganze Stadt. Nach fünf Minuten sind mehr als tausend Menschen tot.",
+    "en": "159 American bombers aim at the railway station and hit the whole city. After five minutes more than a thousand people are dead."
+  },
+  "time": "1944-04-07",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q51146",
+    "wikipedia": {
+      "en": "Bombing of Treviso in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://it.wikipedia.org/wiki/Bombardamento_di_Treviso",
+      "title": "Wikipedia (it): Bombardamento di Treviso"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Treviso_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Treviso in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.245, 45.666],
+      "name": {
+        "de": "Treviso",
+        "en": "Treviso"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italian-social-republic",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Treviso lag an der Bahnlinie, die Deutschland mit der Front in Italien verband. Um ein Uhr mittags heulten die Sirenen, um 13.24 Uhr fielen die ersten Bomben. Um 13.29 Uhr war es vorbei.\n\nGanze Viertel lagen in Trümmern, auch ein Teil des Palazzo dei Trecento aus dem Mittelalter. 123 der Toten waren Kinder. Etwa 30.000 Menschen verloren ihr Zuhause.",
+        "en": "Treviso lay on the railway that linked Germany with the front in Italy. At one in the afternoon the sirens wailed, at 1.24 the first bombs fell. By 1.29 it was over.\n\nWhole districts lay in ruins, and part of the medieval Palazzo dei Trecento too. 123 of the dead were children. About 30,000 people lost their homes."
+      },
+      "note": {
+        "de": "Die Angaben reichen von 1.000 bis 1.600 Toten. In den Akten der Stadt stehen 1.470.",
+        "en": "Figures range from 1,000 to 1,600 dead. The city’s records give 1,470."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Palazzo300Bombardamento.jpg",
+        "caption": {
+          "de": "Der Palast der Dreihundert in Treviso nach dem Angriff, 1944.",
+          "en": "The Palace of the Three Hundred in Treviso after the raid, 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "best": 1470,
+        "low": 1000,
+        "high": 1600
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

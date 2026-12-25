@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-war-in-europe",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Bombenkrieg in Europa",
+    "en": "The bombing war in Europe"
+  },
+  "summary": {
+    "de": "Fünf Jahre lang werfen Flugzeuge Bomben auf Städte. Erst trifft es Warschau, Rotterdam und London, dann vor allem Deutschland.",
+    "en": "For five years aircraft drop bombs on cities. First Warsaw, Rotterdam and London are hit, then above all Germany."
+  },
+  "time": {
+    "start": "1940-05-10",
+    "end": "1945-05-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q715695",
+    "wikipedia": {
+      "en": "Strategic bombing during World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "http://www.anesi.com/ussbs02.htm",
+      "title": "United States Strategic Bombing Survey: Summary Report (European War), 30 September 1945",
+      "locator": "The Attack; The Civilians"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_France_during_World_War_II",
+      "title": "Wikipedia (en): Bombing of France during World War II"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_bombing_during_World_War_II",
+      "title": "Wikipedia (en): Strategic bombing during World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.4, 51.5],
+      "name": {
+        "de": "Europa",
+        "en": "Europe"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Deutschland begann den Krieg auch aus der Luft: gegen Warschau, Rotterdam, London und Belgrad. Britische Bomber flogen seit Mai 1940 nachts nach Deutschland. Anfangs trafen sie selten, was sie treffen sollten.\n\nAb 1942 griff die Royal Air Force ganze Städte an. Sie wollte die Industrie treffen, indem sie die Wohnungen der Arbeiter zerstörte und den Menschen den Mut nahm. Die Amerikaner kamen am Tag und zielten auf Fabriken, Bahnhöfe und Raffinerien. Auch ihre Bomben fielen oft auf Wohnhäuser.\n\nDie amerikanische Untersuchung nach dem Krieg zählte 2,7 Millionen Tonnen Bomben und schätzte 305.000 Tote in Deutschland. 7,5 Millionen Menschen verloren ihre Wohnung. Von den Besatzungen kamen je 79.000 Amerikaner und Briten nicht zurück. In Frankreich starben mindestens 68.000 Zivilisten durch alliierte Bomben.",
+        "en": "Germany began the war from the air too: against Warsaw, Rotterdam, London and Belgrade. British bombers had been flying to Germany by night since May 1940. At first they rarely hit what they were meant to hit.\n\nFrom 1942 the Royal Air Force attacked whole cities. It wanted to hit industry by destroying the homes of the workers and taking away people’s courage. The Americans came by day and aimed at factories, railways and refineries. Their bombs too often fell on houses.\n\nThe American study after the war counted 2.7 million tons of bombs and estimated 305,000 dead in Germany. 7.5 million people lost their homes. Of the crews, 79,000 Americans and as many British did not come back. In France at least 68,000 civilians were killed by Allied bombs."
+      },
+      "significance": {
+        "de": "Die Bomben allein beendeten den Krieg nicht. Aber sie nahmen der Wehrmacht 1944 das Benzin und die Bahn. Ob es richtig war, Wohnviertel zu verbrennen, wird bis heute gestritten.",
+        "en": "The bombs alone did not end the war. But in 1944 they took fuel and railways from the Wehrmacht. Whether it was right to burn residential districts is still argued about today."
+      },
+      "note": {
+        "de": "Die Studie nennt ihre 305.000 Toten selbst eine Mindestzahl.",
+        "en": "The study itself calls its 305,000 dead a minimum."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "United States bombing raid over a German city - NARA - 197269.jpg",
+        "caption": {
+          "de": "Ein amerikanischer Bomber über Berlin, 19. Mai 1944. Die Bombe eines anderen Flugzeugs hat sein Leitwerk getroffen. Alle elf Männer starben.",
+          "en": "An American bomber over Berlin, 19 May 1944. A bomb from another aircraft has hit its tail. All eleven men died."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Fundort Luftmine 04 Koblenz 2011.jpg",
+        "caption": {
+          "de": "Koblenz, Dezember 2011: Eine britische Bombe liegt noch im Rhein.",
+          "en": "Koblenz, December 2011: a British bomb is still lying in the Rhine."
+        },
+        "credit": "Holger Weinandt",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 305000,
+        "note": {
+          "de": "Zivilisten in Deutschland, Mindestzahl der amerikanischen Studie.",
+          "en": "Civilians in Germany, minimum given by the American study."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

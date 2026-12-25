@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-peenemunde",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Angriff auf die Raketenbauer",
+    "en": "The raid on the rocket makers"
+  },
+  "summary": {
+    "de": "Bei Vollmond greifen 596 britische Bomber die deutsche Raketenforschung in Peenemünde an. Die meisten Toten sind Zwangsarbeiter.",
+    "en": "By a full moon 596 British bombers attack the German rocket research station at Peenemünde. Most of the dead are forced labourers."
+  },
+  "time": {
+    "start": "1943-08-17",
+    "end": "1943-08-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15264163",
+    "wikipedia": {
+      "de": "Operation Hydra",
+      "en": "Operation Hydra (1943)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+      "title": "Wikipedia (en): Operation Hydra (1943)"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Operation_Hydra",
+      "title": "Wikipedia (de): Operation Hydra"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-III/UK-RAF-III-1.html",
+      "title": "Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 3: The Fight Is Won, 1954",
+      "locator": "chapter 1, Pointblank and Area Attacks, 17th/18th August"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.795, 54.145],
+      "name": {
+        "de": "Peenemünde auf Usedom",
+        "en": "Peenemünde on Usedom"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Peenemünde an der Ostsee entwickelten Ingenieure die Rakete V2. Berichte aus dem Widerstand und Luftbilder hatten sie verraten. Die Flieger wussten nicht genau, worum es ging. Man sagte ihnen, dass sie wiederkommen müssten, falls sie nicht träfen.\n\nZiel waren diesmal die Menschen: die Häuser der Forscher. Doch die ersten Leuchtzeichen fielen zu weit südlich, und ein Drittel der ersten Welle bombardierte das Lager Trassenheide. Dort waren Zwangsarbeiter eingesperrt, 612 von ihnen starben. In der Siedlung der Forscher starben etwa 170 Menschen, zwei davon führende Ingenieure.\n\nDeutsche Nachtjäger schossen auf dem Rückweg viele Bomber ab, 40 gingen verloren.",
+        "en": "At Peenemünde on the Baltic engineers were developing the V2 rocket. Reports from the resistance and aerial photographs had given them away. The airmen did not know exactly what it was about. They were told they would have to come back if they missed.\n\nThis time the target was people: the homes of the scientists. But the first markers fell too far south, and a third of the first wave bombed the Trassenheide camp. Forced labourers were locked in there, and 612 of them died. In the scientists’ housing estate about 170 people died, two of them leading engineers.\n\nOn the way back German night fighters shot down many bombers, and 40 were lost."
+      },
+      "significance": {
+        "de": "Die Fertigung der Raketen zog in einen Stollen im Harz um. Dort mussten Häftlinge des Lagers Mittelbau-Dora sie bauen.",
+        "en": "The production of the rockets moved into a tunnel in the Harz mountains. There the prisoners of the Mittelbau-Dora camp had to build them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Air-34-184s2a.jpg",
+        "caption": {
+          "de": "Ein Luftbild von Peenemünde aus britischen Akten.",
+          "en": "An aerial photograph of Peenemünde from British files."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 612,
+        "note": {
+          "de": "Zwangsarbeiter im Lager Trassenheide.",
+          "en": "Forced labourers in the Trassenheide camp."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 170,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 215,
+        "note": {
+          "de": "Flieger.",
+          "en": "Airmen."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

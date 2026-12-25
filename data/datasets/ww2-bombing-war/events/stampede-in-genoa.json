@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:stampede-in-genoa",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Toten am Schutzraum in Genua",
+    "en": "The dead at the shelter in Genoa"
+  },
+  "summary": {
+    "de": "Nach einer Bombennacht drängen bei neuem Alarm alle zugleich in einen Schutzraum. Mindestens 354 Menschen werden erdrückt.",
+    "en": "After a night of bombs everyone pushes into a shelter at once when the alarm sounds again. At least 354 people are crushed."
+  },
+  "time": "1942-10-23",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q86675044",
+    "wikipedia": {
+      "en": "Bombing of Genoa in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Genoa_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Genoa in World War II",
+      "locator": "22/23 October 1942; 23/24 October 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.9345, 44.4056],
+      "name": {
+        "de": "Porta Soprana, Genua",
+        "en": "Porta Soprana, Genoa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 23. Oktober hatten britische Bomber zum ersten Mal eine italienische Stadt mit einem großen Brandangriff getroffen. Hundert Flugzeuge warfen 179 Tonnen Bomben ab. Der Dogenpalast und Teile der Altstadt wurden getroffen, 39 Menschen starben.\n\nAm nächsten Abend heulten die Sirenen wieder. Alle hatten die Nacht davor noch im Kopf. Am Eingang eines Schutzraums an der Porta Soprana brach Panik aus. Dort starben viel mehr Menschen als durch die Bomben.",
+        "en": "During the night to 23 October British bombers had hit an Italian city with a great fire raid for the first time. A hundred aircraft dropped 179 tons of bombs. The Doge’s Palace and parts of the old city were hit, 39 people died.\n\nThe next evening the sirens wailed again. Everyone still had the night before in mind. At the entrance of a shelter near Porta Soprana panic broke out. Far more people died there than from the bombs."
+      },
+      "note": {
+        "de": "Die amtliche Zahl ist 354. Andere schätzen 500 Tote.",
+        "en": "The official figure is 354. Others estimate 500 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A-blitzed-area-in-Genoa-1942-391766815144.jpg",
+        "caption": {
+          "de": "Genua nach britischen Angriffen, 1942, aus der Luft.",
+          "en": "Genoa after British raids, 1942, from the air."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "low": 354,
+        "high": 500
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

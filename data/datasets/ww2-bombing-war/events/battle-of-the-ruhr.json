@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-ruhr",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Fünf Monate Bomben auf das Ruhrgebiet",
+    "en": "Five months of bombs on the Ruhr"
+  },
+  "summary": {
+    "de": "Von März bis Juli 1943 greifen britische Bomber fast jede Nacht Städte an Rhein und Ruhr an. Etwa 21.000 Menschen sterben.",
+    "en": "From March to July 1943 British bombers attack cities on the Rhine and Ruhr almost every night. About 21,000 people die."
+  },
+  "time": {
+    "start": "1943-03-05",
+    "end": "1943-07-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q329506",
+    "wikipedia": {
+      "de": "Luftangriffe auf das Ruhrgebiet",
+      "en": "Battle of the Ruhr"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ruhr",
+      "title": "Wikipedia (en): Battle of the Ruhr"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-13.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 13, Casablanca and the Ruhr"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.0116, 51.4556],
+      "name": {
+        "de": "Essen und das Ruhrgebiet",
+        "en": "Essen and the Ruhr"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Ruhrgebiet lagen Kohle, Stahl und die Waffenfabriken von Krupp. Rauch und Dunst hatten es lange versteckt. Nun führten Funksignale aus England schnelle Flugzeuge genau ans Ziel. Sie warfen farbige Leuchtzeichen ab, und die anderen zielten darauf.\n\nAm 5. März brannte Essen. Es folgten Duisburg, Dortmund, Bochum, Düsseldorf, Köln und viele andere. Unter den Toten waren auch Zwangsarbeiter und Kriegsgefangene.\n\nDie Royal Air Force verlor in diesen Monaten 675 Flugzeuge.",
+        "en": "The Ruhr had coal, steel and the arms factories of Krupp. Smoke and haze had long hidden it. Now radio signals from England guided fast aircraft exactly to the target. They dropped coloured markers, and the others aimed at them.\n\nOn 5 March Essen burned. Duisburg, Dortmund, Bochum, Düsseldorf, Cologne and many others followed. Among the dead were forced labourers and prisoners of war too.\n\nThe Royal Air Force lost 675 aircraft in these months."
+      },
+      "significance": {
+        "de": "Zum ersten Mal traf die Royal Air Force das wichtigste Industriegebiet Deutschlands auf Dauer.",
+        "en": "For the first time the Royal Air Force hit Germany’s most important industrial region over a long period."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-941, Essen, zerstörte Krupp-Werke, Luftaufnahme.jpg",
+        "caption": {
+          "de": "Die zerstörten Krupp-Werke in Essen, 1945.",
+          "en": "The ruined Krupp works in Essen, 1945."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 21000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

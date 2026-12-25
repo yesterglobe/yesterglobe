@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-konigsberg",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Königsberg brennt",
+    "en": "Königsberg burns"
+  },
+  "summary": {
+    "de": "In zwei Nächten zerstören britische Bomber die alte Stadt des Philosophen Kant. Etwa 5.000 Menschen sterben, 200.000 sind obdachlos.",
+    "en": "In two nights British bombers destroy the old city of the philosopher Kant. About 5,000 people die, 200,000 are homeless."
+  },
+  "time": {
+    "start": "1944-08-26",
+    "end": "1944-08-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q671511",
+    "wikipedia": {
+      "de": "Luftangriffe auf Königsberg",
+      "en": "Bombing of Königsberg in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Königsberg",
+      "title": "Wikipedia (de): Luftangriffe auf Königsberg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Königsberg_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Königsberg in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.512, 54.707],
+      "name": {
+        "de": "Königsberg, heute Kaliningrad",
+        "en": "Königsberg, now Kaliningrad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Königsberg in Ostpreußen lag am äußersten Rand dessen, was britische Bomber erreichen konnten. Manche waren mehr als zehn Stunden unterwegs. Auf dem Weg flogen sie über das neutrale Schweden.\n\nBeim zweiten Angriff in der Nacht zum 30. August verbrannten der Dom, das Schloss, die Universität und zwölf weitere Kirchen. Getroffen wurden vor allem Wohnhäuser.",
+        "en": "Königsberg in East Prussia lay at the very edge of what British bombers could reach. Some were in the air for more than ten hours. On the way they flew over neutral Sweden.\n\nIn the second raid, during the night to 30 August, the cathedral, the castle, the university and twelve other churches burned down. Most of the buildings hit were homes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Zerstörung Königsbergs.jpg",
+        "caption": {
+          "de": "Königsberg nach den beiden Angriffen, August 1944.",
+          "en": "Königsberg after the two raids, August 1944."
+        },
+        "credit": "Fritz Krauskopf",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 5000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 200000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

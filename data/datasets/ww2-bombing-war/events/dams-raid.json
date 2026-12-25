@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:dams-raid",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Angriff auf die Talsperren",
+    "en": "The dams raid"
+  },
+  "summary": {
+    "de": "Mit springenden Bomben sprengen britische Flieger zwei Staumauern. In der Flutwelle sterben etwa 1.600 Menschen, die meisten Zwangsarbeiterinnen und Zwangsarbeiter.",
+    "en": "With bouncing bombs British airmen breach two dams. About 1,600 people die in the flood wave, most of them forced labourers."
+  },
+  "time": {
+    "start": "1943-05-16",
+    "end": "1943-05-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q845203",
+    "wikipedia": {
+      "de": "Operation Chastise",
+      "en": "Operation Chastise"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Chastise",
+      "title": "Wikipedia (en): Operation Chastise"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-13.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 13, Casablanca and the Ruhr, 16th/17th May"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.059, 51.489],
+      "name": {
+        "de": "Möhnetalsperre",
+        "en": "Möhne Dam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Ruhrgebiet bekam Wasser und Strom aus Stauseen. Der Ingenieur Barnes Wallis entwarf eine Bombe, die über das Wasser sprang und an der Mauer versank. Sie musste nachts aus nur 18 Metern Höhe fallen. Zwei Scheinwerfer unter dem Flugzeug halfen: Trafen sich ihre Lichter auf dem Wasser, stimmte die Höhe.\n\n19 Bomber unter Guy Gibson starteten. Die Mauern an Möhne und Eder brachen, die Sorpe hielt. Das Wasser schoss durch die Täler, überflutete Dörfer und Fabriken und zerstörte zwei Kraftwerke. Etwa 1.000 der Toten waren verschleppte Arbeiter, die meisten aus der Sowjetunion.\n\n53 Flieger starben, acht der 19 Bomber gingen verloren. Bis September lief die Produktion wieder normal.",
+        "en": "The Ruhr got water and electricity from reservoirs. The engineer Barnes Wallis designed a bomb that bounced across the water and sank at the wall. It had to be dropped at night from a height of only 18 metres. Two spotlights under the aircraft helped: when their beams met on the water, the height was right.\n\n19 bombers under Guy Gibson took off. The walls of the Möhne and the Eder broke, the Sorpe held. The water shot through the valleys, flooded villages and factories and destroyed two power stations. About 1,000 of the dead were deported workers, most of them from the Soviet Union.\n\n53 airmen died, and eight of the 19 bombers were lost. By September production was back to normal."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mohne Dam Breached.jpg",
+        "caption": {
+          "de": "Die Möhnetalsperre am Morgen nach dem Angriff, 17. Mai 1943.",
+          "en": "The Möhne dam on the morning after the raid, 17 May 1943."
+        },
+        "credit": "Royal Air Force, Jerry Fray",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-637-4192-20, Zerstörte Möhnetalsperre.jpg",
+        "caption": {
+          "de": "Die Lücke in der Staumauer, Mai 1943.",
+          "en": "The gap in the dam, May 1943."
+        },
+        "credit": "Schalber / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 1600,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 600 Deutsche und 1.000 Zwangsarbeiter.",
+          "en": "About 600 Germans and 1,000 forced labourers."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 53
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-ruhr"
+      }
+    ]
+  }
+}

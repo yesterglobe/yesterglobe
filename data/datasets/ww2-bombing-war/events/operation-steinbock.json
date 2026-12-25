@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-steinbock",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Noch einmal Bomben auf London",
+    "en": "Bombs on London once more"
+  },
+  "summary": {
+    "de": "Als Rache für die Angriffe auf deutsche Städte schickt Hitler seine letzten Bomber gegen London. Die meisten gehen verloren.",
+    "en": "In revenge for the raids on German cities Hitler sends his last bombers against London. Most of them are lost."
+  },
+  "time": {
+    "start": "1944-01-21",
+    "end": "1944-05-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q532228",
+    "wikipedia": {
+      "de": "Unternehmen Steinbock",
+      "en": "Operation Steinbock"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Steinbock",
+      "title": "Wikipedia (en): Operation Steinbock"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-20.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "chapter 20, The Dwindling Threat"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1, 51.5],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mühsam hatte die Luftwaffe 524 Bomber zusammengezogen. Die Besatzungen waren jung und wenig geübt. In der ersten Nacht fand nur ein kleiner Teil von ihnen London.\n\nDie Briten nannten die Angriffe „Baby Blitz“. Für die Menschen darunter waren sie nicht klein: 1.556 Zivilisten starben. Als die Alliierten im Juni in der Normandie landeten, fehlten der Luftwaffe die 329 verlorenen Bomber.",
+        "en": "With great effort the Luftwaffe had gathered 524 bombers. The crews were young and had little training. On the first night only a small part of them found London.\n\nThe British called the raids the “Baby Blitz”. For the people below they were not small: 1,556 civilians died. When the Allies landed in Normandy in June, the Luftwaffe was missing the 329 bombers it had lost."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pall Mall (22058955226).jpg",
+        "caption": {
+          "de": "Bombenschäden in der Londoner Straße Pall Mall, Februar 1944.",
+          "en": "Bomb damage in Pall Mall in London, February 1944."
+        },
+        "credit": "Leonard Bentley",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1556
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

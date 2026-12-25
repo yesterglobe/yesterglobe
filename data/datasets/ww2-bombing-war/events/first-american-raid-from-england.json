@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-american-raid-from-england",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der erste Angriff der Amerikaner",
+    "en": "The first American raid"
+  },
+  "summary": {
+    "de": "Zwölf Fliegende Festungen greifen am hellen Tag den Rangierbahnhof von Rouen an. Alle kehren zurück.",
+    "en": "Twelve Flying Fortresses attack the railway yard of Rouen in broad daylight. All of them return."
+  },
+  "time": "1942-08-17",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/I/AAF-I-18.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 1: Plans and Early Operations, 1948",
+      "locator": "chapter 18, Rouen-Sotteville, No. 1, 17 August 1942"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-7.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "chapter 7, The Daylight Bombing Experiment"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.09, 49.409],
+      "name": {
+        "de": "Sotteville bei Rouen",
+        "en": "Sotteville near Rouen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Briten flogen nachts, weil es am Tag zu gefährlich war. Die Amerikaner wollten es trotzdem am Tag versuchen und genau zielen. Viele Briten zweifelten daran.\n\nGeneral Ira Eaker flog selbst mit, in der Maschine „Yankee Doodle“. Britische Jäger begleiteten die zwölf Bomber. Am Flugplatz Grafton Underwood warteten Generäle und etwa 30 Reporter. Um sieben Uhr abends landete der erste Bomber, die anderen folgten. Niemand war im Kampf verletzt worden.",
+        "en": "The British flew by night because it was too dangerous by day. The Americans wanted to try it by day all the same, and to aim precisely. Many of the British had doubts.\n\nGeneral Ira Eaker flew along himself, in the aircraft “Yankee Doodle”. British fighters escorted the twelve bombers. At Grafton Underwood airfield generals and about 30 reporters were waiting. At seven in the evening the first bomber landed, and the others followed. Nobody had been wounded in combat."
+      },
+      "significance": {
+        "de": "Von nun an kamen die Amerikaner am Tag und die Briten in der Nacht.",
+        "en": "From now on the Americans came by day and the British by night."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

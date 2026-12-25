@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-nuremberg-1944",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die schwerste Nacht der Royal Air Force",
+    "en": "The Royal Air Force’s worst night"
+  },
+  "summary": {
+    "de": "Bei Mondlicht fliegen 795 Bomber nach Nürnberg. 95 kommen nicht zurück. In keiner anderen Nacht verliert die Royal Air Force so viele.",
+    "en": "By moonlight 795 bombers fly to Nuremberg. 95 do not come back. On no other night does the Royal Air Force lose so many."
+  },
+  "time": {
+    "start": "1944-03-30",
+    "end": "1944-03-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-III/UK-RAF-III-1.html",
+      "title": "Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 3: The Fight Is Won, 1954",
+      "locator": "chapter 1, Pointblank and Area Attacks, 30th/31st March, 1944"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin_(RAF_campaign)",
+      "title": "Wikipedia (en): Battle of Berlin (RAF campaign)",
+      "locator": "Night of 30/31 March 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.0775, 49.4539],
+      "name": {
+        "de": "Nürnberg",
+        "en": "Nuremberg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wolken sollten die Bomber schützen. Doch schon vor Belgien riss der Himmel auf, der Mond schien, und hinter den Flugzeugen standen weiße Streifen. Der Weg führte lange geradeaus, genau dorthin, wo die Nachtjäger warteten.\n\nDie Kämpfe zogen sich über 400 Kilometer hin. Ein deutscher Pilot erzählte später, am nächsten Tag habe eine Linie aus rauchenden Trümmern gezeigt, wo die Bomber geflogen waren. In Nürnberg selbst richtete der Angriff wenig aus.",
+        "en": "Clouds were meant to protect the bombers. But the sky cleared even before Belgium, the moon shone, and white trails stood behind the aircraft. The route led straight on for a long time, right to where the night fighters were waiting.\n\nThe fighting stretched over 400 kilometres. A German pilot later said that the next day a line of smouldering wrecks showed where the bombers had flown. In Nuremberg itself the raid achieved little."
+      },
+      "significance": {
+        "de": "Mehr als jeder zehnte Bomber ging verloren. So konnte die Royal Air Force nicht weitermachen.",
+        "en": "More than one bomber in ten was lost. The Royal Air Force could not go on like this."
+      },
+      "note": {
+        "de": "Manche Zählungen nennen 94 verlorene Bomber.",
+        "en": "Some counts give 94 bombers lost."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ruins of Nuremberg after World War II.jpg",
+        "caption": {
+          "de": "Nürnberg nach dem Krieg, 1945. Die Altstadt wurde erst bei einem späteren Angriff am 2. Januar 1945 zerstört.",
+          "en": "Nuremberg after the war, 1945. The old town was destroyed only in a later raid on 2 January 1945."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

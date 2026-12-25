@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:second-schweinfurt-raid",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der schwarze Donnerstag",
+    "en": "Black Thursday"
+  },
+  "summary": {
+    "de": "Wieder greifen die Amerikaner Schweinfurt an, wieder verlieren sie 60 Bomber. Danach fliegen sie monatelang nicht mehr so weit.",
+    "en": "The Americans attack Schweinfurt again and lose 60 bombers again. After that they do not fly so far for months."
+  },
+  "time": "1943-10-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7443488",
+    "wikipedia": {
+      "en": "Second Schweinfurt raid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Schweinfurt_raid",
+      "title": "Wikipedia (en): Second Schweinfurt raid"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/II/AAF-II-21.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 2: Europe: Torch to Pointblank, 1949",
+      "locator": "chapter 21, The Autumn Crisis"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.221, 50.045],
+      "name": {
+        "de": "Schweinfurt",
+        "en": "Schweinfurt"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "291 Bomber starteten. Sobald die eigenen Jäger umkehren mussten, griffen die Deutschen an, Welle auf Welle, mit Kanonen und Raketen. Etwa 650 von 2.900 Fliegern kamen nicht zurück.\n\nBomber könnten sich mit ihren vielen Maschinengewehren selbst schützen, hatten die Planer geglaubt. Das stimmte nicht. Nun warteten sie auf ein Jagdflugzeug, das bis Berlin und zurück fliegen konnte.",
+        "en": "291 bombers took off. As soon as their own fighters had to turn back, the Germans attacked, wave after wave, with cannon and rockets. About 650 of 2,900 airmen did not come back.\n\nThe planners had believed that bombers could protect themselves with their many machine guns. That was not true. Now they waited for a fighter that could fly to Berlin and back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schweinfurt in flames while a B-17 heads for home, 14 October 1943.jpg",
+        "caption": {
+          "de": "Rauch über Schweinfurt, 14. Oktober 1943.",
+          "en": "Smoke over Schweinfurt, 14 October 1943."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-states",
+        "best": 650,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verlorene Flieger.",
+          "en": "Airmen lost."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

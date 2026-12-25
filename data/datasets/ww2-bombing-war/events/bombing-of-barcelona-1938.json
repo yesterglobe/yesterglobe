@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-barcelona-1938",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Drei Tage Bomben auf Barcelona",
+    "en": "Three days of bombs on Barcelona"
+  },
+  "summary": {
+    "de": "Mussolini lässt Barcelona alle drei Stunden bombardieren, um den Menschen den Mut zu nehmen. Bis zu 1.300 sterben.",
+    "en": "Mussolini has Barcelona bombed every three hours to break the people’s spirit. Up to 1,300 die."
+  },
+  "time": {
+    "start": "1938-03-16",
+    "end": "1938-03-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3816697",
+    "wikipedia": {
+      "de": "See- und Luftangriffe auf Barcelona",
+      "en": "Bombing of Barcelona"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Barcelona",
+      "title": "Wikipedia (en): Bombing of Barcelona"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.17, 41.387],
+      "name": {
+        "de": "Barcelona",
+        "en": "Barcelona"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Barcelona gehörte im Bürgerkrieg zur Republik. Die italienischen Bomber starteten auf Mallorca und trugen spanische Zeichen. Zwischen dem Abend des 16. und dem Nachmittag des 18. März kamen sie siebzehnmal, etwa alle drei Stunden.\n\nMussolini hatte den Befehl selbst gegeben, ohne Franco zu fragen. Er glaubte, man könne einen Krieg gewinnen, indem man die Menschen in den Städten zermürbt. Auch der amerikanische Außenminister verurteilte den Angriff. Franco ließ die Angriffe am 19. März beenden, aus Sorge um den Ruf im Ausland.",
+        "en": "In the civil war Barcelona belonged to the Republic. The Italian bombers took off from Mallorca and carried Spanish markings. Between the evening of 16 March and the afternoon of 18 March they came seventeen times, about every three hours.\n\nMussolini had given the order himself without asking Franco. He believed that a war could be won by wearing down the people in the cities. The American secretary of state was among those who condemned the attack. Franco had the raids stopped on 19 March, worried about his reputation abroad."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Barcelona bombing (1938).jpg",
+        "caption": {
+          "de": "Bomben auf Barcelona, 17. März 1938. Italienische Flieger haben das Bild gemacht.",
+          "en": "Bombs on Barcelona, 17 March 1938. Italian airmen took the picture."
+        },
+        "credit": "Italian Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000,
+        "high": 1300,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

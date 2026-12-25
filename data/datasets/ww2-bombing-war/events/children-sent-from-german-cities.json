@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:children-sent-from-german-cities",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Kinderlandverschickung",
+    "en": "German children are sent to the country"
+  },
+  "summary": {
+    "de": "Auch Deutschland schickt Kinder aus den Städten fort. Viele leben Monate in Lagern, wo die Hitlerjugend sie erzieht.",
+    "en": "Germany too sends children away from the cities. Many live for months in camps where the Hitler Youth brings them up."
+  },
+  "time": "1940-09-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1741844",
+    "wikipedia": {
+      "de": "Kinderlandverschickung",
+      "en": "Evacuations of children in Germany during World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Kinderlandverschickung",
+      "title": "Wikipedia (de): Kinderlandverschickung",
+      "locator": "Erweiterte Kinderlandverschickung"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4, 52.52],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1940 flogen britische Bomber schon bis Berlin. Am 27. September ordnete Martin Bormann an, Kinder aus gefährdeten Städten fortzubringen. Das Wort „Evakuierung“ sollte niemand benutzen. Man sprach von „Kinderlandverschickung“, als ginge es um Ferien.\n\nKleine Kinder fuhren mit der Mutter oder kamen zu Familien. Schüler von zehn bis vierzehn Jahren lebten mit ihrer Klasse in Lagern, oft monatelang ohne die Eltern. Die Hitlerjugend bestimmte dort mit. Bis zum Kriegsende waren es wohl mehr als zwei Millionen Kinder.",
+        "en": "In the autumn of 1940 British bombers were already flying as far as Berlin. On 27 September Martin Bormann ordered children to be taken out of the threatened cities. Nobody was to use the word “evacuation”. The scheme was called “Kinderlandverschickung”, sending children to the country, as if it were about holidays.\n\nSmall children went with their mothers or were placed with families. Pupils aged ten to fourteen lived in camps with their class, often for months without their parents. The Hitler Youth had a say there. By the end of the war it was probably more than two million children."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-L16351, Schlesien, Berliner Kinder im KLV-Lager.jpg",
+        "caption": {
+          "de": "Kinder aus Berlin beim Unterricht in einem Lager in Schlesien, Oktober 1940. Das Bild erschien in der Presse des Regimes.",
+          "en": "Children from Berlin at their lessons in a camp in Silesia, October 1940. The picture appeared in the press of the regime."
+        },
+        "credit": "Schwahn / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

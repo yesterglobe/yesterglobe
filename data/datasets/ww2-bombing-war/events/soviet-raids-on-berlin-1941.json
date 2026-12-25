@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-raids-on-berlin-1941",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Sowjetische Bomber über Berlin",
+    "en": "Soviet bombers over Berlin"
+  },
+  "summary": {
+    "de": "Von einer Insel in der Ostsee fliegen sowjetische Marineflieger sieben Stunden nach Berlin und zurück. Niemand hat mit ihnen gerechnet.",
+    "en": "From an island in the Baltic, Soviet naval airmen fly to Berlin and back in seven hours. Nobody expected them."
+  },
+  "time": {
+    "start": "1941-08-08",
+    "end": "1941-09-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ru.wikipedia.org/wiki/Бомбардировки_Берлина_советской_авиацией_в_1941_году",
+      "title": "Wikipedia (ru): Бомбардировки Берлина советской авиацией в 1941 году"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Berlin in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4, 52.52],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nur von der Insel Ösel in Estland, heute Saaremaa, war Berlin noch zu erreichen. Auch sie lag schon hinter der deutschen Linie. Oberst Jewgeni Preobraschenski sollte mit 15 Besatzungen den ersten Angriff fliegen.\n\nÜber Stettin hielten die Deutschen sie für eigene Maschinen und luden sie mit Scheinwerfern zum Landen ein. Um halb zwei Uhr nachts erreichten fünf Flugzeuge das hell erleuchtete Berlin. Andere warfen ihre Bomben auf die Vororte und auf Stettin.\n\nDer Schaden war gering. Doch die Wirkung auf die Stimmung war groß, in beiden Ländern. Anfang September verlor die Rote Armee die Flugplätze in Estland, und die Angriffe hörten auf.",
+        "en": "Only from the island of Ösel in Estonia, today Saaremaa, could Berlin still be reached. It too already lay behind the German line. Colonel Yevgeny Preobrazhensky was to fly the first raid with 15 crews.\n\nOver Stettin the Germans took them for their own aircraft and invited them to land with searchlights. At half past one in the morning five aircraft reached a brightly lit Berlin. Others dropped their bombs on the suburbs and on Stettin.\n\nThe damage was slight. But the effect on morale was great, in both countries. In early September the Red Army lost the airfields in Estonia, and the raids stopped."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Экипаж бомбардировщика ДБ-3.jpg",
+        "caption": {
+          "de": "Die Besatzung eines sowjetischen Bombers vom Typ DB-3, 1941.",
+          "en": "The crew of a Soviet DB-3 bomber, 1941."
+        },
+        "credit": "Mil.ru",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

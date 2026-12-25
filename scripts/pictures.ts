@@ -26,6 +26,8 @@ interface Scene {
   zoom: number;
   pitch?: number;
   names?: boolean;
+  /** Shows ships, aircraft and marches on their way. */
+  paths?: boolean;
 }
 
 interface Handle {
@@ -135,6 +137,14 @@ const LEYTE: Scene = {
   span: 60,
   center: [123.2, 11.6],
   zoom: 4.7,
+};
+/** The night of the firestorm, with the bombers on their way across the North Sea. */
+const HAMBURG: Scene = {
+  t: fromCivil(1943, 7, 27) + 22.95 / 24,
+  span: 3,
+  center: [5.4, 53.3],
+  zoom: 5.4,
+  paths: true,
 };
 /** Autumn of 1942, when most of Europe is in the hands of the murderers. */
 const HOLOCAUST: Scene = {
@@ -296,6 +306,11 @@ const STORIES = {
     scene: LEYTE,
     de: ['Bis zur Bucht von Tokio', '1943–1945'],
     en: ['To Tokyo Bay', '1943–1945'],
+  },
+  'ww2-bombs-on-cities': {
+    scene: HAMBURG,
+    de: ['Bomben auf Städte', 'Der Krieg aus der Luft'],
+    en: ['Bombs on cities', 'The war from the air'],
   },
   'holocaust-from-the-first-law-to-today': {
     scene: HOLOCAUST,
@@ -461,6 +476,11 @@ function cards(): Map<string, Card> {
     title: l === 'de' ? 'Der Pazifikkrieg 1943–1945' : 'The Pacific War, 1943–1945',
     line: l === 'de' ? 'Von Tarawa bis zur Bucht von Tokio' : 'From Tarawa to Tokyo Bay',
   }));
+  both('topic-ww2-bombing-war', (l) => ({
+    scene: HAMBURG,
+    title: l === 'de' ? 'Der Bombenkrieg in Europa' : 'The bombing war in Europe',
+    line: l === 'de' ? 'Von Guernica bis Potsdam' : 'From Guernica to Potsdam',
+  }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,
     title: l === 'de' ? 'Der Holocaust 1933–1945' : 'The Holocaust, 1933–1945',
@@ -526,8 +546,9 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
       const { atlas } = window as unknown as { atlas: Handle };
       atlas.setInset(null);
       for (const name of ['territories', 'fronts', 'marks', 'movements', 'weather'])
-        atlas.setLayer(name, on.includes(name));
-      atlas.map.setLayoutProperty('label-sea', 'visibility', 'none');
+        atlas.setLayer(name, on.includes(name) || (name === 'movements' && s.paths === true));
+      // Names on the map would be in one language only.
+      for (const id of ['label-sea', 'unit']) atlas.map.setLayoutProperty(id, 'visibility', 'none');
       for (const id of ['label-state', 'town'])
         atlas.map.setLayoutProperty(id, 'visibility', s.names ? 'visible' : 'none');
       const span = s.span ?? 36500;

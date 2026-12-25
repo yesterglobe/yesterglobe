@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:thousand-bomber-raid-on-cologne",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Tausend Bomber über Köln",
+    "en": "A thousand bombers over Cologne"
+  },
+  "summary": {
+    "de": "Zum ersten Mal schickt Großbritannien mehr als 1.000 Bomber gegen eine Stadt. Nach anderthalb Stunden sind in Köln 45.000 Menschen obdachlos.",
+    "en": "For the first time Britain sends more than 1,000 bombers against one city. After an hour and a half 45,000 people in Cologne are homeless."
+  },
+  "time": {
+    "start": "1942-05-30",
+    "end": "1942-05-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q471156",
+    "wikipedia": {
+      "de": "Operation Millennium",
+      "en": "Bombing of Cologne in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-7.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 7, Bomber Command and the Assault on Germany, 30th May"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Operation_Millennium",
+      "title": "Wikipedia (de): Operation Millennium"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.9578, 50.9413],
+      "name": {
+        "de": "Köln",
+        "en": "Cologne"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Harris hatte nicht genug Bomber für eine solche Zahl. Also nahm er auch die Schulen dazu: 367 Maschinen kamen von Ausbildungseinheiten.\n\nWegen des Wetters fiel die Wahl erst am Mittag auf Köln. Von 52 Flugplätzen starteten 1.046 Flugzeuge. Kurz vor ein Uhr nachts fielen die ersten Bomben, um 2.25 Uhr die letzten. So viele Bomber in so kurzer Zeit konnte die Abwehr nicht aufhalten.\n\n469 Menschen starben, mehr als 13.000 Wohnungen wurden zerstört. Weit mehr als 100.000 Einwohner verließen danach die Stadt. 43 Bomber kehrten nicht zurück.",
+        "en": "Harris did not have enough bombers for such a number. So he took in the schools as well: 367 aircraft came from training units.\n\nBecause of the weather the choice fell on Cologne only at midday. 1,046 aircraft took off from 52 airfields. Shortly before one in the morning the first bombs fell, at 2.25 the last. The defences could not stop so many bombers in so short a time.\n\n469 people died, more than 13,000 homes were destroyed. Well over 100,000 inhabitants then left the city. 43 bombers did not return."
+      },
+      "significance": {
+        "de": "Der Angriff machte die britischen Bomber berühmt und zeigte, wie man die Abwehr einer Stadt überrennt.",
+        "en": "The raid made the British bombers famous and showed how to overwhelm the defences of a city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Köln, Royal Air Force Bomber Command, 1942-1945 C2615.jpg",
+        "caption": {
+          "de": "Scheinwerfer und Flak über Köln in der Nacht zum 31. Mai 1942, aus einem Bomber fotografiert.",
+          "en": "Searchlights and flak over Cologne in the night to 31 May 1942, photographed from a bomber."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 121-1339, Köln, Innenstadt nach Luftangriff.jpg",
+        "caption": {
+          "de": "Die Pipinstraße in Köln, Juni 1942.",
+          "en": "Pipinstraße in Cologne, June 1942."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 469
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 45132,
+        "note": {
+          "de": "Obdachlose nach dem Bericht der Polizei.",
+          "en": "Homeless according to the police report."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

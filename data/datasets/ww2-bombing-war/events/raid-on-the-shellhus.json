@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-the-shellhus",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Das Gestapo-Haus und die Schule",
+    "en": "The Gestapo house and the school"
+  },
+  "summary": {
+    "de": "Britische Flugzeuge befreien in Kopenhagen 18 Gefangene der Gestapo. Andere Bomben treffen aus Versehen eine Schule. 87 Kinder sterben.",
+    "en": "British aircraft free 18 prisoners of the Gestapo in Copenhagen. Other bombs hit a school by mistake. 87 children die."
+  },
+  "time": "1945-03-21",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1810832",
+    "wikipedia": {
+      "de": "Luftangriff auf die Gestapozentrale Kopenhagen",
+      "en": "Operation Carthage"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Carthage",
+      "title": "Wikipedia (en): Operation Carthage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.561, 55.677],
+      "name": {
+        "de": "Kopenhagen",
+        "en": "Copenhagen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:denmark",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Shellhus quälte die Gestapo Gefangene und sammelte Akten über den dänischen Widerstand. Der bat London, das Haus zu zerstören. In Höhe der Dächer flogen die Bomber heran und trafen.\n\nDoch eine Maschine streifte einen Mast und stürzte neben die Jeanne-d’Arc-Schule. Die nächsten Flieger sahen das Feuer und hielten es für ihr Ziel. In der Schule starben 87 Kinder und 18 Erwachsene, zehn von ihnen Nonnen.\n\nInsgesamt starben 123 dänische Zivilisten.",
+        "en": "In the Shellhus the Gestapo tortured prisoners and collected files on the Danish resistance. The resistance asked London to destroy the building. The bombers came in at rooftop height and hit it.\n\nBut one aircraft clipped a lamp post and crashed beside the Jeanne d’Arc School. The next airmen saw the fire and took it for their target. In the school 87 children and 18 adults died, ten of them nuns.\n\nIn all 123 Danish civilians died."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Shellhuset 210345.jpg",
+        "caption": {
+          "de": "Das Shellhus brennt, 21. März 1945.",
+          "en": "The Shellhus on fire, 21 March 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:denmark",
+        "best": 123,
+        "note": {
+          "de": "Zivilisten.",
+          "en": "Civilians."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-mannheim-1940",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Mannheim: ein Angriff auf die Stadt selbst",
+    "en": "Mannheim: a raid on the city itself"
+  },
+  "summary": {
+    "de": "Als Antwort auf Coventry zielt die britische Luftwaffe zum ersten Mal auf die Mitte einer deutschen Stadt. Die meisten Bomben gehen daneben.",
+    "en": "In reply to Coventry the British air force aims at the centre of a German city for the first time. Most bombs miss."
+  },
+  "time": {
+    "start": "1940-12-16",
+    "end": "1940-12-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q821251",
+    "wikipedia": {
+      "de": "Luftangriffe auf Mannheim",
+      "en": "Bombing of Mannheim in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-8.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "chapter 8, German Blockade, British Bombing, 16th December"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Mannheim in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.466, 49.4875],
+      "name": {
+        "de": "Mannheim",
+        "en": "Mannheim"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Einen Monat zuvor hatte die Luftwaffe Coventry zerstört. Churchills Kabinett genehmigte nun einen ähnlichen Angriff. Öffentlich reden wollte man darüber nicht. Der Deckname war „Abigail Rachel“.\n\nBei hellem Mond flogen 134 Flugzeuge nach Mannheim. Acht sollten die Mitte mit Brandbomben markieren und verfehlten sie. So verteilten sich die Bomben über die Stadt, einige fielen jenseits des Rheins auf Ludwigshafen. Die meisten Schäden gab es in Wohnvierteln. 34 Menschen starben.",
+        "en": "A month earlier the Luftwaffe had destroyed Coventry. Churchill’s cabinet now approved a similar attack. It did not want to talk about it in public. The code name was “Abigail Rachel”.\n\nUnder a bright moon 134 aircraft set out for Mannheim. Eight were to mark the centre with incendiaries and missed it. So the bombs were scattered over the city, and some fell on Ludwigshafen across the Rhine. Most of the damage was in residential districts. 34 people died."
+      },
+      "note": {
+        "de": "Die amtliche britische Darstellung nennt 23 Tote, neuere Angaben 34.",
+        "en": "The official British history gives 23 dead, more recent accounts 34."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 23,
+        "high": 34
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

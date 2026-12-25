@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-chongqing",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Luftangriffe auf Chongqing",
+    "en": "The bombing of Chongqing"
+  },
+  "summary": {
+    "de": "Fünf Jahre lang bombardiert Japan die Hauptstadt des freien China. Im Mai 1939 sterben an zwei Tagen fast 4.000 Menschen.",
+    "en": "For five years Japan bombs the capital of free China. In May 1939 almost 4,000 people die on two days."
+  },
+  "time": {
+    "start": "1938-02-18",
+    "end": "1943-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q705165",
+    "wikipedia": {
+      "de": "Luftangriffe auf Chongqing",
+      "en": "Bombing of Chongqing"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://zh.wikipedia.org/wiki/重庆大轰炸",
+      "title": "Wikipedia (zh): 重庆大轰炸",
+      "locator": "五三、五四轰炸"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Chongqing",
+      "title": "Wikipedia (en): Bombing of Chongqing"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.577, 29.557],
+      "name": {
+        "de": "Chongqing, China",
+        "en": "Chongqing, China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der Eroberung von Nanjing war Chongqing die Hauptstadt Chinas im Krieg. Mit Truppen kam Japan nicht so weit ins Land. Also schickte es Flugzeuge. Sie sollten die Regierung zum Aufgeben zwingen.\n\nAm 3. und 4. Mai 1939 warfen Bomber der Marine viele Brandbomben auf die Innenstadt. Zwei Tage lang brannte es. 3.991 Menschen starben, etwa 200.000 verloren ihr Zuhause. Auch Botschaften wurden getroffen, sogar die des verbündeten Deutschland.\n\nDie Menschen gruben Schutzräume in den Fels, auf dem ihre Stadt steht. Ganze Betriebe zogen unter die Erde. China gab nicht auf.",
+        "en": "After the conquest of Nanjing, Chongqing was China’s capital during the war. Japan could not reach so far inland with troops. So it sent aircraft. They were meant to force the government to give up.\n\nOn 3 and 4 May 1939 naval bombers dropped many incendiaries on the city centre. It burned for two days. 3,991 people died, about 200,000 lost their homes. Embassies were hit too, even that of Japan’s ally Germany.\n\nThe people dug shelters into the rock on which their city stands. Whole works moved underground. China did not give up."
+      },
+      "significance": {
+        "de": "Chongqing war eine der ersten Großstädte, die über Jahre immer wieder aus der Luft angegriffen wurden.",
+        "en": "Chongqing was one of the first large cities to be attacked from the air again and again over years."
+      },
+      "note": {
+        "de": "China nennt für die Jahre 1938 bis 1943 insgesamt 11.900 Tote. Andere Zählungen liegen höher.",
+        "en": "For the years 1938 to 1943 China gives a total of 11,900 dead. Other counts are higher."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese bomber over Chungking.jpg",
+        "caption": {
+          "de": "Ein japanischer Bomber über Chongqing, Juni 1940.",
+          "en": "A Japanese bomber over Chongqing, June 1940."
+        },
+        "credit": "Asahi Shimbun",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:china",
+        "best": 11900,
+        "confidence": "disputed",
+        "note": {
+          "de": "Tote in Chongqing und Umgebung nach chinesischen Angaben.",
+          "en": "Dead in and around Chongqing according to Chinese figures."
+        }
+      }
+    ]
+  }
+}
