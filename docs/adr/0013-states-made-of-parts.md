@@ -15,6 +15,8 @@ Vietnam.
   occupied Poland belongs to `german-reich` and has a name of its own.
 - Where **every** piece a state holds has a name of its own, and none the name of the state, the pieces are its
   **parts**. The state takes its name from the record `state:<entity>`. The data format has no new field.
+  A piece that was once all the state held is the state itself, even if its record has another name: France with
+  its zone of occupation next to it stays "France" and does not become the Third Republic.
 - The compiler joins the parts to a whole. An arc between two parts is used twice and disappears, what remains is
   the edge. The whole has rows of its own and is what the API, the pages and the fronts see. Parts are marked and
   only the map draws them.

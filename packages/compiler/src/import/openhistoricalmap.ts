@@ -9,6 +9,7 @@ import { request } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
 
 const ENDPOINT = 'https://overpass-api.openhistoricalmap.org/api/interpreter';
+const AT_ONCE = 40;
 
 /** import.json next to dataset.json says what to take over and how to name it. */
 const Config = z.object({
@@ -121,14 +122,17 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
   const countries = config.bbox
     ? `relation["boundary"="administrative"]["admin_level"="2"](${around(config.bbox)})${alive};`
     : '';
-  const query = `[out:json][timeout:170];
-    (${countries}
-     relation(id:${config.include.join(',')}););
-    out geom;`;
-  const body = new URLSearchParams({ data: query });
-  const { elements } = (await (await request(ENDPOINT, { method: 'POST', body })).json()) as {
-    elements: Relation[];
+  const ask = async (query: string) => {
+    const body = new URLSearchParams({ data: `[out:json][timeout:170];${query}` });
+    const answer = await (await request(ENDPOINT, { method: 'POST', body })).json();
+    return (answer as { elements: Relation[] }).elements;
   };
+  const found = await ask(`(${countries} relation(id:${config.include.join(',')}););out ids;`);
+  // The outlines of all countries over some decades are more than fits into one answer.
+  const ids = found.map(({ id }) => id).filter((id) => !config.exclude.includes(id));
+  const elements: Relation[] = [];
+  for (let i = 0; i < ids.length; i += AT_ONCE)
+    elements.push(...(await ask(`relation(id:${ids.slice(i, i + AT_ONCE).join(',')});out geom;`)));
 
   const lines = new Map<number, LonLat[]>();
   const features: GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>[] = [];
@@ -136,7 +140,6 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
   const starts = new Set(elements.map((e) => config.dates[e.id]?.from ?? e.tags.start_date));
   for (const { id, tags, members } of elements) {
     const label = `${tags['name:en'] ?? tags.name} (${id})`;
-    if (config.exclude.includes(id)) continue;
     const entity =
       config.entities[tags.wikidata ?? ''] ??
       config.entities[String(id)] ??

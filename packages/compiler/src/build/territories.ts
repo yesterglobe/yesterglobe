@@ -189,7 +189,8 @@ const TITLE = (atlas: Atlas, entity: string) =>
 /**
  * `entity` says who holds the land, `name` what it is called. Where every piece a state holds
  * has a name of its own, and none that of the state, the pieces are its parts. Occupied land
- * with another name next to the state itself is not: the state is on the map already.
+ * with another name next to the state itself is not: the state is on the map already. Neither
+ * is a zone of France next to "France", even if the record is about the Third Republic.
  */
 export function markParts(rows: TerritoryRow[], atlas: Atlas): TerritoryRow[] {
   const states = new Map<string, TerritoryRow[]>();
@@ -202,8 +203,10 @@ export function markParts(rows: TerritoryRow[], atlas: Atlas): TerritoryRow[] {
     if (new Set(own.map((r) => r.name.en)).size < 2) continue;
     const title = TITLE(atlas, own[0]?.entity ?? '')?.title;
     if (!title || own.some((r) => r.name.en === title.en)) continue;
-    const together = own.some((a) =>
-      own.some((b) => a.name.en !== b.name.en && a.from < b.to && b.from < a.to),
+    // A piece that was once all there was is the state itself, under another name than its record.
+    const together = own.every(
+      ({ from }) =>
+        new Set(own.filter((r) => r.from <= from && r.to > from).map((r) => r.name.en)).size > 1,
     );
     if (together) for (const row of own) divided.add(row);
   }
