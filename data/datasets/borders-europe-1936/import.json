@@ -1,14 +1,14 @@
 {
   "bbox": [-11, 35, 45, 70],
   "from": "1936-01-01",
-  "to": "1953-01-01",
+  "to": "1993-01-01",
   "include": [
     2704750, 2693110, 2693109, 2693108, 2693111, 2693261, 2693262, 2693264, 2693263, 2696481,
-    2696482, 2693265, 2693266, 2855621, 2696301, 2692239
+    2696482, 2693265, 2693266, 2855621, 2696301, 2692239, 2694643, 2694642, 2801348
   ],
   "exclude": [
     2694422, 2694430, 2839234, 2862597, 2695479, 2696300, 2956707, 2956734, 2957472, 2747937,
-    2856522, 2899607, 2852444, 2855433
+    2856522, 2899607, 2852444, 2855433, 2959437, 2959438
   ],
   "toleranceDegrees": 0.004,
   "dates": {
@@ -232,11 +232,13 @@
     },
     "2692916": {
       "from": "1947-09-15",
-      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste. The Free Territory ended when Italy took over the administration of Trieste on 26 October 1954, see https://de.wikipedia.org/wiki/Freies_Territorium_Triest.",
+      "to": "1954-10-26"
     },
     "2742910": {
       "from": "1947-09-15",
-      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste."
+      "because": "The treaty of peace of 10 February 1947 took effect on 15 September 1947, see https://en.wikipedia.org/wiki/Free_Territory_of_Trieste. The Free Territory ended when Italy took over the administration of Trieste on 26 October 1954, see https://de.wikipedia.org/wiki/Freies_Territorium_Triest.",
+      "to": "1954-10-26"
     },
     "2923085": {
       "from": "1947-09-15",
@@ -253,6 +255,54 @@
     "2690512": {
       "to": "1947-06-08",
       "because": "The source gives the last day instead of the day after."
+    },
+    "2959348": {
+      "to": "1991-12-26",
+      "because": "The source lets Belarus and Moldova leave in August 1991 with their declarations, but Ukraine and the others only with the end of the Soviet Union on 26 December 1991. The map treats them alike, see https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union."
+    },
+    "2692236": {
+      "from": "1991-12-26",
+      "because": "The source lets Belarus and Moldova leave in August 1991 with their declarations, but Ukraine and the others only with the end of the Soviet Union on 26 December 1991. The map treats them alike, see https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union."
+    },
+    "2692836": {
+      "from": "1991-12-26",
+      "because": "The source lets Belarus and Moldova leave in August 1991 with their declarations, but Ukraine and the others only with the end of the Soviet Union on 26 December 1991. The map treats them alike, see https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union."
+    },
+    "2742909": {
+      "from": "1954-10-26",
+      "because": "The Free Territory ended when Italy took over the administration of Trieste on 26 October 1954, see https://de.wikipedia.org/wiki/Freies_Territorium_Triest."
+    },
+    "2801348": {
+      "from": "1974-08-16",
+      "because": "The Turkish invasion ended with the ceasefire of 16 August 1974, see https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus. The source begins on 1 September."
+    },
+    "2690510": {
+      "to": "1957-01-01",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2798802": {
+      "to": "1967-10-04",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2798813": {
+      "to": "1967-10-04",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2870562": {
+      "to": "1985-08-01",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2877331": {
+      "to": "1993-01-01",
+      "because": "The source gives the last day instead of the day after."
+    },
+    "2692917": {
+      "from": "1964-09-21",
+      "because": "The source gives only the year. The British colony ended on 21 September 1964, see https://en.wikipedia.org/wiki/State_of_Malta."
+    },
+    "2743709": {
+      "from": "1957-01-01",
+      "because": "The source gives only the year. The Saar joined the Federal Republic on 1 January 1957."
     }
   },
   "again": [
@@ -548,6 +598,26 @@
     "2692359": {
       "with": ["soviet-union", "romania"],
       "because": "Northern Transylvania was under Soviet, then under Romanian administration."
+    },
+    "2943760": {
+      "with": ["northern-cyprus"],
+      "because": "The source draws the north under Turkish occupation on top of the whole island."
+    },
+    "2743709": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of the Federal Republic."
+    },
+    "2922722": {
+      "with": ["macedonia"],
+      "because": "The source keeps Macedonia in Yugoslavia until March 1992, although it draws the country from the referendum of 8 September 1991."
+    },
+    "2798813": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of the Federal Republic."
+    },
+    "2743610": {
+      "with": ["west-berlin"],
+      "because": "The source draws West Berlin on top of the Federal Republic."
     }
   },
   "handovers": [
@@ -1008,7 +1078,7 @@
         "en": "Syria"
       },
       "from": "1946-04-17",
-      "until": "1953-01-01",
+      "until": "1958-02-22",
       "source": "https://en.wikipedia.org/wiki/Syrian_Republic_(1930%E2%80%931963)"
     }
   ],
@@ -1508,11 +1578,6 @@
       "de": "Volksrepublik Bulgarien",
       "en": "People’s Republic of Bulgaria"
     },
-    "Q467864": {
-      "key": "albania",
-      "de": "Volksrepublik Albanien",
-      "en": "People’s Republic of Albania"
-    },
     "Q1290149": {
       "key": "yugoslavia",
       "de": "Föderative Volksrepublik Jugoslawien",
@@ -1537,6 +1602,211 @@
       "key": "italy",
       "de": "Königreich Italien",
       "en": "Kingdom of Italy"
+    },
+    "2878107": {
+      "key": "albania",
+      "de": "Volksrepublik Albanien",
+      "en": "People’s Republic of Albania"
+    },
+    "2889965": {
+      "key": "albania",
+      "de": "Volksrepublik Albanien",
+      "en": "People’s Republic of Albania"
+    },
+    "2878106": {
+      "key": "albania",
+      "de": "Sozialistische Volksrepublik Albanien",
+      "en": "People’s Socialist Republic of Albania"
+    },
+    "2889964": {
+      "key": "albania",
+      "de": "Sozialistische Volksrepublik Albanien",
+      "en": "People’s Socialist Republic of Albania"
+    },
+    "Q222": {
+      "key": "albania",
+      "de": "Albanien",
+      "en": "Albania"
+    },
+    "Q36": {
+      "key": "poland",
+      "de": "Polen",
+      "en": "Poland"
+    },
+    "Q37": {
+      "key": "lithuania",
+      "de": "Litauen",
+      "en": "Lithuania"
+    },
+    "Q212": {
+      "key": "ukraine",
+      "de": "Ukraine",
+      "en": "Ukraine"
+    },
+    "Q184": {
+      "key": "belarus",
+      "de": "Belarus",
+      "en": "Belarus"
+    },
+    "Q225": {
+      "key": "bosnia-and-herzegovina",
+      "de": "Bosnien und Herzegowina",
+      "en": "Bosnia and Herzegovina"
+    },
+    "Q28": {
+      "key": "hungary",
+      "de": "Ungarn",
+      "en": "Hungary"
+    },
+    "Q183": {
+      "key": "west-germany",
+      "de": "Deutschland",
+      "en": "Germany"
+    },
+    "Q217": {
+      "key": "moldova",
+      "de": "Moldau",
+      "en": "Moldova"
+    },
+    "Q218": {
+      "key": "romania",
+      "de": "Rumänien",
+      "en": "Romania"
+    },
+    "2877968": {
+      "key": "romania",
+      "de": "Sozialistische Republik Rumänien",
+      "en": "Socialist Republic of Romania"
+    },
+    "2877967": {
+      "key": "romania",
+      "de": "Rumänien",
+      "en": "Romania"
+    },
+    "Q215": {
+      "key": "slovenia",
+      "de": "Slowenien",
+      "en": "Slovenia"
+    },
+    "Q224": {
+      "key": "republic-of-croatia",
+      "de": "Kroatien",
+      "en": "Croatia"
+    },
+    "Q221": {
+      "key": "macedonia",
+      "de": "Mazedonien",
+      "en": "Macedonia"
+    },
+    "Q219": {
+      "key": "bulgaria",
+      "de": "Bulgarien",
+      "en": "Bulgaria"
+    },
+    "Q233": {
+      "key": "malta",
+      "de": "Malta",
+      "en": "Malta"
+    },
+    "Q83286": {
+      "key": "yugoslavia",
+      "de": "Sozialistische Föderative Republik Jugoslawien",
+      "en": "Socialist Federal Republic of Yugoslavia"
+    },
+    "Q838261": {
+      "key": "yugoslavia",
+      "de": "Bundesrepublik Jugoslawien",
+      "en": "Federal Republic of Yugoslavia"
+    },
+    "Q853348": {
+      "key": "czechoslovakia",
+      "de": "Tschechoslowakei",
+      "en": "Czechoslovakia"
+    },
+    "Q1998866": {
+      "key": "czechoslovakia",
+      "de": "Tschechoslowakei",
+      "en": "Czechoslovakia"
+    },
+    "Q399": {
+      "key": "armenia",
+      "de": "Armenien",
+      "en": "Armenia"
+    },
+    "Q230": {
+      "key": "georgia",
+      "de": "Georgien",
+      "en": "Georgia"
+    },
+    "Q227": {
+      "key": "azerbaijan",
+      "de": "Aserbaidschan",
+      "en": "Azerbaijan"
+    },
+    "Q159": {
+      "key": "russia",
+      "de": "Russland",
+      "en": "Russia"
+    },
+    "Q229": {
+      "key": "cyprus",
+      "de": "Zypern",
+      "en": "Cyprus"
+    },
+    "Q37362": {
+      "key": "akrotiri-and-dhekelia",
+      "de": "Akrotiri und Dekelia",
+      "en": "Akrotiri and Dhekelia"
+    },
+    "2801348": {
+      "key": "northern-cyprus",
+      "de": "Nordzypern",
+      "en": "Northern Cyprus"
+    },
+    "Q262": {
+      "key": "algeria",
+      "de": "Algerien",
+      "en": "Algeria"
+    },
+    "Q948": {
+      "key": "tunisia",
+      "de": "Tunesien",
+      "en": "Tunisia"
+    },
+    "Q1028": {
+      "key": "morocco",
+      "de": "Marokko",
+      "en": "Morocco"
+    },
+    "2803495": {
+      "key": "morocco",
+      "de": "Marokko",
+      "en": "Morocco"
+    },
+    "2860420": {
+      "key": "morocco",
+      "de": "Marokko",
+      "en": "Morocco"
+    },
+    "2860419": {
+      "key": "morocco",
+      "de": "Marokko",
+      "en": "Morocco"
+    },
+    "Q796": {
+      "key": "iraq",
+      "de": "Irak",
+      "en": "Iraq"
+    },
+    "Q131404661": {
+      "key": "syria",
+      "de": "Syrien",
+      "en": "Syria"
+    },
+    "Q170468": {
+      "key": "united-arab-republic",
+      "de": "Vereinigte Arabische Republik",
+      "en": "United Arab Republic"
     }
   }
 }

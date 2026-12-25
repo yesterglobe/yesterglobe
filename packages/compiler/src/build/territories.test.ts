@@ -168,6 +168,16 @@ describe('a state with parts', () => {
     expect(parts([piece('reich', 'Reich'), piece('reich', 'Ostland')])).toEqual([]);
   });
 
+  it('is not one that once stood there as a whole, even if its record has another name', () => {
+    expect(
+      parts([
+        piece('reich', 'Germany', 1800, 1839),
+        piece('reich', 'Germany', 1839),
+        piece('reich', 'Ostland', 1841),
+      ]),
+    ).toEqual([]);
+  });
+
   it('is not one that only changed its name', () => {
     expect(
       parts([piece('union', 'Kingdom', 1800, 1850), piece('union', 'Republic', 1850)]),
