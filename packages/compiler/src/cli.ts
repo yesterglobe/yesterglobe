@@ -9,6 +9,7 @@ const HELP = `atlas <command>
   import borders <id>   refresh borders-europe-1936 or borders-united-states
   import lands          refresh data/datasets/lands-united-states
   import weather <id>   refresh one of data/datasets/weather-*
+  import ground <id>    refresh the streets and walls of a scene, e.g. berlin-wall
   import events         refresh data/datasets/world-events
   import names          refresh German state names in data/datasets/borders-world
 `;
@@ -25,6 +26,10 @@ const imports: Record<string, () => Promise<string>> = {
   weather: async () => {
     if (!dataset) throw new Error('Which one? Name a dataset, e.g. weather-1940-05');
     return (await import('./import/weather.ts')).importWeather(dataset);
+  },
+  ground: async () => {
+    if (!dataset) throw new Error('Which one? Name a dataset, e.g. berlin-wall');
+    return (await import('./import/ground.ts')).importGround(dataset);
   },
   events: async () =>
     (await import('./import/wikidata-events.ts')).importWikidataEvents('world-events'),

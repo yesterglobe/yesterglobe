@@ -33,6 +33,7 @@ import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
 import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
 import { buildFront, chapterOf, winsBack } from './front.ts';
+import { buildScene } from './scene.ts';
 import { buildTerritories, type TerritoryBuild, type TerritoryRow } from './territories.ts';
 
 interface AssetFile {
@@ -66,7 +67,7 @@ export async function build(): Promise<boolean> {
     end: Instant | null,
   ) {
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
-    const json = type === 'basemap';
+    const json = type === 'basemap' || type === 'scene';
     const name = `${id}.${hash}.${json ? 'json' : 'apk'}`;
     const file = path.join(target, 'assets', name);
     // Compression at this level is slow and its result only depends on the content.
@@ -126,6 +127,13 @@ export async function build(): Promise<boolean> {
     );
     const { start, end } = decodePack<FrontMeta>(pack.buffer as ArrayBuffer).meta;
     jobs.push(emit(`front-${record.id.replace(':', '-')}`, 'front', pack, start, end));
+  }
+  for (const loaded of atlas.records) {
+    if (loaded.record.components['x-scene'] === undefined) continue;
+    const file = await buildScene(loaded);
+    const bytes = new TextEncoder().encode(JSON.stringify(file));
+    const id = `scene-${file.record.replace(':', '-')}`;
+    jobs.push(emit(id, 'scene', bytes, file.start, file.end));
   }
   for (const dataset of atlas.datasets) {
     for (const content of dataset.contents) {

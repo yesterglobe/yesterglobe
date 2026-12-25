@@ -120,7 +120,7 @@ function Interface() {
   useEffect(() => {
     if (!ready) return;
     if (link.flat) atlas.setFlat(true);
-    if (link.view) atlas.map.jumpTo({ center: link.view.center, zoom: link.view.zoom });
+    if (link.view) atlas.place(link.view);
     if (link.time !== undefined) {
       atlas.focusTime(link.time, link.span ?? 365 * 30);
       atlas.clock.seek(link.time);
@@ -150,7 +150,7 @@ function Interface() {
     const timer = setInterval(() => {
       const { start, end } = atlas.window.get();
       if (!atlas.clock.moving && !atlas.map.isMoving())
-        permalink.write(atlas, toIso(atlas.clock.now), end - start);
+        permalink.write(atlas, toIso(atlas.clock.now, end - start <= 2), end - start);
     }, 700);
     return () => clearInterval(timer);
   }, [atlas, ready, mode.type]);
@@ -253,11 +253,14 @@ function Interface() {
   );
 }
 
-/** What the stripes on the map mean, for as long as there are any. */
+/** What stripes and lights on the map mean, for as long as there are any. */
 function Legend() {
   const { t } = useLocale();
-  const peopled = useValue(useAtlas().peopled);
-  return peopled ? <p className="legend">{t.peopled}</p> : null;
+  const { peopled, staged } = useAtlas();
+  const striped = useValue(peopled);
+  const lit = useValue(staged);
+  if (!striped && !lit) return null;
+  return <p className={lit ? 'legend lit' : 'legend'}>{lit ? t.staged : t.peopled}</p>;
 }
 
 /** Decides before a story begins whether it speaks. */

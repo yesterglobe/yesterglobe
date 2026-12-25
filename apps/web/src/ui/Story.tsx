@@ -2,8 +2,9 @@ import { type Instant, type Locale, parseSpan } from '@atlas/chronology';
 import type { ComponentData, RecordDetail } from '@atlas/format';
 import { page, type Script, type Sentence } from '@atlas/speech';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { LayerName } from '../engine/atlas.ts';
+import { type LayerName, NEAREST } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
+import { SHORTEST } from '../engine/window.ts';
 import { narrator } from '../voice/narrator.ts';
 import { typeset, useAtlas, useAudible, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
@@ -87,7 +88,9 @@ export function Story({
         atlas.setLayer(name, step.layers.includes(name));
     }
     atlas.clock.pause();
-    atlas.focusTime((start + end) / 2, Math.max(12, (end - start) * 1.7));
+    // Whoever is close enough to see streets also wants to see the hours.
+    const least = step.view.zoom > NEAREST.anywhere ? SHORTEST : 12;
+    atlas.focusTime((start + end) / 2, Math.max(least, (end - start) * 1.7));
     atlas.clock.seek(start);
     atlas.fly(
       {

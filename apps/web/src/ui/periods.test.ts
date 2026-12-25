@@ -62,8 +62,10 @@ describe('steps with the arrow keys', () => {
     expect(toIso(stepped(invasion, span, direction, large))).toBe(expected),
   );
 
-  it('are hours in the shortest windows', () => {
+  it('are hours or minutes in the shortest windows', () => {
     expect(stepped(invasion, 5, 1)).toBeCloseTo(invasion + 1 / 24, 9);
+    expect(stepped(invasion, 0.25, 1)).toBeCloseTo(invasion + 5 / 1440, 9);
+    expect(stepped(invasion, 0.25, -1, true)).toBeCloseTo(invasion - 1 / 24, 9);
   });
 
   it('do not get stuck at the beginning of a year', () => {
@@ -74,6 +76,8 @@ describe('steps with the arrow keys', () => {
 
 describe('length of a window', () => {
   it.each([
+    [0.25, '6 Stunden', '6 hours'],
+    [1, '1 Tag', '1 day'],
     [1.5, '2 Tage', '2 days'],
     [30, '1 Monat', '1 month'],
     [45, '45 Tage', '45 days'],

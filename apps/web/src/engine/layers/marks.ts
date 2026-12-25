@@ -97,6 +97,8 @@ export class MarkLayer implements Layer {
   visible = true;
   readonly records: () => Iterable<RecordSummary>;
   shown: VisibleMark[] = [];
+  /** A record whose scene can be seen. Its mark would cover what it stands for. */
+  staged: string | null = null;
   onChange: () => void = () => {};
   highlight: string | null = null;
 
@@ -156,6 +158,7 @@ export class MarkLayer implements Layer {
       if (!record.at || record.start > now) continue;
       const style = this.styleOf(record.kind);
       if (style.mark === 'none') continue;
+      if (record.id === this.staged) continue;
       const chosen = record.id === this.highlight;
       if (record.salience < least && !chosen) continue;
       // A war is everywhere. From close up its single point would only be in the way.

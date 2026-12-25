@@ -5,6 +5,7 @@ import type {
   Manifest,
   RecordDetail,
   RecordSummary,
+  SceneFile,
   WeatherMeta,
 } from '@atlas/format';
 import { type GeoJSONSource, Map as MapLibre, setWorkerUrl } from 'maplibre-gl';
@@ -15,17 +16,28 @@ import { TerritoryModel } from './data/territories.ts';
 import { Observable } from './emitter.ts';
 import { Eras } from './eras.ts';
 import { fromMercator, toMercator } from './gl.ts';
-import { holderOf, stateLabels, weight } from './labels.ts';
+import { gateClock, holderOf, stateLabels, weight } from './labels.ts';
 import type { Frame, Layer } from './layer.ts';
 import { AtmosphereLayer } from './layers/atmosphere.ts';
 import { FrontLayer } from './layers/fronts.ts';
 import { MarkLayer } from './layers/marks.ts';
 import { MovementLayer } from './layers/movements.ts';
+import { CLOSE, type GateLabel, SceneLayer } from './layers/scene.ts';
 import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
 import { Quality } from './quality.ts';
-import { createStyle, NAMES, paintEra } from './style.ts';
-import { around, between, fit, nextSpan, spanOf, type TimeWindow, zoomed } from './window.ts';
+import { createStyle, NAMES, paintEra, paintGround } from './style.ts';
+import { darkness } from './sun.ts';
+import {
+  around,
+  between,
+  fit,
+  nextSpan,
+  SHORTEST,
+  spanOf,
+  type TimeWindow,
+  zoomed,
+} from './window.ts';
 
 setWorkerUrl(workerUrl);
 
@@ -47,6 +59,8 @@ export interface Happening {
   opacity: number;
 }
 
+/** How close one can get: anywhere, and where a scene has something to show. */
+export const NEAREST = { anywhere: 10.5, scene: 15 };
 /** Seconds that the window of the timeline takes to a new place. */
 const TRAVEL = 0.4;
 
@@ -75,6 +89,11 @@ export class Atlas {
   readonly happenings = new Observable<Happening[]>([]);
   /** Whether land of peoples can be seen, which needs a word of explanation. */
   readonly peopled = new Observable(false);
+  /** Whether a scene can be seen, which needs one as well. */
+  readonly staged = new Observable(false);
+  /** The gates of that scene, and how it stands with them. */
+  readonly gates = new Observable<GateLabel[]>([]);
+  #news = '';
   readonly selection = new Observable<string | null>(null);
   readonly hover = new Observable<{ x: number; y: number; title: string; detail: string } | null>(
     null,
@@ -96,6 +115,7 @@ export class Atlas {
   readonly marks: MarkLayer;
   readonly movements = new MovementLayer();
   readonly weather = new WeatherLayer();
+  readonly scene = new SceneLayer();
   readonly atmosphere = new AtmosphereLayer();
   readonly index: RecordIndex;
 
@@ -157,6 +177,7 @@ export class Atlas {
     this.#order = [
       this.territories,
       this.fronts,
+      this.scene,
       this.movements,
       this.weather,
       this.atmosphere,
@@ -185,7 +206,7 @@ export class Atlas {
       center: [28, 30],
       zoom: 1.7,
       minZoom: 0.6,
-      maxZoom: 10.5,
+      maxZoom: NEAREST.anywhere,
       maxPitch: 70,
       pixelRatio: this.#quality.ratio,
       attributionControl: false,
@@ -251,11 +272,22 @@ export class Atlas {
     this.marks.highlight = id;
   }
 
+  /** Goes to where a scene is played, and to the moment before it begins. */
+  stage({ summary, record }: RecordDetail): void {
+    const { start, end, at } = summary;
+    this.glideWindow(around((start + end) / 2, Math.max(SHORTEST, (end - start) * 1.15)));
+    this.clock.seek(start);
+    this.select(record.id);
+    const zoom = Math.max(this.fitZoom(12.2), CLOSE + 1);
+    if (at) this.fly({ center: at, zoom, pitch: 55, bearing: -20 }, 4);
+  }
+
   /** Goes to a record: time, place and details. */
   async visit(id: string): Promise<void> {
     const detail = await api.record(id);
     this.index.records.set(id, detail.summary);
     this.clock.pause();
+    if (detail.record.components['x-scene'] !== undefined) return this.stage(detail);
     const { start, end, at } = detail.summary;
     this.glideWindow(around(start, Math.max(20, Math.min(365 * 60, (end - start) * 4))));
     this.clock.seek(start + Math.min(0.5, (end - start) / 2));
@@ -272,8 +304,34 @@ export class Atlas {
       padding: this.#padding,
     };
     this.#flight = { view, until: performance.now() + seconds * 1000 };
+    this.#reach(view.zoom);
     if (this.#frame.still) this.map.jumpTo(target);
     else this.map.flyTo({ ...target, duration: seconds * 1000, curve: 1.25, essential: true });
+  }
+
+  /** Is there at once, without a flight. */
+  place(view: View): void {
+    this.#reach(view.zoom);
+    this.map.jumpTo(view);
+  }
+
+  /** Goes to a gate of the scene and keeps the direction in which one looks. */
+  approach(center: [number, number]): void {
+    const { map } = this;
+    this.fly(
+      {
+        center,
+        zoom: Math.max(map.getZoom(), 13.4),
+        pitch: Math.max(map.getPitch(), 50),
+        bearing: map.getBearing(),
+      },
+      1.8,
+    );
+  }
+
+  /** The way to a scene begins before the scene has been loaded. */
+  #reach(zoom: number): void {
+    if (zoom > NEAREST.anywhere) this.map.setMaxZoom(NEAREST.scene);
   }
 
   /** Keeps the subject in the part of the map that no text covers. */
@@ -550,6 +608,7 @@ export class Atlas {
       this.#labelsDue = this.#frame.wall + 0.05;
       this.time.set(this.clock.now);
       this.#applyEra(false);
+      this.#stage();
       this.#updateLabels();
     }
     const moving = this.clock.moving || this.map.isMoving();
@@ -662,7 +721,59 @@ export class Atlas {
           .pack<WeatherMeta>(asset)
           .then((pack) => this.weather.addPeriod(pack))
           .catch(() => this.#loaded.delete(asset.id));
+      } else if (asset.type === 'scene') {
+        this.#loaded.add(asset.id);
+        void api
+          .scene(asset)
+          .then((file) => this.scene.add(file))
+          .catch(() => this.#loaded.delete(asset.id))
+          .finally(() => this.#ended.add(asset.id));
       }
+    }
+  }
+
+  /** A scene that will be there soon, or a flight that is on its way to one. */
+  #awaiting(): boolean {
+    if (performance.now() < (this.#flight?.until ?? 0)) return true;
+    const { now } = this.clock;
+    return this.manifest.assets.some(
+      ({ type, id, start, end }) =>
+        type === 'scene' && !this.#ended.has(id) && now >= (start ?? now) && now < (end ?? now),
+    );
+  }
+  /** Scenes that have arrived, or never will. */
+  #ended = new Set<string>();
+
+  #staged: SceneFile | null = null;
+  #ground = '';
+  /** Puts the ground of a scene under it, and lets visitors come closer than elsewhere. */
+  #stage(): void {
+    const { active } = this.scene;
+    const { map } = this;
+    this.staged.set(active !== null && map.getZoom() > CLOSE);
+    this.marks.staged = this.staged.get() ? (active?.record ?? null) : null;
+    if (active) this.#reach(NEAREST.scene);
+    else if (map.getMaxZoom() > NEAREST.anywhere && !this.#awaiting()) {
+      // Without a scene there is nothing to see from so close by.
+      if (map.getZoom() <= NEAREST.anywhere) map.setMaxZoom(NEAREST.anywhere);
+      else if (!map.isMoving())
+        map.easeTo({ zoom: NEAREST.anywhere - 0.1, duration: this.#frame.still ? 0 : 1200 });
+    }
+    if (active && active !== this.#staged) {
+      this.#staged = active;
+      (this.map.getSource('ground') as GeoJSONSource | undefined)?.setData(active.ground);
+    }
+    const { now, speed } = this.clock;
+    const ground = this.scene.ground(now);
+    const { lng, lat } = map.getCenter();
+    // When days fly by, day and night would only flicker.
+    const blur = Math.min(1, speed / 0.4);
+    const dark = active ? darkness(now, lng, lat) * (1 - blur) + 0.5 * blur : 0;
+    const shade = Math.round(dark * 40) / 40;
+    const key = JSON.stringify([ground, shade]);
+    if (key !== this.#ground) {
+      this.#ground = key;
+      paintGround(map, ground, shade);
     }
   }
 
@@ -775,6 +886,31 @@ export class Atlas {
             properties: { id, name: title[locale] ?? title.en, color: '#ffeeda' },
           }))
         : [],
+    );
+    const gates = this.staged.get() ? this.scene.gates(now) : [];
+    const news = gates.map(({ since, state }) => `${since}${state}`).join();
+    if (news !== this.#news) {
+      this.#news = news;
+      this.gates.set(gates);
+    }
+    this.#setPoints(
+      'gates',
+      gates.map((gate) => ({
+        at: gate.at,
+        properties: {
+          id: gate.name.en,
+          name: gate.name[locale] ?? gate.name.en,
+          clock: gate.state === 'open' ? gateClock(gate, now, locale) : '',
+          state: gate.state,
+        },
+      })),
+    );
+    this.#setPoints(
+      'landmarks',
+      (this.scene.active?.scene.landmarks ?? []).map(({ name, at }) => ({
+        at,
+        properties: { id: name.en, name: name[locale] ?? name.en },
+      })),
     );
     this.#uncover();
   }
@@ -898,10 +1034,13 @@ export const permalink = {
   },
   write(atlas: Atlas, iso: string, span: number): void {
     const { lng, lat } = atlas.map.getCenter();
+    const zoom = atlas.map.getZoom();
+    // Between streets the second decimal is one block of houses too coarse.
+    const digits = zoom > CLOSE ? 4 : 2;
     const parts = [
       `t=${iso}`,
-      `s=${span.toFixed(span < 10 ? 1 : 0)}`,
-      `at=${lat.toFixed(2)},${lng.toFixed(2)},${atlas.map.getZoom().toFixed(2)}`,
+      `s=${span.toFixed(span < 2 ? 2 : span < 10 ? 1 : 0)}`,
+      `at=${lat.toFixed(digits)},${lng.toFixed(digits)},${zoom.toFixed(2)}`,
     ];
     if (atlas.flat.get()) parts.push('map=flat');
     const browser = navigator.language.toLowerCase().startsWith('de') ? 'de' : 'en';

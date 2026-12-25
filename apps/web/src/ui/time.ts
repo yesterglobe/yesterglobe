@@ -61,10 +61,11 @@ export function years(
   return first > 0 ? `${from}–${to}` : `${from} – ${to}`;
 }
 
-export function toIso(t: Instant): string {
-  const { year, month, day } = toCivil(t);
+/** With `clock` the minute as well, in the time of Greenwich because a link cannot hold a plus. */
+export function toIso(t: Instant, clock = false): string {
+  const { year, month, day, hour, minute } = toCivil(clock ? t + 1e-6 : t);
   const two = (n: number) => String(n).padStart(2, '0');
-  return `${year < 0 ? '-' : ''}${String(Math.abs(year)).padStart(4, '0')}-${two(month)}-${two(day)}`;
+  return `${year < 0 ? '-' : ''}${String(Math.abs(year)).padStart(4, '0')}-${two(month)}-${two(day)}${clock ? `T${two(hour)}:${two(minute)}Z` : ''}`;
 }
 
 export interface Tick {
@@ -76,11 +77,40 @@ export interface Tick {
 const YEAR_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
 const MONTH_STEPS = [1, 3, 6];
 const DAY_STEPS = [1, 2, 5, 10];
+/** Minutes. */
+const CLOCK_STEPS = [5, 10, 15, 30, 60, 120, 180, 360, 720];
 
 /** Year and month of a count of months, which is negative before our era. */
 function monthOf(count: number): [year: number, month: number] {
   const year = Math.floor(count / 12);
   return [year, count - year * 12 + 1];
+}
+
+/** Full hours, or parts of them. A new day shows its date instead of "00:00". */
+function clockTicks(
+  start: Instant,
+  end: Instant,
+  pixels: number,
+  gap: number,
+  locale: Locale,
+): Tick[] {
+  const step = CLOCK_STEPS.find((minutes) => (minutes / 1440) * pixels >= gap) ?? 720;
+  const zone = ZONE_MINUTES / 1440;
+  const out: Tick[] = [];
+  const first = Math.ceil(((start + zone) * 1440) / step);
+  const last = Math.floor(((end + zone) * 1440) / step);
+  for (let i = first; i <= last; i++) {
+    const local = (i * step) / 1440;
+    // A little later, because sums of fractions can end up just before midnight.
+    const { month, day, hour, minute } = toCivil(local + 1e-6);
+    const name = monthName(month, locale, true);
+    const label =
+      hour === 0 && minute === 0
+        ? `${day}${locale === 'de' ? '.' : ''} ${name}`
+        : `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`;
+    out.push({ t: local - zone, label, major: true });
+  }
+  return out;
 }
 
 /** Round dates for a scale, at least `gap` pixels apart. */
@@ -96,6 +126,7 @@ export function ticks(
   const first = toCivil(start);
   const last = toCivil(end);
 
+  if (pixels / 2 >= gap) return clockTicks(start, end, pixels, gap, locale);
   const days = DAY_STEPS.find((d) => d * pixels >= gap);
   if (days !== undefined) {
     const small = pixels >= 9 ? 1 : days;
@@ -163,6 +194,11 @@ const unit =
     `${n.toLocaleString(locale)} ${n === 1 ? one[locale] : many[locale]}`;
 const YEAR = 365.2425;
 export const RATES: Rate[] = [
+  {
+    days: 5 / 1440,
+    label: unit(5, { de: 'Minute', en: 'minute' }, { de: 'Minuten', en: 'minutes' }),
+  },
+  { days: 1 / 24, label: unit(1, { de: 'Stunde', en: 'hour' }, { de: 'Stunden', en: 'hours' }) },
   { days: 0.25, label: unit(6, { de: 'Stunde', en: 'hour' }, { de: 'Stunden', en: 'hours' }) },
   { days: 1, label: unit(1, { de: 'Tag', en: 'day' }, { de: 'Tage', en: 'days' }) },
   { days: 7, label: unit(1, { de: 'Woche', en: 'week' }, { de: 'Wochen', en: 'weeks' }) },

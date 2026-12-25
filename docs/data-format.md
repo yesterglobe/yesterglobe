@@ -108,6 +108,34 @@ said stands in `data/voice/voices.json`, in the phonetic alphabet:
 "names": { "Compiègne": "kɔmpjˈɛnjə", "Vichy": "vɪʃˈiː" }
 ```
 
+### A scene
+
+An experiment, so it is called `x-scene` and can still change. It shows a place from close by, for moments that were
+decided in streets:
+
+```json
+"x-scene": {
+  "time": { "start": "1989-04-25", "end": "1990-11-30" },
+  "ground": "ground.geojson",
+  "landmarks": [{ "name": { "en": "Reichstag" }, "at": [13.3761, 52.5186] }],
+  "crowds": [{ "at": [13.3985, 52.5547], "along": [13.4128, 52.5538], "until": "1989-11-09T23:35+01:00",
+               "counts": [{ "t": "1989-11-09T21:30+01:00", "people": 750, "sources": [] }] }],
+  "gates": [{ "name": { "en": "Bornholmer Straße" }, "at": [13.3975, 52.5547],
+              "way": [[13.4063, 52.5542], [13.3973, 52.5547], [13.3879, 52.5556]],
+              "checked": { "t": "1989-11-09T21:20+01:00", "sources": [] },
+              "opened": { "t": "1989-11-09T23:30+01:00", "confidence": "approximate", "sources": [] },
+              "passed": [{ "time": { "start": "1989-11-09T23:30+01:00", "end": "1989-11-10T00:15+01:00" },
+                           "people": 20000, "sources": [] }] }]
+}
+```
+
+To correct the night, correct one minute or one number. A light on the map stands for ten people, but only where
+`counts` or `passed` name a number. `checked` is when a few were let through, `opened` when everybody could go. The
+`ground` is a file next to `dataset.json` with water, streets and walls, each with the days between which it was
+there. `import.json` there says from which open map it comes, and `npm run atlas -- import ground <dataset>` fetches
+it. See `berlin-wall/events/fall-of-the-berlin-wall.json` and
+[ADR 16](adr/0016-scenes-seen-from-close-by.md).
+
 ## Checks
 
 `npm run data:validate` reports, with file and field:
@@ -117,3 +145,4 @@ said stands in `data/voice/voices.json`, in the phonetic alphabet:
 - curated records without a source
 - journeys that go back in time or move faster than anyone could
 - pockets that fall before they are encircled, and halts that end before they begin
+- gates of a scene through which people walk before they open, and crowds that go back in time

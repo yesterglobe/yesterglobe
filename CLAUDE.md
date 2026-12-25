@@ -58,16 +58,17 @@ npx playwright test -g "phone"           # one of them
 
 Generated, never edit by hand:
 
-| File                                                                | Comes from                             | Change instead             |
-| ------------------------------------------------------------------- | -------------------------------------- | -------------------------- |
-| `data/schema/*`                                                     | `npm run data:schema`                  | `packages/format`          |
-| `data/datasets/world-events/events.ndjson`                          | `npm run atlas -- import events`       | `corrections.json` there   |
-| `data/datasets/borders-world/names.wikidata.json`                   | `npm run atlas -- import names`        | `names.json` there         |
-| `data/datasets/borders-{europe-1936,united-states}/borders.geojson` | `npm run atlas -- import borders <id>` | `import.json` there        |
-| `data/datasets/lands-united-states/lands.geojson`                   | `npm run atlas -- import lands`        | `import.json` there        |
-| `data/voice/**/*.mp3`                                               | `npm run data:voice`                   | the text, or `voices.json` |
-| `apps/site/public/share/*`, `scene-*`, `globe.webp`, `front.jpg`    | `npm run pictures`                     | `scripts/pictures.ts`      |
-| `build/`, `.cache/`                                                 | any build                              | nothing, both are ignored  |
+| File                                                                | Comes from                                   | Change instead             |
+| ------------------------------------------------------------------- | -------------------------------------------- | -------------------------- |
+| `data/schema/*`                                                     | `npm run data:schema`                        | `packages/format`          |
+| `data/datasets/world-events/events.ndjson`                          | `npm run atlas -- import events`             | `corrections.json` there   |
+| `data/datasets/borders-world/names.wikidata.json`                   | `npm run atlas -- import names`              | `names.json` there         |
+| `data/datasets/borders-{europe-1936,united-states}/borders.geojson` | `npm run atlas -- import borders <id>`       | `import.json` there        |
+| `data/datasets/lands-united-states/lands.geojson`                   | `npm run atlas -- import lands`              | `import.json` there        |
+| `data/datasets/berlin-wall/ground.geojson`                          | `npm run atlas -- import ground berlin-wall` | `import.json` there        |
+| `data/voice/**/*.mp3`                                               | `npm run data:voice`                         | the text, or `voices.json` |
+| `apps/site/public/share/*`, `scene-*`, `globe.webp`, `front.jpg`    | `npm run pictures`                           | `scripts/pictures.ts`      |
+| `build/`, `.cache/`                                                 | any build                                    | nothing, both are ignored  |
 
 Imports ask other people's servers for a lot. Run one only if the task is about it.
 

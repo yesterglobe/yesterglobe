@@ -1,6 +1,7 @@
+import { parseDate } from '@atlas/chronology';
 import { describe, expect, it } from 'vitest';
 import type { ActiveRow } from './data/territories.ts';
-import { holderOf, stateLabels, weight } from './labels.ts';
+import { gateClock, holderOf, stateLabels, weight } from './labels.ts';
 
 const row = (key: string, name: string, area: number, part?: true): ActiveRow => ({
   row: 0,
@@ -74,5 +75,21 @@ describe('names of events', () => {
     const small = { id: 'small', salience: 1, start: 0 };
     const great = { id: 'great', salience: 5, start: years(3) };
     expect(weight(small, years(3), 'small')).toBeGreaterThan(weight(great, years(3), 'small'));
+  });
+});
+
+describe('the clock at a gate', () => {
+  const since = parseDate('1989-11-10T00:02+01:00').earliest;
+
+  it('shows the time of the place, and the day from the next evening on', () => {
+    expect(gateClock({ since, vague: null }, since + 0.1, 'de')).toBe('00:02');
+    expect(gateClock({ since, vague: null }, since + 2, 'de')).toBe('10. Nov., 00:02');
+    expect(gateClock({ since, vague: null }, since + 2, 'en')).toBe('10 Nov, 00:02');
+  });
+
+  it('says so if the source is not sure, or knows no clock', () => {
+    expect(gateClock({ since, vague: 'about' }, since, 'de')).toBe('gegen 00:02');
+    expect(gateClock({ since, vague: 'about' }, since, 'en')).toBe('about 00:02');
+    expect(gateClock({ since, vague: 'day' }, since, 'en')).toBe('10 Nov');
   });
 });

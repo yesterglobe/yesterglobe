@@ -7,12 +7,12 @@ export interface TimeWindow {
 }
 
 const YEAR = 365.2425;
-/** Days. A shorter window would show less than one day between two marks of the scale. */
-export const SHORTEST = 1.5;
+/** Days. Six hours: the length of an evening that changes everything. */
+export const SHORTEST = 0.25;
 /** Air on both sides of the window, so that the first and the last day do not stick to the edge. */
 const MARGIN = 0.02;
 /** Spans that one step of the zoom leads to: round numbers, each two to four times the last. */
-const STOPS = [2, 5, 14, YEAR / 12, YEAR / 4, YEAR / 2, YEAR].concat(
+const STOPS = [0.5, 1, 2, 5, 14, YEAR / 12, YEAR / 4, YEAR / 2, YEAR].concat(
   [3, 10, 30, 100, 300, 1000, 3000].map((years) => years * YEAR),
 );
 

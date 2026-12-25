@@ -342,6 +342,14 @@ a:hover {
   border: 1px solid var(--ink-2);
   background: repeating-linear-gradient(135deg, var(--ink-2) 0 2px, transparent 2px 5px);
 }
+.legend.lit::before {
+  width: 9px;
+  height: 9px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffe6b8;
+  box-shadow: 0 0 9px 3px rgb(255 173 87 / 0.75);
+}
 .date-above {
   color: var(--ink-2);
   font-weight: 500;
@@ -590,6 +598,20 @@ label.date-above[role="alert"] {
   line-height: 1.25;
   text-shadow: 0 1px 8px rgb(5 8 12 / 0.9);
 }
+.now p {
+  margin: 0;
+  color: var(--ink-2);
+}
+.now .gates button {
+  grid-template-columns: 88px 1fr;
+  color: #ffe2b0;
+}
+.now .gates button[data-state="checked"] {
+  color: #f2b56b;
+}
+.now .gates time {
+  font-variant-numeric: tabular-nums;
+}
 .now button:hover {
   color: #fff;
 }
@@ -678,6 +700,11 @@ label.date-above[role="alert"] {
 }
 .detail header {
   margin-bottom: 18px;
+}
+.play-scene {
+  min-height: 40px;
+  margin-bottom: 14px;
+  padding: 0 18px 0 12px;
 }
 .detail .kind {
   display: flex;
