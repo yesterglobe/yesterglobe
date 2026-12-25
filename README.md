@@ -70,12 +70,13 @@ run it on a server: [Hosting](docs/hosting.md).
 | `ww2-bombing-war`        | The bombing of cities from Guernica to Potsdam, and what came of it       | Curated here                   | CC BY 4.0 |
 | `ww2-atlantic`           | The war in the Atlantic: submarines, convoys and the seamen               | Curated here                   | CC BY 4.0 |
 | `holocaust`              | The murder of the Jews, Sinti and Roma of Europe, 1933 until today        | Curated here                   | CC BY 4.0 |
+| `berlin-wall`            | The Berlin Wall, and the night it fell, crossing by crossing              | Curated here, ground: Berlin   | CC BY 4.0 |
 | `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
 | `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |
 | `weather-1940-05`        | The same for May and June 1940                                            | NOAA 20CRv3                    | CC BY 4.0 |
 
 September 1939 and the summer of 1940 are the showcase. They show how detailed the atlas can become for
-any other time.
+any other time. The night in which the Berlin Wall fell can be seen from close by, minute by minute.
 
 ![The front in the west on 26 May 1940](docs/images/front-1940.jpg)
 

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:alexanderplatz-demonstration",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die große Demonstration auf dem Alexanderplatz",
+    "en": "The great demonstration on Alexanderplatz"
+  },
+  "summary": {
+    "de": "Hunderttausende fordern in Ost-Berlin freie Wahlen und eine freie Presse. Das Fernsehen der DDR überträgt live.",
+    "en": "Hundreds of thousands in East Berlin demand free elections and a free press. The television of the GDR broadcasts it live."
+  },
+  "time": {
+    "start": "1989-11-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q328548",
+    "wikipedia": {
+      "de": "Alexanderplatz-Demonstration",
+      "en": "Alexanderplatz demonstration"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chronik-der-mauer.de/chronik/_year1989/_month11/?language=de&year=1989&month=11&moc=1",
+      "title": "Chronik der Mauer: 1989",
+      "locator": "4. November"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Alexanderplatz-Demonstration",
+      "title": "Wikipedia (de): Alexanderplatz-Demonstration"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.41306, 52.52194],
+      "name": {
+        "de": "Alexanderplatz, Berlin",
+        "en": "Alexanderplatz, Berlin"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Schauspieler und andere Theaterleute hatten die Demonstration angemeldet. Es war die erste erlaubte Demonstration in der DDR, die nicht der Staat selbst veranstaltete. Auf einem Plakat stand „Freie Wahlen statt falscher Zahlen“.\n\nMehr als 20 Menschen sprachen von der Ladefläche eines Lastwagens, darunter Christa Wolf, Stefan Heym und Jens Reich. Auch Günter Schabowski aus der Führung der SED trat auf und wurde ausgepfiffen. Fünf Tage später machte er mit einem einzigen Satz Geschichte.\n\nWas kaum jemand wusste: Am Brandenburger Tor standen Soldaten bereit, falls die Menge zur Mauer zog.",
+        "en": "Actors and other theatre people had registered the demonstration. It was the first permitted demonstration in the GDR that the state had not organised itself. One poster asked for free elections instead of false figures.\n\nMore than 20 people spoke from the back of a lorry, among them Christa Wolf, Stefan Heym and Jens Reich. Günter Schabowski, one of the leaders of the SED, spoke too and was booed. Five days later he made history with a single sentence.\n\nHardly anyone knew it: soldiers stood ready at the Brandenburg Gate in case the crowd marched to the Wall."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1989-1104-006, Berlin, Demonstration.jpg",
+        "caption": {
+          "de": "Menschen mit selbst gemalten Plakaten in Ost-Berlin, 4. November 1989.",
+          "en": "People with home-made posters in East Berlin, 4 November 1989."
+        },
+        "credit": "Bundesarchiv, Bild 183-1989-1104-006 / Peter Zimmermann",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "low": 200000,
+        "high": 500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Menschen auf der Straße. Die Veranstalter sprachen sogar von einer Million, ein Historiker hält mehr als 200.000 nicht für möglich.",
+          "en": "People on the streets. The organisers even spoke of a million, one historian does not think more than 200,000 possible."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "event:leipzig-demonstration-of-9-october-1989"
+      }
+    ]
+  }
+}

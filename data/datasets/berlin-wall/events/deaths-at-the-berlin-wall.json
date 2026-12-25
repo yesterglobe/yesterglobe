@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:deaths-at-the-berlin-wall",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Toten an der Berliner Mauer",
+    "en": "Deaths at the Berlin Wall"
+  },
+  "summary": {
+    "de": "Mindestens 140 Menschen sterben von 1961 bis 1989 an der Mauer. Die meisten wollten nur von einem Teil der Stadt in den anderen.",
+    "en": "At least 140 people die at the Wall from 1961 to 1989. Most of them only wanted to get from one part of the city to the other."
+  },
+  "time": {
+    "start": "1961-08-22",
+    "end": "1989-03-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1244702",
+    "wikipedia": {
+      "de": "Todesopfer an der Berliner Mauer"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.stiftung-berliner-mauer.de/en/topics/victims-berlin-wall",
+      "title": "Berlin Wall Foundation: Victims of the Berlin Wall"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Todesopfer_an_der_Berliner_Mauer",
+      "title": "Wikipedia (de): Todesopfer an der Berliner Mauer"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Ida_Siekmann",
+      "title": "Wikipedia (de): Ida Siekmann"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Günter_Litfin",
+      "title": "Wikipedia (de): Günter Litfin"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Peter_Fechter",
+      "title": "Wikipedia (de): Peter Fechter"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Chris_Gueffroy",
+      "title": "Wikipedia (de): Chris Gueffroy"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.38972, 52.535],
+      "name": {
+        "de": "Bernauer Straße, Berlin",
+        "en": "Bernauer Straße, Berlin"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Ida Siekmann, 58 Jahre alt, wohnte in der Bernauer Straße. Das Haus stand im Osten, der Gehweg davor gehörte zum Westen. Am 22. August 1961 warf sie Federbetten aus dem Fenster und sprang hinterher. Sie war die erste Tote der Mauer. Zwei Tage später erschossen Polizisten Günter Litfin, der durch den Humboldthafen schwamm.\n\nPeter Fechter war 18, als ihn am 17. August 1962 Schüsse trafen. Fast eine Stunde lag er im Todesstreifen und rief um Hilfe. Die Posten im Osten ließen ihn liegen, die Polizei im Westen warf ihm nur Verbandszeug zu.\n\n101 der Toten wollten fliehen. Weitere 31 wollten es nicht und wurden erschossen oder verunglückten, auch Kinder. Acht waren Grenzsoldaten im Dienst. Der letzte, der erschossen wurde, war Chris Gueffroy, 20 Jahre alt, am 5. Februar 1989. Winfried Freudenberg stürzte am 8. März 1989 mit einem Gasballon ab. Acht Monate später war die Grenze offen.",
+        "en": "Ida Siekmann, 58 years old, lived in Bernauer Straße. The house stood in the East, the pavement in front of it belonged to the West. On 22 August 1961 she threw bedding out of the window and jumped after it. She was the first person to die at the Wall. Two days later police shot Günter Litfin as he swam through the Humboldt harbour.\n\nPeter Fechter was 18 when bullets hit him on 17 August 1962. For almost an hour he lay in the death strip and called for help. The guards in the East let him lie there, the police in the West only threw him bandages.\n\n101 of the dead wanted to flee. Another 31 did not and were shot or died in accidents, children among them. Eight were border soldiers on duty. The last one to be shot was Chris Gueffroy, 20 years old, on 5 February 1989. Winfried Freudenberg fell to his death from a gas balloon on 8 March 1989. Eight months later the border was open."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Berliner Mauer - Sarah Stierch G 05.jpg",
+        "caption": {
+          "de": "Das Fenster des Gedenkens in der Bernauer Straße zeigt die Gesichter der Toten, 2012.",
+          "en": "The Window of Remembrance in Bernauer Straße shows the faces of the dead, 2012."
+        },
+        "credit": "Sarah Stierch",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 140,
+        "confidence": "documented",
+        "note": {
+          "de": "Mindestens. Dazu kommen mindestens 251 Reisende, die bei oder nach den Kontrollen starben.",
+          "en": "At least. In addition at least 251 travellers died during or after the checks."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "caused-by",
+        "to": "event:building-of-the-berlin-wall"
+      }
+    ]
+  }
+}

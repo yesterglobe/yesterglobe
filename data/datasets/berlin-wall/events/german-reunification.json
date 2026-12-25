@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:german-reunification",
+  "kind": "event.politics",
+  "title": {
+    "de": "Deutsche Wiedervereinigung",
+    "en": "German reunification"
+  },
+  "summary": {
+    "de": "Um Mitternacht tritt die DDR der Bundesrepublik bei. Nach mehr als 40 Jahren ist Deutschland wieder ein Staat.",
+    "en": "At midnight the GDR joins the Federal Republic. After more than 40 years Germany is one state again."
+  },
+  "time": {
+    "start": "1990-10-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q56039",
+    "wikipedia": {
+      "de": "Deutsche Wiedervereinigung",
+      "en": "German reunification"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.chronik-der-mauer.de/chronik/_year1990/_month10/?language=de&year=1990&month=10&moc=1",
+      "title": "Chronik der Mauer: 1990",
+      "locator": "3. Oktober"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Deutsche_Wiedervereinigung",
+      "title": "Wikipedia (de): Deutsche Wiedervereinigung"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.37617, 52.51862],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Im März 1990 wählten die Menschen in der DDR zum ersten Mal frei. Im Juli kam die D-Mark, im August war der Einigungsvertrag fertig. Am 20. September stimmten beide Parlamente dafür.\n\nAllein entscheiden konnten die Deutschen nicht. Seit 1945 hatten die USA, die Sowjetunion, Großbritannien und Frankreich das letzte Wort über Deutschland. Im Zwei-plus-Vier-Vertrag gaben sie es ab.\n\nAm 3. Oktober um null Uhr ging vor dem Reichstag in Berlin die Fahne hoch. Hunderttausende feierten. Deutschland hatte nun 78,7 Millionen Einwohner, und die Teilung der Stadt war auch auf dem Papier zu Ende.",
+        "en": "In March 1990 people in the GDR voted freely for the first time. In July the D-Mark came, in August the unification treaty was ready. On 20 September both parliaments voted for it.\n\nThe Germans could not decide alone. Since 1945 the United States, the Soviet Union, Britain and France had had the last word on Germany. In the Two Plus Four Treaty they gave it up.\n\nOn 3 October at midnight the flag went up in front of the Reichstag in Berlin. Hundreds of thousands celebrated. Germany now had 78.7 million inhabitants, and the division of the city was over on paper too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-1990-1003-417, Berlin, Flaggen vor dem Reichstag.jpg",
+        "caption": {
+          "de": "Fahnen vor dem Reichstag in Berlin, 3. Oktober 1990.",
+          "en": "Flags in front of the Reichstag in Berlin, 3 October 1990."
+        },
+        "credit": "Bundesarchiv, Bild 183-1990-1003-417 / Thomas Uhlemann",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "follows",
+        "to": "event:fall-of-the-berlin-wall"
+      }
+    ]
+  }
+}
