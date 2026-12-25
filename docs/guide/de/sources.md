@@ -13,7 +13,7 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 ## Zwei Arten von Einträgen
 
 - **Für den Atlas geschrieben.** Diese Ereignisse haben einen eigenen Text, nennen ihre Quellen und haben eine eigene Seite. Bisher sind es die [Themen](/de/topics).
-- **Aus Wikidata übernommen.** Rund 1.400 bekannte Ereignisse stehen mit Titel, Ort und Datum auf dem Globus. Niemand hat sie einzeln geprüft. Im Atlas steht das dabei.
+- **Aus Wikidata übernommen.** Rund 1.400 bekannte Ereignisse stehen mit Titel, Ort und Datum auf dem Globus. Wir haben sie mit Wikipedia verglichen und rund 340 davon korrigiert, aber nicht mit weiteren Quellen. Im Atlas steht das dabei.
 
 ## Wie genau die Grenzen sind
 

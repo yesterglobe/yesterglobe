@@ -6,8 +6,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 - [ ] **Staged scenes**: a component for moments that deserve more than a mark. First one: the fall of the
       Berlin Wall
-- [ ] **Look at the imported events**: 1,421 titles from Wikidata, some politically contested, none reviewed one
-      by one
+- [ ] **Better sources for the imported events**: 1,418 events from Wikidata. Titles, dates and places were compared
+      with Wikipedia in December 2026, and about 340 were set right. No other source was used yet, and nobody who
+      studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
 - [ ] **Second sources**: about half of the curated records on 1939 and half of the milestones rest on Wikipedia alone.

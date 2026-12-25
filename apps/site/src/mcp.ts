@@ -24,7 +24,7 @@ const INSTRUCTIONS =
   'Yesterglobe is an open atlas of world history. Use it to find out what happened in a period, ' +
   'which states existed in a year, or to read one event with its sources. Years before our era ' +
   'are written like "44 BCE". Every event says how certain it is ("confidence"): pass that on, and ' +
-  'name the source. Events marked as imported come from Wikidata and were not checked one by one. ' +
+  'name the source. Events marked as imported come from Wikidata and were compared with Wikipedia only. ' +
   'Texts are under CC BY 4.0: credit "Yesterglobe" with a link to the page.';
 
 interface Tool<T> {
@@ -348,8 +348,8 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
 }
 
 const IMPORTED = {
-  de: 'Aus Wikidata übernommen, nicht einzeln geprüft.',
-  en: 'Imported from Wikidata, not checked one by one.',
+  de: 'Aus Wikidata übernommen und nur mit Wikipedia verglichen.',
+  en: 'Imported from Wikidata and compared with Wikipedia only.',
 };
 
 function readDate(text: string): { start: number; end: number } {

@@ -30,7 +30,7 @@ const WORDS = {
     more: (n: number) => `und ${n} weitere`,
     events: 'Was in dieser Zeit geschah',
     eventsText: (from: string, to: string) => `Ereignisse zwischen ${from} und ${to}.`,
-    imported: 'Aus Wikidata übernommen, nicht einzeln geprüft',
+    imported: 'Aus Wikidata übernommen, nur mit Wikipedia verglichen',
     precise: 'Wie genau ist diese Karte?',
     preciseText: (l: string) =>
       `Grenzen vor der Neuzeit sind Rekonstruktionen. Wo die Karte leer ist, lebten Menschen, aber der Datensatz verzeichnet dort keinen Staat. Kolonialreiche fasst er in größeren Einheiten zusammen. [Mehr über Quellen und Unsicherheit](/${l}/docs/sources).`,
@@ -69,7 +69,7 @@ const WORDS = {
     more: (n: number) => `and ${n} more`,
     events: 'What happened around that time',
     eventsText: (from: string, to: string) => `Events between ${from} and ${to}.`,
-    imported: 'Taken from Wikidata, not reviewed one by one',
+    imported: 'Taken from Wikidata, compared with Wikipedia only',
     precise: 'How exact is this map?',
     preciseText: (l: string) =>
       `Borders before the modern era are reconstructions. Where the map is empty people lived too, but the dataset records no state there. It groups colonial empires into larger units. [More about sources and uncertainty](/${l}/docs/sources).`,

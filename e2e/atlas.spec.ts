@@ -76,6 +76,11 @@ test('a link restores time, place and record', async ({ page }) => {
   expect(view).toBeCloseTo(5.5, 0);
 });
 
+test('an event that is not over says since when it lasts', async ({ page }) => {
+  await open(page, '#t=2023-01-01&s=30&at=48.00,31.00,4.00&r=wd:q110999040');
+  await expect(page.locator('.when')).toHaveText('seit 24. Februar 2022');
+});
+
 test('a record leads to its page and to the form for corrections', async ({ page }) => {
   await open(page, '#r=ww2:battle-of-wizna');
   await expect(page.getByRole('link', { name: 'Als Seite lesen' })).toHaveAttribute(
