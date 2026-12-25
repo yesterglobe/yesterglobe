@@ -1,6 +1,6 @@
 import type { Instant } from '@atlas/chronology';
 import { z } from 'zod';
-import { claim, Position, Slug, Span, Text } from './primitives.ts';
+import { claim, fileIn, Position, Slug, Span, Text } from './primitives.ts';
 
 /**
  * `x-voyage`, an experiment: a journey that leaves the map, because the map ends where the sky
@@ -87,17 +87,15 @@ export type Form = (typeof FORMS)[number];
 export const Voyage = z.strictObject({
   time: Span,
   zero: z.iso.datetime().describe('The second at which the count begins.'),
-  sky: z
-    .string()
-    .describe('File in the folder of the dataset: where Moon and Sun stood, hour by hour.'),
+  sky: fileIn('json').describe('Where Moon and Sun stood, hour by hour.'),
   pictures: z
     .strictObject({
-      earth: z.string(),
-      moon: z.string(),
-      relief: z.string(),
-      site: z.string(),
+      earth: fileIn('webp'),
+      moon: fileIn('webp'),
+      relief: fileIn('webp'),
+      site: fileIn('json'),
       coast: z
-        .strictObject({ file: z.string(), at: Position, half: z.number().positive() })
+        .strictObject({ file: fileIn('webp'), at: Position, half: z.number().positive() })
         .optional()
         .describe('How far the coast is, around the place of the launch. Land is bright.'),
     })
@@ -183,7 +181,7 @@ export type Sky = z.infer<typeof Sky>;
 export const SitePictures = z
   .array(
     z.strictObject({
-      file: z.string(),
+      file: fileIn('webp'),
       half: z.number().positive().describe('Kilometres from the middle to the edge.'),
     }),
   )

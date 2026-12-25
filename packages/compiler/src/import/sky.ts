@@ -1,6 +1,7 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { Sky, Voyage } from '@atlas/format';
+import { inside } from '../build/voyage.ts';
 import { loadAtlas } from '../load.ts';
 import { request } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
@@ -65,7 +66,10 @@ export async function importSky(dataset: string): Promise<string> {
       faces: (faces[i] ?? []).slice(0, 4),
     })),
   });
-  const file = path.join(DATASETS_DIR, dataset, voyage.sky);
+  const folder = await inside(DATASETS_DIR, path.join(dataset, path.dirname(voyage.sky)));
+  const file = path.join(folder, path.basename(voyage.sky));
+  // Gone first, so that a link in its place is replaced and not written through.
+  await rm(file, { force: true });
   await writeFile(file, layout(sky));
   const { size } = await readFile(file).then((bytes) => ({ size: bytes.byteLength }));
   return `${sky.rows.length} rows from ${sky.from}, ${(size / 1024).toFixed(0)} KB`;

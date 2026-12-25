@@ -1,6 +1,6 @@
 import type { Instant } from '@atlas/chronology';
 import { z } from 'zod';
-import { claim, DateText, type LonLat, Position, Span, Text } from './primitives.ts';
+import { claim, DateText, fileIn, type LonLat, Position, Span, Text } from './primitives.ts';
 
 /**
  * `x-scene`, an experiment: a place seen from close by, for moments that were decided in streets
@@ -20,9 +20,7 @@ const crowd = z.strictObject({
 
 export const Scene = z.strictObject({
   time: Span.describe('When the place looked like this.'),
-  ground: z
-    .string()
-    .describe('GeoJSON in the folder of the dataset. Its features say `what` they are.'),
+  ground: fileIn('geojson').describe('Its features say `what` they are.'),
   landmarks: z
     .array(z.strictObject({ name: Text, at: Position }))
     .default([])

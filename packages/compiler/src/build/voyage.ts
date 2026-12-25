@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readFile, realpath } from 'node:fs/promises';
 import path from 'node:path';
 import { parseSpan } from '@atlas/chronology';
 import { SitePictures, Sky, Voyage, type VoyageFile } from '@atlas/format';
@@ -17,9 +17,9 @@ export async function buildVoyage(
   publish: (file: string) => Promise<string>,
 ): Promise<VoyageFile> {
   const { crafts, ...voyage } = Voyage.parse(record.components['x-voyage']);
-  const folder = path.join(DATASETS_DIR, dataset.id);
+  const own = (name: string) => inside(path.join(DATASETS_DIR, dataset.id), name);
   const json = async (name: string) =>
-    JSON.parse(await readFile(path.join(folder, name), 'utf8')) as unknown;
+    JSON.parse(await readFile(await own(name), 'utf8')) as unknown;
   const sky = Sky.parse(await json(voyage.sky));
   const heavens = new Heavens(sky);
   const zero = Date.parse(voyage.zero) / 1000;
@@ -29,7 +29,7 @@ export async function buildVoyage(
   const { start, end } = parseSpan(voyage.time);
 
   const site = SitePictures.parse(await json(voyage.pictures.site));
-  const picture = (file: string) => publish(path.join(folder, file));
+  const picture = async (file: string) => publish(await own(file));
   const beside = path.dirname(voyage.pictures.site);
   const { coast } = voyage.pictures;
   return {
@@ -66,6 +66,13 @@ export async function buildVoyage(
       ),
     },
   };
+}
+
+/** Whatever is built gets public, so a link to a file somewhere else is not followed. */
+export async function inside(folder: string, name: string): Promise<string> {
+  const [home, file] = await Promise.all([realpath(folder), realpath(path.join(folder, name))]);
+  if (!file.startsWith(home + path.sep)) throw new Error(`${name} leads out of its dataset`);
+  return file;
 }
 
 async function shore(

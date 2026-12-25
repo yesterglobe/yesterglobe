@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { decodePack, encodePack, RecordSchema, VarintReader, VarintWriter } from './index.ts';
+import {
+  decodePack,
+  encodePack,
+  fileIn,
+  RecordSchema,
+  VarintReader,
+  VarintWriter,
+} from './index.ts';
 
 const minimal = {
   id: 'test:something',
@@ -33,6 +40,15 @@ describe('records', () => {
   it('explains impossible dates', () => {
     const result = RecordSchema.safeParse({ ...minimal, time: '1939-02-30' });
     expect(result.error?.issues[0]?.message).toContain('day 30 does not exist');
+  });
+});
+
+describe('files of a dataset', () => {
+  it('never lie outside of its folder', () => {
+    const picture = fileIn('webp');
+    expect(picture.safeParse('pictures/moon-color.webp').success).toBe(true);
+    for (const path of ['../secret.webp', '/etc/x.webp', 'a/../../b.webp', 'a\\b.webp', 'key.json'])
+      expect(picture.safeParse(path).success, path).toBe(false);
   });
 });
 
