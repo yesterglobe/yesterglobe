@@ -13,7 +13,7 @@ A map always looks more certain than history is. That is why we say openly here 
 ## Two kinds of entries
 
 - **Written for the atlas.** These events have a text of their own, name their sources and have their own page. So far these are the [topics](/en/topics).
-- **Imported from Wikidata.** About 1,400 well-known events are on the globe with title, place and date. Nobody has checked them one by one. The atlas says so.
+- **Imported from Wikidata.** About 1,400 well-known events are on the globe with title, place and date. We compared them with Wikipedia and corrected about 340 of them, but did not use other sources. The atlas says so.
 
 ## How precise the borders are
 

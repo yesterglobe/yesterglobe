@@ -17,7 +17,7 @@ const CLASSES: { kind: string; item: string; sitelinks: number }[] = [
   { kind: 'event.politics.treaty', item: 'Q131569', sitelinks: 24 },
   { kind: 'event.politics.revolution', item: 'Q10931', sitelinks: 24 },
   { kind: 'event.politics.revolution', item: 'Q45382', sitelinks: 24 },
-  { kind: 'event.politics.revolution', item: 'Q124734', sitelinks: 24 },
+  { kind: 'event.politics.uprising', item: 'Q124734', sitelinks: 24 },
   { kind: 'event.disaster.earthquake', item: 'Q7944', sitelinks: 18 },
   { kind: 'event.disaster.eruption', item: 'Q7692360', sitelinks: 10 },
   { kind: 'event.disaster', item: 'Q3839081', sitelinks: 30 },
@@ -27,6 +27,29 @@ const CLASSES: { kind: string; item: string; sitelinks: number }[] = [
   { kind: 'event.science', item: 'Q752783', sitelinks: 20 },
   { kind: 'event.war', item: 'Q198', sitelinks: 50 },
 ];
+
+/** What people did to people, although Wikidata files it under disasters. The first match wins. */
+const DONE_BY_PEOPLE: { kind: string; items: string[] }[] = [
+  // Assassination, political murder.
+  { kind: 'event.politics', items: ['Q3882219', 'Q1139665'] },
+  // Massacre, mass murder, murder, mass shooting, pogrom, arson.
+  {
+    kind: 'event.atrocity',
+    items: ['Q3199915', 'Q750215', 'Q135010', 'Q132821', 'Q21480300', 'Q177716', 'Q327541'],
+  },
+  // School shooting, and shooting rampage as such.
+  { kind: 'event.atrocity', items: ['Q473853', 'Q3307578'] },
+  // Terrorist attack and its forms: bomb, suicide attack, car, knife, taking of hostages.
+  {
+    kind: 'event.atrocity',
+    items: ['Q2223653', 'Q891854', 'Q217327', 'Q18493502', 'Q25917186', 'Q25917154'],
+  },
+  { kind: 'event.atrocity', items: ['Q18711682', 'Q6813020', 'Q1371150'] },
+];
+
+/** "Earthquake" below an earthquake: a description that tells no more than the kind does. */
+const SAYS_NOTHING =
+  /^(\d{4} )?(völkerrechtlicher |international )?(vertrag|treaty|friedensvertrag|peace treaty|erdbeben|earthquake|naturkatastrophe|vulkanausbruch|volcanic eruption|schlacht|battle|massaker|massacre)( \d{4}| \(\d{4}\))?$/i;
 
 interface TimeValue {
   time: string;
@@ -74,25 +97,60 @@ export async function importWikidataEvents(dataset: string): Promise<string> {
   const corrections = JSON.parse(
     await readFile(path.join(folder, 'corrections.json'), 'utf8'),
   ) as Record<string, ({ because: string } & Record<string, unknown>) | null>;
-  const lines: [number, string][] = [];
+  const records: NonNullable<ReturnType<typeof toRecord>>[] = [];
   const counts = new Map<string, number>();
   for (const [qid, entity] of entities) {
     const position =
       coordinate(entity) ?? coordinate(locations.get(idOf(best(entity, 'P276')) ?? ''));
     const found =
-      position && toRecord(entity, kinds.get(qid) ?? 'event', fame.get(qid) ?? 0, position);
+      position && toRecord(entity, kindOf(entity, kinds.get(qid)), fame.get(qid) ?? 0, position);
     if (!found || corrections[qid] === null) continue;
     const { because: _, ...correction } = corrections[qid] ?? {};
     const record = { ...found, ...correction };
     counts.set(record.kind, (counts.get(record.kind) ?? 0) + 1);
-    lines.push([Number(qid.slice(1)), JSON.stringify(record)]);
+    records.push(record);
   }
-  lines.sort(([a], [b]) => a - b);
+  // The number in the id keeps the file in the same order from import to import.
+  records.sort((a, b) => Number(a.id.slice(4)) - Number(b.id.slice(4)));
+  tellApart(records);
   await writeFile(
     path.join(folder, 'events.ndjson'),
-    `${lines.map(([, line]) => line).join('\n')}\n`,
+    `${records.map((record) => JSON.stringify(record)).join('\n')}\n`,
   );
-  return `${lines.length} events\n  ${[...counts].map(([k, n]) => `${k} ${n}`).join('\n  ')}`;
+  return `${records.length} events\n  ${[...counts].map(([k, n]) => `${k} ${n}`).join('\n  ')}`;
+}
+
+/** The kind of the class that found an event, unless the event itself says it better. */
+export function kindOf(entity: Pick<Entity, 'claims'>, found = 'event'): string {
+  if (found !== 'event.disaster') return found;
+  const items = new Set(
+    entity.claims.P31?.filter((c) => c.rank !== 'deprecated').map((c) =>
+      idOf(c.mainsnak.datavalue?.value),
+    ),
+  );
+  return (
+    DONE_BY_PEOPLE.find((class_) => class_.items.some((item) => items.has(item)))?.kind ?? found
+  );
+}
+
+/** There are nine treaties of Paris. Events that share a title carry their year behind it. */
+export function tellApart(
+  records: { title: Record<'de' | 'en', string>; time: { start: string } }[],
+): void {
+  for (const locale of ['de', 'en'] as const) {
+    const same = Map.groupBy(records, (r) => r.title[locale].toLowerCase());
+    for (const group of same.values()) {
+      if (group.length < 2) continue;
+      for (const record of group) {
+        const year = Number(/^-?\d+/.exec(record.time.start)?.[0]);
+        const before = { de: `${1 - year} v. Chr.`, en: `${1 - year} BCE` }[locale];
+        record.title = {
+          ...record.title,
+          [locale]: `${record.title[locale]} (${year > 0 ? year : before})`,
+        };
+      }
+    }
+  }
 }
 
 /** Runs `job` for every item with a fixed number of workers, keeping the order. */
@@ -186,12 +244,13 @@ function toRecord(entity: Entity, kind: string, links: number, at: LonLat) {
   const en = entity.labels.en?.value;
   if (!start || !de || !en) return null;
   const [deText, enText] = [entity.descriptions.de?.value, entity.descriptions.en?.value];
+  const told = deText && enText && !(SAYS_NOTHING.test(deText) && SAYS_NOTHING.test(enText));
   const [deWiki, enWiki] = [entity.sitelinks.dewiki?.title, entity.sitelinks.enwiki?.title];
   return {
     id: `wd:${entity.id.toLowerCase()}`,
     kind,
     title: { de: sentence(de), en: sentence(en) },
-    ...(deText && enText ? { summary: { de: sentence(deText), en: sentence(enText) } } : {}),
+    ...(told ? { summary: { de: sentence(deText), en: sentence(enText) } } : {}),
     time: {
       start: start.text,
       ...(end && end.julian === start.julian && end.order > start.order ? { end: end.text } : {}),

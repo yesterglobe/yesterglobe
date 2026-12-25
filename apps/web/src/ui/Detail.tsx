@@ -81,7 +81,8 @@ function Body({ detail }: { detail: RecordDetail }) {
 
   const picture = media?.find((m) => m.type === 'image');
   const from = formatDate(time.start, locale);
-  const to = time.end ? formatDate(time.end, locale) : '';
+  // Without an end it is not over yet.
+  const to = time.end && formatDate(time.end, locale);
   const names = new Map(related.map((r) => [r.record.id, r.record.title]));
   const actorName = (id: string) =>
     tr(names.get(id) ?? holderOf(atlas.territories.active, id)?.name) || id;
@@ -123,7 +124,7 @@ function Body({ detail }: { detail: RecordDetail }) {
       <header>
         <h2>{tr(record.title)}</h2>
         <p className="when">
-          {to && to !== from ? `${from} – ${to}` : from}
+          {to === null ? t.since(from) : to === from ? from : `${from} – ${to}`}
           {tr(record.components.place?.name) && <span> · {tr(record.components.place?.name)}</span>}
         </p>
       </header>

@@ -90,7 +90,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
       heading: 'Jede Angabe lässt sich nachprüfen',
       text: [
         `Hinter unseren Ereignissen stehen ${n.sources} Quellenangaben. Wo die Forschung uneins ist, nennen wir eine Spanne oder beide Seiten.`,
-        'Der Atlas hat Grenzen, und die sollst du kennen: Alte Grenzen sind Rekonstruktionen. Frontlinien sind zwischen zwei belegten Orten geschätzt. Weitere Ereignisse haben wir aus Wikidata übernommen und nicht einzeln geprüft. Im Atlas steht das jeweils dabei.',
+        'Der Atlas hat Grenzen, und die sollst du kennen: Alte Grenzen sind Rekonstruktionen. Frontlinien sind zwischen zwei belegten Orten geschätzt. Weitere Ereignisse haben wir aus Wikidata übernommen und nur mit Wikipedia verglichen. Im Atlas steht das jeweils dabei.',
       ],
       more: 'So arbeiten wir mit Quellen',
     },
@@ -198,7 +198,7 @@ const WORDS: Record<Locale, (n: Counts) => Words> = {
       heading: 'Every statement can be checked',
       text: [
         `Our events rest on ${n.sources} citations. Where historians disagree we give a range or name both sides.`,
-        'The atlas has limits, and you should know them. Old borders are reconstructions. Front lines are estimated between two documented places. Further events were taken from Wikidata and not reviewed one by one. The atlas says so wherever it applies.',
+        'The atlas has limits, and you should know them. Old borders are reconstructions. Front lines are estimated between two documented places. Further events were taken from Wikidata and compared with Wikipedia only. The atlas says so wherever it applies.',
       ],
       more: 'How we work with sources',
     },
