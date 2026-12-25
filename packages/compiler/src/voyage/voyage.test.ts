@@ -106,8 +106,10 @@ describe('the path of Apollo 11', () => {
       const i = leg?.t.findLastIndex((x) => x <= t) ?? 0;
       expect(length((leg?.p ?? []).slice(i * 3, i * 3 + 3) as Vector)).toBeGreaterThan(6377 + 6);
     }
-    // From the radio: about 20 km when it falls straight down, 1,500 feet at 195:17:24.
-    expect(over('195:10:55')).toBeCloseTo(19, -1);
+    // The lowest point of the first dip and the top after it, in the reconstruction by NASA.
+    expect(over('195:04:33')).toBeCloseTo(56, -1);
+    expect(over('195:07:35')).toBeCloseTo(67.5, -1);
+    // From the radio: 1,500 feet.
     expect(over('195:17:24')).toBeCloseTo(0.5, 0);
   });
 
