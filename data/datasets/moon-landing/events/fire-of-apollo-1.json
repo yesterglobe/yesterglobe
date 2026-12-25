@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:fire-of-apollo-1",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Feuer in Apollo 1",
+    "en": "The Apollo 1 fire"
+  },
+  "summary": {
+    "de": "Bei einer Übung am Boden verbrennt die Kabine von Apollo 1. Virgil Grissom, Edward White und Roger Chaffee sterben.",
+    "en": "During a test on the ground fire breaks out in the cabin of Apollo 1. Virgil Grissom, Edward White and Roger Chaffee die."
+  },
+  "time": {
+    "start": "1967-01-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q194082",
+    "wikipedia": {
+      "de": "Apollo 1",
+      "en": "Apollo 1"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo1info.html",
+      "title": "NASA Space Science Data Archive: Apollo 1"
+    },
+    {
+      "url": "https://www.nasa.gov/mission/apollo-1/",
+      "title": "NASA: Apollo 1"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-80.5614, 28.5219],
+      "name": {
+        "de": "Startrampe 34, Cape Kennedy",
+        "en": "Launch pad 34, Cape Kennedy"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Die Rakete war nicht betankt, es sollte nur eine Übung sein. In der Kabine war reiner Sauerstoff. Am Abend sprang vermutlich ein Funke aus einem Kabel, und in Sekunden brannte alles.\n\nDie Luke öffnete nach innen und war mehrfach verriegelt. Im besten Fall brauchte man dafür 90 Sekunden. Die drei Männer hatten keine Chance. Als Helfer die Luke nach fünf Minuten aufbekamen, waren sie tot.",
+        "en": "The rocket carried no fuel, it was meant to be only a test. The cabin was filled with pure oxygen. In the evening a spark probably jumped from a cable, and within seconds everything was on fire.\n\nThe hatch opened inwards and had several locks. At best it took 90 seconds to open. The three men had no chance. When helpers got the hatch open after five minutes, they were dead."
+      },
+      "significance": {
+        "de": "Danach wurde die Kapsel umgebaut: eine Luke, die schnell nach außen aufgeht, weniger Brennbares, kein reiner Sauerstoff mehr beim Start.",
+        "en": "After that the capsule was rebuilt: a hatch that opens outwards and fast, less that can burn, no more pure oxygen at launch."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Apollo 1 Prime Crew - GPN-2000-001159.jpg",
+        "caption": {
+          "de": "Edward White, Virgil Grissom und Roger Chaffee, 1966.",
+          "en": "Edward White, Virgil Grissom and Roger Chaffee, 1966."
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

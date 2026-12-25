@@ -1,0 +1,2410 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "milestone:apollo-11",
+  "kind": "event.science.space",
+  "title": {
+    "de": "Die erste Mondlandung",
+    "en": "The first Moon landing"
+  },
+  "summary": {
+    "de": "Neil Armstrong und Buzz Aldrin betreten den Mond, Michael Collins wartet in der Umlaufbahn. Hunderte Millionen Menschen sehen zu.",
+    "en": "Neil Armstrong and Buzz Aldrin walk on the Moon while Michael Collins waits in orbit. Hundreds of millions of people watch."
+  },
+  "time": {
+    "start": "1969-07-16",
+    "end": "1969-07-24"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q43653",
+    "wikipedia": {
+      "de": "Apollo 11",
+      "en": "Apollo 11"
+    }
+  },
+  "sources": [
+    {
+      "title": "NASA: Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/history/apollo-11-mission-overview/"
+    },
+    {
+      "title": "NASA Space Science Data Archive: Apollo 11",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html"
+    },
+    {
+      "title": "National Air and Space Museum: Apollo 11, the Moon landing",
+      "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing"
+    },
+    {
+      "title": "Wikipedia (de): Apollo 11",
+      "url": "https://de.wikipedia.org/wiki/Apollo_11"
+    },
+    {
+      "title": "Wikipedia (en): Apollo 11",
+      "url": "https://en.wikipedia.org/wiki/Apollo_11"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-80.604, 28.608],
+      "name": {
+        "de": "Kennedy Space Center",
+        "en": "Kennedy Space Center"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Am 16. Juli 1969 startete die Rakete in Florida. Vier Tage später flogen Neil Armstrong und Buzz Aldrin mit der Landefähre „Eagle“ zum Mond hinunter. Armstrong steuerte sie zum Teil von Hand. Sie setzte etwa sechs Kilometer neben dem geplanten Punkt auf.\n\nGut zweieinhalb Stunden arbeiteten die beiden im Freien. Sie sammelten Gestein und stellten Messgeräte auf. Schätzungsweise 650 Millionen Menschen sahen Armstrongs ersten Schritt. Michael Collins umkreiste so lange allein den Mond.\n\nSie ließen auch Medaillen mit den Namen von drei amerikanischen und zwei sowjetischen Raumfahrern zurück, die ums Leben gekommen waren. Am 24. Juli landete die Kapsel im Pazifik.",
+        "en": "The rocket lifted off in Florida on 16 July 1969. Four days later Neil Armstrong and Buzz Aldrin flew down to the Moon in the lander “Eagle”. Armstrong steered it partly by hand. It touched down about six kilometres from the planned spot.\n\nThe two worked outside for a good two and a half hours. They collected rocks and set up instruments. An estimated 650 million people watched Armstrong’s first step. Meanwhile Michael Collins circled the Moon alone.\n\nThey also left medals with the names of three American and two Soviet space travellers who had lost their lives. On 24 July the capsule came down in the Pacific."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aldrin Apollo 11.jpg",
+        "caption": {
+          "de": "Buzz Aldrin auf dem Mond. In seinem Visier spiegelt sich Neil Armstrong, der das Foto macht.",
+          "en": "Buzz Aldrin on the Moon. His visor reflects Neil Armstrong, who is taking the picture."
+        },
+        "credit": "Neil A. Armstrong, NASA",
+        "license": "Public domain"
+      }
+    ],
+    "x-voyage": {
+      "time": {
+        "start": "1969-07-16T13:32Z",
+        "end": "1969-07-24T16:55Z"
+      },
+      "zero": "1969-07-16T13:32:00Z",
+      "sky": "sky.json",
+      "pictures": {
+        "earth": "pictures/earth-color.webp",
+        "moon": "pictures/moon-color.webp",
+        "relief": "pictures/moon-relief.webp",
+        "site": "pictures/site.json",
+        "coast": {
+          "file": "pictures/launch-coast.webp",
+          "at": [-80.604, 28.608],
+          "half": 420
+        }
+      },
+      "site": {
+        "name": {
+          "de": "Meer der Ruhe",
+          "en": "Sea of Tranquillity"
+        },
+        "at": [23.47314, 0.67416],
+        "radius": "937.14 nmi",
+        "facing": 257,
+        "sources": [
+          {
+            "title": "NASA Space Science Data Archive: Lunar landing sites",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html"
+          },
+          {
+            "source": "apollo-11-mission-report",
+            "locator": "Table 5-IV"
+          }
+        ]
+      },
+      "crafts": [
+        {
+          "id": "columbia",
+          "name": {
+            "de": "Columbia",
+            "en": "Columbia"
+          },
+          "crew": {
+            "de": "Michael Collins",
+            "en": "Michael Collins"
+          },
+          "forms": [
+            {
+              "t": "0:00:00",
+              "form": "rocket"
+            },
+            {
+              "t": "0:02:42.3",
+              "form": "rocket-second"
+            },
+            {
+              "t": "0:09:09",
+              "form": "rocket-third"
+            },
+            {
+              "t": "3:24:03",
+              "form": "ship"
+            },
+            {
+              "t": "194:49:12.7",
+              "form": "capsule"
+            },
+            {
+              "t": "195:13:00",
+              "form": "capsule-chutes"
+            }
+          ],
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Ascent Phase"
+            },
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Tables 7-II and 7-VII"
+            },
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Entry, Splashdown, and Recovery"
+            },
+            {
+              "source": "apollo-11-flight-journal",
+              "locator": "195:03:36 to 195:17:24",
+              "url": "https://apollojournals.org/afj/ap11fj/27day9-entry.html"
+            }
+          ],
+          "path": [
+            {
+              "t": "0:00:00.63",
+              "at": [-80.6041, 28.447],
+              "latitude": "geocentric",
+              "altitude": "0.032 nmi",
+              "speed": "1340.7 ft/s",
+              "climb": 0.06,
+              "heading": 90.0,
+              "next": "thrust"
+            },
+            {
+              "t": "0:01:06.3",
+              "at": [-80.5853, 28.4523],
+              "latitude": "geocentric",
+              "altitude": "4.236 nmi",
+              "speed": "2023.9 ft/s",
+              "climb": 27.88,
+              "heading": 85.32,
+              "next": "thrust"
+            },
+            {
+              "t": "0:01:23",
+              "at": [-80.5499, 28.4624],
+              "latitude": "geocentric",
+              "altitude": "7.326 nmi",
+              "speed": "2671.9 ft/s",
+              "climb": 29.23,
+              "heading": 82.41,
+              "next": "thrust"
+            },
+            {
+              "t": "0:02:41.63",
+              "at": [-79.6908, 28.7007],
+              "latitude": "geocentric",
+              "altitude": "35.701 nmi",
+              "speed": "9068.6 ft/s",
+              "climb": 19.114,
+              "heading": 75.439,
+              "next": "thrust"
+            },
+            {
+              "t": "0:07:40.62",
+              "at": [-69.4309, 30.9513],
+              "latitude": "geocentric",
+              "altitude": "97.28 nmi",
+              "speed": "18725.5 ft/s",
+              "climb": 0.897,
+              "heading": 79.646,
+              "next": "thrust"
+            },
+            {
+              "t": "0:09:08.22",
+              "at": [-64.1983, 31.7089],
+              "latitude": "geocentric",
+              "altitude": "101.142 nmi",
+              "speed": "22690.8 ft/s",
+              "climb": 0.619,
+              "heading": 82.396,
+              "next": "thrust"
+            },
+            {
+              "t": "0:11:39.33",
+              "at": [-53.4588, 32.4865],
+              "latitude": "geocentric",
+              "altitude": "103.202 nmi",
+              "speed": "25561.6 ft/s",
+              "climb": 0.011,
+              "heading": 88.414,
+              "next": "thrust"
+            },
+            {
+              "t": "0:11:49.33",
+              "at": [-52.6491, 32.5027],
+              "latitude": "geocentric",
+              "altitude": "103.176 nmi",
+              "speed": "25567.9 ft/s",
+              "climb": 0.012,
+              "heading": 88.848
+            },
+            {
+              "t": "2:44:16.2",
+              "at": [172.55, -5.03],
+              "altitude": "105.8 nmi",
+              "speed": "25562 ft/s",
+              "climb": 0.02,
+              "heading": 57.78,
+              "next": "thrust"
+            },
+            {
+              "t": "2:50:03.2",
+              "at": [-165.61, 9.52],
+              "altitude": "173.3 nmi",
+              "speed": "35567 ft/s",
+              "climb": 6.91,
+              "heading": 59.93,
+              "next": "thrust"
+            },
+            {
+              "t": "2:50:13.2",
+              "at": [-164.84, 9.98],
+              "altitude": "180.6 nmi",
+              "speed": "35546 ft/s",
+              "climb": 7.37,
+              "heading": 60.07
+            },
+            {
+              "t": "3:17:04.6",
+              "at": [-88.76, 31.16],
+              "altitude": "4110.9 nmi",
+              "speed": "24456.8 ft/s",
+              "climb": 46.24,
+              "heading": 95.1
+            },
+            {
+              "t": "3:24:03.1",
+              "at": [-81.71, 30.18],
+              "altitude": "5317.6 nmi",
+              "speed": "22662.5 ft/s",
+              "note": {
+                "de": "Der im Bericht gedruckte Winkel von 44,94 Grad passt weder zum Punkt davor noch zu dem danach. Der Ort passt zu beiden.",
+                "en": "The angle of 44.94 degrees printed in the report fits neither the point before nor the one after it. The place fits both."
+              }
+            },
+            {
+              "t": "4:40:01.8",
+              "at": [-68.46, 21.16],
+              "altitude": "16620.8 nmi",
+              "speed": "14680.0 ft/s",
+              "climb": 64.3,
+              "heading": 113.73,
+              "next": "thrust"
+            },
+            {
+              "t": "4:40:04.7",
+              "at": [-68.46, 21.16],
+              "altitude": "16627.3 nmi",
+              "speed": "14663.0 ft/s",
+              "climb": 64.25,
+              "heading": 113.74
+            },
+            {
+              "t": "26:44:58.7",
+              "at": [-11.16, 5.99],
+              "altitude": "109475.3 nmi",
+              "speed": "5025.0 ft/s",
+              "climb": 77.05,
+              "heading": 120.88,
+              "next": "thrust"
+            },
+            {
+              "t": "26:45:01.8",
+              "at": [-11.17, 6.0],
+              "altitude": "109477.2 nmi",
+              "speed": "5010.0 ft/s",
+              "climb": 76.88,
+              "heading": 120.87
+            },
+            {
+              "t": "75:49:50.4",
+              "around": "moon",
+              "at": [-169.58, -1.57],
+              "altitude": "86.7 nmi",
+              "speed": "8250.0 ft/s",
+              "climb": -9.99,
+              "heading": -62.8,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "75:55:48",
+              "around": "moon",
+              "at": [167.13, 0.16],
+              "altitude": "60.1 nmi",
+              "speed": "5479.0 ft/s",
+              "climb": -0.2,
+              "heading": -66.89,
+              "north": "sky"
+            },
+            {
+              "t": "80:11:36.8",
+              "around": "moon",
+              "at": [170.09, -0.02],
+              "altitude": "61.8 nmi",
+              "speed": "5477.3 ft/s",
+              "climb": -0.49,
+              "heading": -66.55,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "80:11:53.5",
+              "around": "moon",
+              "at": [169.16, -0.02],
+              "altitude": "61.6 nmi",
+              "speed": "5338.3 ft/s",
+              "climb": 0.32,
+              "heading": -66.77,
+              "north": "sky"
+            },
+            {
+              "t": "100:12:00",
+              "around": "moon",
+              "at": [116.21, 1.11],
+              "altitude": "62.9 nmi",
+              "speed": "5333.8 ft/s",
+              "climb": 0.16,
+              "heading": -89.13
+            },
+            {
+              "t": "100:39:52.9",
+              "around": "moon",
+              "at": [31.86, 0.99],
+              "altitude": "62.7 nmi",
+              "speed": "5332.7 ft/s",
+              "climb": -0.13,
+              "heading": -106.89,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "100:40:01.9",
+              "around": "moon",
+              "at": [31.41, 1.05],
+              "altitude": "62.5 nmi",
+              "speed": "5332.2 ft/s",
+              "climb": -0.16,
+              "heading": -106.9,
+              "north": "sky"
+            },
+            {
+              "t": "128:03:00",
+              "around": "moon",
+              "at": [67.31, 1.18],
+              "altitude": "60.6 nmi",
+              "speed": "5341.5 ft/s",
+              "climb": 0.16,
+              "heading": -87.63,
+              "north": "sky"
+            },
+            {
+              "t": "130:09:31.2",
+              "around": "moon",
+              "at": [41.85, 1.1],
+              "altitude": "61.6 nmi",
+              "speed": "5335.9 ft/s",
+              "climb": 0.15,
+              "heading": -97.81,
+              "north": "sky"
+            },
+            {
+              "t": "135:23:42.3",
+              "around": "moon",
+              "at": [164.02, -0.16],
+              "altitude": "52.4 nmi",
+              "speed": "5376.0 ft/s",
+              "climb": -0.03,
+              "heading": -62.77,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "135:26:13.7",
+              "around": "moon",
+              "at": [154.02, 0.5],
+              "altitude": "58.1 nmi",
+              "speed": "8589.0 ft/s",
+              "climb": 5.13,
+              "heading": -62.6,
+              "north": "sky"
+            },
+            {
+              "t": "150:29:57.4",
+              "at": [-37.79, -13.16],
+              "altitude": "169087.2 nmi",
+              "speed": "4075.0 ft/s",
+              "climb": -80.34,
+              "heading": 129.3,
+              "next": "thrust"
+            },
+            {
+              "t": "150:30:07.4",
+              "at": [-37.83, -13.16],
+              "altitude": "169080.6 nmi",
+              "speed": "4074.0 ft/s",
+              "climb": -80.41,
+              "heading": 129.3
+            },
+            {
+              "t": "194:49:12.7",
+              "at": [122.54, -35.09],
+              "altitude": "1778.3 nmi",
+              "speed": "29615.5 ft/s",
+              "climb": -35.26,
+              "heading": 69.27
+            },
+            {
+              "t": "195:03:05.7",
+              "at": [171.96, -3.19],
+              "altitude": "65.8 nmi",
+              "speed": "36194.4 ft/s",
+              "climb": -6.48,
+              "heading": 50.18,
+              "next": "thrust"
+            },
+            {
+              "t": "195:03:20.7",
+              "at": [173.01, -2.25],
+              "altitude": "104.2 km",
+              "note": {
+                "de": "Zwischen dem Eintritt und den Fallschirmen nennt der Bericht weder Höhe noch Ort. Die 20 Punkte ab hier sind errechnet: aus Masse und Auftrieb der Kapsel, der Dichte der Luft und dem, was die NASA nennt, nämlich höchstens 6,56 g, Kreisbahntempo nach 2 Minuten 14, Zeit und Ort der Fallschirme.",
+                "en": "Between the entry and the parachutes the report states neither height nor place. The 20 points from here on are worked out: from mass and lift of the capsule, the density of the air and what NASA states, which is 6.56 g at most, the speed of a circular orbit after 2 minutes 14, time and place of the parachutes."
+              },
+              "next": "thrust"
+            },
+            {
+              "t": "195:03:35.7",
+              "at": [174.07, -1.31],
+              "altitude": "88.6 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:03:50.7",
+              "at": [175.12, -0.36],
+              "altitude": "75.2 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:04:05.7",
+              "at": [176.18, 0.58],
+              "altitude": "64.4 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:04:20.7",
+              "at": [177.19, 1.48],
+              "altitude": "57.6 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:04:35.7",
+              "at": [178.13, 2.32],
+              "altitude": "55.9 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:04:50.7",
+              "at": [178.99, 3.09],
+              "altitude": "57.9 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:05:05.7",
+              "at": [179.79, 3.8],
+              "altitude": "59.9 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:05:35.7",
+              "at": [-178.71, 5.13],
+              "altitude": "63.4 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:06:05.7",
+              "at": [-177.3, 6.37],
+              "altitude": "65.7 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:06:35.7",
+              "at": [-175.94, 7.56],
+              "altitude": "66.3 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:07:05.7",
+              "at": [-174.62, 8.7],
+              "altitude": "64.8 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:07:35.7",
+              "at": [-173.36, 9.78],
+              "altitude": "60.9 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:08:05.7",
+              "at": [-172.17, 10.79],
+              "altitude": "55.4 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:08:35.7",
+              "at": [-171.11, 11.68],
+              "altitude": "49.0 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:09:05.7",
+              "at": [-170.26, 12.39],
+              "altitude": "42.3 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:09:35.7",
+              "at": [-169.69, 12.86],
+              "altitude": "36.0 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:10:05.7",
+              "at": [-169.37, 13.12],
+              "altitude": "29.8 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:10:35.7",
+              "at": [-169.23, 13.24],
+              "altitude": "23.1 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:11:05.7",
+              "at": [-169.17, 13.28],
+              "altitude": "16.5 km",
+              "next": "thrust"
+            },
+            {
+              "t": "195:12:06.9",
+              "at": [-169.15, 13.25],
+              "altitude": "23300 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "195:13:00",
+              "altitude": "10000 ft",
+              "note": {
+                "de": "Die Höhe der großen Fallschirme nennt das Flugjournal, die Zeit ist geschätzt. Um 195:13:22 sagt Houston, sie müssten jetzt offen sein.",
+                "en": "The height of the main parachutes comes from the flight journal, the time is estimated. At 195:13:22 Houston says that they should be open now."
+              },
+              "next": "thrust"
+            },
+            {
+              "t": "195:15:52",
+              "altitude": "3750 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "195:17:24",
+              "altitude": "1500 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "195:18:35",
+              "at": [-169.15, 13.3],
+              "altitude": "0 ft"
+            }
+          ]
+        },
+        {
+          "id": "eagle",
+          "name": {
+            "de": "Eagle",
+            "en": "Eagle"
+          },
+          "crew": {
+            "de": "Neil Armstrong und Buzz Aldrin",
+            "en": "Neil Armstrong and Buzz Aldrin"
+          },
+          "forms": [
+            {
+              "t": "3:24:03",
+              "form": "lander"
+            },
+            {
+              "t": "124:22:00.8",
+              "form": "lander-top"
+            }
+          ],
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 7-II, figures 5-2, 5-3 and 5-16"
+            },
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+              "locator": "102:33 to 102:46"
+            }
+          ],
+          "note": {
+            "de": "Höhen aus den Ansagen von Aldrin, Entfernungen aus dem Bericht und in den letzten zwei Minuten aus den angesagten Geschwindigkeiten berechnet. Neigung nach den Zeichnungen im Bericht.",
+            "en": "Heights as Aldrin called them out, distances from the report and, for the last two minutes, worked out from the speeds he called. Tilt after the drawings in the report."
+          },
+          "path": [
+            {
+              "t": "0:00:00.63",
+              "beside": "columbia"
+            },
+            {
+              "t": "100:39:52.9",
+              "around": "moon",
+              "at": [31.86, 0.99],
+              "altitude": "62.7 nmi",
+              "speed": "5332.7 ft/s",
+              "climb": -0.13,
+              "heading": -106.89,
+              "north": "sky"
+            },
+            {
+              "t": "101:36:14",
+              "around": "moon",
+              "at": [-140.2, -1.12],
+              "altitude": "56.4 nmi",
+              "speed": "5364.9 ft/s",
+              "climb": 0.1,
+              "heading": -75.7,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "101:36:44",
+              "around": "moon",
+              "at": [-141.88, -1.16],
+              "altitude": "57.8 nmi",
+              "speed": "5284.9 ft/s",
+              "climb": -0.06,
+              "heading": -75.19,
+              "north": "sky"
+            },
+            {
+              "t": "102:33:05",
+              "around": "moon",
+              "at": [39.39, 1.02],
+              "altitude": "50000 ft",
+              "speed": "5564.9 ft/s",
+              "climb": 0.03,
+              "heading": -104.23,
+              "next": "thrust",
+              "north": "sky",
+              "tilt": 90,
+              "note": {
+                "de": "Die Tabelle des Berichts nennt 6,4 Seemeilen, also 12 Kilometer. Sein Text und die Messung der Besatzung nennen 50.000 Fuß, also 15 Kilometer, und nur das passt zu den Höhen danach.",
+                "en": "The table of the report says 6.4 nautical miles, which is 12 kilometres. Its text and the measurement of the crew say 50,000 feet, which is 15 kilometres, and only that fits the heights that follow."
+              }
+            },
+            {
+              "t": "102:37:05",
+              "altitude": "45900 ft",
+              "tilt": 82,
+              "next": "thrust"
+            },
+            {
+              "t": "102:38:50",
+              "altitude": "30000 ft",
+              "tilt": 68,
+              "next": "thrust"
+            },
+            {
+              "t": "102:41:32",
+              "altitude": "7200 ft",
+              "range": "26000 ft",
+              "tilt": 48,
+              "next": "thrust"
+            },
+            {
+              "t": "102:41:51",
+              "altitude": "5000 ft",
+              "tilt": 40,
+              "next": "thrust"
+            },
+            {
+              "t": "102:42:17",
+              "altitude": "3000 ft",
+              "range": "14000 ft",
+              "tilt": 32,
+              "next": "thrust"
+            },
+            {
+              "t": "102:42:31",
+              "altitude": "2000 ft",
+              "tilt": 24,
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:01",
+              "altitude": "750 ft",
+              "tilt": 12,
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:07",
+              "altitude": "700 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:11",
+              "altitude": "600 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:16",
+              "altitude": "540 ft",
+              "tilt": 8,
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:26",
+              "altitude": "400 ft",
+              "range": "2384 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:33",
+              "altitude": "350 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:46",
+              "altitude": "300 ft",
+              "range": "1340 ft",
+              "tilt": 10,
+              "next": "thrust"
+            },
+            {
+              "t": "102:43:52",
+              "altitude": "270 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:07",
+              "altitude": "250 ft",
+              "range": "645 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:16",
+              "altitude": "220 ft",
+              "range": "501 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:24",
+              "altitude": "200 ft",
+              "range": "410 ft",
+              "tilt": 6,
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:31",
+              "altitude": "160 ft",
+              "range": "338 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:40",
+              "altitude": "120 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:45",
+              "altitude": "100 ft",
+              "range": "222 ft",
+              "tilt": 3,
+              "next": "thrust"
+            },
+            {
+              "t": "102:44:54",
+              "altitude": "75 ft",
+              "range": "154 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:45:08",
+              "altitude": "60 ft",
+              "range": "98 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:45:17",
+              "altitude": "40 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:45:21",
+              "altitude": "30 ft",
+              "range": "47 ft",
+              "tilt": 1,
+              "next": "thrust"
+            },
+            {
+              "t": "102:45:25",
+              "altitude": "20 ft",
+              "range": "36 ft",
+              "next": "thrust"
+            },
+            {
+              "t": "102:45:39.9",
+              "landed": true,
+              "tilt": 0
+            },
+            {
+              "t": "124:22:00.8",
+              "landed": true,
+              "tilt": 0,
+              "next": "thrust"
+            },
+            {
+              "t": "124:22:10.8",
+              "altitude": "275 ft",
+              "range": "1 ft",
+              "tilt": 0,
+              "next": "thrust"
+            },
+            {
+              "t": "124:22:18.8",
+              "altitude": "900 ft",
+              "tilt": 50,
+              "next": "thrust"
+            },
+            {
+              "t": "124:22:30.8",
+              "altitude": "2149 ft",
+              "range": "1114 ft",
+              "tilt": 52,
+              "next": "thrust"
+            },
+            {
+              "t": "124:23:00.8",
+              "altitude": "5593 ft",
+              "range": "9745 ft",
+              "tilt": 58,
+              "next": "thrust"
+            },
+            {
+              "t": "124:24:00.8",
+              "altitude": "14319 ft",
+              "range": "51662 ft",
+              "tilt": 66,
+              "next": "thrust"
+            },
+            {
+              "t": "124:25:00.8",
+              "altitude": "24818 ft",
+              "range": "131719 ft",
+              "tilt": 72,
+              "next": "thrust"
+            },
+            {
+              "t": "124:26:00.8",
+              "altitude": "36304 ft",
+              "range": "257016 ft",
+              "tilt": 78,
+              "next": "thrust"
+            },
+            {
+              "t": "124:27:00.8",
+              "altitude": "47240 ft",
+              "range": "433336 ft",
+              "tilt": 84,
+              "next": "thrust"
+            },
+            {
+              "t": "124:28:00.8",
+              "altitude": "55548 ft",
+              "range": "664936 ft",
+              "tilt": 90,
+              "next": "thrust"
+            },
+            {
+              "t": "124:29:15.7",
+              "around": "moon",
+              "at": [12.99, 0.73],
+              "altitude": "10.0 nmi",
+              "speed": "5537.9 ft/s",
+              "climb": 0.28,
+              "heading": -108.15,
+              "north": "sky",
+              "tilt": 94
+            },
+            {
+              "t": "125:19:35",
+              "around": "moon",
+              "at": [-147.12, -0.96],
+              "altitude": "47.4 nmi",
+              "speed": "5328.1 ft/s",
+              "climb": 0.11,
+              "heading": -77.98,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "125:20:22",
+              "around": "moon",
+              "at": [-149.57, -0.91],
+              "altitude": "48.4 nmi",
+              "speed": "5376.6 ft/s",
+              "climb": 0.09,
+              "heading": -76.98,
+              "north": "sky"
+            },
+            {
+              "t": "127:03:51.8",
+              "around": "moon",
+              "at": [-110.28, -1.17],
+              "altitude": "44.1 nmi",
+              "speed": "5391.5 ft/s",
+              "climb": -0.16,
+              "heading": -93.16,
+              "next": "thrust",
+              "north": "sky"
+            },
+            {
+              "t": "127:04:14.5",
+              "around": "moon",
+              "at": [-111.46, -1.17],
+              "altitude": "44.0 nmi",
+              "speed": "5413.2 ft/s",
+              "climb": -0.03,
+              "heading": -92.65,
+              "north": "sky"
+            },
+            {
+              "t": "128:03:00",
+              "around": "moon",
+              "at": [67.31, 1.18],
+              "altitude": "60.6 nmi",
+              "speed": "5341.5 ft/s",
+              "climb": 0.16,
+              "heading": -87.63,
+              "north": "sky",
+              "beside": "columbia"
+            },
+            {
+              "t": "130:09:31.2",
+              "beside": "columbia"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "t": "0:00:00",
+          "what": "launch",
+          "follow": "columbia",
+          "name": {
+            "de": "Start",
+            "en": "Launch"
+          }
+        },
+        {
+          "t": "0:11:49",
+          "what": "orbit",
+          "follow": "columbia",
+          "name": {
+            "de": "Um die Erde",
+            "en": "Around the Earth"
+          }
+        },
+        {
+          "t": "2:44:16",
+          "what": "depart",
+          "follow": "columbia",
+          "name": {
+            "de": "Aufbruch zum Mond",
+            "en": "Off to the Moon"
+          }
+        },
+        {
+          "t": "2:50:13",
+          "what": "coast",
+          "follow": "columbia",
+          "name": {
+            "de": "Unterwegs zum Mond",
+            "en": "On the way to the Moon"
+          }
+        },
+        {
+          "t": "75:49:50",
+          "what": "orbit",
+          "follow": "columbia",
+          "name": {
+            "de": "Um den Mond",
+            "en": "Around the Moon"
+          }
+        },
+        {
+          "t": "100:12:00",
+          "what": "apart",
+          "follow": "eagle",
+          "name": {
+            "de": "Trennung",
+            "en": "Undocking"
+          }
+        },
+        {
+          "t": "102:33:05",
+          "what": "descent",
+          "follow": "eagle",
+          "name": {
+            "de": "Landeanflug",
+            "en": "Descent"
+          }
+        },
+        {
+          "t": "102:45:40",
+          "what": "ground",
+          "follow": "eagle",
+          "name": {
+            "de": "Gelandet",
+            "en": "Landed"
+          }
+        },
+        {
+          "t": "109:07:33",
+          "what": "walk",
+          "follow": "eagle",
+          "name": {
+            "de": "Auf dem Mond",
+            "en": "On the Moon"
+          }
+        },
+        {
+          "t": "111:39:13",
+          "what": "ground",
+          "follow": "eagle",
+          "name": {
+            "de": "In der Fähre",
+            "en": "In the lander"
+          }
+        },
+        {
+          "t": "124:22:00",
+          "what": "ascent",
+          "follow": "eagle",
+          "name": {
+            "de": "Rückstart",
+            "en": "Take-off"
+          }
+        },
+        {
+          "t": "124:29:15",
+          "what": "meet",
+          "follow": "eagle",
+          "name": {
+            "de": "Verfolgung",
+            "en": "The chase"
+          }
+        },
+        {
+          "t": "128:03:00",
+          "what": "orbit",
+          "follow": "columbia",
+          "name": {
+            "de": "Wieder zusammen",
+            "en": "Together again"
+          }
+        },
+        {
+          "t": "135:23:42",
+          "what": "depart",
+          "follow": "columbia",
+          "name": {
+            "de": "Aufbruch zur Erde",
+            "en": "Off to the Earth"
+          }
+        },
+        {
+          "t": "135:26:14",
+          "what": "coast",
+          "follow": "columbia",
+          "name": {
+            "de": "Auf dem Heimweg",
+            "en": "On the way home"
+          }
+        },
+        {
+          "t": "194:49:12",
+          "what": "entry",
+          "follow": "columbia",
+          "name": {
+            "de": "Rückkehr",
+            "en": "Return"
+          }
+        }
+      ],
+      "log": [
+        {
+          "t": "0:00:00.6",
+          "text": {
+            "de": "Die Saturn V hebt ab.",
+            "en": "The Saturn V lifts off."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "0:02:42.3",
+          "text": {
+            "de": "Die erste Stufe ist leer und fällt ab.",
+            "en": "The first stage is empty and falls away."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "0:09:09",
+          "text": {
+            "de": "Auch die zweite Stufe fällt ab.",
+            "en": "The second stage falls away too."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "0:11:49.3",
+          "text": {
+            "de": "Umlaufbahn um die Erde, 191 Kilometer hoch.",
+            "en": "In orbit around the Earth, 191 kilometres up."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Ascent Phase"
+            }
+          ]
+        },
+        {
+          "t": "2:44:16",
+          "text": {
+            "de": "Die dritte Stufe zündet noch einmal, diesmal in Richtung Mond.",
+            "en": "The third stage fires once more, this time towards the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "2:50:13",
+          "text": {
+            "de": "Auf dem Weg zum Mond, mit 39.000 Kilometern in der Stunde.",
+            "en": "On the way to the Moon, at 39,000 kilometres an hour."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 7-II"
+            }
+          ]
+        },
+        {
+          "t": "3:24:03",
+          "text": {
+            "de": "Collins hat gewendet und die Landefähre angekoppelt, die in der letzten Stufe steckt.",
+            "en": "Collins has turned round and docked with the lander, which sits in the last stage."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "4:17:03",
+          "text": {
+            "de": "Die Fähre ist heraus, die Stufe bleibt zurück.",
+            "en": "The lander is out, the stage stays behind."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "26:44:58.6",
+          "text": {
+            "de": "Drei Sekunden Schub genügen, um den Kurs zu verbessern.",
+            "en": "Three seconds of thrust are enough to correct the course."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "55:08:00",
+          "text": {
+            "de": "Fernsehen aus dem All: Armstrong und Aldrin zeigen die Landefähre von innen.",
+            "en": "Television from space: Armstrong and Aldrin show the lander from inside."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "61:39:55",
+          "text": {
+            "de": "Ab hier zieht der Mond stärker als die Erde.",
+            "en": "From here on the Moon pulls harder than the Earth."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "75:49:50",
+          "text": {
+            "de": "Hinter dem Mond, ohne Funk: Das Triebwerk bremst sechs Minuten lang.",
+            "en": "Behind the Moon, without radio: the engine brakes for six minutes."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "80:11:36.8",
+          "text": {
+            "de": "Noch einmal bremsen. Jetzt ist die Bahn fast ein Kreis.",
+            "en": "Braking again. The orbit is almost a circle now."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "95:20:00",
+          "text": {
+            "de": "Armstrong und Aldrin steigen in die Landefähre um.",
+            "en": "Armstrong and Aldrin move into the lander."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "100:12:00",
+          "text": {
+            "de": "Die Fähre „Eagle“ löst sich. Collins bleibt allein in der „Columbia“.",
+            "en": "The lander Eagle undocks. Collins stays alone in Columbia."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "101:36:14",
+          "text": {
+            "de": "Eagle bremst und sinkt auf der Rückseite des Mondes tiefer.",
+            "en": "Eagle brakes and drops lower on the far side of the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "102:33:05",
+          "text": {
+            "de": "15 Kilometer über dem Mond zündet das Triebwerk für die Landung.",
+            "en": "15 kilometres above the Moon the engine fires for the landing."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:36:57",
+          "text": {
+            "de": "Eagle dreht sich um, damit das Radar den Boden sieht.",
+            "en": "Eagle turns over so that its radar can see the ground."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:38:22",
+          "text": {
+            "de": "Alarm 1202: Der Bordrechner ist überlastet.",
+            "en": "Alarm 1202: the computer has too much to do."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:38:53",
+          "text": {
+            "de": "Houston: Trotz Alarm weitermachen.",
+            "en": "Houston: carry on in spite of the alarm."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+              "locator": "102:38:53"
+            }
+          ]
+        },
+        {
+          "t": "102:39:02",
+          "text": {
+            "de": "Wieder Alarm 1202.",
+            "en": "Alarm 1202 again."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:41:32",
+          "text": {
+            "de": "Eagle richtet sich auf. Durch das Fenster ist der Landeplatz zu sehen.",
+            "en": "Eagle pitches up. The landing site comes into view through the window."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:42:18",
+          "text": {
+            "de": "Alarm 1201. Houston: Auch der ist harmlos.",
+            "en": "Alarm 1201. Houston: this one is harmless too."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:42:43",
+          "text": {
+            "de": "Alarm 1202, zum dritten Mal.",
+            "en": "Alarm 1202, for the third time."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:42:58",
+          "text": {
+            "de": "Alarm 1202, zum vierten Mal.",
+            "en": "Alarm 1202, for the fourth time."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:43:13",
+          "text": {
+            "de": "Der Rechner zielt auf ein Feld voller Felsen. Armstrong steuert selbst weiter.",
+            "en": "The computer is heading for a field of boulders. Armstrong takes over the steering."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Section 5.4 and table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:44:28",
+          "text": {
+            "de": "Die Warnlampe leuchtet: Der Treibstoff geht zur Neige.",
+            "en": "The warning light comes on: fuel is running low."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 5-I"
+            }
+          ]
+        },
+        {
+          "t": "102:44:35",
+          "text": {
+            "de": "Der Strahl des Triebwerks wirbelt den ersten Staub auf.",
+            "en": "The engine blows up the first dust."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "102:45:02",
+          "text": {
+            "de": "Noch 60 Sekunden, dann muss er landen oder abbrechen.",
+            "en": "60 seconds left until he must land or give up."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+              "locator": "102:45:02"
+            }
+          ]
+        },
+        {
+          "t": "102:45:31",
+          "text": {
+            "de": "Noch 30 Sekunden.",
+            "en": "30 seconds left."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.landing.html",
+              "locator": "102:45:31"
+            }
+          ]
+        },
+        {
+          "t": "102:45:39.9",
+          "text": {
+            "de": "Eagle steht auf dem Mond.",
+            "en": "Eagle stands on the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "104:40:00",
+          "text": {
+            "de": "Die beiden wollen nicht erst schlafen, sondern gleich hinausgehen.",
+            "en": "The two do not want to sleep first, they want to go out now."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "109:07:33",
+          "text": {
+            "de": "Die Luke ist offen.",
+            "en": "The hatch is open."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "109:24:15",
+          "text": {
+            "de": "Neil Armstrong setzt den Fuß auf den Mond.",
+            "en": "Neil Armstrong puts his foot on the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "109:33:58",
+          "text": {
+            "de": "Armstrong sammelt schnell eine Handvoll Boden ein, für den Fall, dass sie plötzlich wegmüssen.",
+            "en": "Armstrong quickly picks up some soil, in case they have to leave in a hurry."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "109:43:16",
+          "text": {
+            "de": "Buzz Aldrin steht auf dem Mond.",
+            "en": "Buzz Aldrin stands on the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "109:52:40",
+          "text": {
+            "de": "Armstrong liest die Tafel vor, die an der Fähre bleibt.",
+            "en": "Armstrong reads out the plaque that stays with the lander."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "110:02:53",
+          "text": {
+            "de": "Die Fernsehkamera steht jetzt ein Stück entfernt und zeigt den ganzen Platz.",
+            "en": "The television camera now stands some way off and shows the whole site."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "110:09:43",
+          "text": {
+            "de": "Die amerikanische Flagge steht.",
+            "en": "The American flag is up."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "110:16:30",
+          "text": {
+            "de": "Präsident Nixon ruft aus dem Weißen Haus an.",
+            "en": "President Nixon calls from the White House."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "110:55:42",
+          "text": {
+            "de": "Aldrin baut das Messgerät für Mondbeben auf.",
+            "en": "Aldrin sets up the instrument for moonquakes."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "111:03:57",
+          "text": {
+            "de": "Der Spiegel steht, mit dem man die Entfernung zum Mond misst.",
+            "en": "The reflector for measuring the distance to the Moon is in place."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "111:11:00",
+          "text": {
+            "de": "Armstrong läuft zu einem Krater, 60 Meter weit. Weiter kommt keiner der beiden.",
+            "en": "Armstrong runs to a crater, 60 metres away. Neither of the two gets any farther."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.clsout.html",
+              "locator": "111:11 to 111:14"
+            }
+          ]
+        },
+        {
+          "t": "111:29:39",
+          "text": {
+            "de": "Aldrin ist wieder in der Fähre.",
+            "en": "Aldrin is back in the lander."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "111:39:13",
+          "text": {
+            "de": "Die Luke ist zu. Zwei Stunden und 31 Minuten waren sie draußen.",
+            "en": "The hatch is closed. They were outside for two hours and 31 minutes."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "124:22:00.8",
+          "text": {
+            "de": "Der obere Teil der Fähre startet. Der untere bleibt zurück.",
+            "en": "The upper part of the lander takes off. The lower part stays behind."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "124:29:15.7",
+          "text": {
+            "de": "Eagle ist wieder in einer Umlaufbahn und jagt Columbia nach.",
+            "en": "Eagle is back in orbit and chases Columbia."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "128:03:00",
+          "text": {
+            "de": "Die beiden Schiffe sind wieder verbunden.",
+            "en": "The two ships are joined again."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "130:09:31.2",
+          "text": {
+            "de": "Eagle wird abgestoßen und bleibt am Mond.",
+            "en": "Eagle is cast off and stays with the Moon."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "135:23:42.3",
+          "text": {
+            "de": "Hinter dem Mond zündet das Triebwerk für den Heimweg.",
+            "en": "Behind the Moon the engine fires for the way home."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "150:29:57.4",
+          "text": {
+            "de": "Die letzte Kurskorrektur.",
+            "en": "The last correction of the course."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "194:49:12.7",
+          "text": {
+            "de": "Nur die Kapsel kehrt heim. Alles andere wird abgetrennt.",
+            "en": "Only the capsule goes home. Everything else is cut off."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "195:03:05.7",
+          "text": {
+            "de": "Eintritt in die Lufthülle, mit 39.700 Kilometern in der Stunde.",
+            "en": "Entry into the atmosphere, at 39,700 kilometres an hour."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Table 7-VII"
+            }
+          ]
+        },
+        {
+          "t": "195:03:24",
+          "text": {
+            "de": "Der Funk reißt ab. Glühende Luft hüllt die Kapsel ein.",
+            "en": "The radio goes silent. Glowing air surrounds the capsule."
+          },
+          "sources": [
+            {
+              "source": "apollo-11-flight-journal",
+              "locator": "195:01:20 to 195:04:10"
+            }
+          ]
+        },
+        {
+          "t": "195:12:06.9",
+          "text": {
+            "de": "Die ersten Fallschirme öffnen sich.",
+            "en": "The first parachutes open."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "t": "195:18:35",
+          "text": {
+            "de": "Landung im Pazifik.",
+            "en": "Splashdown in the Pacific."
+          },
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        }
+      ],
+      "things": [
+        {
+          "name": {
+            "de": "Fernsehkamera",
+            "en": "Television camera"
+          },
+          "at": [-12.2, 16.5],
+          "t": "110:02:53",
+          "what": "camera",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            }
+          ]
+        },
+        {
+          "name": {
+            "de": "Flagge",
+            "en": "Flag"
+          },
+          "at": [-5.7, 7.0],
+          "t": "110:09:43",
+          "what": "flag",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            }
+          ]
+        },
+        {
+          "name": {
+            "de": "Sonnenwind-Folie",
+            "en": "Solar wind sheet"
+          },
+          "at": [-3.7, 6.9],
+          "t": "110:03:20",
+          "until": "111:20:00",
+          "what": "sheet",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            }
+          ]
+        },
+        {
+          "name": {
+            "de": "Mondbeben-Messer",
+            "en": "Seismometer"
+          },
+          "at": [0.3, -28.5],
+          "t": "110:55:42",
+          "what": "instrument",
+          "sources": [
+            {
+              "title": "Lunar Reconnaissance Orbiter Camera: Apollo 11 landing site",
+              "url": "https://lroc.im-ldi.com/images/938"
+            }
+          ],
+          "note": {
+            "de": "Nach den Koordinaten, die eine Mondsonde aus dem All gemessen hat. Der Plan von 1969 zeigt das Gerät etwas näher an der Fähre.",
+            "en": "From the coordinates that a probe measured from orbit. The plan of 1969 shows it a little closer to the lander."
+          }
+        },
+        {
+          "name": {
+            "de": "Laser-Spiegel",
+            "en": "Laser reflector"
+          },
+          "at": [-2.1, -21.5],
+          "t": "111:03:57",
+          "what": "reflector",
+          "sources": [
+            {
+              "title": "NASA Space Science Data Archive: Lunar landing sites",
+              "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_sites.html"
+            }
+          ]
+        },
+        {
+          "name": {
+            "de": "Unterteil der Fähre",
+            "en": "Lower part of the lander"
+          },
+          "at": [0, 0],
+          "t": "124:22:00.8",
+          "what": "stage",
+          "sources": [
+            {
+              "source": "apollo-by-the-numbers",
+              "locator": "Apollo 11 Timeline"
+            }
+          ]
+        },
+        {
+          "name": {
+            "de": "Kleiner Westkrater",
+            "en": "Little West Crater"
+          },
+          "at": [66, 15],
+          "t": "102:45:40",
+          "what": "crater",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            }
+          ]
+        }
+      ],
+      "walks": [
+        {
+          "who": {
+            "de": "Neil Armstrong",
+            "en": "Neil Armstrong"
+          },
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            },
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.step.html",
+              "locator": "109:19 to 111:38"
+            }
+          ],
+          "path": [
+            {
+              "t": "109:19:16",
+              "at": [-3.6, -0.8]
+            },
+            {
+              "t": "109:23:28",
+              "at": [-4.6, -1.1]
+            },
+            {
+              "t": "109:24:15",
+              "at": [-5.0, -1.2]
+            },
+            {
+              "t": "109:26:54",
+              "at": [-5.6, -0.4]
+            },
+            {
+              "t": "109:33:58",
+              "at": [-4.6, 2.2]
+            },
+            {
+              "t": "109:37:08",
+              "at": [-4.0, 2.6]
+            },
+            {
+              "t": "109:39:57",
+              "at": [-6.0, -1.0]
+            },
+            {
+              "t": "109:44:30",
+              "at": [-6.2, -0.2]
+            },
+            {
+              "t": "109:49:06",
+              "at": [-3.4, 1.9]
+            },
+            {
+              "t": "109:52:19",
+              "at": [-5.4, -0.9]
+            },
+            {
+              "t": "109:54:30",
+              "at": [-3.6, 2.2]
+            },
+            {
+              "t": "109:57:30",
+              "at": [-9.0, 11.0]
+            },
+            {
+              "t": "109:59:28",
+              "at": [-12.0, 16.0]
+            },
+            {
+              "t": "110:02:53",
+              "at": [-11.0, 14.8]
+            },
+            {
+              "t": "110:04:43",
+              "at": [-4.2, 3.4]
+            },
+            {
+              "t": "110:09:43",
+              "at": [-6.4, 7.4]
+            },
+            {
+              "t": "110:14:00",
+              "at": [-5.4, 5.4]
+            },
+            {
+              "t": "110:16:10",
+              "at": [-6.0, 6.0]
+            },
+            {
+              "t": "110:18:21",
+              "at": [-6.0, 6.0]
+            },
+            {
+              "t": "110:20:06",
+              "at": [-4.2, 3.2]
+            },
+            {
+              "t": "110:24:00",
+              "at": [-5.0, 6.0]
+            },
+            {
+              "t": "110:28:00",
+              "at": [-6.6, 4.8]
+            },
+            {
+              "t": "110:35:36",
+              "at": [-3.6, 2.4]
+            },
+            {
+              "t": "110:41:00",
+              "at": [-3.6, 2.2]
+            },
+            {
+              "t": "110:44:30",
+              "at": [0.5, 5.8]
+            },
+            {
+              "t": "110:46:36",
+              "at": [3.6, 5.2]
+            },
+            {
+              "t": "110:50:30",
+              "at": [5.0, 1.2]
+            },
+            {
+              "t": "110:53:38",
+              "at": [4.2, -2.4]
+            },
+            {
+              "t": "110:58:00",
+              "at": [1.0, -12.0]
+            },
+            {
+              "t": "111:00:30",
+              "at": [-1.6, -20.0]
+            },
+            {
+              "t": "111:03:57",
+              "at": [-3.0, -21.0]
+            },
+            {
+              "t": "111:06:20",
+              "at": [-1.0, -26.5]
+            },
+            {
+              "t": "111:09:43",
+              "at": [-0.4, -27.4]
+            },
+            {
+              "t": "111:10:55",
+              "at": [-1.0, -20.0]
+            },
+            {
+              "t": "111:11:20",
+              "at": [10.0, -9.0]
+            },
+            {
+              "t": "111:12:10",
+              "at": [56.0, 11.0]
+            },
+            {
+              "t": "111:13:25",
+              "at": [56.0, 12.0]
+            },
+            {
+              "t": "111:14:10",
+              "at": [8.0, 7.0]
+            },
+            {
+              "t": "111:14:40",
+              "at": [-3.4, 6.4]
+            },
+            {
+              "t": "111:16:30",
+              "at": [-4.0, 3.0]
+            },
+            {
+              "t": "111:19:00",
+              "at": [-3.0, -6.5]
+            },
+            {
+              "t": "111:22:00",
+              "at": [-1.0, -9.0]
+            },
+            {
+              "t": "111:24:07",
+              "at": [-3.8, 2.0]
+            },
+            {
+              "t": "111:27:20",
+              "at": [-4.6, 1.0]
+            },
+            {
+              "t": "111:30:00",
+              "at": [-7.0, -1.0]
+            },
+            {
+              "t": "111:35:30",
+              "at": [-7.0, -1.6]
+            },
+            {
+              "t": "111:37:15",
+              "at": [-4.4, -1.0]
+            }
+          ],
+          "note": {
+            "de": "Nach dem Funkverkehr, den Fernsehbildern und dem Lageplan. Zwischen zwei bekannten Stellen führt der Weg geradeaus.",
+            "en": "From the radio traffic, the television pictures and the plan of the site. Between two known places the way is straight."
+          }
+        },
+        {
+          "who": {
+            "de": "Buzz Aldrin",
+            "en": "Buzz Aldrin"
+          },
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "apollo-11-mission-report",
+              "locator": "Figure 11-7"
+            },
+            {
+              "source": "apollo-11-surface-journal",
+              "url": "https://apollojournals.org/alsj/a11/a11.mobility.html",
+              "locator": "109:41 to 111:27"
+            }
+          ],
+          "path": [
+            {
+              "t": "109:41:56",
+              "at": [-3.6, -0.8]
+            },
+            {
+              "t": "109:43:16",
+              "at": [-5.0, -1.2]
+            },
+            {
+              "t": "109:47:04",
+              "at": [-5.6, -2.0]
+            },
+            {
+              "t": "109:49:30",
+              "at": [-5.4, -4.0]
+            },
+            {
+              "t": "109:52:24",
+              "at": [-6.2, -1.6]
+            },
+            {
+              "t": "109:55:57",
+              "at": [-5.2, -1.8]
+            },
+            {
+              "t": "109:58:32",
+              "at": [-4.6, 2.0]
+            },
+            {
+              "t": "110:01:20",
+              "at": [-3.6, 2.6]
+            },
+            {
+              "t": "110:03:20",
+              "at": [-4.0, 6.4]
+            },
+            {
+              "t": "110:06:30",
+              "at": [-5.0, 5.0]
+            },
+            {
+              "t": "110:09:43",
+              "at": [-5.0, 7.4]
+            },
+            {
+              "t": "110:12:30",
+              "at": [-7.4, 8.6]
+            },
+            {
+              "t": "110:13:15",
+              "at": [-11.4, 14.6]
+            },
+            {
+              "t": "110:14:10",
+              "at": [-4.6, 4.6]
+            },
+            {
+              "t": "110:14:50",
+              "at": [-11.4, 14.8]
+            },
+            {
+              "t": "110:16:10",
+              "at": [-7.4, 7.0]
+            },
+            {
+              "t": "110:18:21",
+              "at": [-7.4, 7.0]
+            },
+            {
+              "t": "110:20:06",
+              "at": [-9.6, 9.2]
+            },
+            {
+              "t": "110:22:00",
+              "at": [-9.0, 12.0]
+            },
+            {
+              "t": "110:25:09",
+              "at": [-3.4, 2.0]
+            },
+            {
+              "t": "110:28:22",
+              "at": [-9.0, 4.0]
+            },
+            {
+              "t": "110:31:28",
+              "at": [-14.0, -3.4]
+            },
+            {
+              "t": "110:34:13",
+              "at": [-2.4, -5.6]
+            },
+            {
+              "t": "110:38:00",
+              "at": [-7.0, -1.8]
+            },
+            {
+              "t": "110:41:30",
+              "at": [-3.8, 2.8]
+            },
+            {
+              "t": "110:43:40",
+              "at": [-1.4, 8.6]
+            },
+            {
+              "t": "110:47:50",
+              "at": [0.6, 5.6]
+            },
+            {
+              "t": "110:51:29",
+              "at": [6.2, 1.6]
+            },
+            {
+              "t": "110:53:38",
+              "at": [3.6, -2.0]
+            },
+            {
+              "t": "110:56:00",
+              "at": [4.0, -3.0]
+            },
+            {
+              "t": "110:58:24",
+              "at": [0.6, -13.0]
+            },
+            {
+              "t": "111:00:30",
+              "at": [1.4, -27.0]
+            },
+            {
+              "t": "111:07:10",
+              "at": [1.0, -27.2]
+            },
+            {
+              "t": "111:07:40",
+              "at": [-0.6, -20.0]
+            },
+            {
+              "t": "111:08:00",
+              "at": [0.6, -26.6]
+            },
+            {
+              "t": "111:09:40",
+              "at": [-3.0, -6.0]
+            },
+            {
+              "t": "111:10:30",
+              "at": [-3.6, 2.2]
+            },
+            {
+              "t": "111:14:30",
+              "at": [-3.4, 6.0]
+            },
+            {
+              "t": "111:16:10",
+              "at": [-3.8, 2.4]
+            },
+            {
+              "t": "111:18:00",
+              "at": [-2.4, 9.0]
+            },
+            {
+              "t": "111:20:00",
+              "at": [-3.8, 6.6]
+            },
+            {
+              "t": "111:23:30",
+              "at": [-3.4, 2.2]
+            },
+            {
+              "t": "111:25:10",
+              "at": [-4.6, -1.0]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
