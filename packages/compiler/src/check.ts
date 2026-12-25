@@ -1,7 +1,8 @@
 import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
-import { type CitationInput, type LonLat, Scene } from '@atlas/format';
+import { type CitationInput, type LonLat, Scene, Voyage } from '@atlas/format';
 import type { Atlas, LoadedRecord } from './load.ts';
 import { takes } from './voice/takes.ts';
+import { seconds } from './voyage/path.ts';
 
 /** About 1840: from then on railways and steamships carry people. */
 const STEAM = parseDate('1840').earliest;
@@ -103,6 +104,12 @@ export function inspect(atlas: Atlas): Report {
         error(`x-scene.${path.join('.')}: ${message}`);
       if (success) for (const problem of ordered(data)) error(problem);
     }
+    if (components['x-voyage'] !== undefined) {
+      const { success, data, error: wrong } = Voyage.safeParse(components['x-voyage']);
+      for (const { path, message } of wrong?.issues ?? [])
+        error(`x-voyage.${path.join('.')}: ${message}`);
+      if (success) for (const problem of forward(data)) error(problem);
+    }
     if (track) {
       refer(track.actor, 'track.actor');
       let previous: { t: Instant; at: LonLat } | null = null;
@@ -160,6 +167,34 @@ function ordered({ gates, crowds }: Scene): string[] {
     if (times.some((t, i) => t < (times[i - 1] ?? t)))
       problems.push(`x-scene: a crowd goes back in time at ${counts[0]?.t}`);
   }
+  return problems;
+}
+
+/** A voyage only knows one direction in time, and nobody follows a craft that is not there. */
+function forward({ crafts, phases, log, walks, things }: Voyage): string[] {
+  const problems: string[] = [];
+  const lines = [
+    ...crafts.map(({ id, path }) => [`the path of ${id}`, path] as const),
+    ...walks.map(({ who, path }) => [`the walk of ${who.en}`, path] as const),
+    ['a phase', phases] as const,
+    ['the log', log] as const,
+  ];
+  for (const [name, line] of lines)
+    for (const [i, { t }] of line.entries()) {
+      const before = line[i - 1];
+      if (before && seconds(t) < seconds(before.t))
+        problems.push(`x-voyage: ${name} goes back in time at ${t}`);
+    }
+  const ids = new Set(crafts.map(({ id }) => id));
+  const named = [
+    ...phases.map(({ follow }) => follow),
+    ...crafts.flatMap(({ path }) => path.flatMap(({ beside }) => beside ?? [])),
+  ];
+  for (const id of new Set(named))
+    if (!ids.has(id)) problems.push(`x-voyage: there is no craft "${id}"`);
+  for (const { name, t, until } of things)
+    if (until && seconds(until) <= seconds(t))
+      problems.push(`x-voyage: ${name.en} is gone before it is there`);
   return problems;
 }
 
