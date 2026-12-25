@@ -292,6 +292,7 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
       const bytes = await readFile(file);
       const names = await readNames(path.join(DATASETS_DIR, dataset.id));
       const years = await readYears(path.join(DATASETS_DIR, dataset.id));
+      const renamed = await readRenamed(path.join(DATASETS_DIR, dataset.id));
       const text = (file.endsWith('.zip') ? readFirstZipEntry(bytes) : bytes).toString('utf8');
       const { features } = JSON.parse(text) as GeoJSON.FeatureCollection<
         GeoJSON.Polygon | GeoJSON.MultiPolygon
@@ -302,8 +303,10 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
         if (!row) continue;
         const polygons = snap(feature.geometry);
         if (polygons.length === 0) continue;
-        const name = { ...row.name, ...names[row.name.en] };
-        rows.push({ ...row, name, dataset: dataset.id, polygons });
+        for (const head of rename(row, renamed)) {
+          const name = { ...head.name, ...names[head.name.en] };
+          rows.push({ ...head, name, dataset: dataset.id, polygons });
+        }
       }
     }
   }
@@ -339,6 +342,43 @@ export type Years = z.infer<typeof Years>;
 async function readYears(folder: string): Promise<Years> {
   const file = path.join(folder, 'years.json');
   return existsSync(file) ? Years.parse(JSON.parse(await readFile(file, 'utf8'))) : {};
+}
+
+/** The day from which a state in the source is another one, though its borders stay the same. */
+const Renamed = z.array(
+  z.object({
+    name: z.string().describe('The name in the source.'),
+    from: z.string(),
+    to: z.object({
+      entity: z.string(),
+      name: z.object({ de: z.string(), en: z.string() }),
+      wikidata: z.string().optional(),
+    }),
+    because: z.string(),
+    source: z.url(),
+  }),
+);
+export type Renamed = z.infer<typeof Renamed>;
+
+async function readRenamed(folder: string): Promise<Renamed> {
+  const file = path.join(folder, 'renamed.json');
+  return existsSync(file) ? Renamed.parse(JSON.parse(await readFile(file, 'utf8'))) : [];
+}
+
+export function rename(row: RowHead, renamed: Renamed): RowHead[] {
+  const known = renamed.find(({ name }) => name === row.name.en);
+  if (!known) return [row];
+  const day = parseDate(known.from).earliest;
+  if (row.to <= day) return [row];
+  const { entity, name, wikidata } = known.to;
+  const later: RowHead = {
+    entity,
+    name,
+    ...(wikidata ? { wikidata } : {}),
+    from: Math.max(row.from, day),
+    to: row.to,
+  };
+  return row.from < day ? [{ ...row, to: day }, later] : [later];
 }
 
 type RowHead = Omit<TerritoryRow, 'dataset' | 'polygons'>;

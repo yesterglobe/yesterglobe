@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { ActiveRow } from './data/territories.ts';
-import { holderOf, stateLabels } from './labels.ts';
+import { holderOf, stateLabels, weight } from './labels.ts';
 
 const row = (key: string, name: string, area: number, part?: true): ActiveRow => ({
   row: 0,
@@ -57,5 +57,22 @@ describe('names of states', () => {
 
   it('stand for the whole when somebody asks who holds the land', () => {
     expect(holderOf(union, 'state:united-states')?.name.en).toBe('United States');
+  });
+});
+
+describe('names of events', () => {
+  const years = (n: number) => n * 365;
+
+  it('put a battle of today before a war that has gone on for years', () => {
+    const war = { id: 'war', salience: 5, start: 0 };
+    const battle = { id: 'battle', salience: 4, start: years(3) };
+    expect(weight(battle, years(3), null)).toBeGreaterThan(weight(war, years(3), null));
+    expect(weight(battle, years(0.5), null)).toBeLessThan(weight(war, years(0.5), null));
+  });
+
+  it('put the chosen event before all others', () => {
+    const small = { id: 'small', salience: 1, start: 0 };
+    const great = { id: 'great', salience: 5, start: years(3) };
+    expect(weight(small, years(3), 'small')).toBeGreaterThan(weight(great, years(3), 'small'));
   });
 });

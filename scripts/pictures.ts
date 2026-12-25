@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { type Browser, chromium, type Page } from '@playwright/test';
+import { type Browser, chromium, type Page, type Request } from '@playwright/test';
 import { yearToSlug } from '../apps/site/src/time.ts';
 import { YEARS } from '../apps/site/src/years.ts';
 import { formatYear, fromCivil, type Locale } from '../packages/chronology/src/index.ts';
@@ -135,6 +135,13 @@ const LEYTE: Scene = {
   span: 60,
   center: [123.2, 11.6],
   zoom: 4.7,
+};
+/** Autumn of 1942, when most of Europe is in the hands of the murderers. */
+const HOLOCAUST: Scene = {
+  t: fromCivil(1942, 10, 27),
+  span: 60,
+  center: [18.6, 50.6],
+  zoom: 4.4,
 };
 
 const MEZZOGIORNO: Scene = {
@@ -289,6 +296,11 @@ const STORIES = {
     scene: LEYTE,
     de: ['Bis zur Bucht von Tokio', '1943–1945'],
     en: ['To Tokyo Bay', '1943–1945'],
+  },
+  'holocaust-from-the-first-law-to-today': {
+    scene: HOLOCAUST,
+    de: ['Der Holocaust', 'Vom ersten Gesetz bis heute'],
+    en: ['The Holocaust', 'From the first law to today'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -449,6 +461,14 @@ function cards(): Map<string, Card> {
     title: l === 'de' ? 'Der Pazifikkrieg 1943–1945' : 'The Pacific War, 1943–1945',
     line: l === 'de' ? 'Von Tarawa bis zur Bucht von Tokio' : 'From Tarawa to Tokyo Bay',
   }));
+  both('topic-holocaust', (l) => ({
+    scene: HOLOCAUST,
+    title: l === 'de' ? 'Der Holocaust 1933–1945' : 'The Holocaust, 1933–1945',
+    line:
+      l === 'de'
+        ? 'Was geschah, wer half, wer sich wehrte'
+        : 'What happened, who helped, who resisted',
+  }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,
     title: l === 'de' ? 'Italien und das Mittelmeer' : 'Italy and the Mediterranean',
@@ -479,6 +499,9 @@ function cards(): Map<string, Card> {
   return all;
 }
 
+/** What a page still waits for. */
+const open = new WeakMap<Page, Set<Request>>();
+
 /** The bare globe, without words and controls. */
 async function globe(browser: Browser, width: number, height: number): Promise<Page> {
   const page = await browser.newPage({
@@ -486,6 +509,11 @@ async function globe(browser: Browser, width: number, height: number): Promise<P
     reducedMotion: 'reduce',
     locale: 'de-DE',
   });
+  const requests = new Set<Request>();
+  open.set(page, requests);
+  page.on('request', (request) => requests.add(request));
+  page.on('requestfinished', (request) => requests.delete(request));
+  page.on('requestfailed', (request) => requests.delete(request));
   await page.goto(`${BASE}/atlas#t=0117&s=36500&at=30,20,2`);
   await page.waitForFunction(() => (window as unknown as { atlas?: Handle }).atlas?.ready.get());
   await page.addStyleTag({ content: '.interface { display: none !important; }' });
@@ -518,7 +546,10 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
     { scene, layers },
   );
   // The shapes are cut in the background, and the relief comes from far away. A front of many
-  // months takes longest.
+  // months takes longest, and only starts when its file is there.
+  await page.waitForTimeout(500);
+  for (let waited = 0; open.get(page)?.size && waited < 40_000; waited += 250)
+    await page.waitForTimeout(250);
   await page.waitForTimeout(scene.span ? 5000 : 1500);
   await page
     .waitForFunction(

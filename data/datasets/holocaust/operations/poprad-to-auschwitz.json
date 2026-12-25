@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:poprad-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der 997 Mädchen",
+    "en": "The journey of the 997 girls"
+  },
+  "summary": {
+    "de": "Um 20:20 Uhr fährt der Zug in Poprad ab. In der Nacht geht es über die Grenze, am Nachmittag steht er in Auschwitz.",
+    "en": "At 8:20 p.m. the train leaves Poprad. During the night it crosses the border, in the afternoon it stands in Auschwitz."
+  },
+  "time": {
+    "start": "1942-03-25",
+    "end": "1942-03-26"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_mass_transport_of_Jews_to_Auschwitz_concentration_camp",
+      "title": "Wikipedia (en): First mass transport of Jews to Auschwitz concentration camp"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:slovakia",
+      "means": "person",
+      "path": [
+        {
+          "t": "1942-03-25T20:20+01:00",
+          "at": [20.298, 49.056],
+          "place": "Poprad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_of_Jews_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport of Jews to Auschwitz concentration camp"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-26T01:00+01:00",
+          "at": [18.74, 49.225],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_of_Jews_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport of Jews to Auschwitz concentration camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-26T04:00+01:00",
+          "at": [18.77, 49.5],
+          "place": "Skalité",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_of_Jews_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport of Jews to Auschwitz concentration camp"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-26T15:00+01:00",
+          "at": [19.2036, 50.0276],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_of_Jews_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport of Jews to Auschwitz concentration camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:first-transport-from-slovakia"
+      }
+    ]
+  }
+}

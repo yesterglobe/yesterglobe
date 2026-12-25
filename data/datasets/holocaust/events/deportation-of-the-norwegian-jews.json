@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:deportation-of-the-norwegian-jews",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Norwegen: Mit der Donau in den Tod",
+    "en": "Norway: the Donau takes them to their deaths"
+  },
+  "summary": {
+    "de": "Norwegische Polizisten holen Frauen, Kinder und Kranke in der Nacht ab. In Oslo wartet ein deutsches Schiff.",
+    "en": "Norwegian policemen fetch women, children and the sick in the night. In Oslo a German ship is waiting."
+  },
+  "time": {
+    "start": "1942-11-26",
+    "end": "1942-12-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/norway",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Norway"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Donau_(1929)",
+      "title": "Wikipedia (en): SS Donau (1929)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.735, 59.903],
+      "name": {
+        "de": "Hafen von Oslo",
+        "en": "Port of Oslo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:norway",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Norwegen lebten nur wenige Juden. Die Männer waren schon im Oktober verhaftet worden, nun kamen auch die Frauen, Kinder und Alten an die Reihe. Die Donau brachte mehr als 500 Menschen nach Stettin. Von dort fuhren sie mit dem Zug nach Auschwitz.\n\nInsgesamt wurden etwa 770 Juden aus Norwegen deportiert, nur 34 überlebten. Etwa 1.000 retteten sich über die Grenze nach Schweden. Manche hatte ein Polizist gewarnt, viele führte der Widerstand nachts durch den Wald.",
+        "en": "Only a few Jews lived in Norway. The men had already been arrested in October, and now it was the turn of the women, children and old people. The Donau took more than 500 people to Stettin. From there they went to Auschwitz by train.\n\nIn all about 770 Jews were deported from Norway, and only 34 survived. About 1,000 escaped across the border to Sweden. Some had been warned by a policeman, many were led through the forest at night by the resistance."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Donau. NÅ nr. 8 - Fo30141602220075.jpg",
+        "caption": {
+          "de": "Das Wrack der Donau nach der Hebung, 1952.",
+          "en": "The wreck of the Donau after it was raised, 1952."
+        },
+        "credit": "Arne F. Køpke",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 770,
+        "confidence": "approximate",
+        "note": {
+          "de": "Aus Norwegen deportierte Juden.",
+          "en": "Jews deported from Norway."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

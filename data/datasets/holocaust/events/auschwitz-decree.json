@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:auschwitz-decree",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Himmler schickt die Sinti und Roma nach Auschwitz",
+    "en": "Himmler sends the Sinti and Roma to Auschwitz"
+  },
+  "summary": {
+    "de": "Ein Befehl vom Dezember 1942 genügt. Ab Februar 1943 kommen etwa 23.000 Menschen in einen eigenen Teil von Birkenau. Fast alle sterben.",
+    "en": "One order of December 1942 is enough. From February 1943 about 23,000 people are taken to a separate part of Birkenau. Almost all of them die."
+  },
+  "time": {
+    "start": "1942-12-16",
+    "end": "1943-02-26"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q778247",
+    "wikipedia": {
+      "de": "Auschwitz-Erlass"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Auschwitz-Erlass",
+      "title": "Wikipedia (de): Auschwitz-Erlass"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Zigeunerlager_Auschwitz",
+      "title": "Wikipedia (de): Zigeunerlager Auschwitz"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Genocide of European Roma (Gypsies), 1939–1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.176, 50.04],
+      "name": {
+        "de": "Auschwitz-Birkenau",
+        "en": "Auschwitz-Birkenau"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den deutschen Städten setzte die Kriminalpolizei den Befehl um. Unter den Verschleppten waren etwa hundert Soldaten der Wehrmacht, einige kamen direkt von der Front. Am 26. Februar 1943 kam der erste Transport an.\n\nIm Lagerabschnitt lebten die Familien zusammen, in Baracken, die als Pferdeställe entworfen waren. Die meisten starben an Hunger und Seuchen, Tausende im Gas. 371 Kinder kamen hier zur Welt, keines überlebte. Der Lagerarzt Josef Mengele machte Versuche an Menschen.\n\nAm 2. August 1944 ermordete die SS die letzten Familien.",
+        "en": "In the German cities the criminal police carried out the order. Among the deported were about a hundred soldiers of the Wehrmacht, some of them straight from the front. On 26 February 1943 the first transport arrived.\n\nIn this section of the camp the families lived together, in barracks designed as stables for horses. Most died of hunger and disease, thousands in the gas chambers. 371 children were born here, and none survived. The camp doctor Josef Mengele carried out experiments on people.\n\nOn 2 August 1944 the SS murdered the last families."
+      },
+      "note": {
+        "de": "Die SS nannte diesen Teil „Zigeunerlager“. Das Wort Zigeuner ist eine Bezeichnung der Verfolger, viele Sinti und Roma lehnen es ab.",
+        "en": "The SS called this section the “Gypsy camp”. The German word “Zigeuner” is a term of the persecutors, and many Sinti and Roma reject it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Auschwitz-Birkenau gate.jpg",
+        "caption": {
+          "de": "Das Torhaus von Auschwitz-Birkenau, 2021.",
+          "en": "The gatehouse of Auschwitz-Birkenau, 2021."
+        },
+        "credit": "Dakstor",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 23000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verschleppte Menschen. Mehr als 19.300 von ihnen starben.",
+          "en": "People deported. More than 19,300 of them died."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:genocide-of-the-sinti-and-roma"
+      }
+    ]
+  }
+}

@@ -61,6 +61,7 @@ Fronten zeichnet niemand von Hand. Der Atlas berechnet sie aus Orten und dem Tag
 - **Alle anderen Zeiten** stammen aus [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Auch dort sind Hinweise willkommen.
 - **Der Name eines Staates** ist falsch übersetzt? Das ändern wir hier, in `data/datasets/borders-world/names.json`.
 - **Eine Grenze wechselt am falschen Tag?** Cliopatria kennt nur ganze Jahre. Ab welchem Tag das Bild eines Jahres gilt, steht in `data/datasets/borders-world/years.json`, mit Grund und Quelle.
+- **Aus einem Staat wurde ein anderer, aber die Grenzen blieben gleich?** Dieser Tag steht daneben in `renamed.json`. So wird aus der Weimarer Republik am 30. Januar 1933 das Deutsche Reich.
 
 ## Ein übernommenes Ereignis korrigieren
 

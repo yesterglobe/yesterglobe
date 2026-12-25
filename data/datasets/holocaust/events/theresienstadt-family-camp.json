@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:theresienstadt-family-camp",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Familienlager in Birkenau",
+    "en": "The family camp at Birkenau"
+  },
+  "summary": {
+    "de": "17.517 Juden aus Theresienstadt dürfen in Auschwitz zusammenbleiben und Karten nach Hause schreiben. Es ist eine Täuschung.",
+    "en": "17,517 Jews from Theresienstadt may stay together at Auschwitz and write cards home. It is a deception."
+  },
+  "time": {
+    "start": "1943-09-08",
+    "end": "1944-07-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15850658",
+    "wikipedia": {
+      "de": "Theresienstädter Familienlager",
+      "en": "Theresienstadt family camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theresienstadt_family_camp",
+      "title": "Wikipedia (en): Theresienstadt family camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.1783, 50.0358],
+      "name": {
+        "de": "Auschwitz-Birkenau",
+        "en": "Auschwitz-Birkenau"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die SS wollte zeigen können, dass deportierte Juden noch lebten. Männer, Frauen und Kinder kamen in einen Abschnitt, ohne Selektion an der Rampe. Der junge Erzieher Fredy Hirsch setzte einen Block für die Kinder durch. Dort sangen sie, malten und lernten.\n\nIn den Akten stand, dass jede Gruppe sechs Monate hatte. In der Nacht zum 9. März 1944 ermordete die SS 3.792 Menschen in den Gaskammern. Vorher mussten sie Postkarten schreiben, mit einem späteren Datum. Im Juli starben fast alle anderen. 1.294 überlebten den Krieg.",
+        "en": "The SS wanted to be able to show that deported Jews were still alive. Men, women and children were put in one section, without a selection on the ramp. The young educator Fredy Hirsch won a block for the children. There they sang, painted and learned.\n\nThe files said that each group had six months. In the night to 9 March 1944 the SS murdered 3,792 people in the gas chambers. Before that they had to write postcards with a later date. In July almost all the others died. 1,294 survived the war."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 17517,
+        "note": {
+          "de": "In das Familienlager deportierte Menschen.",
+          "en": "People deported to the family camp."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:theresienstadt-ghetto"
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:bogdanovka",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Bohdaniwka: Mord zwischen den Jahren",
+    "en": "Bohdanivka: murder at the turn of the year"
+  },
+  "summary": {
+    "de": "In einem Lager am Südlichen Bug lassen rumänische Behörden mehr als 40.000 Juden erschießen, verbrennen und erfrieren.",
+    "en": "In a camp on the Southern Bug Romanian authorities have more than 40,000 Jews shot, burned and left to freeze."
+  },
+  "time": {
+    "start": "1941-12-21",
+    "end": "1941-12-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q39700",
+    "wikipedia": {
+      "de": "Bogdanowka (Lager)",
+      "en": "Bogdanovka concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bogdanovka_concentration_camp",
+      "title": "Wikipedia (en): Bogdanovka concentration camp"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/romania",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Romania"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.1564, 47.8133],
+      "name": {
+        "de": "Bohdaniwka, Ukraine",
+        "en": "Bohdanivka, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:romania",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rumänien hatte sich das Land zwischen Dnister und Bug genommen und nannte es Transnistrien. Dorthin trieb es Juden aus Odesa und Bessarabien. Im Lager Bohdaniwka drängten sich Ende 1941 etwa 54.000 Menschen.\n\nAls Fleckfieber ausbrach, beschlossen ein rumänischer Beamter und sein deutscher Berater, alle zu ermorden. Kranke wurden in Ställen verbrannt, die anderen an einer Schlucht erschossen. Über Weihnachten machten die Täter Pause.",
+        "en": "Romania had taken the land between the Dniester and the Bug and called it Transnistria. It drove Jews from Odesa and Bessarabia there. At the end of 1941 about 54,000 people were crammed into the Bohdanivka camp.\n\nWhen typhus broke out, a Romanian official and his German adviser decided to murder them all. The sick were burned in stables, the others shot at a ravine. The perpetrators took a break for Christmas."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 40000,
+        "high": 54000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:mass-shootings-in-the-soviet-union"
+      }
+    ]
+  }
+}

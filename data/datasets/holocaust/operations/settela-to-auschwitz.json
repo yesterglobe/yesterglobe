@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:settela-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Settelas letzte Fahrt",
+    "en": "Settela’s last journey"
+  },
+  "summary": {
+    "de": "Drei Tage dauert die Fahrt von Westerbork nach Auschwitz-Birkenau. In den Wagen sitzen Juden sowie 245 Sinti und Roma.",
+    "en": "The journey from Westerbork to Auschwitz-Birkenau takes three days. In the cars are Jews as well as 245 Sinti and Roma."
+  },
+  "time": {
+    "start": "1944-05-19",
+    "end": "1944-05-22"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Settela_Steinbach",
+      "title": "Wikipedia (en): Settela Steinbach"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1944-05-19T11:00+02:00",
+          "at": [6.6072, 52.9175],
+          "place": "Westerbork",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Settela_Steinbach",
+              "title": "Wikipedia (en): Settela Steinbach"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1944-05-20T12:00+02:00",
+          "at": [10.7, 52.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Settela_Steinbach",
+              "title": "Wikipedia (en): Settela Steinbach"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-21T12:00+02:00",
+          "at": [14.98, 51.15],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Settela_Steinbach",
+              "title": "Wikipedia (en): Settela Steinbach"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1944-05-22T06:00+02:00",
+          "at": [19.1783, 50.0358],
+          "place": "Auschwitz-Birkenau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Settela_Steinbach",
+              "title": "Wikipedia (en): Settela Steinbach"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:settela-steinbach"
+      }
+    ]
+  }
+}

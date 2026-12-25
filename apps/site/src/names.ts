@@ -10,6 +10,15 @@ type Named = Pick<RecordDetail['record'], 'id' | 'title' | 'links'>;
  */
 const NOT_OURS: Record<string, readonly Locale[]> = {
   // Words of those who did it, or words that make it smaller.
+  'holocaust:boycott-of-jewish-businesses': ['de'],
+  'holocaust:civil-service-law': ['de', 'en'],
+  'holocaust:expulsion-of-polish-jews': ['de'],
+  'holocaust:law-for-forced-sterilisation': ['de', 'en'],
+  'holocaust:lodz-ghetto': ['de'],
+  'holocaust:mass-shootings-in-the-soviet-union': ['de', 'en'],
+  'holocaust:murder-of-sick-and-disabled-people': ['de', 'en'],
+  'holocaust:reichstag-fire-decree': ['de'],
+  'holocaust:yellow-star-in-germany': ['de'],
   'americas:cajamarca-massacre': ['de', 'en'],
   'americas:dakota-war': ['de'],
   'americas:fort-pillow': ['de', 'en'],
@@ -38,6 +47,20 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'ww2:women-shorn-in-public': ['en'],
   // The article is about more than the event, or about something next to it. Or our title already has
   // the name that most people know.
+  'holocaust:bulgaria-keeps-its-jews': ['en'],
+  'holocaust:children-of-bullenhuser-damm': ['de', 'en'],
+  'holocaust:deportation-of-the-jews-of-thrace': ['en'],
+  'holocaust:exodus-1947': ['de', 'en'],
+  'holocaust:first-ghetto-in-piotrkow': ['de', 'en'],
+  'holocaust:first-prisoners-at-dachau': ['de', 'en'],
+  'holocaust:frankfurt-auschwitz-trial': ['de'],
+  'holocaust:gas-van-of-sajmiste': ['de', 'en'],
+  'holocaust:hitlers-threat-of-annihilation': ['en'],
+  'holocaust:iasi-pogrom': ['de'],
+  'holocaust:kindertransport': ['de', 'en'],
+  'holocaust:persecution-of-gay-men': ['de'],
+  'holocaust:refuge-in-shanghai': ['de', 'en'],
+  'holocaust:trains-from-westerbork': ['de', 'en'],
   'americas:andersonville': ['de'],
   'americas:black-loyalists-leave-new-york': ['en'],
   'americas:chaco-canyon': ['de', 'en'],

@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:twentieth-convoy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der zwanzigste Zug aus Mechelen",
+    "en": "The twentieth train from Mechelen"
+  },
+  "summary": {
+    "de": "Nach wenigen Kilometern halten drei junge Männer den Zug an. Drei Tage später erreicht er Auschwitz.",
+    "en": "After a few kilometres three young men stop the train. Three days later it reaches Auschwitz."
+  },
+  "time": {
+    "start": "1943-04-19",
+    "end": "1943-04-22"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+      "title": "Wikipedia (en): Twentieth convoy"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1943-04-19T22:00+02:00",
+          "at": [4.4775, 51.034],
+          "place": "Mechelen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+              "title": "Wikipedia (en): Twentieth convoy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-04-19T22:30+02:00",
+          "at": [4.5737, 50.982],
+          "place": "Boortmeerbeek",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+              "title": "Wikipedia (en): Twentieth convoy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-04-20T03:00+02:00",
+          "at": [6.08, 50.77],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+              "title": "Wikipedia (en): Twentieth convoy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-21T06:00+02:00",
+          "at": [13.4, 51.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+              "title": "Wikipedia (en): Twentieth convoy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-22T06:00+02:00",
+          "at": [19.1783, 50.0358],
+          "place": "Auschwitz-Birkenau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twentieth_convoy",
+              "title": "Wikipedia (en): Twentieth convoy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:attack-on-the-twentieth-convoy"
+      }
+    ]
+  }
+}

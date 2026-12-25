@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:sinking-of-the-struma",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Struma: Kein Hafen für 780 Menschen",
+    "en": "The Struma: no port for 780 people"
+  },
+  "summary": {
+    "de": "Ein altes Schiff mit jüdischen Flüchtlingen liegt zehn Wochen vor Istanbul. Dann wird es aufs Meer geschleppt und versenkt.",
+    "en": "An old ship with Jewish refugees lies off Istanbul for ten weeks. Then it is towed out to sea and sunk."
+  },
+  "time": {
+    "start": "1941-12-12",
+    "end": "1942-02-24"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15647805",
+    "wikipedia": {
+      "en": "Struma disaster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Struma_disaster",
+      "title": "Wikipedia (en): Struma disaster"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-struma",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Voyage of the Struma"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2167, 41.3833],
+      "name": {
+        "de": "Schwarzes Meer, vor Şile",
+        "en": "Black Sea, off Şile"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Menschen wollten aus Rumänien nach Palästina. Der Motor versagte schon am ersten Tag. Sie gaben ihre Eheringe her, damit ihn jemand reparierte. In Istanbul durfte fast niemand von Bord. Großbritannien wollte sie nicht nach Palästina lassen, die Türkei nicht an Land.\n\nAm 23. Februar 1942 schleppte die türkische Polizei das Schiff ohne Motor ins Schwarze Meer. Am nächsten Morgen traf es ein Torpedo, wahrscheinlich aus einem sowjetischen U-Boot. Nur David Stoliar, 19 Jahre alt, überlebte.",
+        "en": "The people wanted to go from Romania to Palestine. The engine failed on the very first day. They gave their wedding rings so that someone would repair it. In Istanbul hardly anyone was allowed off the ship. Britain would not let them into Palestine, nor Turkey onto its soil.\n\nOn 23 February 1942 the Turkish authorities towed the ship into the Black Sea without a working engine. The next morning it was hit by a torpedo, probably from a Soviet submarine. Only David Stoliar, aged 19, survived."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Ship Struma.jpg",
+        "caption": {
+          "de": "Das Schiff in früheren Jahren, als es noch eine Jacht war.",
+          "en": "The ship in earlier years, when it was still a yacht."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "STRUMA monument in Ashdod.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Struma in Aschdod, Israel, 2008.",
+          "en": "The monument to the Struma in Ashdod, Israel, 2008."
+        },
+        "credit": "Avishai Teicher",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 768,
+        "high": 791,
+        "note": {
+          "de": "Die Passagierlisten widersprechen sich.",
+          "en": "The passenger lists contradict each other."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}
