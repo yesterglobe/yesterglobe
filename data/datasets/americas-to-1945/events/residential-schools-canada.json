@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:residential-schools-canada",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Kanadas Internate für indigene Kinder",
+    "en": "Canada’s boarding schools for Indigenous children"
+  },
+  "summary": {
+    "de": "Rund 150.000 Kinder werden ihren Familien genommen, um ihnen Sprache und Glauben auszutreiben. Tausende sterben.",
+    "en": "About 150,000 children are taken from their families to rid them of their language and faith. Thousands die."
+  },
+  "time": {
+    "start": "1894",
+    "end": "1997"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q945507",
+    "wikipedia": {
+      "de": "Residential School",
+      "en": "Canadian Indian residential school system"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_system",
+      "title": "Wikipedia (en): Canadian Indian residential school system"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peter_Henderson_Bryce",
+      "title": "Wikipedia (en): Peter Henderson Bryce"
+    },
+    {
+      "url": "https://nctr.ca/education/teaching-resources/residential-school-history/",
+      "title": "National Centre for Truth and Reconciliation, University of Manitoba: Residential School History"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-103.79, 50.77],
+      "name": {
+        "de": "Lebret, Saskatchewan",
+        "en": "Lebret, Saskatchewan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:canada",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:metis",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Staat bezahlte die Schulen, Kirchen führten sie. Seit 1894 mussten Kinder hingehen. Wer seine Sprache sprach, wurde oft bestraft. Viele wurden geschlagen und sexuell missbraucht.\n\nDer Arzt Peter Bryce prüfte 1907 Schulen im Westen. Dort starben 15 bis 24 von hundert Kindern. Die häufigste Ursache war Tuberkulose. Die Regierung ließ seine Vorschläge verschwinden. 1922 veröffentlichte er sie selbst und nannte sie die Geschichte eines nationalen Verbrechens.\n\nMehr als 4.000 tote Kinder sind heute belegt. Die letzte vom Staat bezahlte Schule schloss 1997. Seit 2008 haben sich Regierung und Kirchen entschuldigt.",
+        "en": "The state paid for the schools, churches ran them. From 1894 children had to go. Those who spoke their language were often punished. Many were beaten and sexually abused.\n\nIn 1907 the doctor Peter Bryce examined schools in the west. Between 15 and 24 out of a hundred children died there. The most frequent cause was tuberculosis. The government made his proposals disappear. In 1922 he published them himself and called them the story of a national crime.\n\nMore than 4,000 dead children are documented today. The last school paid for by the state closed in 1997. Since 2008 government and churches have apologised."
+      },
+      "significance": {
+        "de": "Eine Kommission sprach 2015 von einem Völkermord an der Kultur.",
+        "en": "In 2015 a commission called it a cultural genocide."
+      },
+      "note": {
+        "de": "Sicher belegt sind mehr als 4.000 Tote. Wahrscheinlich waren es mehr als 6.000.",
+        "en": "More than 4,000 deaths are documented. Probably there were more than 6,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "MohawkInstitute-1932.jpg",
+        "caption": {
+          "de": "Das Mohawk Institute in Ontario, 1932.",
+          "en": "The Mohawk Institute in Ontario, 1932."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Peter H. Bryce.jpg",
+        "caption": {
+          "de": "Der Arzt Peter Bryce, der die Zustände bekannt machte.",
+          "en": "The doctor Peter Bryce, who made the conditions known."
+        },
+        "credit": "Lancefield",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 150000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "low": 4000,
+        "high": 6000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Kinder, die in den Schulen oder kurz danach starben.",
+          "en": "Children who died in the schools or soon after."
+        }
+      }
+    ]
+  }
+}

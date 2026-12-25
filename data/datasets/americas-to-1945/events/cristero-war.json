@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:cristero-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg der Cristeros",
+    "en": "The Cristero War"
+  },
+  "summary": {
+    "de": "Mexikos Regierung geht hart gegen die Kirche vor. Gläubige Bauern greifen zu den Waffen, und der Krieg kostet 250.000 Menschen das Leben.",
+    "en": "Mexico’s government acts harshly against the Church. Devout farmers take up arms, and the war costs 250,000 people their lives."
+  },
+  "time": {
+    "start": "1926-08-03",
+    "end": "1929-06-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q279662",
+    "wikipedia": {
+      "de": "Guerra Cristera",
+      "en": "Cristero War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cristero_War",
+      "title": "Wikipedia (en): Cristero War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-102.35, 20.95],
+      "name": {
+        "de": "Jalisco, Mexiko",
+        "en": "Jalisco, Mexico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mexico",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Präsident Plutarco Elías Calles wollte die Verfassung von 1917 durchsetzen. Klöster und kirchliche Schulen wurden geschlossen, ausländische Priester mussten gehen, Priesterkleidung war auf der Straße verboten. In vielen Kirchen gab es keine Gottesdienste mehr.\n\nMit dem Ruf „Es lebe Christus der König“ kämpften etwa 50.000 Männer und Frauen gegen die Armee. Beide Seiten töteten auch Wehrlose.\n\nDer Botschafter der USA vermittelte 1929 einen Frieden. Die Gesetze blieben, wurden aber kaum noch angewandt.",
+        "en": "President Plutarco Elías Calles wanted to enforce the constitution of 1917. Convents and church schools were closed, foreign priests had to leave, priestly dress was forbidden in the street. In many churches there were no more services.\n\nWith the cry “Long live Christ the King” about 50,000 men and women fought against the army. Both sides killed defenceless people too.\n\nIn 1929 the ambassador of the United States mediated a peace. The laws remained but were hardly applied any more."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cristero-leaders-and-their-banner.jpg",
+        "caption": {
+          "de": "Anführer der Cristeros mit ihrer Fahne.",
+          "en": "Leaders of the Cristeros with their flag."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Grupo de generales cristeros en Coalcomán.jpg",
+        "caption": {
+          "de": "Kämpfer der Cristeros in Coalcomán, 1927.",
+          "en": "Cristero fighters in Coalcomán, 1927."
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 250000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

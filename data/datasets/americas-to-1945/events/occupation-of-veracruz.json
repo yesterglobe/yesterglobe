@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:occupation-of-veracruz",
+  "kind": "event.war",
+  "title": {
+    "de": "Die USA besetzen Veracruz",
+    "en": "The United States occupies Veracruz"
+  },
+  "summary": {
+    "de": "Wegen eines Streits um neun verhaftete Matrosen landet die Marine der USA in Mexiko. Sie bleibt sieben Monate.",
+    "en": "Because of a quarrel over nine arrested sailors the navy of the United States lands in Mexico. It stays for seven months."
+  },
+  "time": {
+    "start": "1914-04-21",
+    "end": "1914-11-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1316711",
+    "wikipedia": {
+      "de": "Besetzung von Veracruz 1914",
+      "en": "Battle of Veracruz (1914)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Veracruz",
+      "title": "Wikipedia (en): United States occupation of Veracruz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-96.1342, 19.1738],
+      "name": {
+        "de": "Veracruz",
+        "en": "Veracruz"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mexico",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Tampico hatten mexikanische Soldaten neun Seeleute der USA festgenommen und bald wieder freigelassen. Präsident Wilson, der Huerta loswerden wollte, nahm das zum Anlass. Außerdem sollte ein Schiff mit Waffen für Huerta nicht entladen werden.\n\nIn Veracruz wehrten sich Kadetten und Einwohner. Mehr als 150 Mexikaner und 22 Amerikaner starben.\n\nIn Mexiko waren sich nun alle einig, dass die Fremden gehen sollten, auch Huertas Feinde. Huerta trat im Juli zurück.",
+        "en": "In Tampico Mexican soldiers had arrested nine sailors of the United States and soon set them free. President Wilson, who wanted to be rid of Huerta, used it as an occasion. Besides, a ship with weapons for Huerta was not to be unloaded.\n\nIn Veracruz cadets and citizens resisted. More than 150 Mexicans and 22 Americans died.\n\nIn Mexico everybody now agreed that the foreigners should go, even Huerta’s enemies. Huerta resigned in July."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ocupación estadounidense de Veracruz.jpg",
+        "caption": {
+          "de": "Kriegsschiffe der USA vor Veracruz, 1914.",
+          "en": "Warships of the United States off Veracruz, 1914."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:mexico",
+        "low": 152,
+        "high": 172
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 22
+      }
+    ]
+  }
+}

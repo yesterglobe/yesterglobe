@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:patagonia-rebelde",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Patagonien: Erschossen nach dem Streik",
+    "en": "Patagonia: shot after the strike"
+  },
+  "summary": {
+    "de": "Landarbeiter auf den Schaffarmen Argentiniens streiken. Die Armee lässt sie aufgeben und erschießt dann Hunderte.",
+    "en": "Farm hands on Argentina’s sheep farms go on strike. The army makes them surrender and then shoots hundreds."
+  },
+  "time": {
+    "start": "1921-11",
+    "end": "1922-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6553389",
+    "wikipedia": {
+      "en": "Patagonia Rebelde"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Patagonia_Rebelde",
+      "title": "Wikipedia (en): Patagonia Rebelde"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-72.2768, -50.3379],
+      "name": {
+        "de": "Santa Cruz, Patagonien",
+        "en": "Santa Cruz, Patagonia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:argentina",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Santa Cruz besaßen wenige Familien und Firmen riesige Schafweiden. Nach dem Ersten Weltkrieg fiel der Preis für Wolle, und die Arbeiter sollten dafür zahlen. Viele kamen aus Chile und Spanien. Der Spanier Antonio Soto führte sie an.\n\nNach einem ersten Streik Ende 1920 legten sie 1921 wieder die Arbeit nieder. Die Regierung schickte Oberst Héctor Varela mit der Kavallerie. Viele Männer ergaben sich und wurden trotzdem erschossen.\n\nEine Untersuchung gab es nicht. 1923 tötete der deutsche Anarchist Kurt Gustav Wilckens Varela aus Rache.",
+        "en": "In Santa Cruz a few families and companies owned huge sheep pastures. After the First World War the price of wool fell, and the workers were to pay for it. Many came from Chile and Spain. The Spaniard Antonio Soto led them.\n\nAfter a first strike at the end of 1920 they stopped work again in 1921. The government sent Colonel Héctor Varela with the cavalry. Many men surrendered and were shot all the same.\n\nThere was no inquiry. In 1923 the German anarchist Kurt Gustav Wilckens killed Varela in revenge."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Obreros Patagonia Rebelde Identificados.jpg",
+        "caption": {
+          "de": "Gefangene Arbeiter in Patagonien, 1921.",
+          "en": "Captured workers in Patagonia, 1921."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300,
+        "high": 1500,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

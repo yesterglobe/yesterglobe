@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:philippine-american-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg der USA auf den Philippinen",
+    "en": "The war of the United States in the Philippines"
+  },
+  "summary": {
+    "de": "Die Filipinos haben sich von Spanien befreit. Nun kämpfen sie gegen die USA, die ihr Land gekauft haben.",
+    "en": "The Filipinos have freed themselves from Spain. Now they fight against the United States, which has bought their country."
+  },
+  "time": {
+    "start": "1899-02-04",
+    "end": "1902-07-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q214456",
+    "wikipedia": {
+      "de": "Philippinisch-Amerikanischer Krieg",
+      "en": "Philippine–American War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Philippine–American_War",
+      "title": "Wikipedia (en): Philippine–American War"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1899-1913/war",
+      "title": "U.S. Department of State, Office of the Historian: The Philippine-American War, 1899–1902"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.9842, 14.5995],
+      "name": {
+        "de": "Manila",
+        "en": "Manila"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Emilio Aguinaldo hatte schon 1898 die Unabhängigkeit ausgerufen. Die USA erkannten sie nicht an und zahlten Spanien 20 Millionen Dollar für die Inseln. Am 4. Februar 1899 fielen bei Manila die ersten Schüsse.\n\nDie Filipinos führten einen Krieg aus dem Hinterhalt. Truppen der USA brannten Dörfer nieder, folterten Gefangene und sperrten Zivilisten in Lager. Auch Filipinos folterten.\n\nBis zu 200.000 Zivilisten starben durch Gewalt, Hunger und Krankheiten. In den USA protestierten viele gegen den Krieg.",
+        "en": "Emilio Aguinaldo had already proclaimed independence in 1898. The United States did not recognise it and paid Spain 20 million dollars for the islands. On 4 February 1899 the first shots were fired near Manila.\n\nThe Filipinos fought a war from ambush. Troops of the United States burned villages, tortured prisoners and locked civilians in camps. Filipinos tortured too.\n\nUp to 200,000 civilians died of violence, hunger and diseases. In the United States many people protested against the war."
+      },
+      "significance": {
+        "de": "Unabhängig wurden die Philippinen erst 1946.",
+        "en": "The Philippines became independent only in 1946."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Filipino soldiers outside Manila 1899.jpg",
+        "caption": {
+          "de": "Philippinische Soldaten vor Manila, 1899.",
+          "en": "Filipino soldiers outside Manila, 1899."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Philippines, Manila, 1899- U.S. soldiers and insurrecto prisoners at the cathedral, Walled City LCCN2005691616.jpg",
+        "caption": {
+          "de": "Soldaten der USA mit Gefangenen in Manila, 1899.",
+          "en": "Soldiers of the United States with prisoners in Manila, 1899."
+        },
+        "credit": "Library of Congress",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 250000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten.",
+          "en": "Civilians."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 4200,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

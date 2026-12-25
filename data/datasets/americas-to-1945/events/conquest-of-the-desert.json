@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:conquest-of-the-desert",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Argentinien erobert Patagonien",
+    "en": "Argentina conquers Patagonia"
+  },
+  "summary": {
+    "de": "6.000 Soldaten mit neuen Gewehren ziehen nach Süden. Sie nehmen den Mapuche und ihren Nachbarn das Land und verschleppen Tausende.",
+    "en": "6,000 soldiers with new rifles move south. They take the land from the Mapuche and their neighbours and carry off thousands."
+  },
+  "time": {
+    "start": "1878",
+    "end": "1884-10-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1348983",
+    "wikipedia": {
+      "de": "Wüstenkampagne",
+      "en": "Conquest of the Desert"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert",
+      "title": "Wikipedia (en): Conquest of the Desert"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-65.66, -39.29],
+      "name": {
+        "de": "Choele Choel am Río Negro",
+        "en": "Choele Choel on the Río Negro"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:argentina",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:mapuche",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Argentinien nannte das Land im Süden eine Wüste, obwohl dort Menschen lebten. General Julio Roca wollte es für Rinder, Schafe und Siedler haben.\n\n1879 erreichten seine Truppen in zwei Monaten den Río Negro. Sie töteten mehr als 1.000 Mapuche und nahmen über 15.000 Menschen gefangen oder vertrieben sie. Viele mussten danach unfrei für andere arbeiten. Der letzte Kampf war im Oktober 1884.\n\nRoca wurde Präsident. Auf dem Land entstanden riesige Güter, die Fleisch und Wolle nach Europa lieferten.",
+        "en": "Argentina called the land in the south a desert although people lived there. General Julio Roca wanted it for cattle, sheep and settlers.\n\nIn 1879 his troops reached the Río Negro within two months. They killed more than 1,000 Mapuche and captured over 15,000 people or drove them away. Many then had to work for others without freedom. The last fight was in October 1884.\n\nRoca became president. Huge estates grew up on the land and supplied meat and wool to Europe."
+      },
+      "significance": {
+        "de": "Auch Chile unterwarf in diesen Jahren die Mapuche auf seiner Seite der Anden.",
+        "en": "In these years Chile too subdued the Mapuche on its side of the Andes."
+      },
+      "note": {
+        "de": "In Argentinien heißt der Feldzug bis heute „Eroberung der Wüste“. Ob er ein Völkermord war, darüber wird gestritten.",
+        "en": "In Argentina the campaign is still called the “Conquest of the Desert”. Whether it was a genocide is disputed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "La conquista del desierto.jpg",
+        "caption": {
+          "de": "General Roca und seine Offiziere, 1889 gemalt. Das Bild feiert den Feldzug, die Vertriebenen zeigt es kaum.",
+          "en": "General Roca and his officers, painted in 1889. The picture celebrates the campaign and hardly shows those who were driven out."
+        },
+        "credit": "Juan Manuel Blanes",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:mapuche",
+        "low": 1000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "of": "people:mapuche",
+        "low": 15000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -59,6 +59,19 @@ describe('borders from a source that knows only years', () => {
     });
   });
 
+  it('change on different days of one year in different parts of the world', () => {
+    const cuba = { from: '1902-05-20', only: ['Cuba'], because: '', source: 'https://example.org' };
+    const panama = { ...cuba, from: '1903-11-03', only: ['Panama'] };
+    const begin = (Name: string) => {
+      const row = state(1905, 1907);
+      row.properties = { ...row.properties, Name };
+      return fromCliopatria(row, { 1905: [cuba, panama] })?.from;
+    };
+    expect(begin('Cuba')).toBe(fromCivil(1902, 5, 20));
+    expect(begin('Panama')).toBe(fromCivil(1903, 11, 3));
+    expect(begin('Chile')).toBe(fromCivil(1905));
+  });
+
   it('know no year 0 in the source', () => {
     expect(fromCliopatria(state(-1, 1))).toMatchObject({ from: fromCivil(0), to: fromCivil(2) });
   });

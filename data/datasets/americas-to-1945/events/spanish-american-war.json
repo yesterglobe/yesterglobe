@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:spanish-american-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg der USA gegen Spanien",
+    "en": "The war of the United States against Spain"
+  },
+  "summary": {
+    "de": "In weniger als vier Monaten verliert Spanien sein letztes Reich. Kuba wird frei, aber unter Aufsicht der USA.",
+    "en": "In less than four months Spain loses the last of its empire. Cuba becomes free, but under the eye of the United States."
+  },
+  "time": {
+    "start": "1898-04-21",
+    "end": "1898-12-10"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12583",
+    "wikipedia": {
+      "de": "Spanisch-Amerikanischer Krieg",
+      "en": "Spanish–American War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish–American_War",
+      "title": "Wikipedia (en): Spanish–American War"
+    },
+    {
+      "url": "https://history.state.gov/milestones/1866-1898/spanish-american-war",
+      "title": "U.S. Department of State, Office of the Historian: The Spanish-American War, 1898"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-75.798, 20.02],
+      "name": {
+        "de": "Santiago de Cuba",
+        "en": "Santiago de Cuba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:cuba",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:spain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 1. Mai 1898 versenkten Schiffe der USA die spanische Flotte vor Manila. Im Juni landeten Truppen auf Kuba. Am 1. Juli stürmten sie den Hügel San Juan. Theodore Roosevelt wurde dort berühmt. Neben ihm kämpften auch die schwarzen Regimenter der Armee.\n\nIm Kampf fielen weniger als 400 Soldaten der USA, mehr als 2.000 starben an Krankheiten. \n\nDen Frieden schlossen die USA und Spanien im Dezember in Paris. Spanien trat Puerto Rico, Guam und die Philippinen ab.",
+        "en": "On 1 May 1898 ships of the United States sank the Spanish fleet off Manila. In June troops landed in Cuba. On 1 July they stormed San Juan Hill. Theodore Roosevelt became famous there. The Black regiments of the army fought there beside him too.\n\nFewer than 400 soldiers of the United States fell in battle, more than 2,000 died of diseases. \n\nThe United States and Spain made peace in Paris in December. Spain gave up Puerto Rico, Guam and the Philippines."
+      },
+      "significance": {
+        "de": "Die USA hatten nun Kolonien und waren eine Weltmacht.",
+        "en": "The United States now had colonies and was a world power."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RoughRiders.jpeg",
+        "caption": {
+          "de": "Theodore Roosevelt und seine Reiter auf dem eroberten Hügel von San Juan, Juli 1898.",
+          "en": "Theodore Roosevelt and his riders on the captured hill of San Juan, July 1898."
+        },
+        "credit": "William Dinwiddie",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 2446,
+        "note": {
+          "de": "2.061 davon durch Krankheiten.",
+          "en": "2,061 of them from diseases."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:spain",
+        "low": 15700,
+        "high": 15800,
+        "note": {
+          "de": "Rund 15.000 davon durch Krankheiten.",
+          "en": "About 15,000 of them from diseases."
+        }
+      }
+    ]
+  }
+}

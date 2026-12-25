@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:chaco-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Chacokrieg",
+    "en": "The Chaco War"
+  },
+  "summary": {
+    "de": "Bolivien und Paraguay kämpfen drei Jahre um eine trockene Wildnis, in der man Öl vermutet. Rund 100.000 Soldaten sterben.",
+    "en": "Bolivia and Paraguay fight for three years over a dry wilderness in which oil is suspected. About 100,000 soldiers die."
+  },
+  "time": {
+    "start": "1932-09-09",
+    "end": "1935-06-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q223126",
+    "wikipedia": {
+      "de": "Chacokrieg",
+      "en": "Chaco War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chaco_War",
+      "title": "Wikipedia (en): Chaco War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-59.95, -22.75],
+      "name": {
+        "de": "Boquerón, Chaco",
+        "en": "Boquerón, Chaco"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:paraguay",
+        "role": "participant"
+      },
+      {
+        "actor": "state:bolivia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Beide Länder hatten in früheren Kriegen viel verloren und keinen Zugang zum Meer. Im Chaco lebten nur wenige Menschen, vor allem indigene Völker. Fremde Ölfirmen hofften auf Gewinne.\n\nBolivien hatte mehr Soldaten und Flugzeuge. Aber die meisten seiner Männer waren Quechua und Aymara aus den Anden, sie kannten die Hitze nicht. Tausende verdursteten.\n\nParaguay bekam 1938 drei Viertel des Gebiets.",
+        "en": "Both countries had lost much in earlier wars and had no access to the sea. Only few people lived in the Chaco, above all Indigenous peoples. Foreign oil companies hoped for profits.\n\nBolivia had more soldiers and planes. But most of its men were Quechua and Aymara from the Andes who did not know such heat. Thousands died of thirst.\n\nIn 1938 Paraguay received three quarters of the area."
+      },
+      "significance": {
+        "de": "Kein Krieg in Südamerika war im 20. Jahrhundert blutiger.",
+        "en": "No war in South America was bloodier in the 20th century."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Paraguayos en alihuatá.jpg",
+        "caption": {
+          "de": "Soldaten Paraguays in Alihuatá, 1932.",
+          "en": "Paraguayan soldiers at Alihuatá, 1932."
+        },
+        "credit": "Carlos De Sanctis",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:bolivia",
+        "low": 50000,
+        "high": 80000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:paraguay",
+        "low": 35000,
+        "high": 50000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

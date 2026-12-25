@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:war-of-the-pacific",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Salpeterkrieg",
+    "en": "The War of the Pacific"
+  },
+  "summary": {
+    "de": "Chile, Peru und Bolivien kämpfen um eine Wüste voller Salpeter. Chile gewinnt, und Bolivien verliert den Zugang zum Meer.",
+    "en": "Chile, Peru and Bolivia fight over a desert full of nitrate. Chile wins, and Bolivia loses its access to the sea."
+  },
+  "time": {
+    "start": "1879-02-14",
+    "end": "1884-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q152004",
+    "wikipedia": {
+      "de": "Salpeterkrieg",
+      "en": "War of the Pacific"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+      "title": "Wikipedia (en): War of the Pacific"
+    },
+    {
+      "url": "https://www.memoriachilena.gob.cl/602/w3-article-693.html",
+      "title": "Memoria Chilena: Las operaciones militares de la Guerra del Pacífico (1879-1884)",
+      "locator": "Presentación: the tax, Antofagasta, the capture of Lima"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-70.4, -23.65],
+      "name": {
+        "de": "Antofagasta",
+        "en": "Antofagasta"
+      },
+      "radiusKm": 600
+    },
+    "parties": [
+      {
+        "actor": "state:chile",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:peru",
+        "role": "defender"
+      },
+      {
+        "actor": "state:bolivia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus Salpeter macht man Dünger und Schießpulver. In der Atacama lag er in Mengen, auf dem Land Boliviens und Perus, und oft bauten ihn chilenische Firmen ab. Als Bolivien eine neue Steuer verlangte und eine Firma versteigern wollte, besetzte Chile am 14. Februar 1879 den Hafen Antofagasta.\n\nPeru war mit Bolivien verbündet. Sein Panzerschiff Huáscar hielt die chilenische Flotte ein halbes Jahr lang auf. Im Januar 1881 zogen chilenische Truppen in Lima ein.\n\nChile bekam die Küste Boliviens und den Süden Perus und mit ihnen den Salpeter.",
+        "en": "Fertiliser and gunpowder are made from nitrate. In the Atacama there was plenty of it, on the land of Bolivia and Peru, and often Chilean companies mined it. When Bolivia demanded a new tax and was about to auction off a company, Chile occupied the port of Antofagasta on 14 February 1879.\n\nPeru was an ally of Bolivia. Its ironclad Huáscar held off the Chilean fleet for half a year. In January 1881 Chilean troops marched into Lima.\n\nChile received the coast of Bolivia and the south of Peru and with them the nitrate."
+      },
+      "significance": {
+        "de": "Bis heute hat Bolivien keine Küste.",
+        "en": "To this day Bolivia has no coast."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Combate Naval Iquique-Thomas Somerscales.jpg",
+        "caption": {
+          "de": "Das chilenische Schiff Esmeralda sinkt vor Iquique, Mai 1879. Gemälde aus dem 19. Jahrhundert.",
+          "en": "The Chilean ship Esmeralda sinks off Iquique, May 1879. Painting from the 19th century."
+        },
+        "credit": "Thomas Somerscales",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Chorrillos War Ruins 1881.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Chorrillos bei Lima, 1881.",
+          "en": "Destroyed houses in Chorrillos near Lima, 1881."
+        },
+        "credit": "The Graphic",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
