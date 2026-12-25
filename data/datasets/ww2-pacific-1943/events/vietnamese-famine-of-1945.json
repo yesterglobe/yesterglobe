@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:vietnamese-famine-of-1945",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Hungersnot in Vietnam",
+    "en": "The famine in Vietnam"
+  },
+  "summary": {
+    "de": "Die Besatzer nehmen den Reis, Bomben zerstören die Bahnlinien, Fluten die Felder. Im Norden verhungern Hunderttausende Menschen.",
+    "en": "The occupiers take the rice, bombs destroy the railways, floods the fields. In the north hundreds of thousands of people starve."
+  },
+  "time": {
+    "start": "1944-10",
+    "end": "1945-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q707698",
+    "wikipedia": {
+      "de": "Hungersnot in Vietnam 1945",
+      "en": "Vietnamese famine of 1944–1945"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vietnamese_famine_of_1944–1945",
+      "title": "Wikipedia (en): Vietnamese famine of 1944–1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.0, 20.5],
+      "name": {
+        "de": "Delta des Roten Flusses, Tonkin (Vietnam)",
+        "en": "Red River Delta, Tonkin (Vietnam)"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Vietnam herrschten zwei Mächte zugleich: die französische Kolonialverwaltung und die japanische Armee. Bauern mussten Jute statt Reis anbauen und den Rest billig abgeben. Reis wurde in Kraftwerken verbrannt, weil keine Kohle mehr kam.\n\nIm Herbst 1944 überschwemmten schwere Regen den Norden. Hilfe aus dem Süden kam nicht durch.\n\nZwischen 400.000 und zwei Millionen Menschen starben. Viele zogen in die Städte und brachen auf der Straße zusammen. Die Viet Minh brachen Speicher auf und verteilten den Reis. So wurden sie zu einer Bewegung des ganzen Landes.",
+        "en": "Two powers ruled in Vietnam at once: the French colonial administration and the Japanese army. Farmers had to grow jute instead of rice and hand over the rest cheaply. Rice was burned in power stations because no more coal came.\n\nIn the autumn of 1944 heavy rains flooded the north. Help from the south did not get through.\n\nBetween 400,000 and two million people died. Many went to the cities and collapsed in the street. The Viet Minh broke open granaries and gave out the rice. So they became a movement of the whole country."
+      },
+      "note": {
+        "de": "Wer wie viel Schuld trägt, ist umstritten: Japan, Frankreich, das Wetter und die Bomben auf die Bahnlinien wirkten zusammen.",
+        "en": "How much blame falls on whom is disputed: Japan, France, the weather and the bombs on the railways worked together."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rob the rice warehouse at Vietnam 1945.jpg",
+        "caption": {
+          "de": "Menschen holen sich Reis aus einem Speicher, 1945.",
+          "en": "People take rice from a storehouse, 1945."
+        },
+        "credit": "Võ An Ninh",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 400000,
+        "high": 2000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Menschen im Norden Vietnams.",
+          "en": "People in northern Vietnam."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

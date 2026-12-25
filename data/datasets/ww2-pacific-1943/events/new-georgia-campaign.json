@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:new-georgia-campaign",
+  "kind": "event.battle",
+  "title": {
+    "de": "Neugeorgien: ein Flugplatz im Dschungel",
+    "en": "New Georgia: an airfield in the jungle"
+  },
+  "summary": {
+    "de": "Eine Division sollte reichen, am Ende sind es vier. Fünf Wochen dauert es, bis die Amerikaner den Flugplatz Munda haben.",
+    "en": "One division was to be enough, in the end it takes four. It is five weeks before the Americans have the airfield of Munda."
+  },
+  "time": {
+    "start": "1943-06-30",
+    "end": "1943-10-07"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1970470",
+    "wikipedia": {
+      "de": "Schlacht um New Georgia",
+      "en": "New Georgia campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/New_Georgia_campaign",
+      "title": "Wikipedia (en): New Georgia campaign"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vella_Lavella",
+      "title": "Wikipedia (en): Battle of Vella Lavella"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Rabaul/USA-P-Rabaul-10.html",
+      "title": "John Miller, Jr.: Cartwheel: The Reduction of Rabaul, 1959",
+      "locator": "ch. 10, p. 187"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [157.26, -8.33],
+      "name": {
+        "de": "Neugeorgien, Salomonen",
+        "en": "New Georgia, Solomon Islands"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Juni 1943 begannen die Alliierten, von zwei Seiten auf Rabaul vorzurücken. Auf den Salomonen war Neugeorgien das nächste Ziel.\n\nBis zum Flugplatz Munda waren es nur wenige Kilometer. Doch der Dschungel war so dicht, dass Soldaten die Bunker erst sahen, wenn sie davorstanden. Hunderte brachen unter Angst und Erschöpfung zusammen. Am 5. August fiel Munda.\n\nDanach änderten die Amerikaner den Plan. Die nächste stark besetzte Insel, Kolombangara, ließen sie einfach liegen und landeten dahinter. Dort bekamen sie einen Flugplatz für einen viel kleineren Preis.",
+        "en": "At the end of June 1943 the Allies began to advance on Rabaul from two sides. In the Solomons New Georgia was the next target.\n\nIt was only a few kilometres to the airfield of Munda. But the jungle was so dense that soldiers saw the bunkers only when they stood in front of them. Hundreds broke down from fear and exhaustion. Munda fell on 5 August.\n\nAfter that the Americans changed the plan. They simply left the next strongly held island, Kolombangara, aside and landed behind it. There they got an airfield at a much smaller price."
+      },
+      "significance": {
+        "de": "Starke Stellungen umgehen und aushungern: So arbeiteten sich die Alliierten von da an durch den Pazifik.",
+        "en": "Pass by strong positions and starve them out: that is how the Allies worked their way through the Pacific from then on."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "American forces landing at Rendova Island.JPEG",
+        "caption": {
+          "de": "Amerikanische Soldaten landen im Regen auf Rendova, 30. Juni 1943.",
+          "en": "American soldiers land on Rendova in the rain, 30 June 1943."
+        },
+        "credit": "Major Robert Jacquot",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1195
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 1671,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:neutralisation-of-rabaul"
+      }
+    ]
+  }
+}

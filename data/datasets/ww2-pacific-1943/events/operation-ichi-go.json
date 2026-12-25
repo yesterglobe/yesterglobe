@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-ichi-go",
+  "kind": "event.battle",
+  "title": {
+    "de": "Operation Ichi-gō: Japans größter Feldzug",
+    "en": "Operation Ichi-Go: Japan’s largest campaign"
+  },
+  "summary": {
+    "de": "Überall weicht Japan zurück, nur in China nicht. Eine halbe Million Soldaten marschiert quer durch das Land bis nach Indochina.",
+    "en": "Japan gives way everywhere, but not in China. Half a million soldiers march across the country all the way to Indochina."
+  },
+  "time": {
+    "start": "1944-04-19",
+    "end": "1944-12-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696448",
+    "wikipedia": {
+      "de": "Operation Ichi-gō",
+      "en": "Operation Ichi-Go"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go",
+      "title": "Wikipedia (en): Operation Ichi-Go"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [112.6, 28.2],
+      "name": {
+        "de": "Henan, Hunan und Guangxi, China",
+        "en": "Henan, Hunan and Guangxi, China"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:china",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Amerikanische U-Boote versenkten immer mehr japanische Frachter. Japan wollte deshalb eine Landverbindung bis nach Indochina und die Flugplätze erobern, von denen amerikanische Bomber starteten.\n\nIm April überrannte seine Armee Henan. Dort hatte eine Hungersnot das Land ausgezehrt, und viele Bauern hassten die eigenen Soldaten, die ihnen das Getreide nahmen. Im Juni fiel Changsha, im August Hengyang, im November Guilin und Liuzhou.\n\nWeiter im Süden lösten sich viele chinesische Einheiten einfach auf. Erst lange Wege und eigene Verluste hielten Japan an.",
+        "en": "American submarines were sinking more and more Japanese freighters. So Japan wanted a land link to Indochina, and to take the airfields from which American bombers took off.\n\nIn April its army overran Henan. A famine had worn out the land there, and many farmers hated their own soldiers, who took their grain. Changsha fell in June, Hengyang in August, Guilin and Liuzhou in November.\n\nFurther south many Chinese units simply dissolved. Only long distances and losses of its own stopped Japan."
+      },
+      "significance": {
+        "de": "Den Krieg im Pazifik änderte der Sieg nicht mehr. China verlor Hunderttausende Soldaten und das Vertrauen seiner Verbündeten.",
+        "en": "The victory no longer changed the war in the Pacific. China lost hundreds of thousands of soldiers, and the trust of its allies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "EvacuaciónDeLiuchowNoviembre1944.jpg",
+        "caption": {
+          "de": "Menschen fliehen aus Liuzhou, November 1944.",
+          "en": "People flee from Liuzhou, November 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Japanese mechanized forces marching towards Lo-yang.jpg",
+        "caption": {
+          "de": "Japanische Panzer auf dem Weg nach Luoyang, 1944.",
+          "en": "Japanese tanks on their way to Luoyang, 1944."
+        },
+        "credit": "Yomiuri Shimbun",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:japan",
+        "best": 510000
+      },
+      {
+        "measure": "killed",
+        "of": "state:china",
+        "best": 130000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Gefallene Soldaten. Mit Verwundeten, Vermissten und Geflohenen gehen Schätzungen bis 750.000.",
+          "en": "Soldiers killed. With wounded, missing and men who fled, estimates go up to 750,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

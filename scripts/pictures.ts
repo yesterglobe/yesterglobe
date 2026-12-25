@@ -129,6 +129,13 @@ const ELBE: Scene = {
   center: [12.4, 50.6],
   zoom: 4.7,
 };
+/** The Allies are back on Leyte, and three fleets are on their way there. */
+const LEYTE: Scene = {
+  t: fromCivil(1944, 10, 24),
+  span: 60,
+  center: [123.2, 11.6],
+  zoom: 4.7,
+};
 
 const MEZZOGIORNO: Scene = {
   t: fromCivil(1943, 9, 13),
@@ -277,6 +284,11 @@ const STORIES = {
     scene: ELBE,
     de: ['Von der Weichsel bis Nürnberg', '1945–1946'],
     en: ['From the Vistula to Nuremberg', '1945–1946'],
+  },
+  'ww2-from-the-solomons-to-tokyo-bay': {
+    scene: LEYTE,
+    de: ['Bis zur Bucht von Tokio', '1943–1945'],
+    en: ['To Tokyo Bay', '1943–1945'],
   },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
@@ -431,6 +443,11 @@ function cards(): Map<string, Card> {
     scene: ELBE,
     title: l === 'de' ? 'Kriegsende in Europa 1945' : 'The end of the war in Europe',
     line: l === 'de' ? 'Von der Weichsel bis Nürnberg' : 'From the Vistula to Nuremberg, 1945',
+  }));
+  both('topic-ww2-pacific-1943', (l) => ({
+    scene: LEYTE,
+    title: l === 'de' ? 'Der Pazifikkrieg 1943–1945' : 'The Pacific War, 1943–1945',
+    line: l === 'de' ? 'Von Tarawa bis zur Bucht von Tokio' : 'From Tarawa to Tokyo Bay',
   }));
   both('topic-ww2-italy-1943', (l) => ({
     scene: MEZZOGIORNO,

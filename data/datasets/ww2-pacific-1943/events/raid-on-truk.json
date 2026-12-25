@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-truk",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Der Angriff auf Truk",
+    "en": "The attack on Truk"
+  },
+  "summary": {
+    "de": "Truk galt als das Gibraltar des Pazifiks. In zwei Tagen versenken Flugzeuge von neun Trägern dort mehr als 40 Schiffe.",
+    "en": "Truk was called the Gibraltar of the Pacific. In two days aircraft from nine carriers sink more than 40 ships there."
+  },
+  "time": {
+    "start": "1944-02-17",
+    "end": "1944-02-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2026138",
+    "wikipedia": {
+      "de": "Operation Hailstone",
+      "en": "Operation Hailstone"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Hailstone",
+      "title": "Wikipedia (en): Operation Hailstone"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [151.8846, 7.3393],
+      "name": {
+        "de": "Truk, Karolinen (heute Chuuk)",
+        "en": "Truk, Caroline Islands (today Chuuk)"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der großen Lagune von Truk lag Japans wichtigster Hafen im Pazifik. Die großen Kriegsschiffe hatte Japan schon abgezogen. Doch etwa 50 Frachter und Tanker lagen noch vor Anker.\n\nAm Morgen des 17. Februar griffen die Amerikaner im Tiefflug an. Zuerst zerstörten sie die Flugzeuge, dann die Schiffe. Mehr als 4.500 Menschen starben. Wer aus der Lagune fliehen wollte, traf draußen auf Schlachtschiffe.\n\nJapan nutzte Truk danach kaum noch. Die Amerikaner landeten nie dort, sie fuhren weiter.",
+        "en": "In the great lagoon of Truk lay Japan’s most important harbour in the Pacific. Japan had already withdrawn the big warships. But about 50 freighters and tankers were still at anchor.\n\nOn the morning of 17 February the Americans attacked, flying low. First they destroyed the aircraft, then the ships. More than 4,500 people died. Those who tried to flee from the lagoon met battleships outside.\n\nAfter that Japan hardly used Truk any more. The Americans never landed there, they sailed on."
+      },
+      "note": {
+        "de": "Die Wracks liegen bis heute in der Lagune. Taucher aus aller Welt besuchen sie.",
+        "en": "The wrecks still lie in the lagoon today. Divers from all over the world visit them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese ammunition ship Aikoku Maru in Truk Harbor explodes.jpg",
+        "caption": {
+          "de": "Ein japanisches Munitionsschiff explodiert im Hafen von Truk, 17. Februar 1944.",
+          "en": "A Japanese ammunition ship explodes in the harbour of Truk, 17 February 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 4500,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 40
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

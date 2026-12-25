@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-guam-1944",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Rückeroberung von Guam",
+    "en": "The recapture of Guam"
+  },
+  "summary": {
+    "de": "Zweieinhalb Jahre war die Insel besetzt. Kurz vor der Landung treiben die Besatzer 10.000 Chamorro in ein Lager im Dschungel.",
+    "en": "The island was occupied for two and a half years. Shortly before the landing the occupiers drive 10,000 Chamorro into a camp in the jungle."
+  },
+  "time": {
+    "start": "1944-07-21",
+    "end": "1944-08-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696900",
+    "wikipedia": {
+      "de": "Schlacht um Guam (1944)",
+      "en": "Battle of Guam (1944)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Guam_(1944)",
+      "title": "Wikipedia (en): Battle of Guam (1944)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Manenggon",
+      "title": "Wikipedia (en): Manenggon"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shoichi_Yokoi",
+      "title": "Wikipedia (en): Shoichi Yokoi"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [144.77, 13.45],
+      "name": {
+        "de": "Guam, Marianen",
+        "en": "Guam, Mariana Islands"
+      },
+      "radiusKm": 20
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Guam war amerikanisch, als Japan die Insel im Dezember 1941 eroberte. Die meisten Bewohner sind Chamorro, das älteste Volk der Marianen. Sie litten schwer unter der Besatzung.\n\nIm Juli 1944 mussten sie nachts im Regen nach Manenggon marschieren, fast die halbe Insel. Es gab kaum Essen und keine Hütten. Soldaten ermordeten an vielen Orten Bewohner.\n\nAm 21. Juli landeten die Amerikaner. Nach drei Wochen war die Insel frei. Einige japanische Soldaten blieben im Wald. Einen von ihnen, Shoichi Yokoi, fanden Jäger erst 1972.",
+        "en": "Guam was American when Japan conquered the island in December 1941. Most of its people are Chamorro, the oldest people of the Marianas. They suffered badly under the occupation.\n\nIn July 1944 they had to march to Manenggon in the rain at night, almost half the island. There was hardly any food, and there were no huts. In many places soldiers murdered inhabitants.\n\nOn 21 July the Americans landed. After three weeks the island was free. Some Japanese soldiers stayed in the forest. One of them, Shoichi Yokoi, was found by hunters only in 1972."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "First flag on Guam - 1944.jpg",
+        "caption": {
+          "de": "Zwei Offiziere pflanzen am Strand von Guam eine Fahne auf, Juli 1944.",
+          "en": "Two officers plant a flag on the beach of Guam, July 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 1760
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 18377,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "of": "state:united-states",
+        "best": 600,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Bewohner von Guam, mindestens.",
+          "en": "People of Guam killed, at least."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

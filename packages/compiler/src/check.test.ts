@@ -73,6 +73,27 @@ describe('checks', () => {
     expect(from('1940', 'army')).toContain('too fast');
     expect(from('0940', 'person')).toContain('too fast');
   });
+  it('believes a fast cruiser, but no ship that outruns it', () => {
+    const over = (degrees: number) =>
+      inspect(
+        only({
+          ...record,
+          kind: 'operation.movement',
+          time: { start: '1945-07-16', end: '1945-07-17' },
+          components: {
+            track: {
+              means: 'naval',
+              path: [
+                { t: '1945-07-16', at: [-150, 0] },
+                { t: '1945-07-17', at: [-150 - degrees, 0] },
+              ],
+            },
+          },
+        }),
+      ).warnings.join();
+    expect(over(10.8)).not.toContain('too fast');
+    expect(over(14)).toContain('too fast');
+  });
   it('takes places after the end of a front only as its direction', () => {
     const until = (t: string) =>
       inspect(

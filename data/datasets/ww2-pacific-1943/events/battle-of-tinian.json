@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-tinian",
+  "kind": "event.battle",
+  "title": {
+    "de": "Tinian: die Insel der Bomber",
+    "en": "Tinian: the island of the bombers"
+  },
+  "summary": {
+    "de": "Eine flache Insel neben Saipan wird erobert, zum ersten Mal mit Napalm. Ein Jahr später starten hier die Atombomber.",
+    "en": "A flat island beside Saipan is taken, with napalm for the first time. A year later the atomic bombers take off here."
+  },
+  "time": {
+    "start": "1944-07-24",
+    "end": "1944-08-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q176915",
+    "wikipedia": {
+      "de": "Schlacht um Tinian",
+      "en": "Battle of Tinian"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tinian",
+      "title": "Wikipedia (en): Battle of Tinian"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [145.63, 15.0],
+      "name": {
+        "de": "Tinian, Marianen",
+        "en": "Tinian, Mariana Islands"
+      },
+      "radiusKm": 10
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tinian ist klein und flach und lag so nah an Saipan, dass Kanonen von dort herüberschießen konnten. Die Verteidiger erwarteten die Landung an den breiten Stränden im Süden. Dort täuschten die Amerikaner einen Angriff vor. In Wahrheit landeten sie an zwei winzigen Buchten im Norden.\n\nNach neun Tagen war die Schlacht vorbei. Mehr als 2.600 Zivilisten waren tot.\n\nPioniere bauten sechs Startbahnen für die großen B-29. Von hier und von Saipan flogen sie bald nach Japan.",
+        "en": "Tinian is small and flat and lay so close to Saipan that guns could fire across from there. The defenders expected the landing on the wide beaches in the south. There the Americans faked an attack. In fact they landed at two tiny bays in the north.\n\nAfter nine days the battle was over. More than 2,600 civilians were dead.\n\nEngineers built six runways for the big B-29s. From here and from Saipan they were soon flying to Japan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marines and the civilian population on Tinian.jpg",
+        "caption": {
+          "de": "Marinesoldaten waschen ein kleines Mädchen, das mit der Familie in einem Unterstand war, Juli 1944.",
+          "en": "Marines wash a small girl who had been in a dugout with her family, July 1944."
+        },
+        "credit": "U.S. Marine Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 353
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 5745,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "victims",
+        "best": 2610,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten auf Tinian.",
+          "en": "Civilians on Tinian."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

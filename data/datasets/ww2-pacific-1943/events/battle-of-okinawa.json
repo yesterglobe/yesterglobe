@@ -1,0 +1,128 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-okinawa",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Okinawa",
+    "en": "The Battle of Okinawa"
+  },
+  "summary": {
+    "de": "Die letzte große Schlacht des Pazifikkriegs dauert 82 Tage. Am schlimmsten trifft sie die Menschen, die auf der Insel zu Hause sind.",
+    "en": "The last great battle of the Pacific War lasts 82 days. It hits hardest the people who are at home on the island."
+  },
+  "time": {
+    "start": "1945-04-01",
+    "end": "1945-06-22"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q192660",
+    "wikipedia": {
+      "de": "Schlacht um Okinawa",
+      "en": "Battle of Okinawa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa",
+      "title": "Wikipedia (en): Battle of Okinawa"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-5.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "Ryukyu Islands, 1 April 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [127.75, 26.3],
+      "name": {
+        "de": "Okinawa, Japan",
+        "en": "Okinawa, Japan"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Okinawa sollte das Sprungbrett für die Landung in Japan werden. Am 1. April 1945 kamen die Amerikaner an Land und trafen kaum auf Widerstand. General Mitsuru Ushijima hatte seine Truppen in den Süden zurückgezogen, in Höhlen und Stellungen rund um die Burg Shuri.\n\nDort ging es wochenlang um einzelne Hügel, im Regen, im Schlamm, zwischen Toten. Draußen auf dem Meer griffen rund 1.900 Kamikaze die Schiffe an.\n\nRund 40.000 Bewohner waren zur Armee gezwungen worden. Andere zwangen japanische Soldaten, sich selbst zu töten.",
+        "en": "Okinawa was to be the springboard for the landing in Japan. On 1 April 1945 the Americans came ashore and met hardly any resistance. General Mitsuru Ushijima had withdrawn his troops to the south, into caves and positions around Shuri Castle.\n\nThere they fought for weeks over single hills, in the rain, in the mud, among the dead. Out at sea about 1,900 kamikaze attacked the ships.\n\nAbout 40,000 inhabitants had been forced into the army. Others were made by Japanese soldiers to kill themselves."
+      },
+      "note": {
+        "de": "Auf einem Denkmal in Okinawa stehen die Namen der Toten aller Seiten, 2023 waren es 242.046.",
+        "en": "A memorial in Okinawa bears the names of the dead of all sides, 242,046 of them in 2023."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Childsoldier In Okinawa.jpg",
+        "caption": {
+          "de": "Gefangene Kindersoldaten auf Okinawa, 1945.",
+          "en": "Captured child soldiers on Okinawa, 1945."
+        },
+        "credit": "U.S. Government",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Marines land on Okinawa shores.jpg",
+        "caption": {
+          "de": "Marinesoldaten landen auf Okinawa, April 1945.",
+          "en": "Marines land on Okinawa, April 1945."
+        },
+        "credit": "U.S. Marine Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 12500,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 94136,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten, darunter viele eingezogene Männer aus Okinawa.",
+          "en": "Soldiers, among them many conscripted men from Okinawa."
+        }
+      },
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "low": 40000,
+        "high": 150000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zivilisten. Die Präfektur Okinawa zählt mindestens 149.425 Bewohner, die getötet, in den Tod gezwungen oder vermisst wurden.",
+          "en": "Civilians. Okinawa Prefecture counts at least 149,425 inhabitants killed, forced to their deaths or missing."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

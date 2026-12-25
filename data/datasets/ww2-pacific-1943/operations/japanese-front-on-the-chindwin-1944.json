@@ -1,0 +1,186 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:japanese-front-on-the-chindwin-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Über den Chindwin: der Weg nach Indien 1944",
+    "en": "Across the Chindwin: the way to India, 1944"
+  },
+  "summary": {
+    "de": "Ab dem 8. März 1944 überqueren drei japanische Divisionen den Chindwin. Sie sollen Imphal und Kohima nehmen, bevor der Regen kommt.",
+    "en": "From 8 March 1944 three Japanese divisions cross the Chindwin. They are to take Imphal and Kohima before the rain comes."
+  },
+  "time": {
+    "start": "1943-11-07",
+    "end": "1944-04-01"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_U-Go",
+      "title": "Wikipedia (en): Operation U-Go"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+      "title": "Wikipedia (en): Battle of Imphal"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Burma_campaign_(1944)",
+      "title": "Wikipedia (en): Burma campaign (1944)"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:british-india",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gezeigt ist der Teil in Birma. Der Kampf um Imphal und Kohima auf indischem Boden hat eine eigene Karte.",
+        "en": "This shows the part in Burma. The fight for Imphal and Kohima on Indian soil has a map of its own."
+      }
+    },
+    "advance": {
+      "actor": "state:japan",
+      "against": ["state:united-kingdom", "state:british-india"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["british-burma"],
+        "at": "1941-12-07",
+        "bbox": [92, 9.7, 101.3, 28.6]
+      },
+      "origin": [
+        {
+          "t": "1943-11-07",
+          "line": [[93.85, 22.7], [93.9, 22.95]]
+        },
+        {
+          "t": "1944-03-08",
+          "line": [[94.1, 23.3], [94.3, 23.65]]
+        },
+        {
+          "t": "1944-03-15",
+          "line": [[94.55, 24.2], [94.68, 24.6], [94.85, 24.95], [95.1, 25.3]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1943-11-07",
+          "at": [93.6778, 22.9136],
+          "place": "Falam",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Burma, 7 November 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-11-11",
+          "at": [93.605, 22.6455],
+          "place": "Haka",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Burma, 11 November 1943"
+            }
+          ]
+        },
+        {
+          "t": "1943-11-15",
+          "at": [93.8, 23.22],
+          "place": "Fort White",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-3.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Burma, 15 November 1943"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-03-14",
+          "at": [93.6535, 23.3745],
+          "place": "Tiddim",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+              "title": "Wikipedia (en): Battle of Imphal"
+            }
+          ]
+        },
+        {
+          "t": "1944-03-31",
+          "at": [94.3097, 24.2167],
+          "place": "Tamu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal",
+              "title": "Wikipedia (en): Battle of Imphal"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1943-11-16",
+          "until": "1944-03-08",
+          "line": [[93.0, 22.5], [93.4, 22.9], [93.62, 23.28], [93.85, 23.32], [94.02, 23.12]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Burma_campaign_(1944)",
+              "title": "Wikipedia (en): Burma campaign (1944)"
+            }
+          ],
+          "note": {
+            "de": "Die Stellungen in den Chin-Bergen sind geschätzt.",
+            "en": "The positions in the Chin Hills are estimated."
+          }
+        }
+      ],
+      "limit": [
+        [92.95, 21.72],
+        [93.62, 22.27],
+        [94.03, 22.68],
+        [94.15, 23.0],
+        [94.25, 23.25],
+        [94.43, 23.7],
+        [94.65, 24.17],
+        [94.78, 24.6],
+        [94.98, 24.9],
+        [95.28, 25.35],
+        [95.53, 25.95]
+      ],
+      "heldUntil": "1945-09-02",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-imphal"
+      }
+    ]
+  }
+}

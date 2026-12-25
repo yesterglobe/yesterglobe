@@ -21,10 +21,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       first: what exists, what historians need, what it would bring to everyone else
 - [ ] **The rest of the Second World War**, campaign by campaign. Done: the war in Europe and North Africa from
       the invasion of Poland to the surrender and the trial of Nuremberg, and the war in the Pacific from Pearl
-      Harbor to Guadalcanal and New Guinea in February 1943. Next: the Pacific until 1945, the bombing war, the
-      Atlantic and the Holocaust as a whole. The land that partisans held in the mountains of Bosnia, Greece and
-      northern Italy is still missing on the map. China needs fronts of its own: the yearly borders show the land
-      that Japan held there only roughly
+      Harbor to Tokyo Bay. Next: the bombing war, the Atlantic and the Holocaust as a whole. The land that partisans held in the mountains of Bosnia, Greece and
+      northern Italy is still missing on the map. China has a front by day only for 1944.
+      Before that the yearly borders show the land that Japan held there only roughly
 - [ ] **The history of the Americas**. Told in four parts until 1877: before and after Columbus until 1600, the
       colonies, the slave trade and independence until 1783, the way west until 1860, and the Civil War with its
       fronts and what came after it. The time since then is still missing

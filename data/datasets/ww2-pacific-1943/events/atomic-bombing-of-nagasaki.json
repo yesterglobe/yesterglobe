@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:atomic-bombing-of-nagasaki",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Atombombe auf Nagasaki",
+    "en": "The atomic bomb on Nagasaki"
+  },
+  "summary": {
+    "de": "Über dem ersten Ziel hängen Wolken und Rauch. Also fliegt der Bomber weiter. Um 11:02 Uhr trifft es das Tal von Urakami.",
+    "en": "Cloud and smoke hang over the first target. So the bomber flies on. At 11:02 a.m. it hits the valley of Urakami."
+  },
+  "time": "1945-08-09T11:02+09:00",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4382340",
+    "wikipedia": {
+      "en": "Atomic bombing of Nagasaki"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+      "title": "Wikipedia (en): Atomic bombings of Hiroshima and Nagasaki"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [129.8633, 32.7736],
+      "name": {
+        "de": "Nagasaki, Japan",
+        "en": "Nagasaki, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Ziel hieß eigentlich Kokura. Dort konnte die Besatzung der Bockscar nichts sehen. Mit wenig Benzin flog sie nach Nagasaki. Auch hier war es bewölkt, bis eine Lücke aufging.\n\nDie Bombe war stärker als die von Hiroshima. Hügel hielten einen Teil der Druckwelle ab. Das Tal von Urakami aber traf sie mit voller Kraft. Bis Jahresende starben etwa 60.000 bis 80.000 Menschen, fast alle Zivilisten.\n\nDie Überlebenden beider Städte heißen Hibakusha. Der japanische Staat hat rund 650.000 Menschen als Hibakusha anerkannt.",
+        "en": "The target was really Kokura. There the crew of the Bockscar could see nothing. With little petrol they flew to Nagasaki. Here too it was cloudy, until a gap opened.\n\nThe bomb was stronger than that of Hiroshima. Hills held back part of the blast. But it hit the valley of Urakami with full force. By the end of the year about 60,000 to 80,000 people died, almost all of them civilians.\n\nThe survivors of both cities are called hibakusha. The Japanese state has recognised about 650,000 people as hibakusha."
+      },
+      "significance": {
+        "de": "Seitdem ist nie wieder eine Atomwaffe in einem Krieg eingesetzt worden.",
+        "en": "No nuclear weapon has been used in a war since then."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "UrakamiTenshudoJan1946.jpg",
+        "caption": {
+          "de": "Die Ruine der Kathedrale von Urakami, Januar 1946.",
+          "en": "The ruin of Urakami cathedral, January 1946."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Nagasakibomb.jpg",
+        "caption": {
+          "de": "Die Wolke über Nagasaki, 9. August 1945.",
+          "en": "The cloud above Nagasaki, 9 August 1945."
+        },
+        "credit": "Charles Levy, U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "low": 60000,
+        "high": 80000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote bis Ende 1945.",
+          "en": "Deaths by the end of 1945."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

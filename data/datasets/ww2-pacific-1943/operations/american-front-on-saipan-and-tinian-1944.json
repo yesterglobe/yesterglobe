@@ -1,0 +1,249 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:american-front-on-saipan-and-tinian-1944",
+  "kind": "operation.campaign",
+  "title": {
+    "de": "Die Front auf Saipan und Tinian 1944",
+    "en": "The front on Saipan and Tinian, 1944"
+  },
+  "summary": {
+    "de": "Am 15. Juni 1944 landen Amerikaner auf Saipan, am 24. Juli auf Tinian. Danach liegt Japan in Reichweite der großen Bomber.",
+    "en": "On 15 June 1944 Americans land on Saipan, on 24 July on Tinian. After that Japan lies within reach of the big bombers."
+  },
+  "time": {
+    "start": "1944-06-15",
+    "end": "1944-08-02"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
+      "title": "Wikipedia (en): Battle of Saipan"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tinian",
+      "title": "Wikipedia (en): Battle of Tinian"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Marianas/index.html",
+      "title": "Philip A. Crowl: Campaign in the Marianas, 1960"
+    }
+  ],
+  "components": {
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Orte sind belegt, die Linien dazwischen sind geschätzt.",
+        "en": "The places are documented, the lines between them are estimated."
+      }
+    },
+    "advance": {
+      "actor": "state:united-states",
+      "against": ["state:japan"],
+      "theatre": {
+        "dataset": "borders-pacific-1937",
+        "entities": ["empire-of-japan"],
+        "at": "1944-06-15",
+        "bbox": [145.5, 14.86, 145.95, 15.34]
+      },
+      "origin": [
+        {
+          "t": "1944-06-15",
+          "line": [[145.692, 15.135], [145.699, 15.155], [145.702, 15.17], [145.71, 15.185]]
+        },
+        {
+          "t": "1944-07-24",
+          "line": [[145.625, 15.08], [145.632, 15.085]]
+        }
+      ],
+      "anchors": [
+        {
+          "t": "1944-06-15",
+          "at": [145.7017, 15.1489],
+          "place": "Charan Kanoa",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 15 June 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-18",
+          "at": [145.7281, 15.1164],
+          "place": "Aslito",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 18 June 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-19",
+          "at": [145.77, 15.15],
+          "place": "Magicienne",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 19 June 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-06-25",
+          "at": [145.7431, 15.1889],
+          "place": "Tapotchau",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 25 June 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-06-27",
+          "at": [145.755, 15.088],
+          "place": "Nafutan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 27 June 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-07-02",
+          "at": [145.7181, 15.2061],
+          "place": "Garapan",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 2 July 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-04",
+          "at": [145.756, 15.239],
+          "place": "Tanapag",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 4 July 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-09",
+          "at": [145.82, 15.282],
+          "place": "Marpi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Saipan, 9 July 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        },
+        {
+          "t": "1944-07-26",
+          "at": [145.6384, 15.072],
+          "place": "Ushi",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Tinian, 26 July 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-07-30",
+          "at": [145.6259, 14.9711],
+          "place": "Tinian Town",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Tinian, 30 July 1944"
+            }
+          ]
+        },
+        {
+          "t": "1944-08-01",
+          "at": [145.645, 14.925],
+          "place": "Southern Tinian",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+              "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+              "locator": "Tinian, 1 August 1944"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist geschätzt.",
+            "en": "The point is estimated."
+          }
+        }
+      ],
+      "halts": [
+        {
+          "from": "1944-06-19",
+          "until": "1944-06-22",
+          "line": [[145.7, 15.198], [145.735, 15.18], [145.78, 15.165]],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan",
+              "title": "Wikipedia (en): Battle of Saipan"
+            }
+          ],
+          "note": {
+            "de": "Die Linie ist geschätzt.",
+            "en": "The line is estimated."
+          }
+        }
+      ],
+      "heldUntil": "1944-08-02",
+      "pockets": []
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-saipan"
+      }
+    ]
+  }
+}

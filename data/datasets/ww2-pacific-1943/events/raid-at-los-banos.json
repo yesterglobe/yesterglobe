@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-at-los-banos",
+  "kind": "event",
+  "title": {
+    "de": "Die Befreiung von Los Baños und die Rache",
+    "en": "The rescue at Los Baños and the revenge"
+  },
+  "summary": {
+    "de": "Fallschirmjäger und Partisanen befreien 2.147 Gefangene, fast ohne Verluste. Danach töten Japaner 1.500 Menschen im Ort.",
+    "en": "Paratroopers and guerrillas free 2,147 prisoners, almost without losses. Afterwards Japanese kill 1,500 people in the town."
+  },
+  "time": "1945-02-23",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7283721",
+    "wikipedia": {
+      "en": "Raid on Los Baños"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Raid_at_Los_Baños",
+      "title": "Wikipedia (en): Raid at Los Baños"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [121.24, 14.17],
+      "name": {
+        "de": "Los Baños, Luzon",
+        "en": "Los Baños, Luzon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Lager auf dem Gelände einer Hochschule lebten Zivilisten aus vielen Ländern, Familien, Priester und Nonnen. Zuletzt hatten sie kaum noch etwas zu essen.\n\nAm Morgen des 23. Februar traten die Wachen wie immer zum Frühsport an. In diesem Moment sprangen Fallschirmjäger ab, und Partisanen griffen an. Schwimmpanzer brachten die Gefangenen über den See in Sicherheit.\n\nIn den Tagen danach kamen japanische Truppen und Helfer der Makapili in den Ort. Sie töteten etwa 1.500 Männer, Frauen und Kinder und brannten die Häuser nieder.",
+        "en": "In the camp on the grounds of a college lived civilians from many countries, families, priests and nuns. In the end they had hardly anything left to eat.\n\nOn the morning of 23 February the guards lined up for their morning exercise as always. At that moment paratroopers jumped, and guerrillas attacked. Amphibious vehicles brought the prisoners to safety across the lake.\n\nIn the days that followed Japanese troops and helpers of the Makapili came to the town. They killed about 1,500 men, women and children and burned down the houses."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Former internees of Los Banos with 11th Airborne troopers, 1945.jpg",
+        "caption": {
+          "de": "Eine befreite Familie mit zwei Fallschirmjägern, 23. Februar 1945.",
+          "en": "A freed family with two paratroopers, 23 February 1945."
+        },
+        "credit": "U.S. Army Signal Corps",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:philippines",
+        "best": 1500,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

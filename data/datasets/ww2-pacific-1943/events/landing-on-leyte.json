@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:landing-on-leyte",
+  "kind": "event.battle",
+  "title": {
+    "de": "MacArthur kehrt zurück: Leyte",
+    "en": "MacArthur returns: Leyte"
+  },
+  "summary": {
+    "de": "„Ich bin zurückgekehrt“, sagt MacArthur am Strand ins Mikrofon. Dann regnet es wochenlang, und Leyte wird zum Sumpf.",
+    "en": "“I have returned”, MacArthur says into a microphone on the beach. Then it rains for weeks, and Leyte turns into a swamp."
+  },
+  "time": {
+    "start": "1944-10-20",
+    "end": "1944-12-26"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q717004",
+    "wikipedia": {
+      "de": "Schlacht um Leyte",
+      "en": "Battle of Leyte"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte",
+      "title": "Wikipedia (en): Battle of Leyte"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-4.html",
+      "title": "Mary H. Williams: Chronology 1941–1945, 1960",
+      "locator": "SWPA, 20 October 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [125.01, 11.17],
+      "name": {
+        "de": "Palo, Leyte, Philippinen",
+        "en": "Palo, Leyte, Philippines"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 20. Oktober 1944 landeten vier Divisionen an der Ostküste von Leyte. Am Nachmittag watete Douglas MacArthur an Land, neben ihm Sergio Osmeña, der neue Präsident der Philippinen. Das Foto davon wurde berühmt.\n\nJapan entschied, hier alles einzusetzen. Es schickte seine Flotte und immer neue Truppen über See nach Ormoc. Viele Schiffe wurden versenkt.\n\nIm Dezember landeten Amerikaner auch bei Ormoc. Damit war der Nachschub abgeschnitten. Von den etwa 70.000 japanischen Soldaten auf Leyte überlebten nur wenige.",
+        "en": "On 20 October 1944 four divisions landed on the east coast of Leyte. In the afternoon Douglas MacArthur waded ashore, beside him Sergio Osmeña, the new president of the Philippines. The photo of it became famous.\n\nJapan decided to throw in everything here. It sent its fleet, and more and more troops by sea to Ormoc. Many ships were sunk.\n\nIn December Americans landed at Ormoc too. That cut off the supplies. Of the about 70,000 Japanese soldiers on Leyte only a few survived."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Douglas MacArthur lands Leyte1.jpg",
+        "caption": {
+          "de": "MacArthur watet auf Leyte an Land, 20. Oktober 1944. Links Präsident Sergio Osmeña.",
+          "en": "MacArthur wades ashore on Leyte, 20 October 1944. On the left president Sergio Osmeña."
+        },
+        "credit": "Gaetano Faillace, U.S. Army Signal Corps",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battle of Leyte Filipino volunteers.jpg",
+        "caption": {
+          "de": "Filipinos tragen Vorräte für die amerikanischen Truppen in die Berge von Leyte, 1944.",
+          "en": "Filipinos carry supplies for the American troops into the mountains of Leyte, 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 3504
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 65000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

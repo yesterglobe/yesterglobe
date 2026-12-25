@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-leyte-gulf",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht im Golf von Leyte",
+    "en": "The Battle of Leyte Gulf"
+  },
+  "summary": {
+    "de": "Die größte Seeschlacht des Kriegs. Japan lockt die amerikanischen Träger weg und steht plötzlich vor der Landungsflotte. Dann dreht es ab.",
+    "en": "The largest naval battle of the war. Japan lures the American carriers away and suddenly stands before the landing fleet. Then it turns back."
+  },
+  "time": {
+    "start": "1944-10-23",
+    "end": "1944-10-26"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q308999",
+    "wikipedia": {
+      "de": "See- und Luftschlacht im Golf von Leyte",
+      "en": "Battle of Leyte Gulf"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leyte_Gulf",
+      "title": "Wikipedia (en): Battle of Leyte Gulf"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [125.9, 11.3],
+      "name": {
+        "de": "Golf von Leyte, Philippinen",
+        "en": "Leyte Gulf, Philippines"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vier Tage kämpften mehr als 200.000 Seeleute in vier Schlachten. Japan setzte fast alle großen Schiffe ein, die es noch hatte.\n\nIm Norden zeigten sich Träger fast ohne Flugzeuge. Sie waren der Köder. Admiral William Halsey fuhr ihnen nach und ließ eine Meerenge unbewacht. Am Morgen des 25. Oktober kam Admiral Takeo Kurita dort hindurch, mit dem größten Schlachtschiff der Welt.\n\nVor ihm lagen nur kleine Träger und ein paar Zerstörer. Die Zerstörer griffen an, obwohl sie keine Chance hatten. Kurita glaubte, vor der Hauptflotte zu stehen, und zog ab.",
+        "en": "For four days more than 200,000 sailors fought in four battles. Japan used almost all the large ships it still had.\n\nIn the north carriers with hardly any aircraft showed themselves. They were the bait. Admiral William Halsey went after them and left a strait unguarded. On the morning of 25 October Admiral Takeo Kurita came through it, with the largest battleship in the world.\n\nBefore him lay only small carriers and a few destroyers. The destroyers attacked although they had no chance. Kurita believed he was facing the main fleet, and withdrew."
+      },
+      "significance": {
+        "de": "Danach konnte die japanische Flotte nie wieder eine große Schlacht schlagen.",
+        "en": "After that the Japanese fleet could never again fight a large battle."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "USS West Virginia (BB-48) firing during the Battle of Surigao Strait in October 1944.jpg",
+        "caption": {
+          "de": "Ein amerikanisches Schlachtschiff feuert in der Straße von Surigao, 25. Oktober 1944.",
+          "en": "An American battleship fires in Surigao Strait, 25 October 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Lowering the flag on Zuikaku.jpg",
+        "caption": {
+          "de": "Die Mannschaft des sinkenden Trägers Zuikaku grüßt ihre Fahne, 25. Oktober 1944.",
+          "en": "The crew of the sinking carrier Zuikaku salutes its flag, 25 October 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 12000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

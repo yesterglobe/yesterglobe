@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:manila-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Manila",
+    "en": "The Manila massacre"
+  },
+  "summary": {
+    "de": "Während der Schlacht ermorden japanische Truppen Zehntausende Einwohner, in Kirchen, Krankenhäusern, Schulen und auf der Straße.",
+    "en": "During the battle Japanese troops murder tens of thousands of inhabitants, in churches, hospitals, schools and in the street."
+  },
+  "time": {
+    "start": "1945-02-03",
+    "end": "1945-03-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q699787",
+    "wikipedia": {
+      "de": "Massaker von Manila",
+      "en": "Manila massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Manila_massacre",
+      "title": "Wikipedia (en): Manila massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1945)",
+      "title": "Wikipedia (en): Battle of Manila (1945)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.975, 14.58],
+      "name": {
+        "de": "Manila, Philippinen",
+        "en": "Manila, Philippines"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:philippines",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die eingeschlossenen Truppen sahen in jedem Filipino einen Feind. Sie trieben Familien in Häuser und zündeten diese an. Sie erschossen und erstachen Männer, Frauen und Kinder. In Hotels hielten sie Hunderte Frauen und Mädchen fest und vergewaltigten sie.\n\nAuch Klöster und das Rote Kreuz schützten nicht. Unter den Toten waren Spanier und Deutsche, die in ihrem Klub Schutz gesucht hatten.\n\nNach dem Krieg verurteilte ein Gericht der USA General Yamashita dafür zum Tod.",
+        "en": "The trapped troops saw an enemy in every Filipino. They drove families into houses and set these on fire. They shot and stabbed men, women and children. In hotels they held hundreds of women and girls and raped them.\n\nNeither convents nor the Red Cross gave protection. Among the dead were Spaniards, and Germans who had sought shelter in their club.\n\nAfter the war a court of the USA sentenced General Yamashita to death for it."
+      },
+      "significance": {
+        "de": "Das Urteil war umstritten, denn Yamashita hatte die Morde nicht befohlen. Seitdem gilt: Wer Truppen führt, haftet auch dafür, was er nicht verhindert.",
+        "en": "The sentence was disputed, for Yamashita had not ordered the murders. Since then those who lead troops are also held responsible for what they do not prevent."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ManilaEscape.jpg",
+        "caption": {
+          "de": "Einwohner von Manila fliehen aus ihren brennenden Vierteln, 10. Februar 1945.",
+          "en": "People of Manila flee from their burning districts, 10 February 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Memorare – Manila 1945 NHI historical marker.webp",
+        "caption": {
+          "de": "Die Gedenktafel „Memorare“ für die Opfer in Manila, 2025.",
+          "en": "The “Memorare” plaque for the victims in Manila, 2025."
+        },
+        "credit": "Gerald Waldo Luis, Eugene Alvin Villar",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:philippines",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle getöteten Zivilisten der Schlacht. Wie viele davon ermordet wurden, weiß niemand genau.",
+          "en": "All civilians killed in the battle. Nobody knows exactly how many of them were murdered."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:liberation-of-the-philippines"
+      }
+    ]
+  }
+}

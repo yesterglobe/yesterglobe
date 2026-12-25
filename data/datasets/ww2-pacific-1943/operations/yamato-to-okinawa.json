@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:yamato-to-okinawa",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Yamato fährt nach Okinawa",
+    "en": "The Yamato sails to Okinawa"
+  },
+  "summary": {
+    "de": "Am Nachmittag des 6. April 1945 verlassen zehn Schiffe Tokuyama. Am nächsten Tag um 14:23 Uhr explodiert die Yamato.",
+    "en": "On the afternoon of 6 April 1945 ten ships leave Tokuyama. The next day at 2:23 p.m. the Yamato explodes."
+  },
+  "time": {
+    "start": "1945-04-06",
+    "end": "1945-04-07"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+      "title": "Wikipedia (en): Operation Ten-Go"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato",
+      "title": "Wikipedia (en): Japanese battleship Yamato"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:japan",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1945-04-06T16:00+09:00",
+          "at": [131.8, 33.95],
+          "place": "Tokuyama",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-06T20:00+09:00",
+          "at": [132.15, 32.95],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-07T02:00+09:00",
+          "at": [131.55, 31.4],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-07T05:00+09:00",
+          "at": [130.7, 30.85],
+          "place": "Osumi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-07T10:00+09:00",
+          "at": [129.25, 31.05],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-07T12:32+09:00",
+          "at": [128.3, 30.75],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ten-Go",
+              "title": "Wikipedia (en): Operation Ten-Go"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-04-07T14:23+09:00",
+          "at": [128.07, 30.37],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Japanese_battleship_Yamato",
+              "title": "Wikipedia (en): Japanese battleship Yamato"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:last-voyage-of-the-yamato"
+      }
+    ]
+  }
+}

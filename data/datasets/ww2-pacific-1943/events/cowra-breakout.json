@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:cowra-breakout",
+  "kind": "event",
+  "title": {
+    "de": "Der Ausbruch von Cowra",
+    "en": "The Cowra breakout"
+  },
+  "summary": {
+    "de": "Mehr als tausend japanische Gefangene stürmen in Australien den Zaun ihres Lagers. Es ist der größte Ausbruch des Kriegs.",
+    "en": "More than a thousand Japanese prisoners storm the fence of their camp in Australia. It is the largest escape of the war."
+  },
+  "time": "1944-08-05",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3054185",
+    "wikipedia": {
+      "en": "Cowra breakout"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cowra_breakout",
+      "title": "Wikipedia (en): Cowra breakout"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [148.7039, -33.8114],
+      "name": {
+        "de": "Cowra, New South Wales, Australien",
+        "en": "Cowra, New South Wales, Australia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "participant"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Lager Cowra lebten Gefangene aus Italien, Korea, Taiwan und Japan. Sie wurden nach den Regeln der Genfer Konvention behandelt. Doch zwischen den Japanern und den Wachen gab es Spannungen.\n\nEin Teil von ihnen sollte in ein anderes Lager. Am 4. August erfuhren sie davon und beschlossen den Ausbruch. In der Nacht zum 5. August blies Hajime Toyoshima ein Signal auf dem Horn. Mit Messern und Knüppeln liefen sie gegen Maschinengewehre. Etwa 360 kamen hinaus.\n\nNach zehn Tagen waren alle wieder gefasst oder tot. Einige hatten sich selbst getötet. 231 Japaner und vier Australier starben.",
+        "en": "In the camp of Cowra lived prisoners from Italy, Korea, Taiwan and Japan. They were treated by the rules of the Geneva Convention. But there was tension between the Japanese and the guards.\n\nSome of them were to go to another camp. On 4 August they learned of it and decided to break out. In the night to 5 August Hajime Toyoshima blew a signal on the bugle. With knives and clubs they ran against machine guns. About 360 got out.\n\nAfter ten days all of them were caught or dead. Some had killed themselves. 231 Japanese and four Australians died."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cowrapowcamp.jpg",
+        "caption": {
+          "de": "Das Lager von Cowra, Juli 1944.",
+          "en": "The camp at Cowra, July 1944."
+        },
+        "credit": "Australian War Memorial",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Graves at the Japanese War Cemetery, Cowra August 2020.jpg",
+        "caption": {
+          "de": "Gräber auf dem japanischen Friedhof von Cowra, 2020.",
+          "en": "Graves at the Japanese cemetery in Cowra, 2020."
+        },
+        "credit": "Nick-D",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 231
+      },
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 4
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

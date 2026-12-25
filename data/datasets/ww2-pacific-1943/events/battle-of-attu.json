@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-attu",
+  "kind": "event.battle",
+  "title": {
+    "de": "Attu: Krieg im Nebel der Aleuten",
+    "en": "Attu: war in the fog of the Aleutians"
+  },
+  "summary": {
+    "de": "Auf einer kahlen Insel Alaskas kämpfen Amerikaner und Japaner im Schnee. Am Ende stürmen die letzten Verteidiger in den Tod.",
+    "en": "On a bare island of Alaska Americans and Japanese fight in the snow. In the end the last defenders charge to their death."
+  },
+  "time": {
+    "start": "1943-05-11",
+    "end": "1943-05-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700572",
+    "wikipedia": {
+      "de": "Schlacht um Attu",
+      "en": "Battle of Attu"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Attu",
+      "title": "Wikipedia (en): Battle of Attu"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign",
+      "title": "Wikipedia (en): Aleutian Islands campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [172.9, 52.9],
+      "name": {
+        "de": "Attu, Alaska",
+        "en": "Attu, Alaska"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Juni 1942 hielt Japan zwei Inseln am Rand von Alaska. Im Mai 1943 landeten 15.000 Amerikaner auf Attu. Kälte und Krankheiten machten mehr von ihnen kampfunfähig als die Kugeln.\n\nAm 29. Mai führte Oberst Yasuyo Yamasaki seine letzten Leute zum Angriff. Sie brachen durch die vorderen Stellungen und kamen bis zu den Truppen dahinter. Viele töteten sich am Ende selbst. Nur 28 Japaner wurden gefangen.\n\nVon der Nachbarinsel Kiska holte Japan im Juli heimlich alle Soldaten ab. Als die Alliierten dort im August landeten, war niemand mehr da.",
+        "en": "Since June 1942 Japan had held two islands on the edge of Alaska. In May 1943 15,000 Americans landed on Attu. Cold and illness put more of them out of action than the bullets.\n\nOn 29 May Colonel Yasuyo Yamasaki led his last men into an attack. They broke through the front positions and got as far as the troops behind them. In the end many killed themselves. Only 28 Japanese were captured.\n\nIn July Japan secretly took all its soldiers off the neighbouring island of Kiska. When the Allies landed there in August, nobody was left."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Attu village 1937.jpg",
+        "caption": {
+          "de": "Das Dorf Attu im Juni 1937. Etwa vierzig Menschen lebten hier.",
+          "en": "The village of Attu in June 1937. About forty people lived here."
+        },
+        "credit": "O. J. Murie, U.S. Fish and Wildlife Service",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Hauling supplies on Attu.jpg",
+        "caption": {
+          "de": "Soldaten ziehen Vorräte durch den Schnee von Attu, 1943.",
+          "en": "Soldiers haul supplies through the snow of Attu, 1943."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 549
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 2351,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

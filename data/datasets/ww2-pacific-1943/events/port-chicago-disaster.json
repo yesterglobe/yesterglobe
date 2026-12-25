@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:port-chicago-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Explosion von Port Chicago",
+    "en": "The Port Chicago explosion"
+  },
+  "summary": {
+    "de": "In Kalifornien fliegen zwei Schiffe voller Munition in die Luft. Die meisten Toten sind Schwarze Matrosen. Wer danach nicht mehr verladen will, kommt vor Gericht.",
+    "en": "In California two ships full of ammunition blow up. Most of the dead are Black sailors. Those who then refuse to load go to court."
+  },
+  "time": "1944-07-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1420226",
+    "wikipedia": {
+      "de": "Port-Chicago-Katastrophe",
+      "en": "Port Chicago disaster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_Chicago_disaster",
+      "title": "Wikipedia (en): Port Chicago disaster"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-122.0297, 38.0575],
+      "name": {
+        "de": "Port Chicago, Kalifornien",
+        "en": "Port Chicago, California"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Marine der USA waren Schwarze und Weiße getrennt. In Port Chicago verluden Schwarze Matrosen Bomben für den Pazifik. Weiße Offiziere trieben sie an und wetteten, welche Gruppe schneller war. Gelernt hatten sie die Arbeit nie.\n\nAm Abend des 17. Juli explodierte die Ladung. 320 Menschen starben sofort.\n\nEinen Monat später sollten Überlebende wieder verladen. Hunderte weigerten sich. 50 von ihnen verurteilte ein Gericht wegen Meuterei zu 15 Jahren Haft.",
+        "en": "In the navy of the USA Black and white people were kept apart. At Port Chicago Black sailors loaded bombs for the Pacific. White officers drove them on and made bets on which group was faster. They had never been taught the work.\n\nOn the evening of 17 July the cargo exploded. 320 people died at once.\n\nA month later survivors were to load again. Hundreds refused. A court sentenced 50 of them to 15 years in prison for mutiny."
+      },
+      "significance": {
+        "de": "Der Fall trug dazu bei, dass die Marine 1946 die Trennung aufhob. 2024 sprach sie alle Verurteilten frei.",
+        "en": "The case helped to make the navy end the separation in 1946. In 2024 it cleared all the convicted men."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PortChicagoAmmowork1943.jpg",
+        "caption": {
+          "de": "Afroamerikanische Seeleute verpacken Granaten in Port Chicago, 1943.",
+          "en": "African American sailors pack shells at Port Chicago, 1943."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Portchicago.jpg",
+        "caption": {
+          "de": "Der zerstörte Hafen nach der Explosion, Juli 1944.",
+          "en": "The wrecked port after the explosion, July 1944."
+        },
+        "credit": "Mare Island Navy Yard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 320
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

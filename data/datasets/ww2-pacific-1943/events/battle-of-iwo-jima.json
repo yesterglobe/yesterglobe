@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-iwo-jima",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Iwojima",
+    "en": "The Battle of Iwo Jima"
+  },
+  "summary": {
+    "de": "Eine Insel aus schwarzer Asche, darunter 18 Kilometer Tunnel. Fünf Wochen dauert der Kampf, fast alle Verteidiger sterben.",
+    "en": "An island of black ash, and beneath it 18 kilometres of tunnels. The fighting lasts five weeks, almost all the defenders die."
+  },
+  "time": {
+    "start": "1945-02-19",
+    "end": "1945-03-26"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q180182",
+    "wikipedia": {
+      "de": "Schlacht um Iwojima",
+      "en": "Battle of Iwo Jima"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+      "title": "Wikipedia (en): Battle of Iwo Jima"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima",
+      "title": "Wikipedia (en): Raising the Flag on Iwo Jima"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [141.32, 24.78],
+      "name": {
+        "de": "Iwojima, Japan",
+        "en": "Iwo Jima, Japan"
+      },
+      "radiusKm": 8
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Tadamichi Kuribayashi wusste, dass er nicht gewinnen konnte. Er wollte die Angreifer so viel wie möglich kosten und ließ seine 21.000 Leute unter die Erde ziehen.\n\nAm 19. Februar 1945 ließ er die Marineinfanteristen landen. Erst als der Strand voll war, begann das Feuer. In der weichen Asche konnte niemand graben.\n\nAm fünften Tag stand die Flagge auf dem Berg Suribachi. Das Foto davon kennt fast jeder. Drei der sechs Männer darauf fielen noch in derselben Schlacht.",
+        "en": "General Tadamichi Kuribayashi knew that he could not win. He wanted to make it as costly as possible for the attackers and had his 21,000 men move underground.\n\nOn 19 February 1945 he let the Marines land. Only when the beach was full did the fire begin. Nobody could dig in the soft ash.\n\nOn the fifth day the flag stood on Mount Suribachi. Almost everyone knows the photo of it. Three of the six men in it were killed in the same battle."
+      },
+      "note": {
+        "de": "Ob die Insel diesen Preis wert war, bezweifelten schon Offiziere der Zeit. Beschädigte Bomber konnten dort notlanden, für Angriffe wurde sie wenig gebraucht.",
+        "en": "Even officers of the time doubted that the island was worth this price. Damaged bombers could land there in an emergency, but it was little used for attacks."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Raising the Flag on Iwo Jima by Joe Rosenthal.jpg",
+        "caption": {
+          "de": "Das berühmte Bild vom 23. Februar 1945. Es ist die zweite Fahne an diesem Tag.",
+          "en": "The famous picture of 23 February 1945. It is the second flag of that day."
+        },
+        "credit": "Joe Rosenthal",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "View of Iwo Landing Beach from top of Suribachi.jpg",
+        "caption": {
+          "de": "Blick vom Suribachi auf die Strände der Landung, 2002.",
+          "en": "View from Suribachi over the landing beaches, 2002."
+        },
+        "credit": "Looper5920",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 6821
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "low": 17845,
+        "high": 18375,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

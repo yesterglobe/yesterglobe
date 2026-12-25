@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:soviet-invasion-of-manchuria",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Sowjetunion greift Japan an",
+    "en": "The Soviet Union attacks Japan"
+  },
+  "summary": {
+    "de": "Mehr als 1,5 Millionen Soldaten stoßen in die Mandschurei vor. In zwei Wochen ist Japans größte Armee auf dem Festland am Ende.",
+    "en": "More than 1.5 million soldiers push into Manchuria. In two weeks Japan’s largest army on the mainland is finished."
+  },
+  "time": {
+    "start": "1945-08-09",
+    "end": "1945-09-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6165880",
+    "wikipedia": {
+      "de": "Sowjetische Invasion der Mandschurei",
+      "en": "Soviet invasion of Manchuria"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria",
+      "title": "Wikipedia (en): Soviet invasion of Manchuria"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Surrender_of_Japan",
+      "title": "Wikipedia (en): Surrender of Japan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [124.5, 45.5],
+      "name": {
+        "de": "Mandschurei",
+        "en": "Manchuria"
+      },
+      "radiusKm": 600
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Jalta hatte Stalin versprochen, zwei oder drei Monate nach dem Sieg über Deutschland gegen Japan zu kämpfen. Am 9. August griff die Rote Armee an, von Westen, Norden und Osten zugleich. Panzer fuhren über das Chingan-Gebirge, das als unpassierbar galt.\n\nDie Kwantung-Armee hatte ihre besten Truppen längst abgegeben. Ab dem 18. August legte sie die Waffen nieder. Kaiser Puyi von Mandschukuo wurde gefangen.\n\nDie Siedler aus Japan blieben ohne Schutz zurück. Sowjetische Soldaten töteten, vergewaltigten und plünderten. Rund 600.000 Gefangene kamen in Arbeitslager in Sibirien, wo viele starben.",
+        "en": "At Yalta Stalin had promised to fight Japan two or three months after the victory over Germany. On 9 August the Red Army attacked, from the west, north and east at once. Tanks drove across the Khingan mountains, which were thought impassable.\n\nThe Kwantung Army had long since given up its best troops. From 18 August it laid down its arms. Emperor Puyi of Manchukuo was captured.\n\nThe settlers from Japan were left behind without protection. Soviet soldiers killed, raped and looted. About 600,000 prisoners went to labour camps in Siberia, where many died."
+      },
+      "significance": {
+        "de": "Der Angriff nahm Japan die Hoffnung, die Sowjetunion werde einen Frieden vermitteln.",
+        "en": "The attack took away Japan’s hope that the Soviet Union would arrange a peace."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Soviet infantry crosses the border of Manchuria. August 9, 1945.jpg",
+        "caption": {
+          "de": "Sowjetische Infanterie überschreitet die Grenze der Mandschurei, 9. August 1945.",
+          "en": "Soviet infantry crosses the border of Manchuria, 9 August 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Soviet troops enter the liberated Harbin. August 21, 1945.jpg",
+        "caption": {
+          "de": "Sowjetische Truppen in Harbin, 21. August 1945.",
+          "en": "Soviet troops in Harbin, 21 August 1945."
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "low": 9780,
+        "high": 12031
+      },
+      {
+        "measure": "captured",
+        "of": "state:japan",
+        "low": 594000,
+        "high": 609000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

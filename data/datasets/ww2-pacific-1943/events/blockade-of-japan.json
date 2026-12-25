@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:blockade-of-japan",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Japan wird ausgehungert",
+    "en": "Japan is starved out"
+  },
+  "summary": {
+    "de": "U-Boote versenken die Frachter, Bomber werfen Minen vor die Häfen. Öl, Eisen und Reis kommen kaum noch an.",
+    "en": "Submarines sink the freighters, bombers drop mines off the harbours. Oil, iron and rice hardly arrive any more."
+  },
+  "time": {
+    "start": "1945-03-27",
+    "end": "1945-08-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q704627",
+    "wikipedia": {
+      "de": "Operation Starvation",
+      "en": "Operation Starvation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Starvation",
+      "title": "Wikipedia (en): Operation Starvation"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Allied_submarines_in_the_Pacific_War",
+      "title": "Wikipedia (en): Allied submarines in the Pacific War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [130.95, 33.95],
+      "name": {
+        "de": "Straße von Shimonoseki, Japan",
+        "en": "Shimonoseki Strait, Japan"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan ist ein Land aus Inseln. Was Fabriken und Flotte brauchten, kam über See. Trotzdem schützte die Marine ihre Frachter schlecht. Amerikanische U-Boote versenkten mehr als die Hälfte der Handelsflotte.\n\nAb dem 27. März 1945 warfen B-29 außerdem mehr als 12.000 Minen vor Häfen und in Meerengen. Der Verkehr im Hafen Kobe ging um 85 Prozent zurück.\n\nDie Amerikaner nannten den Plan „Starvation“, Aushungern.",
+        "en": "Japan is a country of islands. What factories and fleet needed came by sea. Still the navy protected its freighters badly. American submarines sank more than half of the merchant fleet.\n\nFrom 27 March 1945 B-29s also dropped more than 12,000 mines off harbours and in straits. Traffic in the port of Kobe fell by 85 per cent.\n\nThe Americans called the plan “Starvation”."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "9th Bombardment Group Aerial Mining.jpg",
+        "caption": {
+          "de": "Ein Bomber wirft Seeminen an Fallschirmen ab.",
+          "en": "A bomber drops sea mines on parachutes."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

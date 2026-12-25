@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:siege-of-myitkyina",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung von Myitkyina",
+    "en": "The siege of Myitkyina"
+  },
+  "summary": {
+    "de": "Nach einem Marsch durch die Berge steht der Flugplatz in einem Handstreich offen. Die Stadt daneben hält noch elf Wochen aus.",
+    "en": "After a march through the mountains the airfield falls in one stroke. The town beside it holds out for eleven more weeks."
+  },
+  "time": {
+    "start": "1944-05-17",
+    "end": "1944-08-03"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q19840798",
+    "wikipedia": {
+      "de": "Belagerung von Myitkyina",
+      "en": "Siege of Myitkyina"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Myitkyina",
+      "title": "Wikipedia (en): Siege of Myitkyina"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Merrill's_Marauders",
+      "title": "Wikipedia (en): Merrill's Marauders"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Hump",
+      "title": "Wikipedia (en): The Hump"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [97.3936, 25.3867],
+      "name": {
+        "de": "Myitkyina, Birma",
+        "en": "Myitkyina, Burma"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:china",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Flugzeuge brachten Nachschub aus Indien nach China und mussten dabei über den Himalaja. Vom Flugplatz Myitkyina aus konnten japanische Jäger sie abfangen.\n\nChinesische Regimenter und die Amerikaner von „Merrills Marauders“ schlichen sich über steile Bergpfade heran. Am 17. Mai nahmen sie den Platz. Doch die Stadt wurde verstärkt, und der Regen begann. Die Marauders hatten Ruhr und Fieber und schliefen im Schlamm.\n\nAm 3. August war Myitkyina erobert. Der japanische Kommandeur Genzo Mizukami hatte seinen Leuten den Rückzug befohlen und sich dann getötet.",
+        "en": "Aircraft brought supplies from India to China and had to cross the Himalayas to do so. From the airfield of Myitkyina Japanese fighters could intercept them.\n\nChinese regiments and the Americans of “Merrill’s Marauders” crept up over steep mountain paths. On 17 May they took the field. But the town was reinforced, and the rain began. The Marauders had dysentery and fever and slept in the mud.\n\nOn 3 August Myitkyina was conquered. The Japanese commander Genzo Mizukami had ordered his men to withdraw and then killed himself."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "75-mm pack howitzer.jpg",
+        "caption": {
+          "de": "Amerikanische Artillerie bei Myitkyina, 1944.",
+          "en": "American artillery near Myitkyina, 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:china",
+        "best": 972,
+        "low": 972,
+        "high": 2414,
+        "confidence": "disputed"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 272
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:reconquest-of-burma"
+      }
+    ]
+  }
+}

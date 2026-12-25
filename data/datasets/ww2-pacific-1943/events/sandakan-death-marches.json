@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sandakan-death-marches",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Todesmärsche von Sandakan",
+    "en": "The Sandakan death marches"
+  },
+  "summary": {
+    "de": "In Nordborneo sterben 2.434 australische und britische Gefangene. Nur sechs Männer überleben, weil sie geflohen sind.",
+    "en": "In North Borneo 2,434 Australian and British prisoners die. Only six men survive, because they escaped."
+  },
+  "time": {
+    "start": "1945-01",
+    "end": "1945-08-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1230977",
+    "wikipedia": {
+      "de": "Todesmärsche von Sandakan",
+      "en": "Sandakan death marches"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sandakan_Death_Marches",
+      "title": "Wikipedia (en): Sandakan Death Marches"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.05, 5.87],
+      "name": {
+        "de": "Von Sandakan nach Ranau, Borneo",
+        "en": "From Sandakan to Ranau, Borneo"
+      },
+      "radiusKm": 130
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:australia",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Sandakan mussten Gefangene aus Singapur seit 1942 einen Flugplatz bauen. Sie wurden geschlagen und bekamen immer weniger zu essen.\n\nAls eine Landung der Alliierten näher rückte, trieben die Bewacher die Männer in Gruppen durch den Dschungel nach Ranau, 260 Kilometer weit. Wer nicht mehr gehen konnte, wurde getötet oder liegen gelassen. Von einer Gruppe mit 536 Männern kamen 183 an.\n\nWer im Lager zurückblieb, verhungerte oder wurde ermordet. In Ranau erschossen die Bewacher die letzten Gefangenen im August, vermutlich noch nach dem Ende des Kriegs.",
+        "en": "In Sandakan prisoners from Singapore had to build an airfield from 1942. They were beaten and got less and less to eat.\n\nWhen a landing by the Allies drew near, the guards drove the men in groups through the jungle to Ranau, 260 kilometres away. Those who could walk no more were killed or left to die. Of one group of 536 men 183 arrived.\n\nThose who stayed behind in the camp starved or were murdered. At Ranau the guards shot the last prisoners in August, probably even after the end of the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SandakanDeathMarch-Survivors AWM-OG3553.jpg",
+        "caption": {
+          "de": "Drei der sechs Überlebenden auf Labuan.",
+          "en": "Three of the six survivors on Labuan."
+        },
+        "credit": "John Thomas Harrison, Australian War Memorial",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sandakan Sabah SandakanMemorialPark-09.jpg",
+        "caption": {
+          "de": "Der Obelisk im Gedenkpark von Sandakan, 2012.",
+          "en": "The obelisk in the memorial park of Sandakan, 2012."
+        },
+        "credit": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "state:australia",
+        "best": 2434,
+        "note": {
+          "de": "Australier und Briten zusammen.",
+          "en": "Australians and British together."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:admiralty-islands-campaign",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Admiralitätsinseln",
+    "en": "The Admiralty Islands"
+  },
+  "summary": {
+    "de": "Piloten melden: niemand da. MacArthur schickt tausend Mann hinterher und gewinnt den Hafen, der Rabaul endgültig einschließt.",
+    "en": "Pilots report: nobody there. MacArthur sends a thousand men after them and wins the harbour that finally cuts off Rabaul."
+  },
+  "time": {
+    "start": "1944-02-29",
+    "end": "1944-05-18"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2579907",
+    "wikipedia": {
+      "de": "Schlacht um die Admiralitätsinseln",
+      "en": "Admiralty Islands campaign"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Admiralty_Islands_campaign",
+      "title": "Wikipedia (en): Admiralty Islands campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.27, -2.03],
+      "name": {
+        "de": "Los Negros und Manus",
+        "en": "Los Negros and Manus"
+      },
+      "radiusKm": 30
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Beim Überflug sahen Piloten auf den Admiralitätsinseln keinen einzigen Menschen. Ihr Geheimdienst rechnete trotzdem mit 4.000 Japanern, und er hatte recht. Sie hatten Befehl, sich nicht zu zeigen.\n\nGeneral Douglas MacArthur ließ am 29. Februar einen kleinen Trupp auf Los Negros landen, an der Seite, wo die Verteidiger nichts erwarteten. Mehrere Nächte lang hing alles an diesem Streifen Strand. Dann kam Verstärkung.\n\nDer riesige Hafen wurde zum Stützpunkt für die nächsten Landungen bis zu den Philippinen.",
+        "en": "Flying over the Admiralty Islands, pilots did not see a single person. Their intelligence service still reckoned with 4,000 Japanese, and it was right. They had orders not to show themselves.\n\nGeneral Douglas MacArthur had a small force land on Los Negros on 29 February, on the side where the defenders expected nothing. For several nights everything depended on this strip of beach. Then reinforcements came.\n\nThe huge harbour became the base for the next landings, all the way to the Philippines."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "First Wave at Admiralty Islands.jpg",
+        "caption": {
+          "de": "Die ersten Soldaten landen auf Los Negros, 29. Februar 1944.",
+          "en": "The first soldiers land on Los Negros, 29 February 1944."
+        },
+        "credit": "U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 326
+      },
+      {
+        "measure": "killed",
+        "of": "state:japan",
+        "best": 3280
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:neutralisation-of-rabaul"
+      }
+    ]
+  }
+}

@@ -109,7 +109,8 @@ export function inspect(atlas: Atlas): Report {
           const carried = ['person', 'trade'].includes(track.means) && t > STEAM;
           // Tanks and lorries that meet no resistance cross half a country in a day.
           const march = track.means === 'armour' ? 400 : 160;
-          const limit = track.means === 'naval' || carried ? 1100 : march;
+          // The fastest ships hold 29 knots for days.
+          const limit = track.means === 'naval' || carried ? 1300 : march;
           if (speed > limit)
             warn(`${Math.round(speed)} km per day up to ${point.place ?? point.t} seems too fast`);
         }
