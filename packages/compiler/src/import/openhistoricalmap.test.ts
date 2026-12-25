@@ -1,6 +1,14 @@
 import type { Territory } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { change, endOf, giveWay, handOver, make, repeat } from './openhistoricalmap.ts';
+import {
+  change,
+  endOf,
+  giveWay,
+  handOver,
+  make,
+  repeat,
+  toleranceFor,
+} from './openhistoricalmap.ts';
 
 const box = (
   entity: string,
@@ -109,6 +117,38 @@ describe('two states drawn over each other', () => {
       ['1942', '1943', 2, 7],
       ['1943', '1944', 2, 9],
     ]);
+  });
+
+  it('closes a hole that is wider than the neighbour in it', () => {
+    const own = box('own', [0, 9], '1940', '1944');
+    own.properties.source = 'https://www.openhistoricalmap.org/relation/1';
+    own.geometry.coordinates[0]?.push([
+      [2, 0.2],
+      [7, 0.2],
+      [7, 0.8],
+      [2, 0.8],
+      [2, 0.2],
+    ]);
+    const within = box('town', [4, 5], '1939', null);
+    within.geometry.coordinates = [
+      [
+        [
+          [4, 0.4],
+          [5, 0.4],
+          [5, 0.6],
+          [4, 0.6],
+          [4, 0.4],
+        ],
+      ],
+    ];
+    const holes = (filled: boolean) => {
+      const features = [structuredClone(own), within];
+      giveWay(features, '1', ['town'], filled);
+      const [, ...inner] = features[0]?.geometry.coordinates[0] ?? [];
+      return inner.map((ring) => Math.min(...ring.map(([x]) => x ?? 0)));
+    };
+    expect(holes(false)).toEqual([2]);
+    expect(holes(true)).toEqual([4]);
   });
 
   it('stays as it was when a neighbour changes far away', () => {
@@ -237,5 +277,34 @@ describe('an area that belongs to another state for a while', () => {
 
   it('has to be there', () => {
     expect(() => change([], [{ ...order, areas: ['texas'] }])).toThrow('no texas');
+  });
+});
+
+describe('how exact a border is', () => {
+  const config = {
+    toleranceDegrees: 0.01,
+    fine: [
+      {
+        bbox: [13, 52.3, 13.8, 52.7] as [number, number, number, number],
+        toleranceDegrees: 0.0003,
+        because: 'a city',
+      },
+    ],
+  };
+
+  it('is finer around a city that is seen from close by', () => {
+    const inside: [number, number][] = [
+      [13.1, 52.4],
+      [13.4, 52.5],
+    ];
+    expect(toleranceFor(inside, config)).toBe(0.0003);
+  });
+
+  it('stays as it is for a line that leads out of it', () => {
+    const across: [number, number][] = [
+      [13.4, 52.5],
+      [14.2, 52.5],
+    ];
+    expect(toleranceFor(across, config)).toBe(0.01);
   });
 });

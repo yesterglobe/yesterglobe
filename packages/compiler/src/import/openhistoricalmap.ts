@@ -26,6 +26,16 @@ const Config = z.object({
    */
   lastDays: z.boolean().default(false),
   toleranceDegrees: z.number(),
+  /** Places that can be seen from close by. Lines that lie inside of such a box keep more points. */
+  fine: z
+    .array(
+      z.object({
+        bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]),
+        toleranceDegrees: z.number(),
+        because: z.string(),
+      }),
+    )
+    .default([]),
   /** Dates of single relations that the source has wrong or leaves open, by relation id. */
   dates: z
     .record(
@@ -61,9 +71,19 @@ const Config = z.object({
       }),
     )
     .default([]),
-  /** Relations that reach into neighbours, by relation id. They give way to them. */
+  /**
+   * Relations that reach into neighbours, by relation id. They give way to them. A relation that is
+   * `filled` loses the holes it came with, if those are from another year than the neighbour in them.
+   */
   overlaps: z
-    .record(z.string(), z.object({ with: z.array(z.string()), because: z.string() }))
+    .record(
+      z.string(),
+      z.object({
+        with: z.array(z.string()),
+        filled: z.boolean().default(false),
+        because: z.string(),
+      }),
+    )
     .default({}),
   /**
    * Areas that changed hands before the source says who got them, or that were occupied
@@ -160,7 +180,7 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
           const known = lines.get(m.ref);
           if (known) return known;
           const raw = (m.geometry ?? []).map(({ lon, lat }): LonLat => [round(lon), round(lat)]);
-          const line = simplifyLine(raw, config.toleranceDegrees);
+          const line = simplifyLine(raw, toleranceFor(raw, config));
           lines.set(m.ref, line);
           return line;
         });
@@ -197,8 +217,8 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
     outlines.set(file, geometry.coordinates);
   }
   features.push(...repeat(features, config.again), ...make(features, config.made, outlines));
-  for (const [id, { with: neighbours }] of Object.entries(config.overlaps))
-    giveWay(features, id, neighbours);
+  for (const [id, { with: neighbours, filled }] of Object.entries(config.overlaps))
+    giveWay(features, id, neighbours, filled);
   const result = change(handOver(features, config.handovers, outlines), config.under).filter(
     (f) => f.properties.from < config.to,
   );
@@ -219,6 +239,17 @@ export async function importOpenHistoricalMap(dataset: string): Promise<string> 
 }
 
 type Shape = GeoJSON.Feature<GeoJSON.MultiPolygon, Territory>;
+
+/** How far a line may stray from its source. A border is drawn once, so both sides agree. */
+export function toleranceFor(
+  line: LonLat[],
+  { fine, toleranceDegrees }: Pick<z.infer<typeof Config>, 'fine' | 'toleranceDegrees'>,
+): number {
+  const place = fine.find(({ bbox: [west, south, east, north] }) =>
+    line.every(([x, y]) => x >= west && x <= east && y >= south && y <= north),
+  );
+  return place?.toleranceDegrees ?? toleranceDegrees;
+}
 
 const around = ([west, south, east, north]: [number, number, number, number]) =>
   `${south},${west},${north},${east}`;
@@ -302,7 +333,7 @@ export function change(features: Shape[], orders: z.infer<typeof Config>['under'
  * Cuts a relation back to where its neighbours begin. Whenever one of them changes, the
  * relation gets a new shape from that day on.
  */
-export function giveWay(features: Shape[], id: string, neighbours: string[]): void {
+export function giveWay(features: Shape[], id: string, neighbours: string[], filled = false): void {
   const own = features.find((f) => f.properties.source?.endsWith(`/${id}`));
   if (!own) throw new Error(`There is no ${id} to give way`);
   const { from, to } = own.properties;
@@ -321,11 +352,13 @@ export function giveWay(features: Shape[], id: string, neighbours: string[]): vo
   const turns = [...new Set([from, ...days.filter((d) => d !== null && d > from)])]
     .filter((d): d is string => d !== null && (to === null || d < to))
     .sort();
+  const { coordinates } = own.geometry;
+  const whole = (filled ? coordinates.map((rings) => rings.slice(0, 1)) : coordinates) as Geom;
   const slices = turns.map((day, i): Shape => {
     const alive = others.filter(
       ({ properties: p }) => p.from <= day && (p.to === null || p.to > day),
     );
-    let rest = own.geometry.coordinates as Geom;
+    let rest = whole;
     for (const other of alive) rest = difference(rest, other.geometry.coordinates as Geom);
     const properties = { ...own.properties, from: day, to: turns[i + 1] ?? to };
     return { ...own, properties, geometry: shape(rest) };
