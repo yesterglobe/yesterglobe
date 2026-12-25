@@ -1,6 +1,6 @@
 import { fromCivil } from '@atlas/chronology';
 import { describe, expect, it } from 'vitest';
-import { between, fit, nextSpan, SHORTEST, spanOf, zoomed } from './window.ts';
+import { ABOARD, between, fit, nextSpan, SHORTEST, spanOf, zoomed } from './window.ts';
 
 const extent = { start: fromCivil(-3399), end: fromCivil(2027) };
 const caesar = fromCivil(-43, 3, 15);
@@ -26,6 +26,12 @@ describe('the window of the timeline', () => {
     const late = fit({ start: fromCivil(1), end: fromCivil(1 + 5427) }, extent);
     expect(late.start).toBeLessThanOrEqual(extent.start);
     expect(spanOf(fit({ start: caesar, end: caesar }, extent))).toBe(SHORTEST);
+  });
+
+  it('gets down to minutes on board of a voyage', () => {
+    expect(spanOf(fit({ start: caesar, end: caesar }, extent, ABOARD))).toBeCloseTo(ABOARD);
+    expect(nextSpan(ABOARD * 2, 'in', ABOARD)).toBe(ABOARD);
+    expect(nextSpan(ABOARD * 2, 'in')).toBe(SHORTEST);
   });
 
   it('zooms around a day before our era without moving it', () => {

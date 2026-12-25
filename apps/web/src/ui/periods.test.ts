@@ -76,6 +76,7 @@ describe('steps with the arrow keys', () => {
 
 describe('length of a window', () => {
   it.each([
+    [6 / 1440, '6 Minuten', '6 minutes'],
     [0.25, '6 Stunden', '6 hours'],
     [1, '1 Tag', '1 day'],
     [1.5, '2 Tage', '2 days'],

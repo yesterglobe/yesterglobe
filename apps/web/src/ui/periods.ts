@@ -78,6 +78,7 @@ export function stepped(t: Instant, span: number, direction: 1 | -1, large = fal
 }
 
 const COUNT = {
+  minute: { de: ['Minute', 'Minuten'], en: ['minute', 'minutes'] },
   hour: { de: ['Stunde', 'Stunden'], en: ['hour', 'hours'] },
   day: { de: ['Tag', 'Tage'], en: ['day', 'days'] },
   month: { de: ['Monat', 'Monate'], en: ['month', 'months'] },
@@ -90,13 +91,15 @@ export function spanLabel(days: number, locale: Locale): string {
   const [n, unit] =
     days >= 28 && days < 31.6
       ? ([1, 'month'] as const)
-      : days < 0.98
-        ? ([Math.round(days * 24), 'hour'] as const)
-        : days < 60
-          ? ([Math.round(days), 'day'] as const)
-          : years < 0.98
-            ? ([Math.round(days / MONTH), 'month'] as const)
-            : ([years < 9.95 ? Math.round(years * 10) / 10 : Math.round(years), 'year'] as const);
+      : days < 0.98 / 24
+        ? ([Math.max(1, Math.round(days * 1440)), 'minute'] as const)
+        : days < 0.98
+          ? ([Math.round(days * 24), 'hour'] as const)
+          : days < 60
+            ? ([Math.round(days), 'day'] as const)
+            : years < 0.98
+              ? ([Math.round(days / MONTH), 'month'] as const)
+              : ([years < 9.95 ? Math.round(years * 10) / 10 : Math.round(years), 'year'] as const);
   return `${n.toLocaleString(locale)} ${COUNT[unit][locale][n === 1 ? 0 : 1]}`;
 }
 

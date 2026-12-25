@@ -92,6 +92,51 @@ a:hover {
 .stage canvas {
   outline: none;
 }
+/* A voyage lies above the map and below the interface. */
+.voyage {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  opacity: 0;
+  background: #000;
+  pointer-events: none;
+}
+.voyage[data-aboard] {
+  pointer-events: auto;
+  touch-action: none;
+  cursor: grab;
+}
+.voyage[data-aboard]:active {
+  cursor: grabbing;
+}
+.voyage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.voyage span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  white-space: nowrap;
+  text-shadow:
+    0 0 3px #000,
+    0 1px 7px rgb(0 0 0 / 0.9);
+  pointer-events: none;
+}
+.voyage span[data-kind="ship"] {
+  font-size: 14px;
+  font-weight: 680;
+}
+.voyage span:is([data-kind="thing"], [data-kind="body"]) {
+  color: var(--ink-2);
+  font-weight: 500;
+}
 .splash {
   position: fixed;
   inset: 0;
@@ -341,6 +386,9 @@ a:hover {
   height: 14px;
   border: 1px solid var(--ink-2);
   background: repeating-linear-gradient(135deg, var(--ink-2) 0 2px, transparent 2px 5px);
+}
+.legend.plain::before {
+  content: none;
 }
 .legend.lit::before {
   width: 9px;
@@ -610,6 +658,17 @@ label.date-above[role="alert"] {
   color: #f2b56b;
 }
 .now .gates time {
+  font-variant-numeric: tabular-nums;
+}
+.now .log button {
+  grid-template-columns: 74px 1fr;
+  font-weight: 500;
+}
+.now .log li:first-child button {
+  font-weight: 640;
+}
+.now .log time {
+  color: var(--ink-2);
   font-variant-numeric: tabular-nums;
 }
 .now button:hover {
@@ -957,6 +1016,64 @@ label.date-above[role="alert"] {
   font-size: clamp(30px, 3.6vw, 52px);
 }
 
+/* On board of a voyage ------------------------------------------------------------------ */
+
+.flight {
+  position: absolute;
+  right: var(--edge);
+  bottom: calc(var(--axis) + 62px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+  text-shadow: 0 1px 8px rgb(5 8 12 / 0.9);
+}
+.flight h2 {
+  font-size: 18px;
+  font-weight: 640;
+}
+.flight dl {
+  display: flex;
+  gap: 26px;
+  margin-top: 4px;
+}
+.flight dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  /* The numbers change all the time, and the ones beside them must not jump. */
+  min-width: 104px;
+}
+.flight dt {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.flight dd {
+  font-size: 24px;
+  font-weight: 640;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.flight p {
+  display: none;
+  max-width: 46ch;
+  margin-top: 6px;
+  animation: appear 0.5s var(--ease);
+}
+[data-mode="story"] .flight p {
+  display: block;
+}
+.flight button {
+  margin-top: 6px;
+}
+[data-mode="story"] .flight button {
+  display: none;
+}
+[data-aboard="true"] .tools .group:first-child,
+[data-aboard="true"] .tools .group:last-child button:first-child {
+  display: none;
+}
+
 /* Story --------------------------------------------------------------------------------- */
 
 .story {
@@ -1206,6 +1323,52 @@ dialog::backdrop {
   }
   .now {
     display: none;
+  }
+  .flight {
+    top: 66px;
+    right: auto;
+    bottom: auto;
+    left: var(--edge);
+    align-items: flex-start;
+    width: calc(100vw - var(--edge) * 2);
+    text-align: left;
+  }
+  .flight button {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    margin: 0;
+  }
+  [data-mode="story"] .flight p {
+    display: none;
+  }
+  .flight h2 {
+    font-size: 15px;
+  }
+  .flight dl {
+    flex-wrap: wrap;
+    gap: 4px 18px;
+  }
+  .flight dl > div {
+    min-width: 88px;
+  }
+  .flight dd {
+    font-size: 18px;
+  }
+  .flight dt {
+    font-size: 12px;
+  }
+  /* The picture needs the room more than a second row of numbers does. */
+  [data-mode="story"] .flight dl > div:nth-child(4) {
+    display: none;
+  }
+  .legend.plain {
+    font-size: 12px;
+  }
+  .flight p {
+    display: block;
+    font-size: 14px;
+    line-height: 1.35;
   }
   .masthead {
     gap: 4px;

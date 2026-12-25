@@ -53,7 +53,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
               : `${day} ${name} ${y}`;
         if (resolution !== 'month') small = weekday;
         if (resolution === 'minute')
-          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')}`;
+          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')} ${t.zone}`;
         if (campaign && resolution !== 'month') small += ` · ${t.day} ${campaign}`;
         if (resolution === 'month') small = atlas.eraName(locale);
       }
