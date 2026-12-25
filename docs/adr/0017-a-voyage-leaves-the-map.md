@@ -20,8 +20,8 @@ A film or an animation could show it, but nobody can correct a film.
   Sun, and that can be calculated. Where the calculated path misses the next stated point, the small difference is
   spread over the way. With an engine it follows a smooth curve through the points. Tests hold the result against
   facts that are not in the record: the height of the Sun at the landing, the distance at which the Moon pulls harder.
-- Where no source states a height, the record holds points that we worked out ourselves, and a `note` says from what. That
-  is the case for eight minutes of the return through the air. The compiler refuses a path that leads below the ground.
+- For the return through the air no measurements were recorded. The points there are read from the curves with which NASA
+  reconstructed the flight, and a `note` says so. The compiler refuses a path that leads below the ground.
 - Where Moon and Sun stood comes from JPL Horizons and lies next to the record in `sky.json`.
 - **The voyage has a canvas and a camera of its own**, above the map. It counts in kilometres from the middle of the
   Earth or of the Moon. While one flies, the map rests. Everything else stays: the clock, the timeline, stories, links.
