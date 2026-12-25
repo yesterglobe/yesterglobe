@@ -1,10 +1,12 @@
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { brotliDecompressSync } from 'node:zlib';
 import { fromCivil } from '@atlas/chronology';
 import type { AtlasStore } from '@atlas/store';
+import { Hono } from 'hono';
 import { afterAll, describe, expect, it, vi } from 'vitest';
-import { createApp } from './app.ts';
+import { createApp, sendFile } from './app.ts';
 import type { Upstream } from './upstream.ts';
 
 const folder = mkdtempSync(path.join(tmpdir(), 'atlas-api-'));
@@ -101,6 +103,21 @@ describe('api', () => {
     expect(sound.headers.get('Content-Encoding')).toBeNull();
     expect(await sound.text()).toBe('plain');
     expect((await get('/v1/assets/..%2Fatlas.db')).status).toBe(404);
+  });
+
+  it('sends text compressed to whoever can read it, and pictures as they are', async () => {
+    const files = new Hono()
+      .get('/text', (c) => sendFile(c, file, 'text/css', {}))
+      .get('/picture', (c) => sendFile(c, file, 'image/png', {}));
+    const ask = async (url: string, encoding: string) => {
+      const answer = await files.request(url, { headers: { 'Accept-Encoding': encoding } });
+      return { how: answer.headers.get('Content-Encoding'), body: await answer.arrayBuffer() };
+    };
+    const small = await ask('/text', 'gzip, br');
+    expect(small.how).toBe('br');
+    expect(String(brotliDecompressSync(new Uint8Array(small.body)))).toBe('plain');
+    expect((await ask('/text', 'gzip')).how).toBeNull();
+    expect((await ask('/picture', 'gzip, br')).how).toBeNull();
   });
 
   it('fetches only pictures that the atlas uses', async () => {
