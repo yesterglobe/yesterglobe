@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:butt-report",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der Bericht, der die Bomber entlarvt",
+    "en": "The report that exposes the bombers"
+  },
+  "summary": {
+    "de": "Ein Beamter prüft 633 Luftbilder. Das Ergebnis: Die meisten britischen Bomben fallen weit neben ihr Ziel.",
+    "en": "A civil servant checks 633 aerial photographs. The result: most British bombs fall far from their target."
+  },
+  "time": "1941-08-18",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q222099",
+    "wikipedia": {
+      "de": "Butt Report",
+      "en": "Butt Report"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Butt_Report",
+      "title": "Wikipedia (en): Butt Report"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-8.html",
+      "title": "Denis Richards, Royal Air Force 1939–1945, vol. 1: The Fight at Odds, 1953",
+      "locator": "chapter 8, German Blockade, British Bombing, night photography, mid-1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1276, 51.5033],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Besatzungen meldeten Treffer, und das Ministerium glaubte ihnen. Dann bekamen die Flugzeuge Kameras. David Bensusan-Butt, ein Mitarbeiter des Kriegskabinetts, verglich 633 Bilder mit den Berichten.\n\nVon allen Maschinen, die gestartet waren, hatten nur etwa fünf von hundert ihre Bomben nahe am Ziel abgeworfen. Nach dem Krieg zeigte sich: Fast die Hälfte der Bomben auf Südwestdeutschland war auf freies Feld gefallen.\n\nViele zweifelten nun, ob sich die teuren Bomber lohnten. Die Antwort war bessere Technik, und ein halbes Jahr später ein Befehl, der nicht mehr einzelne Fabriken nannte, sondern Städte.",
+        "en": "The crews reported hits, and the ministry believed them. Then the aircraft were given cameras. David Bensusan-Butt, who worked for the War Cabinet, compared 633 pictures with the reports.\n\nOf all the aircraft that had set out, only about five in a hundred had dropped their bombs near the target. After the war it turned out that almost half of the bombs aimed at south-west Germany had fallen in open country.\n\nMany now doubted whether the expensive bombers were worth it. The answer was better technology, and half a year later an order that no longer named single factories but cities."
+      },
+      "significance": {
+        "de": "Der Bericht führte zu genaueren Geräten und zugleich zum Krieg gegen ganze Städte.",
+        "en": "The report led to more precise equipment and at the same time to the war against whole cities."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

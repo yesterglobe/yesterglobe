@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-billancourt",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Angriff auf Renault in Paris",
+    "en": "The raid on Renault in Paris"
+  },
+  "summary": {
+    "de": "Britische Bomber greifen die Renault-Werke an, die für die Wehrmacht arbeiten. Mehr als 600 Menschen in der Nachbarschaft sterben.",
+    "en": "British bombers attack the Renault works, which produce for the Wehrmacht. More than 600 people in the neighbourhood die."
+  },
+  "time": {
+    "start": "1942-03-03",
+    "end": "1942-03-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-7.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 7, Bomber Command and the Assault on Germany, 3rd/4th March"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_France_during_World_War_II",
+      "title": "Wikipedia (en): Bombing of France during World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.2409, 48.8352],
+      "name": {
+        "de": "Boulogne-Billancourt bei Paris",
+        "en": "Boulogne-Billancourt near Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:vichy-france",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatte London nachts keine Fabriken in besetzten Ländern angreifen lassen, um befreundete Zivilisten zu schonen. Im Februar 1942 änderte die Regierung das.\n\nIn klarer Nacht flogen 235 Bomber nach Billancourt am Rand von Paris. Leuchtbomben machten es taghell. Die Werke wurden schwer getroffen, die Arbeiterviertel daneben auch. Der Angriff war zugleich eine Probe: Hier übte die Royal Air Force, was sie bald über deutschen Städten tat.\n\nInsgesamt starben in Frankreich mindestens 68.000 Menschen durch alliierte Bomben.",
+        "en": "For a long time London had not allowed night attacks on factories in occupied countries, to spare friendly civilians. In February 1942 the government changed this.\n\nOn a clear night 235 bombers flew to Billancourt on the edge of Paris. Flares made it as bright as day. The works were badly hit, and so were the workers’ districts beside them. The raid was also a rehearsal: here the Royal Air Force practised what it soon did over German cities.\n\nIn all, at least 68,000 people in France were killed by Allied bombs."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:vichy-france",
+        "low": 600,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

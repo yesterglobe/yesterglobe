@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:belfast-blitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Osternacht von Belfast",
+    "en": "The Easter raid on Belfast"
+  },
+  "summary": {
+    "de": "Belfast ist kaum geschützt, als 200 Bomber kommen. Fast 1.000 Menschen sterben. Aus dem neutralen Irland eilt die Feuerwehr zu Hilfe.",
+    "en": "Belfast is hardly protected when 200 bombers come. Almost 1,000 people die. Fire crews from neutral Ireland rush to help."
+  },
+  "time": {
+    "start": "1941-04-15",
+    "end": "1941-04-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815420",
+    "wikipedia": {
+      "de": "Belfast Blitz",
+      "en": "Belfast Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belfast_Blitz",
+      "title": "Wikipedia (en): Belfast Blitz",
+      "locator": "Easter Tuesday Blitz; Southern reaction"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "chapter 17, The Night Offensive Against British Industry and Communications"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.93, 54.5973],
+      "name": {
+        "de": "Belfast, Nordirland",
+        "en": "Belfast, Northern Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Belfast wohnten die Menschen dichter als in jeder anderen Stadt des Landes, aber es gab nur 200 öffentliche Schutzräume. Die Stadt lag am Rand der Reichweite deutscher Bomber, und Nachtjäger standen dort keine bereit.\n\nAm Abend des Osterdienstags kamen 200. Der Wasserdruck reichte nicht zum Löschen. Um Viertel nach vier Uhr morgens bat der Minister John MacDermott die irische Regierung um Hilfe. Irland war neutral. Trotzdem fuhren bis sechs Uhr 71 Feuerwehrleute mit 13 Wagen aus Dublin, Drogheda, Dundalk und Dún Laoghaire über die Grenze. In jeder Wache hatten sich alle gemeldet.\n\n220.000 Menschen flohen aus der Stadt.",
+        "en": "In Belfast people lived more closely together than in any other city of the country, but there were only 200 public shelters. The city lay at the edge of the range of German bombers, and no night fighters stood ready there.\n\nOn the evening of Easter Tuesday 200 came. The water pressure was too low to fight the fires. At a quarter past four in the morning the minister John MacDermott asked the Irish government for help. Ireland was neutral. Even so, by six o’clock 71 firemen with 13 engines from Dublin, Drogheda, Dundalk and Dún Laoghaire were driving across the border. In every station everyone had volunteered.\n\n220,000 people fled from the city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rescue workers search through the rubble of Eglington Street in Belfast, Northern Ireland after a German air raid, 7 May 1941. H9476.jpg",
+        "caption": {
+          "de": "Helfer suchen in den Trümmern der Eglington Street in Belfast, 7. Mai 1941.",
+          "en": "Rescue workers search the rubble of Eglington Street in Belfast, 7 May 1941."
+        },
+        "credit": "UK War Office, Lieutenant Bainbridge",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 987,
+        "note": {
+          "de": "Mindestzahl für diese Nacht.",
+          "en": "Minimum for this night."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

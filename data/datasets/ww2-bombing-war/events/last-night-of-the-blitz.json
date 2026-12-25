@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-night-of-the-blitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die letzte große Bombennacht in London",
+    "en": "The last great night of the Blitz"
+  },
+  "summary": {
+    "de": "In der schlimmsten Nacht für London sterben 1.436 Menschen. Dann fliegen die Bomber nach Osten, gegen die Sowjetunion.",
+    "en": "In London’s worst night 1,436 people die. Then the bombers move east, against the Soviet Union."
+  },
+  "time": {
+    "start": "1941-05-10",
+    "end": "1941-05-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "chapter 17, The Night Offensive Against British Industry and Communications"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (en): The Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1247, 51.4994],
+      "name": {
+        "de": "Westminster, London",
+        "en": "Westminster, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Luftwaffe flog 571 Einsätze gegen London, manche Besatzungen starteten zwei- oder dreimal. Mehr als 2.000 Brände brachen aus. Der Saal des Unterhauses wurde zerstört, Westminster Abbey getroffen. Ein Drittel der Straßen war nicht mehr befahrbar.\n\nIn derselben Nacht sprang Rudolf Heß, Hitlers Stellvertreter in der Partei, mit dem Fallschirm über Schottland ab. Er wollte allein über Frieden verhandeln.\n\nSechs Nächte später endeten die großen Angriffe. Deutschland brauchte die Flugzeuge für den Überfall auf die Sowjetunion.",
+        "en": "The Luftwaffe flew 571 sorties against London, and some crews took off two or three times. More than 2,000 fires broke out. The chamber of the House of Commons was destroyed, Westminster Abbey was hit. One third of the streets were impassable.\n\nDuring the same night Rudolf Hess, Hitler’s deputy in the party, parachuted down over Scotland. He wanted to negotiate peace on his own.\n\nSix nights later the great raids ended. Germany needed the aircraft for the invasion of the Soviet Union."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1436
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

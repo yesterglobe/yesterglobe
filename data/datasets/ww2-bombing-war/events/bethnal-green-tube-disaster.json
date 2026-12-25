@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bethnal-green-tube-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Unglück von Bethnal Green",
+    "en": "The Bethnal Green disaster"
+  },
+  "summary": {
+    "de": "Auf der dunklen Treppe zu einem Schutzraum in London stürzt eine Frau. 173 Menschen werden erdrückt, 62 von ihnen Kinder.",
+    "en": "On the dark stairs to a shelter in London a woman falls. 173 people are crushed, 62 of them children."
+  },
+  "time": "1943-03-03",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bethnal_Green_tube_station",
+      "title": "Wikipedia (en): Bethnal Green tube station",
+      "locator": "Wartime disaster"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0556, 51.5272],
+      "name": {
+        "de": "U-Bahnhof Bethnal Green, London",
+        "en": "Bethnal Green tube station, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Bahnhof war noch nicht fertig und diente als Schutzraum. Zwei Nächte zuvor hatten britische Bomber Berlin angegriffen. In London rechnete man mit Vergeltung.\n\nUm 20.17 Uhr heulten die Sirenen. Die Menschen gingen ruhig die dunkle Treppe hinunter. Drei Stufen vor dem Ende stürzten eine Frau und ein Kind. Andere fielen über sie, und von oben kamen immer neue nach. Fast 300 Menschen steckten fest.\n\nDie Regierung hielt die Nachricht 36 Stunden zurück. Was genau geschehen war, durfte nicht in der Zeitung stehen.",
+        "en": "The station was not yet finished and served as a shelter. Two nights earlier British bombers had attacked Berlin. London expected retaliation.\n\nAt 8.17 in the evening the sirens wailed. The people went calmly down the dark stairs. Three steps from the bottom a woman and a child fell. Others fell over them, and more and more kept coming from above. Almost 300 people were stuck.\n\nThe government held back the news for 36 hours. The papers were not allowed to print what exactly had happened."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Stairway to Heaven Memorial, Bethnal Green (Southeast View - 01).jpg",
+        "caption": {
+          "de": "Das Denkmal in Bethnal Green hat die Form der Treppe.",
+          "en": "The memorial in Bethnal Green has the shape of the staircase."
+        },
+        "credit": "Doyle of London",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 173
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

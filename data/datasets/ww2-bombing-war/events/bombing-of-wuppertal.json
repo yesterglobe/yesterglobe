@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-wuppertal",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Feuersturm von Wuppertal",
+    "en": "The firestorm of Wuppertal"
+  },
+  "summary": {
+    "de": "In einer Stunde verbrennt der Stadtteil Barmen. Etwa 3.400 Menschen sterben, mehr als bei jedem anderen Luftangriff auf Deutschland bis dahin.",
+    "en": "In one hour the district of Barmen burns down. About 3,400 people die, more than in any other air raid on Germany until then."
+  },
+  "time": {
+    "start": "1943-05-29",
+    "end": "1943-06-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1875577",
+    "wikipedia": {
+      "de": "Luftangriffe auf Wuppertal",
+      "en": "Bombing of Wuppertal in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Wuppertal",
+      "title": "Wikipedia (de): Luftangriffe auf Wuppertal"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-13.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 13, Casablanca and the Ruhr, 29th/30th May"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.199, 51.2715],
+      "name": {
+        "de": "Wuppertal",
+        "en": "Wuppertal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wuppertal liegt in einem langen, engen Tal, oft unter einer Dunstglocke. Bis zum Mai 1943 war die Stadt von großen Angriffen verschont geblieben.\n\nAm Samstagabend, dem 29. Mai, starteten 719 Flugzeuge. Die Feuerwehr war am Wochenende schwach besetzt. In Barmen wuchsen die Brände zu einem Feuersturm zusammen, einem einzigen Feuer, das von allen Seiten Luft ansaugt. 118.000 Menschen verloren ihr Zuhause.\n\nVier Wochen später, in der Nacht zum 25. Juni, traf es den Stadtteil Elberfeld. Dort starben 1.900 Menschen.",
+        "en": "Wuppertal lies in a long, narrow valley, often under a layer of haze. Until May 1943 the city had been spared from great raids.\n\nOn the evening of Saturday, 29 May, 719 aircraft took off. At the weekend the fire brigade was short of men. In Barmen the fires grew together into a firestorm, one single fire that sucks in air from all sides. 118,000 people lost their homes.\n\nFour weeks later, during the night to 25 June, the district of Elberfeld was hit. 1,900 people died there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Eine Frau sucht nach ihren Angehörigen nach dem Luftangriff auf Wuppertal-Elberfeld.jpg",
+        "caption": {
+          "de": "Wuppertal, 1943: Eine Frau schreibt eine Nachricht für ihre Angehörigen an eine Tür.",
+          "en": "Wuppertal, 1943: a woman writes a message to her relatives on a door."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Barmer Bahnhof nach dem Luftangriff auf Barmen 1943.jpg",
+        "caption": {
+          "de": "Der Bahnhof von Wuppertal-Barmen nach dem Angriff vom Mai 1943.",
+          "en": "The station of Wuppertal-Barmen after the raid of May 1943."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 5280,
+        "confidence": "approximate",
+        "note": {
+          "de": "3.380 Tote am 30. Mai und 1.900 am 25. Juni.",
+          "en": "3,380 dead on 30 May and 1,900 on 25 June."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-ruhr"
+      }
+    ]
+  }
+}

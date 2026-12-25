@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raf-battle-of-berlin",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Winter der Bomben über Berlin",
+    "en": "The winter of bombs over Berlin"
+  },
+  "summary": {
+    "de": "16-mal greift die Royal Air Force in vier Monaten Berlin an. Tausende sterben, Hunderttausende verlieren ihr Zuhause. Der Krieg endet nicht.",
+    "en": "The Royal Air Force attacks Berlin 16 times in four months. Thousands die, hundreds of thousands lose their homes. The war does not end."
+  },
+  "time": {
+    "start": "1943-11-18",
+    "end": "1944-03-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q708426",
+    "wikipedia": {
+      "en": "Battle of Berlin (RAF campaign)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin_(RAF_campaign)",
+      "title": "Wikipedia (en): Battle of Berlin (RAF campaign)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kaiser_Wilhelm_Memorial_Church",
+      "title": "Wikipedia (en): Kaiser Wilhelm Memorial Church"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-III/UK-RAF-III-1.html",
+      "title": "Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 3: The Fight Is Won, 1954",
+      "locator": "chapter 1, Pointblank and Area Attacks"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.335, 52.505],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Harris versprach Churchill: Wenn die Amerikaner mitmachten, könne man Berlin von einem Ende zum anderen zerstören, und Deutschland werde den Krieg verlieren. Die Amerikaner machten nicht mit.\n\nAm schlimmsten war die Nacht zum 23. November. In Tiergarten, Charlottenburg und Schöneberg starben 2.000 Menschen, 175.000 wurden obdachlos. Auch die Kaiser-Wilhelm-Gedächtniskirche wurde schwer getroffen. Ihr zerstörter Turm steht heute noch.\n\nBerlin war groß, hatte breite Straßen und lag weit weg. Die Briten verloren hier etwa 500 Bomber, 2.690 Flieger starben. Die Stadt arbeitete weiter.",
+        "en": "Harris promised Churchill: if the Americans joined in, Berlin could be wrecked from end to end, and Germany would lose the war. The Americans did not join in.\n\nThe worst was the night to 23 November. In Tiergarten, Charlottenburg and Schöneberg 2,000 people died and 175,000 lost their homes. The Kaiser Wilhelm Memorial Church was badly hit as well. Its broken tower still stands today.\n\nBerlin was large, had wide streets and lay far away. The British lost about 500 bombers here, and 2,690 airmen died. The city went on working."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gedächtniskirche1.JPG",
+        "caption": {
+          "de": "Die Ruine der Kaiser-Wilhelm-Gedächtniskirche in Berlin blieb als Mahnmal stehen.",
+          "en": "The ruin of the Kaiser Wilhelm Memorial Church in Berlin was kept as a memorial."
+        },
+        "credit": "GerardM",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 2690,
+        "note": {
+          "de": "Flieger.",
+          "en": "Airmen."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 4000,
+        "high": 9700,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Vermisste in Berlin, je nach Quelle.",
+          "en": "Dead and missing in Berlin, depending on the source."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

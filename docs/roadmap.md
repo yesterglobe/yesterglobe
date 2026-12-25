@@ -21,8 +21,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       first: what exists, what historians need, what it would bring to everyone else
 - [ ] **The rest of the Second World War**, campaign by campaign. Done: the war in Europe and North Africa from
       the invasion of Poland to the surrender and the trial of Nuremberg, and the war in the Pacific from Pearl
-      Harbor to Tokyo Bay. The Holocaust has a story of its own, from the first law of 1933 until today. Next:
-      the bombing war and the Atlantic. The land that partisans held in the mountains of Bosnia, Greece and
+      Harbor to Tokyo Bay. The Holocaust has a story of its own, from the first law of 1933 until today, and so
+      has the bombing of cities, from Guernica to Potsdam. Next: the Atlantic. The land that partisans held in the mountains of Bosnia, Greece and
       northern Italy is still missing on the map. China has a front by day only for 1944.
       Before that the yearly borders show the land that Japan held there only roughly
 - [ ] **The history of the Americas**. Told in four parts until 1877: before and after Columbus until 1600, the

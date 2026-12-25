@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:north-strand-bombing",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf das neutrale Dublin",
+    "en": "Bombs on neutral Dublin"
+  },
+  "summary": {
+    "de": "Vier deutsche Bomben fallen auf die Hauptstadt des neutralen Irland. 28 Menschen sterben im Viertel North Strand.",
+    "en": "Four German bombs fall on the capital of neutral Ireland. 28 people die in the North Strand district."
+  },
+  "time": "1941-05-31",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4940694",
+    "wikipedia": {
+      "en": "Bombing of Dublin in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Dublin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Dublin in World War II",
+      "locator": "North Strand"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.244, 53.356],
+      "name": {
+        "de": "North Strand, Dublin",
+        "en": "North Strand, Dublin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Irland hatte sich aus dem Krieg herausgehalten. Am frühen Morgen des 31. Mai flogen viele deutsche Maschinen über Dublin. Scheinwerfer suchten sie. Vier Bomben fielen, die schlimmste auf Wohnhäuser in North Strand.\n\nDeutschland entschuldigte sich. Wahrscheinlich hatte sich die Besatzung verflogen und Dublin mit Belfast verwechselt. Bis 1958 zahlte die Bundesrepublik 327.000 Pfund Entschädigung.",
+        "en": "Ireland had kept out of the war. In the early morning of 31 May many German aircraft flew over Dublin. Searchlights looked for them. Four bombs fell, the worst on houses in North Strand.\n\nGermany apologised. The crew had probably lost its way and mistaken Dublin for Belfast. By 1958 West Germany had paid £327,000 in compensation."
+      },
+      "note": {
+        "de": "Sicher geklärt ist die Ursache nicht.",
+        "en": "The cause has never been settled for certain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "North Strand Bombing Memorial2.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Toten von North Strand in Dublin.",
+          "en": "The memorial to the dead of North Strand in Dublin."
+        },
+        "credit": "UtDicitur",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 28
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-tallinn",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Märznacht von Tallinn",
+    "en": "The March night of Tallinn"
+  },
+  "summary": {
+    "de": "Sowjetische Bomber greifen die besetzte Hauptstadt Estlands an. Mehr als 750 Menschen sterben, Tausende stehen im Winter ohne Dach da.",
+    "en": "Soviet bombers attack the occupied capital of Estonia. More than 750 people die, thousands are left without a roof in winter."
+  },
+  "time": {
+    "start": "1944-03-09",
+    "end": "1944-03-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2364542",
+    "wikipedia": {
+      "en": "Bombing of Tallinn in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Tallinn_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Tallinn in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.743, 59.435],
+      "name": {
+        "de": "Tallinn",
+        "en": "Tallinn"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An der Grenze Estlands kämpften die Rote Armee und die Wehrmacht um Narva. Tallinn war für die Deutschen ein wichtiger Hafen.\n\nAm Abend des 9. März warfen 300 Flugzeuge mehr als 3.000 Bomben ab, und mitten in der Nacht kamen sie wieder. Der Bürgermeister hatte die Menschen eine Woche zuvor aufgefordert, die Stadt zu verlassen. Aber nur wenige waren gegangen. Unter den Toten waren 586 Zivilisten und 121 Kriegsgefangene.",
+        "en": "On the border of Estonia the Red Army and the Wehrmacht were fighting for Narva. For the Germans Tallinn was an important port.\n\nOn the evening of 9 March 300 aircraft dropped more than 3,000 bombs, and in the middle of the night they came again. A week earlier the mayor had called on the people to leave the city. But only a few had gone. Among the dead were 586 civilians and 121 prisoners of war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "TLA 1465 1 973 Varemetes Harju tänav, vasakul Kuld Lõvi varemed 1944.jpg",
+        "caption": {
+          "de": "Menschen vor den Ruinen der Harju-Straße in Tallinn, 1944.",
+          "en": "People in front of the ruins of Harju Street in Tallinn, 1944."
+        },
+        "credit": "Tallinn City Archives",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 757
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

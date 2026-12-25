@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-plymouth",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Plymouth brennt",
+    "en": "Plymouth burns"
+  },
+  "summary": {
+    "de": "Im Frühjahr 1941 zerstören deutsche Bomber die Mitte der Hafenstadt. Jeden Abend ziehen Tausende zum Schlafen aufs Land.",
+    "en": "In the spring of 1941 German bombers destroy the centre of the port city. Every evening thousands go out to the country to sleep."
+  },
+  "time": {
+    "start": "1941-03-20",
+    "end": "1941-04-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7205768",
+    "wikipedia": {
+      "en": "Plymouth Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Plymouth_Blitz",
+      "title": "Wikipedia (en): Plymouth Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.1427, 50.3755],
+      "name": {
+        "de": "Plymouth, England",
+        "en": "Plymouth, England"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Plymouth liegt die größte Werft der britischen Marine. Die schwersten Angriffe kamen im März und April 1941. Getroffen wurden vor allem die Einkaufsstraßen und die Wohnviertel.\n\nIn der Nacht zum 23. April schlug eine Bombe in den Schutzraum am Portland Square ein. Mindestens 71 Menschen starben. Aus Angst vor der nächsten Nacht verließen Tausende abends die Stadt. Im ganzen Krieg gab es hier 59 Angriffe.\n\nNach dem Krieg wurde die Innenstadt nicht wieder aufgebaut, wie sie war, sondern ganz neu geplant.",
+        "en": "Plymouth is home to the largest dockyard of the British navy. The heaviest raids came in March and April 1941. Above all the shopping streets and the residential districts were hit.\n\nDuring the night of 22 to 23 April a bomb struck the shelter at Portland Square. At least 71 people died. For fear of the next night thousands left the city in the evenings. In the whole war there were 59 raids here.\n\nAfter the war the city centre was not rebuilt as it had been but planned completely anew."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Winston Churchill is cheered by workers during a visit to bomb-damaged Plymouth, 2 May 1941. H9265.jpg",
+        "caption": {
+          "de": "Churchill besucht das zerstörte Plymouth, 2. Mai 1941.",
+          "en": "Churchill visits bombed Plymouth, 2 May 1941."
+        },
+        "credit": "UK War Office, Captain Horton",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Shopping in Plymouth, England after WWII bombing, May, 1943.jpg",
+        "caption": {
+          "de": "Einkaufen zwischen Ruinen: Marktstände in Plymouth, Mai 1943.",
+          "en": "Shopping among ruins: market stalls in Plymouth, May 1943."
+        },
+        "credit": "UK Ministry of Information",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1174,
+        "note": {
+          "de": "Tote Zivilisten in Plymouth im ganzen Krieg, Mindestzahl.",
+          "en": "Civilians killed in Plymouth in the whole war, minimum."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

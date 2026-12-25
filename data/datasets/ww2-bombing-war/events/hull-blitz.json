@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:hull-blitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Zwei Nächte in Hull",
+    "en": "Two nights in Hull"
+  },
+  "summary": {
+    "de": "Hull ist leicht zu finden und wird immer wieder getroffen. Am Ende des Krieges sind 95 von 100 Häusern beschädigt.",
+    "en": "Hull is easy to find and is hit again and again. At the end of the war 95 out of 100 houses are damaged."
+  },
+  "time": {
+    "start": "1941-05-07",
+    "end": "1941-05-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12060593",
+    "wikipedia": {
+      "en": "Hull Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hull_Blitz",
+      "title": "Wikipedia (en): Hull Blitz"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Blitz",
+      "title": "Wikipedia (en): The Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.3367, 53.7443],
+      "name": {
+        "de": "Kingston upon Hull",
+        "en": "Kingston upon Hull"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hull liegt an einer breiten Flussmündung an der Nordsee. Bomber, die ihr eigentliches Ziel nicht fanden, warfen ihre Last oft hier ab.\n\nIn den Nächten zum 8. und 9. Mai 1941 brannte die Innenstadt, Kaufhäuser und Speicher am Fluss fielen zusammen. Knapp 400 Menschen starben. Von etwa 320.000 Einwohnern wurden im Lauf des Krieges 152.000 obdachlos. Trotzdem arbeitete der Hafen den ganzen Krieg weiter.",
+        "en": "Hull lies on a wide river mouth on the North Sea. Bombers that could not find their real target often dropped their load here.\n\nDuring the nights to 8 and 9 May 1941 the city centre burned, and department stores and riverside warehouses collapsed. Just under 400 people died. Of about 320,000 inhabitants 152,000 were made homeless in the course of the war. Even so the port kept working throughout the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The British Army in the United Kingdom 1939-45 H11954.jpg",
+        "caption": {
+          "de": "Soldaten räumen Trümmer in Hull.",
+          "en": "Soldiers clear rubble in Hull."
+        },
+        "credit": "UK War Office, Captain Console",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "high": 400,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "of": "state:united-kingdom",
+        "best": 152000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Obdachlose im ganzen Krieg.",
+          "en": "People made homeless in the whole war."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

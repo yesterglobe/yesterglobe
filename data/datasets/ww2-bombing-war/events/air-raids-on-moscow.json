@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:air-raids-on-moscow",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Moskau",
+    "en": "Bombs on Moscow"
+  },
+  "summary": {
+    "de": "Einen Monat nach dem Überfall greift die Luftwaffe Moskau an. Die Menschen schlafen in den Bahnhöfen der Metro.",
+    "en": "One month after the invasion the Luftwaffe attacks Moscow. The people sleep in the stations of the metro."
+  },
+  "time": {
+    "start": "1941-07-21",
+    "end": "1941-08-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://ru.wikipedia.org/wiki/Бомбардировки_Москвы_в_1941_году",
+      "title": "Wikipedia (ru): Бомбардировки Москвы в 1941 году"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_bombing_during_World_War_II",
+      "title": "Wikipedia (en): Strategic bombing during World War II",
+      "locator": "Soviet strategic bombing"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.6176, 55.752],
+      "name": {
+        "de": "Moskau",
+        "en": "Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der ersten Nacht kamen 220 Flugzeuge in vier Gruppen, fünf Stunden lang. Moskau war vorbereitet. Um die Stadt standen viele Geschütze und Scheinwerfer, und nachgebaute Flugplätze und Fabriken lenkten die Angreifer ab.\n\nAm Abend standen die Menschen Schlange vor den Bahnhöfen der Metro. In den abgestellten Wagen durften Mütter mit kleinen Kindern schlafen. Auch dort war man nicht immer sicher: Eine Bombe durchschlug einen Tunnel am Arbat.\n\nIn einem Monat starben 736 Menschen. Als Antwort flogen sowjetische Bomber nach Berlin.",
+        "en": "On the first night 220 aircraft came in four groups, for five hours. Moscow was prepared. Many guns and searchlights stood around the city, and dummy airfields and factories drew the attackers away.\n\nIn the evening people queued outside the metro stations. Mothers with small children were allowed to sleep in the parked carriages. Even there people were not always safe: a bomb broke through a tunnel at the Arbat.\n\nIn one month 736 people died. In reply Soviet bombers flew to Berlin."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ночной бой в небе Москвы.jpg",
+        "caption": {
+          "de": "Scheinwerfer und Leuchtspuren über dem Kreml.",
+          "en": "Searchlights and tracers above the Kremlin."
+        },
+        "credit": "Mil.ru",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "RIAN archive 403 Antiaircraft balloons in Moscow.jpg",
+        "caption": {
+          "de": "Ballons gegen Tiefflieger in Moskau, November 1941.",
+          "en": "Barrage balloons in Moscow, November 1941."
+        },
+        "credit": "RIA Novosti archive / Oleg Knorring",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:soviet-union",
+        "best": 736,
+        "note": {
+          "de": "Tote vom 22. Juli bis 22. August 1941.",
+          "en": "Dead from 22 July to 22 August 1941."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

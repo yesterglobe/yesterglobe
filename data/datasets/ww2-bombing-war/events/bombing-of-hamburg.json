@@ -1,0 +1,131 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-hamburg",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Feuersturm von Hamburg",
+    "en": "The firestorm of Hamburg"
+  },
+  "summary": {
+    "de": "Zehn Tage lang greifen Briten nachts und Amerikaner am Tag an. In einer einzigen Nacht sterben mehr als 18.000 Menschen, im Ganzen etwa 35.000.",
+    "en": "For ten days the British attack by night and the Americans by day. In a single night more than 18,000 people die, in all about 35,000."
+  },
+  "time": {
+    "start": "1943-07-24",
+    "end": "1943-08-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q316868",
+    "wikipedia": {
+      "de": "Operation Gomorrha",
+      "en": "Bombing of Hamburg in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Operation_Gomorrha",
+      "title": "Wikipedia (de): Operation Gomorrha"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Hamburg_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Hamburg in World War II"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-III/UK-RAF-III-1.html",
+      "title": "Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 3: The Fight Is Won, 1954",
+      "locator": "chapter 1, Pointblank and Area Attacks, 27th/28th July"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.03, 53.554],
+      "name": {
+        "de": "Hamburg",
+        "en": "Hamburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zum ersten Mal warfen die Bomber Streifen aus Alufolie ab. Auf dem deutschen Radar sah jedes Bündel wie ein Flugzeug aus, die Abwehr war blind.\n\nDie Nacht zum 28. Juli war heiß und trocken. In Hammerbrook, Hamm und Borgfelde, wo vor allem Arbeiterfamilien lebten, wuchsen die Brände in weniger als einer halben Stunde zu einem Feuersturm zusammen. Die Luft raste durch die Straßen und riss Menschen ins Feuer. In den Kellern erstickten viele an giftigem Rauch.\n\nEtwa 900.000 Menschen flohen aus der Stadt. Tausende Häftlinge aus Konzentrationslagern mussten Leichen bergen und Trümmer räumen. Viele von ihnen starben dabei.",
+        "en": "For the first time the bombers dropped strips of metal foil. On German radar each bundle looked like an aircraft, and the defences were blind.\n\nThe night to 28 July was hot and dry. In Hammerbrook, Hamm and Borgfelde, where mostly working families lived, the fires grew together into a firestorm in less than half an hour. The air raced through the streets and pulled people into the fire. In the cellars many suffocated in poisonous smoke.\n\nAbout 900,000 people fled the city. Thousands of concentration-camp prisoners had to recover bodies and clear rubble. Many of them died doing so."
+      },
+      "significance": {
+        "de": "Kein Luftangriff in Europa hatte bis dahin so viele Menschen getötet. Rüstungsminister Speer sagte Hitler, sechs weitere solche Schläge könnten die Rüstung zum Stillstand bringen. So oft gelang es den Bombern nicht.",
+        "en": "No air raid in Europe had killed so many people before. The armaments minister Speer told Hitler that six more such blows could bring arms production to a halt. The bombers did not manage it that often."
+      },
+      "note": {
+        "de": "Die Schätzungen reichen von 34.000 bis 40.000 Toten.",
+        "en": "Estimates range from 34,000 to 40,000 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Royal Air Force Bomber Command, 1942-1945. CL3400.jpg",
+        "caption": {
+          "de": "Leere Mauern in Hamburg-Eilbek, nach Kriegsende aus der Luft. Hier wütete der Feuersturm.",
+          "en": "Empty walls in Hamburg-Eilbek, from the air after the end of the war. The firestorm raged here."
+        },
+        "credit": "Royal Air Force, J. Dowd",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-H26796, Hamburg, Zerstörungen nach britischem Luftangriff.jpg",
+        "caption": {
+          "de": "Helfer suchen in Hamburg nach Verschütteten.",
+          "en": "Rescuers search for buried people in Hamburg."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Mahnmal für die Opfer des Feuersturms Hamburg.nnw.jpg",
+        "caption": {
+          "de": "Ein Mahnmal in Hamburg für die Toten des Feuersturms.",
+          "en": "A memorial in Hamburg to the dead of the firestorm."
+        },
+        "credit": "NordNordWest",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 34000,
+        "high": 40000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 900000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

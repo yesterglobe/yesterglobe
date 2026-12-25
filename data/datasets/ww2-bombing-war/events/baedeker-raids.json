@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:baedeker-raids",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben nach dem Reiseführer",
+    "en": "Bombs by the guidebook"
+  },
+  "summary": {
+    "de": "Als Rache für Lübeck greift die Luftwaffe schöne alte Städte in England an: Exeter, Bath, Norwich, York und Canterbury.",
+    "en": "In revenge for Lübeck the Luftwaffe attacks beautiful old towns in England: Exeter, Bath, Norwich, York and Canterbury."
+  },
+  "time": {
+    "start": "1942-04-23",
+    "end": "1942-05-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q669528",
+    "wikipedia": {
+      "de": "Baedeker Blitz",
+      "en": "Baedeker Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Baedeker_Blitz",
+      "title": "Wikipedia (en): Baedeker Blitz"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-20.html",
+      "title": "Basil Collier, The Defence of the United Kingdom, 1957",
+      "locator": "chapter 20, The Dwindling Threat"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.5275, 50.7236],
+      "name": {
+        "de": "Exeter und andere Städte in England",
+        "en": "Exeter and other towns in England"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hitler wollte Angriffe, die das Leben der Zivilisten treffen. Ein Sprecher des Auswärtigen Amts soll gesagt haben, man werde jedes Gebäude bombardieren, das im Reiseführer Baedeker drei Sterne habe. Danach hießen die Angriffe auf beiden Seiten.\n\nAm schlimmsten war es in Bath mit etwa 400 Opfern und in Exeter in der Nacht zum 4. Mai. In York traf es das alte Rathaus, in Bath die Assembly Rooms. Die großen Kathedralen blieben fast alle stehen. Insgesamt starben 1.637 Zivilisten.\n\nMilitärisch brachte es nichts. Die Luftwaffe verlor Flugzeuge und Besatzungen, die sie nicht ersetzen konnte.",
+        "en": "Hitler wanted raids that would hit the lives of civilians. A spokesman of the German Foreign Office is reported to have said that they would bomb every building with three stars in the Baedeker guidebook. Both sides named the raids after it.\n\nThe worst were Bath with some 400 casualties and Exeter during the night to 4 May. In York the old Guildhall was hit, in Bath the Assembly Rooms. Almost all of the great cathedrals stayed standing. In all 1,637 civilians died.\n\nIn military terms it achieved nothing. The Luftwaffe lost aircraft and crews that it could not replace."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Exeter after bombings.png",
+        "caption": {
+          "de": "Exeter nach den Angriffen von 1942.",
+          "en": "Exeter after the raids of 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1637
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

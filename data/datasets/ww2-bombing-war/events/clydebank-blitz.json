@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:clydebank-blitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Zwei Nächte in Clydebank",
+    "en": "Two nights in Clydebank"
+  },
+  "summary": {
+    "de": "Von 12.000 Häusern der schottischen Werftstadt bleiben acht unbeschädigt. 35.000 Menschen verlieren ihr Zuhause.",
+    "en": "Of 12,000 houses in the Scottish shipbuilding town, eight remain undamaged. 35,000 people lose their homes."
+  },
+  "time": {
+    "start": "1941-03-13",
+    "end": "1941-03-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5137071",
+    "wikipedia": {
+      "de": "Bombardierung von Clydebank 1941",
+      "en": "Clydebank Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Clydebank_Blitz",
+      "title": "Wikipedia (en): Clydebank Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.4006, 55.8997],
+      "name": {
+        "de": "Clydebank, Schottland",
+        "en": "Clydebank, Scotland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Clydebank lag die Werft von John Brown, dazu Fabriken für Munition und das Werk von Singer. In zwei Nächten kamen 439 deutsche Bomber. Sie warfen 272 Tonnen Sprengbomben und mehr als 1.650 Behälter mit Brandbomben ab.\n\nDie Häuser der Arbeiter standen dicht an den Werken. 4.000 wurden ganz zerstört, 4.500 schwer beschädigt. In keinem anderen Ort Schottlands gab es im Krieg so große Zerstörungen und so viele tote Zivilisten.",
+        "en": "Clydebank was home to the John Brown shipyard, munitions works and the Singer factory. In two nights 439 German bombers came. They dropped 272 tonnes of high explosive and more than 1,650 containers of incendiaries.\n\nThe workers’ houses stood close to the works. 4,000 were completely destroyed, 4,500 badly damaged. Nowhere else in Scotland did the war cause such destruction and so many civilian dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Clydebank Blitz Memorial, detail - geograph.org.uk - 3920892.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Toten von Clydebank.",
+          "en": "The memorial to the dead of Clydebank."
+        },
+        "credit": "Lairich Rig",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1200,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-raf-raid-on-the-ruhr",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die ersten britischen Bomben auf das Ruhrgebiet",
+    "en": "The first British bombs on the Ruhr"
+  },
+  "summary": {
+    "de": "Einen Tag nach dem Angriff auf Rotterdam erlaubt London Angriffe östlich des Rheins. 99 Bomber fliegen nachts ins Ruhrgebiet.",
+    "en": "One day after the bombing of Rotterdam, London allows attacks east of the Rhine. 99 bombers fly to the Ruhr by night."
+  },
+  "time": {
+    "start": "1940-05-15",
+    "end": "1940-05-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_das_Ruhrgebiet",
+      "title": "Wikipedia (de): Luftangriffe auf das Ruhrgebiet",
+      "locator": "Beginn des strategischen Bombenkriegs"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_bombing_during_World_War_II",
+      "title": "Wikipedia (en): Strategic bombing during World War II",
+      "locator": "Allied response"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.96, 51.53],
+      "name": {
+        "de": "Ruhrgebiet",
+        "en": "The Ruhr"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis zum Mai 1940 hatten beide Seiten gezögert, Ziele tief im Land des Gegners anzugreifen. Dann brannte am 14. Mai Rotterdam.\n\nAm Tag darauf gab das britische Kriegskabinett Angriffe östlich des Rheins frei. In der Nacht flogen 99 Flugzeuge ins Ruhrgebiet. Sie sollten vor allem die Werke treffen, in denen Deutschland Benzin aus Kohle machte: in Gelsenkirchen, Bottrop, Dortmund und anderen Städten. Von da an kamen britische Bomber fünf Jahre lang immer wieder.",
+        "en": "Until May 1940 both sides had hesitated to attack targets deep inside the enemy’s country. Then, on 14 May, Rotterdam burned.\n\nThe next day the British War Cabinet allowed attacks east of the Rhine. During the night 99 aircraft flew to the Ruhr. They were meant above all to hit the plants where Germany made petrol from coal: in Gelsenkirchen, Bottrop, Dortmund and other cities. From then on British bombers kept coming back for five years."
+      },
+      "significance": {
+        "de": "Mit dieser Nacht begann der britische Bombenkrieg gegen das Innere Deutschlands.",
+        "en": "This night began the British bombing war against the interior of Germany."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

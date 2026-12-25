@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:tunnel-disaster-in-chongqing",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Toten im Tunnel von Chongqing",
+    "en": "The dead in the tunnel of Chongqing"
+  },
+  "summary": {
+    "de": "Während japanischer Angriffe drängen Tausende in einen Tunnel ohne Lüftung. Die Tore bleiben verschlossen, viele ersticken.",
+    "en": "During Japanese raids thousands crowd into a tunnel without ventilation. The gates stay locked, and many suffocate."
+  },
+  "time": "1941-06-05",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://zh.wikipedia.org/wiki/重庆隧道惨案",
+      "title": "Wikipedia (zh): 重庆隧道惨案",
+      "locator": "惨案经过; 遇难者人数"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.572, 29.553],
+      "name": {
+        "de": "Tunnel im Zentrum von Chongqing",
+        "en": "Tunnel in the centre of Chongqing"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend kamen japanische Bomber in drei Wellen über Chongqing, stundenlang. In den großen Tunnel im Zentrum passten nicht annähernd so viele Menschen, wie hineinliefen. Er war zwei Meter breit und zwei Meter hoch, mit wenigen Öllampen und ohne Lüftung.\n\nDie Luft wurde knapp, die Lampen gingen aus. Die Menschen wollten hinaus. Die Wachen hatten aber den Befehl, die Tore bis zur Entwarnung geschlossen zu halten. Vor den Ausgängen stürzten die Leute übereinander. Sie erstickten oder wurden erdrückt.\n\nDie Regierung bestrafte Verantwortliche und ließ Lüftungen einbauen.",
+        "en": "In the evening Japanese bombers came over Chongqing in three waves, for hours. Far more people ran into the great tunnel in the centre than it could hold. It was two metres wide and two metres high, with a few oil lamps and no ventilation.\n\nThe air ran short and the lamps went out. The people wanted to get out. But the guards had orders to keep the gates closed until the all-clear. In front of the exits people fell over one another. They suffocated or were crushed.\n\nThe government punished those responsible and had ventilation installed."
+      },
+      "note": {
+        "de": "Eine Kommission der Regierung kam auf 992 Tote. Andere Angaben reichen von 461 bis fast 10.000.",
+        "en": "A government commission arrived at 992 dead. Other figures range from 461 to almost 10,000."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:china",
+        "low": 461,
+        "best": 992,
+        "high": 10000,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-of-chongqing"
+      }
+    ]
+  }
+}

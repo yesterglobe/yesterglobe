@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-magdeburg",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die dritte Zerstörung Magdeburgs",
+    "en": "The third destruction of Magdeburg"
+  },
+  "summary": {
+    "de": "Die Rote Armee und die Westmächte stehen vor Deutschland. Trotzdem brennt in einer Nacht fast die ganze Innenstadt von Magdeburg.",
+    "en": "The Red Army and the Western powers stand at Germany’s borders. Yet in one night almost the whole centre of Magdeburg burns."
+  },
+  "time": "1945-01-16",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Magdeburg_am_16._Januar_1945",
+      "title": "Wikipedia (de): Luftangriff auf Magdeburg am 16. Januar 1945"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.6365, 52.129],
+      "name": {
+        "de": "Magdeburg",
+        "en": "Magdeburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1207 hatte ein großer Brand Magdeburg zerstört, 1631 ein kaiserliches Heer im Dreißigjährigen Krieg. Nun taten es britische Bomber in einer Nacht.\n\nMagdeburg hatte Panzerwerke, eine Fabrik für Treibstoff und einen großen Hafen. Doch das Feuer verbrannte vor allem die Innenstadt. 5.000 bis 6.000 Menschen starben, mehr als 200.000 verloren ihr Zuhause.",
+        "en": "In 1207 a great fire had destroyed Magdeburg, in 1631 an imperial army in the Thirty Years’ War. Now British bombers did it in one night.\n\nMagdeburg had tank works, a fuel plant and a large port. But the fire burned mainly the city centre. 5,000 to 6,000 people died, and more than 200,000 lost their homes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-14025-0001, Magdeburg, Rathaus, Kirche, Ruinen.jpg",
+        "caption": {
+          "de": "Rund um das Rathaus von Magdeburg, 1952. Sieben Jahre nach dem Krieg werden noch Trümmer geräumt.",
+          "en": "Around the town hall of Magdeburg, 1952. Seven years after the war rubble is still being cleared."
+        },
+        "credit": "Rösener / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 5000,
+        "high": 6000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

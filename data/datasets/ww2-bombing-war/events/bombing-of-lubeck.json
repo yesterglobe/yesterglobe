@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-lubeck",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Palmsonntag in Lübeck",
+    "en": "Palm Sunday in Lübeck"
+  },
+  "summary": {
+    "de": "Lübeck wird ausgewählt, weil es leicht brennt. In einer hellen Nacht zerstören 234 Bomber einen großen Teil der alten Stadt.",
+    "en": "Lübeck is chosen because it burns easily. On a bright night 234 bombers destroy a large part of the old city."
+  },
+  "time": {
+    "start": "1942-03-28",
+    "end": "1942-03-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q471625",
+    "wikipedia": {
+      "de": "Luftangriff auf Lübeck am 29. März 1942",
+      "en": "Bombing of Lübeck in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-7.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 7, Bomber Command and the Assault on Germany, 28th/29th March"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Lübeck_am_29._März_1942",
+      "title": "Wikipedia (de): Luftangriff auf Lübeck am 29. März 1942"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Lübeck_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Lübeck in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.6866, 53.8655],
+      "name": {
+        "de": "Lübeck",
+        "en": "Lübeck"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für Lübeck sprachen aus Sicht der Planer drei Dinge: viele alte Häuser aus Holz, wenig Abwehr und ein Hafen, der bald eisfrei war.\n\nMondlicht lag auf dem Wasser rund um die Altstadt. Die Bomber kamen niedrig, fast die Hälfte ihrer Last waren Brandbomben. Drei der großen Kirchen brannten, darunter der Dom. 320 Menschen starben nach Angaben der Polizei, mehr als 15.000 verloren ihr Zuhause.\n\nDie Glocken der Marienkirche stürzten in den Turm. Sie liegen bis heute zerbrochen auf dem Boden, als Mahnung zum Frieden.",
+        "en": "From the planners’ point of view three things spoke for Lübeck: many old wooden houses, few defences and a port that would soon be free of ice.\n\nMoonlight lay on the water around the old city. The bombers came in low, and almost half of their load was incendiaries. Three of the great churches burned, among them the cathedral. According to the police 320 people died, and more than 15,000 lost their homes.\n\nThe bells of St Mary’s crashed down inside the tower. They still lie broken on the floor today, as a call for peace."
+      },
+      "significance": {
+        "de": "Lübeck war der erste große Erfolg der neuen Taktik. Hitler befahl daraufhin Angriffe auf alte Städte in England.",
+        "en": "Lübeck was the first great success of the new tactics. Hitler then ordered raids on old towns in England."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1977-047-16, Lübeck, brennender Dom nach Luftangriff.jpg",
+        "caption": {
+          "de": "Der Lübecker Dom brennt, März 1942.",
+          "en": "Lübeck Cathedral on fire, March 1942."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Germany Luebeck St Mary melted bells.jpg",
+        "caption": {
+          "de": "Die herabgestürzten Glocken der Marienkirche liegen bis heute dort, wo sie aufschlugen.",
+          "en": "The fallen bells of St Mary’s still lie where they hit the ground."
+        },
+        "credit": "Arnoldius",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 320
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

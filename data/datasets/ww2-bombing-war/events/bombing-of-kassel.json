@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-kassel",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Keller von Kassel",
+    "en": "The cellars of Kassel"
+  },
+  "summary": {
+    "de": "In 22 Minuten geht die Altstadt von Kassel in Flammen auf. 7.000 bis 10.000 Menschen sterben, viele ersticken in ihren Kellern.",
+    "en": "In 22 minutes the old town of Kassel goes up in flames. 7,000 to 10,000 people die, many of them suffocate in their cellars."
+  },
+  "time": {
+    "start": "1943-10-22",
+    "end": "1943-10-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q870124",
+    "wikipedia": {
+      "de": "Luftangriff auf Kassel am 22. Oktober 1943",
+      "en": "Bombing of Kassel in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Kassel_am_22._Oktober_1943",
+      "title": "Wikipedia (de): Luftangriff auf Kassel am 22. Oktober 1943"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Kassel_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Kassel in World War II",
+      "locator": "22/23 October 1943"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.499, 51.315],
+      "name": {
+        "de": "Kassel",
+        "en": "Kassel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Kassel baute die Firma Henschel Lokomotiven und Panzer. Bekannt war die Stadt auch für ihre engen Gassen mit Fachwerkhäusern. Gerade die machten sie zum Ziel: Holz brennt.\n\nDie Bomber täuschten zuerst einen Angriff auf Frankfurt vor. Als in Kassel die Sirenen heulten, war es spät. Viele Keller der Altstadt waren durch Durchbrüche verbunden, damit man fliehen konnte. Doch durch dieselben Gänge zog der giftige Rauch. Weil die Leitungen zerstört waren, konnte niemand Entwarnung geben, und viele blieben zu lange unten.",
+        "en": "In Kassel the Henschel company built locomotives and tanks. The city was also known for its narrow lanes with timber-framed houses. These were just what made it a target: wood burns.\n\nThe bombers first pretended to attack Frankfurt. When the sirens wailed in Kassel, it was late. Many cellars of the old town were linked by openings in the walls so that people could escape. But the poisonous smoke moved through the same passages. Because the lines were destroyed nobody could sound the all-clear, and many stayed below too long."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Untere koenigsstrasse 1945.jpg",
+        "caption": {
+          "de": "Die Untere Königsstraße in Kassel, 1945.",
+          "en": "Untere Königsstraße in Kassel, 1945."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 7000,
+        "high": 10000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

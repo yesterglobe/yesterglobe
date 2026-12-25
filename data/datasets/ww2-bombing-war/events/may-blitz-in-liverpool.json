@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:may-blitz-in-liverpool",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Sieben Nächte in Liverpool",
+    "en": "Seven nights in Liverpool"
+  },
+  "summary": {
+    "de": "Über den Hafen von Liverpool kommen Nahrung und Waffen aus Amerika. Anfang Mai 1941 wird er sieben Nächte lang bombardiert.",
+    "en": "Food and weapons from America come in through the port of Liverpool. In early May 1941 it is bombed for seven nights."
+  },
+  "time": {
+    "start": "1941-05-01",
+    "end": "1941-05-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6658321",
+    "wikipedia": {
+      "de": "Luftangriffe auf Liverpool",
+      "en": "Liverpool Blitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Liverpool_Blitz",
+      "title": "Wikipedia (en): Liverpool Blitz",
+      "locator": "May Blitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.9916, 53.4084],
+      "name": {
+        "de": "Liverpool",
+        "en": "Liverpool"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Liverpool war nach London die am schwersten bombardierte Gegend Englands. Der Hafen nahm einen großen Teil der Waren an, die aus Amerika kamen.\n\nIn der ersten Maiwoche flogen 681 Bomber an. Im Hafen lag der Frachter Malakand mit 1.000 Tonnen Bomben an Bord. Er fing Feuer und explodierte einige Stunden nach dem Angriff. Das ganze Dock wurde zerstört.\n\nFast die Hälfte der Liegeplätze fiel aus. Mehr als 6.500 Häuser waren zerstört, 70.000 Menschen obdachlos. Die Zeitungen schrieben wenig darüber, damit Deutschland nichts erfuhr. Viele in Liverpool fühlten sich deshalb vergessen.",
+        "en": "After London, Liverpool was the most heavily bombed area of England. The port handled a large share of the goods that came from America.\n\nIn the first week of May 681 bombers attacked. The freighter Malakand lay in the port with 1,000 tons of bombs on board. She caught fire and exploded a few hours after the raid. The entire dock was destroyed.\n\nAlmost half of the berths were out of action. More than 6,500 houses were destroyed, 70,000 people homeless. The newspapers wrote little about it so that Germany would learn nothing. Many in Liverpool therefore felt forgotten."
+      },
+      "note": {
+        "de": "In ganz Merseyside starben im Bombenkrieg etwa 4.000 Menschen.",
+        "en": "In all of Merseyside about 4,000 people died in the bombing."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Liverpool Blitz D 5984.jpg",
+        "caption": {
+          "de": "Die Innenstadt von Liverpool nach den Angriffen.",
+          "en": "The centre of Liverpool after the raids."
+        },
+        "credit": "UK Ministry of Information",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:united-kingdom",
+        "best": 2895,
+        "note": {
+          "de": "Tote und Verletzte in dieser Woche.",
+          "en": "Dead and injured in this week."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:the-blitz"
+      }
+    ]
+  }
+}

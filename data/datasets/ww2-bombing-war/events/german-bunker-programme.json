@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:german-bunker-programme",
+  "kind": "event.society",
+  "title": {
+    "de": "Deutschland baut Bunker",
+    "en": "Germany builds bunkers"
+  },
+  "summary": {
+    "de": "Nach den ersten Bomben auf Berlin befiehlt Hitler, in 61 Städten Bunker zu bauen. Bis 1943 werden etwa 2.000 halbwegs fertig.",
+    "en": "After the first bombs on Berlin, Hitler orders bunkers to be built in 61 cities. By 1943 about 2,000 are more or less finished."
+  },
+  "time": "1940-10-10",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1480707",
+    "wikipedia": {
+      "de": "Führer-Sofortprogramm"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Führer-Sofortprogramm",
+      "title": "Wikipedia (de): Führer-Sofortprogramm"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Hamburger_Flaktürme",
+      "title": "Wikipedia (de): Hamburger Flaktürme"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Flakturm",
+      "title": "Wikipedia (de): Flakturm"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3695, 52.5145],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis zum August 1940 waren über Berlin nur Flugblätter abgeworfen worden. Ende August gab es die ersten Toten. Am 10. Oktober befahl Hitler ein Programm für Berlin und 60 weitere große Städte mit wichtigen Fabriken.\n\nEs entstanden Türme und Kästen aus Beton, oft mitten im Wohnviertel. In Berlin, Hamburg und Wien wuchsen riesige Flaktürme: oben Geschütze, darunter Platz für Tausende. In Hamburg mussten Zwangsarbeiter sie bauen. Für alle reichte der Platz nie. Die meisten Menschen saßen bei Alarm im Keller ihres Hauses.",
+        "en": "Until August 1940 only leaflets had been dropped over Berlin. At the end of August came the first dead. On 10 October Hitler ordered a programme for Berlin and 60 other large cities with important factories.\n\nTowers and blocks of concrete went up, often in the middle of residential districts. In Berlin, Hamburg and Vienna huge flak towers rose: guns on top, room for thousands below. In Hamburg forced labourers had to build them. There was never room for everyone. During an alarm most people sat in the cellar of their house."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hochbunker Sievekingdamm (Hamburg-Hamm).jpg",
+        "caption": {
+          "de": "Ein Hochbunker in Hamburg-Hamm. Heute proben dort Musiker.",
+          "en": "An above-ground bunker in Hamburg-Hamm. Today musicians rehearse there."
+        },
+        "credit": "Uwe Rohwedder",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

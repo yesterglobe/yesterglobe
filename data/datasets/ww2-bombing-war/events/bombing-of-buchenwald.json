@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-buchenwald",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Buchenwald",
+    "en": "Bombs on Buchenwald"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber zerstören die Waffenfabrik neben dem Konzentrationslager. Unter den Toten sind viele Häftlinge.",
+    "en": "American bombers destroy the arms factory next to the concentration camp. Many prisoners are among the dead."
+  },
+  "time": "1944-08-24",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/KZ_Buchenwald",
+      "title": "Wikipedia (de): KZ Buchenwald"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Mafalda_von_Savoyen",
+      "title": "Wikipedia (de): Mafalda von Savoyen"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Buchenwald_concentration_camp",
+      "title": "Wikipedia (en): Buchenwald concentration camp",
+      "locator": "Allied POWs"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.248, 51.022],
+      "name": {
+        "de": "Buchenwald bei Weimar",
+        "en": "Buchenwald near Weimar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa 4.500 Häftlinge mussten in der Fabrik neben dem Lager arbeiten. Am 24. August wurde sie fast völlig zerstört.\n\nIn einer Baracke hielt die SS besondere Gefangene fest. Dort traf es Rudolf Breitscheid, einen führenden Politiker der SPD, und Mafalda von Savoyen, eine Tochter des Königs von Italien. Er starb bei dem Angriff, sie wenige Tage später an ihren Wunden.\n\nVier Tage zuvor waren 168 gefangene alliierte Flieger ins Lager gekommen. Während des Angriffs gelang es Häftlingen, Waffen der SS zu verstecken.",
+        "en": "About 4,500 prisoners had to work in the factory next to the camp. On 24 August it was almost completely destroyed.\n\nIn one barrack the SS held special prisoners. Rudolf Breitscheid was hit there, a leading politician of the Social Democrats, and so was Mafalda of Savoy, a daughter of the king of Italy. He died in the raid, she a few days later of her wounds.\n\nFour days earlier 168 captured Allied airmen had arrived in the camp. During the raid prisoners managed to hide weapons of the SS."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

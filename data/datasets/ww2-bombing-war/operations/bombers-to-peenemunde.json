@@ -1,0 +1,127 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombers-to-peenemunde",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Bei Vollmond nach Peenemünde",
+    "en": "By full moon to Peenemünde"
+  },
+  "summary": {
+    "de": "Acht schnelle Flugzeuge täuschen einen Angriff auf Berlin vor. Der große Strom fliegt über Rügen zu den Raketenbauern.",
+    "en": "Eight fast aircraft pretend to attack Berlin. The great stream flies over Rügen to the rocket makers."
+  },
+  "time": {
+    "start": "1943-08-17",
+    "end": "1943-08-18"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+      "title": "Wikipedia (en): Operation Hydra (1943)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "air",
+      "path": [
+        {
+          "t": "1943-08-17T21:00+02:00",
+          "at": [0.0, 53.3],
+          "place": "Ostengland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-08-17T23:00+02:00",
+          "at": [8.3, 55.0],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-08-18T00:03+02:00",
+          "at": [13.43, 54.68],
+          "place": "Kap Arkona, Rügen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-08-18T00:15+02:00",
+          "at": [13.795, 54.145],
+          "place": "Peenemünde",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ]
+        },
+        {
+          "t": "1943-08-18T01:30+02:00",
+          "at": [8.6, 54.8],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-08-18T04:00+02:00",
+          "at": [0.0, 53.3],
+          "place": "Ostengland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Hydra_(1943)",
+              "title": "Wikipedia (en): Operation Hydra (1943)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:raid-on-peenemunde"
+      }
+    ]
+  }
+}

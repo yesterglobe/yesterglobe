@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-nijmegen",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Nijmegen, die falsche Stadt",
+    "en": "Nijmegen, the wrong city"
+  },
+  "summary": {
+    "de": "Amerikanische Bomber kehren um und suchen auf dem Rückweg ein anderes Ziel. Sie treffen das Zentrum von Nijmegen. Fast 800 Menschen sterben.",
+    "en": "American bombers turn back and look for another target on the way home. They hit the centre of Nijmegen. Almost 800 people die."
+  },
+  "time": "1944-02-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2229399",
+    "wikipedia": {
+      "en": "Bombing of Nijmegen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Nijmegen",
+      "title": "Wikipedia (en): Bombing of Nijmegen"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.865, 51.846],
+      "name": {
+        "de": "Nijmegen, Niederlande",
+        "en": "Nijmegen, Netherlands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eigentlich sollten die Bomber ein Flugzeugwerk in Gotha treffen. Wegen der Wolken wurden sie zurückgerufen und sollten unterwegs andere Ziele suchen. In Nijmegen gab es einen Bahnhof, den die Deutschen nutzten. Manche Besatzung glaubte wohl, noch über Deutschland zu sein.\n\n14 Flugzeuge warfen ihre Bomben ab. In Nijmegen hatte es gerade Entwarnung gegeben. Viele Verschüttete verbrannten, weil die Wasserleitungen zerstört waren.\n\nÜber den Angriff wurde lange geschwiegen. Seit 2000 erinnert ein Denkmal daran, eine Schaukel.",
+        "en": "The bombers were actually meant to hit an aircraft works in Gotha. Because of the clouds they were recalled and were to look for other targets on the way. In Nijmegen there was a railway station the Germans used. Some crews probably thought they were still over Germany.\n\n14 aircraft dropped their bombs. In Nijmegen the all-clear had just sounded. Many people buried under rubble burned to death because the water pipes were destroyed.\n\nFor a long time people kept silent about the raid. Since 2000 a memorial has recalled it, a swing."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Verwoestingen Nijmegen na bombardement.jpg",
+        "caption": {
+          "de": "Nijmegen 1945 aus der Luft. Vorn die Viertel, die im Februar 1944 zerstört wurden.",
+          "en": "Nijmegen from the air in 1945. In front are the quarters destroyed in February 1944."
+        },
+        "credit": "Politie Nijmegen",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Nijmegen - Sculptuur 'De Schommel' van Henk Visch op de Raadhuishof.jpg",
+        "caption": {
+          "de": "„Die Schaukel“ von Henk Visch erinnert seit dem Jahr 2000 an die Toten des Angriffs.",
+          "en": "“The Swing” by Henk Visch has recalled the dead of the raid since 2000."
+        },
+        "credit": "Willem Nabuurs",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:netherlands",
+        "best": 800,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-freiburg-1940",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Deutsche Bomben auf Freiburg",
+    "en": "German bombs on Freiburg"
+  },
+  "summary": {
+    "de": "Deutsche Flugzeuge verirren sich und bombardieren die eigene Stadt. 57 Menschen sterben. Die Propaganda gibt den Alliierten die Schuld.",
+    "en": "German aircraft lose their way and bomb their own city. 57 people die. Propaganda blames the Allies."
+  },
+  "time": "1940-05-10",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Kampfgeschwader_51",
+      "title": "Wikipedia (de): Kampfgeschwader 51"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Operation_Tigerfish",
+      "title": "Wikipedia (de): Operation Tigerfish",
+      "locator": "Tabelle der Luftangriffe"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Josef_Kammhuber",
+      "title": "Wikipedia (de): Josef Kammhuber"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.8421, 47.9959],
+      "name": {
+        "de": "Freiburg im Breisgau",
+        "en": "Freiburg im Breisgau"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am ersten Tag des Angriffs im Westen sollten Flugzeuge des Kampfgeschwaders 51 die Stadt Dijon in Frankreich treffen. Drei von ihnen verloren die Orientierung. Sie hielten die Stadt unter sich für eine französische. Es war Freiburg.\n\nKurz nach vier Uhr nachmittags fielen 69 Bomben. 57 Menschen starben. Die Führung erkannte den Fehler, vertuschte ihn und schrieb den Angriff den Alliierten zu. Erst 1956 belegten Historiker die Wahrheit.",
+        "en": "On the first day of the attack in the west, aircraft of Bomber Wing 51 were to hit the city of Dijon in France. Three of them lost their bearings. They took the city below them for a French one. It was Freiburg.\n\nShortly after four in the afternoon 69 bombs fell. 57 people died. The leadership recognised the mistake, covered it up and blamed the attack on the Allies. Only in 1956 did historians prove the truth."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gedenkstein Hildaspielplatz.jpg",
+        "caption": {
+          "de": "Der Gedenkstein am Hildaspielplatz in Freiburg.",
+          "en": "The memorial stone at the Hilda playground in Freiburg."
+        },
+        "credit": "Dr. med. Mabuse",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 57
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:great-raids-on-helsinki",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Helsinki täuscht die Bomber",
+    "en": "Helsinki fools the bombers"
+  },
+  "summary": {
+    "de": "In drei Nächten wirft die sowjetische Luftwaffe 2.600 Tonnen Bomben auf Helsinki. Nur jede zwanzigste Bombe trifft die Stadt.",
+    "en": "In three nights the Soviet air force drops 2,600 tons of bombs on Helsinki. Only one bomb in twenty hits the city."
+  },
+  "time": {
+    "start": "1944-02-06",
+    "end": "1944-02-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4093055",
+    "wikipedia": {
+      "en": "Bombing of Helsinki in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Helsinki_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Helsinki in World War II",
+      "locator": "Great raids of February 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.9414, 60.1695],
+      "name": {
+        "de": "Helsinki",
+        "en": "Helsinki"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:finland",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalin wollte Finnland zwingen, das Bündnis mit Deutschland zu verlassen. Etwa 2.000 Flugzeuge flogen in den drei Nächten nach Helsinki.\n\nDie Finnen legten auf den Inseln vor der Stadt Feuer und schalteten Scheinwerfer nur im Osten ein. Von oben sah das wie eine brennende Stadt aus. Die Kanonen schossen keine einzelnen Flugzeuge ab, sondern Wände aus Splittern an den Himmel, und viele Piloten drehten ab. 146 Menschen starben, viel weniger als in anderen Städten.",
+        "en": "Stalin wanted to force Finland to leave its alliance with Germany. About 2,000 aircraft flew to Helsinki during the three nights.\n\nThe Finns lit fires on the islands off the city and switched on searchlights only in the east. From above it looked like a burning city. The guns did not aim at single aircraft but threw walls of splinters into the sky, and many pilots turned away. 146 people died, far fewer than in other cities."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pommitustuhoja Helsingissä JSdia270.jpg",
+        "caption": {
+          "de": "Feuer in Helsinki, 7. Februar 1944.",
+          "en": "Fire in Helsinki, 7 February 1944."
+        },
+        "credit": "Finnish Armed Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "HU-main-building-1944b.jpg",
+        "caption": {
+          "de": "Das Hauptgebäude der Universität Helsinki, 27. Februar 1944.",
+          "en": "The main building of the University of Helsinki, 27 February 1944."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:finland",
+        "best": 146
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

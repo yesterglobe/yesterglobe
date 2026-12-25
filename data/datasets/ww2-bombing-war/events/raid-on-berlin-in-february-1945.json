@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-berlin-in-february-1945",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der schwerste Tag für Berlin",
+    "en": "Berlin’s heaviest day"
+  },
+  "summary": {
+    "de": "Mehr als 900 amerikanische Bomber greifen die Mitte Berlins an. Fast 2.900 Menschen sterben, auch Hitlers oberster Blutrichter.",
+    "en": "More than 900 American bombers attack the centre of Berlin. Almost 2,900 people die, and so does Hitler’s most feared judge."
+  },
+  "time": "1945-02-03",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Berlin in World War II",
+      "locator": "The largest American raid on Berlin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roland_Freisler",
+      "title": "Wikipedia (en): Roland Freisler",
+      "locator": "Death"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Rosenthal_(USAAF_officer)",
+      "title": "Wikipedia (en): Robert Rosenthal (USAAF officer)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.39, 52.508],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Alliierten vermuteten, dass gerade Panzer durch Berlin an die Ostfront rollten. General Doolittle war gegen einen Angriff auf die Innenstadt, bekam aber den Befehl dazu. 120.000 Menschen verloren an diesem Vormittag ihr Zuhause.\n\nIm Volksgerichtshof leitete Roland Freisler gerade eine Verhandlung. Unter ihm hatte das Gericht Tausende Menschen zum Tod verurteilt, auch die der Weißen Rose. Eine stürzende Säule erschlug ihn.\n\nDas vorderste Flugzeug flog Robert Rosenthal, ein jüdischer Anwalt aus New York. Es wurde getroffen und brannte, aber er überlebte. Nach dem Krieg half er den Anklägern in Nürnberg.",
+        "en": "The Allies suspected that tanks were rolling through Berlin to the eastern front at that moment. General Doolittle was against a raid on the city centre but was ordered to carry it out. 120,000 people lost their homes that morning.\n\nAt the People’s Court Roland Freisler was just conducting a trial. Under him the court had sentenced thousands of people to death, among them those of the White Rose. A falling column killed him.\n\nThe leading aircraft was flown by Robert Rosenthal, a Jewish lawyer from New York. It was hit and caught fire, but he survived. After the war he helped the prosecutors at Nuremberg."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 151-39-23, Volksgerichtshof, Reinecke, Freisler, Lautz.jpg",
+        "caption": {
+          "de": "Roland Freisler (Mitte) im Volksgerichtshof. Beamte und Richter zeigen den Hitlergruß.",
+          "en": "Roland Freisler (centre) at the People’s Court. Officials and judges give the Hitler salute."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 2894
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 120000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

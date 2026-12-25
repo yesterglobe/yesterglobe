@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-frantic",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Amerikanische Bomber in der Ukraine",
+    "en": "American bombers in Ukraine"
+  },
+  "summary": {
+    "de": "130 Bomber starten in Italien, greifen Ungarn an und landen in Poltawa. Zum ersten Mal teilen sich Amerikaner und Sowjets Flugplätze.",
+    "en": "130 bombers take off in Italy, attack Hungary and land at Poltava. For the first time Americans and Soviets share airfields."
+  },
+  "time": {
+    "start": "1944-06-02",
+    "end": "1944-09-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1242698",
+    "wikipedia": {
+      "de": "Operation Frantic",
+      "en": "Operation Frantic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Frantic",
+      "title": "Wikipedia (en): Operation Frantic"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poltava_Air_Base",
+      "title": "Wikipedia (en): Poltava Air Base"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.486, 49.626],
+      "name": {
+        "de": "Poltawa, Ukraine",
+        "en": "Poltava, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wer nicht umkehren muss, kann weiter fliegen. Deshalb baten die Amerikaner Stalin um Flugplätze im Osten. Dort sollten ihre Bomber tanken, neu laden und auf dem Rückweg noch einmal angreifen. 1.300 Amerikaner zogen nach Poltawa und an zwei andere Orte.\n\nIn der Nacht zum 22. Juni folgten deutsche Bomber den Amerikanern nach Poltawa. 43 Fliegende Festungen wurden am Boden zerstört. Als im August Warschau aufstand, ließ Stalin die Flugplätze lange nicht für die Hilfe nutzen. Nach sieben Flügen endete das Unternehmen.",
+        "en": "Whoever does not have to turn back can fly farther. So the Americans asked Stalin for airfields in the east. There their bombers were to refuel, reload and attack once more on the way back. 1,300 Americans moved to Poltava and two other places.\n\nDuring the night to 22 June German bombers followed the Americans to Poltava. 43 Flying Fortresses were destroyed on the ground. When Warsaw rose in August, Stalin long refused to let the airfields be used to help. After seven flights the operation ended."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Советские и американские военнослужащие играют в волейбол в Полтаве.jpg",
+        "caption": {
+          "de": "Sowjetische und amerikanische Soldaten spielen in Poltawa Volleyball, 1944.",
+          "en": "Soviet and American soldiers play volleyball in Poltava, 1944."
+        },
+        "credit": "U.S. Army Air Forces",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "95.BG - Fortepan 15948.jpg",
+        "caption": {
+          "de": "Der Bomber „Polarstern“ mit seiner Besatzung, 1944. Der Name steht auf Russisch am Bug.",
+          "en": "The bomber “Polar Star” with its crew, 1944. The name is written in Russian on the nose."
+        },
+        "credit": "Fortepan",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

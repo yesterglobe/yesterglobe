@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:oil-offensive",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Der Angriff auf das Öl",
+    "en": "The attack on the oil"
+  },
+  "summary": {
+    "de": "935 amerikanische Bomber greifen die Werke an, in denen Deutschland aus Kohle Benzin macht. Der Luftwaffe geht der Treibstoff aus.",
+    "en": "935 American bombers attack the plants where Germany makes petrol from coal. The Luftwaffe runs out of fuel."
+  },
+  "time": {
+    "start": "1944-05-12",
+    "end": "1945-04-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2909622",
+    "wikipedia": {
+      "de": "Alliierte Luftoffensive auf die deutsche Treibstoffindustrie",
+      "en": "Oil campaign of World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/III/AAF-III-9.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 3: Europe: Argument to V-E Day, 1951",
+      "locator": "chapter 9, The Strategic Bomber Strikes Ahead"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_die_Leunawerke",
+      "title": "Wikipedia (de): Luftangriffe auf die Leunawerke"
+    },
+    {
+      "url": "http://www.anesi.com/ussbs02.htm",
+      "title": "United States Strategic Bombing Survey: Summary Report (European War), 30 September 1945",
+      "locator": "The Attack on Oil"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.001, 51.317],
+      "name": {
+        "de": "Leuna bei Merseburg",
+        "en": "Leuna near Merseburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Deutschland hatte kaum eigenes Öl. In Leuna, Böhlen, Zeitz und anderen Orten machten Chemiewerke aus Braunkohle Benzin für Flugzeuge.\n\nAm 12. Mai 1944 kamen die Bomber. Nach dem Krieg sagte Rüstungsminister Speer, an diesem Tag sei der Albtraum wahr geworden, den man seit zwei Jahren gefürchtet habe. 350.000 Menschen mussten die Werke immer wieder reparieren, die meisten von ihnen verschleppte Arbeiter. Allein Leuna wurde 22-mal angegriffen.\n\nIm Herbst standen neue Jagdflugzeuge am Boden, weil niemand sie betanken konnte. Neue Piloten konnten kaum noch üben.",
+        "en": "Germany had hardly any oil of its own. In Leuna, Böhlen, Zeitz and other places chemical plants turned brown coal into petrol for aircraft.\n\nOn 12 May 1944 the bombers came. After the war the armaments minister Speer said that on this day the nightmare had come true which they had feared for two years. 350,000 people had to repair the plants again and again, most of them deported workers. Leuna alone was attacked 22 times.\n\nIn the autumn new fighters stood on the ground because nobody could refuel them. New pilots could hardly train any more."
+      },
+      "significance": {
+        "de": "Kein anderes Ziel der Bomber traf die Wehrmacht so schwer.",
+        "en": "No other target of the bombers hit the Wehrmacht so hard."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:schoolboys-at-the-guns",
+  "kind": "event.society",
+  "title": {
+    "de": "Schüler an den Kanonen",
+    "en": "Schoolboys at the guns"
+  },
+  "summary": {
+    "de": "Deutschland zieht ganze Schulklassen zur Flugabwehr ein. Die Jungen sind 15 bis 17 Jahre alt. Der Lehrer kommt in die Stellung.",
+    "en": "Germany calls up whole school classes for anti-aircraft duty. The boys are 15 to 17 years old. The teacher comes to the battery."
+  },
+  "time": "1943-02-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1875918",
+    "wikipedia": {
+      "de": "Luftwaffenhelfer",
+      "en": "Luftwaffenhelfer"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftwaffenhelfer",
+      "title": "Wikipedia (de): Luftwaffenhelfer"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4, 52.5],
+      "name": {
+        "de": "Berlin und andere Städte",
+        "en": "Berlin and other cities"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwei Wochen nach der Niederlage von Stalingrad fehlten der Wehrmacht überall Soldaten. Ab dem 15. Februar 1943 mussten Schüler der Jahrgänge 1926 und 1927 an die Geschütze, die Scheinwerfer und die Horchgeräte. Etwa 200.000 Jungen waren es bis 1945.\n\n18 Stunden Unterricht in der Woche waren vorgesehen, einmal in der Woche durften sie nach Hause. Nachts schossen sie auf die Bomber. Wie viele von ihnen starben, hat niemand gezählt. Viele Stellungen wurden getroffen.",
+        "en": "Two weeks after the defeat at Stalingrad the Wehrmacht was short of soldiers everywhere. From 15 February 1943 pupils born in 1926 and 1927 had to serve at the guns, the searchlights and the sound locators. By 1945 it was about 200,000 boys.\n\n18 hours of lessons a week were planned, and once a week they were allowed home. At night they fired at the bombers. Nobody counted how many of them died. Many batteries were hit."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Berlin Flak Scheinwerfer.jpg",
+        "caption": {
+          "de": "Schüler des Jahrgangs 1927 an einem Scheinwerfer der Flak in Berlin, 1943.",
+          "en": "Schoolboys born in 1927 at an anti-aircraft searchlight in Berlin, 1943."
+        },
+        "credit": "Heinz Radtke",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "strength",
+        "of": "state:german-reich",
+        "best": 200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Eingesetzte Schüler von 1943 bis 1945.",
+          "en": "Schoolboys deployed from 1943 to 1945."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

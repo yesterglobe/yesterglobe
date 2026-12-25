@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-belgrade-1944",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben zu Ostern auf Belgrad",
+    "en": "Bombs at Easter on Belgrade"
+  },
+  "summary": {
+    "de": "Am orthodoxen Osterfest greifen Amerikaner und Briten das besetzte Belgrad an. Etwa 1.200 Menschen sterben.",
+    "en": "On Orthodox Easter the Americans and British attack occupied Belgrade. About 1,200 people die."
+  },
+  "time": {
+    "start": "1944-04-16",
+    "end": "1944-04-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Belgrade_(1944)",
+      "title": "Wikipedia (en): Bombing of Belgrade (1944)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.46, 44.815],
+      "name": {
+        "de": "Belgrad",
+        "en": "Belgrade"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:yugoslavia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Drei Jahre zuvor hatte die Luftwaffe Belgrad zerstört. Nun kamen die Bomben von denen, auf die viele Einwohner hofften. Getroffen werden sollten Fabriken, Brücken und Kasernen der Besatzer. Doch die Bomben fielen auch ins Zentrum.\n\nAm zweiten Tag trafen sie das Lager Sajmište auf der anderen Seite der Save. Dort starben 60 Gefangene. Insgesamt wurde Belgrad 1944 elfmal bombardiert.",
+        "en": "Three years earlier the Luftwaffe had destroyed Belgrade. Now the bombs came from those in whom many inhabitants placed their hopes. The targets were factories, bridges and barracks of the occupiers. But the bombs also fell on the centre.\n\nOn the second day they hit the Sajmište camp on the other side of the Sava. 60 prisoners died there. In all Belgrade was bombed eleven times in 1944."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:yugoslavia",
+        "best": 1160,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten am 16. und 17. April.",
+          "en": "Civilians on 16 and 17 April."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

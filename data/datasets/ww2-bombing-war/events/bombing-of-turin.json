@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-turin",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Bomben auf Turin",
+    "en": "Bombs on Turin"
+  },
+  "summary": {
+    "de": "In Turin steht das Werk von Fiat. Nach einer Reihe schwerer Nachtangriffe verlassen die Menschen in Massen die Stadt.",
+    "en": "Turin is home to the Fiat works. After a series of heavy night raids the people leave the city in masses."
+  },
+  "time": {
+    "start": "1942-11-18",
+    "end": "1942-12-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q85366027",
+    "wikipedia": {
+      "en": "Bombing of Turin in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Turin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Turin in World War II",
+      "locator": "18/19 November – 8/9 December 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.6869, 45.0703],
+      "name": {
+        "de": "Turin",
+        "en": "Turin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Britische Bomber flogen über die Alpen, siebenmal in wenigen Wochen. Sie zielten auf die Fabriken und auf die Stadt.\n\nIn der Nacht zum 21. November warfen 198 Flugzeuge 120.000 Brandbomben ab. Es war bis dahin der schwerste Angriff auf eine italienische Stadt. Getroffen wurden Fiat, Kirchen, Krankenhäuser und Wohnhäuser. Im ganzen Krieg starben in Turin mehr als 2.000 Menschen, etwa 40 Prozent der Wohnungen wurden beschädigt.",
+        "en": "British bombers flew across the Alps seven times within a few weeks. They aimed at the factories and at the city.\n\nDuring the night to 21 November 198 aircraft dropped 120,000 incendiaries. Until then it was the heaviest raid on an Italian city. Fiat was hit, and so were churches, hospitals and houses. In the whole war more than 2,000 people died in Turin, and about 40 per cent of the homes were damaged."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bombardamenti Mole.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser neben der Mole Antonelliana, dem Wahrzeichen von Turin.",
+          "en": "Ruined houses beside the Mole Antonelliana, the landmark of Turin."
+        },
+        "credit": "Domenico Scrigna",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "low": 2000,
+        "note": {
+          "de": "Tote in Turin im ganzen Krieg.",
+          "en": "Dead in Turin in the whole war."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

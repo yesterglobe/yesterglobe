@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-hildesheim",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Eine Viertelstunde in Hildesheim",
+    "en": "A quarter of an hour in Hildesheim"
+  },
+  "summary": {
+    "de": "Hildesheim ist für seine Fachwerkhäuser berühmt. Der Krieg ist fast vorbei, als britische und kanadische Bomber die Stadt zerstören.",
+    "en": "Hildesheim is famous for its timber-framed houses. The war is almost over when British and Canadian bombers destroy the city."
+  },
+  "time": "1945-03-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q187771",
+    "wikipedia": {
+      "de": "Luftangriffe auf Hildesheim",
+      "en": "Bombing of Hildesheim in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Hildesheim_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Hildesheim in World War II",
+      "locator": "March 22, 1945"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Hildesheim",
+      "title": "Wikipedia (de): Luftangriffe auf Hildesheim"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.951, 52.152],
+      "name": {
+        "de": "Hildesheim",
+        "en": "Hildesheim"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Befehl lautete, das bebaute Gebiet mit seinen Betrieben und Bahnanlagen zu zerstören. Etwa 250 Bomber brauchten eine Viertelstunde. Fast drei Viertel aller Gebäude wurden zerstört oder beschädigt.\n\nDie beiden großen Kirchen wurden nach dem Krieg wieder aufgebaut. Heute gehören sie zum Welterbe.",
+        "en": "The order was to destroy the built-up area with its industries and railway facilities. About 250 bombers needed a quarter of an hour. Almost three quarters of all buildings were destroyed or damaged.\n\nThe two great churches were rebuilt after the war. Today they are World Heritage."
+      },
+      "note": {
+        "de": "Eine andere Darstellung nennt etwa 1.500 Tote bei allen Angriffen im März.",
+        "en": "Another account gives about 1,500 dead in all the raids of March."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HildesheimInnenstadtOststadtLuftaufnahme1945.jpg",
+        "caption": {
+          "de": "Hildesheim aus der Luft, 1945.",
+          "en": "Hildesheim from the air, 1945."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 824
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

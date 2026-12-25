@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:aircraft-works-underground",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Flugzeuge aus dem Berg",
+    "en": "Aircraft from inside the mountain"
+  },
+  "summary": {
+    "de": "Um den Bomben zu entgehen, verlegt Deutschland Fabriken in Stollen. Bei Kahla in Thüringen müssen bis zu 15.000 Verschleppte graben.",
+    "en": "To escape the bombs Germany moves factories into tunnels. Near Kahla in Thuringia up to 15,000 deported people have to dig."
+  },
+  "time": {
+    "start": "1944-04-11",
+    "end": "1945-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1704590",
+    "wikipedia": {
+      "de": "REIMAHG"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/REIMAHG",
+      "title": "Wikipedia (de): REIMAHG"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jägerstab",
+      "title": "Wikipedia (en): Jägerstab"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.5567, 50.7958],
+      "name": {
+        "de": "Walpersberg bei Kahla, Thüringen",
+        "en": "Walpersberg near Kahla, Thuringia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der großen Woche der Bomber gründete die Regierung im März 1944 einen „Jägerstab“. Er sollte um jeden Preis mehr Jagdflugzeuge bauen, mit 72 Stunden Arbeit in der Woche. Die SS bot dafür Zehntausende Häftlinge an. Auch Juden aus Ungarn wurden in Auschwitz für diese Arbeit ausgesucht.\n\nIm Walpersberg bei Kahla sollte der erste Düsenjäger der Welt in Serie entstehen. Die ersten 500 Arbeiter kamen am 11. April aus Italien. Sie schliefen in schlechten Lagern, viele starben an Hunger und Erschöpfung. Statt 1.200 Flugzeugen im Monat verließen höchstens 27 den Berg.",
+        "en": "After the bombers’ big week the government set up a “fighter staff” in March 1944. It was to build more fighters at any price, with a working week of 72 hours. The SS offered tens of thousands of prisoners for this. Jews from Hungary were also picked out for this work in Auschwitz.\n\nInside the Walpersberg near Kahla the first jet fighter ever built in series was to be made. The first 500 workers arrived from Italy on 11 April. They slept in poor camps, and many never saw their homes again. Instead of 1,200 aircraft a month no more than 27 ever left the mountain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 141-2738, Unterirdische Produktion von Me 262.jpg",
+        "caption": {
+          "de": "Düsenjäger in einem Stollen bei Kahla in Thüringen, 1945.",
+          "en": "Jet fighters in a tunnel near Kahla in Thuringia, 1945."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 15000,
+        "low": 12000,
+        "high": 15000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zur Arbeit gezwungene Menschen am Walpersberg.",
+          "en": "People forced to work at the Walpersberg."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

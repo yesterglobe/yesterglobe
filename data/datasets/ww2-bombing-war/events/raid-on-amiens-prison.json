@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:raid-on-amiens-prison",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Löcher in der Gefängnismauer",
+    "en": "Holes in the prison wall"
+  },
+  "summary": {
+    "de": "Britische Flugzeuge bombardieren im Tiefflug das Gefängnis von Amiens, damit Gefangene fliehen können. 258 entkommen, 102 sterben.",
+    "en": "British aircraft bomb Amiens prison at low level so that prisoners can escape. 258 get away, 102 die."
+  },
+  "time": "1944-02-18",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2916956",
+    "wikipedia": {
+      "de": "Operation Jericho",
+      "en": "Operation Jericho"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Jericho",
+      "title": "Wikipedia (en): Operation Jericho"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3244, 49.9086],
+      "name": {
+        "de": "Gefängnis von Amiens",
+        "en": "Amiens prison"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Gefängnis saßen 832 Menschen, viele von ihnen Kämpfer des französischen Widerstands. Einige sollten bald erschossen werden.\n\nMittags, als die Wachen beim Essen waren, rissen Bomben die Mauer auf. Zwei von drei Geflohenen wurden später wieder gefasst. Unter den Fliegern, die nicht zurückkamen, war auch der Anführer, Percy Pickard.\n\nWer den Angriff verlangt hatte, ist bis heute nicht geklärt.",
+        "en": "There were 832 people in the prison, many of them fighters of the French resistance. Some were to be shot soon.\n\nAt midday, when the guards were at lunch, bombs tore open the wall. Two out of three of those who escaped were caught again later. Among the airmen who did not return was the leader, Percy Pickard.\n\nWho had asked for the raid has not been settled to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Operation Jericho - Amiens Jail Breached.jpg",
+        "caption": {
+          "de": "Das Gefängnis von Amiens kurz nach dem Angriff.",
+          "en": "Amiens prison shortly after the raid."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:vichy-france",
+        "best": 102,
+        "note": {
+          "de": "Gefangene.",
+          "en": "Prisoners."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

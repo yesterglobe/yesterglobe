@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-rostock",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Vier Nächte in Rostock",
+    "en": "Four nights in Rostock"
+  },
+  "summary": {
+    "de": "Britische Bomber kommen vier Nächte hintereinander. Die Altstadt brennt, Zehntausende fliehen aus der Stadt.",
+    "en": "British bombers come four nights in a row. The old town burns, tens of thousands flee the city."
+  },
+  "time": {
+    "start": "1942-04-23",
+    "end": "1942-04-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q31841230",
+    "wikipedia": {
+      "de": "Luftangriffe auf Rostock"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Rostock",
+      "title": "Wikipedia (de): Luftangriffe auf Rostock",
+      "locator": "„Vier-Tage-Angriff“"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-II/UK-RAF-II-7.html",
+      "title": "Denis Richards, Hilary St. George Saunders: Royal Air Force 1939–1945, vol. 2: The Fight Avails, 1954",
+      "locator": "chapter 7, Bomber Command and the Assault on Germany, 23rd/24th April"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.1407, 54.0887],
+      "name": {
+        "de": "Rostock",
+        "en": "Rostock"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Rostock baute die Firma Heinkel Flugzeuge. Doch drei von vier Bombern zielten auf die alte Stadt.\n\nIn der ersten Nacht ging fast alles daneben. In den folgenden Nächten brannten ganze Straßen. Die Feuerwehren aus Wismar, Güstrow und Hamburg kamen nicht mehr nach. Am Ende waren 60 Prozent der Innenstadt zerstört. Schon am Morgen des 26. April hatten 30.000 bis 40.000 Menschen kein Zuhause mehr.",
+        "en": "In Rostock the Heinkel company built aircraft. But three out of four bombers aimed at the old town.\n\nOn the first night almost everything missed. During the following nights whole streets burned. The fire brigades from Wismar, Güstrow and Hamburg could no longer cope. In the end 60 per cent of the city centre was destroyed. By the morning of 26 April 30,000 to 40,000 people no longer had a home."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

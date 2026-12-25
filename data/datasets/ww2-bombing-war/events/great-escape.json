@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:great-escape",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Flucht der 76 Flieger",
+    "en": "The Great Escape"
+  },
+  "summary": {
+    "de": "76 gefangene Flieger kriechen durch einen Tunnel in die Freiheit. Hitler lässt 50 von ihnen ermorden.",
+    "en": "76 captured airmen crawl through a tunnel to freedom. Hitler has 50 of them murdered."
+  },
+  "time": {
+    "start": "1944-03-24",
+    "end": "1944-03-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stalag_Luft_III",
+      "title": "Wikipedia (en): Stalag Luft III",
+      "locator": "The Great Escape; Murders of escapees"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.3075, 51.5986],
+      "name": {
+        "de": "Lager Stalag Luft III, Sagan, heute Żagań",
+        "en": "Stalag Luft III camp, Sagan, now Żagań"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wer über Deutschland abgeschossen wurde und überlebte, kam in ein Lager. Im Stalag Luft III gruben mehr als 600 Gefangene heimlich an drei Tunneln. Sie nannten sie Tom, Dick und Harry.\n\nIn der Nacht zum 25. März krochen 76 von ihnen durch „Harry“. Den 77. sah ein Wächter. Drei kamen durch, zwei Norweger und ein Niederländer. Die anderen 73 wurden gefasst.\n\nKriegsgefangene darf man für eine Flucht nicht töten. Trotzdem ließ Hitler 50 von ihnen erschießen, einzeln oder zu zweit. Nach dem Krieg suchte die Polizei der Royal Air Force nach den Tätern.",
+        "en": "Whoever was shot down over Germany and survived was sent to a camp. At Stalag Luft III more than 600 prisoners secretly worked on three tunnels. They called them Tom, Dick and Harry.\n\nDuring the night to 25 March 76 of them crawled through “Harry”. A guard saw the 77th. Three got through, two Norwegians and a Dutchman. The other 73 were caught.\n\nPrisoners of war must not be killed for escaping. Yet Hitler had 50 of them shot, one by one or in pairs. After the war the police of the Royal Air Force searched for the killers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The50Memorial.jpg",
+        "caption": {
+          "de": "Das Denkmal für die fünfzig Ermordeten nahe dem früheren Lager bei Żagań.",
+          "en": "The memorial to the fifty murdered men near the former camp at Żagań."
+        },
+        "credit": "CSvBibra",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 50,
+        "note": {
+          "de": "Ermordete Flieger aus vielen Ländern.",
+          "en": "Murdered airmen from many countries."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

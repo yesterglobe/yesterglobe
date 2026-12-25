@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-leipzig",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Stadt der Bücher brennt",
+    "en": "The city of books burns"
+  },
+  "summary": {
+    "de": "Leipzig ist die Stadt der Verlage. In einer Nacht sterben 1.815 Menschen, und die Lager der Verlage verbrennen.",
+    "en": "Leipzig is the city of publishers. In one night 1,815 people die, and the stocks of the publishers burn."
+  },
+  "time": "1943-12-04",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1501573",
+    "wikipedia": {
+      "de": "Luftangriffe auf Leipzig",
+      "en": "Bombing of Leipzig in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Leipzig",
+      "title": "Wikipedia (de): Luftangriffe auf Leipzig",
+      "locator": "4. Dezember 1943"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Graphisches_Viertel",
+      "title": "Wikipedia (de): Graphisches Viertel"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.3747, 51.3403],
+      "name": {
+        "de": "Leipzig",
+        "en": "Leipzig"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Bomber flogen zuerst auf Berlin zu und bogen dann ab. Kurz vor vier Uhr morgens fielen die Bomben auf die Innenstadt und auf das Viertel der Verlage und Druckereien. Der Feuerwehr fehlten passende Anschlüsse für die Schläuche.\n\nEs starben weniger Menschen als in Hamburg oder Kassel. Viele Leipziger hielten sich nicht an den Befehl, bis zur Entwarnung im Keller zu bleiben. Sie liefen rechtzeitig hinaus oder löschten selbst. 114.000 Menschen verloren ihr Zuhause.\n\nIn dieser Nacht und bei einem Angriff im Februar 1945 verbrannten geschätzt 50 Millionen Bücher.",
+        "en": "The bombers first flew towards Berlin and then turned away. Shortly before four in the morning the bombs fell on the city centre and on the quarter of the publishers and printers. The fire brigades lacked fitting couplings for their hoses.\n\nFewer people died than in Hamburg or Kassel. Many in Leipzig did not obey the order to stay in the cellar until the all-clear. They ran out in time or put out fires themselves. 114,000 people lost their homes.\n\nOn this night and in a raid in February 1945 an estimated 50 million books burned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fotothek df roe-neg 0001371 001 Burgstraße mit Blick auf Thomaskirche.jpg",
+        "caption": {
+          "de": "Leipzig, 1949: Eine Bahn für Trümmer fährt durch die Burgstraße zur Thomaskirche.",
+          "en": "Leipzig, 1949: a railway for rubble runs along Burgstraße to St Thomas’s Church."
+        },
+        "credit": "Roger und Renate Rössing / Deutsche Fotothek",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 1815
+      },
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 114000
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

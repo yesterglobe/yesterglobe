@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-braunschweig",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Eine Gasse aus Wasser",
+    "en": "An alley of water"
+  },
+  "summary": {
+    "de": "Braunschweig brennt, und 23.000 Menschen sitzen in Bunkern mitten im Feuer. Feuerwehrleute bahnen ihnen mit Schläuchen einen Weg.",
+    "en": "Braunschweig is on fire, and 23,000 people sit in bunkers in the middle of the flames. Firefighters clear a path for them with hoses."
+  },
+  "time": "1944-10-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q877137",
+    "wikipedia": {
+      "de": "Bombenangriff auf Braunschweig am 15. Oktober 1944",
+      "en": "Bombing of Braunschweig"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Bombenangriff_auf_Braunschweig_am_15._Oktober_1944",
+      "title": "Wikipedia (de): Bombenangriff auf Braunschweig am 15. Oktober 1944"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.523, 52.264],
+      "name": {
+        "de": "Braunschweig",
+        "en": "Braunschweig"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In knapp 40 Minuten fielen auf die Stadt aus Fachwerkhäusern 847 Tonnen Bomben. Die Brände wuchsen zusammen. In den Bunkern der Innenstadt drohte die Luft auszugehen.\n\nGegen fünf Uhr morgens legten Feuerwehrleute eine lange Leitung aus Schläuchen bis zu den Bunkern. Aus ihr sprühte Wasser und kühlte die Luft. Durch diese Gasse kamen fast alle hinaus. In einem Schutzraum kam die Hilfe zu spät: Dort waren 95 Menschen erstickt.\n\n80.000 Einwohner verloren in dieser Nacht ihr Zuhause.",
+        "en": "In barely 40 minutes 847 tons of bombs fell on the city of timber-framed houses. The fires grew together. In the bunkers of the city centre the air was running out.\n\nAt about five in the morning firefighters laid a long line of hoses up to the bunkers. Water sprayed from it and cooled the air. Through this alley almost everyone got out. At one shelter help came too late: 95 people had suffocated there.\n\n80,000 inhabitants lost their homes that night."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Braunschweig15101944.jpg",
+        "caption": {
+          "de": "Das brennende Braunschweig aus einem britischen Bomber, 15. Oktober 1944.",
+          "en": "Braunschweig on fire, seen from a British bomber, 15 October 1944."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "of": "state:german-reich",
+        "best": 80000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}

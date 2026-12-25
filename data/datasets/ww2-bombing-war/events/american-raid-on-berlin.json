@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:american-raid-on-berlin",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Am hellen Tag über Berlin",
+    "en": "Over Berlin in broad daylight"
+  },
+  "summary": {
+    "de": "Hunderte amerikanische Bomber fliegen am Mittag nach Berlin, begleitet von eigenen Jägern. 69 Bomber gehen verloren.",
+    "en": "Hundreds of American bombers fly to Berlin at midday with their own fighter escort. 69 bombers are lost."
+  },
+  "time": "1944-03-06",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/AAF/III/AAF-III-2.html",
+      "title": "Wesley F. Craven, James L. Cate (eds.): The Army Air Forces in World War II, vol. 3: Europe: Argument to V-E Day, 1951",
+      "locator": "chapter 2, Big Week, Berlin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombing_of_Berlin_in_World_War_II",
+      "title": "Wikipedia (en): Bombing of Berlin in World War II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.405, 52.52],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ging den Amerikanern nicht nur um Fabriken. Sie rechneten damit, dass die Luftwaffe die Hauptstadt mit allem verteidigen würde, was sie hatte. Genau das wollten sie: eine Schlacht, in der die deutschen Jäger verbraucht werden.\n\nAn keinem anderen Tag des Krieges verlor die 8. Luftflotte so viele Bomber. Aber sie konnte sie ersetzen, die Luftwaffe konnte es nicht. Zwei Tage später kamen die Bomber wieder.",
+        "en": "The Americans were not only after factories. They expected the Luftwaffe to defend the capital with everything it had. That was just what they wanted: a battle in which the German fighters would be used up.\n\nOn no other day of the war did the Eighth Air Force lose so many bombers. But it could replace them, and the Luftwaffe could not. Two days later the bombers came again."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:bombing-war-in-europe"
+      }
+    ]
+  }
+}
