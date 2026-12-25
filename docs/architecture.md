@@ -79,7 +79,8 @@ Three things are derived rather than stored:
 The API is read-only. It answers four questions (manifest, window, record, search) and serves
 assets. It also fetches terrain, pictures and article summaries from other services and caches them,
 so a visitor's browser never contacts a third party. In production the same process serves everything,
-see [Hosting](hosting.md).
+see [Hosting](hosting.md). Files that everybody asks for stay in memory, up to 64 MB, so a rush of visitors
+is no work for the disk.
 
 | Address                               | Answers     | What                                                     |
 | ------------------------------------- | ----------- | -------------------------------------------------------- |

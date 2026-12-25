@@ -8,11 +8,13 @@ import { type Context, Hono } from 'hono';
 import { cors } from 'hono/cors';
 import { bordersAt, datasetAs, listDatasets } from './exports.ts';
 import { legalPage, type Operator } from './legal.ts';
+import { Memory } from './memory.ts';
 import { describeApi } from './openapi.ts';
 import type { Upstream } from './upstream.ts';
 
 const FOREVER = 'public, max-age=31536000, immutable';
 const DAY = 'public, max-age=86400';
+const memory = new Memory(64e6);
 
 /**
  * The HTTP surface of the atlas. Read-only: history changes through pull requests,
@@ -217,9 +219,25 @@ export async function sendFile(
   mime: string,
   headers: Record<string, string>,
 ) {
-  const { size } = await stat(file);
-  const body = Readable.toWeb(createReadStream(file)) as ReadableStream;
-  return c.body(body, 200, { 'Content-Type': mime, 'Content-Length': String(size), ...headers });
+  const stamp = await stat(file);
+  if (!memory.takes(stamp.size)) {
+    const body = Readable.toWeb(createReadStream(file)) as ReadableStream;
+    return c.body(body, 200, {
+      'Content-Type': mime,
+      'Content-Length': String(stamp.size),
+      ...headers,
+    });
+  }
+  const text = /^text\/|\+xml$/.test(mime);
+  const packed = text && (c.req.header('Accept-Encoding')?.includes('br') ?? false);
+  const body = await memory.read(file, stamp, packed);
+  return c.body(body, 200, {
+    'Content-Type': mime,
+    'Content-Length': String(body.length),
+    ...(text ? { Vary: 'Accept-Encoding' } : {}),
+    ...(packed ? { 'Content-Encoding': 'br' } : {}),
+    ...headers,
+  });
 }
 
 function clamp(text: string | undefined, low: number, high: number, fallback: number): number {

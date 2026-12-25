@@ -1,7 +1,7 @@
 # Hosting
 
 The atlas is one container image with everything in it: data, API and web app. It needs no database and no
-secrets, about 200 MB of memory and a few gigabytes of disk. Any server that runs Docker will do.
+secrets, about 300 MB of memory and a few gigabytes of disk. Any server that runs Docker will do.
 
 ```
 merge into main → GitHub builds and tries the image → the server fetches it → the atlas is up to date
