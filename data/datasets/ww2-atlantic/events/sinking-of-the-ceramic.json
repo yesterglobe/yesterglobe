@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-ceramic",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Einer von 655",
+    "en": "One of 655"
+  },
+  "summary": {
+    "de": "Im Wintersturm versenkt U 515 den Dampfer Ceramic. Von 655 Menschen holt das U-Boot einen aus dem Wasser. Alle anderen sterben.",
+    "en": "In a winter storm U-515 sinks the liner Ceramic. Of 655 people the submarine pulls one out of the water. All the others die."
+  },
+  "time": {
+    "start": "1942-12-06",
+    "end": "1942-12-07"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q126277",
+    "wikipedia": {
+      "de": "Ceramic",
+      "en": "SS Ceramic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Ceramic",
+      "title": "Wikipedia (en): SS Ceramic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-40.3333, 40.5],
+      "name": {
+        "de": "Atlantik, westlich der Azoren",
+        "en": "Atlantic, west of the Azores"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Ceramic war auf dem Weg nach Australien. An Bord waren Soldaten, Krankenschwestern, Ärzte und Familien, auch ein einjähriges Mädchen. Viele kamen noch in die Rettungsboote. Im Sturm überlebte keines davon.\n\nU 515 kehrte zurück, um den Kapitän zu befragen. Bei dem Seegang bekam die Mannschaft nur einen Menschen zu fassen, den Soldaten Eric Munday. Er kam als Gefangener nach Deutschland.",
+        "en": "The Ceramic was on her way to Australia. On board were soldiers, nurses, doctors and families, also a one-year-old girl. Many still got into the lifeboats. In the storm not one of them survived.\n\nU-515 came back to question the captain. In the heavy sea the crew could get hold of only one person, the soldier Eric Munday. He was taken to Germany as a prisoner."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Starboard view of White Star Liner SS Ceramic at sea (crop).jpg",
+        "caption": {
+          "de": "Die Ceramic auf See.",
+          "en": "The Ceramic at sea."
+        },
+        "credit": "Samuel J. Hood Studio / Australian National Maritime Museum",
+        "license": "No restrictions"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 654
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

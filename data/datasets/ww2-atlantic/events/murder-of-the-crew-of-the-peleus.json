@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:murder-of-the-crew-of-the-peleus",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Schüsse auf Schiffbrüchige",
+    "en": "Shots at castaways"
+  },
+  "summary": {
+    "de": "U 852 versenkt den griechischen Frachter Peleus. Dann lässt der Kommandant auf die Flöße der Überlebenden schießen. Drei Männer werden gerettet.",
+    "en": "U-852 sinks the Greek freighter Peleus. Then the commander has the rafts of the survivors fired on. Three men are rescued."
+  },
+  "time": "1944-03-13",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1232139",
+    "wikipedia": {
+      "en": "SS Peleus"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Peleus",
+      "title": "Wikipedia (en): SS Peleus"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Eck-Prozess",
+      "title": "Wikipedia (de): Eck-Prozess"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-10, -2],
+      "name": {
+        "de": "Südatlantik",
+        "en": "South Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:greece",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kapitänleutnant Heinz-Wilhelm Eck wollte verhindern, dass Flugzeuge die Trümmer finden und sein Boot jagen. Zwei seiner Männer widersprachen. Er ließ trotzdem Maschinengewehre auf die Brücke bringen.\n\nAn Bord waren 39 Seeleute gewesen, 18 von ihnen Griechen. Vier überlebten die Nacht. Einer von ihnen starb nach 25 Tagen. Die anderen drei fand nach fünf Wochen ein portugiesischer Dampfer.\n\nEin britisches Gericht verurteilte Eck, seinen Offizier August Hoffmann und den Schiffsarzt zum Tod. Sie wurden am 30. November 1945 in Hamburg erschossen. Es ist der einzige bewiesene Fall dieser Art bei deutschen U-Booten.",
+        "en": "Lieutenant Commander Heinz-Wilhelm Eck wanted to prevent aircraft from finding the wreckage and hunting his boat. Two of his men objected. All the same he had machine guns brought to the bridge.\n\n39 seamen had been on board, 18 of them Greeks. Four survived the night. One of them died after 25 days. A Portuguese steamer found the other three after five weeks.\n\nA British court sentenced Eck, his officer August Hoffmann and the ship’s doctor to death. They were shot in Hamburg on 30 November 1945. It is the only proven case of this kind among German submarines."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 36
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

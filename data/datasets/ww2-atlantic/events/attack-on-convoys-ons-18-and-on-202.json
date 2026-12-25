@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:attack-on-convoys-ons-18-and-on-202",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Drei Schiffe, drei Überlebende",
+    "en": "Three ships, three survivors"
+  },
+  "summary": {
+    "de": "Die U-Boote kehren mit einer Waffe zurück, die dem Lärm der Schrauben folgt. Sie treffen die Begleitschiffe, auch jene mit Schiffbrüchigen.",
+    "en": "The submarines return with a weapon that follows the noise of propellers. They hit the escorts, even one full of castaways."
+  },
+  "time": {
+    "start": "1943-09-19",
+    "end": "1943-09-23"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoys_ONS_18/ON_202",
+      "title": "Wikipedia (en): Convoys ONS 18/ON 202"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev2.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "September 1943"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-39, 54],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:canada",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der neue Torpedo suchte sich sein Ziel nach Gehör. Er traf den kanadischen Zerstörer St. Croix und die Korvette Polyanthus. Die Fregatte Itchen fischte die Überlebenden auf, 82 Männer.\n\nZwei Nächte später traf ein Torpedo auch die Itchen. Von den Besatzungen aller drei Schiffe lebten danach noch drei Männer.\n\nDie Alliierten hatten mit so einer Waffe gerechnet. Bald zogen die Begleitschiffe Geräte hinter sich her, die lauter waren als die Schrauben.",
+        "en": "The new torpedo found its target by hearing. It hit the Canadian destroyer St. Croix and the corvette Polyanthus. The frigate Itchen picked up the survivors, 82 men.\n\nTwo nights later a torpedo hit the Itchen too. Of the crews of all three ships only three men were then still alive.\n\nThe Allies had expected such a weapon. Soon the escorts towed devices behind them that were louder than the propellers."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

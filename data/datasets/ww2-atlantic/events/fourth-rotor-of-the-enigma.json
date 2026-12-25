@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:fourth-rotor-of-the-enigma",
+  "kind": "event.science.technology",
+  "title": {
+    "de": "Die vierte Walze",
+    "en": "The fourth rotor"
+  },
+  "summary": {
+    "de": "Die U-Boote bekommen eine neue Enigma. In Bletchley Park wird es dunkel: Zehn Monate lang kann niemand ihre Funksprüche lesen.",
+    "en": "The submarines are given a new Enigma. At Bletchley Park the lights go out: for ten months nobody can read their messages."
+  },
+  "time": "1942-02",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hut_8",
+      "title": "Wikipedia (en): Hut 8"
+    },
+    {
+      "url": "https://codesandciphers.org.uk/virtualbp/navenigma/navenig9.htm",
+      "title": "Tony Sale, The Breaking of German Naval Enigma",
+      "locator": "The four-wheel Enigma"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_PQ_18",
+      "title": "Wikipedia (en): Convoy PQ 18",
+      "locator": "Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.7419, 51.9972],
+      "name": {
+        "de": "Bletchley Park, England",
+        "en": "Bletchley Park, England"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine Enigma verwandelt jeden Buchstaben mit Walzen, die sich drehen. Bisher waren es drei. Mit der vierten gab es 26-mal so viele Möglichkeiten. Die britischen Rechenmaschinen waren dafür zu langsam.\n\nGleichzeitig las der deutsche Funkdienst einen großen Teil der Befehle an die Geleitzüge mit. So wussten die U-Boote oft, wohin die Schiffe fuhren, und die Briten wussten nicht mehr, wo die U-Boote lagen. 1942 wurde das schlimmste Jahr auf dem Atlantik.",
+        "en": "An Enigma changes every letter with rotors that turn. Until now there had been three. With the fourth there were 26 times as many possibilities. The British machines were too slow for that.\n\nAt the same time the German radio service was reading a large part of the orders to the convoys. So the submarines often knew where the ships were going, and the British no longer knew where the submarines lay. 1942 became the worst year on the Atlantic."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bletchley Park Naval Enigma IMG 3604.JPG",
+        "caption": {
+          "de": "Eine Enigma der Marine mit vier Walzen in Bletchley Park.",
+          "en": "A naval Enigma with four rotors at Bletchley Park."
+        },
+        "credit": "Magnus Manske",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

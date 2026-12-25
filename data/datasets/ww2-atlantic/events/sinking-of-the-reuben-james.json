@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-reuben-james",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Reuben James sinkt vor dem Krieg",
+    "en": "The Reuben James is sunk before the war"
+  },
+  "summary": {
+    "de": "Ein U-Boot versenkt einen amerikanischen Zerstörer, der einen Geleitzug begleitet. 100 Männer sterben. Die USA sind offiziell noch im Frieden.",
+    "en": "A submarine sinks an American destroyer escorting a convoy. 100 men die. Officially the United States is still at peace."
+  },
+  "time": "1941-10-31",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1751680",
+    "wikipedia": {
+      "de": "Reuben James (Schiff, 1920)",
+      "en": "USS Reuben James (DD-245)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Reuben_James_(DD-245)",
+      "title": "Wikipedia (en): USS Reuben James (DD-245)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-27.0833, 51.9833],
+      "name": {
+        "de": "Nordatlantik, südlich von Island",
+        "en": "North Atlantic, south of Iceland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Zerstörer fuhr mit dem Geleitzug HX 156, als ihn im Morgengrauen ein Torpedo von U 552 traf. Er hatte einem Handelsschiff gegolten. Der Bug riss ab und sank sofort. Das Heck folgte nach fünf Minuten.\n\nVon 144 Menschen überlebten 44, kein einziger Offizier war dabei. Es war das erste Kriegsschiff der USA, das in diesem Krieg in Europa versenkt wurde.\n\nFünf Wochen später griff Japan Pearl Harbor an, und Deutschland erklärte den USA den Krieg.",
+        "en": "The destroyer was sailing with convoy HX 156 when a torpedo from U-552 hit her at dawn. It had been meant for a merchant ship. The bow broke off and sank at once. The stern followed after five minutes.\n\nOf 144 people 44 survived, and not one officer was among them. She was the first warship of the United States to be sunk in this war in Europe.\n\nFive weeks later Japan attacked Pearl Harbor, and Germany declared war on the United States."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "USS Reuben James (DD-245) on 29 April 1939.jpg",
+        "caption": {
+          "de": "Die Reuben James auf dem Hudson in New York, April 1939.",
+          "en": "The Reuben James on the Hudson in New York, April 1939."
+        },
+        "credit": "U.S. Navy, Ted Stone",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 100
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

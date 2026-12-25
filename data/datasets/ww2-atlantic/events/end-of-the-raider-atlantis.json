@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:end-of-the-raider-atlantis",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Das Schiff mit den vielen Namen",
+    "en": "The ship with many names"
+  },
+  "summary": {
+    "de": "602 Tage lang hat die Atlantis unter falschen Flaggen Frachter überfallen. Ein britischer Kreuzer durchschaut sie im Südatlantik.",
+    "en": "For 602 days the Atlantis has raided freighters under false flags. In the South Atlantic a British cruiser sees through her."
+  },
+  "time": "1941-11-22",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q701529",
+    "wikipedia": {
+      "de": "Atlantis (Schiff, 1938)",
+      "en": "German auxiliary cruiser Atlantis"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Atlantis",
+      "title": "Wikipedia (en): German auxiliary cruiser Atlantis"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-18.7, -4.2],
+      "name": {
+        "de": "Südatlantik",
+        "en": "South Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Atlantis war ein Frachter mit versteckten Kanonen. Mal sah sie japanisch aus, mal norwegisch, mal niederländisch. So kam sie nah an andere Schiffe heran. 22 versenkte oder kaperte sie.\n\nAm 22. November 1941 gab sie sich als die niederländische Polyphemus aus. Der Kreuzer Devonshire fragte per Funk nach, ob das stimmte, und eröffnete dann das Feuer.\n\nRund 300 Männer nahm ein U-Boot auf oder zog sie auf Flößen und in Booten hinter sich her. Auch das Schiff, das sie dann abholte, ging wenige Tage später verloren.",
+        "en": "The Atlantis was a freighter with hidden guns. Sometimes she looked Japanese, sometimes Norwegian, sometimes Dutch. So she came close to other ships. She sank or captured 22 of them.\n\nOn 22 November 1941 she passed herself off as the Dutch Polyphemus. The cruiser Devonshire asked by radio whether that was true and then opened fire.\n\nA submarine took on about 300 men or towed them behind it on rafts and in boats. The ship that then picked them up was lost a few days later too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German raider Atlantis as Tamesis.jpg",
+        "caption": {
+          "de": "Die Atlantis, als norwegischer Frachter Tamesis verkleidet, 1940.",
+          "en": "The Atlantis disguised as the Norwegian freighter Tamesis, 1940."
+        },
+        "credit": "Unknown",
+        "license": "CC0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

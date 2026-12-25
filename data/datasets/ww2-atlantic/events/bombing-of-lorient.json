@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bombing-of-lorient",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Lorient wird zerstört, die Bunker bleiben",
+    "en": "Lorient is destroyed, the bunkers remain"
+  },
+  "summary": {
+    "de": "Britische Bomber legen die französische Hafenstadt in Trümmer. Den Beton über den U-Booten können sie nicht durchschlagen.",
+    "en": "British bombers lay the French port in ruins. They cannot break through the concrete above the submarines."
+  },
+  "time": {
+    "start": "1943-01-14",
+    "end": "1943-02-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lorient",
+      "title": "Wikipedia (en): Lorient",
+      "locator": "World War II"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/U-Boot-Bunker_in_Lorient",
+      "title": "Wikipedia (de): U-Boot-Bunker in Lorient"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.3667, 47.7483],
+      "name": {
+        "de": "Lorient, Frankreich",
+        "en": "Lorient, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:french-provisional-government",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als die Bunker gebaut wurden, hätte man sie noch leicht treffen können. Jetzt lagen die Boote unter meterdickem Beton. Also zielten die Bomber auf die Stadt, die den Hafen am Leben hielt.\n\nFlugblätter hatten die Menschen gewarnt. In vier Wochen fielen mehr als 60.000 Brandbomben. Lorient brannte fast völlig nieder.\n\nDie U-Boote fuhren weiter ein und aus. Die Bunker stehen bis heute.",
+        "en": "While the bunkers were being built, they could still have been hit easily. Now the boats lay under metres of concrete. So the bombers aimed at the town that kept the port alive.\n\nLeaflets had warned the people. In four weeks more than 60,000 incendiary bombs fell. Lorient burned down almost completely.\n\nThe submarines went on sailing in and out. The bunkers still stand today."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

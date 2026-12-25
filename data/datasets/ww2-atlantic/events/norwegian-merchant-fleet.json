@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:norwegian-merchant-fleet",
+  "kind": "event.politics",
+  "title": {
+    "de": "Norwegens Schiffe fahren weiter",
+    "en": "Norway’s ships sail on"
+  },
+  "summary": {
+    "de": "Deutschland besetzt Norwegen, aber nicht seine Schiffe. Rund 1.000 von ihnen fahren für die Alliierten, unter ihnen viele moderne Tanker.",
+    "en": "Germany occupies Norway, but not its ships. About 1,000 of them sail for the Allies, among them many modern tankers."
+  },
+  "time": "1940-04-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1770539",
+    "wikipedia": {
+      "de": "Nortraship",
+      "en": "Nortraship"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nortraship",
+      "title": "Wikipedia (en): Nortraship"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.09, 51.51],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:norway",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Norwegen hatte die viertgrößte Handelsflotte der Welt. Nach dem Überfall funkten die Besatzer den Kapitänen, sie sollten in deutsche Häfen fahren. Sie taten es nicht.\n\nAm 22. April 1940 stellte die Regierung auf der Flucht die Schiffe unter ihren Befehl. In London entstand Nortraship, die größte Reederei der Welt. Ihre Tanker brachten Flugbenzin nach England.\n\n706 Schiffe gingen verloren. Von etwa 30.000 norwegischen Seeleuten starben 3.670, dazu 977 Ausländer auf ihren Schiffen. Im Mai 1945 bekamen die Eigentümer ihre Schiffe zurück. Um einen Teil ihres Lohns stritten die Seeleute nach dem Krieg noch lange.",
+        "en": "Norway had the fourth largest merchant fleet in the world. After the invasion the occupiers radioed the captains to sail to German ports. They did not.\n\nOn 22 April 1940 the government, on the run, put the ships under its own command. In London Nortraship was set up, the largest shipping company in the world. Its tankers brought aviation fuel to England.\n\n706 ships were lost. Of about 30,000 Norwegian sailors 3,670 died, and 977 foreigners on their ships. The ships were given back to their owners in May 1945. After the war the sailors argued for a long time over part of their wages."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Minnehallen-stavern.jpg",
+        "caption": {
+          "de": "Die Gedenkhalle für Norwegens Seeleute in Stavern.",
+          "en": "The memorial hall for Norway’s seamen in Stavern."
+        },
+        "credit": "Torstein Frogner",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:norway",
+        "best": 3670
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

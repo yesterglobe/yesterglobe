@@ -1,0 +1,154 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-atlantic",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Schlacht im Atlantik",
+    "en": "The Battle of the Atlantic"
+  },
+  "summary": {
+    "de": "Fast sechs Jahre lang versuchen deutsche U-Boote, Großbritannien vom Nachschub abzuschneiden. 3.500 Handelsschiffe sinken.",
+    "en": "For almost six years German submarines try to cut Britain off from its supplies. 3,500 merchant ships are sunk."
+  },
+  "time": {
+    "start": "1939-09-03",
+    "end": "1945-05-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q157627",
+    "wikipedia": {
+      "de": "Atlantikschlacht",
+      "en": "Battle of the Atlantic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "title": "Wikipedia (en): Battle of the Atlantic"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Atlantikschlacht",
+      "title": "Wikipedia (de): Atlantikschlacht"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-30, 52],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:canada",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:norway",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Großbritannien ist eine Insel. Mehr als eine Million Tonnen Waren brauchte es jede Woche von Übersee: Weizen, Fleisch, Öl, Erz. Deutschland wollte so viele Schiffe versenken, dass die Insel aufgeben muss.\n\nDie Schiffe fuhren in Geleitzügen, begleitet von Kriegsschiffen. Auf ihnen arbeiteten Seeleute aus Großbritannien, Indien, China, Norwegen, Kanada und vielen anderen Ländern. Im Mai 1943 verloren die U-Boote die Schlacht. Gefährlich blieben sie bis zum letzten Tag.\n\nEtwa 36.000 Seeleute der Handelsschiffe starben und ebenso viele der Kriegsmarinen. Von 40.000 Männern auf den U-Booten kamen etwa 30.000 nicht zurück. Kein anderer Teil des Krieges dauerte so lange.",
+        "en": "Britain is an island. It needed more than a million tons of goods from overseas every week: wheat, meat, oil, ore. Germany wanted to sink so many ships that the island would have to give up.\n\nThe ships sailed in convoys, accompanied by warships. On board were sailors from Britain, India, China, Norway, Canada and many other countries. In May 1943 the submarines lost the battle. They stayed dangerous until the last day.\n\nAbout 36,000 sailors of the merchant ships died and as many of the navies. Of 40,000 men on the German submarines about 30,000 did not come back. No other part of the war lasted so long."
+      },
+      "significance": {
+        "de": "Ohne die Schiffe über den Atlantik hätte Großbritannien nicht weiterkämpfen können, und die Landung in der Normandie wäre unmöglich gewesen.",
+        "en": "Without the ships across the Atlantic Britain could not have gone on fighting, and the landing in Normandy would have been impossible."
+      },
+      "note": {
+        "de": "Bei den Toten auf Handelsschiffen nennen die Quellen zwischen 30.000 und 36.000.",
+        "en": "For the dead on merchant ships the sources give between 30,000 and 36,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Allied convoy underway in the Atlantic Ocean near Iceland, circa in 1942 (80-G-72409).jpg",
+        "caption": {
+          "de": "Ein Geleitzug vor Island, um 1942.",
+          "en": "A convoy off Iceland, about 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Officers on the bridge.jpg",
+        "caption": {
+          "de": "Auf der Brücke eines Zerstörers halten Männer nach U-Booten Ausschau, Oktober 1941.",
+          "en": "Men on the bridge of a destroyer watch for submarines, October 1941."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Rescued merchantmen on U.S. Navy patrol boat after 83 days on raft, March 1943 (24632469322).jpg",
+        "caption": {
+          "de": "Drei Seeleute, die nach 83 Tagen auf einem Floß im Südatlantik gerettet wurden, März 1943.",
+          "en": "Three seamen rescued in the South Atlantic after 83 days on a raft, March 1943."
+        },
+        "credit": "U.S. Office of War Information",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 30264,
+        "high": 36000,
+        "note": {
+          "de": "Seeleute der alliierten Handelsschiffe.",
+          "en": "Sailors of the Allied merchant ships."
+        }
+      },
+      {
+        "measure": "killed",
+        "best": 36200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Männer der alliierten Kriegsmarinen.",
+          "en": "Men of the Allied navies."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 28000,
+        "high": 30000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Männer der U-Boote.",
+          "en": "Men of the submarines."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:second-world-war"
+      }
+    ]
+  }
+}

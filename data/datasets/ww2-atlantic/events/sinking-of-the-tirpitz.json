@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-tirpitz",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Die Tirpitz kentert",
+    "en": "The Tirpitz capsizes"
+  },
+  "summary": {
+    "de": "Britische Bomber treffen das größte deutsche Schlachtschiff bei Tromsø. Es dreht sich in wenigen Minuten um. Etwa tausend Männer sterben.",
+    "en": "British bombers hit the largest German battleship near Tromsø. She rolls over within minutes. About a thousand men die."
+  },
+  "time": "1944-11-12",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7096876",
+    "wikipedia": {
+      "en": "Operation Catechism"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Catechism",
+      "title": "Wikipedia (en): Operation Catechism"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_battleship_Tirpitz",
+      "title": "Wikipedia (en): German battleship Tirpitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.8072, 69.6469],
+      "name": {
+        "de": "Bei Tromsø, Norwegen",
+        "en": "Near Tromsø, Norway"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fast drei Jahre lang hatte die Tirpitz in norwegischen Fjorden gelegen. Auf ein feindliches Schiff schoss sie nie. Allein weil es sie gab, musste die britische Flotte immer genug Schiffe bereithalten.\n\nAn diesem Morgen kamen 29 schwere Bomber, jeder mit einer einzigen riesigen Bombe. Deutsche Jäger halfen dem Schiff nicht.\n\nNach wenigen Treffern kippte es um und lag mit dem Kiel nach oben. Viele Männer waren im Rumpf eingeschlossen. Retter schnitten den Stahl auf und holten 82 von ihnen heraus.",
+        "en": "For almost three years the Tirpitz had lain in Norwegian fjords. She never fired at an enemy ship. Simply because she existed, the British fleet always had to keep enough ships ready.\n\nOn this morning 29 heavy bombers came, each with a single huge bomb. German fighters did not help the ship.\n\nAfter a few hits she rolled over and lay with her keel up. Many men were trapped inside the hull. Rescuers cut the steel open and got 82 of them out."
+      },
+      "note": {
+        "de": "Die Angaben zu den Toten reichen von etwa 940 bis 1.204.",
+        "en": "The figures for the dead range from about 940 to 1,204."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battlehip Tirpitz capsized at Tromso c1944.jpg",
+        "caption": {
+          "de": "Der Rumpf der Tirpitz bei Tromsø, 22. März 1945.",
+          "en": "The hull of the Tirpitz near Tromsø, 22 March 1945."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 940,
+        "high": 1204,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

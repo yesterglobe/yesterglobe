@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:bases-in-the-azores",
+  "kind": "event.politics.treaty",
+  "title": {
+    "de": "Ein Vertrag aus dem Jahr 1373",
+    "en": "A treaty from the year 1373"
+  },
+  "summary": {
+    "de": "Portugal bleibt neutral, lässt aber britische Flugzeuge auf die Azoren. Churchill beruft sich auf ein Bündnis, das fast 600 Jahre alt ist.",
+    "en": "Portugal stays neutral but lets British aircraft use the Azores. Churchill refers to an alliance that is almost 600 years old."
+  },
+  "time": "1943-10",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Portugal_during_World_War_II",
+      "title": "Wikipedia (en): Portugal during World War II",
+      "locator": "Azores"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev2.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "October 1943"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-27.09, 38.76],
+      "name": {
+        "de": "Lajes, Azoren",
+        "en": "Lajes, Azores"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:portugal",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Inseln liegen mitten im Atlantik. Von dort konnten Flugzeuge Wege überwachen, die sie sonst nicht erreichten.\n\nLange fürchtete Portugals Diktator António Salazar einen deutschen Angriff durch Spanien. Im August 1943 stimmte er zu, vom Oktober an kamen die Briten.\n\nChurchill erinnerte im Parlament an den Vertrag, den England und Portugal im Jahr 1373 geschlossen hatten. Viele Abgeordnete hatten noch nie davon gehört.",
+        "en": "The islands lie in the middle of the Atlantic. From there aircraft could watch routes that they could not reach otherwise.\n\nFor a long time Portugal’s dictator António Salazar feared a German attack through Spain. In August 1943 he agreed, and from October the British came.\n\nIn Parliament Churchill recalled the treaty that England and Portugal had made in the year 1373. Many members had never heard of it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vickers Wellington at Lajes - Royal Air Force Coastal Command - No. 247 Group Operations in the Azores, 1943-1945 CA143.jpg",
+        "caption": {
+          "de": "Ein britisches Flugzeug zur U-Boot-Jagd in Lajes auf den Azoren.",
+          "en": "A British aircraft for hunting submarines at Lajes in the Azores."
+        },
+        "credit": "Royal Air Force, Flying Officer H. Hensser",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

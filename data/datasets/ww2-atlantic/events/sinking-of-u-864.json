@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-u-864",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "U-Boot gegen U-Boot",
+    "en": "Submarine against submarine"
+  },
+  "summary": {
+    "de": "Vor Bergen versenkt das britische U-Boot Venturer ein deutsches, während beide getaucht fahren. Das ist sonst nie geschehen.",
+    "en": "Off Bergen the British submarine Venturer sinks a German one while both are submerged. That has never happened otherwise."
+  },
+  "time": "1945-02-09",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q700927",
+    "wikipedia": {
+      "de": "U 864",
+      "en": "German submarine U-864"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-864",
+      "title": "Wikipedia (en): German submarine U-864"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.6208, 60.7694],
+      "name": {
+        "de": "Vor Bergen, Norwegen",
+        "en": "Off Bergen, Norway"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:japan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "U 864 sollte Pläne und Teile für Düsenflugzeuge nach Japan bringen, dazu rund 60 Tonnen Quecksilber. An Bord waren deutsche Ingenieure und zwei japanische Fachleute. Dann lief ein Motor unrund, und das Boot musste umkehren.\n\nDie Venturer hörte das Geräusch und folgte ihm lange. So einen Angriff hatte niemand je geübt. Alle 73 Menschen auf U 864 starben.\n\nDas Wrack liegt in 150 Metern Tiefe. Aus den rostigen Flaschen sickert Quecksilber ins Meer, bis in unsere Zeit.",
+        "en": "U-864 was to take plans and parts for jet aircraft to Japan, along with about 60 tonnes of mercury. German engineers and two Japanese experts were on board. Then an engine ran unevenly and the boat had to turn back.\n\nThe Venturer heard the noise and followed it for a long time. Nobody had ever practised such an attack. All 73 people on U-864 died.\n\nThe wreck lies at a depth of 150 metres. Mercury has been seeping into the sea from the rusty flasks, down to our own time."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 73
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

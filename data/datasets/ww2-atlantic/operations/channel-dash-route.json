@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:channel-dash-route",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Brest durch den Kanal",
+    "en": "From Brest through the Channel"
+  },
+  "summary": {
+    "de": "In der Nacht losfahren, mittags vor Dover: Zwölf Stunden lang bemerkt niemand die drei großen Schiffe und ihre Begleiter.",
+    "en": "Leaving at night, off Dover at noon: for twelve hours nobody notices the three large ships and their escorts."
+  },
+  "time": {
+    "start": "1942-02-11",
+    "end": "1942-02-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+      "title": "Wikipedia (en): Channel Dash"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-02-11T22:45+01:00",
+          "at": [-4.49, 48.36],
+          "place": "Brest",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+              "title": "Wikipedia (en): Channel Dash"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-02-12T00:30+01:00",
+          "at": [-5.4, 48.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-02-12T05:30+01:00",
+          "at": [-2.3, 49.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-02-12T13:00+01:00",
+          "at": [1.5, 50.97],
+          "place": "Dover",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+              "title": "Wikipedia (en): Channel Dash"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-02-12T15:30+01:00",
+          "at": [3.1, 51.75],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+              "title": "Wikipedia (en): Channel Dash"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-02-12T20:55+01:00",
+          "at": [5, 53.5],
+          "place": "Terschelling",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+              "title": "Wikipedia (en): Channel Dash"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-02-13T09:00+01:00",
+          "at": [8.7, 53.95],
+          "place": "Cuxhaven",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+              "title": "Wikipedia (en): Channel Dash"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:channel-dash"
+      }
+    ]
+  }
+}

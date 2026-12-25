@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:u-156-and-the-laconia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "U 156 und die Laconia",
+    "en": "U-156 and the Laconia"
+  },
+  "summary": {
+    "de": "Von Lorient bis unter den Äquator: Dort versenkt Hartenstein das Schiff, dort versucht er vier Tage lang, Menschen zu retten.",
+    "en": "From Lorient to south of the equator: there Hartenstein sinks the ship, and there he tries to save people for four days."
+  },
+  "time": {
+    "start": "1942-08-20",
+    "end": "1942-09-16"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-156_(1941)",
+      "title": "Wikipedia (en): German submarine U-156 (1941)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laconia_incident",
+      "title": "Wikipedia (en): Laconia incident"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-08-20",
+          "at": [-3.36, 47.73],
+          "place": "Lorient",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-156_(1941)",
+              "title": "Wikipedia (en): German submarine U-156 (1941)"
+            }
+          ]
+        },
+        {
+          "t": "1942-08-27",
+          "at": [-15, 38],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-09-04",
+          "at": [-22, 16],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-09-12T22:00+00:00",
+          "at": [-11.4167, -4.5667],
+          "place": "Laconia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Laconia_incident",
+              "title": "Wikipedia (en): Laconia incident"
+            }
+          ]
+        },
+        {
+          "t": "1942-09-16T11:25+00:00",
+          "at": [-11.6, -4.9],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Laconia_incident",
+              "title": "Wikipedia (en): Laconia incident"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-laconia"
+      }
+    ]
+  }
+}

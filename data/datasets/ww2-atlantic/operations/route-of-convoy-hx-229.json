@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:route-of-convoy-hx-229",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Weg des Geleitzugs HX 229",
+    "en": "The route of convoy HX 229"
+  },
+  "summary": {
+    "de": "Vierzig Schiffe verlassen New York mit Getreide, Zucker und Öl. Siebenundzwanzig erreichen Liverpool.",
+    "en": "Forty ships leave New York with grain, sugar and oil. Twenty-seven reach Liverpool."
+  },
+  "time": {
+    "start": "1943-03-08",
+    "end": "1943-03-23"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+      "title": "Wikipedia (de): Geleitzug HX 229"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122",
+      "title": "Wikipedia (en): Convoys HX 229/SC 122"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "trade",
+      "path": [
+        {
+          "t": "1943-03-08",
+          "at": [-74.03, 40.66],
+          "place": "New York",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+              "title": "Wikipedia (de): Geleitzug HX 229"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-12",
+          "at": [-58, 44],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-03-14",
+          "at": [-48, 47],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-03-16T22:00+00:00",
+          "at": [-34.77, 50.63],
+          "place": "Elin K.",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+              "title": "Wikipedia (de): Geleitzug HX 229"
+            }
+          ]
+        },
+        {
+          "t": "1943-03-17T12:00+00:00",
+          "at": [-33.33, 51.07],
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+              "title": "Wikipedia (de): Geleitzug HX 229"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-03-18T15:00+00:00",
+          "at": [-28.08, 53.58],
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+              "title": "Wikipedia (de): Geleitzug HX 229"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-03-19T12:00+00:00",
+          "at": [-23.57, 54.38],
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+              "title": "Wikipedia (de): Geleitzug HX 229"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-03-21",
+          "at": [-12, 56],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-03-23",
+          "at": [-3.04, 53.44],
+          "place": "Liverpool",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122",
+              "title": "Wikipedia (en): Convoys HX 229/SC 122"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:convoys-hx-229-and-sc-122"
+      }
+    ]
+  }
+}

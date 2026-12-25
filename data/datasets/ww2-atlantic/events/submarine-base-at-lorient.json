@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:submarine-base-at-lorient",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die U-Boote ziehen nach Lorient",
+    "en": "The submarines move to Lorient"
+  },
+  "summary": {
+    "de": "Nach der Niederlage Frankreichs starten deutsche U-Boote von der Atlantikküste. Der Weg zu den Geleitzügen wird 700 Kilometer kürzer.",
+    "en": "After the defeat of France German submarines sail from the Atlantic coast. The way to the convoys becomes 700 kilometres shorter."
+  },
+  "time": "1940-07",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/U-Boot-Bunker_in_Lorient",
+      "title": "Wikipedia (de): U-Boot-Bunker in Lorient"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "title": "Wikipedia (en): Battle of the Atlantic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.3711, 47.73],
+      "name": {
+        "de": "Lorient, Bretagne",
+        "en": "Lorient, Brittany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis Juni 1940 mussten die Boote von der Nordsee um Schottland herumfahren. Schon am 26. Juni sah sich ihr Befehlshaber Karl Dönitz den Hafen von Lorient an. Anfang Juli lief das erste Boot dort ein.\n\nBrest, Saint-Nazaire, La Pallice und Bordeaux wurden ebenfalls zu Stützpunkten. Die Boote konnten nun länger draußen bleiben. Die Besatzungen nannten die Monate bis Anfang 1941 die „glückliche Zeit“.\n\nAb 1941 baute die Organisation Todt riesige Bunker, die keine Bombe durchschlug. Sie stehen noch heute.",
+        "en": "Until June 1940 the boats had to go round Scotland from the North Sea. As early as 26 June their commander Karl Dönitz looked at the harbour of Lorient. At the beginning of July the first boat came in there.\n\nBrest, Saint-Nazaire, La Pallice and Bordeaux became bases too. The boats could now stay out longer. The crews called the months until early 1941 the “happy time”.\n\nFrom 1941 the Organisation Todt built huge bunkers that bombs could not break. They still stand today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lorient submarine base 2007 2.jpg",
+        "caption": {
+          "de": "Die Bunker von Lorient im Jahr 2007.",
+          "en": "The bunkers of Lorient in 2007."
+        },
+        "credit": "Vberger",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

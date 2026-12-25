@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-dorchester",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Vier Geistliche geben ihre Schwimmwesten her",
+    "en": "Four chaplains give away their life jackets"
+  },
+  "summary": {
+    "de": "Ein Truppenschiff sinkt im eisigen Meer vor Grönland. Ein Rabbiner, ein Priester und zwei Pfarrer helfen anderen und gehen mit unter.",
+    "en": "A troopship sinks in the icy sea off Greenland. A rabbi, a priest and two ministers help others and go down with her."
+  },
+  "time": "1943-02-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7865768",
+    "wikipedia": {
+      "en": "SS Dorchester"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Dorchester",
+      "title": "Wikipedia (en): SS Dorchester"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Four_Chaplains",
+      "title": "Wikipedia (en): Four Chaplains"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-48.7, 59.3667],
+      "name": {
+        "de": "Labradorsee, vor Grönland",
+        "en": "Labrador Sea, off Greenland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurz vor ein Uhr nachts traf ein Torpedo von U 223 die Dorchester. Viele Männer schliefen ohne Schwimmweste, weil es unter Deck heiß war.\n\nGeorge Fox, Alexander Goode, Clark Poling und John Washington verteilten Westen. Als keine mehr da waren, gaben sie ihre eigenen her. Überlebende sahen sie Arm in Arm an Deck beten.\n\nDas Wasser war nur ein Grad warm. Viele waren so steif vor Kälte, dass sie die Netze der Retter nicht mehr greifen konnten. Schwimmer der Küstenwache sprangen zu ihnen ins Meer und banden Seile um sie. Von 904 Menschen an Bord starben 674.",
+        "en": "Shortly before one o’clock at night a torpedo from U-223 hit the Dorchester. Many men were sleeping without a life jacket because it was hot below deck.\n\nGeorge Fox, Alexander Goode, Clark Poling and John Washington handed out jackets. When none were left, they gave away their own. Survivors saw them praying on deck, arm in arm.\n\nThe water was only one degree Celsius. Many were so stiff with cold that they could no longer grasp the nets of the rescuers. Swimmers of the Coast Guard jumped into the sea to them and tied lines around them. Of 904 people on board 674 died."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Four Chaplains stamp1.png",
+        "caption": {
+          "de": "Die vier Geistlichen auf einer Briefmarke von 1948.",
+          "en": "The four chaplains on a postage stamp of 1948."
+        },
+        "credit": "U.S. Post Office Department",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Escanaba-Dorchester rescue.jpg",
+        "caption": {
+          "de": "Die Escanaba rettet Männer der Dorchester. Gemälde.",
+          "en": "The Escanaba rescues men of the Dorchester. Painting."
+        },
+        "credit": "Robert Lavin / U.S. Coast Guard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 674,
+        "note": {
+          "de": "Ein weiterer Mensch starb nach der Rettung.",
+          "en": "One more person died after the rescue."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

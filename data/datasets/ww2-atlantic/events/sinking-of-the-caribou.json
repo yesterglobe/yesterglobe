@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-caribou",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Fähre nach Neufundland",
+    "en": "The ferry to Newfoundland"
+  },
+  "summary": {
+    "de": "Ein U-Boot versenkt nachts die Fähre Caribou zwischen Kanada und Neufundland. 137 Menschen sterben, auch Familien mit Kindern.",
+    "en": "At night a submarine sinks the ferry Caribou between Canada and Newfoundland. 137 people die, families with children among them."
+  },
+  "time": "1942-10-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1036113",
+    "wikipedia": {
+      "de": "Caribou (Schiff, 1925)",
+      "en": "SS Caribou"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Caribou",
+      "title": "Wikipedia (en): SS Caribou"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_St._Lawrence",
+      "title": "Wikipedia (en): Battle of the St. Lawrence"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-59.4833, 47.3167],
+      "name": {
+        "de": "Cabotstraße, Kanada",
+        "en": "Cabot Strait, Canada"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Mai 1942 kamen U-Boote bis in den Sankt-Lorenz-Golf, tief nach Kanada hinein. 23 Schiffe versenkten sie dort. Von den Dörfern am Ufer sah man die Brände. Kanada sperrte den Fluss für alle Schiffe nach Übersee.\n\nDie Fähre fuhr nur bei Dunkelheit und mit einem Begleitschiff. In der Nacht zum 14. Oktober traf sie ein Torpedo von U 69. An Bord waren 237 Menschen. Kapitän Benjamin Tavernor starb zusammen mit seinen Söhnen Stanley und Harold, die mit ihm fuhren.",
+        "en": "From May 1942 submarines came as far as the Gulf of St. Lawrence, deep into Canada. They sank 23 ships there. From the villages on the shore people could see the fires. Canada closed the river to all ships going overseas.\n\nThe ferry sailed only in darkness and with an escort. In the night of 13 to 14 October a torpedo from U-69 hit her. 237 people were on board. Captain Benjamin Tavernor died together with his sons Stanley and Harold, who sailed with him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Newfoundland SS Caribou-2d.jpg",
+        "caption": {
+          "de": "Die Caribou auf einer Briefmarke Neufundlands von 1928.",
+          "en": "The Caribou on a Newfoundland postage stamp of 1928."
+        },
+        "credit": "Newfoundland Post Office",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 137
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

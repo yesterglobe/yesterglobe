@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:greer-incident",
+  "kind": "event.politics",
+  "title": {
+    "de": "Roosevelt gibt den Schießbefehl",
+    "en": "Roosevelt gives the order to shoot"
+  },
+  "summary": {
+    "de": "Der amerikanische Zerstörer Greer und ein U-Boot beschießen sich. Der Präsident lässt deutsche Kriegsschiffe von nun an angreifen.",
+    "en": "The American destroyer Greer and a submarine fire at each other. From now on the president has German warships attacked."
+  },
+  "time": {
+    "start": "1941-09-04",
+    "end": "1941-09-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/USS_Greer_(DD-145)",
+      "title": "Wikipedia (en): USS Greer (DD-145)"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "July and September 1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-27, 62.8],
+      "name": {
+        "de": "Vor Island",
+        "en": "Off Iceland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die USA waren noch neutral, aber nicht mehr unbeteiligt. Seit Juli bewachten ihre Soldaten Island.\n\nAm 4. September trafen die Greer und U 652 aufeinander. Beide Seiten sagten, die andere habe angefangen. Niemand wurde getroffen.\n\nEine Woche später erklärte Roosevelt im Radio, das U-Boot habe ohne Grund auf ein amerikanisches Schiff geschossen. Die Marine werde deutsche Kriegsschiffe nun ohne Warnung angreifen. Von Mitte September an begleitete sie auch Geleitzüge nach England.",
+        "en": "The United States was still neutral but no longer uninvolved. Since July its soldiers had been guarding Iceland.\n\nOn 4 September the Greer and U-652 met. Both sides said that the other had started it. Nobody was hit.\n\nA week later Roosevelt declared on the radio that the submarine had fired on an American ship for no reason. The navy would now attack German warships without warning. From mid-September it also escorted convoys to England."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "FDR-September-11-1941.jpg",
+        "caption": {
+          "de": "Präsident Roosevelt spricht im Radio, 11. September 1941. Der schwarze Streifen am Arm gilt seiner Mutter, die vier Tage vorher gestorben war.",
+          "en": "President Roosevelt speaks on the radio, 11 September 1941. The black band on his arm is for his mother, who had died four days earlier."
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

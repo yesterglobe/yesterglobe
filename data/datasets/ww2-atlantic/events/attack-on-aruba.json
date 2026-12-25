@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:attack-on-aruba",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Öl brennt vor Aruba",
+    "en": "Oil burns off Aruba"
+  },
+  "summary": {
+    "de": "Auf der kleinen niederländischen Insel stehen zwei der größten Raffinerien der Welt. U-Boote versenken davor die Tanker.",
+    "en": "Two of the largest refineries in the world stand on the small Dutch island. Submarines sink the tankers in front of them."
+  },
+  "time": "1942-02-16",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q543043",
+    "wikipedia": {
+      "de": "Angriff auf Aruba",
+      "en": "Attack on Aruba"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Attack_on_Aruba",
+      "title": "Wikipedia (en): Attack on Aruba"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-69.9, 12.43],
+      "name": {
+        "de": "San Nicolas, Aruba",
+        "en": "San Nicolas, Aruba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus Venezuela kam das Rohöl, auf Aruba wurde es zu Flugbenzin. Nachts tauchte U 156 vor dem Hafen auf und schoss Torpedos auf die liegenden Tanker. Das brennende Öl trieb auf dem Wasser.\n\nDann wollte Kommandant Werner Hartenstein die Raffinerie beschießen. Seine Leute hatten vergessen, den Deckel vom Rohr der Kanone zu nehmen, und sie explodierte.\n\nMindestens 47 Seeleute starben in diesen Tagen. Insgesamt sieben deutsche und italienische Boote jagten Öltanker in der Karibik.",
+        "en": "Crude oil came from Venezuela, and on Aruba it was turned into aviation fuel. At night U-156 surfaced off the harbour and fired torpedoes at the tankers lying there. The burning oil drifted on the water.\n\nThen Commander Werner Hartenstein wanted to shell the refinery. His men had forgotten to take the cap off the barrel of the gun, and it blew up.\n\nAt least 47 sailors died in these days. Seven German and Italian boats in all were hunting oil tankers in the Caribbean."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 47
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

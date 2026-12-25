@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoy-hg-76",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Captain Walker schlägt zurück",
+    "en": "Captain Walker hits back"
+  },
+  "summary": {
+    "de": "Der Geleitzug HG 76 hat einen eigenen kleinen Flugzeugträger. Fünf U-Boote sinken und nur zwei Frachter.",
+    "en": "Convoy HG 76 has a small aircraft carrier of its own. Five submarines are sunk and only two freighters."
+  },
+  "time": {
+    "start": "1941-12-14",
+    "end": "1941-12-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3689898",
+    "wikipedia": {
+      "en": "Convoy HG 76"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_HG_76",
+      "title": "Wikipedia (en): Convoy HG 76"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Audacity_(D10)",
+      "title": "Wikipedia (en): HMS Audacity (D10)"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "December 1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-19.9, 43.75],
+      "name": {
+        "de": "Westlich von Spanien",
+        "en": "West of Spain"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "32 Schiffe fuhren von Gibraltar nach England. Auf dieser Strecke hatten die Geleitzüge schwere Verluste gehabt. Diesmal war die Audacity dabei, ein umgebauter deutscher Bananendampfer. Ihre Jäger schossen zwei große Aufklärer ab und drückten die U-Boote unter Wasser.\n\nDer Kommandant der Begleiter, Frederic Walker, wartete nicht, bis ein U-Boot kam. Er ging selbst auf die Suche und blieb an jedem dran.\n\nIn der Nacht zum 22. Dezember wurde die Audacity versenkt. Trotzdem galt die Fahrt als der erste große Sieg für einen Geleitzug.",
+        "en": "32 ships sailed from Gibraltar to England. On this route the convoys had suffered heavy losses. This time the Audacity was with them, a converted German banana boat. Her fighters shot down two large reconnaissance aircraft and forced the submarines under water.\n\nThe commander of the escorts, Frederic Walker, did not wait for a submarine to come. He went looking himself and stayed on each of them.\n\nIn the night of 21 to 22 December the Audacity was sunk. All the same the voyage was seen as the first great victory of a convoy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Audacity (D10).jpg",
+        "caption": {
+          "de": "Die Audacity war vorher ein deutscher Frachter. Auf dem Deck standen ihre Flugzeuge im Freien.",
+          "en": "The Audacity had been a German freighter. Her aircraft stood in the open on the deck."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

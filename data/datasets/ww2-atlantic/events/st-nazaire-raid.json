@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:st-nazaire-raid",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Überfall auf Saint-Nazaire",
+    "en": "The raid on St Nazaire"
+  },
+  "summary": {
+    "de": "Ein alter Zerstörer voller Sprengstoff rammt das Tor des größten Docks am Atlantik. Kein deutsches Schlachtschiff kann dort mehr repariert werden.",
+    "en": "An old destroyer full of explosives rams the gate of the largest dock on the Atlantic. No German battleship can be repaired there any more."
+  },
+  "time": "1942-03-28",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q572676",
+    "wikipedia": {
+      "de": "Operation Chariot",
+      "en": "St Nazaire Raid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+      "title": "Wikipedia (en): St Nazaire Raid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.1967, 47.275],
+      "name": {
+        "de": "Saint-Nazaire, Frankreich",
+        "en": "St Nazaire, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nur ein Dock an der Atlantikküste war groß genug für die Tirpitz, das Schwesterschiff der Bismarck. Die Campbeltown fuhr nachts mitten ins Feuer und bohrte sich in das Tor. Soldaten sprangen an Land und zerstörten Pumpen und Winden.\n\nDie kleinen Boote, die sie zurückbringen sollten, brannten fast alle. 169 Männer starben, 215 kamen in Gefangenschaft.\n\nDie Deutschen glaubten, das sei alles gewesen. Gegen Mittag gingen Offiziere und Zivilisten auf dem gerammten Schiff umher. Dann explodierte die versteckte Ladung und tötete etwa 360 Menschen. Das Dock blieb bis 1948 zerstört.",
+        "en": "Only one dock on the Atlantic coast was large enough for the Tirpitz, the sister ship of the Bismarck. The Campbeltown sailed at night right into the fire and bored into the gate. Soldiers jumped ashore and destroyed pumps and winding gear.\n\nAlmost all the small boats that were to take them back burned. 169 men died, 215 were taken prisoner.\n\nThe Germans believed that this had been all. Around noon officers and civilians were walking about on the rammed ship. Then the hidden charge exploded and killed about 360 people. The dock remained out of action until 1948."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101II-MW-3722-03, St. Nazaire, Zerstörer 'HMS Campbeltown'.jpg",
+        "caption": {
+          "de": "Die Campbeltown steckt im Tor des Docks, 28. März 1942, vor der Explosion.",
+          "en": "The Campbeltown stuck in the gate of the dock, 28 March 1942, before the explosion."
+        },
+        "credit": "Kramer / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 169
+      },
+      {
+        "measure": "killed",
+        "best": 360,
+        "confidence": "approximate",
+        "note": {
+          "de": "Menschen auf dem Schiff und in der Nähe, auch Zivilisten.",
+          "en": "People on and near the ship, civilians too."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

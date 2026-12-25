@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:u-234-surrenders-at-sea",
+  "kind": "operation.movement",
+  "title": {
+    "de": "U 234 gibt auf hoher See auf",
+    "en": "U-234 gives up on the high seas"
+  },
+  "summary": {
+    "de": "Ziel ist Japan. Mitten im Atlantik endet der Krieg in Europa, und das Boot mit dem Uran landet in New Hampshire.",
+    "en": "The destination is Japan. In the middle of the Atlantic the war in Europe ends, and the boat with the uranium ends up in New Hampshire."
+  },
+  "time": {
+    "start": "1945-03-25",
+    "end": "1945-05-19"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+      "title": "Wikipedia (en): German submarine U-234"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1945-03-25",
+          "at": [10.15, 54.33],
+          "place": "Kiel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+              "title": "Wikipedia (en): German submarine U-234"
+            }
+          ]
+        },
+        {
+          "t": "1945-03-27",
+          "at": [8, 58.13],
+          "place": "Kristiansand",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+              "title": "Wikipedia (en): German submarine U-234"
+            }
+          ]
+        },
+        {
+          "t": "1945-04-15",
+          "at": [8, 58.13],
+          "place": "Kristiansand",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+              "title": "Wikipedia (en): German submarine U-234"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1945-04-25",
+          "at": [-14, 62],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-05-10",
+          "at": [-35, 48],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-05-14",
+          "at": [-50, 42],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+              "title": "Wikipedia (en): German submarine U-234"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1945-05-19",
+          "at": [-70.74, 43.08],
+          "place": "Portsmouth, New Hampshire",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-234",
+              "title": "Wikipedia (en): German submarine U-234"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:surrender-of-u-234"
+      }
+    ]
+  }
+}

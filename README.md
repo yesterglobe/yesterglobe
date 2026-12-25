@@ -67,6 +67,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `ww2-europe-1945`        | The end of the war in Europe, from the Vistula to Nuremberg, 1945         | Curated here                   | CC BY 4.0 |
 | `ww2-pacific-1943`       | The war in the Pacific and Asia from Tarawa to Tokyo Bay, 1943 to 1945    | Curated here                   | CC BY 4.0 |
 | `ww2-bombing-war`        | The bombing of cities from Guernica to Potsdam, and what came of it       | Curated here                   | CC BY 4.0 |
+| `ww2-atlantic`           | The war in the Atlantic: submarines, convoys and the seamen               | Curated here                   | CC BY 4.0 |
 | `holocaust`              | The murder of the Jews, Sinti and Roma of Europe, 1933 until today        | Curated here                   | CC BY 4.0 |
 | `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
 | `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-barents-sea",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Schlacht in der Polarnacht",
+    "en": "The battle in the polar night"
+  },
+  "summary": {
+    "de": "Sechs britische Zerstörer schützen an Silvester 14 Frachter gegen zwei schwere deutsche Kreuzer. Hitler tobt und will seine Flotte verschrotten.",
+    "en": "On New Year’s Eve six British destroyers protect 14 freighters against two heavy German cruisers. Hitler rages and wants to scrap his fleet."
+  },
+  "time": "1942-12-31",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q699411",
+    "wikipedia": {
+      "de": "Schlacht in der Barentssee",
+      "en": "Battle of the Barents Sea"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Barents_Sea",
+      "title": "Wikipedia (en): Battle of the Barents Sea"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-12.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 12, Home Waters and the Arctic, 1 August–31 December 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29, 73.25],
+      "name": {
+        "de": "Barentssee",
+        "en": "Barents Sea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Geleitzug JW 51B brachte 202 Panzer, Flugzeuge und Benzin nach Murmansk. In der Dämmerung griffen die Kreuzer Admiral Hipper und Lützow an, mit viel stärkeren Kanonen.\n\nKapitän Robert Sherbrooke täuschte immer wieder Angriffe mit Torpedos vor. Der deutsche Admiral durfte seine Schiffe nicht riskieren und drehte jedes Mal ab. Sherbrooke wurde schwer verwundet. Alle 14 Frachter kamen an.\n\nHitler war so wütend, dass er die großen Schiffe abschaffen wollte. Großadmiral Erich Raeder trat zurück. Sein Nachfolger wurde Karl Dönitz, der auf U-Boote setzte.",
+        "en": "Convoy JW 51B was taking 202 tanks, aircraft and fuel to Murmansk. In the twilight the cruisers Admiral Hipper and Lützow attacked, with much stronger guns.\n\nCaptain Robert Sherbrooke feigned torpedo attacks again and again. The German admiral was not allowed to risk his ships and turned away each time. Sherbrooke was badly wounded. All 14 freighters arrived.\n\nHitler was so furious that he wanted to do away with the large ships. Grand Admiral Erich Raeder resigned. His successor was Karl Dönitz, who put his faith in submarines."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Battle of the Barents Sea.jpg",
+        "caption": {
+          "de": "Der deutsche Zerstörer Friedrich Eckoldt wird getroffen. Gemälde von 2009.",
+          "en": "The German destroyer Friedrich Eckoldt is hit. Painting of 2009."
+        },
+        "credit": "Irwin J. Kappes",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 250
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 330
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

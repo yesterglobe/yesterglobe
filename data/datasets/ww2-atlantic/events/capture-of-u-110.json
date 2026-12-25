@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:capture-of-u-110",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Enigma von U 110",
+    "en": "The Enigma of U-110"
+  },
+  "summary": {
+    "de": "Britische Matrosen klettern in ein aufgegebenes U-Boot und tragen eine Schlüsselmaschine und Codebücher heraus. Niemand darf davon wissen.",
+    "en": "British sailors climb into an abandoned submarine and carry out a cipher machine and codebooks. Nobody is allowed to know."
+  },
+  "time": "1941-05-09",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-110_(1940)",
+      "title": "Wikipedia (en): German submarine U-110 (1940)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_OB_318",
+      "title": "Wikipedia (en): Convoy OB 318"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "May 1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-33.1, 60.33],
+      "name": {
+        "de": "Südlich von Grönland",
+        "en": "South of Greenland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wasserbomben zwangen U 110 an die Oberfläche. Der Kommandant Fritz-Julius Lemp, der 1939 die Athenia versenkt hatte, befahl allen, das Boot zu verlassen. Er glaubte wohl, es werde gleich untergehen.\n\nEs sank nicht. Leutnant David Balme stieg mit einem kleinen Trupp hinunter. Sie holten Codebücher, Karten und eine unversehrte Enigma heraus. Lemp starb an diesem Tag.\n\nAm nächsten Morgen ging das Boot beim Abschleppen unter. Selbst Präsident Roosevelt erfuhr erst im Januar 1942 davon.",
+        "en": "Depth charges forced U-110 to the surface. The commander, Fritz-Julius Lemp, who had sunk the Athenia in 1939, ordered everyone off the boat. He probably believed that it was about to go down.\n\nIt did not sink. Sub-Lieutenant David Balme climbed down with a small party. They brought out codebooks, charts and an undamaged Enigma. Lemp died that day.\n\nThe next morning the boat sank while it was being towed. Even President Roosevelt was told only in January 1942."
+      },
+      "significance": {
+        "de": "Mit den Funden aus diesen Wochen konnte Bletchley Park die Funksprüche der U-Boote mitlesen und Geleitzüge um sie herumlenken.",
+        "en": "With the finds of these weeks Bletchley Park could read the messages of the submarines and steer convoys around them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "U-110 and HMS Bulldog.jpg",
+        "caption": {
+          "de": "U 110 und der Zerstörer Bulldog, 9. Mai 1941.",
+          "en": "U-110 and the destroyer Bulldog, 9 May 1941."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

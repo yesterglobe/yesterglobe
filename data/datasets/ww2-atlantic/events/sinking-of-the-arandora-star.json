@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-arandora-star",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Gefangenen der Arandora Star",
+    "en": "The prisoners of the Arandora Star"
+  },
+  "summary": {
+    "de": "Großbritannien schickt Italiener und Deutsche als „feindliche Ausländer“ nach Kanada. Ein U-Boot versenkt ihr Schiff, 805 Menschen sterben.",
+    "en": "Britain sends Italians and Germans to Canada as “enemy aliens”. A submarine sinks their ship, and 805 people die."
+  },
+  "time": "1940-07-02",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3621280",
+    "wikipedia": {
+      "de": "Versenkung der Arandora Star",
+      "en": "SS Arandora Star"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Arandora_Star",
+      "title": "Wikipedia (en): SS Arandora Star"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-10.55, 55.3333],
+      "name": {
+        "de": "Vor der Nordwestküste Irlands",
+        "en": "Off the north-west coast of Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als Italien in den Krieg eintrat, ließ die britische Regierung Italiener verhaften, die oft seit Jahrzehnten im Land lebten. An Bord waren 734 von ihnen, dazu 479 Deutsche. Unter diesen waren jüdische Flüchtlinge und Gegner Hitlers.\n\nDas Schiff fuhr allein. Günther Prien, der Kommandant von U 47, traf es am frühen Morgen. Viele Italiener trauten sich nicht in die Boote. Der kanadische Zerstörer St. Laurent rettete 868 Menschen.\n\nWochenlang spülte das Meer Tote an die Küsten Irlands und der Hebriden.",
+        "en": "When Italy entered the war, the British government had Italians arrested who had often lived in the country for decades. 734 of them were on board, and 479 Germans. Among these were Jewish refugees and opponents of Hitler.\n\nThe ship sailed alone. Günther Prien, the commander of U-47, hit her early in the morning. Many Italians did not dare to get into the boats. The Canadian destroyer St. Laurent rescued 868 people.\n\nFor weeks the sea washed the dead onto the coasts of Ireland and the Hebrides."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Remembrance for the Drowned - geograph.org.uk - 679587.jpg",
+        "caption": {
+          "de": "Denkmal für die Toten der Arandora Star an der italienischen Kirche in London.",
+          "en": "Memorial to the dead of the Arandora Star at the Italian church in London."
+        },
+        "credit": "Martin Addison",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 805
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

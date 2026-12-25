@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-hms-rawalpindi",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Ein Dampfer gegen zwei Schlachtschiffe",
+    "en": "A liner against two battleships"
+  },
+  "summary": {
+    "de": "Der umgebaute Passagierdampfer Rawalpindi trifft auf Scharnhorst und Gneisenau. Der Kapitän, 60 Jahre alt, ergibt sich nicht. 238 Männer sterben.",
+    "en": "The converted passenger liner Rawalpindi meets Scharnhorst and Gneisenau. The captain, 60 years old, does not give up. 238 men die."
+  },
+  "time": "1939-11-23",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1032093",
+    "wikipedia": {
+      "de": "Rawalpindi (Schiff)",
+      "en": "HMS Rawalpindi"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Rawalpindi",
+      "title": "Wikipedia (en): HMS Rawalpindi"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-I/UK-RN-I-5.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 1: The Defensive, 1954",
+      "locator": "chapter 5, Opening Moves in Home Waters"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-12.31, 63.3997],
+      "name": {
+        "de": "Zwischen Island und den Färöern",
+        "en": "Between Iceland and the Faroes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Rawalpindi hatte Reisende nach Indien gebracht. Nun wachte sie mit alten Kanonen zwischen Island und den Färöern, damit kein deutsches Schiff unbemerkt in den Atlantik kam.\n\nAm Nachmittag des 23. November tauchten zwei deutsche Schlachtschiffe auf. „Wir kämpfen gegen beide, sie werden uns versenken, und das war es dann“, soll Kapitän Edward Kennedy gesagt haben. Nach wenigen Minuten brannte sein Schiff. 48 Männer wurden gerettet.\n\nSeine Funksprüche warnten die britische Flotte. Die deutschen Schiffe kehrten um.",
+        "en": "The Rawalpindi had carried travellers to India. Now she kept watch with old guns between Iceland and the Faroes so that no German ship could reach the Atlantic unseen.\n\nOn the afternoon of 23 November two German battleships appeared. Captain Edward Kennedy is said to have remarked that they would fight both, be sunk, and that would be that. Within minutes his ship was on fire. 48 men were rescued.\n\nHis radio messages warned the British fleet. The German ships turned back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Rawalpindi (MOD 381).jpg",
+        "caption": {
+          "de": "Ein Modell der Rawalpindi. Sie war als Passagierschiff gebaut worden.",
+          "en": "A model of the Rawalpindi. She had been built as a passenger ship."
+        },
+        "credit": "T. C. Dring / UK Ministry of Defence",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 238
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

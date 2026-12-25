@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:jervis-bay-and-convoy-hx-84",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Jervis Bay stellt sich dem Angreifer",
+    "en": "The Jervis Bay turns to face the attacker"
+  },
+  "summary": {
+    "de": "Ein umgebautes Passagierschiff greift das Panzerschiff Admiral Scheer an, damit 38 Handelsschiffe fliehen können. 190 Männer sterben.",
+    "en": "A converted passenger ship attacks the pocket battleship Admiral Scheer so that 38 merchant ships can escape. 190 men die."
+  },
+  "time": "1940-11-05",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q717485",
+    "wikipedia": {
+      "de": "Geleitzug HX 84",
+      "en": "Convoy HX 84"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_HX_84",
+      "title": "Wikipedia (en): Convoy HX 84"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MV_San_Demetrio",
+      "title": "Wikipedia (en): MV San Demetrio",
+      "locator": "Convoy HX 84"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-32.2833, 53.6833],
+      "name": {
+        "de": "Mitten im Nordatlantik",
+        "en": "In the middle of the North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Jervis Bay war früher ein Passagierschiff. Jetzt war sie der einzige Schutz des Geleitzugs HX 84. Als am späten Nachmittag die Admiral Scheer auftauchte, fuhr Kapitän Edward Fegen allein auf den überlegenen Gegner zu. Die anderen Schiffe flohen in alle Richtungen.\n\nNach gut zwanzig Minuten war sein Schiff zerstört, Fegen tot. Bald wurde es dunkel. Fünf Handelsschiffe versenkte die Admiral Scheer noch, die meisten entkamen.",
+        "en": "The Jervis Bay had once been a passenger ship. Now she was the only protection of convoy HX 84. When the Admiral Scheer appeared late in the afternoon, Captain Edward Fegen sailed alone towards the stronger enemy. The other ships fled in all directions.\n\nAfter a good twenty minutes his ship was destroyed and Fegen was dead. Soon it grew dark. The Admiral Scheer sank five more merchant ships, but most of them escaped."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "JervisBayatDakar1940.jpg",
+        "caption": {
+          "de": "Die Jervis Bay in Dakar, 1940.",
+          "en": "The Jervis Bay in Dakar, 1940."
+        },
+        "credit": "J. F. Aylard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 190,
+        "note": {
+          "de": "Männer der Jervis Bay.",
+          "en": "Men of the Jervis Bay."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:laconia-order",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Dönitz verbietet das Retten",
+    "en": "Dönitz forbids rescue"
+  },
+  "summary": {
+    "de": "Nach der Bombe auf die Laconia-Retter befiehlt Karl Dönitz seinen U-Booten, keinem Schiffbrüchigen mehr zu helfen.",
+    "en": "After the bombing of the Laconia rescuers Karl Dönitz orders his submarines not to help castaways any more."
+  },
+  "time": "1942-09-17",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://avalon.law.yale.edu/imt/juddoeni.asp",
+      "title": "International Military Tribunal, Nuremberg: Judgment, Dönitz",
+      "locator": "War Crimes"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Laconia-Befehl",
+      "title": "Wikipedia (de): Laconia-Befehl"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laconia_incident",
+      "title": "Wikipedia (en): Laconia incident"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-14, -2],
+      "name": {
+        "de": "Südatlantik",
+        "en": "South Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Befehl verbot, Menschen aus dem Wasser zu ziehen und ihnen Essen oder Trinkwasser zu geben. Nur wer wichtig war, etwa der Kapitän, sollte gefangen genommen werden. Dönitz schrieb, man solle hart sein. Der Feind nehme bei seinen Bomben auf deutsche Städte auch keine Rücksicht auf Frauen und Kinder.\n\nSchon ein Befehl von 1939 hatte in diese Richtung gewiesen. Jetzt galt es für alle.\n\nIn Nürnberg warfen die Richter ihm später vor, die Regeln des Seekriegs gebrochen zu haben. Dass er das Töten von Schiffbrüchigen befohlen habe, sahen sie nicht als bewiesen an. Den Befehl selbst nannten sie zweideutig und tadelten ihn scharf.",
+        "en": "The order forbade pulling people out of the water and giving them food or drinking water. Only those who mattered, such as the captain, were to be taken prisoner. Dönitz wrote that they should be harsh. The enemy, he said, had no regard for women and children either when bombing German cities.\n\nAn order of 1939 had already pointed in this direction. Now it applied to all.\n\nAt Nuremberg the judges later found that he had broken the rules of war at sea. They did not regard it as proven that he had ordered the killing of castaways. They called the order itself ambiguous and censured it severely."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

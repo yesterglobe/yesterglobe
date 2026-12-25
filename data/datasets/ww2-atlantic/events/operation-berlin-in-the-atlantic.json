@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-berlin-in-the-atlantic",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Zwei Schlachtschiffe jagen Frachter",
+    "en": "Two battleships hunt freighters"
+  },
+  "summary": {
+    "de": "Scharnhorst und Gneisenau fahren zwei Monate durch den Atlantik. 22 Handelsschiffe versenken oder kapern sie, dann laufen sie nach Brest.",
+    "en": "Scharnhorst and Gneisenau roam the Atlantic for two months. They sink or capture 22 merchant ships, then make for Brest."
+  },
+  "time": {
+    "start": "1941-01-22",
+    "end": "1941-03-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2444934",
+    "wikipedia": {
+      "de": "Unternehmen Berlin",
+      "en": "Operation Berlin (Atlantic)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Berlin_(Atlantic)",
+      "title": "Wikipedia (en): Operation Berlin (Atlantic)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-42, 45.5],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Admiral Günther Lütjens führte die beiden Schiffe an der britischen Flotte vorbei in den Atlantik. Zweimal trafen sie auf einen Geleitzug, zweimal begleitete ihn ein altes Schlachtschiff. Beide Male drehten sie ab.\n\nSchiffe, die allein fuhren, hatten keine Chance. Am 15. und 16. März trafen sie südlich von Neufundland auf Schiffe aufgelöster Geleitzüge und versenkten 13 Schiffe an zwei Tagen.\n\nDie deutsche Führung feierte die Fahrt und plante gleich die nächste, mit der neuen Bismarck. In Brest saßen die beiden Schiffe dann fast ein Jahr lang fest.",
+        "en": "Admiral Günther Lütjens led the two ships past the British fleet into the Atlantic. Twice they met a convoy, twice an old battleship accompanied it. Both times they turned away.\n\nShips that sailed alone had no chance. On 15 and 16 March they came upon ships of dispersed convoys south of Newfoundland and sank 13 ships in two days.\n\nThe German leadership celebrated the voyage and at once planned the next one, with the new Bismarck. The two ships were then stuck in Brest for almost a year."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv DVM 10 Bild-23-63-21, Schlachtschiff \"Gneisenau\".jpg",
+        "caption": {
+          "de": "Die Gneisenau, 1939.",
+          "en": "The Gneisenau, 1939."
+        },
+        "credit": "A. Klein / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

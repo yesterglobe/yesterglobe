@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:u-47-to-scapa-flow",
+  "kind": "operation.movement",
+  "title": {
+    "de": "U 47 fährt nach Scapa Flow",
+    "en": "U-47 sails to Scapa Flow"
+  },
+  "summary": {
+    "de": "Kiel, die Nordsee, ein schmaler Kanal zwischen versenkten Schiffen: So kommt Günther Prien in den Hafen der britischen Flotte und wieder hinaus.",
+    "en": "Kiel, the North Sea, a narrow channel between sunken ships: that is how Günther Prien gets into the harbour of the British fleet and out again."
+  },
+  "time": {
+    "start": "1939-10-08",
+    "end": "1939-10-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-47_(1938)",
+      "title": "Wikipedia (en): German submarine U-47 (1938)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+      "title": "Wikipedia (en): HMS Royal Oak (08)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1939-10-08",
+          "at": [10.15, 54.33],
+          "place": "Kiel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-47_(1938)",
+              "title": "Wikipedia (en): German submarine U-47 (1938)"
+            }
+          ]
+        },
+        {
+          "t": "1939-10-09",
+          "at": [8, 54],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1939-10-12",
+          "at": [-1.8, 58.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1939-10-14T00:30+01:00",
+          "at": [-2.9, 58.89],
+          "place": "Kirk Sound",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+              "title": "Wikipedia (en): HMS Royal Oak (08)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1939-10-14T01:00+01:00",
+          "at": [-2.985, 58.93],
+          "place": "Scapa Flow",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+              "title": "Wikipedia (en): HMS Royal Oak (08)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1939-10-14T03:00+01:00",
+          "at": [-2.6, 58.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1939-10-17",
+          "at": [8.15, 53.52],
+          "place": "Wilhelmshaven",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-47_(1938)",
+              "title": "Wikipedia (en): German submarine U-47 (1938)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-hms-royal-oak"
+      }
+    ]
+  }
+}

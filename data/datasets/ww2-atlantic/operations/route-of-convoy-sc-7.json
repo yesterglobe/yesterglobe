@@ -1,0 +1,119 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:route-of-convoy-sc-7",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Weg des Geleitzugs SC 7",
+    "en": "The route of convoy SC 7"
+  },
+  "summary": {
+    "de": "35 langsame Schiffe fahren von Kanada nach Schottland. Kurz vor dem Ziel trifft sie das Rudel. Fünfzehn kommen an.",
+    "en": "35 slow ships sail from Canada to Scotland. Shortly before their goal the pack finds them. Fifteen arrive."
+  },
+  "time": {
+    "start": "1940-10-05",
+    "end": "1940-10-21"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+      "title": "Wikipedia (en): Convoy SC 7"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "trade",
+      "path": [
+        {
+          "t": "1940-10-05",
+          "at": [-60.19, 46.14],
+          "place": "Sydney, Nova Scotia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+              "title": "Wikipedia (en): Convoy SC 7"
+            }
+          ]
+        },
+        {
+          "t": "1940-10-08",
+          "at": [-50, 49],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1940-10-12",
+          "at": [-32, 57],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1940-10-17",
+          "at": [-17.85, 59.23],
+          "place": "Languedoc",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+              "title": "Wikipedia (en): Convoy SC 7"
+            }
+          ]
+        },
+        {
+          "t": "1940-10-18",
+          "at": [-13.17, 57.52],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+              "title": "Wikipedia (en): Convoy SC 7"
+            }
+          ]
+        },
+        {
+          "t": "1940-10-19T02:00+01:00",
+          "at": [-10.72, 57.2],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+              "title": "Wikipedia (en): Convoy SC 7"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-10-21",
+          "at": [-4.8, 55.95],
+          "place": "Clyde",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+              "title": "Wikipedia (en): Convoy SC 7"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:convoy-sc-7"
+      }
+    ]
+  }
+}

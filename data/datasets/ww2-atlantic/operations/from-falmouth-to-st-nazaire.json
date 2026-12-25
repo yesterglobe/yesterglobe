@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:from-falmouth-to-st-nazaire",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Falmouth nach Saint-Nazaire",
+    "en": "From Falmouth to St Nazaire"
+  },
+  "summary": {
+    "de": "Drei Zerstörer und sechzehn kleine Boote brauchen anderthalb Tage. Die Campbeltown und die meisten Boote kommen nicht zurück.",
+    "en": "Three destroyers and sixteen small boats need a day and a half. The Campbeltown and most of the boats do not come back."
+  },
+  "time": {
+    "start": "1942-03-26",
+    "end": "1942-03-28"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+      "title": "Wikipedia (en): St Nazaire Raid"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1942-03-26T14:00+01:00",
+          "at": [-5.05, 50.14],
+          "place": "Falmouth",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+              "title": "Wikipedia (en): St Nazaire Raid"
+            }
+          ]
+        },
+        {
+          "t": "1942-03-26T23:00+01:00",
+          "at": [-6.8, 49],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-27T11:00+01:00",
+          "at": [-6, 46.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-27T22:00+01:00",
+          "at": [-3, 46.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-03-28T01:34+01:00",
+          "at": [-2.1967, 47.275],
+          "place": "Saint-Nazaire",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/St_Nazaire_Raid",
+              "title": "Wikipedia (en): St Nazaire Raid"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:st-nazaire-raid"
+      }
+    ]
+  }
+}
