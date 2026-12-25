@@ -36,4 +36,4 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in
-- [ ] **Speed on real graphics cards**: so far measured only with software rendering
+- [ ] **Speed on more graphics cards**: so far measured with software rendering and on one computer
