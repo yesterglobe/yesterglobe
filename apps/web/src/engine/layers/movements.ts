@@ -5,23 +5,23 @@ import { flat, Program, type Rgb, rgb, toMercator } from '../gl.ts';
 import type { Frame, Layer } from '../layer.ts';
 
 type Gl = WebGL2RenderingContext;
-const STRIDE = 15;
+const STRIDE = 16;
 /** Days after which a finished march has left the map. A long voyage takes its time with this too. */
 const LINGER = 5;
 
 const VERTEX = `
   const float LINGER = ${LINGER.toFixed(1)};
   layout(location = 0) in vec4 a_ends;      // this point and the next
-  layout(location = 1) in vec2 a_times;
+  layout(location = 1) in vec3 a_times;     // a whole day, and both ends counted from it
   layout(location = 2) in vec2 a_lengths;   // along the path, in mercator units
   layout(location = 3) in vec4 a_color;     // rgb, width
-  layout(location = 4) in vec3 a_style;     // dashed, end of the march, its pace
+  layout(location = 4) in vec3 a_style;     // dashed, end of the march from that day, its pace
   uniform vec2 u_viewport;
   uniform float u_ratio;
   uniform float u_zoom;
-  uniform float u_now;
+  uniform vec2 u_now;                       // the whole day and the part of it
   out float v_side;
-  out float v_time;
+  out float v_age;
   out float v_length;
   flat out vec4 v_color;
   flat out float v_dashed;
@@ -36,7 +36,9 @@ const VERTEX = `
     direction = length(direction) > 1e-4 ? normalize(direction) : vec2(1.0, 0.0);
     vec4 p = mix(a, b, along);
     // The trail tapers off towards the past.
-    float age = max(0.0, u_now - mix(a_times.x, a_times.y, along));
+    float now = u_now.x - a_times.x + u_now.y;
+    v_age = now - mix(a_times.y, a_times.z, along);
+    float age = max(0.0, v_age);
     // Dashes are thin already and would be lost on a globe seen from far away.
     float least = mix(0.35, 0.9, a_style.x);
     float width = a_color.w * u_ratio * clamp(0.55 + (u_zoom - 3.0) * 0.16, least, 1.5) * mix(0.3, 1.0, exp(-age * 0.3 / a_style.z));
@@ -44,43 +46,44 @@ const VERTEX = `
     vec2 offset = vec2(-direction.y, direction.x) * side * width + direction * (along * 2.0 - 1.0) * 0.7;
     p.xy += offset / u_viewport * 2.0 * p.w;
     v_side = side;
-    v_time = mix(a_times.x, a_times.y, along);
     v_length = mix(a_lengths.x, a_lengths.y, along);
     v_color = a_color;
     v_dashed = a_style.x;
     v_pace = a_style.z;
-    v_gone = smoothstep(1.0, LINGER, (u_now - a_style.y) / v_pace);
+    v_gone = smoothstep(1.0, LINGER, (now - a_style.y) / v_pace);
     gl_Position = p;
   }`;
 
 const FRAGMENT = `
   in float v_side;
-  in float v_time;
+  in float v_age;
   in float v_length;
   flat in vec4 v_color;
   flat in float v_dashed;
   flat in float v_gone;
   flat in float v_pace;
   out vec4 o_color;
-  uniform float u_now;
   uniform float u_wall;
   uniform float u_zoom;
   uniform float u_fade;
   void main() {
-    float age = u_now - v_time;
-    if (age < 0.0 || v_gone >= 1.0) discard;
+    if (v_age < 0.0 || v_gone >= 1.0) discard;
     float edge = 1.0 - smoothstep(0.86, 1.0, abs(v_side));
     float casing = smoothstep(0.52, 0.68, abs(v_side));
-    float fresh = exp(-age * u_fade / v_pace);
+    float fresh = exp(-v_age * u_fade / v_pace);
     float scale = exp2(floor(u_zoom)) * 34.0;
     // Chevrons that travel in the direction of march.
     float wave = fract(v_length * scale - abs(v_side) * 0.35 - u_wall * 0.55);
     float chevron = smoothstep(0.0, 0.12, wave) * (1.0 - smoothstep(0.42, 0.56, wave));
     float body = 0.9;
     if (v_dashed > 0.5) {
-      body = step(0.45, fract(v_length * scale * 2.0)) * 0.9;
-      edge = 1.0 - smoothstep(0.2, 0.42, abs(v_side));
-      casing = 0.0;
+      // Without a dark rim the thin dashes of ships and aircraft are lost over land.
+      float dashes = v_length * scale * 2.0;
+      float soft = min(0.2, fwidth(dashes));
+      float dash = abs(fract(dashes) - 0.5);
+      body = (1.0 - smoothstep(0.3 - soft, 0.3 + soft, dash)) * 0.95;
+      edge = 1.0 - smoothstep(0.76, 1.0, abs(v_side));
+      casing = smoothstep(0.44, 0.64, abs(v_side));
     }
     float alpha = edge * body * (0.3 + 0.7 * fresh) * (1.0 - v_gone);
     vec3 color = mix(v_color.rgb, vec3(1.0, 0.96, 0.9), 0.3 + 0.3 * fresh + 0.4 * chevron * fresh);
@@ -169,7 +172,6 @@ export class MovementLayer implements Layer {
   #headBuffer: WebGLBuffer | null = null;
   #segments = 0;
   #dirty = false;
-  #base = 0;
 
   setTracks(details: RecordDetail[], colors: Record<string, string>): void {
     this.#tracks = details.flatMap(({ record, related }) => {
@@ -204,7 +206,6 @@ export class MovementLayer implements Layer {
         },
       ];
     });
-    this.#base = Math.min(...this.#tracks.map((t) => t.times[0] ?? 0));
     this.#dirty = true;
   }
 
@@ -227,7 +228,7 @@ export class MovementLayer implements Layer {
       gl.bindVertexArray(null);
       return { vao, buffer };
     };
-    ({ vao: this.#ribbonVao, buffer: this.#ribbonBuffer } = layout([4, 2, 2, 4, 3]));
+    ({ vao: this.#ribbonVao, buffer: this.#ribbonBuffer } = layout([4, 3, 2, 4, 3]));
     ({ vao: this.#headVao, buffer: this.#headBuffer } = layout([4, 4]));
   }
 
@@ -255,7 +256,7 @@ export class MovementLayer implements Layer {
         .float('u_ratio', ratio)
         .float('u_zoom', zoom);
     common(this.#ribbon)
-      .float('u_now', now - this.#base)
+      .float('u_now', ...dayAndPart(now))
       .float('u_wall', still ? 0 : wall)
       .float('u_fade', 0.22);
     gl.bindVertexArray(this.#ribbonVao);
@@ -265,7 +266,8 @@ export class MovementLayer implements Layer {
       const { at, before } = position(t, now);
       const turns = Math.floor(at[0]);
       const left = Math.min(1, (LINGER - (now - (t.times.at(-1) ?? now)) / t.pace) / (LINGER - 1));
-      return [at[0] - turns, at[1], before[0] - turns, before[1], ...t.color, t.width * left];
+      const size = t.width * (t.dashed ? 1.5 : 1) * left;
+      return [at[0] - turns, at[1], before[0] - turns, before[1], ...t.color, size];
     });
     common(this.#head);
     gl.bindVertexArray(this.#headVao);
@@ -278,16 +280,17 @@ export class MovementLayer implements Layer {
   #upload(gl: Gl): void {
     const data: number[] = [];
     for (const { points, times, lengths, color, width, dashed, pace } of this.#tracks) {
-      const end = (times.at(-1) ?? 0) - this.#base;
+      const end = times.at(-1) ?? 0;
       for (let i = 0; i < points.length - 1; i++) {
         const [a, b] = [points[i] as [number, number], points[i + 1] as [number, number]];
         const between = (values: number[], u: number) =>
           (values[i] ?? 0) + ((values[i + 1] ?? 0) - (values[i] ?? 0)) * u;
         for (const { from, to, start, stop } of cutAtTheEdge(a, b)) {
           data.push(...from, ...to);
-          data.push(between(times, start) - this.#base, between(times, stop) - this.#base);
+          const [day, first] = dayAndPart(between(times, start));
+          data.push(day, first, between(times, stop) - day);
           data.push(between(lengths, start), between(lengths, stop));
-          data.push(...color, width, dashed ? 1 : 0, end, pace);
+          data.push(...color, width, dashed ? 1 : 0, end - day, pace);
         }
       }
     }
@@ -296,6 +299,15 @@ export class MovementLayer implements Layer {
     this.#segments = data.length / STRIDE;
     this.#dirty = false;
   }
+}
+
+/**
+ * The graphics card counts with seven digits, and the number of the day takes up to six of them.
+ * So the hours and minutes of a flight travel on their own.
+ */
+export function dayAndPart(t: number): [day: number, part: number] {
+  const day = Math.floor(t);
+  return [day, t - day];
 }
 
 /** A trail that fades within days shows a campaign well, but nothing of three years at sea. */
