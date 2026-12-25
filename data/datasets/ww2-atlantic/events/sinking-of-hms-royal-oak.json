@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-hms-royal-oak",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Ein U-Boot in Scapa Flow",
+    "en": "A submarine in Scapa Flow"
+  },
+  "summary": {
+    "de": "U 47 dringt nachts in den sichersten Hafen der britischen Flotte ein. Mit der Royal Oak sterben 835 Männer, 134 von ihnen sind unter 18.",
+    "en": "U-47 slips by night into the safest harbour of the British fleet. 835 men die with the Royal Oak, 134 of them under 18."
+  },
+  "time": "1939-10-14",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q620472",
+    "wikipedia": {
+      "de": "Royal Oak (Schiff, 1916)",
+      "en": "HMS Royal Oak (08)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+      "title": "Wikipedia (en): HMS Royal Oak (08)"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-I/UK-RN-I-5.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 1: The Defensive, 1954",
+      "locator": "chapter 5, Opening Moves in Home Waters"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.9858, 58.9289],
+      "name": {
+        "de": "Scapa Flow, Orkney",
+        "en": "Scapa Flow, Orkney"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Scapa Flow ist eine Bucht zwischen den Orkney-Inseln. Netze und versenkte Schiffe sollten sie schützen. Günther Prien steuerte sein U-Boot über Wasser durch eine Lücke.\n\nDer erste Treffer um 1:04 Uhr weckte die Mannschaft der Royal Oak. Niemand dachte an ein U-Boot, viele legten sich wieder hin. Zwölf Minuten später trafen drei weitere Torpedos. Der kleine Dampfer Daisy 2 zog 386 Männer aus dem Wasser.\n\nDie Marine hatte Schiffsjungen an Bord, die noch keine 18 Jahre alt waren. 134 von ihnen starben, so viele wie in keinem anderen Gefecht der Royal Navy. In Berlin feierte man Prien als Helden.",
+        "en": "Scapa Flow is a bay between the Orkney islands. Nets and sunken ships were meant to protect it. Günther Prien steered his submarine on the surface through a gap.\n\nThe first hit at 1:04 a.m. woke the crew of the Royal Oak. Nobody thought of a submarine, and many went back to their hammocks. Twelve minutes later three more torpedoes struck. The small tender Daisy 2 pulled 386 men out of the water.\n\nThe navy had boy sailors on board who were not yet 18. 134 of them died, more than in any other action of the Royal Navy. In Berlin Prien was celebrated as a hero."
+      },
+      "significance": {
+        "de": "Danach ließ Churchill die Lücken mit Dämmen schließen. Heute führen Straßen darüber. Das Wrack ist ein geschütztes Grab.",
+        "en": "Afterwards Churchill had the gaps closed with barriers. Today roads run across them. The wreck is a protected grave."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Churchill Barrier 1.jpg",
+        "caption": {
+          "de": "Nach dem Angriff ließ Churchill die Einfahrten von Scapa Flow mit Dämmen schließen. Heute führt eine Straße darüber.",
+          "en": "After the attack Churchill had the entrances to Scapa Flow closed with barriers. Today a road runs across them."
+        },
+        "credit": "BillC",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-2006-1130-500, Kapitänleutnant Günther Prien.jpg",
+        "caption": {
+          "de": "Günther Prien, 1940.",
+          "en": "Günther Prien, 1940."
+        },
+        "credit": "Annelise Schulze / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 835
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

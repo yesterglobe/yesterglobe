@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:three-u-boat-commanders-lost",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Drei berühmte Kommandanten in zehn Tagen",
+    "en": "Three famous commanders in ten days"
+  },
+  "summary": {
+    "de": "Günther Prien und Joachim Schepke sterben, Otto Kretschmer wird gefangen. Die Begleitschiffe haben gelernt, U-Boote auch nachts zu finden.",
+    "en": "Günther Prien and Joachim Schepke die, Otto Kretschmer is captured. The escorts have learned to find submarines at night too."
+  },
+  "time": {
+    "start": "1941-03-08",
+    "end": "1941-03-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Günther_Prien",
+      "title": "Wikipedia (en): Günther Prien"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Otto_Kretschmer",
+      "title": "Wikipedia (en): Otto Kretschmer"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Atlantic",
+      "title": "Wikipedia (en): Battle of the Atlantic"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "March 1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-12, 61],
+      "name": {
+        "de": "Südöstlich von Island",
+        "en": "South-east of Iceland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Zeitungen in Deutschland hatten die drei zu Helden gemacht.\n\nU 47 mit Prien kehrte nach einem Angriff in der Nacht zum 8. März nicht zurück. Neun Tage später verteidigten vier Zerstörer und zwei Korvetten den Geleitzug HX 112. Ein einfaches Radargerät zeigte U 100 in der Dunkelheit an, ein Zerstörer rammte es, Schepke starb. Kurz darauf wurde auch U 99 gestellt. Kretschmer und die meisten seiner Männer kamen in Gefangenschaft.\n\nDie deutsche Führung hielt Priens Tod bis Ende Mai geheim.",
+        "en": "The newspapers in Germany had made heroes of the three.\n\nU-47 with Prien did not return after an attack in the night of 7 to 8 March. Nine days later four destroyers and two corvettes defended convoy HX 112. A simple radar set showed U-100 in the darkness, a destroyer rammed it, and Schepke died. Shortly afterwards U-99 was caught too. Kretschmer and most of his men were taken prisoner.\n\nThe German leadership kept Prien’s death secret until late May."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Royal Navy during the Second World War A4570.jpg",
+        "caption": {
+          "de": "Der Zerstörer Vanoc wirft Wasserbomben. Er rammte am 17. März 1941 U 100.",
+          "en": "The destroyer Vanoc drops depth charges. She rammed U-100 on 17 March 1941."
+        },
+        "credit": "Royal Navy, Lieutenant H. W. Tomlin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-L22207, Kapitänleutnant Otto Kretschmer.jpg",
+        "caption": {
+          "de": "Otto Kretschmer, November 1940.",
+          "en": "Otto Kretschmer, November 1940."
+        },
+        "credit": "Tölle / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

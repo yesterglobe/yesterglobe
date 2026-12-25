@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-voyage-of-the-dorchester",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Dorchester fährt nach Grönland",
+    "en": "The Dorchester sails to Greenland"
+  },
+  "summary": {
+    "de": "Von New York über Neufundland nach Norden: Das Truppenschiff ist fast am Ziel, als der Torpedo trifft.",
+    "en": "From New York by way of Newfoundland to the north: the troopship has almost arrived when the torpedo hits."
+  },
+  "time": {
+    "start": "1943-01-23",
+    "end": "1943-02-03"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Dorchester",
+      "title": "Wikipedia (en): SS Dorchester"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "person",
+      "path": [
+        {
+          "t": "1943-01-23",
+          "at": [-74.0, 40.65],
+          "place": "New York",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SS_Dorchester",
+              "title": "Wikipedia (en): SS Dorchester"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-26",
+          "at": [-60, 43.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-01-29",
+          "at": [-52.6, 47.55],
+          "place": "St. John’s",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SS_Dorchester",
+              "title": "Wikipedia (en): SS Dorchester"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1943-02-01",
+          "at": [-51, 53],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-02-03T00:55-03:00",
+          "at": [-48.7, 59.3667],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SS_Dorchester",
+              "title": "Wikipedia (en): SS Dorchester"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-dorchester"
+      }
+    ]
+  }
+}

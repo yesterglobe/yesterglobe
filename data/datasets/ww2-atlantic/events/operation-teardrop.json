@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-teardrop",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Angst vor Raketen auf New York",
+    "en": "Fear of rockets on New York"
+  },
+  "summary": {
+    "de": "Die US-Marine glaubt, U-Boote könnten Amerika mit Raketen beschießen. Sie jagt die letzten sieben, die kommen. Raketen haben sie keine.",
+    "en": "The US Navy believes submarines could fire rockets at America. It hunts the last seven that come. They have no rockets."
+  },
+  "time": {
+    "start": "1945-04",
+    "end": "1945-05"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1573520",
+    "wikipedia": {
+      "de": "Operation Teardrop",
+      "en": "Operation Teardrop"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Teardrop",
+      "title": "Wikipedia (en): Operation Teardrop"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-40, 43],
+      "name": {
+        "de": "Mitte des Nordatlantiks",
+        "en": "Middle of the North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Admiral sprach darüber sogar vor der Presse. Vier kleine Flugzeugträger und 42 Zerstörer bildeten lange Ketten auf dem Atlantik.\n\nFünf der sieben Boote wurden versenkt. U 546 traf vorher noch den Geleitzerstörer Frederick C. Davis. Die meisten Männer darauf starben.\n\nAmerikaner folterten danach einige der Gefangenen von U 546, um mehr über die Raketen zu erfahren. Es gab nichts zu erzählen: Kein U-Boot war je dafür umgebaut worden.",
+        "en": "An admiral even spoke about it to the press. Four small aircraft carriers and 42 destroyers formed long lines on the Atlantic.\n\nFive of the seven boats were sunk. Before that U-546 hit the destroyer escort Frederick C. Davis. Most of the men on her died.\n\nAfterwards Americans tortured some of the prisoners from U-546 to learn more about the rockets. There was nothing to tell: no submarine had ever been converted for them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "U-546 survivors.jpg",
+        "caption": {
+          "de": "Überlebende von U 546 auf einem Floß zwischen amerikanischen Schiffen, 24. April 1945.",
+          "en": "Survivors of U-546 on a raft between American ships, 24 April 1945."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 218
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 126
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

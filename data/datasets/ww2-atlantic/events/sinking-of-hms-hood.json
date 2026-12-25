@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-hms-hood",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Hood explodiert",
+    "en": "The Hood blows up"
+  },
+  "summary": {
+    "de": "In der Dänemarkstraße trifft die Bismarck das berühmteste Schiff der britischen Flotte. Von 1.418 Männern überleben drei.",
+    "en": "In the Denmark Strait the Bismarck hits the most famous ship of the British fleet. Of 1,418 men three survive."
+  },
+  "time": "1941-05-24",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696607",
+    "wikipedia": {
+      "en": "Battle of the Denmark Strait"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Hood",
+      "title": "Wikipedia (en): HMS Hood"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_battleship_Bismarck",
+      "title": "Wikipedia (en): German battleship Bismarck"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-32.0645, 63.4041],
+      "name": {
+        "de": "Dänemarkstraße, zwischen Island und Grönland",
+        "en": "Denmark Strait, between Iceland and Greenland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Bismarck war das größte deutsche Kriegsschiff und auf ihrer ersten Fahrt. Zusammen mit dem Kreuzer Prinz Eugen sollte sie im Atlantik Geleitzüge vernichten. Im Norden stellten sich ihr zwei britische Schiffe in den Weg.\n\nUm 5:52 Uhr morgens fielen die ersten Schüsse. Keine zehn Minuten später schlug eine Granate in die Hood, und ihre Munition flog in die Luft. In drei Minuten war das Schiff verschwunden, das zwanzig Jahre lang der Stolz der Marine gewesen war.\n\nAuch die Bismarck war getroffen und verlor Treibstoff. Admiral Lütjens brach die Fahrt ab und nahm Kurs auf Frankreich.",
+        "en": "The Bismarck was the largest German warship and on her first voyage. Together with the cruiser Prinz Eugen she was to destroy convoys in the Atlantic. In the north two British ships barred her way.\n\nAt 5:52 in the morning the first shots were fired. Less than ten minutes later a shell struck the Hood, and her ammunition blew up. Within three minutes the ship that had been the pride of the navy for twenty years was gone.\n\nThe Bismarck had been hit too and was losing fuel. Admiral Lütjens broke off the voyage and set course for France."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HOOD023.jpg",
+        "caption": {
+          "de": "Die Hood fährt in die Schlacht, vom Deck der Prince of Wales aus gesehen, 24. Mai 1941.",
+          "en": "The Hood going into battle, seen from the deck of the Prince of Wales, 24 May 1941."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 1415,
+        "note": {
+          "de": "Männer der Hood.",
+          "en": "Men of the Hood."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

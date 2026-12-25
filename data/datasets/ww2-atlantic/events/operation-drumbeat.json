@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:operation-drumbeat",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "U-Boote vor den Lichtern von New York",
+    "en": "Submarines off the lights of New York"
+  },
+  "summary": {
+    "de": "Fünf deutsche Boote tauchen vor Amerikas Küste auf. Die Städte sind hell erleuchtet, die Frachter fahren allein. Hunderte Schiffe gehen verloren.",
+    "en": "Five German boats appear off the coast of America. The cities are brightly lit, the freighters sail alone. Hundreds of ships are lost."
+  },
+  "time": {
+    "start": "1942-01-12",
+    "end": "1942-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q569454",
+    "wikipedia": {
+      "de": "Unternehmen Paukenschlag",
+      "en": "Second Happy Time"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Happy_Time",
+      "title": "Wikipedia (en): Second Happy Time"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-4.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 4, The Battle of the Atlantic, 1 January–31 July 1942"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-123_(1940)",
+      "title": "Wikipedia (en): German submarine U-123 (1940)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-73, 40.2],
+      "name": {
+        "de": "Vor New York",
+        "en": "Off New York"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:canada",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 15. Januar sah Kapitänleutnant Reinhard Hardegen auf U 123 die Lichter von New York. Die Schiffe an der Küste hoben sich vor ihnen ab wie auf einer Bühne. Leuchttürme brannten, die Frachter funkten offen, Begleiter gab es nicht.\n\nDie britische Marine hatte gewarnt. Admiral Ernest King wollte trotzdem lieber auf Jagd gehen als Geleitzüge fahren lassen, auch weil ihm Schiffe fehlten. Erst im Mai fuhren vor der Ostküste regelmäßig Geleitzüge. Die U-Boote zogen in die Karibik und den Golf von Mexiko weiter.\n\nBis August versenkten sie 609 Schiffe und verloren selbst nur 22 Boote. Tausende Seeleute starben. Die Besatzungen nannten es ihre zweite „glückliche Zeit“.",
+        "en": "In the night of 14 to 15 January Lieutenant Commander Reinhard Hardegen on U-123 saw the lights of New York. The ships along the coast stood out against them as on a stage. Buoys were lit, the freighters used their radios freely, there were no escorts.\n\nThe British navy had sent a warning. Admiral Ernest King all the same preferred hunting to convoys, partly because he was short of ships. Only in May did convoys run regularly off the east coast. The submarines moved on to the Caribbean and the Gulf of Mexico.\n\nBy August they had sunk 609 ships and lost only 22 boats of their own. Thousands of sailors died. The crews called it their second “happy time”."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Allied tanker torpedoed.jpg",
+        "caption": {
+          "de": "Der Tanker Dixie Arrow bricht nach einem Torpedo vor North Carolina auseinander, 26. März 1942.",
+          "en": "The tanker Dixie Arrow breaks apart after a torpedo off North Carolina, 26 March 1942."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

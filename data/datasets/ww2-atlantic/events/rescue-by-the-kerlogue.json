@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:rescue-by-the-kerlogue",
+  "kind": "event.society",
+  "title": {
+    "de": "Ein kleines Schiff mit Orangen",
+    "en": "A small ship with oranges"
+  },
+  "summary": {
+    "de": "Der irische Frachter Kerlogue ist 43 Meter lang. Er zieht 168 deutsche Seeleute aus dem Meer, obwohl er nichts mit dem Krieg zu tun hat.",
+    "en": "The Irish freighter Kerlogue is 43 metres long. She pulls 168 German sailors out of the sea although she has nothing to do with the war."
+  },
+  "time": "1943-12-29",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6719682",
+    "wikipedia": {
+      "en": "MV Kerlogue"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/MV_Kerlogue",
+      "title": "Wikipedia (en): MV Kerlogue"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-9.6, 46.2],
+      "name": {
+        "de": "Golf von Biskaya",
+        "en": "Bay of Biscay"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Irland war neutral. Zwei Monate vorher hatten alliierte Flieger die Kerlogue trotzdem beschossen.\n\nNun fuhr sie mit Orangen von Lissabon nach Dublin. Ein deutsches Flugzeug kreiste und gab SOS. Drei deutsche Kriegsschiffe waren gesunken, mehr als 700 Männer lagen im Wasser, die meisten schon tot.\n\nZehn Stunden lang zog die kleine Besatzung Menschen an Bord. Der Saft der Orangen half ihnen gegen den Durst. Vier starben auf dem Schiff. Die Deutschen wollten, dass Kapitän Donohue nach Frankreich fuhr, die Briten wollten ihn in Wales haben. Er brachte alle nach Irland.",
+        "en": "Ireland was neutral. Two months earlier Allied airmen had fired on the Kerlogue all the same.\n\nNow she was sailing from Lisbon to Dublin with oranges. A German aircraft circled and signalled SOS. Three German warships had been sunk, more than 700 men lay in the water, most of them already dead.\n\nFor ten hours the small crew pulled people on board. The juice of the oranges helped them against thirst. Four died on the ship. The Germans wanted Captain Donohue to go to France, the British wanted him in Wales. He took them all to Ireland."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:channel-dash",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Durch den Ärmelkanal",
+    "en": "Through the English Channel"
+  },
+  "summary": {
+    "de": "Drei große deutsche Schiffe fahren am hellen Tag an Dover vorbei. Großbritannien bemerkt es zu spät und ist entsetzt.",
+    "en": "Three large German ships sail past Dover in broad daylight. Britain notices too late and is appalled."
+  },
+  "time": {
+    "start": "1942-02-11",
+    "end": "1942-02-13"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q859612",
+    "wikipedia": {
+      "de": "Unternehmen Cerberus",
+      "en": "Channel Dash"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Channel_Dash",
+      "title": "Wikipedia (en): Channel Dash"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-6.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 6, Coastal Warfare, 1 January–31 July 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.55, 51.05],
+      "name": {
+        "de": "Straße von Dover",
+        "en": "Strait of Dover"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hitler wollte die Scharnhorst, die Gneisenau und die Prinz Eugen aus Brest zurückholen, weil er eine Landung in Norwegen fürchtete. Der kürzeste Weg führte direkt an England vorbei.\n\nDie Briten bemerkten die Schiffe erst, als sie fast an Dover vorbei waren. Sechs langsame Swordfish griffen an, geführt von Eugene Esmonde. Keine kam zurück.\n\nDie Londoner Zeitung „The Times“ schrieb von einer Blamage. Für die Geleitzüge aber war es ein Glück: Die gefährlichen Schiffe hatten den Atlantik verlassen.",
+        "en": "Hitler wanted to bring the Scharnhorst, the Gneisenau and the Prinz Eugen back from Brest because he feared a landing in Norway. The shortest way led right past England.\n\nThe British noticed the ships only when they were almost past Dover. Six slow Swordfish attacked, led by Eugene Esmonde. None came back.\n\nThe London newspaper “The Times” wrote of a fiasco. For the convoys, however, it was good luck: the dangerous ships had left the Atlantic."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv DVM 10 Bild-23-63-46, Schlachtschiff \"Scharnhorst\".jpg",
+        "caption": {
+          "de": "Die Scharnhorst, 1939.",
+          "en": "The Scharnhorst, 1939."
+        },
+        "credit": "A. Klein / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Operation Fuller Memorial, Dover - geograph.org.uk - 3158160.jpg",
+        "caption": {
+          "de": "Das Denkmal in Dover für die Männer, die auf britischer Seite kämpften.",
+          "en": "The memorial in Dover to the men who fought on the British side."
+        },
+        "credit": "David Anstiss",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

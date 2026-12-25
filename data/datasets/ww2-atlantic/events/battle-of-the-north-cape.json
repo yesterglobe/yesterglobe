@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-north-cape",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Das Ende der Scharnhorst",
+    "en": "The end of the Scharnhorst"
+  },
+  "summary": {
+    "de": "Am zweiten Weihnachtstag versenken britische und norwegische Schiffe das deutsche Schlachtschiff im Dunkeln. 36 Männer überleben, 1.932 sterben.",
+    "en": "On Boxing Day British and Norwegian ships sink the German battleship in the dark. 36 men survive, 1,932 die."
+  },
+  "time": "1943-12-26",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q715886",
+    "wikipedia": {
+      "de": "Seegefecht vor dem Nordkap",
+      "en": "Battle of the North Cape"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+      "title": "Wikipedia (en): Battle of the North Cape"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Karl_Dönitz",
+      "title": "Wikipedia (de): Karl Dönitz"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.25, 72.5167],
+      "name": {
+        "de": "Vor dem Nordkap",
+        "en": "Off the North Cape"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Dönitz hoffte auf einen Erfolg gegen einen Geleitzug nach Russland und schickte die Scharnhorst in den Sturm. Die Briten lasen den deutschen Funk und warteten schon.\n\nAdmiral Bruce Fraser näherte sich auf der Duke of York mit Hilfe des Radars durch die Polarnacht. Dann schoss er Leuchtgranaten über das deutsche Schiff und eröffnete das Feuer.\n\nNach stundenlangem Kampf sank die Scharnhorst. Fraser sagte am Abend zu seinen Offizieren, er hoffe, sie würden ihr Schiff einmal ebenso tapfer führen.",
+        "en": "Dönitz hoped for a success against a convoy to Russia and sent the Scharnhorst out into the storm. The British were reading the German signals and were already waiting.\n\nAdmiral Bruce Fraser on the Duke of York approached through the polar night with the help of radar. Then he fired star shells above the German ship and opened fire.\n\nAfter a fight of many hours the Scharnhorst sank. In the evening Fraser told his officers that he hoped they would one day command their ship just as bravely."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Scharnhorst survivors A 021202.jpg",
+        "caption": {
+          "de": "Überlebende der Scharnhorst gehen mit verbundenen Augen in Scapa Flow von Bord, 2. Januar 1944.",
+          "en": "Survivors of the Scharnhorst leave the ship blindfolded at Scapa Flow, 2 January 1944."
+        },
+        "credit": "Royal Navy, Lieutenant F. A. Davies",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 1932
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 21
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

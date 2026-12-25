@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:brazil-enters-the-war",
+  "kind": "event.politics.declaration.war",
+  "title": {
+    "de": "Brasilien tritt in den Krieg ein",
+    "en": "Brazil enters the war"
+  },
+  "summary": {
+    "de": "Das U-Boot U 507 versenkt in wenigen Tagen sechs Schiffe vor Brasiliens Küste. Mehr als 600 Menschen sterben. Das Land erklärt den Krieg.",
+    "en": "The submarine U-507 sinks six ships off the coast of Brazil within a few days. More than 600 people die. The country declares war."
+  },
+  "time": "1942-08-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4095707",
+    "wikipedia": {
+      "de": "Kriegserklärung Brasiliens an Deutschland und Italien",
+      "en": "Brazil in World War II"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brazil_in_World_War_II",
+      "title": "Wikipedia (en): Brazil in World War II"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-507",
+      "title": "Wikipedia (en): German submarine U-507"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-43.2, -22.9],
+      "name": {
+        "de": "Rio de Janeiro",
+        "en": "Rio de Janeiro"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:brazil",
+        "role": "participant"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Brasilien war neutral, erlaubte den USA aber Flugplätze im Nordosten. Bis Mitte August 1942 hatten deutsche und italienische U-Boote schon viele brasilianische Schiffe versenkt. Dann griff U 507 direkt vor der Küste an. Allein auf der Baependi starben 270 Menschen.\n\nIn den Städten gingen Tausende auf die Straße. Manche griffen auch Geschäfte von Einwanderern aus Deutschland, Italien und Japan an, die nichts damit zu tun hatten.\n\nPräsident Getúlio Vargas gab dem Druck nach. Brasiliens Marine und Luftwaffe schützten von da an Geleitzüge. 1944 kämpften brasilianische Soldaten in Italien.",
+        "en": "Brazil was neutral but allowed the United States airfields in the north-east. By mid-August 1942 German and Italian submarines had already sunk many Brazilian ships. Then U-507 attacked right off the coast. 270 people died on the Baependi alone.\n\nThousands took to the streets in the cities. Some also turned violently on immigrants from Germany, Italy and Japan who had nothing to do with it.\n\nPresident Getúlio Vargas gave in to the pressure. From then on Brazil’s navy and air force protected convoys. In 1944 Brazilian soldiers fought in Italy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vapor Baependi.jpg",
+        "caption": {
+          "de": "Die Baependi, bevor U 507 sie versenkte.",
+          "en": "The Baependi before U-507 sank her."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:brazil",
+        "low": 600,
+        "note": {
+          "de": "Menschen auf den Schiffen, die U 507 versenkte.",
+          "en": "People on the ships sunk by U-507."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-voyage-of-the-city-of-benares",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die letzte Fahrt der City of Benares",
+    "en": "The last voyage of the City of Benares"
+  },
+  "summary": {
+    "de": "Neunzig Kinder sollen in Kanada in Sicherheit sein. Vier Tage nach der Abfahrt aus Liverpool sinkt ihr Schiff mitten in der Nacht.",
+    "en": "Ninety children are to be safe in Canada. Four days after leaving Liverpool their ship sinks in the middle of the night."
+  },
+  "time": {
+    "start": "1940-09-13",
+    "end": "1940-09-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_City_of_Benares",
+      "title": "Wikipedia (en): SS City of Benares"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "person",
+      "path": [
+        {
+          "t": "1940-09-13",
+          "at": [-3.04, 53.44],
+          "place": "Liverpool",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SS_City_of_Benares",
+              "title": "Wikipedia (en): SS City of Benares"
+            }
+          ]
+        },
+        {
+          "t": "1940-09-14",
+          "at": [-6, 55.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1940-09-15",
+          "at": [-10, 56],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1940-09-17T22:00+00:00",
+          "at": [-21.25, 56.72],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/SS_City_of_Benares",
+              "title": "Wikipedia (en): SS City of Benares"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:sinking-of-the-city-of-benares"
+      }
+    ]
+  }
+}

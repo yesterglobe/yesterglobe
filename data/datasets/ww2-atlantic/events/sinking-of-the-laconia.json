@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-laconia",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Untergang der Laconia",
+    "en": "The sinking of the Laconia"
+  },
+  "summary": {
+    "de": "U 156 versenkt ein britisches Schiff und entdeckt im Wasser 1.800 italienische Gefangene. Der Kommandant beginnt zu retten, bis ihn ein Flugzeug bombardiert.",
+    "en": "U-156 sinks a British ship and discovers 1,800 Italian prisoners in the water. The commander starts a rescue, until an aircraft bombs him."
+  },
+  "time": {
+    "start": "1942-09-12",
+    "end": "1942-09-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q704361",
+    "wikipedia": {
+      "en": "Laconia incident"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Laconia_incident",
+      "title": "Wikipedia (en): Laconia incident"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-8.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 8, The Battle of the Atlantic, 1 August–31 December 1942"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-11.4167, -4.5667],
+      "name": {
+        "de": "Südatlantik, nördlich von Ascension",
+        "en": "South Atlantic, north of Ascension"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      },
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An Bord waren mehr als 2.700 Menschen, darunter britische Familien und polnische Wachen. Die Gefangenen waren unten eingeschlossen und mussten sich selbst befreien. Manche wurden mit Bajonetten erstochen, als sie zu den Booten drängten.\n\nWerner Hartenstein sah erst jetzt, wen er getroffen hatte. Er holte fast 200 Menschen an Bord, nahm Rettungsboote in Schlepp und funkte auf Englisch: Er greife niemanden an, der helfe. Andere U-Boote kamen dazu.\n\nAm 16. September warf ein amerikanischer Bomber Bomben auf das Boot, obwohl eine Flagge mit rotem Kreuz auf dem Deck lag. Dutzende Schiffbrüchige starben. Hartenstein musste die anderen zurück ins Wasser schicken. Französische Schiffe retteten etwa tausend Menschen.",
+        "en": "More than 2,700 people were on board, among them British families and Polish guards. The prisoners were locked in below and had to free themselves. Some were killed with bayonets when they pressed towards the boats.\n\nOnly now did Werner Hartenstein see whom he had hit. He took almost 200 people on board, took lifeboats in tow and radioed in English that he would attack nobody who came to help. Other submarines joined him.\n\nOn 16 September an American bomber dropped bombs on the boat although it was showing the Red Cross. Dozens of castaways died. Hartenstein had to put the others back into the water. French ships rescued about a thousand people."
+      },
+      "note": {
+        "de": "Wie viele Menschen an Bord waren und wie viele starben, geben die Quellen verschieden an. Zwischen 1.658 und 1.757 kamen um, die meisten waren italienische Gefangene.",
+        "en": "The sources differ on how many people were on board and how many died. Between 1,658 and 1,757 lost their lives, most of them Italian prisoners."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "U-156 37-35 Laconia 1942 09 15.jpg",
+        "caption": {
+          "de": "Überlebende der Laconia auf U 156 und in Booten, 15. September 1942. Am nächsten Tag fielen die Bomben.",
+          "en": "Survivors of the Laconia on U-156 and in boats, 15 September 1942. The bombs fell the next day."
+        },
+        "credit": "Leopold Schuhmacher",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1658,
+        "high": 1757,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

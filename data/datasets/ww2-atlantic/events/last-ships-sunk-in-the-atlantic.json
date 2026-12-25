@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:last-ships-sunk-in-the-atlantic",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die letzten Schiffe",
+    "en": "The last ships"
+  },
+  "summary": {
+    "de": "Dönitz hat die U-Boote schon zurückgerufen. Trotzdem sinken noch Schiffe, das letzte in den letzten Stunden des Krieges.",
+    "en": "Dönitz has already called the submarines back. Ships still go down all the same, the last one in the final hours of the war."
+  },
+  "time": {
+    "start": "1945-05-05",
+    "end": "1945-05-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7393205",
+    "wikipedia": {
+      "de": "Avondale Park",
+      "en": "SS Avondale Park"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Avondale_Park",
+      "title": "Wikipedia (en): SS Avondale Park"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Point_Judith",
+      "title": "Wikipedia (en): Battle of Point Judith"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.5333, 56.0833],
+      "name": {
+        "de": "Firth of Forth, Schottland",
+        "en": "Firth of Forth, Scotland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 4. Mai befahl ein Funkspruch allen U-Booten, den Kampf einzustellen. Manche hörten ihn nicht.\n\nAm 5. Mai torpedierte U 853 vor Rhode Island den Kohlenfrachter Black Point. Zwölf Menschen starben. In der Nacht versenkten amerikanische Schiffe das Boot mit allen 55 Mann.\n\nAm 7. Mai kurz nach 23 Uhr traf U 2336 vor Schottland zwei Frachter, die Sneland I und die Avondale Park. Auf der Avondale Park starben zwei der 38 Seeleute. Die Kapitulation war an diesem Tag schon unterschrieben.",
+        "en": "On 4 May a radio message ordered all submarines to stop fighting. Some did not hear it.\n\nOn 5 May U-853 torpedoed the coal ship Black Point off Rhode Island. Twelve people died. In the night American ships sank the boat with all 55 men.\n\nOn 7 May shortly after 11 p.m. U-2336 hit two freighters off Scotland, the Sneland I and the Avondale Park. Two of the 38 seamen on the Avondale Park died. The surrender had already been signed that day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Black Point (ex-Fairmont) (1944).jpg",
+        "caption": {
+          "de": "Die Black Point, September 1944.",
+          "en": "The Black Point, September 1944."
+        },
+        "credit": "U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

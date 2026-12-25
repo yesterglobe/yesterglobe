@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:first-atlantic-convoys",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Schiffe fahren zusammen",
+    "en": "The ships sail together"
+  },
+  "summary": {
+    "de": "Schon in der ersten Kriegswoche sammelt Großbritannien seine Handelsschiffe zu Geleitzügen. Am 16. September startet HX 1 aus Halifax.",
+    "en": "In the very first week of the war Britain gathers its merchant ships into convoys. On 16 September HX 1 sails from Halifax."
+  },
+  "time": {
+    "start": "1939-09-06",
+    "end": "1939-09-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-I/UK-RN-I-6.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 1: The Defensive, 1954",
+      "locator": "chapter 6, The Sea Approaches and Coastal Waters, 3 September–31 December 1939"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HX_convoys",
+      "title": "Wikipedia (en): HX convoys"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-63.57, 44.65],
+      "name": {
+        "de": "Halifax, Kanada",
+        "en": "Halifax, Canada"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:canada",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein einzelnes Schiff findet ein U-Boot irgendwann. Vierzig Schiffe zusammen findet es kaum öfter, und dann warten Kriegsschiffe auf das U-Boot. Das hatte der Erste Weltkrieg gelehrt.\n\nSeit dem 6. September 1939 fuhren Geleitzüge an der britischen Ostküste, bald auch über den Atlantik. HX 1 hatte 18 Schiffe und zwei kanadische Zerstörer. Bis 1945 folgten auf dieser Strecke 377 Geleitzüge mit 17.744 Schiffen. Auf dem größten Teil des Weges gab es anfangs keinen Schutz gegen U-Boote, dafür waren zu wenige Begleiter da.\n\nEin Geleitzug fährt immer so schnell wie sein langsamstes Schiff.",
+        "en": "A submarine finds a single ship sooner or later. It hardly finds forty ships together any more often, and then warships are waiting for the submarine. The First World War had taught that.\n\nFrom 6 September 1939 convoys ran along the British east coast, and soon across the Atlantic as well. HX 1 had 18 ships and two Canadian destroyers. Until 1945, 377 convoys with 17,744 ships followed on this route. For most of the way there was at first no protection against submarines, because there were too few escorts.\n\nA convoy always moves as fast as its slowest ship."
+      },
+      "significance": {
+        "de": "Von den 17.744 Schiffen dieser Reihe gingen 110 im Geleitzug verloren. Wer allein fuhr oder zurückblieb, lebte viel gefährlicher.",
+        "en": "Of the 17,744 ships of this series 110 were lost in convoy. Ships that sailed alone or fell behind were in much greater danger."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A convoy conference in progress, August 1942. A11796.jpg",
+        "caption": {
+          "de": "Kapitäne und Offiziere besprechen vor der Abfahrt den Weg eines Geleitzugs, August 1942.",
+          "en": "Before departure captains and officers discuss the route of a convoy, August 1942."
+        },
+        "credit": "Royal Navy, Lieutenant R. G. G. Coote",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

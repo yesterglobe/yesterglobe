@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:withdrawal-of-the-u-boats",
+  "kind": "event",
+  "title": {
+    "de": "Dönitz zieht die U-Boote ab",
+    "en": "Dönitz withdraws the submarines"
+  },
+  "summary": {
+    "de": "Im Mai 1943 verliert Deutschland mehr als vierzig U-Boote. Am 24. Mai befiehlt Dönitz den Rückzug aus dem Nordatlantik.",
+    "en": "In May 1943 Germany loses more than forty submarines. On 24 May Dönitz orders the withdrawal from the North Atlantic."
+  },
+  "time": "1943-05-24",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4921256",
+    "wikipedia": {
+      "en": "Black May (World War II)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_May_(World_War_II)",
+      "title": "Wikipedia (en): Black May (World War II)"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev2.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "May 1943"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-14.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 14, The Battle of the Atlantic, The Triumph of the Escorts, 1 January–31 May 1943"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-33, 49],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Alles kam auf einmal: gelesene Funksprüche, Flugzeuge über dem ganzen Meer, Radar, das die Boote nicht bemerkten, und Mannschaften, die gelernt hatten. Auf U 954 starb auch Peter Dönitz, ein Sohn des Großadmirals. Der Geleitzug, den er angreifen sollte, verlor kein einziges Schiff.\n\nDönitz hielt es für eine Pause. Doch die U-Boote bekamen nie wieder die Oberhand. Trotzdem schickte er sie weiter hinaus, bis zum Ende des Krieges.\n\nNun konnten Soldaten, Panzer und Treibstoff für die Landung in Frankreich über den Atlantik fahren.",
+        "en": "Everything came at once: messages that were read, aircraft over the whole ocean, radar the boats did not notice, and crews that had learned. Peter Dönitz, a son of the grand admiral, died on U-954. The convoy he was to attack did not lose a single ship.\n\nDönitz thought of it as a pause. But the submarines never gained the upper hand again. All the same he went on sending them out until the end of the war.\n\nNow soldiers, tanks and fuel for the landing in France could cross the Atlantic."
+      },
+      "significance": {
+        "de": "Von da an gewannen die Alliierten die Schlacht im Atlantik.",
+        "en": "From then on the Allies were winning the Battle of the Atlantic."
+      },
+      "note": {
+        "de": "Die Zahl der verlorenen U-Boote schwankt zwischen 38 und 43, je nachdem, welche Meere man mitzählt.",
+        "en": "The number of lost submarines varies between 38 and 43, depending on which seas are counted."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

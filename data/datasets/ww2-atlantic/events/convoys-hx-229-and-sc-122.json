@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoys-hx-229-and-sc-122",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die größte Geleitzugschlacht",
+    "en": "The largest convoy battle"
+  },
+  "summary": {
+    "de": "Mitten im Atlantik treffen rund vierzig U-Boote auf zwei Geleitzüge. 22 Schiffe sinken. In London wächst die Angst, den Krieg auf See zu verlieren.",
+    "en": "In the middle of the Atlantic about forty submarines meet two convoys. 22 ships sink. In London the fear grows of losing the war at sea."
+  },
+  "time": {
+    "start": "1943-03-16",
+    "end": "1943-03-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2311064",
+    "wikipedia": {
+      "de": "Geleitzug HX 229",
+      "en": "Convoys HX 229/SC 122"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-14.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+      "locator": "chapter 14, The Battle of the Atlantic, The Triumph of the Escorts, 1 January–31 May 1943"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoys_HX_229/SC_122",
+      "title": "Wikipedia (en): Convoys HX 229/SC 122"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Geleitzug_HX_229",
+      "title": "Wikipedia (de): Geleitzug HX 229"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-34.7667, 50.6333],
+      "name": {
+        "de": "Mitte des Nordatlantiks",
+        "en": "Middle of the North Atlantic"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      },
+      {
+        "actor": "state:canada",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der schnelle Geleitzug HX 229 holte den langsamen SC 122 ein. So lagen fast hundert Schiffe dicht beieinander, dort, wo kaum ein Flugzeug hinkam.\n\nIn der Nacht zum 17. März begann der Angriff. Mit der Harry Luckenbach starben alle 80 Mann an Bord. In vier Tagen kamen mehr als 300 Seeleute um. Deutschland verlor ein einziges U-Boot.\n\nDie britische Marine schrieb später, nie sei der Gegner so nahe daran gewesen, die Verbindung zwischen Alter und Neuer Welt zu zerreißen, wie in den ersten zwanzig Tagen dieses Monats.",
+        "en": "The fast convoy HX 229 was catching up with the slow SC 122. So almost a hundred ships lay close together, in a place where hardly any aircraft could reach them.\n\nIn the night of 16 to 17 March the attack began. All 80 men on board the Harry Luckenbach died. More than 300 seamen lost their lives in four days. Germany lost a single submarine.\n\nThe British navy later wrote that the enemy had never been so close to cutting the link between the Old World and the New as in the first twenty days of this month."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "With a Rescue Ship. 19 To 22 February 1943, in the Clyde, Off Greenock, Showing Practice in Progress With the Ss Gothland, One of the Fleet Auxiliary Rescue Ships Which Sailed With Convoys When the U-boat War W A14752.jpg",
+        "caption": {
+          "de": "Seeleute des Rettungsschiffs Gothland mit den Netzen, an denen Schiffbrüchige hochklettern konnten, Februar 1943.",
+          "en": "Seamen of the rescue ship Gothland with the nets that castaways could climb up, February 1943."
+        },
+        "credit": "Royal Navy, Lieutenant S. J. Beadell",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 361,
+        "confidence": "approximate",
+        "note": {
+          "de": "Seeleute auf den Handelsschiffen.",
+          "en": "Seamen on the merchant ships."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

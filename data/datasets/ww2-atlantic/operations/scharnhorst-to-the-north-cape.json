@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:scharnhorst-to-the-north-cape",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Scharnhorst läuft aus",
+    "en": "The Scharnhorst puts to sea"
+  },
+  "summary": {
+    "de": "Am Abend des ersten Weihnachtstags verlässt sie den Altafjord. Vierundzwanzig Stunden später liegt sie auf dem Grund.",
+    "en": "On the evening of Christmas Day she leaves the Altafjord. Twenty-four hours later she lies on the seabed."
+  },
+  "time": {
+    "start": "1943-12-25",
+    "end": "1943-12-26"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+      "title": "Wikipedia (en): Battle of the North Cape"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1943-12-25T19:00+01:00",
+          "at": [23.1, 70.1],
+          "place": "Altafjord",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+              "title": "Wikipedia (en): Battle of the North Cape"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-12-25T23:00+01:00",
+          "at": [22.3, 71],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-12-26T09:00+01:00",
+          "at": [24.5, 73.8],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+              "title": "Wikipedia (en): Battle of the North Cape"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-12-26T12:30+01:00",
+          "at": [27, 74],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+              "title": "Wikipedia (en): Battle of the North Cape"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-12-26T16:50+01:00",
+          "at": [28.25, 72.52],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+              "title": "Wikipedia (en): Battle of the North Cape"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1943-12-26T19:45+01:00",
+          "at": [28.68, 72.27],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_the_North_Cape",
+              "title": "Wikipedia (en): Battle of the North Cape"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-north-cape"
+      }
+    ]
+  }
+}

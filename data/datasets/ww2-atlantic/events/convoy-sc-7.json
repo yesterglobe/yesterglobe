@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoy-sc-7",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Nacht des Geleitzugs SC 7",
+    "en": "The night of convoy SC 7"
+  },
+  "summary": {
+    "de": "Mehrere U-Boote greifen gemeinsam an, nachts und über Wasser. In drei Tagen verlieren zwei Geleitzüge 32 Schiffe.",
+    "en": "Several submarines attack together, at night and on the surface. In three days two convoys lose 32 ships."
+  },
+  "time": {
+    "start": "1940-10-16",
+    "end": "1940-10-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q641665",
+    "wikipedia": {
+      "de": "Geleitzug SC 7",
+      "en": "Convoy SC 7"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_SC_7",
+      "title": "Wikipedia (en): Convoy SC 7"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_HX_79",
+      "title": "Wikipedia (en): Convoy HX 79"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "October 1940"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-11.0, 57.2],
+      "name": {
+        "de": "Nordwestlich von Irland",
+        "en": "North-west of Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "35 alte, langsame Schiffe hatten am 5. Oktober Kanada verlassen, beladen mit Holz, Getreide und Erz. Auf dem größten Teil des Weges begleitete sie ein einziges Kriegsschiff.\n\nKarl Dönitz lenkte seine U-Boote über Funk zueinander. In der Nacht zum 19. Oktober griffen fünf von ihnen zugleich an. Die wenigen Begleiter waren überfordert.\n\n20 Schiffe gingen verloren, 141 Seeleute starben. In der nächsten Nacht traf es den Geleitzug HX 79: noch einmal zwölf Schiffe. Kein U-Boot ging verloren.",
+        "en": "35 old, slow ships had left Canada on 5 October, loaded with timber, grain and ore. For most of the way a single warship accompanied them.\n\nKarl Dönitz directed his submarines towards each other by radio. In the night of 18 to 19 October five of them attacked at once. The few escorts were overwhelmed.\n\n20 ships were lost, 141 sailors died. The next night convoy HX 79 was hit: another twelve ships. No submarine was lost."
+      },
+      "significance": {
+        "de": "Die deutsche Marine nannte solche Gruppen „Rudel“. In den nächsten Jahren wurden sie zur größten Gefahr für die Geleitzüge.",
+        "en": "The German navy called such groups “packs”. In the following years they became the greatest danger for the convoys."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 141,
+        "note": {
+          "de": "Geleitzug SC 7.",
+          "en": "Convoy SC 7."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

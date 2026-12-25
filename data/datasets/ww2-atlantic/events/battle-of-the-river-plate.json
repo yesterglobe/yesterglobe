@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:battle-of-the-river-plate",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Schlacht am Río de la Plata",
+    "en": "The Battle of the River Plate"
+  },
+  "summary": {
+    "de": "Drei kleinere Kreuzer stellen das Panzerschiff Admiral Graf Spee vor Südamerika. Es flieht beschädigt nach Montevideo.",
+    "en": "Three smaller cruisers corner the pocket battleship Admiral Graf Spee off South America. Damaged, she flees to Montevideo."
+  },
+  "time": "1939-12-13",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q713529",
+    "wikipedia": {
+      "de": "Gefecht vor dem Río de la Plata",
+      "en": "Battle of the River Plate"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_River_Plate",
+      "title": "Wikipedia (en): Battle of the River Plate"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-I/UK-RN-I-7.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 1: The Defensive, 1954",
+      "locator": "chapter 7, Ocean Warfare, 3 September–31 December 1939"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee",
+      "title": "Wikipedia (en): German cruiser Admiral Graf Spee"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-49, -34],
+      "name": {
+        "de": "Vor der Mündung des Río de la Plata",
+        "en": "Off the mouth of the River Plate"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:new-zealand",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit September hatte die Admiral Graf Spee neun Handelsschiffe versenkt. Kapitän Hans Langsdorff holte jedes Mal zuerst die Mannschaft von Bord. Kein einziger Seemann starb.\n\nDer britische Kommodore Henry Harwood erriet, wohin er als Nächstes fahren würde: vor den Río de la Plata, wo im Südatlantik die meisten Schiffe fuhren. Am 13. Dezember griffen die Exeter, die Ajax und die neuseeländische Achilles von zwei Seiten an. Die Exeter wurde schwer getroffen, 61 ihrer Männer starben. Auch das deutsche Schiff war beschädigt und lief in das neutrale Uruguay.",
+        "en": "Since September the Admiral Graf Spee had sunk nine merchant ships. Each time Captain Hans Langsdorff first took the crew off. Not one sailor died.\n\nThe British commodore Henry Harwood guessed where he would go next: off the River Plate, where most of the ships in the South Atlantic passed. On 13 December the Exeter, the Ajax and the New Zealand Achilles attacked from two sides. The Exeter was badly hit, 61 of her men died. The German ship was damaged too and made for neutral Uruguay."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hans Langsdorff.jpg",
+        "caption": {
+          "de": "Bei der Beerdigung seiner Männer in Montevideo grüßt Hans Langsdorff mit der Hand an der Mütze, andere um ihn herum mit dem Hitlergruß.",
+          "en": "At the funeral of his men in Montevideo Hans Langsdorff salutes with his hand to his cap, while others around him give the Hitler salute."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 72,
+        "note": {
+          "de": "Mit den Toten der Achilles aus Neuseeland.",
+          "en": "Including the dead of the New Zealand Achilles."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 36
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

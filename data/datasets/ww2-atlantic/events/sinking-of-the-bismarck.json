@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-bismarck",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Das Ende der Bismarck",
+    "en": "The end of the Bismarck"
+  },
+  "summary": {
+    "de": "Drei Tage jagt die britische Flotte die Bismarck. Ein alter Doppeldecker trifft das Ruder. Mehr als 2.000 Männer sterben.",
+    "en": "For three days the British fleet hunts the Bismarck. An old biplane hits the rudder. More than 2,000 men die."
+  },
+  "time": {
+    "start": "1941-05-26",
+    "end": "1941-05-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6497833",
+    "wikipedia": {
+      "en": "Last battle of Bismarck"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Last_battle_of_Bismarck",
+      "title": "Wikipedia (en): Last battle of Bismarck"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/German_battleship_Bismarck",
+      "title": "Wikipedia (en): German battleship Bismarck"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-16.2, 48.1667],
+      "name": {
+        "de": "Atlantik, westlich von Brest",
+        "en": "Atlantic, west of Brest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Einen Tag lang war das deutsche Schiff verschwunden. Dann verriet es sich durch einen Funkspruch, und ein Flugboot entdeckte es.\n\nAm Abend des 26. Mai griffen 15 Swordfish vom Träger Ark Royal an, langsame Doppeldecker. Ein Torpedo klemmte das Ruder fest. Die Bismarck ließ sich nicht mehr steuern.\n\nAm nächsten Morgen beschossen zwei Schlachtschiffe und zwei Kreuzer sie rund hundert Minuten lang. Am Ende sprengte die Mannschaft den Rumpf selbst. Die Briten zogen 110 Männer aus dem Wasser. Dann glaubten sie, ein U-Boot zu sehen, und fuhren ab. Fünf weitere retteten deutsche Schiffe.",
+        "en": "For a day the German ship had vanished. Then she gave herself away with a radio message, and a flying boat discovered her.\n\nOn the evening of 26 May 15 Swordfish from the carrier Ark Royal attacked, slow biplanes. A torpedo jammed the rudder. The Bismarck could no longer be steered.\n\nThe next morning two battleships and two cruisers shelled her for about a hundred minutes. In the end her crew blew open the hull themselves. The British pulled 110 men out of the water. Then they thought they saw a submarine and sailed off. German vessels rescued five more."
+      },
+      "significance": {
+        "de": "Danach schickte Deutschland keine großen Schiffe mehr gegen die Geleitzüge im Atlantik.",
+        "en": "After this Germany sent no more large ships against the convoys in the Atlantic."
+      },
+      "note": {
+        "de": "Wie viele Männer an Bord waren, ist nicht genau bekannt. Die Zahlen für die Toten liegen bei etwa 2.100 bis 2.200.",
+        "en": "It is not known exactly how many men were on board. The figures for the dead lie between about 2,100 and 2,200."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Dorsetshire Bismarck survivors.jpg",
+        "caption": {
+          "de": "Überlebende der Bismarck an der Bordwand der Dorsetshire, 27. Mai 1941.",
+          "en": "Survivors of the Bismarck at the side of the Dorsetshire, 27 May 1941."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battleship Bismarck burning and sinking 1941.jpg",
+        "caption": {
+          "de": "Die Bismarck brennt am Horizont.",
+          "en": "The Bismarck burning on the horizon."
+        },
+        "credit": "Royal Navy, Lieutenant J. H. Smith",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "low": 2100,
+        "high": 2200,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

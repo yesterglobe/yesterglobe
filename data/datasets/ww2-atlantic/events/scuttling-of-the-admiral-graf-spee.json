@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:scuttling-of-the-admiral-graf-spee",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Langsdorff versenkt sein Schiff",
+    "en": "Langsdorff sinks his own ship"
+  },
+  "summary": {
+    "de": "72 Stunden darf die Admiral Graf Spee in Montevideo bleiben. Dann sprengt der Kapitän sein Schiff, statt seine Männer in den Tod zu schicken.",
+    "en": "The Admiral Graf Spee may stay in Montevideo for 72 hours. Then the captain blows up his ship rather than send his men to their deaths."
+  },
+  "time": "1939-12-17",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_cruiser_Admiral_Graf_Spee",
+      "title": "Wikipedia (en): German cruiser Admiral Graf Spee",
+      "locator": "Scuttling"
+    },
+    {
+      "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-I/UK-RN-I-7.html",
+      "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 1: The Defensive, 1954",
+      "locator": "chapter 7, Ocean Warfare, 3 September–31 December 1939"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-56.2983, -34.9717],
+      "name": {
+        "de": "Vor Montevideo",
+        "en": "Off Montevideo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:uruguay",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Uruguay war neutral und gab dem Schiff nur drei Tage. Langsdorff glaubte, draußen warte schon eine große britische Flotte. Tatsächlich war erst ein weiterer Kreuzer da.\n\nAm Abend des 17. Dezember fuhr er mit 40 Männern hinaus. 20.000 Menschen sahen vom Ufer zu, wie die Admiral Graf Spee explodierte. Zwei Tage lang brannte sie im flachen Wasser.\n\nDie Mannschaft wurde in Argentinien festgehalten und überlebte den Krieg. Langsdorff erschoss sich in einem Hotel in Buenos Aires.",
+        "en": "Uruguay was neutral and gave the ship only three days. Langsdorff believed that a large British fleet was already waiting outside. In fact only one more cruiser was there.\n\nOn the evening of 17 December he sailed out with 40 men. 20,000 people watched from the shore as the Admiral Graf Spee blew up. For two days she burned in the shallow water.\n\nThe crew was held in Argentina and survived the war. Langsdorff shot himself in a hotel in Buenos Aires."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Admiral Graf Spee Flames.jpg",
+        "caption": {
+          "de": "Die Admiral Graf Spee brennt vor Montevideo, Dezember 1939.",
+          "en": "The Admiral Graf Spee on fire off Montevideo, December 1939."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

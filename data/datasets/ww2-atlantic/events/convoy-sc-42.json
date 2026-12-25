@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:convoy-sc-42",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Vierzehn U-Boote vor Grönland",
+    "en": "Fourteen submarines off Greenland"
+  },
+  "summary": {
+    "de": "Der langsame Geleitzug SC 42 fährt mitten in eine Kette wartender U-Boote. Vier kanadische Schiffe sollen 65 Frachter schützen.",
+    "en": "The slow convoy SC 42 sails right into a line of waiting submarines. Four Canadian ships are meant to protect 65 freighters."
+  },
+  "time": {
+    "start": "1941-09-09",
+    "end": "1941-09-11"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5166662",
+    "wikipedia": {
+      "en": "Convoy SC 42"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Convoy_SC_42",
+      "title": "Wikipedia (en): Convoy SC 42"
+    },
+    {
+      "url": "https://www.naval-history.net/WW2CampaignsAtlanticDev.htm",
+      "title": "Gordon Smith, Battle of the Atlantic: the campaign month by month (Naval-History.Net)",
+      "locator": "September 1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-41, 61.5],
+      "name": {
+        "de": "Südöstlich von Grönland",
+        "en": "South-east of Greenland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:canada",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als der Mond aufging, sahen die U-Boote die Schiffe als schwarze Umrisse. Die Muneric hatte 7.000 Tonnen Eisenerz geladen und versank sofort mit allen Männern.\n\nDie Begleiter jagten von einem Notruf zum nächsten. Zwei weitere kanadische Korvetten, die gerade übten, kamen dazu und versenkten ein U-Boot.\n\nIn drei Nächten verlor der Geleitzug 16 Schiffe. 276 Seeleute starben und 53 Männer auf zwei U-Booten.",
+        "en": "When the moon rose, the submarines saw the ships as black outlines. The Muneric was carrying 7,000 tons of iron ore and sank rapidly with all her men.\n\nThe escorts raced from one distress call to the next. Two more Canadian corvettes that had been on exercise joined them and sank a submarine.\n\nIn three nights the convoy lost 16 ships. 276 sailors died, and 53 men on two submarines."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 276
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 53
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

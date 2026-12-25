@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:weather-station-kurt",
+  "kind": "event.science",
+  "title": {
+    "de": "Eine deutsche Wetterstation in Kanada",
+    "en": "A German weather station in Canada"
+  },
+  "summary": {
+    "de": "Männer von U 537 stellen in Labrador heimlich eine automatische Wetterstation auf. Erst 1977 fällt sie jemandem auf.",
+    "en": "Men from U-537 secretly set up an automatic weather station in Labrador. Only in 1977 does somebody notice it."
+  },
+  "time": "1943-10-22",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q329614",
+    "wikipedia": {
+      "de": "Wetterstation Kurt",
+      "en": "Weather Station Kurt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weather_Station_Kurt",
+      "title": "Wikipedia (en): Weather Station Kurt"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Wetterstation_Kurt",
+      "title": "Wikipedia (de): Wetterstation Kurt"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-64.3808, 60.0834],
+      "name": {
+        "de": "Martin Bay, Labrador",
+        "en": "Martin Bay, Labrador"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Wetter kommt aus dem Westen, und dort hatte Deutschland keine Stationen. Darum baute ein kleiner Trupp in einer Nacht „Kurt“ auf, ein Gerät, das von selbst messen und funken sollte.\n\nZur Täuschung ließen die Männer amerikanische Zigarettenschachteln liegen und schrieben auf einen Behälter „Canadian Meteor Service“. Einen solchen Dienst gab es nicht, und Labrador gehörte damals gar nicht zu Kanada.\n\nNach drei Wochen schwieg das Gerät für immer. Erst als ein früherer Ingenieur der Firma Siemens alte Papiere las, wurde klar, was es war. 1981 fand ein kanadisches Team die Reste.",
+        "en": "The weather comes from the west, and there Germany had no stations. So in one night a small party set up “Kurt”, a device that was to measure and transmit by itself.\n\nAs a deception the men left American cigarette packets lying around and wrote “Canadian Meteor Service” on a canister. There was no such service, and at that time Labrador was not part of Canada at all.\n\nAfter three weeks the device fell silent for good. Only when a former engineer of the company Siemens read old papers did it become clear what it was. In 1981 a Canadian team found the remains."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Weather Station Kurt, Labrador.jpg",
+        "caption": {
+          "de": "„Kurt“ in Labrador, 22. Oktober 1943.",
+          "en": "“Kurt” in Labrador, 22 October 1943."
+        },
+        "credit": "Bundesarchiv",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "U-537 in Martin Bay Labrador.jpg",
+        "caption": {
+          "de": "U 537 in der Martin Bay. Männer laden die Geräte aus.",
+          "en": "U-537 in Martin Bay. Men unload the equipment."
+        },
+        "credit": "Bundesarchiv",
+        "license": "CC0"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

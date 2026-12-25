@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-the-city-of-benares",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Kinder der City of Benares",
+    "en": "The children of the City of Benares"
+  },
+  "summary": {
+    "de": "90 Kinder sollen vor den Bomben nach Kanada in Sicherheit gebracht werden. Ein U-Boot versenkt nachts ihr Schiff. 77 von ihnen sterben.",
+    "en": "90 children are being taken to safety in Canada, away from the bombs. A submarine sinks their ship at night. 77 of them die."
+  },
+  "time": "1940-09-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q435813",
+    "wikipedia": {
+      "de": "City of Benares",
+      "en": "SS City of Benares"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_City_of_Benares",
+      "title": "Wikipedia (en): SS City of Benares"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Children's_Overseas_Reception_Board",
+      "title": "Wikipedia (en): Children's Overseas Reception Board"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-21.25, 56.7167],
+      "name": {
+        "de": "Nordatlantik, westlich von Schottland",
+        "en": "North Atlantic, west of Scotland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mehr als 200.000 Kinder hatten ihre Eltern in Großbritannien für die Reise nach Übersee angemeldet. Manche waren schon ausgebombt. Fünf Kinder der Familie Grimmond aus London kamen erst im letzten Augenblick auf die Liste.\n\nU 48 traf das Schiff um zehn Uhr abends. Viele Menschen starben erst danach, vor Kälte in den Rettungsbooten. 260 von 408 kamen um.\n\nEin Rettungsboot fand man nicht. Acht Tage trieb es mit mehr als 40 Menschen auf dem Meer, unter ihnen sechs Jungen, ihre Begleiterin Mary Cornish und viele indische Seeleute. Dann entdeckte sie ein Flugzeug.",
+        "en": "Parents in Britain had put down more than 200,000 children for the journey overseas. Some had already been bombed out. Five children of the Grimmond family from London got onto the list only at the last moment.\n\nU-48 hit the ship at ten in the evening. Many people died only afterwards, of cold in the lifeboats. 260 of 408 lost their lives.\n\nOne lifeboat was missed. For eight days it drifted on the ocean with more than 40 people, among them six boys, their escort Mary Cornish and many Indian sailors. Then an aircraft discovered them."
+      },
+      "significance": {
+        "de": "Danach schickte die Regierung keine Kinder mehr über das Meer.",
+        "en": "After that the government sent no more children across the sea."
+      },
+      "note": {
+        "de": "Der Kommandant von U 48 sagte nach dem Krieg, er habe von den Kindern nichts gewusst. Weil es keine Beweise dagegen gab, wurde er nicht verurteilt.",
+        "en": "The commander of U-48 said after the war that he had not known about the children. As there was no evidence against this, he was not convicted."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Battle of the Atlantic, 1939-1945 CH1354.jpg",
+        "caption": {
+          "de": "Nach acht Tagen: Der Zerstörer Anthony holt die Menschen aus dem letzten Rettungsboot der City of Benares.",
+          "en": "After eight days: the destroyer Anthony takes the people from the last lifeboat of the City of Benares."
+        },
+        "credit": "Royal Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 260
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:drift-of-poon-lim",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Poon Lims Floß treibt nach Westen",
+    "en": "Poon Lim’s raft drifts west"
+  },
+  "summary": {
+    "de": "133 Tage trägt ihn die Strömung über den Atlantik, von der Mitte des Ozeans bis kurz vor die Mündung des Amazonas.",
+    "en": "For 133 days the current carries him across the Atlantic, from the middle of the ocean almost to the mouth of the Amazon."
+  },
+  "time": {
+    "start": "1942-11-23",
+    "end": "1943-04-05"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poon_Lim",
+      "title": "Wikipedia (en): Poon Lim"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:china",
+      "means": "person",
+      "path": [
+        {
+          "t": "1942-11-23",
+          "at": [-38.75, 0.5],
+          "place": "Benlomond",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Poon_Lim",
+              "title": "Wikipedia (en): Poon Lim"
+            }
+          ]
+        },
+        {
+          "t": "1943-01-15",
+          "at": [-41.5, 0.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-02-25",
+          "at": [-44.5, 0.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1943-04-05",
+          "at": [-47.2, -0.4],
+          "place": "Salinas, Pará",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Poon_Lim",
+              "title": "Wikipedia (en): Poon Lim"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:poon-lim-on-the-raft"
+      }
+    ]
+  }
+}

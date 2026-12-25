@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:lofoten-raid",
+  "kind": "event.battle",
+  "title": {
+    "de": "Überfall auf die Lofoten",
+    "en": "The raid on the Lofoten Islands"
+  },
+  "summary": {
+    "de": "Britische und norwegische Soldaten verbrennen die Fischölfabriken der Inseln. Auf einem kleinen Schiff finden sie Walzen einer Enigma.",
+    "en": "British and Norwegian soldiers burn the fish oil factories of the islands. On a small ship they find rotors of an Enigma machine."
+  },
+  "time": "1941-03-04",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1233004",
+    "wikipedia": {
+      "de": "Operation Claymore",
+      "en": "Operation Claymore"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Claymore",
+      "title": "Wikipedia (en): Operation Claymore"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.2, 68.1525],
+      "name": {
+        "de": "Lofoten, Norwegen",
+        "en": "Lofoten Islands, Norway"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:norway",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus dem Öl der Fische machte Deutschland Glyzerin für Sprengstoff. Rund 500 Soldaten landeten in vier Häfen und trafen auf fast keinen Widerstand. Sie nahmen 228 Deutsche gefangen. 314 Norwegerinnen und Norweger fuhren freiwillig mit nach England.\n\nDie wertvollste Beute war klein: Schlüsselwalzen und Unterlagen der Enigma, der Maschine, mit der die deutsche Marine ihre Funksprüche verschlüsselte. In Bletchley Park halfen sie, eine Zeit lang mitzulesen.",
+        "en": "Germany used the oil of the fish to make glycerine for explosives. About 500 soldiers landed in four harbours and met almost no resistance. They took 228 Germans prisoner. 314 Norwegians went back to England with them as volunteers.\n\nThe most valuable prize was small: rotors and papers of the Enigma, the machine with which the German navy encoded its radio messages. At Bletchley Park they helped to read along for a time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Raid on the Lofoten Islands, 4 March 1941 N396.jpg",
+        "caption": {
+          "de": "Britische Soldaten sehen zu, wie Tanks mit Fischöl brennen, 4. März 1941.",
+          "en": "British soldiers watch tanks of fish oil burn, 4 March 1941."
+        },
+        "credit": "UK War Office, Captain Tennyson d’Eyncourt",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

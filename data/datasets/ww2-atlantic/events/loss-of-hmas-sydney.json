@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:loss-of-hmas-sydney",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Sydney verschwindet",
+    "en": "The Sydney vanishes"
+  },
+  "summary": {
+    "de": "Vor Westaustralien hält der Kreuzer Sydney einen Frachter an. Es ist ein getarntes deutsches Kriegsschiff. Alle 645 Australier sterben.",
+    "en": "Off Western Australia the cruiser Sydney stops a freighter. It is a German warship in disguise. All 645 Australians die."
+  },
+  "time": "1941-11-19",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q58459",
+    "wikipedia": {
+      "en": "Sinking of HMAS Sydney"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_between_HMAS_Sydney_and_German_auxiliary_cruiser_Kormoran",
+      "title": "Wikipedia (en): Battle between HMAS Sydney and German auxiliary cruiser Kormoran"
+    },
+    {
+      "url": "https://www.awm.gov.au/articles/encyclopedia/hmas_sydney",
+      "title": "Australian War Memorial: HMAS Sydney (II)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [111, -26],
+      "name": {
+        "de": "Indischer Ozean, vor Westaustralien",
+        "en": "Indian Ocean, off Western Australia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:australia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Krieg gegen die Handelsschiffe reichte bis in den Indischen Ozean. Die Kormoran gab sich als niederländischer Frachter Straat Malakka aus. Hinter falschen Bordwänden standen Kanonen.\n\nDie Sydney kam nahe heran, um das Schiff zu prüfen. Da ließ Kapitän Theodor Detmers die Tarnung fallen und schießen. Nach einer halben Stunde waren beide Schiffe zerstört.\n\n318 Deutsche überlebten in Booten. Von der Sydney fand man nur Trümmer. Wo sie lag, blieb bis 2008 ein Rätsel.",
+        "en": "The war against merchant ships reached as far as the Indian Ocean. The Kormoran pretended to be the Dutch freighter Straat Malakka. Behind false sides stood guns.\n\nThe Sydney came close to check the ship. Then Captain Theodor Detmers dropped the disguise and opened fire. After half an hour both ships were destroyed.\n\n318 Germans survived in boats. Of the Sydney only wreckage was found. Where she lay remained a mystery until 2008."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Carley float from HMAS Sydney at the AWM January 2022.jpg",
+        "caption": {
+          "de": "Ein Rettungsfloß der Sydney im Australian War Memorial. Es ist das größte Stück, das oben blieb.",
+          "en": "A life raft of the Sydney in the Australian War Memorial. It is the largest piece that stayed afloat."
+        },
+        "credit": "Nick-D",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:australia",
+        "best": 645
+      },
+      {
+        "measure": "killed",
+        "of": "state:german-reich",
+        "best": 81
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

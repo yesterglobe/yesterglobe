@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:u-123-to-new-york",
+  "kind": "operation.movement",
+  "title": {
+    "de": "U 123 fährt nach New York",
+    "en": "U-123 sails to New York"
+  },
+  "summary": {
+    "de": "Drei Wochen braucht Reinhard Hardegen von Lorient bis vor den Broadway. Seekarten hat er keine, nur zwei Reiseführer.",
+    "en": "It takes Reinhard Hardegen three weeks from Lorient to the waters off Broadway. He has no charts, only two tourist guides."
+  },
+  "time": {
+    "start": "1941-12-23",
+    "end": "1942-02-09"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_submarine_U-123_(1940)",
+      "title": "Wikipedia (en): German submarine U-123 (1940)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Happy_Time",
+      "title": "Wikipedia (en): Second Happy Time"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1941-12-23",
+          "at": [-3.36, 47.73],
+          "place": "Lorient",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-123_(1940)",
+              "title": "Wikipedia (en): German submarine U-123 (1940)"
+            }
+          ]
+        },
+        {
+          "t": "1941-12-30",
+          "at": [-22, 47],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-01-12",
+          "at": [-63, 42.5],
+          "place": "Cyclops",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Happy_Time",
+              "title": "Wikipedia (en): Second Happy Time"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-01-14T02:00-05:00",
+          "at": [-70.8, 40.5],
+          "place": "Norness",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Happy_Time",
+              "title": "Wikipedia (en): Second Happy Time"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-01-14T22:00-05:00",
+          "at": [-73.7, 40.45],
+          "place": "New York",
+          "sources": [
+            {
+              "url": "https://www.ibiblio.org/hyperwar/UN/UK/UK-RN-II/UK-RN-II-4.html",
+              "title": "Stephen W. Roskill, The War at Sea 1939–1945, vol. 2: The Period of Balance, 1956",
+              "locator": "chapter 4, The Campaign in American Waters"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1942-01-19",
+          "at": [-75.2, 35.3],
+          "place": "Cape Hatteras",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Happy_Time",
+              "title": "Wikipedia (en): Second Happy Time"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-01-27",
+          "at": [-55, 40],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1942-02-09",
+          "at": [-3.36, 47.73],
+          "place": "Lorient",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/German_submarine_U-123_(1940)",
+              "title": "Wikipedia (en): German submarine U-123 (1940)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:operation-drumbeat"
+      }
+    ]
+  }
+}

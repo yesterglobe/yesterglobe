@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sinking-of-hms-courageous",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Der Flugzeugträger Courageous sinkt",
+    "en": "The aircraft carrier Courageous is sunk"
+  },
+  "summary": {
+    "de": "Zwei Wochen nach Kriegsbeginn versenkt ein U-Boot einen britischen Flugzeugträger. 519 Männer sterben in zwanzig Minuten.",
+    "en": "Two weeks after the start of the war a submarine sinks a British aircraft carrier. 519 men die in twenty minutes."
+  },
+  "time": "1939-09-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1476031",
+    "wikipedia": {
+      "de": "Courageous (Schiff)",
+      "en": "HMS Courageous (50)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HMS_Courageous_(50)",
+      "title": "Wikipedia (en): HMS Courageous (50)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-14.75, 50.1667],
+      "name": {
+        "de": "Westlich von Irland",
+        "en": "West of Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Courageous sollte selbst U-Boote jagen. Zwei ihrer vier Begleiter waren gerade einem anderen Schiff zu Hilfe geeilt. U 29 folgte dem Träger mehr als zwei Stunden lang. Dann drehte er in den Wind und lag genau vor den Torpedos.\n\nNach zwei Treffern fiel der Strom aus. Das Schiff kenterte. Handelsschiffe und ein niederländischer Passagierdampfer zogen Überlebende aus dem Wasser.\n\nDie Marine zog ihre großen Träger danach von der U-Boot-Jagd zurück.",
+        "en": "The Courageous was meant to hunt submarines herself. Two of her four escorts had just hurried to help another ship. U-29 followed the carrier for more than two hours. Then she turned into the wind and lay right in front of the torpedoes.\n\nAfter two hits the electricity failed. The ship capsized. Merchant ships and a Dutch passenger liner pulled survivors out of the water.\n\nThe navy then withdrew its large carriers from hunting submarines."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Courageous sinking.jpg",
+        "caption": {
+          "de": "Die Courageous sinkt, 17. September 1939.",
+          "en": "The Courageous sinking, 17 September 1939."
+        },
+        "credit": "Royal Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 519
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}

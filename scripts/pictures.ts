@@ -146,6 +146,14 @@ const HAMBURG: Scene = {
   zoom: 5.4,
   paths: true,
 };
+/** The Bismarck in May 1941, hunted from two sides. */
+const CONVOYS: Scene = {
+  t: fromCivil(1941, 5, 25) + 0.5,
+  span: 12,
+  center: [-24, 56],
+  zoom: 3.6,
+  paths: true,
+};
 /** Autumn of 1942, when most of Europe is in the hands of the murderers. */
 const HOLOCAUST: Scene = {
   t: fromCivil(1942, 10, 27),
@@ -311,6 +319,11 @@ const STORIES = {
     scene: HAMBURG,
     de: ['Bomben auf Städte', 'Der Krieg aus der Luft'],
     en: ['Bombs on cities', 'The war from the air'],
+  },
+  'ww2-war-for-the-atlantic': {
+    scene: CONVOYS,
+    de: ['Der Krieg im Atlantik', 'U-Boote, Geleitzüge, Seeleute'],
+    en: ['The war in the Atlantic', 'Submarines, convoys, seamen'],
   },
   'holocaust-from-the-first-law-to-today': {
     scene: HOLOCAUST,
@@ -480,6 +493,11 @@ function cards(): Map<string, Card> {
     scene: HAMBURG,
     title: l === 'de' ? 'Der Bombenkrieg in Europa' : 'The bombing war in Europe',
     line: l === 'de' ? 'Von Guernica bis Potsdam' : 'From Guernica to Potsdam',
+  }));
+  both('topic-ww2-atlantic', (l) => ({
+    scene: CONVOYS,
+    title: l === 'de' ? 'Der Krieg im Atlantik' : 'The war in the Atlantic',
+    line: l === 'de' ? 'Von Scapa Flow bis New York' : 'From Scapa Flow to New York',
   }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "ww2:sledge-patrol-in-greenland",
+  "kind": "event.battle",
+  "title": {
+    "de": "Mit Hundeschlitten gegen die Wehrmacht",
+    "en": "By dog sled against the Wehrmacht"
+  },
+  "summary": {
+    "de": "Eine Handvoll Männer mit Hundeschlitten bewacht eine endlose Küste. Im März 1943 entdecken sie eine geheime deutsche Wetterstation.",
+    "en": "A handful of men with dog sleds guard an endless coast. In March 1943 they discover a secret German weather station."
+  },
+  "time": "1943-03",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sirius_Dog_Sled_Patrol",
+      "title": "Wikipedia (en): Sirius Dog Sled Patrol"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-20.12, 74.55],
+      "name": {
+        "de": "Sabine-Insel, Nordostgrönland",
+        "en": "Sabine Island, north-east Greenland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:denmark",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Wetter Europas zieht von Westen heran. Wer es früh kennt, weiß, wann Geleitzüge und Flugzeuge aufbrechen können. Deshalb schickte Deutschland heimlich Wetterleute nach Grönland.\n\nSeit dem Sommer 1941 fuhren Männer mit Hundeschlitten die leere Küste ab, oft monatelang. Sie fanden die Station „Holzauge“. Bei den Kämpfen starb einer von ihnen, zwei wurden gefangen und entkamen.\n\nAm 25. Mai zerstörten amerikanische Bomber aus Island die Station. Die Patrouille gibt es noch heute. Sie heißt Sirius.",
+        "en": "Europe’s weather moves in from the west. Whoever knows it early knows when convoys and aircraft can set out. That is why Germany secretly sent weather men to Greenland.\n\nFrom the summer of 1941 men travelled the empty coast by dog sled, often for months. They found the station “Holzauge”. One of them died in the fighting, two were captured and escaped.\n\nOn 25 May American bombers from Iceland destroyed the station. The patrol still exists today. It is called Sirius."
+      }
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "ww2:battle-of-the-atlantic"
+      }
+    ]
+  }
+}
