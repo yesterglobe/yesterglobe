@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:iasi-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Pogrom von Iași und die Todeszüge",
+    "en": "The pogrom of Iași and the death trains"
+  },
+  "summary": {
+    "de": "Rumäniens Führung lässt die Juden der Stadt jagen. Wer überlebt, wird in Güterwagen gepresst und fährt tagelang ohne Wasser umher.",
+    "en": "Romania’s leaders have the Jews of the city hunted. The survivors are crammed into goods wagons and driven about for days without water."
+  },
+  "time": {
+    "start": "1941-06-28",
+    "end": "1941-07-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1102584",
+    "wikipedia": {
+      "de": "Todeszug von Iași",
+      "en": "Iași pogrom"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iași_pogrom",
+      "title": "Wikipedia (en): Iași pogrom"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/romania",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Romania"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Viorica_Agarici",
+      "title": "Wikipedia (en): Viorica Agarici"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.5872, 47.1622],
+      "name": {
+        "de": "Iași, Rumänien",
+        "en": "Iași, Romania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:romania",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sechs Tage nach dem Angriff auf die Sowjetunion verbreitete sich in Iași das Gerücht, Juden hülfen dem Feind. Der Diktator Ion Antonescu hatte befohlen, die Stadt von ihnen zu „säubern“. Soldaten, Polizisten und Einwohner machten Jagd auf Menschen. Im Hof der Polizei schossen sie in die Menge.\n\nTausende kamen in zwei Züge. In jedem Wagen standen mehr als hundert Menschen, die Türen blieben zu, es war Hochsommer. Die Züge fuhren tagelang hin und her.\n\nIn der Stadt Roman hörte Viorica Agarici, die das Rote Kreuz leitete, die Schreie. Sie setzte durch, dass die Menschen Wasser bekamen.",
+        "en": "Six days after the attack on the Soviet Union a rumour spread in Iași that Jews were helping the enemy. The dictator Ion Antonescu had ordered the city to be “cleansed” of them. Soldiers, policemen and inhabitants hunted people down. In the courtyard of the police they fired into the crowd.\n\nThousands were put on two trains. More than a hundred people stood in each wagon, the doors stayed shut, and it was midsummer. The trains went back and forth for days.\n\nIn the town of Roman Viorica Agarici, who led the Red Cross, heard the cries. She made sure that the people were given water."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Iași Pogrom Monument 1.jpg",
+        "caption": {
+          "de": "Das Denkmal für die Opfer in Iași, 2011.",
+          "en": "The monument to the victims in Iași, 2011."
+        },
+        "credit": "Rgvis",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 4000,
+        "high": 14850,
+        "best": 13266,
+        "confidence": "disputed",
+        "note": {
+          "de": "13.266 Tote nennt der Bericht, den Rumäniens Regierung annahm. Das Holocaust-Museum in Washington spricht von mindestens 4.000 im Pogrom, die jüdische Gemeinde von fast 15.000.",
+          "en": "13,266 dead are given in the report accepted by Romania’s government. The Holocaust museum in Washington speaks of at least 4,000 in the pogrom, the Jewish community of almost 15,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

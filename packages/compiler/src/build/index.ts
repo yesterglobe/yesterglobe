@@ -225,7 +225,8 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     for (const content of dataset.contents) {
       if (content.type !== 'territories') continue;
       const own = content.download ? [] : [content.path];
-      for (const name of [...own, 'names.json', 'names.wikidata.json', 'years.json']) {
+      const ours = ['names.json', 'names.wikidata.json', 'years.json', 'renamed.json'];
+      for (const name of [...own, ...ours]) {
         const file = path.join(DATASETS_DIR, dataset.id, name);
         if (existsSync(file)) hash.update(await readFile(file));
       }

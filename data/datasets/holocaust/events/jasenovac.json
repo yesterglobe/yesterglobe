@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:jasenovac",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Jasenovac, das Lager der Ustascha",
+    "en": "Jasenovac, the camp of the Ustasha"
+  },
+  "summary": {
+    "de": "Kroatiens Faschisten betreiben ihr eigenes Todeslager. Sie ermorden dort 77.000 bis 99.000 Menschen: Serben, Roma, Juden und Gegner.",
+    "en": "Croatia’s fascists run a death camp of their own. They murder 77,000 to 99,000 people there: Serbs, Roma, Jews and opponents."
+  },
+  "time": {
+    "start": "1941-08",
+    "end": "1945-04-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155032",
+    "wikipedia": {
+      "de": "KZ Jasenovac",
+      "en": "Jasenovac concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/jasenovac",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Jasenovac"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jasenovac_concentration_camp",
+      "title": "Wikipedia (en): Jasenovac concentration camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.933, 45.283],
+      "name": {
+        "de": "Jasenovac, Kroatien",
+        "en": "Jasenovac, Croatia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:independent-state-of-croatia",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Lager lag im Sumpf an der Mündung der Una in die Save. Kroaten bewachten es, nicht Deutsche. Der Staat von Ante Pavelić wollte die Serben im Land ermorden oder vertreiben, dazu alle Juden und Roma.\n\nDie Wachen erschossen die Menschen oder töteten sie mit Messern, Hämmern und Äxten. Die meisten Opfer waren Serben. Juden, die ein Handwerk konnten, ließen sie oft vorerst am Leben, weil sie ihre Arbeit brauchten.",
+        "en": "The camp lay in the marshes where the Una flows into the Sava. Croats guarded it, not Germans. The state of Ante Pavelić wanted to murder or drive out the Serbs in the country, and all Jews and Roma as well.\n\nThe guards shot people or killed them with knives, hammers and axes. Most of the victims were Serbs. Jews with a trade were often left alive for the time being because their work was needed."
+      },
+      "note": {
+        "de": "Um die Zahl der Toten gibt es bis heute politischen Streit.",
+        "en": "The number of the dead is still the subject of political dispute."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Voz Jasenovac.JPG",
+        "caption": {
+          "de": "Ein Zug steht in der Gedenkstätte Jasenovac, 2010.",
+          "en": "A train stands at the Jasenovac memorial, 2010."
+        },
+        "credit": "Petar Milošević",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 77000,
+        "high": 99000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

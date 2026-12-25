@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:gas-van-of-sajmiste",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Belgrad: Der Lastwagen aus Berlin",
+    "en": "Belgrade: the lorry from Berlin"
+  },
+  "summary": {
+    "de": "Auf dem alten Messegelände sind Frauen und Kinder eingesperrt. Die SS ermordet sie in einem Wagen, in den die Abgase geleitet werden.",
+    "en": "Women and children are locked up on the old fairground. The SS murders them in a van into which the exhaust is piped."
+  },
+  "time": {
+    "start": "1942-03",
+    "end": "1942-05-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q701910",
+    "wikipedia": {
+      "de": "KZ Sajmište",
+      "en": "Sajmište concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sajmište_concentration_camp",
+      "title": "Wikipedia (en): Sajmište concentration camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.445, 44.8128],
+      "name": {
+        "de": "Lager Sajmište, Belgrad",
+        "en": "Sajmište camp, Belgrade"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die jüdischen Männer Serbiens hatten die Besatzer im Sommer 1941 eingesperrt und im Herbst erschossen. Übrig waren die Familien. Etwa 7.000 Frauen, Kinder und Alte verbrachten den Winter in kaputten Messehallen. Viele erfroren oder verhungerten.\n\nIm März 1942 kam ein umgebauter Lastwagen aus Berlin. Viele meldeten sich freiwillig für die Fahrt, weil sie dem Elend entkommen wollten. In zwei Monaten waren fast alle tot. Etwa die Hälfte der Juden Serbiens starb in diesem Lager.",
+        "en": "The occupiers had locked up the Jewish men of Serbia in the summer of 1941 and shot them in the autumn. The families were left. About 7,000 women, children and old people spent the winter in broken exhibition halls. Many froze or starved to death.\n\nIn March 1942 a converted lorry came from Berlin. Many volunteered for the ride because they wanted to escape the misery. In two months almost all of them were dead. About half of the Jews of Serbia died in this camp."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Belgrade Old fairground central tower 2024.jpg",
+        "caption": {
+          "de": "Der Turm des alten Messegeländes in Belgrad, 2024. Hier war das Lager.",
+          "en": "The tower of the old fairground in Belgrade, 2024. The camp was here."
+        },
+        "credit": "MareBG",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 7000,
+        "high": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im Lager ermordete oder gestorbene Juden.",
+          "en": "Jews murdered or dead in the camp."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:expulsion-of-polish-jews",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Über Nacht abgeschoben: die „Polenaktion“",
+    "en": "Expelled overnight: the “Polenaktion”"
+  },
+  "summary": {
+    "de": "Die Polizei verhaftet 17.000 Juden mit polnischem Pass und treibt sie über die Grenze. Tausende sitzen monatelang in Zbąszyń fest.",
+    "en": "The police arrest 17,000 Jews with Polish passports and drive them across the border. Thousands are stuck in Zbąszyń for months."
+  },
+  "time": {
+    "start": "1938-10-27",
+    "end": "1938-10-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1623144",
+    "wikipedia": {
+      "de": "Polenaktion",
+      "en": "1938 expulsion of Polish Jews from Germany"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Polenaktion",
+      "title": "Wikipedia (de): Polenaktion"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polenaktion",
+      "title": "Wikipedia (en): Polenaktion"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.919, 52.251],
+      "name": {
+        "de": "Zbąszyń, Polen",
+        "en": "Zbąszyń, Poland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele von ihnen lebten seit Jahrzehnten in Deutschland, ihre Kinder waren dort geboren. Polen wollte ihre Pässe zum Monatsende ungültig machen. Da ließ Himmler sie verhaften. Sie durften Essen für zwei Tage mitnehmen und kaum mehr.\n\nSonderzüge brachten sie an die Grenze. Tausende irrten im Niemandsland umher. In Zbąszyń lebten im Winter bis zu 8.000 Menschen in schlechten Baracken.\n\nUnter ihnen war die Familie Grynszpan aus Hannover. Ihr Sohn Herschel war in Paris. Als er davon erfuhr, schoss er auf einen deutschen Diplomaten. Das Regime nahm dies zum Vorwand für die Pogrome im November.",
+        "en": "Many of them had lived in Germany for decades, and their children had been born there. Poland wanted to make their passports invalid at the end of the month. So Himmler had them arrested. They could take food for two days and hardly anything more.\n\nSpecial trains took them to the border. Thousands wandered about in no-man’s-land. During the winter up to 8,000 people lived in poor barracks in Zbąszyń.\n\nAmong them was the Grynszpan family from Hanover. Their son Herschel was in Paris. When he heard of it, he shot a German diplomat. The regime used this as a pretext for the pogroms in November."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 146-1984-092-26, Nürnberg, Ausweisung polnischer Juden.jpg",
+        "caption": {
+          "de": "Juden mit polnischem Pass warten in Nürnberg auf ihre Ausweisung, 28. Oktober 1938.",
+          "en": "Jews with Polish passports wait in Nuremberg to be expelled, 28 October 1938."
+        },
+        "credit": "H. Großberger / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 17000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verhaftete und ausgewiesene Menschen.",
+          "en": "People arrested and expelled."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

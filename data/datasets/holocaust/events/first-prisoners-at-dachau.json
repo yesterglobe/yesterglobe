@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:first-prisoners-at-dachau",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die ersten Häftlinge in Dachau",
+    "en": "The first prisoners at Dachau"
+  },
+  "summary": {
+    "de": "In einer alten Munitionsfabrik bei München entsteht das erste Konzentrationslager, das der Staat selbst betreibt. Es wird das Vorbild für alle anderen.",
+    "en": "In an old munitions factory near Munich the first regular concentration camp of the state is set up. It becomes the model for all the others."
+  },
+  "time": "1933-03-22",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151198",
+    "wikipedia": {
+      "de": "KZ Dachau",
+      "en": "Dachau concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/dachau",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Dachau"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dachau_concentration_camp",
+      "title": "Wikipedia (en): Dachau concentration camp"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.4683, 48.27],
+      "name": {
+        "de": "Dachau bei München",
+        "en": "Dachau near Munich"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Heinrich Himmler, damals Polizeipräsident von München, kündigte das Lager öffentlich an. Es sollte politische Gegner aufnehmen. Am 22. März 1933 kamen die ersten Gefangenen: Kommunisten, Sozialdemokraten, Gewerkschafter.\n\nDer Kommandant Theodor Eicke führte Strafen ein, die schon für Kleinigkeiten brutal waren. Bald leitete er alle Lager. Dachau wurde zur Schule für die Wachleute der SS.\n\nBis 1945 waren hier mehr als 200.000 Menschen eingesperrt. Nach den Pogromen im November 1938 waren es auf einen Schlag fast 11.000 jüdische Männer.",
+        "en": "Heinrich Himmler, then police president of Munich, announced the camp in public. It was to hold political opponents. On 22 March 1933 the first prisoners arrived: communists, social democrats, trade unionists.\n\nThe commandant Theodor Eicke introduced punishments that were brutal even for trifles. Soon he was in charge of all the camps. Dachau became the school for the guards of the SS.\n\nUntil 1945 more than 200,000 people were imprisoned here. After the pogroms of November 1938 almost 11,000 Jewish men were brought in at one stroke."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-R96361, Dachau, Konzentrationslager.jpg",
+        "caption": {
+          "de": "Neue Gefangene in Dachau, 1933.",
+          "en": "New prisoners at Dachau, 1933."
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 32000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Von der Gedenkstätte belegte Tote. Tausende weitere sind nicht erfasst.",
+          "en": "Deaths documented by the memorial. Thousands more are not recorded."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

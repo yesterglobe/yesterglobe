@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:raid-on-novi-sad",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Novi Sad",
+    "en": "The massacre of Novi Sad"
+  },
+  "summary": {
+    "de": "Ungarische Soldaten und Gendarmen riegeln die Stadt ab. An der zugefrorenen Donau ermorden sie Juden, Serben und Roma.",
+    "en": "Hungarian soldiers and gendarmes seal off the city. On the frozen Danube they murder Jews, Serbs and Roma."
+  },
+  "time": {
+    "start": "1942-01-21",
+    "end": "1942-01-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1047674",
+    "wikipedia": {
+      "de": "Massaker von Novi Sad",
+      "en": "Novi Sad raid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Novi_Sad_raid",
+      "title": "Wikipedia (en): Novi Sad raid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.861, 45.252],
+      "name": {
+        "de": "Novi Sad",
+        "en": "Novi Sad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:hungary",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ungarn hatte den Norden Serbiens besetzt und suchte nach Partisanen. In der Batschka starben im Januar 1942 zwischen 3.000 und 4.000 Menschen, in Novi Sad mehr als 1.000. Die Täter trieben sie auf das Eis und schossen mit Kanonen darauf, bis es brach.\n\nIn Ungarn selbst regte sich Widerspruch. 1943 kamen die Verantwortlichen vor ein ungarisches Gericht. Vor der Haft flohen sie nach Deutschland.",
+        "en": "Hungary had occupied the north of Serbia and was looking for partisans. Between 3,000 and 4,000 people died in the Bačka region in January 1942, more than 1,000 of them in Novi Sad. The perpetrators drove them onto the ice and fired guns at it until it broke.\n\nIn Hungary itself there were protests. In 1943 those responsible came before a Hungarian court. They escaped prison by fleeing to Germany."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Petrovaradin i žrtve racije.JPG",
+        "caption": {
+          "de": "Das Denkmal für die Opfer am Ufer der Donau in Novi Sad.",
+          "en": "The monument to the victims on the bank of the Danube in Novi Sad."
+        },
+        "credit": "Pokrajac",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3000,
+        "high": 4000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In der ganzen südlichen Batschka.",
+          "en": "In the whole of southern Bačka."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

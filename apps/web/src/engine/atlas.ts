@@ -15,7 +15,7 @@ import { TerritoryModel } from './data/territories.ts';
 import { Observable } from './emitter.ts';
 import { Eras } from './eras.ts';
 import { fromMercator, toMercator } from './gl.ts';
-import { holderOf, stateLabels } from './labels.ts';
+import { holderOf, stateLabels, weight } from './labels.ts';
 import type { Frame, Layer } from './layer.ts';
 import { AtmosphereLayer } from './layers/atmosphere.ts';
 import { FrontLayer } from './layers/fronts.ts';
@@ -728,6 +728,7 @@ export class Atlas {
               id: record.id,
               name: record.title[locale] ?? record.title.en,
               salience: record.salience,
+              weight: weight(record, this.clock.now, this.marks.highlight),
             },
           })),
         );

@@ -180,7 +180,7 @@ export class MarkLayer implements Layer {
       const keep = new Set(this.shown.map((m) => m.record.id));
       for (const id of this.#born.keys()) if (!keep.has(id)) this.#born.delete(id);
     }
-    const signature = this.shown.map((m) => m.record.id).join();
+    const signature = [this.highlight, ...this.shown.map((m) => m.record.id)].join();
     if (signature !== this.#signature) {
       this.#signature = signature;
       this.onChange();

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:tarnow-to-auschwitz",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Tarnów nach Auschwitz",
+    "en": "From Tarnów to Auschwitz"
+  },
+  "summary": {
+    "de": "Am 14. Juni 1940 fährt ein Zug mit 728 Polen durch Krakau nach Westen. Er endet in einem Lager, von dem noch niemand gehört hat.",
+    "en": "On 14 June 1940 a train with 728 Poles travels west through Kraków. It ends at a camp nobody has heard of yet."
+  },
+  "time": {
+    "start": "1940-06-14",
+    "end": "1940-06-14"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_mass_transport_to_Auschwitz_concentration_camp",
+      "title": "Wikipedia (en): First mass transport to Auschwitz concentration camp"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:german-reich",
+      "means": "person",
+      "path": [
+        {
+          "t": "1940-06-14T07:00+02:00",
+          "at": [20.988, 50.005],
+          "place": "Tarnów",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport to Auschwitz concentration camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-06-14T10:30+02:00",
+          "at": [19.947, 50.067],
+          "place": "Krakau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport to Auschwitz concentration camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1940-06-14T15:00+02:00",
+          "at": [19.2036, 50.0276],
+          "place": "Auschwitz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_mass_transport_to_Auschwitz_concentration_camp",
+              "title": "Wikipedia (en): First mass transport to Auschwitz concentration camp"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:first-transport-to-auschwitz"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:maly-trostenets",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Maly Trostenez bei Minsk",
+    "en": "Maly Trostenets near Minsk"
+  },
+  "summary": {
+    "de": "Züge aus Wien, Deutschland und Theresienstadt enden an einem Wald bei Minsk. Fast alle, die ankommen, werden sofort erschossen.",
+    "en": "Trains from Vienna, Germany and Theresienstadt end at a forest near Minsk. Almost everyone who arrives is shot at once."
+  },
+  "time": {
+    "start": "1942-05",
+    "end": "1944-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q316109",
+    "wikipedia": {
+      "de": "Vernichtungslager Maly Trostinez",
+      "en": "Maly Trostenets concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maly_Trostenets",
+      "title": "Wikipedia (en): Maly Trostenets"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.7042, 53.8356],
+      "name": {
+        "de": "Maly Trostenez, Belarus",
+        "en": "Maly Trostenets, Belarus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kaum ein Ort des Mordes ist so wenig bekannt. Auf einer Lichtung im Wald von Blahauschtschyna wurden Gruben ausgehoben. Ab Mai 1942 kamen die Züge. Die meisten Menschen wurden erschossen, viele starben in Gaswagen.\n\nEtwa 10.000 der Toten kamen aus Österreich. Auch viele Menschen aus dem Ghetto von Minsk wurden hier ermordet. Insgesamt starben mindestens 60.000 Juden, vielleicht mehr als 106.000.",
+        "en": "Hardly any place of murder is so little known. Pits were dug in a clearing in the forest of Blagovshchina. From May 1942 the trains came. Most people were shot, many died in gas vans.\n\nAbout 10,000 of the dead came from Austria. Many people from the Minsk ghetto were murdered here too. In all at least 60,000 Jews died, perhaps more than 106,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Maly Trostinets Field of Burial.jpg",
+        "caption": {
+          "de": "Das Feld, auf dem die Asche der Ermordeten verstreut wurde, 2019.",
+          "en": "The field where the ashes of the murdered were scattered, 2019."
+        },
+        "credit": "Epoz8",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 60000,
+        "high": 106000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Jüdische Opfer.",
+          "en": "Jewish victims."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:mass-shootings-in-the-soviet-union"
+      }
+    ]
+  }
+}

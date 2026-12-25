@@ -1,6 +1,7 @@
 import type { Instant, Locale } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import type { Atlas } from '../engine/atlas.ts';
+import { weight } from '../engine/labels.ts';
 import type { Frame } from '../engine/layer.ts';
 import { spanOf, type TimeWindow } from '../engine/window.ts';
 import { Navigator } from './navigator.ts';
@@ -423,13 +424,17 @@ export class TimelineView {
       if (r.start <= end && r.end >= start && marks.styleOf(r.kind).mark !== 'none')
         visible.push(r);
     }
-    visible.sort((a, b) => b.salience - a.salience || a.start - b.start);
+    const far = (r: RecordSummary) => Math.abs(r.start - start);
+    const value = (r: RecordSummary) => weight(r, start, selection.get());
+    visible.sort((a, b) => value(b) - value(a) || far(a) - far(b));
 
-    // Long events are bars, so that a war can be seen as a stretch of time.
+    // Long events are bars, so that a war can be seen as a stretch of time. One from edge to edge
+    // says little and only takes a lane that is left over.
     const lanes: number[] = [];
+    const endless = (r: RecordSummary) => Number(r.start < start && r.end > end);
     const bars = visible
       .filter((r) => this.#x(r.end) - this.#x(r.start) > 14)
-      .sort((a, b) => a.start - b.start);
+      .sort((a, b) => endless(a) - endless(b) || a.start - b.start);
     for (const r of bars) {
       const [x0, x1] = [Math.max(-4, this.#x(r.start)), Math.min(this.#width + 4, this.#x(r.end))];
       let lane = lanes.findIndex((right) => right < x0 - 3);

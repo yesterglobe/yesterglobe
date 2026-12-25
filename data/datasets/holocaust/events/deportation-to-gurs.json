@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:deportation-to-gurs",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Baden wird „judenfrei“: Deportation nach Gurs",
+    "en": "From Baden to Gurs: the deportation of October 1940"
+  },
+  "summary": {
+    "de": "An einem Morgen holt die Polizei 6.500 Juden aus Baden und der Pfalz ab. Neun Züge bringen sie in ein Lager am Fuß der Pyrenäen.",
+    "en": "On one morning the police seize 6,500 Jews in Baden and the Palatinate. Nine trains take them to a camp at the foot of the Pyrenees."
+  },
+  "time": {
+    "start": "1940-10-22",
+    "end": "1940-10-23"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2539187",
+    "wikipedia": {
+      "de": "Deportation der Juden aus Baden und der Saarpfalz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Wagner-Bürckel-Aktion",
+      "title": "Wikipedia (de): Wagner-Bürckel-Aktion"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/gurs",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Gurs"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.7317, 43.2647],
+      "name": {
+        "de": "Lager Gurs, Frankreich",
+        "en": "Gurs camp, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Menschen hatten eine halbe Stunde bis zwei Stunden Zeit. Erlaubt waren 50 Kilo Gepäck und 100 Reichsmark. Auch Säuglinge und Greise mussten mit. Die Gauleiter meldeten danach stolz, ihr Gebiet sei frei von Juden.\n\nFrankreich war nicht gefragt worden. Vichy steckte die Leute in Baracken im Schlamm von Gurs. Jeder Vierte starb dort oder in anderen französischen Lagern. Ab August 1942 fuhren Züge über Drancy nach Auschwitz.",
+        "en": "The people had between half an hour and two hours. They were allowed 50 kilos of luggage and 100 Reichsmarks. Babies and the very old had to go too. Afterwards the regional party leaders proudly reported that their area was free of Jews.\n\nFrance had not been asked. Vichy put the people into barracks in the mud of Gurs. One in four died there or in other French camps. From August 1942 trains went to Auschwitz by way of Drancy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gurs internment camp January 1941.jpg",
+        "caption": {
+          "de": "Gefangene vor einer Baracke in Gurs, Januar 1941.",
+          "en": "Prisoners in front of a hut in Gurs, January 1941."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 6500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Deportierte Menschen.",
+          "en": "People deported."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

@@ -146,8 +146,9 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
 
 - Borders before about 1800 are rough by nature, and `borders-world` simplifies them further.
 - `borders-world` knows only years, so a change shows on 1 January. Where that would tell something wrong,
-  `years.json` next to it names the day, for the whole world at once or for single states. Some gaps in the
-  source are still open, such as northern China and Mongolia from 1917 to 1927.
+  `years.json` next to it names the day, for the whole world at once or for single states. `renamed.json`
+  names the day on which a state became another one within the same borders. Some gaps in the source are
+  still open, such as northern China and Mongolia from 1917 to 1927.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need

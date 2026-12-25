@@ -304,7 +304,7 @@ function layers(c: Colors): LayerSpecification[] {
         'text-max-width': 12,
         'text-line-height': 1.15,
         'text-padding': 2,
-        'symbol-sort-key': ['-', ['get', 'salience']],
+        'symbol-sort-key': ['-', ['get', 'weight']],
       },
       paint: {
         'text-color': '#fffaf0',

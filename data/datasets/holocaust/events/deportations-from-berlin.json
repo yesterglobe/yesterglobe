@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:deportations-from-berlin",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Gleis 17: Die Züge aus Berlin",
+    "en": "Platform 17: the trains from Berlin"
+  },
+  "summary": {
+    "de": "Vom Bahnhof Grunewald fährt der erste Zug nach Łódź ab. Mehr als 50.000 Juden werden bis 1945 aus Berlin verschleppt.",
+    "en": "From Grunewald station the first train leaves for Łódź. By 1945 more than 50,000 Jews are deported from Berlin."
+  },
+  "time": {
+    "start": "1941-10-18",
+    "end": "1945-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Bahnhof_Berlin-Grunewald",
+      "title": "Wikipedia (de): Bahnhof Berlin-Grunewald"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Deportation_von_Juden_aus_Deutschland",
+      "title": "Wikipedia (de): Deportation von Juden aus Deutschland"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Holocaust_trains",
+      "title": "Wikipedia (en): Holocaust trains"
+    },
+    {
+      "url": "https://www.statistik-des-holocaust.de/list_ger_ber_ot1.html",
+      "title": "Statistik und Deportation der jüdischen Bevölkerung aus dem Deutschen Reich: I. Transport, Berlin, 18.10.1941"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.2614, 52.4892],
+      "name": {
+        "de": "Bahnhof Berlin-Grunewald",
+        "en": "Berlin-Grunewald station"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 18. Oktober 1941 begann hier die Deportation der Berliner Juden. Fünf Tage später durfte kein Jude mehr aus Deutschland auswandern. Von nun an gab es nur noch eine Richtung.\n\nPolizei, Finanzämter und Bahn arbeiteten zusammen. Wer fort war, verlor die Staatsangehörigkeit, und der Staat nahm sich seinen Besitz. Die Reichsbahn bekam für jeden Menschen den Preis einer Fahrkarte dritter Klasse.\n\nDie ersten Züge gingen nach Łódź, Minsk, Kaunas und Riga. Später fuhren sie nach Theresienstadt und Auschwitz.",
+        "en": "On 18 October 1941 the deportation of the Jews of Berlin began here. Five days later no Jew was allowed to emigrate from Germany any more. From now on there was only one direction.\n\nPolice, tax offices and railway worked together. Those who were gone lost their citizenship, and the state took their property. The railway received the price of a third-class ticket for every person.\n\nThe first trains went to Łódź, Minsk, Kaunas and Riga. Later they went to Theresienstadt and Auschwitz."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "2000-02-22 Bahnhof Grunewald Gleis 17.jpg",
+        "caption": {
+          "de": "Das Mahnmal Gleis 17 im Bahnhof Grunewald, 2000.",
+          "en": "The Track 17 memorial at Grunewald station, 2000."
+        },
+        "credit": "Axel Mauruszat",
+        "license": "Attribution"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 50000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Aus Berlin deportierte Juden, mindestens.",
+          "en": "Jews deported from Berlin, at least."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

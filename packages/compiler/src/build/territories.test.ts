@@ -6,6 +6,8 @@ import {
   applyPriorities,
   fromCliopatria,
   markParts,
+  type Renamed,
+  rename,
   type TerritoryRow,
   type Years,
 } from './territories.ts';
@@ -59,6 +61,35 @@ describe('borders from a source that knows only years', () => {
 
   it('know no year 0 in the source', () => {
     expect(fromCliopatria(state(-1, 1))).toMatchObject({ from: fromCivil(0), to: fromCivil(2) });
+  });
+});
+
+describe('a state that became another one within its borders', () => {
+  const renamed: Renamed = [
+    {
+      name: 'Kingdom of Greece',
+      from: '1924-03-25',
+      to: { entity: 'greece', name: { de: 'Griechenland', en: 'Greece' } },
+      because: 'It became a republic.',
+      source: 'https://example.org',
+    },
+  ];
+  const rows = (from: number, to: number) => {
+    const row = fromCliopatria(state(from, to));
+    return row ? rename(row, renamed) : [];
+  };
+  const day = fromCivil(1924, 3, 25);
+
+  it('changes its name on that day', () => {
+    expect(rows(1920, 1930)).toMatchObject([
+      { entity: 'kingdom-of-greece', from: fromCivil(1920), to: day },
+      { entity: 'greece', name: { en: 'Greece' }, from: day, to: fromCivil(1931) },
+    ]);
+  });
+
+  it('keeps one name where the day lies outside', () => {
+    expect(rows(1920, 1922)).toMatchObject([{ entity: 'kingdom-of-greece' }]);
+    expect(rows(1925, 1930)).toMatchObject([{ entity: 'greece', from: fromCivil(1925) }]);
   });
 });
 

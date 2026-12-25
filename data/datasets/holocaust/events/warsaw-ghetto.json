@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:warsaw-ghetto",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Eine Mauer durch Warschau",
+    "en": "A wall through Warsaw"
+  },
+  "summary": {
+    "de": "Mehr als 400.000 Juden werden hinter einer Mauer eingeschlossen. Im größten Ghetto Europas verhungern Zehntausende.",
+    "en": "More than 400,000 Jews are shut in behind a wall. In the largest ghetto in Europe tens of thousands starve to death."
+  },
+  "time": {
+    "start": "1940-11-16",
+    "end": "1943-05-16"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154607",
+    "wikipedia": {
+      "de": "Warschauer Ghetto",
+      "en": "Warsaw Ghetto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Warsaw"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Ghetto",
+      "title": "Wikipedia (en): Warsaw Ghetto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.993, 52.243],
+      "name": {
+        "de": "Warschauer Ghetto",
+        "en": "Warsaw ghetto"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fast jeder dritte Einwohner Warschaus war Jude. Im Oktober 1940 befahlen die Besatzer allen Juden, in ein kleines Gebiet zu ziehen. Mitte November schlossen sie die Tore. Im Durchschnitt lebten mehr als sieben Menschen in einem Zimmer.\n\nWas man auf die Karten bekam, reichte nicht zum Leben. Kinder krochen durch Löcher in der Mauer und schmuggelten Brot. Wer dabei erwischt wurde, konnte erschossen werden. Trotzdem gab es heimlich Schulen, Konzerte und Suppenküchen.\n\nAb Juli 1942 fuhren die Züge nach Treblinka.",
+        "en": "Almost one in three inhabitants of Warsaw was Jewish. In October 1940 the occupiers ordered all Jews to move into a small area. In mid-November they closed the gates. On average more than seven people lived in one room.\n\nWhat the ration cards gave was not enough to live on. Children crawled through holes in the wall and smuggled bread. Anyone caught doing so could be shot. Even so there were secret schools, concerts and soup kitchens.\n\nFrom July 1942 the trains went to Treblinka."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Warsaw Ghetto footbridge 05.jpg",
+        "caption": {
+          "de": "Die Brücke über die Chłodna-Straße verband die beiden Teile des Ghettos, 1942.",
+          "en": "The bridge over Chłodna Street linked the two parts of the ghetto, 1942."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 101I-134-0791-29A, Polen, Ghetto Warschau, Ghettomauer.jpg",
+        "caption": {
+          "de": "Die Mauer des Ghettos, 24. Mai 1941.",
+          "en": "The wall of the ghetto, 24 May 1941."
+        },
+        "credit": "Ludwig Knobloch / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 400000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Menschen, die im Ghetto eingesperrt waren. Andere Quellen nennen bis zu 460.000.",
+          "en": "People locked up in the ghetto. Other sources give up to 460,000."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

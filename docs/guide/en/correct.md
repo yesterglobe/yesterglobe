@@ -61,6 +61,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
 - **A border changes on the wrong day?** Cliopatria knows only whole years. The day from which its picture of a year holds is written in `data/datasets/borders-world/years.json`, with a reason and a source.
+- **A state became another one, but its borders stayed the same?** That day is written in `renamed.json` next to it. In this way the Weimar Republic turns into the German Reich on 30 January 1933.
 
 ## Correct an imported event
 

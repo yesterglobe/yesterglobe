@@ -1,4 +1,5 @@
 import type { Locale } from '@atlas/chronology';
+import type { RecordSummary } from '@atlas/format';
 import type { ActiveRow, Entity } from './data/territories.ts';
 import { fromMercator } from './gl.ts';
 
@@ -21,6 +22,16 @@ export interface StateLabel {
     /** The name of a people, on land that a state may count as its own. */
     people: boolean;
   };
+}
+
+/** The chosen event comes first, and what has gone on for more than a year makes room for what is new. */
+export function weight(
+  { id, salience, start }: Pick<RecordSummary, 'id' | 'salience' | 'start'>,
+  now: number,
+  chosen: string | null,
+): number {
+  if (id === chosen) return 10;
+  return now - start > 400 ? salience - 1.5 : salience;
 }
 
 /** Who holds land as this state. Its parts have the same key but are not it. */

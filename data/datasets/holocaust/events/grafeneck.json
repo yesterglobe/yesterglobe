@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:grafeneck",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Grafeneck: Die grauen Busse",
+    "en": "Grafeneck: the grey buses"
+  },
+  "summary": {
+    "de": "In einem Schloss auf der Schwäbischen Alb beginnt der Mord mit Gas. Bis Dezember 1940 sterben hier 10.654 Menschen.",
+    "en": "In a castle in the Swabian Jura the murder with gas begins. By December 1940 10,654 people die here."
+  },
+  "time": {
+    "start": "1940-01-18",
+    "end": "1940-12-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Tötungsanstalt_Grafeneck",
+      "title": "Wikipedia (de): Tötungsanstalt Grafeneck"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.4293, 48.3925],
+      "name": {
+        "de": "Schloss Grafeneck",
+        "en": "Grafeneck Castle"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bis Oktober 1939 war das Schloss ein Heim für behinderte Menschen gewesen. Dann beschlagnahmte es der Staat. In einem Nebengebäude entstand eine Gaskammer, die wie ein Duschraum aussah.\n\nGraue Busse holten Patienten aus 49 Einrichtungen ab. Die ersten kamen aus einer Anstalt bei München. Ärzte, Polizisten, Pfleger und Büroleute arbeiteten hier zusammen. Ein eigenes Standesamt stellte die falschen Urkunden aus.",
+        "en": "Until October 1939 the castle had been a home for disabled people. Then the state seized it. In an outbuilding a gas chamber was set up that looked like a shower room.\n\nGrey buses fetched patients from 49 institutions. The first came from an asylum near Munich. Doctors, policemen, nurses and office staff worked together here. A registry office of its own issued the false documents."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schloss Grafeneck.jpg",
+        "caption": {
+          "de": "Schloss Grafeneck, 2010.",
+          "en": "Grafeneck Castle, 2010."
+        },
+        "credit": "TheFlixx",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 10654
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:murder-of-sick-and-disabled-people"
+      }
+    ]
+  }
+}

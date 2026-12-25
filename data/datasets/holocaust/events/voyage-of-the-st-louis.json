@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:voyage-of-the-st-louis",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Irrfahrt der St. Louis",
+    "en": "The voyage of the St. Louis"
+  },
+  "summary": {
+    "de": "937 Menschen fliehen mit dem Schiff aus Hamburg. Kuba lässt fast niemanden an Land, die USA auch nicht. Das Schiff muss umkehren.",
+    "en": "937 people flee from Hamburg by ship. Cuba lets almost nobody ashore, nor do the USA. The ship has to turn back."
+  },
+  "time": {
+    "start": "1939-05-13",
+    "end": "1939-06-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Voyage of the St. Louis"
+    },
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/wartime-fate-of-the-passengers-of-the-st-louis",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Wartime Fate of the Passengers of the St. Louis"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MS_St._Louis",
+      "title": "Wikipedia (en): MS St. Louis"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-82.35, 23.14],
+      "name": {
+        "de": "Hafen von Havanna, Kuba",
+        "en": "Harbour of Havana, Cuba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fast alle an Bord waren Juden und hatten Papiere für Kuba. Als die St. Louis am 27. Mai 1939 in Havanna lag, galten sie nicht mehr. Nur 28 Menschen durften aussteigen.\n\nDann fuhr Kapitän Gustav Schröder langsam an der Küste von Florida entlang. Die Passagiere sahen die Lichter von Miami. Auch die USA und Kanada nahmen sie nicht auf. Schröder weigerte sich, sie nach Deutschland zurückzubringen. Hilfsorganisationen fanden schließlich vier Länder: Großbritannien, Frankreich, Belgien und die Niederlande.\n\nEin Jahr später besetzte Deutschland drei davon. 254 der Passagiere wurden im Holocaust ermordet.",
+        "en": "Almost all on board were Jews and had papers for Cuba. When the St. Louis lay in Havana on 27 May 1939, these were no longer valid. Only 28 people were allowed to leave the ship.\n\nThen Captain Gustav Schröder sailed slowly along the coast of Florida. The passengers saw the lights of Miami. The USA and Canada did not take them in either. Schröder refused to take them back to Germany. Aid organisations finally found four countries: Britain, France, Belgium and the Netherlands.\n\nA year later Germany occupied three of them. 254 of the passengers died in the Holocaust."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "StLouisHavana.jpg",
+        "caption": {
+          "de": "Die St. Louis im Hafen von Havanna, von kleinen Booten umgeben.",
+          "en": "The St. Louis in the port of Havana, surrounded by small boats."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "GSchroederAntwerp.jpg",
+        "caption": {
+          "de": "Kapitän Gustav Schröder in Antwerpen, Juni 1939.",
+          "en": "Captain Gustav Schröder in Antwerp, June 1939."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 254,
+        "note": {
+          "de": "Passagiere, die den Holocaust nicht überlebten.",
+          "en": "Passengers who did not survive the Holocaust."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}

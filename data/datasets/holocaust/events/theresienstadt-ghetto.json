@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "holocaust:theresienstadt-ghetto",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Theresienstadt, das vorgetäuschte Ghetto",
+    "en": "Theresienstadt, the ghetto of pretence"
+  },
+  "summary": {
+    "de": "Eine Festungsstadt in Böhmen wird Lager und Durchgangsort. 140.000 Juden kommen hierher, 88.000 fahren weiter in den Tod.",
+    "en": "A fortress town in Bohemia becomes a camp and a place of transit. 140,000 Jews come here, 88,000 travel on to their deaths."
+  },
+  "time": {
+    "start": "1941-11-24",
+    "end": "1945-05-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q160175",
+    "wikipedia": {
+      "de": "Ghetto Theresienstadt",
+      "en": "Theresienstadt Ghetto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://encyclopedia.ushmm.org/content/en/article/theresienstadt",
+      "title": "United States Holocaust Memorial Museum, Holocaust Encyclopedia: Theresienstadt"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Heimeinkaufsvertrag",
+      "title": "Wikipedia (de): Heimeinkaufsvertrag"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Friedl_Dicker-Brandeis",
+      "title": "Wikipedia (en): Friedl Dicker-Brandeis"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.1669, 50.5133],
+      "name": {
+        "de": "Theresienstadt (Terezín)",
+        "en": "Theresienstadt (Terezín)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-reich",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Welt erzählte das Regime, alte Juden aus Deutschland dürften hier ihren Lebensabend verbringen. Manche hatten dafür sogar einen Vertrag unterschrieben. Sie fanden überfüllte Dachböden ohne Wasser, Hunger und Krankheit. Etwa 34.000 Menschen starben in der Stadt.\n\nTrotzdem hielten die Gefangenen Vorträge, gaben Konzerte und spielten Theater. Die Künstlerin Friedl Dicker-Brandeis zeichnete mit den Kindern. Bevor sie nach Auschwitz musste, füllte sie zwei Koffer mit 4.500 Bildern und versteckte sie. Von den etwa 660 Kindern, die gemalt hatten, wurden 550 ermordet.",
+        "en": "The regime told the world that old Jews from Germany could spend their last years here. Some had even signed a contract for it. They found overcrowded attics without water, hunger and disease. About 34,000 people died in the town.\n\nEven so the prisoners gave lectures and concerts and performed plays. The artist Friedl Dicker-Brandeis drew with the children. Before she had to go to Auschwitz, she filled two suitcases with 4,500 pictures and hid them. Of the roughly 660 children who had painted them, 550 were murdered."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "In the Living Quarters.jpg",
+        "caption": {
+          "de": "In den Unterkünften. Zeichnung des Gefangenen Bedřich Fritta, 1941–1944.",
+          "en": "In the living quarters. Drawing by the prisoner Bedřich Fritta, 1941–1944."
+        },
+        "credit": "Bedřich Fritta",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Arbeiter in Theresienstadt.jpg",
+        "caption": {
+          "de": "Ein Arbeiter in Theresienstadt. Zeichnung von Bedřich Fritta, 1942.",
+          "en": "A worker in Theresienstadt. Drawing by Bedřich Fritta, 1942."
+        },
+        "credit": "Bedřich Fritta",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 34000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In Theresienstadt gestorben. Etwa 88.000 weitere wurden von hier deportiert.",
+          "en": "Died in Theresienstadt. About 88,000 more were deported from here."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "holocaust:the-holocaust"
+      }
+    ]
+  }
+}
