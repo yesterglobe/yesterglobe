@@ -136,6 +136,32 @@ there. `import.json` there says from which open map it comes, and `npm run atlas
 it. See `berlin-wall/events/fall-of-the-berlin-wall.json` and
 [ADR 16](adr/0016-scenes-seen-from-close-by.md).
 
+### A voyage
+
+The second experiment, `x-voyage`: a way that leads off the map. It lists where a ship was, according to its source, and
+the compiler works out the rest:
+
+```json
+"x-voyage": {
+  "zero": "1969-07-16T13:32Z",
+  "phases": [{ "t": "102:33:05", "what": "descent", "follow": "eagle", "name": { "en": "Descent" } }],
+  "crafts": [{ "id": "eagle", "name": { "en": "Eagle" }, "forms": [{ "t": "3:24:03", "form": "lander" }],
+               "path": [{ "t": "102:44:54", "altitude": "75 ft", "range": "154 ft", "next": "thrust" }] }],
+  "log": [{ "t": "102:38:22", "text": { "en": "Alarm 1202: the computer is overloaded." }, "sources": [] }],
+  "walks": [{ "who": { "en": "Neil Armstrong" }, "confidence": "approximate", "path": [] }],
+  "things": [{ "name": { "en": "Flag" }, "at": [-5.7, 7.0], "t": "110:09:43", "what": "flag" }]
+}
+```
+
+- `t` counts hours, minutes and seconds since `zero`, as the crew did.
+- Measures keep the unit of their source: `"75 ft"`, `"6.4 nmi"`, `"5564.9 ft/s"`, `"15 km"`.
+- `next` says what follows a point: `"thrust"` for a burning engine, otherwise the ship falls freely.
+- `log` is what one reads on board. `things` and `walks` are in metres east and north of the landing site.
+
+To correct the flight, correct one point or one line of the log. Where Moon and Sun stood lies in `sky.json` and comes
+from `npm run atlas -- import sky <dataset>`. See `moon-landing/events/apollo-11.json` and
+[ADR 17](adr/0017-a-voyage-leaves-the-map.md).
+
 ## Checks
 
 `npm run data:validate` reports, with file and field:
@@ -145,4 +171,5 @@ it. See `berlin-wall/events/fall-of-the-berlin-wall.json` and
 - curated records without a source
 - journeys that go back in time or move faster than anyone could
 - pockets that fall before they are encircled, and halts that end before they begin
+- moments of a voyage that are not in order, and crafts that do not exist
 - gates of a scene through which people walk before they open, and crowds that go back in time

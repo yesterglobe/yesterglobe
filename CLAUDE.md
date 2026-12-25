@@ -66,6 +66,7 @@ Generated, never edit by hand:
 | `data/datasets/borders-{europe-1936,united-states}/borders.geojson` | `npm run atlas -- import borders <id>`       | `import.json` there        |
 | `data/datasets/lands-united-states/lands.geojson`                   | `npm run atlas -- import lands`              | `import.json` there        |
 | `data/datasets/berlin-wall/ground.geojson`                          | `npm run atlas -- import ground berlin-wall` | `import.json` there        |
+| `data/datasets/moon-landing/sky.json`                               | `npm run atlas -- import sky moon-landing`   | the `x-voyage` record      |
 | `data/voice/**/*.mp3`                                               | `npm run data:voice`                         | the text, or `voices.json` |
 | `apps/site/public/share/*`, `scene-*`, `globe.webp`, `front.jpg`    | `npm run pictures`                           | `scripts/pictures.ts`      |
 | `build/`, `.cache/`                                                 | any build                                    | nothing, both are ignored  |

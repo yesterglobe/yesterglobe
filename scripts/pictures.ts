@@ -29,6 +29,8 @@ interface Scene {
   names?: boolean;
   /** Shows ships, aircraft and marches on their way. */
   paths?: boolean;
+  /** On board of a voyage: its record, and the seconds since the start. */
+  fly?: [record: string, seconds: number];
 }
 
 interface Handle {
@@ -39,12 +41,21 @@ interface Handle {
   showcase(on: boolean): void;
   setInset(side: null): void;
   place(view: object): void;
+  join(record: string, seconds: number): Promise<void>;
+  disembark(): void;
   map: {
     setLayoutProperty(layer: string, name: string, value: string): void;
     areTilesLoaded(): boolean;
   };
 }
 
+/** Four seconds before the first landing on the Moon. */
+const EAGLE: Scene = {
+  t: fromCivil(1969, 7, 20) + 0.8455,
+  center: [-60, 28],
+  zoom: 2.4,
+  fly: ['milestone:apollo-11', 369_936],
+};
 const ROME: Scene = { t: fromCivil(117, 7, 1), center: [18, 34], zoom: 3.1 };
 const POLAND: Scene = {
   t: fromCivil(1939, 9, 14),
@@ -358,6 +369,11 @@ const STORIES = {
     de: ['Die Nacht, in der die Mauer fiel', 'Berlin, 9. November 1989'],
     en: ['The night the Wall fell', 'Berlin, 9 November 1989'],
   },
+  'moon-landing-eight-days-to-the-moon': {
+    scene: EAGLE,
+    de: ['Acht Tage zum Mond und zurück', 'Apollo 11, Juli 1969'],
+    en: ['Eight days to the Moon and back', 'Apollo 11, July 1969'],
+  },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
     de: ['Italien wechselt die Seite', '1943'],
@@ -537,6 +553,11 @@ function cards(): Map<string, Card> {
     title: l === 'de' ? 'Die Berliner Mauer' : 'The Berlin Wall',
     line: '1961–1990',
   }));
+  both('topic-moon-landing', (l) => ({
+    scene: EAGLE,
+    title: l === 'de' ? 'Die Mondlandung' : 'The Moon landing',
+    line: '1961–1972',
+  }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,
     title: l === 'de' ? 'Der Holocaust 1933–1945' : 'The Holocaust, 1933–1945',
@@ -592,11 +613,20 @@ async function globe(browser: Browser, width: number, height: number): Promise<P
   page.on('requestfailed', (request) => requests.delete(request));
   await page.goto(`${BASE}/atlas#t=0117&s=36500&at=30,20,2`);
   await page.waitForFunction(() => (window as unknown as { atlas?: Handle }).atlas?.ready.get());
-  await page.addStyleTag({ content: '.interface { display: none !important; }' });
+  await page.addStyleTag({ content: '.interface, .voyage span { display: none !important; }' });
   return page;
 }
 
 async function take(page: Page, scene: Scene, layers: string[] = ['territories', 'fronts']) {
+  await page.evaluate(async (fly) => {
+    const { atlas } = window as unknown as { atlas: Handle };
+    if (fly) await atlas.join(...fly);
+    else atlas.disembark();
+  }, scene.fly ?? null);
+  if (scene.fly) {
+    await page.waitForTimeout(8000);
+    return page.screenshot({ type: 'png' });
+  }
   await page.evaluate(
     ({ scene: s, layers: on }) => {
       const { atlas } = window as unknown as { atlas: Handle };
