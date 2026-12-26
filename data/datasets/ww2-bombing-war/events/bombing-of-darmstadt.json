@@ -7,8 +7,8 @@
     "en": "The night of fire in Darmstadt"
   },
   "summary": {
-    "de": "In weniger als einer halben Stunde setzen 234 Bomber Darmstadt in Brand. 11.500 Menschen sterben, jeder fünfte Tote ist ein Kind.",
-    "en": "In less than half an hour 234 bombers set Darmstadt on fire. 11,500 people die, one in five of the dead is a child."
+    "de": "In weniger als einer halben Stunde setzen 234 Bomber Darmstadt in Brand. Mehr als 11.000 Menschen sterben, jeder fünfte Tote ist ein Kind.",
+    "en": "In less than half an hour 234 bombers set Darmstadt on fire. More than 11,000 people die, one in five of the dead is a child."
   },
   "time": {
     "start": "1944-09-11",
@@ -24,6 +24,14 @@
     }
   },
   "sources": [
+    {
+      "url": "https://www.darmstadt-stadtlexikon.de/b/brandnacht.html",
+      "title": "Stadtlexikon Darmstadt: Brandnacht"
+    },
+    {
+      "url": "https://ausstellungen.deutsche-digitale-bibliothek.de/brandnacht",
+      "title": "Stadtarchiv Darmstadt, Deutsche Digitale Bibliothek: Die Zerstörung Darmstadts im Zweiten Weltkrieg"
+    },
     {
       "url": "https://de.wikipedia.org/wiki/Luftangriff_auf_Darmstadt",
       "title": "Wikipedia (de): Luftangriff auf Darmstadt"
@@ -77,7 +85,9 @@
       {
         "measure": "killed",
         "of": "state:german-reich",
-        "best": 11500
+        "low": 11000,
+        "high": 12000,
+        "confidence": "approximate"
       },
       {
         "measure": "displaced",
