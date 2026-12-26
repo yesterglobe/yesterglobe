@@ -162,6 +162,32 @@ To correct the flight, correct one point or one line of the log. Where Moon and 
 from `npm run atlas -- import sky <dataset>`. See `moon-landing/events/apollo-11.json` and
 [ADR 17](adr/0017-a-voyage-leaves-the-map.md).
 
+### A sinking
+
+The third experiment, `x-sinking`: the last hours of a ship, by the clock on board.
+
+```json
+"x-sinking": {
+  "clock": { "zone": "-02:58", "name": { "en": "ship’s time" } },
+  "from": "23:30",
+  "ship": { "name": { "en": "Titanic" }, "form": "olympic", "length": "852.5 ft" },
+  "attitude": [{ "t": "0:10", "trim": 1.8, "list": 6 }],
+  "people": { "aboard": 2208, "saved": 712, "died": 1496, "sources": [] },
+  "boats": [{ "id": "7", "side": "starboard", "seats": 65, "lowered": "0:40", "people": 28,
+              "rescued": { "t": "6:00", "people": 34 }, "sources": [] }],
+  "moves": [{ "t": "2:25", "to": "4", "people": 8, "sources": [] }],
+  "log": [{ "t": "0:05", "text": { "en": "The captain has the boats made ready." }, "sources": [] }]
+}
+```
+
+- `t` is the time on the clock of the ship. After midnight it simply starts again at `0:00`.
+- `trim` says how many degrees the bow lies deeper than the stern, `list` how many the ship leans to starboard.
+- `people` in a boat are those who sat in it when it left. `moves` are those who changed boats or, without `from`, were
+  taken out of the water. The compiler adds them up, and the sum must be the number in `rescued`.
+
+To correct the night, correct one boat or one minute. See `titanic/events/sinking-of-the-titanic.json` and
+[ADR 18](adr/0018-a-sinking-by-the-ships-clock.md).
+
 ## Checks
 
 `npm run data:validate` reports, with file and field:
@@ -172,4 +198,6 @@ from `npm run atlas -- import sky <dataset>`. See `moon-landing/events/apollo-11
 - journeys that go back in time or move faster than anyone could
 - pockets that fall before they are encircled, and halts that end before they begin
 - moments of a voyage that are not in order, and crafts that do not exist
+- boats of a sinking that arrive with more or fewer people than got into them, and saved and dead who are not as many as
+  were on board
 - gates of a scene through which people walk before they open, and crowds that go back in time

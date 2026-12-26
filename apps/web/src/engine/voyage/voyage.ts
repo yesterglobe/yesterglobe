@@ -1,41 +1,44 @@
 import type { Instant, Locale } from '@atlas/chronology';
 import type { Form, VoyageFile } from '@atlas/format';
+import {
+  type Pose as AnyPose,
+  type Camera,
+  cameraOf,
+  hidden,
+  project,
+  type Room,
+  TAN,
+} from '../camera.ts';
 import type { Observable } from '../emitter.ts';
 import { flat } from '../gl.ts';
+import { Hand } from '../hand.ts';
 import type { Frame } from '../layer.ts';
+import { type Name, Names } from '../names.ts';
+import type { Inset, Passage } from '../passage.ts';
 import { Quality } from '../quality.ts';
-import { type Camera, cameraOf, hidden, type Pose, project, TAN } from './camera.ts';
-import {
-  Director,
-  local,
-  type Part,
-  QUICK,
-  type Room,
-  type Shot,
-  whereabouts,
-} from './director.ts';
-import { DECK, NOSE, type Shape, TOP } from './forms.ts';
-import { type Body, Globes } from './globes.ts';
-import { type Glow, Glows } from './glows.ts';
-import { type Item, Models, metres } from './models.ts';
 import {
   type Axes,
   add,
   beside,
   cross,
   dot,
-  type Home,
   inward,
   len,
   mul,
-  Space,
-  type Spot,
   sub,
   unit,
   type Vec,
-} from './space.ts';
+} from '../vector.ts';
+import { Director, local, type Part, QUICK, type Shot, whereabouts } from './director.ts';
+import { DECK, NOSE, type Shape, TOP } from './forms.ts';
+import { type Body, Globes } from './globes.ts';
+import { type Glow, Glows } from './glows.ts';
+import { type Item, Models, metres } from './models.ts';
+import { type Home, Space, type Spot } from './space.ts';
 import { secondsOf } from './time.ts';
 import { Trails } from './trails.ts';
+
+type Pose = AnyPose<Home>;
 
 /** What the instruments show. */
 export interface Flight {
@@ -53,13 +56,6 @@ export interface Flight {
   lunar: boolean;
 }
 
-export interface Inset {
-  top: number;
-  right: number;
-  bottom: number;
-  left: number;
-}
-
 const COLORS = [
   [0.6, 0.79, 1],
   [1, 0.8, 0.45],
@@ -69,21 +65,14 @@ const TURN = 1.6;
 const VEIL = 0.7;
 const DAY = 86_400;
 
-interface Label {
-  id: string;
-  text: string;
-  kind: 'ship' | 'person' | 'thing' | 'place' | 'body';
-  at: Vec;
-  /** Pixels above the place. */
-  lift: number;
-}
-
 /**
  * A journey that leaves the map: from the ground of one body to the ground of another, with one
  * camera. It has a canvas of its own above the map, because the map knows nothing but the Earth.
  */
-export class Voyage {
+export class Voyage implements Passage {
   readonly file: VoyageFile;
+  readonly ship;
+  readonly zone = null;
   readonly director: Director;
   readonly flight: Observable<Flight | null>;
   /** What happened, with the second it happened in. */
@@ -98,7 +87,7 @@ export class Voyage {
   readonly #models: Models;
   readonly #glows: Glows;
   readonly #quality = new Quality(window.devicePixelRatio, 0.6);
-  readonly #labels = new Map<string, HTMLElement>();
+  readonly #names: Names;
   readonly #loaded = { earth: false, moon: false };
   #aboard = false;
   /** How much of the voyage covers the map, and how far its picture has come out of the dark. */
@@ -109,12 +98,11 @@ export class Voyage {
   #pace = 0;
   /** The pace that a story is going to have, before its time begins to run. */
   #expected: number | null = null;
-  /** What the visitor changed about the shot by hand. */
-  #hand = { yaw: 0, pitch: 0, zoom: 1, rest: true };
-  #pointers = new Map<number, [number, number]>();
+  readonly #hand: Hand;
 
   constructor(parent: HTMLElement, file: VoyageFile, flight: Observable<Flight | null>) {
     this.file = file;
+    this.ship = { type: 'voyage', file } as const;
     this.flight = flight;
     this.log = file.voyage.log.map(({ t, text }) => ({ t: secondsOf(t), text }));
     this.#space = new Space(file);
@@ -138,7 +126,8 @@ export class Voyage {
     this.#models = new Models(gl);
     this.#glows = new Glows(gl);
     this.#footprints();
-    this.#listen();
+    this.#hand = new Hand(this.element);
+    this.#names = new Names(this.element);
   }
 
   dispose(): void {
@@ -177,7 +166,7 @@ export class Voyage {
     this.#aboard = true;
     this.#last = null;
     this.#light = 0;
-    this.#rest();
+    this.#hand.reset();
     this.element.dataset.aboard = '';
     for (const body of ['earth', 'moon'] as const)
       if (!this.#loaded[body])
@@ -193,10 +182,6 @@ export class Voyage {
     delete this.element.dataset.aboard;
     this.flight.set(null);
   }
-  /** Forgets what the hand has turned. */
-  #rest(): void {
-    this.#hand = { yaw: 0, pitch: 0, zoom: 1, rest: true };
-  }
 
   // Drawing ------------------------------------------------------------------
 
@@ -209,7 +194,7 @@ export class Voyage {
     if (!this.visible) return;
 
     const t = Math.max(0, Math.min(this.#space.length, this.seconds(frame.now)));
-    const size = this.#resize(elapsed, frame.speed > 0 || this.#pointers.size > 0);
+    const size = this.#resize(elapsed, frame.speed > 0 || this.#hand.busy);
     const { clientWidth: width, clientHeight: height } = this.element;
     const room: Room = {
       aspect: width / height,
@@ -260,7 +245,7 @@ export class Voyage {
       if (jump) {
         this.#turn = null;
         this.#light = Math.min(this.#light, 0.0);
-        this.#rest();
+        this.#hand.reset();
       } else if (last.part !== part || quick(last.pace) !== quick(pace)) {
         this.#turn = still ? null : { part: last.part, pace: last.pace, left: 1 };
         this.#hand.rest = true;
@@ -280,13 +265,8 @@ export class Voyage {
 
   #byHand(pose: Pose, t: number, dt: number): Pose {
     const hand = this.#hand;
-    if (hand.rest) {
-      const k = Math.exp(-dt * 3.4);
-      hand.yaw *= k;
-      hand.pitch *= k;
-      hand.zoom **= k;
-    }
-    if (hand.yaw === 0 && hand.pitch === 0 && hand.zoom === 1) return this.#aboveGround(pose, t);
+    hand.settle(dt);
+    if (hand.idle) return this.#aboveGround(pose, t);
     // Close to the ground the view turns around the plumb line, elsewhere around its own middle.
     const { center } = pose.home === 'moon' ? { center: ZERO } : this.#nearest(pose.target, t);
     const plumb = unit(sub(pose.target, center));
@@ -355,7 +335,7 @@ export class Voyage {
   #paint(
     t: number,
     frame: Frame,
-    camera: Camera,
+    camera: Camera<Home>,
     world: World,
     memory: Shot['memory'],
     size: [number, number],
@@ -549,7 +529,7 @@ export class Voyage {
 
   #things(
     t: number,
-    camera: Camera,
+    camera: Camera<Home>,
     { moon, earth, sun }: World,
   ): { items: Item[]; lights: Beacon[] } {
     const items: Item[] = [];
@@ -663,7 +643,13 @@ export class Voyage {
     };
   }
 
-  #flames(t: number, camera: Camera, size: [number, number], pixel: number, fade: number): Glow[] {
+  #flames(
+    t: number,
+    camera: Camera<Home>,
+    size: [number, number],
+    pixel: number,
+    fade: number,
+  ): Glow[] {
     const { what } = this.director.part(t);
     const glows: Glow[] = [];
     const flame = (
@@ -740,14 +726,14 @@ export class Voyage {
 
   #name(
     t: number,
-    camera: Camera,
+    camera: Camera<Home>,
     world: World,
     locale: Locale,
     [width, height]: [number, number],
   ): void {
     const { file } = this;
     const text = (name: { en: string; de?: string }) => name[locale] ?? name.en;
-    const labels: Label[] = [];
+    const labels: Name[] = [];
     for (const [i, craft] of file.crafts.entries()) {
       const placed = this.#placed(i, t, camera.home);
       if (!placed || (placed.spot.beside !== null && i > 0)) continue;
@@ -822,34 +808,12 @@ export class Voyage {
       labels.push({ id: what, text: name[locale], kind: 'body', at: center, lift: -wide - 13 });
     }
 
-    const taken: [number, number, number, number][] = [];
-    const shown = new Set<string>();
-    for (const { id, text: words, kind, at, lift } of labels) {
-      const blocked =
-        kind !== 'body' &&
-        world.bodies.some(({ center, radius }) => hidden(camera, at, center, radius * 0.9999));
-      const { x, y, ahead } = project(camera, at);
-      if (blocked || ahead <= 0 || Math.abs(x) > 1.02 || Math.abs(y) > 1.02) continue;
-      const px = ((x + 1) / 2) * width;
-      const py = ((1 - y) / 2) * height - lift;
-      const half = words.length * 3.7 + 8;
-      const box: [number, number, number, number] = [px - half, py - 9, px + half, py + 9];
-      if (taken.some((o) => box[0] < o[2] && box[2] > o[0] && box[1] < o[3] && box[3] > o[1]))
-        continue;
-      taken.push(box);
-      shown.add(id);
-      let element = this.#labels.get(id);
-      if (!element) {
-        element = document.createElement('span');
-        element.dataset.kind = kind;
-        this.element.append(element);
-        this.#labels.set(id, element);
-      }
-      if (element.textContent !== words) element.textContent = words;
-      element.style.transform = `translate(${px.toFixed(1)}px, ${py.toFixed(1)}px) translate(-50%, -50%)`;
-      element.style.opacity = this.#light.toFixed(2);
-    }
-    for (const [id, element] of this.#labels) if (!shown.has(id)) element.style.opacity = '0';
+    const seen = labels.filter(
+      ({ kind, at }) =>
+        kind === 'body' ||
+        !world.bodies.some(({ center, radius }) => hidden(camera, at, center, radius * 0.9999)),
+    );
+    this.#names.draw(seen, camera, [width, height], this.#light);
   }
 
   /** Reads the instruments. */
@@ -879,49 +843,6 @@ export class Voyage {
     const x = Math.max(0, Math.min(1, (height - 50) / 100));
     const spin = mul(this.#space.earthAxes(t)[2], this.file.earth.spin * (1 - x * x * (3 - 2 * x)));
     return { v: sub(spot.v, cross(spin, spot.p)) };
-  }
-
-  // The hand of the visitor --------------------------------------------------
-
-  #listen(): void {
-    const { element } = this;
-    const pointers = this.#pointers;
-    element.addEventListener('pointerdown', (event) => {
-      element.setPointerCapture(event.pointerId);
-      pointers.set(event.pointerId, [event.clientX, event.clientY]);
-      this.#hand.rest = false;
-    });
-    element.addEventListener('pointermove', (event) => {
-      const before = pointers.get(event.pointerId);
-      if (!before) return;
-      const now: [number, number] = [event.clientX, event.clientY];
-      const other = [...pointers].find(([id]) => id !== event.pointerId)?.[1];
-      if (other) {
-        const spread = (a: [number, number]) => Math.hypot(a[0] - other[0], a[1] - other[1]);
-        this.#zoom(spread(before) / Math.max(1, spread(now)));
-      } else {
-        this.#hand.yaw -= (now[0] - before[0]) * 0.0052;
-        this.#hand.pitch += (now[1] - before[1]) * 0.0042;
-        this.#hand.pitch = Math.max(-1.6, Math.min(1.6, this.#hand.pitch));
-      }
-      pointers.set(event.pointerId, now);
-    });
-    const end = (event: PointerEvent) => pointers.delete(event.pointerId);
-    element.addEventListener('pointerup', end);
-    element.addEventListener('pointercancel', end);
-    element.addEventListener(
-      'wheel',
-      (event) => {
-        event.preventDefault();
-        this.#hand.rest = false;
-        const lines = event.deltaMode === 1 ? 16 : 1;
-        this.#zoom(Math.exp(Math.max(-60, Math.min(60, event.deltaY * lines)) * 0.0032));
-      },
-      { passive: false },
-    );
-  }
-  #zoom(factor: number): void {
-    this.#hand.zoom = Math.max(0.12, Math.min(40, this.#hand.zoom * factor));
   }
 }
 

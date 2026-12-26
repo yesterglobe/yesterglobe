@@ -1,9 +1,12 @@
 import type { Leg, VoyageFile } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { between, cameraOf, hidden, type Pose, project } from './camera.ts';
-import { Director, type Manner, QUICK, type Room } from './director.ts';
-import { len, Space, sub, unit, type Vec } from './space.ts';
+import { type Pose as AnyPose, between, cameraOf, hidden, project, type Room } from '../camera.ts';
+import { len, sub, unit, type Vec } from '../vector.ts';
+import { Director, type Manner, QUICK } from './director.ts';
+import { type Home, Space } from './space.ts';
 import { missionTime, secondsOf } from './time.ts';
+
+type Pose = AnyPose<Home>;
 
 const MOON: Vec = [380_000, 0, 0];
 const name = { de: 'Schiff', en: 'Ship' };

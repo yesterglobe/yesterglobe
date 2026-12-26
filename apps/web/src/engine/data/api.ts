@@ -5,6 +5,7 @@ import type {
   RecordDetail,
   RecordSummary,
   SceneFile,
+  SinkingFile,
   VoyageFile,
 } from '@atlas/format';
 import { decodePack, type Pack } from '@atlas/format/pack';
@@ -35,6 +36,9 @@ export const api = {
   },
   async voyage(asset: AssetInfo): Promise<VoyageFile> {
     return (await get(asset.url)).json() as Promise<VoyageFile>;
+  },
+  async sinking(asset: AssetInfo): Promise<SinkingFile> {
+    return (await get(asset.url)).json() as Promise<SinkingFile>;
   },
   async window(from: Instant, to: Instant, salience: number): Promise<RecordSummary[]> {
     const body = await (await get(`/v1/records?from=${from}&to=${to}&salience=${salience}`)).json();

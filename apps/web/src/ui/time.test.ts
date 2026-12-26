@@ -1,7 +1,7 @@
 import { fromCivil, parseDate } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { parseMoment, ticks, toIso, when, years } from './time.ts';
+import { format, parseMoment, ticks, toIso, when, years } from './time.ts';
 
 const iso = (text: string) => {
   const found = parseMoment(text);
@@ -70,6 +70,15 @@ describe('the scale of an evening', () => {
   it('shows parts of an hour where there is room, and fewer hours on a phone', () => {
     expect(labels(1, 600)).toEqual(['18:00', '18:10', '18:20', '18:30', '18:40', '18:50', '19:00']);
     expect(labels(8, 340)).toEqual(['18:00', '21:00', '10. Nov.']);
+  });
+
+  it('shows the clock of a ship to those who are on board', () => {
+    const night = parseDate('1912-04-14T22:55-02:58').earliest;
+    const ship = (zone?: number) =>
+      ticks(night, night + 2.1 / 24, 520, 96, 'de', zone).map(({ label }) => label);
+    expect(ship(-178)).toEqual(['23:00', '23:30', '15. Apr.', '00:30', '01:00']);
+    expect(ship()).not.toContain('23:00');
+    expect(format(night + 45 / 1440, 'minute', 'de', -178)).toContain('23:40');
   });
 
   it('goes back to days as soon as there are enough of them', () => {

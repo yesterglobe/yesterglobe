@@ -1,8 +1,8 @@
+import type { Camera } from '../camera.ts';
 import { Program } from '../gl.ts';
-import type { Camera } from './camera.ts';
+import { CORNER } from '../mesh.ts';
+import { type Axes, dot, sub, type Vec } from '../vector.ts';
 import { BUILD, type Shape } from './forms.ts';
-import { CORNER } from './mesh.ts';
-import { type Axes, dot, sub, type Vec } from './space.ts';
 
 type Gl = WebGL2RenderingContext;
 

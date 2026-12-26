@@ -6,7 +6,6 @@ import type {
   RecordDetail,
   RecordSummary,
   SceneFile,
-  VoyageFile,
   WeatherMeta,
 } from '@atlas/format';
 import { type GeoJSONSource, Map as MapLibre, setWorkerUrl } from 'maplibre-gl';
@@ -26,12 +25,13 @@ import { MovementLayer } from './layers/movements.ts';
 import { CLOSE, type GateLabel, SceneLayer } from './layers/scene.ts';
 import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
+import type { Passage, Ship, Zone } from './passage.ts';
 import { Quality } from './quality.ts';
+import type { Watch } from './sea/sinking.ts';
 import { createStyle, NAMES, paintEra, paintGround } from './style.ts';
 import { darkness } from './sun.ts';
-import type { Part } from './voyage/director.ts';
 import { missionTime, secondsOf } from './voyage/time.ts';
-import type { Flight, Voyage } from './voyage/voyage.ts';
+import type { Flight } from './voyage/voyage.ts';
 import {
   ABOARD,
   around,
@@ -99,13 +99,16 @@ export class Atlas {
   /** The gates of that scene, and how it stands with them. */
   readonly gates = new Observable<GateLabel[]>([]);
   #news = '';
-  /** The voyage that is being flown, and what its instruments show. */
-  readonly aboard = new Observable<VoyageFile | null>(null);
+  /** The scene beside the map that one is in, and what its instruments show. */
+  readonly aboard = new Observable<Ship | null>(null);
   readonly flight = new Observable<Flight | null>(null);
-  #voyages = new Map<string, Promise<Voyage | null>>();
-  #voyage: Voyage | null = null;
+  readonly watch = new Observable<Watch | null>(null);
+  /** The time that clocks showed there, if it was one of their own. */
+  readonly zone = new Observable<Zone | null>(null);
+  #passages = new Map<string, Promise<Passage | null>>();
+  #passage: Passage | null = null;
   #boarding: string | null = null;
-  #part: Part | null = null;
+  #part: { pace: number } | null = null;
   readonly selection = new Observable<string | null>(null);
   readonly hover = new Observable<{ x: number; y: number; title: string; detail: string } | null>(
     null,
@@ -276,7 +279,7 @@ export class Atlas {
 
   dispose(): void {
     this.#running = false;
-    for (const voyage of this.#voyages.values()) void voyage.then((v) => v?.dispose());
+    for (const passage of this.#passages.values()) void passage.then((p) => p?.dispose());
     this.map.remove();
   }
 
@@ -290,7 +293,7 @@ export class Atlas {
   /** Goes to where a scene is played, and to the moment before it begins. */
   async stage({ summary, record }: RecordDetail): Promise<void> {
     const { start, end, at } = summary;
-    if (record.components['x-voyage'] !== undefined) {
+    if (this.flies(record.id)) {
       this.clock.pause();
       this.select(null);
       this.clock.seek(start);
@@ -299,8 +302,8 @@ export class Atlas {
       if (at) this.fly({ center: at, zoom: 9 }, seconds);
       const loading = this.#load(record.id);
       await new Promise((done) => setTimeout(done, seconds * 900));
-      await loading;
-      return this.board(record.id, start);
+      const passage = await loading;
+      return this.board(record.id, passage?.ship.file.start ?? start);
     }
     this.glideWindow(around((start + end) / 2, Math.max(SHORTEST, (end - start) * 1.15)));
     this.clock.seek(start);
@@ -309,90 +312,111 @@ export class Atlas {
     if (at) this.fly({ center: at, zoom, pitch: 55, bearing: -20 }, 4);
   }
 
-  /** Whether a record is a voyage that can be flown. */
+  /** Whether a record is told in a scene of its own, beside the map. */
   flies(id: string | undefined): id is string {
     return id !== undefined && this.#hangar(id) !== undefined;
   }
   #hangar(id: string): AssetInfo | undefined {
+    const name = id.replace(':', '-');
     return this.manifest.assets.find(
-      (asset) => asset.type === 'voyage' && asset.id === `voyage-${id.replace(':', '-')}`,
+      ({ type, id: asset }) =>
+        (type === 'voyage' || type === 'sinking') && asset === `${type}-${name}`,
     );
   }
-  /** The part of the program that knows how to fly comes with the first voyage. */
-  #load(id: string): Promise<Voyage | null> {
-    const known = this.#voyages.get(id);
+  /** The part of the program that draws a scene comes with the first one of its kind. */
+  #load(id: string): Promise<Passage | null> {
+    const known = this.#passages.get(id);
     if (known) return known;
     const asset = this.#hangar(id);
-    const voyage = (async () => {
+    const parent = this.map.getContainer();
+    const passage = (async (): Promise<Passage | null> => {
       if (!asset) return null;
+      if (asset.type === 'sinking') {
+        const [{ SinkingScene }, file] = await Promise.all([
+          import('./sea/sinking.ts'),
+          api.sinking(asset),
+        ]);
+        return new SinkingScene(parent, file, this.watch);
+      }
       const [{ Voyage }, file] = await Promise.all([
         import('./voyage/voyage.ts'),
         api.voyage(asset),
       ]);
-      return new Voyage(this.map.getContainer(), file, this.flight);
+      return new Voyage(parent, file, this.flight);
     })().catch((error: unknown) => {
       // Without it the map still tells the story.
       console.warn(error);
-      this.#voyages.delete(id);
+      this.#passages.delete(id);
       return null;
     });
-    this.#voyages.set(id, voyage);
-    return voyage;
+    this.#passages.set(id, passage);
+    return passage;
   }
 
   /**
-   * Leaves the map and flies along from a moment on. `pace` is how many seconds of the voyage will
+   * Leaves the map and goes along from a moment on. `pace` is how many seconds of the scene will
    * pass in one second, for whoever knows it already.
    */
   async board(id: string, at: Instant, pace?: number): Promise<void> {
     this.#boarding = id;
-    const voyage = await this.#load(id);
+    const passage = await this.#load(id);
     // Somebody may have turned the page in the meantime.
     if (this.#boarding !== id) return;
-    if (!voyage) {
+    if (!passage) {
       this.disembark();
       return;
     }
-    if (this.#voyage !== voyage) this.#voyage?.leave();
-    this.#voyage = voyage;
+    if (this.#passage !== passage) this.#passage?.leave();
+    this.#passage = passage;
     this.#part = null;
     this.hover.set(null);
     this.select(null);
-    voyage.board(pace);
-    this.aboard.set(voyage.file);
+    passage.board(pace);
+    this.aboard.set(passage.ship);
+    this.zone.set(passage.zone);
     if (pace === undefined) {
       this.clock.seek(at);
       this.#keepPace(true);
     }
   }
-  /** Comes on board in the middle of a voyage. */
+  /** Comes on board in the middle of it. */
   async join(id: string, seconds: number): Promise<void> {
-    const voyage = await this.#load(id);
-    if (voyage) await this.board(id, voyage.instant(seconds));
+    this.#boarding = id;
+    const passage = await this.#load(id);
+    if (this.#boarding === id) await this.board(id, passage?.instant(seconds) ?? this.clock.now);
   }
-  /** Goes to a second of the voyage. */
+  /** While somebody is on the way on board, the address still holds what they asked for. */
+  get arriving(): boolean {
+    return this.#boarding !== null && !this.#passage?.aboard;
+  }
+  /** How long the voyage or the sinking has lasted, in seconds. */
+  get since(): number | null {
+    return this.#passage?.aboard ? this.#passage.seconds(this.clock.now) : null;
+  }
+  /** Goes to a second of the scene. */
   flyTo(seconds: number): void {
-    if (!this.#voyage?.aboard) return;
-    this.clock.seek(this.#voyage.instant(seconds));
+    if (!this.#passage?.aboard) return;
+    this.clock.seek(this.#passage.instant(seconds));
     this.#part = null;
     this.#keepPace(true);
   }
   /** Back to the map, at the same moment. */
   disembark(): void {
     this.#boarding = null;
-    if (!this.#voyage?.aboard) return;
-    this.#voyage.leave();
+    if (!this.#passage?.aboard) return;
+    this.#passage.leave();
     this.aboard.set(null);
+    this.zone.set(null);
     this.setWindow(this.window.get());
   }
 
-  /** Each part of a voyage has a pace of its own, and the timeline follows it. */
+  /** Each part has a pace of its own, and the timeline follows it. */
   #keepPace(now = false): void {
-    const voyage = this.#voyage;
-    if (!voyage?.aboard) return;
+    const passage = this.#passage;
+    if (!passage?.aboard) return;
     const { clock } = this;
     const { playing } = clock.state.get();
-    const { start, end } = voyage.file;
+    const { start, end } = passage.ship.file;
     if (playing && clock.now >= end) {
       clock.pause();
       clock.seek(end - 1e-7);
@@ -402,7 +426,7 @@ export class Atlas {
       this.disembark();
       return;
     }
-    const part = voyage.part(clock.now);
+    const part = passage.part(clock.now);
     if (part === this.#part || !(playing || now)) return;
     this.#part = part;
     if (!this.autoRate.get()) return;
@@ -552,14 +576,14 @@ export class Atlas {
 
   /** The next or previous event that is important enough for the current scale. */
   step(direction: 1 | -1): void {
-    const voyage = this.#voyage;
-    if (voyage?.aboard) {
-      const t = voyage.seconds(this.clock.now);
-      const times = voyage.log.map((entry) => entry.t);
+    const passage = this.#passage;
+    if (passage?.aboard) {
+      const t = passage.seconds(this.clock.now);
+      const times = passage.log.map((entry) => entry.t);
       const next =
         direction === 1 ? times.find((x) => x > t + 0.5) : times.findLast((x) => x < t - 3);
       if (next === undefined) return;
-      this.clock.seek(voyage.instant(next));
+      this.clock.seek(passage.instant(next));
       this.#carry();
       return;
     }
@@ -755,15 +779,15 @@ export class Atlas {
     for (const listener of this.#frameListeners) listener(this.#frame);
     if (!this.ready.get()) return;
 
-    const voyage = this.#voyage;
-    if (voyage?.visible || voyage?.aboard) {
-      voyage.update(this.#frame, elapsed, this.#berth(), this.locale.get());
-      if (voyage.covers) {
+    const passage = this.#passage;
+    if (passage?.visible || passage?.aboard) {
+      passage.update(this.#frame, elapsed, this.#berth(), this.locale.get());
+      if (passage.covers) {
         if (changed) this.#follow(dt);
         if (this.#frame.wall >= this.#labelsDue) {
           this.#labelsDue = this.#frame.wall + 0.05;
           this.time.set(this.clock.now);
-          voyage.measure(this.clock.now);
+          passage.measure(this.clock.now);
         }
         // Below it nobody sees the map.
         return;
@@ -1184,7 +1208,7 @@ export const permalink = {
     flat?: boolean;
     story?: string;
     locale?: Locale;
-    /** Seconds since the start of a voyage. */
+    /** Seconds since a scene beside the map began. */
     fly?: number;
   } {
     const p = new URLSearchParams(location.hash.slice(1));
@@ -1225,10 +1249,10 @@ export const permalink = {
     if (atlas.flat.get()) parts.push('map=flat');
     const browser = navigator.language.toLowerCase().startsWith('de') ? 'de' : 'en';
     if (atlas.locale.get() !== browser) parts.push(`lang=${atlas.locale.get()}`);
-    const flight = atlas.flight.get();
-    const id = atlas.aboard.get()?.record ?? atlas.selection.get();
+    const ship = atlas.aboard.get();
+    const id = ship?.file.record ?? atlas.selection.get();
     if (id) parts.push(`r=${id}`);
-    if (atlas.aboard.get() && flight) parts.push(`fly=${missionTime(flight.t)}`);
+    if (atlas.since !== null) parts.push(`fly=${missionTime(atlas.since)}`);
     history.replaceState(null, '', `#${parts.join('&')}`);
   },
 };

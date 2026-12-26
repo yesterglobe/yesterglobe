@@ -29,7 +29,7 @@ interface Scene {
   names?: boolean;
   /** Shows ships, aircraft and marches on their way. */
   paths?: boolean;
-  /** On board of a voyage: its record, and the seconds since the start. */
+  /** On board of a voyage or a sinking ship: its record, and the seconds since the start. */
   fly?: [record: string, seconds: number];
 }
 
@@ -55,6 +55,13 @@ const EAGLE: Scene = {
   center: [-60, 28],
   zoom: 2.4,
   fly: ['milestone:apollo-11', 369_936],
+};
+/** A quarter past two on board of the Titanic, five minutes before the end. */
+const TITANIC: Scene = {
+  t: fromCivil(1912, 4, 15) + 0.2174,
+  center: [-49.95, 41.73],
+  zoom: 4,
+  fly: ['event:sinking-of-the-titanic', 9_900],
 };
 const ROME: Scene = { t: fromCivil(117, 7, 1), center: [18, 34], zoom: 3.1 };
 const POLAND: Scene = {
@@ -374,6 +381,11 @@ const STORIES = {
     de: ['Acht Tage zum Mond und zurück', 'Apollo 11, Juli 1969'],
     en: ['Eight days to the Moon and back', 'Apollo 11, July 1969'],
   },
+  'titanic-the-night-of-the-titanic': {
+    scene: TITANIC,
+    de: ['Die Nacht der Titanic', '15. April 1912, Boot für Boot'],
+    en: ['The night of the Titanic', '15 April 1912, boat by boat'],
+  },
   'ww2-italy-changes-sides': {
     scene: MEZZOGIORNO,
     de: ['Italien wechselt die Seite', '1943'],
@@ -557,6 +569,11 @@ function cards(): Map<string, Card> {
     scene: EAGLE,
     title: l === 'de' ? 'Die Mondlandung' : 'The Moon landing',
     line: '1961–1972',
+  }));
+  both('topic-titanic', (l) => ({
+    scene: TITANIC,
+    title: 'Titanic',
+    line: l === 'de' ? 'Von Belfast bis zum Wrack' : 'From Belfast to the wreck',
   }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,

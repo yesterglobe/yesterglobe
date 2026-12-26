@@ -1,5 +1,5 @@
 import type { Form } from '@atlas/format';
-import { Mesh, type Paint } from './mesh.ts';
+import { Mesh, type Paint } from '../mesh.ts';
 
 /**
  * Simple models with the true height and width. The lander is 7.04 metres tall and 9.45 metres

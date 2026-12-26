@@ -10,7 +10,7 @@ import {
 } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 
-/** Clock times are shown in Central European Time; whole days are the same either way. */
+/** Clock times are in Central European Time, unless a scene has one of its own. */
 export const ZONE_MINUTES = 60;
 
 /** Names a moment only as precisely as anyone could follow at this pace. */
@@ -21,18 +21,27 @@ export function resolutionFor(span: number, speed: number): Resolution {
   return 'minute';
 }
 
-export const format = (t: Instant, resolution: Resolution, locale: Locale) =>
-  formatInstant(t, resolution, locale, resolution === 'minute' ? ZONE_MINUTES : 0);
+export const format = (
+  t: Instant,
+  resolution: Resolution,
+  locale: Locale,
+  zone = ZONE_MINUTES,
+): string => formatInstant(t, resolution, locale, resolution === 'minute' ? zone : 0);
 
 /** The same with short names of months, for places with little room. */
-export function short(t: Instant, resolution: Resolution, locale: Locale): string {
-  const { year, month, day } = toCivil(t);
+export function short(
+  t: Instant,
+  resolution: Resolution,
+  locale: Locale,
+  zone = ZONE_MINUTES,
+): string {
+  const { year, month, day } = toCivil(resolution === 'minute' ? t + zone / 1440 : t);
   if (resolution === 'year') return formatYear(year, locale);
   const text = `${monthName(month, locale, true)} ${formatYear(year, locale)}`;
   if (resolution === 'month') return text;
   const date = `${day}${locale === 'de' ? '.' : ''} ${text}`;
   if (resolution === 'day') return date;
-  const hour = toCivil(t + ZONE_MINUTES / 1440).hour;
+  const { hour } = toCivil(t + zone / 1440);
   return `${date}, ${String(hour).padStart(2, '0')}:00`;
 }
 
@@ -93,9 +102,10 @@ function clockTicks(
   pixels: number,
   gap: number,
   locale: Locale,
+  ahead: number,
 ): Tick[] {
   const step = CLOCK_STEPS.find((minutes) => (minutes / 1440) * pixels >= gap) ?? 720;
-  const zone = ZONE_MINUTES / 1440;
+  const zone = ahead / 1440;
   const out: Tick[] = [];
   const first = Math.ceil(((start + zone) * 1440) / step);
   const last = Math.floor(((end + zone) * 1440) / step);
@@ -120,13 +130,14 @@ export function ticks(
   width: number,
   gap: number,
   locale: Locale,
+  zone = ZONE_MINUTES,
 ): Tick[] {
   const pixels = width / (end - start);
   const out: Tick[] = [];
   const first = toCivil(start);
   const last = toCivil(end);
 
-  if (pixels / 2 >= gap) return clockTicks(start, end, pixels, gap, locale);
+  if (pixels / 2 >= gap) return clockTicks(start, end, pixels, gap, locale, zone);
   const days = DAY_STEPS.find((d) => d * pixels >= gap);
   if (days !== undefined) {
     const small = pixels >= 9 ? 1 : days;

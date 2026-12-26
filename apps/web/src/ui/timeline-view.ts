@@ -6,7 +6,7 @@ import type { Frame } from '../engine/layer.ts';
 import { spanOf, type TimeWindow } from '../engine/window.ts';
 import { Navigator } from './navigator.ts';
 import { edges } from './periods.ts';
-import { resolutionFor, short, ticks } from './time.ts';
+import { resolutionFor, short, ticks, ZONE_MINUTES } from './time.ts';
 
 /** Heights from the bottom up: the strip with all of history, then the scale. Events get the rest. */
 const STRIP = 32;
@@ -322,6 +322,10 @@ export class TimelineView {
     return label?.record ?? null;
   }
 
+  /** Minutes that the clocks are ahead of Greenwich. */
+  get #clock(): number {
+    return this.#atlas.zone.get()?.minutes ?? ZONE_MINUTES;
+  }
   #cursor(zone: Zone, hit: boolean): string {
     if (zone === 'events') return hit ? 'pointer' : 'default';
     if (zone === 'scale' || zone === 'frame') return 'grab';
@@ -368,6 +372,7 @@ export class TimelineView {
       index.records.size,
       selection.get(),
       locale.get(),
+      this.#clock,
       loop?.start,
       loop?.end,
       this.#hover?.x,
@@ -407,7 +412,7 @@ export class TimelineView {
     c.font = `450 11.5px ${FONT}`;
     c.textAlign = 'left';
     c.textBaseline = 'middle';
-    for (const { t, label, major } of ticks(start, end, this.#width, 96, locale)) {
+    for (const { t, label, major } of ticks(start, end, this.#width, 96, locale, this.#clock)) {
       const x = Math.round(this.#x(t));
       c.fillStyle = `rgba(${INK}, ${major ? 0.5 : 0.2})`;
       c.fillRect(x, base, 1, major ? 7 : 4);
@@ -539,7 +544,7 @@ export class TimelineView {
     c.font = `600 11.5px ${FONT}`;
     c.textAlign = 'center';
     c.textBaseline = 'middle';
-    const text = short(this.#time(hover.x), resolutionFor(span, 0), locale);
+    const text = short(this.#time(hover.x), resolutionFor(span, 0), locale, this.#clock);
     const w = c.measureText(text).width + 14;
     const left = Math.max(4, Math.min(this.#width - w - 4, hover.x - w / 2));
     c.fillStyle = `rgb(${INK})`;
@@ -578,7 +583,7 @@ export class TimelineView {
     c.textAlign = 'left';
     const { start, end } = this.#atlas.manifest.extent;
     let free = left;
-    for (const { t, label, major } of ticks(start, end, width, 88, locale)) {
+    for (const { t, label, major } of ticks(start, end, width, 88, locale, this.#clock)) {
       if (!major || !label) continue;
       const x = Math.round(left + frame.xOf(t));
       const w = c.measureText(label).width + 5;

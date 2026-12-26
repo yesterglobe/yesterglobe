@@ -58,8 +58,8 @@ async function places(request: APIRequestContext): Promise<string[]> {
 }
 
 test('every page can be found, understood and shared', async ({ request, baseURL }) => {
-  // It opens every page there is, and each new topic brings more of them.
-  test.slow();
+  // It opens every page there is, more than 3,500, and each new topic brings more of them.
+  test.setTimeout(10 * 60_000);
   // The atlas itself is an app and not a page to read.
   const urls = (await places(request)).filter((url) => !url.endsWith('/atlas'));
   expect(urls.length).toBeGreaterThan(500);

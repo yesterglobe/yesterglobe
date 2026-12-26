@@ -8,9 +8,10 @@ import { distance, pace } from './measures.ts';
 export function Instruments() {
   const atlas = useAtlas();
   const { t, tr, locale } = useLocale();
-  const file = useValue(atlas.aboard);
+  const ship = useValue(atlas.aboard);
   const flight = useValue(atlas.flight);
-  if (!file || !flight) return null;
+  if (ship?.type !== 'voyage' || !flight) return null;
+  const { file } = ship;
   const { phases, log } = file.voyage;
   const part = phases[flight.part];
   const event = log.findLast((entry) => secondsOf(entry.t) <= flight.t);
@@ -55,8 +56,9 @@ export function Instruments() {
 export function Log() {
   const atlas = useAtlas();
   const { t, tr } = useLocale();
-  const file = useValue(atlas.aboard);
+  const ship = useValue(atlas.aboard);
   const flight = useValue(atlas.flight);
+  const file = ship?.type === 'voyage' ? ship.file : null;
   const go = useCallback(
     (seconds: number) => {
       if (file) atlas.clock.seek(file.zero + seconds / 86_400);

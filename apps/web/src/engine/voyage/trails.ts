@@ -1,6 +1,7 @@
+import type { Camera } from '../camera.ts';
 import { Program } from '../gl.ts';
-import type { Camera } from './camera.ts';
-import { type Home, inward, len, type Space, sub, type Vec } from './space.ts';
+import { inward, len, sub, type Vec } from '../vector.ts';
+import type { Home, Space } from './space.ts';
 
 type Gl = WebGL2RenderingContext;
 

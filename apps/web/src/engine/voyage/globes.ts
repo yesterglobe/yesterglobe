@@ -1,7 +1,7 @@
 import type { VoyageFile } from '@atlas/format';
+import type { Camera } from '../camera.ts';
 import { Program } from '../gl.ts';
-import type { Camera } from './camera.ts';
-import { type Axes, dot, inward, len, sub, unit, type Vec } from './space.ts';
+import { type Axes, dot, inward, len, sub, unit, type Vec } from '../vector.ts';
 
 type Gl = WebGL2RenderingContext;
 

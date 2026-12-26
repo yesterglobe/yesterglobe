@@ -1,5 +1,6 @@
 import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
-import { type CitationInput, type LonLat, Scene, Voyage } from '@atlas/format';
+import { type CitationInput, type LonLat, Scene, Sinking, Voyage } from '@atlas/format';
+import { downward } from './build/sinking.ts';
 import type { Atlas, LoadedRecord } from './load.ts';
 import { takes } from './voice/takes.ts';
 import { seconds } from './voyage/path.ts';
@@ -109,6 +110,12 @@ export function inspect(atlas: Atlas): Report {
       for (const { path, message } of wrong?.issues ?? [])
         error(`x-voyage.${path.join('.')}: ${message}`);
       if (success) for (const problem of forward(data)) error(problem);
+    }
+    if (components['x-sinking'] !== undefined) {
+      const { success, data, error: wrong } = Sinking.safeParse(components['x-sinking']);
+      for (const { path, message } of wrong?.issues ?? [])
+        error(`x-sinking.${path.join('.')}: ${message}`);
+      if (success) for (const problem of downward(data)) error(problem);
     }
     if (track) {
       refer(track.actor, 'track.actor');

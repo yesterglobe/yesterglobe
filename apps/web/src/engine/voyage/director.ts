@@ -1,23 +1,11 @@
 import type { Phase } from '@atlas/format';
-import { between, type Pose, TAN } from './camera.ts';
-import {
-  add,
-  beside,
-  cross,
-  dot,
-  EARTH,
-  type Home,
-  len,
-  mixed,
-  mul,
-  type Space,
-  type Spot,
-  sub,
-  unit,
-  type Vec,
-} from './space.ts';
+import { type Pose as AnyPose, between, type Room, TAN } from '../camera.ts';
+import { add, beside, cross, dot, len, mixed, mul, sub, unit, type Vec } from '../vector.ts';
+import { EARTH, type Home, type Space, type Spot } from './space.ts';
 import { secondsOf } from './time.ts';
 import type { Memory } from './trails.ts';
+
+type Pose = AnyPose<Home>;
 
 /** Seconds in which each part of the voyage is played. Two days of coasting may pass in a breath. */
 const LENGTH: Record<Phase, number> = {
@@ -43,13 +31,6 @@ export interface Part {
   end: number;
   /** Seconds of the voyage per second of viewing. */
   pace: number;
-}
-
-/** The room for the picture: its shape, and how much of it no text covers. */
-export interface Room {
-  aspect: number;
-  wide: number;
-  high: number;
 }
 
 export interface Shot {

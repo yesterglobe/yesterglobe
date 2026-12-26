@@ -1069,6 +1069,73 @@ label.date-above[role="alert"] {
 [data-mode="story"] .flight button {
   display: none;
 }
+/* On a sinking ship: a plan of the boats, seen from above. */
+[data-ship="sinking"][data-mode="explore"] .shade::before {
+  background: linear-gradient(
+    to right,
+    rgb(5 8 12 / 0.78),
+    rgb(5 8 12 / 0.6) 240px,
+    transparent 400px
+  );
+  opacity: 1;
+}
+/* The windows of the ship are as bright as the numbers in front of them. */
+.sinking::before {
+  position: absolute;
+  inset: -56px -60px -40px -90px;
+  background: radial-gradient(closest-side, rgb(5 8 12 / 0.84), rgb(5 8 12 / 0.7) 55%, transparent);
+  content: "";
+  z-index: -1;
+}
+.sinking dl > div {
+  min-width: 92px;
+}
+.plan {
+  display: grid;
+  gap: 5px;
+  margin-top: 12px;
+}
+.plan ol {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  list-style: none;
+}
+.flight .plan button {
+  position: relative;
+  display: grid;
+  place-content: center;
+  width: 30px;
+  height: 24px;
+  margin: 0;
+  border-radius: 12px 7px 7px 12px;
+  color: var(--ink-2);
+  background: rgb(226 233 240 / 0.16);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 24px;
+  text-shadow: none;
+}
+.flight .plan button[data-left="true"] {
+  color: #0b0f14;
+  background: linear-gradient(to right, #f2b56b calc(var(--share) * 100%), #8a929b 0);
+}
+.flight .plan button:hover {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+.sinking p small,
+.log.sea small {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 450;
+  line-height: 1.35;
+}
+.log.sea button {
+  grid-template-columns: 46px 1fr;
+}
 [data-aboard="true"] .tools .group:first-child,
 [data-aboard="true"] .tools .group:last-child button:first-child {
   display: none;
@@ -1361,6 +1428,31 @@ dialog::backdrop {
   /* The picture needs the room more than a second row of numbers does. */
   [data-mode="story"] .flight dl > div:nth-child(4) {
     display: none;
+  }
+  [data-ship="sinking"][data-mode="explore"] .shade::before {
+    background: linear-gradient(
+      to bottom,
+      rgb(5 8 12 / 0.8),
+      rgb(5 8 12 / 0.6) 230px,
+      transparent 340px
+    );
+  }
+  .sinking::before {
+    display: none;
+  }
+  .plan {
+    margin-top: 6px;
+  }
+  .plan ol {
+    justify-content: flex-start;
+  }
+  .flight .plan button {
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+  .sinking p small {
+    font-size: 13px;
   }
   .legend.plain {
     font-size: 12px;
