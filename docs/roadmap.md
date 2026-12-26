@@ -14,10 +14,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
 - [ ] **Second sources**: about half of the curated records on 1939 and half of the milestones rest on Wikipedia alone.
-      On Rome the ancient authors are cited, modern research only here and there. In all, 498 of 1,512 events of our own
+      On Rome the ancient authors are cited, modern research only here and there. In all, 465 of 1,512 events of our own
       name no other source. Those of `salience` 5 have a second one, and so have those of `salience` 4 about the Second
-      World War and about the wars and crimes in the Americas. Of `salience` 4 another 69 are left, on the Americas and
-      on science and technology
+      World War and about the Americas. Of `salience` 4 another 36 are left, on science and technology
 
 ## Later
 
