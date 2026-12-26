@@ -1,0 +1,232 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "titanic:only-voyage",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der Titanic",
+    "en": "The voyage of the Titanic"
+  },
+  "summary": {
+    "de": "Von Southampton über Cherbourg und Queenstown auf den Atlantik. Nach vier Tagen und Nächten auf See endet die Fahrt an einem Eisberg.",
+    "en": "From Southampton by way of Cherbourg and Queenstown out into the Atlantic. After four days and nights at sea the voyage ends at an iceberg."
+  },
+  "time": {
+    "start": "1912-04-10T12:00Z",
+    "end": "1912-04-14T23:40-02:58"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "source": "british-inquiry-titanic",
+      "locator": "The route followed; Messages as to ice"
+    },
+    {
+      "title": "Samuel Halpern: From Daunt’s Rock to a Collision",
+      "url": "https://www.titanicology.com/DauntsRocktoCollision.html"
+    },
+    {
+      "title": "Wikipedia (en): Titanic",
+      "url": "https://en.wikipedia.org/wiki/Titanic",
+      "locator": "Maiden voyage"
+    },
+    {
+      "title": "Wikipedia (en): Iceberg that sank the Titanic",
+      "url": "https://en.wikipedia.org/wiki/Iceberg_that_sank_the_Titanic"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1912-04-10T12:00Z",
+          "at": [-1.395, 50.895],
+          "place": "Southampton",
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The route followed"
+            }
+          ]
+        },
+        {
+          "t": "1912-04-10T14:00Z",
+          "at": [-1.0, 50.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg um die Isle of Wight ist geschätzt.",
+            "en": "The way around the Isle of Wight is estimated."
+          }
+        },
+        {
+          "t": "1912-04-10T17:30Z",
+          "at": [-1.61, 49.68],
+          "place": "Cherbourg",
+          "sources": [
+            {
+              "title": "Wikipedia (en): Titanic",
+              "url": "https://en.wikipedia.org/wiki/Titanic",
+              "locator": "Maiden voyage"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Vier Stunden nach der Abfahrt, die Minute ist geschätzt.",
+            "en": "Four hours after leaving, the minute is estimated."
+          }
+        },
+        {
+          "t": "1912-04-10T20:00Z",
+          "at": [-1.61, 49.68],
+          "place": "Cherbourg",
+          "sources": [
+            {
+              "title": "Wikipedia (en): Titanic",
+              "url": "https://en.wikipedia.org/wiki/Titanic",
+              "locator": "Maiden voyage"
+            }
+          ]
+        },
+        {
+          "t": "1912-04-11T03:00Z",
+          "at": [-5.7, 49.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Kurs um die Spitze von Cornwall ist geschätzt.",
+            "en": "The course around the tip of Cornwall is estimated."
+          }
+        },
+        {
+          "t": "1912-04-11T11:55Z",
+          "at": [-8.27, 51.8],
+          "place": "Queenstown",
+          "sources": [
+            {
+              "title": "Wikipedia (en): Titanic",
+              "url": "https://en.wikipedia.org/wiki/Titanic",
+              "locator": "Maiden voyage"
+            }
+          ]
+        },
+        {
+          "t": "1912-04-11T13:55Z",
+          "at": [-8.27, 51.8],
+          "place": "Queenstown",
+          "sources": [
+            {
+              "title": "Wikipedia (en): Titanic",
+              "url": "https://en.wikipedia.org/wiki/Titanic",
+              "locator": "Maiden voyage"
+            }
+          ]
+        },
+        {
+          "t": "1912-04-11T17:20Z",
+          "at": [-9.6, 51.35],
+          "place": "Fastnet Rock",
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The route followed"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Uhrzeit ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1912-04-12T13:23Z",
+          "at": [-20.8, 50.15],
+          "sources": [
+            {
+              "title": "Samuel Halpern: From Daunt’s Rock to a Collision",
+              "url": "https://www.titanicology.com/DauntsRocktoCollision.html"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Berechnet aus den Strecken, die das Schiff an jedem Tag zurücklegte: 484, 519 und 546 Seemeilen.",
+            "en": "Worked out from the distances that the ship covered each day: 484, 519 and 546 nautical miles."
+          }
+        },
+        {
+          "t": "1912-04-13T14:13Z",
+          "at": [-33.2, 47.34],
+          "sources": [
+            {
+              "title": "Samuel Halpern: From Daunt’s Rock to a Collision",
+              "url": "https://www.titanicology.com/DauntsRocktoCollision.html"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Berechnet aus den Strecken, die das Schiff an jedem Tag zurücklegte: 484, 519 und 546 Seemeilen.",
+            "en": "Worked out from the distances that the ship covered each day: 484, 519 and 546 nautical miles."
+          }
+        },
+        {
+          "t": "1912-04-14T14:58Z",
+          "at": [-44.65, 43.1],
+          "sources": [
+            {
+              "title": "Samuel Halpern: From Daunt’s Rock to a Collision",
+              "url": "https://www.titanicology.com/DauntsRocktoCollision.html"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Berechnet aus den Strecken, die das Schiff an jedem Tag zurücklegte: 484, 519 und 546 Seemeilen.",
+            "en": "Worked out from the distances that the ship covered each day: 484, 519 and 546 nautical miles."
+          }
+        },
+        {
+          "t": "1912-04-14T17:50-02:58",
+          "at": [-47, 42],
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The route followed"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "An diesem Punkt drehten alle Schiffe nach Westen. Die Titanic war etwas weiter südlich.",
+            "en": "At this point all ships turned west. The Titanic was a little further south."
+          }
+        },
+        {
+          "t": "1912-04-14T23:40-02:58",
+          "at": [-49.917, 41.758],
+          "sources": [
+            {
+              "title": "Samuel Halpern: From Daunt’s Rock to a Collision",
+              "url": "https://www.titanicology.com/DauntsRocktoCollision.html"
+            }
+          ]
+        }
+      ]
+    },
+    "narrative": {
+      "body": {
+        "de": "Die Route war verabredet: auf dem kürzesten Weg bis zu einem Punkt südöstlich von Neufundland, dann nach Westen. So fuhren im Frühjahr alle großen Dampfer, um dem Eis auszuweichen. 1912 lag es größer und weiter südlich als in den Jahren davor.\n\nAm 14. April kamen mindestens fünf Warnungen vor Eis an. Zwei davon erreichten die Brücke nie. Das Schiff fuhr mit etwa 22 Knoten weiter, wie es üblich war: Kurs halten, schnell fahren und auf gute Augen im Ausguck vertrauen.",
+        "en": "The route had been agreed: by the shortest way to a point south-east of Newfoundland, then west. All large steamers went this way in spring to stay clear of the ice. In 1912 it was larger and lay further south than in the years before.\n\nOn 14 April at least five warnings of ice arrived. Two of them never reached the bridge. The ship went on at about 22 knots, as was the custom: hold the course, go fast and trust good eyes in the lookout."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RMS Titanic 3.jpg",
+        "caption": {
+          "de": "Die Titanic verlässt Southampton, 10. April 1912.",
+          "en": "The Titanic leaves Southampton, 10 April 1912."
+        },
+        "credit": "F. G. O. Stuart",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

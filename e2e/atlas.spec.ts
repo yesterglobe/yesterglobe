@@ -485,6 +485,21 @@ test('one can fly along to the Moon and get off again', async ({ page }) => {
   expect(problems).toEqual([]);
 });
 
+test('the boats of the Titanic leave by the clock on board', async ({ page }) => {
+  await open(page, '#r=event:sinking-of-the-titanic&fly=1:11:00');
+  const rescue = page.getByRole('region', { name: 'Stand der Rettung' });
+  // Boat 7 is the first to leave, at twenty to one, with 28 people.
+  await expect(rescue).toContainText('2.180', { timeout: 90_000 });
+  await expect(page.locator('.date')).toContainText('00:41 Bordzeit');
+  await rescue.getByRole('button', { name: 'Boot 15' }).click();
+  await expect(rescue).toContainText('68 von 65 Plätzen', { timeout: 30_000 });
+
+  await rescue.getByRole('button', { name: 'Zurück zur Karte' }).click();
+  await expect(rescue).toBeHidden();
+  await expect(page.locator('.date')).not.toContainText('Bordzeit');
+  expect(problems).toEqual([]);
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();

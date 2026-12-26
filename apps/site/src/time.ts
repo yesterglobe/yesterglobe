@@ -59,10 +59,26 @@ export function formatYears(start: Instant, end: Instant, locale: Locale): strin
 }
 
 /** The first day in the form that machines expect. Schema.org counts years like we do. */
-export function toIso(t: Instant): string {
-  const { year, month, day } = toCivil(t);
+export const toIso = (t: Instant): string => isoDay(toCivil(t));
+
+function isoDay({ year, month, day }: { year: number; month: number; day: number }): string {
   const two = (n: number) => String(n).padStart(2, '0');
   return `${isoYear(year)}-${two(month)}-${two(day)}`;
+}
+
+/** The same for a stretch of time. A moment counts to the day on which it was where it happened. */
+export function isoSpan({
+  start,
+  end,
+}: {
+  start: HistoricalDate;
+  end: HistoricalDate | null;
+}): string {
+  const day = (date: HistoricalDate, t: Instant) =>
+    date.precision === 'minute' ? isoDay(date.civil) : toIso(t);
+  const first = day(start, start.earliest);
+  const last = end ? day(end, end.latest - 1) : '..';
+  return first === last ? first : `${first}/${last}`;
 }
 
 export function isoYear(year: number): string {

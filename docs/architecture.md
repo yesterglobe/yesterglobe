@@ -98,7 +98,8 @@ pictures for messengers and networks are taken from the atlas with `npm run pict
 
 The address of the atlas describes what is on screen: `t` is the time, `s` the days on the timeline, `at`
 latitude, longitude and zoom, `r` the open record, `story` a story to play, `lang` the language. On board
-of a voyage `fly` says how long after the start, as in `r=milestone:apollo-11&fly=102:45:40`.
+of a voyage `fly` says how long after the start, as in `r=milestone:apollo-11&fly=102:45:40`. A sinking counts from the
+minute in `from`.
 
 The engine keeps one clock. Every frame it asks each layer to `update`, and layers that changed are
 drawn. A layer reads components and draws them; it does not know other layers or the interface. The
@@ -132,6 +133,11 @@ A voyage leaves the map (`engine/voyage`). It has a canvas and a camera of its o
 with the first record that has `x-voyage`. `director.ts` decides from the time alone where the camera is, `globes.ts`
 draws Earth and Moon, `forms.ts` holds the models of the ships. What lies between the stated points is worked out by
 the compiler (`packages/compiler/src/voyage`). See [ADR 17](adr/0017-a-voyage-leaves-the-map.md).
+
+A sinking (`engine/sea`, `x-sinking`) has the same kind of stage. Both follow the contract in `engine/passage.ts`, so the
+atlas does not know which of the two is on. `motion.ts` says how the ship lies at a time, `fleet.ts` where the boats and
+the people are, `water.ts` and `heaven.ts` draw the sea and the sky. The date and the timeline show the clock of the
+ship. See [ADR 18](adr/0018-a-sinking-by-the-ships-clock.md).
 
 ## How to extend it
 

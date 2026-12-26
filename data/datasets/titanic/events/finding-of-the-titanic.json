@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:finding-of-the-titanic",
+  "kind": "event.exploration",
+  "title": {
+    "de": "Das Wrack der Titanic wird gefunden",
+    "en": "The wreck of the Titanic is found"
+  },
+  "summary": {
+    "de": "Eine Kamera am Grund des Atlantiks zeigt einen Kessel der Titanic, 73 Jahre nach dem Untergang. Das Schiff liegt in zwei Teilen, 3.800 Meter tief.",
+    "en": "A camera at the bottom of the Atlantic shows a boiler of the Titanic, 73 years after the sinking. The ship lies in two parts, 3,800 metres down."
+  },
+  "time": {
+    "start": "1985-09-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "title": "NOAA Maritime Heritage Program: Previous Missions to Titanic",
+      "url": "https://sanctuaries.noaa.gov/maritime/titanic/past_expeditions.html"
+    },
+    {
+      "title": "NOAA Ocean Exploration: Titanic Bow",
+      "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210415/"
+    },
+    {
+      "title": "Wikipedia (en): Wreck of the Titanic",
+      "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+      "locator": "Discovery (1985)"
+    },
+    {
+      "title": "Bill Wormstedt: The Facts, What Did the Survivors See of the Break-Up of the Titanic?",
+      "url": "https://wormstedt.com/titanic/The_Facts.html"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-49.9467, 41.725],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Forscher aus Frankreich und den USA suchten gemeinsam, geleitet von Jean-Louis Michel und Robert Ballard. Sie zogen eine Kamera über den Meeresgrund und wechselten sich Tag und Nacht vor den Bildschirmen ab. In der Nacht zum 1. September 1985 erschien ein Kessel, wie ihn Fotos von 1911 zeigen.\n\nBug und Heck liegen etwa 600 Meter voneinander entfernt. 1912 hatten Überlebende ausgesagt, das Schiff sei zerbrochen. Die Untersuchung nahm trotzdem an, es sei ganz geblieben. Das Wrack gab ihnen recht.",
+        "en": "Researchers from France and the United States searched together, led by Jean-Louis Michel and Robert Ballard. They towed a camera over the sea floor and took turns at the screens day and night. In the early hours of 1 September 1985 a boiler appeared, just as photographs from 1911 show it.\n\nBow and stern lie about 600 metres apart. In 1912 survivors had testified that the ship broke. The inquiry nevertheless believed that she had stayed whole. The wreck proved them right."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Titanic wreck bow.jpg",
+        "caption": {
+          "de": "Der Bug der Titanic auf dem Meeresgrund, Juni 2004.",
+          "en": "The bow of the Titanic on the sea floor, June 2004."
+        },
+        "credit": "NOAA/Institute for Exploration/University of Rhode Island",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

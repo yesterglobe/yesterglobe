@@ -108,7 +108,7 @@ function Body({ detail }: { detail: RecordDetail }) {
           }}
         >
           <Icon name="play" />
-          {atlas.flies(record.id) ? t.flight.board : t.playScene}
+          {record.components['x-voyage'] !== undefined ? t.flight.board : t.playScene}
         </button>
       )}
       <figure className="picture">

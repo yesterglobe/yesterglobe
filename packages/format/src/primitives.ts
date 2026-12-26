@@ -70,6 +70,13 @@ export const Position = z
   .tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)])
   .describe('[longitude, latitude] in WGS 84.');
 
+/** With its unit, so that everybody can compare it with the source. */
+export const quantity = (units: string, example: string) =>
+  z
+    .string()
+    .regex(new RegExp(`^-?\\d+(?:\\.\\d+)? (?:${units})$`), 'expected a number and a unit')
+    .describe(`As the source has it, e.g. "${example}".`);
+
 /**
  * How sure we are. The renderer must show the difference: `approximate` and
  * `disputed` never look the same as `documented`.

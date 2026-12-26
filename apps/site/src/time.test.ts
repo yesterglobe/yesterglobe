@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   formatSpan,
   formatYears,
+  isoSpan,
   readYear,
   slugToYear,
   toIso,
@@ -64,5 +65,14 @@ describe('time on pages', () => {
 
   it('writes dates for machines, also before our era', () => {
     expect(toIso(span('-0043-03-15').start.earliest)).toBe('-0043-03-15');
+  });
+
+  it('counts a night at sea to the days on board, not to those in Greenwich', () => {
+    expect(isoSpan(span('1912-04-14T23:40-02:58', '1912-04-15T02:20-02:58'))).toBe(
+      '1912-04-14/1912-04-15',
+    );
+    expect(isoSpan(span('1989-11-09T19:00+01:00', '1989-11-09T23:30+01:00'))).toBe('1989-11-09');
+    expect(isoSpan(span('1939-09-01', '1939-09'))).toBe('1939-09-01/1939-09-30');
+    expect(isoSpan(span('1998-11-20', null))).toBe('1998-11-20/..');
   });
 });

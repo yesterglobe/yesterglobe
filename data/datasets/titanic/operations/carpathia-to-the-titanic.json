@@ -1,0 +1,137 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "titanic:carpathia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Carpathia fährt zu den Booten",
+    "en": "The Carpathia goes to the boats"
+  },
+  "summary": {
+    "de": "Auf dem Weg ins Mittelmeer hört die Carpathia den Notruf, dreht um und fährt durch das Eis. Sie bringt die Geretteten nach New York.",
+    "en": "On her way to the Mediterranean the Carpathia hears the distress call, turns around and goes through the ice. She takes the survivors to New York."
+  },
+  "time": {
+    "start": "1912-04-11",
+    "end": "1912-04-18T21:30-05:00"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "source": "british-inquiry-titanic",
+      "locator": "The rescue by the steamship Carpathia"
+    },
+    {
+      "title": "British Wreck Commissioner’s Inquiry, day 28: testimony of Arthur Rostron",
+      "url": "https://www.titanicinquiry.org/BOTInq/BOTInq28Rostron01.php"
+    },
+    {
+      "title": "Samuel Halpern: Twelve Thirty Five, Apparent Time Carpathia",
+      "url": "https://glts.org/articles/halpern/1235_ats_carpathia.html"
+    },
+    {
+      "title": "Wikipedia (en): RMS Carpathia",
+      "url": "https://en.wikipedia.org/wiki/RMS_Carpathia",
+      "locator": "Sinking of RMS Titanic and Carpathia’s rescue of survivors"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1912-04-11T12:00-05:00",
+          "at": [-74.02, 40.7],
+          "place": "New York",
+          "sources": [
+            {
+              "title": "British Wreck Commissioner’s Inquiry, day 28: testimony of Arthur Rostron",
+              "url": "https://www.titanicinquiry.org/BOTInq/BOTInq28Rostron01.php"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist bekannt, die Uhrzeit ist geschätzt.",
+            "en": "The day is known, the time is estimated."
+          }
+        },
+        {
+          "t": "1912-04-15T00:35-02:58",
+          "at": [-49.217, 41.172],
+          "sources": [
+            {
+              "title": "British Wreck Commissioner’s Inquiry, day 28: testimony of Arthur Rostron",
+              "url": "https://www.titanicinquiry.org/BOTInq/BOTInq28Rostron01.php"
+            },
+            {
+              "title": "Samuel Halpern: Twelve Thirty Five, Apparent Time Carpathia",
+              "url": "https://glts.org/articles/halpern/1235_ats_carpathia.html"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Zurückgerechnet aus Kurs und Entfernung, die der Kapitän nannte.",
+            "en": "Worked back from the course and the distance that the captain gave."
+          }
+        },
+        {
+          "t": "1912-04-15T04:05-02:58",
+          "at": [-49.93, 41.72],
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The rescue by the steamship Carpathia"
+            }
+          ]
+        },
+        {
+          "t": "1912-04-15T08:50-02:58",
+          "at": [-49.93, 41.72],
+          "sources": [
+            {
+              "title": "Wikipedia (en): RMS Carpathia",
+              "url": "https://en.wikipedia.org/wiki/RMS_Carpathia",
+              "locator": "Sinking of RMS Titanic and Carpathia’s rescue of survivors"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Minute ist geschätzt.",
+            "en": "The minute is estimated."
+          }
+        },
+        {
+          "t": "1912-04-18T21:30-05:00",
+          "at": [-74.01, 40.743],
+          "place": "New York, Pier 54",
+          "sources": [
+            {
+              "title": "Wikipedia (en): Titanic",
+              "url": "https://en.wikipedia.org/wiki/Titanic",
+              "locator": "Survivors and victims"
+            }
+          ]
+        }
+      ]
+    },
+    "narrative": {
+      "body": {
+        "de": "Der Funker Harold Cottam hatte eigentlich schon Feierabend und hörte nur noch kurz am Gerät. Kapitän Arthur Rostron ließ sofort wenden. Er ließ die Heizung abstellen, damit aller Dampf in die Maschinen ging, stellte mehr Leute in den Ausguck und fuhr mit bis zu 17,5 Knoten zwischen Eisbergen hindurch.\n\nGegen 4 Uhr hielt er an. Bis etwa 8:15 Uhr kamen alle Boote. Drei Tage später warteten im Regen etwa 40.000 Menschen am Hafen von New York.",
+        "en": "The wireless operator Harold Cottam was off duty already and only listened for a moment longer. Captain Arthur Rostron had the ship turned at once. He had the heating shut off so that all the steam went into the engines, put more men on lookout and went between icebergs at up to 17.5 knots.\n\nTowards 4 a.m. he stopped. By about 8:15 all the boats had come. Three days later some 40,000 people were waiting in the rain at the harbour of New York."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Carpathia - Titanic lifeboats.jpg",
+        "caption": {
+          "de": "Boote der Titanic an der Carpathia, April 1912.",
+          "en": "Lifeboats of the Titanic at the Carpathia, April 1912."
+        },
+        "credit": "The New York Times",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

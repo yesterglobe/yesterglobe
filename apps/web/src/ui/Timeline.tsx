@@ -20,7 +20,8 @@ export function Timeline() {
   }, [atlas]);
 
   const { extent } = atlas.manifest;
-  const text = format(now, resolutionFor(end - start, 0), locale);
+  const zone = useValue(atlas.zone);
+  const text = format(now, resolutionFor(end - start, 0), locale, zone?.minutes);
   return (
     <div className="timeline">
       <div className="transport">

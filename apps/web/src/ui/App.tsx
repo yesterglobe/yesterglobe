@@ -15,6 +15,7 @@ import { REPOSITORY } from './links.ts';
 import { Now } from './Now.tsx';
 import { paged, stepped } from './periods.ts';
 import { Search } from './Search.tsx';
+import { SinkingLog, Tally } from './Sinking.tsx';
 import { Story } from './Story.tsx';
 import { Timeline } from './Timeline.tsx';
 import { Tools } from './Tools.tsx';
@@ -103,7 +104,7 @@ function Interface() {
   const { t, locale } = useLocale();
   const ready = useValue(atlas.ready);
   const selection = useValue(atlas.selection);
-  const aboard = useValue(atlas.aboard) !== null;
+  const aboard = useValue(atlas.aboard)?.type;
   const [link] = useState(() => permalink.read());
   const [mode, setMode] = useState<Mode>(() => {
     const { locale: _, story, ...place } = link;
@@ -153,7 +154,7 @@ function Interface() {
     if (!ready || mode.type === 'intro') return;
     const timer = setInterval(() => {
       const { start, end } = atlas.window.get();
-      if (!atlas.clock.moving && !atlas.map.isMoving())
+      if (!atlas.arriving && !atlas.clock.moving && !atlas.map.isMoving())
         permalink.write(atlas, toIso(atlas.clock.now, end - start <= 2), end - start);
     }, 700);
     return () => clearInterval(timer);
@@ -180,7 +181,8 @@ function Interface() {
       data-mode={mode.type}
       data-ready={ready}
       data-detail={selection !== null}
-      data-aboard={aboard}
+      data-aboard={aboard !== undefined}
+      data-ship={aboard}
     >
       <div className="shade" />
       <header className="masthead">
@@ -193,9 +195,10 @@ function Interface() {
         </button>
       </header>
       <Tools onAbout={() => setDialog('about')} />
-      {mode.type === 'explore' && (aboard ? <Log /> : <Now />)}
+      {mode.type === 'explore' &&
+        (aboard === 'voyage' ? <Log /> : aboard === 'sinking' ? <SinkingLog /> : <Now />)}
       {mode.type === 'explore' && <Detail />}
-      {mode.type !== 'intro' && <Instruments />}
+      {mode.type !== 'intro' && (aboard === 'sinking' ? <Tally /> : <Instruments />)}
       {mode.type === 'story' && (
         <Story
           key={mode.id}
@@ -265,8 +268,11 @@ function Legend() {
   const { peopled, staged, aboard } = useAtlas();
   const striped = useValue(peopled);
   const lit = useValue(staged);
-  const flying = useValue(aboard);
-  if (flying) return <p className="legend plain">{t.flight.legend}</p>;
+  const ship = useValue(aboard);
+  if (ship) {
+    const { legend } = ship.type === 'voyage' ? t.flight : t.sinking;
+    return <p className="legend plain">{legend}</p>;
+  }
   if (!striped && !lit) return null;
   return <p className={lit ? 'legend lit' : 'legend'}>{lit ? t.staged : t.peopled}</p>;
 }

@@ -6,7 +6,7 @@ import { address, plain } from '../markdown.ts';
 import { knownName, searchTitles } from '../names.ts';
 import { type Page, shorten } from '../page.ts';
 import { correctionForm, fileOnGitHub, otherLocale, TEXT } from '../text.ts';
-import { formatSpan, formatYears, toIso, withoutClock, yearToSlug } from '../time.ts';
+import { formatSpan, formatYears, isoSpan, withoutClock, yearToSlug } from '../time.ts';
 import { yearsToFind } from '../years.ts';
 
 export function eventPage(library: Library, entry: Entry, locale: Locale): Page {
@@ -159,14 +159,12 @@ function article(
 ) {
   const { links } = record;
   const same = sameThing(links, locale);
-  const start = toIso(time.start.earliest);
-  const end = time.end ? toIso(time.end.latest - 1) : '..';
   return {
     '@type': 'Article',
     headline: title,
     description,
     articleSection: tr(dataset.title, locale),
-    temporalCoverage: start === end ? start : `${start}/${end}`,
+    temporalCoverage: isoSpan(time),
     about: {
       '@type': 'Thing',
       name: title,

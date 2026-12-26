@@ -21,7 +21,7 @@ type Typing = (typing: boolean) => void;
 
 function Readout({ onType }: { onType: Typing | undefined }) {
   const atlas = useAtlas();
-  const { locale, t } = useLocale();
+  const { locale, t, tr } = useLocale();
   const above = useRef<HTMLParagraphElement>(null);
   const main = useRef<HTMLSpanElement>(null);
 
@@ -29,7 +29,8 @@ function Readout({ onType }: { onType: Typing | undefined }) {
     let last = '';
     return atlas.onFrame(({ now, span, speed }) => {
       const resolution = resolutionFor(span, speed);
-      const local = now + (resolution === 'minute' ? ZONE_MINUTES / 1440 : 0);
+      const zone = atlas.zone.get();
+      const local = now + (resolution === 'minute' ? (zone?.minutes ?? ZONE_MINUTES) / 1440 : 0);
       const civil = toCivil(local);
       const { year, month, day, hour, minute } = civil;
       // On an evening every minute counts, in a week they would only flicker.
@@ -53,7 +54,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
               : `${day} ${name} ${y}`;
         if (resolution !== 'month') small = weekday;
         if (resolution === 'minute')
-          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')} ${t.zone}`;
+          small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')} ${zone ? tr(zone.name) : t.zone}`;
         if (campaign && resolution !== 'month') small += ` · ${t.day} ${campaign}`;
         if (resolution === 'month') small = atlas.eraName(locale);
       }
@@ -66,7 +67,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
         box.dataset.length = big.length > 19 ? 'longest' : big.length > 11 ? 'long' : 'short';
       above.current.textContent = small;
     });
-  }, [atlas, locale, t]);
+  }, [atlas, locale, t, tr]);
 
   return (
     <div className="date" aria-hidden={onType ? undefined : true}>
@@ -97,7 +98,7 @@ function DateField({ onType }: { onType: Typing }) {
   const [wrong, setWrong] = useState(false);
   const [present] = useState(() => {
     const resolution = resolutionFor(Math.max(10, spanOf(atlas.window.get())), 0);
-    return format(atlas.clock.now, resolution, locale);
+    return format(atlas.clock.now, resolution, locale, atlas.zone.get()?.minutes);
   });
   useEffect(() => field.current?.select(), []);
 

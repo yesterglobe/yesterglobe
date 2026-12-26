@@ -1,6 +1,6 @@
 import type { Instant } from '@atlas/chronology';
 import { z } from 'zod';
-import { claim, fileIn, Position, Slug, Span, Text } from './primitives.ts';
+import { claim, fileIn, Position, quantity, Slug, Span, Text } from './primitives.ts';
 
 /**
  * `x-voyage`, an experiment: a journey that leaves the map, because the map ends where the sky
@@ -14,12 +14,6 @@ export const MissionTime = z
   .regex(/^\d{1,3}:[0-5]\d:[0-5]\d(?:\.\d+)?$/, 'expected hours:minutes:seconds')
   .describe('Time since the start, e.g. "102:45:40".');
 
-/** With its unit, so that everybody can compare it with the source. */
-const quantity = (units: string, example: string) =>
-  z
-    .string()
-    .regex(new RegExp(`^-?\\d+(?:\\.\\d+)? (?:${units})$`), `expected a number and a unit`)
-    .describe(`As the source has it, e.g. "${example}".`);
 const Length = quantity('km|m|nmi|ft', '62.9 nmi');
 const Speed = quantity('km/s|m/s|ft/s', '5333.8 ft/s');
 

@@ -1,0 +1,1351 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:sinking-of-the-titanic",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Untergang der Titanic",
+    "en": "The sinking of the Titanic"
+  },
+  "summary": {
+    "de": "Auf ihrer ersten Fahrt stößt die Titanic nachts mit einem Eisberg zusammen und sinkt in zwei Stunden und vierzig Minuten. 1.496 Menschen sterben, 712 werden gerettet. In den Booten waren Hunderte Plätze frei.",
+    "en": "On her first voyage the Titanic hits an iceberg at night and sinks within two hours and forty minutes. 1,496 people die, 712 are saved. There were hundreds of empty seats in the boats."
+  },
+  "time": {
+    "start": "1912-04-14T23:40-02:58",
+    "end": "1912-04-15T02:20-02:58"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2577588",
+    "wikipedia": {
+      "de": "Untergang der Titanic",
+      "en": "Sinking of the Titanic"
+    }
+  },
+  "sources": [
+    {
+      "source": "british-inquiry-titanic",
+      "locator": "Report, 30 July 1912"
+    },
+    {
+      "source": "titanic-launch-times-2026"
+    },
+    {
+      "source": "titanic-lifeboat-occupancy",
+      "locator": "Page 17, table of the totals"
+    },
+    {
+      "source": "halpern-titanic-list-and-trim",
+      "locator": "Part II"
+    },
+    {
+      "title": "Bill Wormstedt: Proven Facts about the Titanic",
+      "url": "https://wormstedt.com/titanic/Proven_Facts.html"
+    },
+    {
+      "title": "Wikipedia (en): Lifeboats of the Titanic",
+      "url": "https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic"
+    },
+    {
+      "title": "Wikipedia (en): Sinking of the Titanic",
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-49.9467, 41.725],
+      "name": {
+        "de": "Nordatlantik",
+        "en": "North Atlantic"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Am 14. April 1912 um 23:40 Uhr sieht der Ausguck einen Eisberg direkt vor dem Schiff. 37 Sekunden später schrammt die Titanic daran entlang. Das Eis öffnet sechs Abteilungen. Bei höchstens vier hätte sie schwimmen können.\n\nDie Titanic hatte an diesem Tag mehrere Warnungen vor Eis bekommen. Sie fuhr trotzdem fast mit voller Kraft, wie es damals üblich war. Für 2.208 Menschen gab es 1.178 Plätze in den Booten. Mehr verlangte die Vorschrift nicht.\n\nDie ersten Boote fuhren halb leer ab. Viele glaubten nicht, dass das Schiff sinkt. In der ersten Klasse überlebten rund 6 von 10 Menschen, in der dritten einer von vier. Als die Titanic um 2:20 Uhr versank, waren noch etwa 1.500 Menschen an Bord. Das Wasser war kälter als null Grad.\n\nDie genauen Minuten kennt niemand. 1912 schätzte die britische Untersuchung sie aus den Aussagen der Überlebenden. Die Szene folgt einer Studie von 2026, die alle Aussagen noch einmal verglichen hat.",
+        "en": "On 14 April 1912 at 11:40 p.m. the lookout sees an iceberg right ahead of the ship. 37 seconds later the Titanic scrapes along it. The ice opens six compartments. With four at most she could have stayed afloat.\n\nThe Titanic had received several warnings of ice that day. She was still going at almost full speed, as was usual at the time. For 2,208 people there were 1,178 seats in the boats. The rules did not ask for more.\n\nThe first boats left half empty. Many did not believe that the ship was sinking. In first class about 6 out of 10 people survived, in third class one in four. When the Titanic went down at 2:20 a.m., about 1,500 people were still on board. The water was below zero degrees.\n\nNobody knows the exact minutes. In 1912 the British inquiry estimated them from what the survivors said. The scene follows a study of 2026 that compared all the statements once more."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Survivors of TITANIC on CARPATHIA.png",
+        "caption": {
+          "de": "Gerettete der Titanic an Deck der Carpathia, April 1912.",
+          "en": "Survivors of the Titanic on the deck of the Carpathia, April 1912."
+        },
+        "credit": "Library of Congress",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Titanic iceberg.jpg",
+        "caption": {
+          "de": "Vielleicht der Eisberg: Der Steward eines deutschen Dampfers fotografierte ihn am Morgen danach. An seinem Fuß sah er einen roten Streifen.",
+          "en": "Perhaps the iceberg: the steward of a German steamer photographed it the next morning. At its foot he saw a red streak."
+        },
+        "credit": "Chief steward of the Prinz Adalbert",
+        "license": "Public domain"
+      }
+    ],
+    "x-sinking": {
+      "time": {
+        "start": "1912-04-14T23:30-02:58",
+        "end": "1912-04-15T08:30-02:58"
+      },
+      "clock": {
+        "zone": "-02:58",
+        "name": {
+          "de": "Bordzeit",
+          "en": "ship’s time"
+        },
+        "note": {
+          "de": "Die Uhren an Bord gingen denen in New York um zwei Stunden und zwei Minuten vor.",
+          "en": "The clocks on board were two hours and two minutes ahead of New York."
+        },
+        "sources": [
+          {
+            "title": "Bill Wormstedt: Proven Facts about the Titanic",
+            "url": "https://wormstedt.com/titanic/Proven_Facts.html"
+          }
+        ]
+      },
+      "from": "23:30",
+      "at": [-49.9467, 41.725],
+      "ship": {
+        "name": {
+          "de": "Titanic",
+          "en": "Titanic"
+        },
+        "form": "olympic",
+        "length": "852.5 ft",
+        "breadth": "92.5 ft",
+        "draught": "34.58 ft",
+        "pivot": "568 ft",
+        "note": {
+          "de": "Der Drehpunkt liegt etwa ein Drittel der Länge vor dem Heck.",
+          "en": "The turning point lies about a third of the length from the stern."
+        },
+        "sources": [
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "Description of the ship"
+          },
+          {
+            "title": "Samuel Halpern: Finding the Apparent Floatation Pivot Point",
+            "url": "https://www.titanicology.com/MyOnlinePublications.html"
+          }
+        ]
+      },
+      "course": [
+        {
+          "t": "23:30",
+          "heading": 266,
+          "speed": "22 kn"
+        },
+        {
+          "t": "23:39:23",
+          "heading": 266,
+          "speed": "22 kn",
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "Description of the damage: the collision"
+            }
+          ]
+        },
+        {
+          "t": "23:40",
+          "heading": 243.5,
+          "speed": "20.7 kn"
+        },
+        {
+          "t": "23:42",
+          "heading": 248,
+          "speed": "9 kn",
+          "confidence": "approximate"
+        },
+        {
+          "t": "23:47",
+          "heading": 262,
+          "speed": "0 kn",
+          "confidence": "approximate"
+        },
+        {
+          "t": "0:25",
+          "heading": 305,
+          "speed": "0 kn",
+          "confidence": "approximate"
+        },
+        {
+          "t": "1:00",
+          "heading": 350,
+          "speed": "0 kn",
+          "confidence": "disputed",
+          "note": {
+            "de": "Quartermeister Rowe sah den Bug nach Norden zeigen. Boxhall glaubte nicht, dass sich das Schiff noch drehte.",
+            "en": "Quartermaster Rowe saw the bow point north. Boxhall did not believe that the ship was still turning."
+          },
+          "sources": [
+            {
+              "title": "British Wreck Commissioner’s Inquiry, day 15: testimony of George Rowe",
+              "url": "https://www.titanicinquiry.org/BOTInq/BOTInq15Rowe01.php",
+              "locator": "Questions 17667 to 17674"
+            }
+          ]
+        },
+        {
+          "t": "2:20",
+          "heading": 0,
+          "speed": "0 kn"
+        }
+      ],
+      "iceberg": {
+        "t": "23:40",
+        "side": "starboard",
+        "at": "25 ft",
+        "high": "100 ft",
+        "confidence": "approximate",
+        "note": {
+          "de": "Zeugen schätzten die Höhe auf 15 bis 30 Meter.",
+          "en": "Witnesses guessed its height at 15 to 30 metres."
+        },
+        "sources": [
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "Description of the damage"
+          },
+          {
+            "title": "Wikipedia (en): Iceberg that sank the Titanic",
+            "url": "https://en.wikipedia.org/wiki/Iceberg_that_sank_the_Titanic"
+          }
+        ]
+      },
+      "attitude": [
+        {
+          "t": "23:40",
+          "trim": 0,
+          "list": -2,
+          "sources": [
+            {
+              "source": "halpern-titanic-list-and-trim",
+              "locator": "Pages 11 and 18, diagrams of list and trim"
+            }
+          ]
+        },
+        {
+          "t": "23:50",
+          "trim": 0.6,
+          "list": 5
+        },
+        {
+          "t": "0:00",
+          "trim": 1.2,
+          "list": 6.5
+        },
+        {
+          "t": "0:10",
+          "trim": 1.8,
+          "list": 6
+        },
+        {
+          "t": "0:25",
+          "trim": 2.6,
+          "list": 4.5
+        },
+        {
+          "t": "0:55",
+          "trim": 3.2,
+          "list": 2.3
+        },
+        {
+          "t": "1:05",
+          "trim": 3.5,
+          "list": 1.6
+        },
+        {
+          "t": "1:20",
+          "trim": 4,
+          "list": 0
+        },
+        {
+          "t": "1:45",
+          "trim": 5,
+          "list": -6
+        },
+        {
+          "t": "1:50",
+          "trim": 5.5,
+          "list": -8,
+          "confidence": "approximate",
+          "note": {
+            "de": "Halpern rechnet mit bis zu 15 Grad nach Backbord, die Studie von 2026 mit etwa 10.",
+            "en": "Halpern reckons with up to 15 degrees to port, the study of 2026 with about 10."
+          },
+          "sources": [
+            {
+              "source": "halpern-titanic-list-and-trim",
+              "locator": "Page 11"
+            },
+            {
+              "source": "titanic-launch-times-2026"
+            }
+          ]
+        },
+        {
+          "t": "2:05",
+          "trim": 8,
+          "list": -10
+        },
+        {
+          "t": "2:15",
+          "trim": 10,
+          "list": -9
+        },
+        {
+          "t": "2:17",
+          "trim": 13,
+          "list": -8
+        },
+        {
+          "t": "2:18",
+          "trim": 15,
+          "list": -8,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "title": "Samuel Halpern: Why A Low Angle Break?",
+              "url": "https://www.titanicology.com/MyOnlinePublications.html"
+            }
+          ]
+        }
+      ],
+      "broken": {
+        "t": "2:18",
+        "at": "460 ft",
+        "bow": [
+          {
+            "t": "2:18",
+            "trim": 15,
+            "list": -8
+          },
+          {
+            "t": "2:18:25",
+            "trim": 27,
+            "list": -7,
+            "sunk": "6 m"
+          },
+          {
+            "t": "2:19:10",
+            "trim": 42,
+            "list": -5,
+            "sunk": "55 m"
+          },
+          {
+            "t": "2:20:10",
+            "trim": 50,
+            "list": 0,
+            "sunk": "190 m"
+          }
+        ],
+        "stern": [
+          {
+            "t": "2:18",
+            "trim": 15,
+            "list": -8
+          },
+          {
+            "t": "2:18:16",
+            "trim": 5,
+            "list": -9,
+            "sunk": "1 m"
+          },
+          {
+            "t": "2:18:34",
+            "trim": 14,
+            "list": -8,
+            "sunk": "3 m"
+          },
+          {
+            "t": "2:19:02",
+            "trim": 52,
+            "list": -6,
+            "sunk": "13 m"
+          },
+          {
+            "t": "2:19:22",
+            "trim": 76,
+            "list": -6,
+            "sunk": "27 m"
+          },
+          {
+            "t": "2:19:40",
+            "trim": 82,
+            "list": -4,
+            "sunk": "43 m"
+          },
+          {
+            "t": "2:20:05",
+            "trim": 84,
+            "list": 0,
+            "sunk": "104 m"
+          }
+        ],
+        "confidence": "approximate",
+        "note": {
+          "de": "Dass das Schiff zerbrach, zeigt das Wrack. Die Reihenfolge haben Überlebende beschrieben, die Sekunden sind gezeichnet. Die Untersuchung von 1912 nahm an, es sei ganz geblieben.",
+          "en": "That the ship broke is shown by the wreck. Survivors described the order of events, the seconds are drawn. The inquiry of 1912 believed that she stayed whole."
+        },
+        "sources": [
+          {
+            "title": "Wikipedia (en): Wreck of the Titanic",
+            "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic",
+            "locator": "Bow section, Stern section"
+          },
+          {
+            "title": "British Wreck Commissioner’s Inquiry, day 12: testimony of Charles Lightoller",
+            "url": "https://www.titanicinquiry.org/BOTInq/BOTInq12Lightoller03.php"
+          },
+          {
+            "title": "Bill Wormstedt: The Facts, What Did the Survivors See of the Break-Up of the Titanic?",
+            "url": "https://wormstedt.com/titanic/The_Facts.html"
+          },
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "The sinking of the ship"
+          }
+        ]
+      },
+      "funnels": [
+        {
+          "funnel": 1,
+          "falls": "2:16",
+          "confidence": "approximate",
+          "sources": [
+            {
+              "title": "British Wreck Commissioner’s Inquiry, day 12: testimony of Charles Lightoller",
+              "url": "https://www.titanicinquiry.org/BOTInq/BOTInq12Lightoller02.php"
+            }
+          ]
+        }
+      ],
+      "lights": {
+        "out": "2:17:50",
+        "confidence": "approximate",
+        "note": {
+          "de": "Zeugen sahen sie bis kurz vor dem Ende brennen, einmal aufblitzen und erlöschen.",
+          "en": "Witnesses saw them burn until shortly before the end, flash once and go out."
+        },
+        "sources": [
+          {
+            "title": "Lawrence Beesley: The Loss of the S.S. Titanic (1912)",
+            "url": "https://www.gutenberg.org/files/6675/6675-h/6675-h.htm",
+            "locator": "Chapter IV"
+          }
+        ]
+      },
+      "steam": {
+        "from": "23:47",
+        "until": "0:58",
+        "sources": [
+          {
+            "source": "titanic-launch-times-2026"
+          }
+        ]
+      },
+      "rockets": {
+        "from": "0:47",
+        "until": "1:50",
+        "count": 8,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die Zahl nennt die Untersuchung, die erste und die letzte Minute die Studie von 2026.",
+          "en": "The number is from the inquiry, the first and the last minute from the study of 2026."
+        },
+        "sources": [
+          {
+            "source": "titanic-launch-times-2026"
+          },
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "The Titanic’s boats: the rockets"
+          }
+        ]
+      },
+      "people": {
+        "aboard": 2208,
+        "saved": 712,
+        "died": 1496,
+        "note": {
+          "de": "Die Untersuchung von 1912 zählte 2.201 Menschen an Bord und 711 Gerettete.",
+          "en": "The inquiry of 1912 counted 2,201 people on board and 711 saved."
+        },
+        "sources": [
+          {
+            "title": "Bill Wormstedt: Proven Facts about the Titanic",
+            "url": "https://wormstedt.com/titanic/Proven_Facts.html"
+          },
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "Crew and passengers"
+          }
+        ]
+      },
+      "cries": {
+        "until": "3:00",
+        "confidence": "approximate",
+        "sources": [
+          {
+            "title": "Lawrence Beesley: The Loss of the S.S. Titanic (1912)",
+            "url": "https://www.gutenberg.org/files/6675/6675-h/6675-h.htm",
+            "locator": "Chapter V"
+          }
+        ]
+      },
+      "boats": [
+        {
+          "id": "7",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "318 ft",
+          "seats": 65,
+          "lowered": "0:40",
+          "people": 28,
+          "reported": {
+            "t": "0:45",
+            "people": 27
+          },
+          "rescued": {
+            "t": "6:00",
+            "people": 34
+          },
+          "text": {
+            "de": "Das erste Boot. Viele halten das große Schiff für sicherer als ein Ruderboot in der Nacht. Mehr als die Hälfte der Plätze bleibt leer.",
+            "en": "The first boat. Many think the big ship is safer than a rowing boat in the night. More than half of the seats stay empty."
+          }
+        },
+        {
+          "id": "5",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "284 ft",
+          "seats": 65,
+          "lowered": "0:43",
+          "people": 36,
+          "reported": {
+            "t": "0:55",
+            "people": 41
+          },
+          "rescued": {
+            "t": "6:00",
+            "people": 30
+          },
+          "text": {
+            "de": "Der Reeder Bruce Ismay drängt zur Eile. Nach dem Untergang will der Dritte Offizier Herbert Pitman umkehren und Menschen aus dem Wasser holen. Die anderen im Boot sind dagegen.",
+            "en": "The shipping line’s chairman Bruce Ismay urges them to hurry. After the sinking Third Officer Herbert Pitman wants to turn back and pull people from the water. The others in the boat object."
+          }
+        },
+        {
+          "id": "3",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "250 ft",
+          "seats": 65,
+          "lowered": "0:55",
+          "people": 32,
+          "reported": {
+            "t": "1:00",
+            "people": 50
+          },
+          "rescued": {
+            "t": "7:30",
+            "people": 32
+          },
+          "text": {
+            "de": "Auf dem Weg nach unten bleibt das Boot immer wieder hängen. Der Eisenbahndirektor Charles Hays bringt seine Frau und seine Tochter an Bord. Er selbst bleibt zurück und stirbt.",
+            "en": "On its way down the boat gets stuck again and again. The railway director Charles Hays brings his wife and daughter on board. He himself stays behind and dies."
+          }
+        },
+        {
+          "id": "8",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "318 ft",
+          "seats": 65,
+          "lowered": "1:00",
+          "people": 27,
+          "reported": {
+            "t": "1:10",
+            "people": 39
+          },
+          "rescued": {
+            "t": "7:30",
+            "people": 27
+          },
+          "text": {
+            "de": "Ida Straus soll einsteigen und bleibt bei ihrem Mann Isidor. Beide sterben. Die Gräfin von Rothes steuert das Boot auf ein Licht am Horizont zu, das niemand erreicht.",
+            "en": "Ida Straus is asked to get in and stays with her husband Isidor. Both die. The Countess of Rothes steers the boat towards a light on the horizon that nobody ever reaches."
+          }
+        },
+        {
+          "id": "1",
+          "kind": "cutter",
+          "side": "starboard",
+          "at": "215 ft",
+          "seats": 40,
+          "lowered": "1:05",
+          "people": 12,
+          "reported": {
+            "t": "1:10",
+            "people": 12
+          },
+          "rescued": {
+            "people": 12
+          },
+          "text": {
+            "de": "Zwölf Menschen in einem Boot für vierzig, sieben davon gehören zur Besatzung. Nach dem Untergang kehrt es nicht um.",
+            "en": "Twelve people in a boat for forty, seven of them crew. After the sinking it does not turn back."
+          }
+        },
+        {
+          "id": "6",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "284 ft",
+          "seats": 65,
+          "lowered": "1:10",
+          "people": 23,
+          "reported": {
+            "t": "0:55",
+            "people": 28
+          },
+          "rescued": {
+            "t": "8:00",
+            "people": 24
+          },
+          "text": {
+            "de": "Ein Seemann setzt Margaret Brown ins Boot, sie selbst wollte bleiben. Nach dem Untergang verlangen sie und andere, dass das Boot umkehrt. Der Rudergänger Robert Hichens weigert sich.",
+            "en": "A sailor puts Margaret Brown into the boat, she herself wanted to stay. After the sinking she and others demand that the boat turn back. Quartermaster Robert Hichens refuses."
+          }
+        },
+        {
+          "id": "16",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "662 ft",
+          "seats": 65,
+          "lowered": "1:20",
+          "people": 53,
+          "reported": {
+            "t": "1:35",
+            "people": 56
+          },
+          "rescued": {
+            "people": 52
+          },
+          "text": {
+            "de": "Vor allem Frauen und Kinder aus der zweiten und dritten Klasse. Die Stewardess Violet Jessop ist dabei. Vier Jahre später überlebt sie auch den Untergang des Schwesterschiffs Britannic.",
+            "en": "Mostly women and children from second and third class. The stewardess Violet Jessop is among them. Four years later she also survives the sinking of the sister ship Britannic."
+          }
+        },
+        {
+          "id": "14",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "628 ft",
+          "seats": 65,
+          "lowered": "1:25",
+          "people": 40,
+          "reported": {
+            "t": "1:30",
+            "people": 63
+          },
+          "rescued": {
+            "t": "7:15",
+            "people": 25
+          },
+          "text": {
+            "de": "Männer versuchen hineinzuspringen. Der Fünfte Offizier Harold Lowe schießt dreimal zur Warnung an der Bordwand entlang. Mit diesem Boot kehrt er später um.",
+            "en": "Men try to jump in. Fifth Officer Harold Lowe fires three warning shots along the side of the ship. Later he turns back with this boat."
+          }
+        },
+        {
+          "id": "12",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "594 ft",
+          "seats": 65,
+          "lowered": "1:30",
+          "people": 42,
+          "reported": {
+            "t": "1:25",
+            "people": 42
+          },
+          "rescued": {
+            "t": "8:15",
+            "people": 69
+          },
+          "text": {
+            "de": "In der Nacht nimmt es Menschen aus anderen Booten auf und viele von denen, die auf dem gekenterten Boot B stehen. Als letztes Boot erreicht es die Carpathia, völlig überladen.",
+            "en": "During the night it takes in people from other boats and many of those who stand on the capsized boat B. It is the last boat to reach the Carpathia, heavily overloaded."
+          }
+        },
+        {
+          "id": "9",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "560 ft",
+          "seats": 65,
+          "lowered": "1:32",
+          "people": 40,
+          "reported": {
+            "t": "1:20",
+            "people": 56
+          },
+          "rescued": {
+            "t": "6:15",
+            "people": 40
+          },
+          "text": {
+            "de": "Kate Buss und Marion Wright steigen ein. Ihre beiden Begleiter dürfen nicht mit, obwohl noch Plätze frei sind. Beide Männer sterben.",
+            "en": "Kate Buss and Marion Wright get in. The two men with them are not allowed to, although there are seats left. Both men die."
+          }
+        },
+        {
+          "id": "11",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "594 ft",
+          "seats": 65,
+          "lowered": "1:35",
+          "people": 50,
+          "reported": {
+            "t": "1:25",
+            "people": 70
+          },
+          "rescued": {
+            "t": "7:00",
+            "people": 50
+          },
+          "text": {
+            "de": "Edith Rosenbaum hat ein Spielzeugschwein dabei, in dem eine Spieluhr steckt. Mit seiner Musik lenkt sie in der Nacht die Kinder ab.",
+            "en": "Edith Rosenbaum has a toy pig with her that has a music box inside. During the night she distracts the children with its tune."
+          }
+        },
+        {
+          "id": "13",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "628 ft",
+          "seats": 65,
+          "lowered": "1:37",
+          "people": 55,
+          "reported": {
+            "t": "1:35",
+            "people": 64
+          },
+          "rescued": {
+            "people": 55
+          },
+          "text": {
+            "de": "Wasser schießt aus der Bordwand und drückt das Boot unter Boot 15, das gerade herunterkommt. Erst im letzten Moment hält man es an. Der Lehrer Lawrence Beesley sitzt darin. Er schreibt später ein Buch über die Nacht.",
+            "en": "Water shoots out of the ship’s side and pushes the boat under boat 15, which is just coming down. It is stopped at the last moment. The teacher Lawrence Beesley sits in it. Later he writes a book about the night."
+          }
+        },
+        {
+          "id": "15",
+          "kind": "lifeboat",
+          "side": "starboard",
+          "at": "662 ft",
+          "seats": 65,
+          "lowered": "1:38",
+          "people": 68,
+          "reported": {
+            "t": "1:35",
+            "people": 70
+          },
+          "rescued": {
+            "t": "7:30",
+            "people": 68
+          },
+          "text": {
+            "de": "Das vollste Boot. Selma Asplund sitzt mit zwei ihrer Kinder darin. Ihr Mann und drei weitere Söhne bleiben zurück und sterben.",
+            "en": "The fullest boat. Selma Asplund sits in it with two of her children. Her husband and three more sons stay behind and die."
+          }
+        },
+        {
+          "id": "2",
+          "kind": "cutter",
+          "side": "port",
+          "at": "215 ft",
+          "seats": 40,
+          "lowered": "1:42",
+          "people": 17,
+          "reported": {
+            "t": "1:45",
+            "people": 26
+          },
+          "rescued": {
+            "t": "4:10",
+            "people": 17
+          },
+          "text": {
+            "de": "Der Vierte Offizier Joseph Boxhall hat grüne Leuchtfackeln dabei. An ihrem Licht findet die Carpathia die Boote. Mehr als zwanzig Plätze sind frei.",
+            "en": "Fourth Officer Joseph Boxhall has green flares with him. Their light leads the Carpathia to the boats. More than twenty seats are free."
+          }
+        },
+        {
+          "id": "10",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "560 ft",
+          "seats": 65,
+          "lowered": "1:50",
+          "people": 57,
+          "reported": {
+            "t": "1:20",
+            "people": 55
+          },
+          "rescued": {
+            "people": 55
+          },
+          "text": {
+            "de": "Das Schiff neigt sich nach Backbord, zwischen Deck und Boot klafft fast ein Meter. Eine Frau rutscht beim Einsteigen in den Spalt und wird am Fuß festgehalten. Im Boot ist auch Millvina Dean, die jüngste Reisende an Bord.",
+            "en": "The ship leans to port, and there is a gap of almost a metre between deck and boat. A woman slips into it while getting in and is caught by the foot. Millvina Dean is in the boat too, the youngest passenger on board."
+          }
+        },
+        {
+          "id": "4",
+          "kind": "lifeboat",
+          "side": "port",
+          "at": "250 ft",
+          "seats": 65,
+          "lowered": "1:50",
+          "people": 30,
+          "reported": {
+            "t": "1:55",
+            "people": 40
+          },
+          "rescued": {
+            "t": "8:00",
+            "people": 60
+          },
+          "text": {
+            "de": "John Jacob Astor fragt, ob er seine schwangere Frau begleiten darf. Der Zweite Offizier Charles Lightoller lehnt ab. Das Boot bleibt in der Nähe und zieht später Menschen aus dem Wasser.",
+            "en": "John Jacob Astor asks whether he may join his pregnant wife. Second Officer Charles Lightoller refuses. The boat stays close and later pulls people from the water."
+          }
+        },
+        {
+          "id": "c",
+          "kind": "collapsible",
+          "side": "starboard",
+          "at": "215 ft",
+          "seats": 47,
+          "lowered": "2:00",
+          "people": 43,
+          "reported": {
+            "t": "1:40",
+            "people": 71
+          },
+          "rescued": {
+            "t": "5:45",
+            "people": 43
+          },
+          "text": {
+            "de": "Der Reeder Bruce Ismay steigt ein. Zeitungen nennen ihn später dafür einen Feigling. Das Boot schrammt auf dem Weg nach unten an der Bordwand entlang.",
+            "en": "The shipping line’s chairman Bruce Ismay gets in. Newspapers later call him a coward for it. On its way down the boat scrapes along the side of the ship."
+          }
+        },
+        {
+          "id": "d",
+          "kind": "collapsible",
+          "side": "port",
+          "at": "215 ft",
+          "seats": 47,
+          "lowered": "2:05",
+          "people": 20,
+          "reported": {
+            "t": "2:05",
+            "people": 44
+          },
+          "rescued": {
+            "t": "7:15",
+            "people": 35
+          },
+          "text": {
+            "de": "Das letzte Boot, das noch an Seilen ins Wasser kommt. Michel Navratil gibt seine beiden kleinen Söhne hinein. Edith Evans lässt einer anderen Frau den Vortritt. Beide sterben.",
+            "en": "The last boat to reach the water on its ropes. Michel Navratil hands in his two little sons. Edith Evans lets another woman go first. Both die."
+          }
+        },
+        {
+          "id": "a",
+          "kind": "collapsible",
+          "side": "starboard",
+          "at": "240 ft",
+          "seats": 47,
+          "lowered": "2:15",
+          "washed": true,
+          "people": 13,
+          "text": {
+            "de": "Das Wasser spült es vom Deck, bevor es fertig ist. Es treibt halb voll Wasser. Viele, die sich hineinretten, erfrieren in der Nacht. Etwa 13 Menschen leben noch, als Lowe sie findet.",
+            "en": "The water washes it off the deck before it is ready. It floats half full of water. Many who climb in die of cold in the night. About 13 people are still alive when Lowe finds them."
+          }
+        },
+        {
+          "id": "b",
+          "kind": "collapsible",
+          "side": "port",
+          "at": "240 ft",
+          "seats": 47,
+          "lowered": "2:15",
+          "washed": true,
+          "people": 28,
+          "text": {
+            "de": "Es treibt mit dem Kiel nach oben im Wasser. Männer stehen die ganze Nacht darauf, unter ihnen Lightoller und der Funker Harold Bride. Etwa 28 überleben.",
+            "en": "It floats upside down. Men stand on it all night, among them Lightoller and the wireless operator Harold Bride. About 28 survive."
+          }
+        }
+      ],
+      "moves": [
+        {
+          "t": "2:25",
+          "to": "4",
+          "people": 8,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:30",
+          "to": "d",
+          "people": 3,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:35",
+          "from": "5",
+          "to": "7",
+          "people": 6,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:40",
+          "from": "16",
+          "to": "6",
+          "people": 1,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:42",
+          "from": "10",
+          "to": "14",
+          "people": 2,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:45",
+          "from": "14",
+          "to": "4",
+          "people": 10,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:46",
+          "from": "14",
+          "to": "12",
+          "people": 11,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "2:47",
+          "from": "14",
+          "to": "d",
+          "people": 12,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "3:05",
+          "to": "14",
+          "people": 3,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "5:30",
+          "from": "a",
+          "to": "14",
+          "people": 13,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "6:30",
+          "from": "b",
+          "to": "4",
+          "people": 12,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        },
+        {
+          "t": "6:35",
+          "from": "b",
+          "to": "12",
+          "people": 16,
+          "confidence": "approximate",
+          "sources": [
+            {
+              "source": "titanic-lifeboat-occupancy",
+              "locator": "Page 17, table of the totals"
+            }
+          ]
+        }
+      ],
+      "rescue": {
+        "name": {
+          "de": "Carpathia",
+          "en": "Carpathia"
+        },
+        "form": "carpathia",
+        "length": "558 ft",
+        "breadth": "64.25 ft",
+        "t": "4:05",
+        "from": 128,
+        "flare": "2:40",
+        "sources": [
+          {
+            "source": "british-inquiry-titanic",
+            "locator": "The rescue by the steamship Carpathia"
+          },
+          {
+            "title": "British Wreck Commissioner’s Inquiry, day 28: testimony of Arthur Rostron",
+            "url": "https://www.titanicinquiry.org/BOTInq/BOTInq28Rostron01.php"
+          },
+          {
+            "title": "Wikipedia (en): RMS Carpathia",
+            "url": "https://en.wikipedia.org/wiki/RMS_Carpathia"
+          }
+        ]
+      },
+      "phases": [
+        {
+          "t": "23:30",
+          "what": "voyage",
+          "name": {
+            "de": "Volle Fahrt",
+            "en": "Full speed"
+          }
+        },
+        {
+          "t": "23:39:20",
+          "what": "collision",
+          "name": {
+            "de": "Der Eisberg",
+            "en": "The iceberg"
+          }
+        },
+        {
+          "t": "23:40:45",
+          "what": "waiting",
+          "name": {
+            "de": "Das Schiff liegt still",
+            "en": "The ship lies still"
+          }
+        },
+        {
+          "t": "0:38",
+          "what": "boats",
+          "name": {
+            "de": "Die ersten Boote",
+            "en": "The first boats"
+          }
+        },
+        {
+          "t": "1:18",
+          "what": "last-boats",
+          "name": {
+            "de": "Die Zeit wird knapp",
+            "en": "Time is running out"
+          }
+        },
+        {
+          "t": "2:10",
+          "what": "end",
+          "name": {
+            "de": "Der Untergang",
+            "en": "The sinking"
+          }
+        },
+        {
+          "t": "2:20:20",
+          "what": "adrift",
+          "name": {
+            "de": "Allein auf dem Meer",
+            "en": "Alone on the sea"
+          }
+        },
+        {
+          "t": "3:50",
+          "what": "rescue",
+          "name": {
+            "de": "Die Carpathia",
+            "en": "The Carpathia"
+          }
+        }
+      ],
+      "log": [
+        {
+          "t": "23:39:23",
+          "text": {
+            "de": "Der Ausguck läutet dreimal: Eisberg direkt voraus.",
+            "en": "The lookout rings three times: iceberg right ahead."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "Description of the damage: the collision"
+            }
+          ]
+        },
+        {
+          "t": "23:40",
+          "text": {
+            "de": "Der Eisberg schrammt an der rechten Seite entlang. Sechs Abteilungen schlagen leck.",
+            "en": "The iceberg scrapes along the right-hand side. Six compartments spring a leak."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "Description of the damage"
+            }
+          ]
+        },
+        {
+          "t": "23:50",
+          "text": {
+            "de": "Zehn Minuten später steht das Wasser im Bug vier Meter über dem Kiel.",
+            "en": "Ten minutes later the water in the bow stands four metres above the keel."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "Extent of the damage"
+            }
+          ]
+        },
+        {
+          "t": "0:05",
+          "text": {
+            "de": "Der Kapitän lässt die Boote klarmachen. Sie haben 1.178 Plätze. An Bord sind 2.208 Menschen.",
+            "en": "The captain has the boats made ready. They have 1,178 seats. There are 2,208 people on board."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The Titanic’s boats"
+            }
+          ]
+        },
+        {
+          "t": "0:15",
+          "text": {
+            "de": "Der erste Notruf geht hinaus.",
+            "en": "The first distress call goes out."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The rescue: messages"
+            }
+          ]
+        },
+        {
+          "t": "0:35",
+          "text": {
+            "de": "Die Carpathia meldet, dass sie kommt. Sie ist 58 Seemeilen entfernt.",
+            "en": "The Carpathia reports that she is coming. She is 58 nautical miles away."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The rescue by the steamship Carpathia"
+            }
+          ]
+        },
+        {
+          "t": "0:47",
+          "text": {
+            "de": "Die erste von acht Raketen. Auf dem Dampfer Californian sieht man sie, aber niemand weckt den Funker.",
+            "en": "The first of eight rockets. On the steamer Californian they are seen, but nobody wakes the wireless operator."
+          },
+          "sources": [
+            {
+              "source": "titanic-launch-times-2026"
+            },
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The circumstances in connection with the Californian"
+            }
+          ]
+        },
+        {
+          "t": "1:45",
+          "text": {
+            "de": "Das Meer erreicht das vordere Deck.",
+            "en": "The sea reaches the fore deck."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The sinking of the ship"
+            }
+          ]
+        },
+        {
+          "t": "2:15",
+          "text": {
+            "de": "Die Brücke taucht unter. Eine Welle läuft über das Deck.",
+            "en": "The bridge goes under. A wave runs along the deck."
+          },
+          "sources": [
+            {
+              "source": "titanic-launch-times-2026"
+            },
+            {
+              "title": "Wikipedia (en): Sinking of the Titanic",
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+            }
+          ]
+        },
+        {
+          "t": "2:16",
+          "text": {
+            "de": "Der vordere Schornstein stürzt ins Wasser.",
+            "en": "The forward funnel falls into the water."
+          }
+        },
+        {
+          "t": "2:17:50",
+          "text": {
+            "de": "Die Lichter blitzen noch einmal auf und verlöschen.",
+            "en": "The lights flash once more and go out."
+          }
+        },
+        {
+          "t": "2:18",
+          "text": {
+            "de": "Das Schiff bricht auseinander.",
+            "en": "The ship breaks in two."
+          }
+        },
+        {
+          "t": "2:20",
+          "text": {
+            "de": "Das Heck versinkt. Etwa 1.500 Menschen sind im Wasser oder im Schiff.",
+            "en": "The stern goes under. About 1,500 people are in the water or in the ship."
+          }
+        },
+        {
+          "t": "3:00",
+          "text": {
+            "de": "Die letzten Rufe verstummen. Boot 14 kehrt um und findet vier Lebende. Einer von ihnen stirbt.",
+            "en": "The last cries fall silent. Boat 14 turns back and finds four people alive. One of them dies."
+          },
+          "sources": [
+            {
+              "title": "British Wreck Commissioner’s Inquiry, day 13: testimony of Harold Lowe",
+              "url": "https://www.titanicinquiry.org/BOTInq/BOTInq13Lowe01.php",
+              "locator": "Questions 15862 to 15880"
+            }
+          ]
+        },
+        {
+          "t": "4:10",
+          "text": {
+            "de": "Die Carpathia nimmt das erste Boot auf. Es ist Boot 2.",
+            "en": "The Carpathia takes in the first boat. It is boat 2."
+          },
+          "sources": [
+            {
+              "source": "british-inquiry-titanic",
+              "locator": "The rescue by the steamship Carpathia"
+            }
+          ]
+        },
+        {
+          "t": "8:15",
+          "text": {
+            "de": "Boot 12 erreicht als letztes das Schiff. 712 Menschen sind gerettet, 1.496 sind tot.",
+            "en": "Boat 12 is the last to reach the ship. 712 people are saved, 1,496 are dead."
+          },
+          "sources": [
+            {
+              "title": "Wikipedia (en): Lifeboats of the Titanic",
+              "url": "https://en.wikipedia.org/wiki/Lifeboats_of_the_Titanic"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

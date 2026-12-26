@@ -34,6 +34,7 @@ import { takes } from '../voice/takes.ts';
 import { buildBasemap } from './basemap.ts';
 import { buildFront, chapterOf, winsBack } from './front.ts';
 import { buildScene } from './scene.ts';
+import { buildSinking } from './sinking.ts';
 import { buildTerritories, type TerritoryBuild, type TerritoryRow } from './territories.ts';
 import { buildVoyage } from './voyage.ts';
 
@@ -68,7 +69,7 @@ export async function build(): Promise<boolean> {
     end: Instant | null,
   ) {
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
-    const json = type === 'basemap' || type === 'scene' || type === 'voyage';
+    const json = type === 'basemap' || type === 'scene' || type === 'voyage' || type === 'sinking';
     const name = `${id}.${hash}.${json ? 'json' : 'apk'}`;
     const file = path.join(target, 'assets', name);
     // Compression at this level is slow and its result only depends on the content.
@@ -154,6 +155,14 @@ export async function build(): Promise<boolean> {
     const bytes = new TextEncoder().encode(JSON.stringify(file));
     jobs.push(
       emit(`voyage-${file.record.replace(':', '-')}`, 'voyage', bytes, file.start, file.end),
+    );
+  }
+  for (const loaded of atlas.records) {
+    if (loaded.record.components['x-sinking'] === undefined) continue;
+    const file = buildSinking(loaded);
+    const bytes = new TextEncoder().encode(JSON.stringify(file));
+    jobs.push(
+      emit(`sinking-${file.record.replace(':', '-')}`, 'sinking', bytes, file.start, file.end),
     );
   }
   for (const dataset of atlas.datasets) {
