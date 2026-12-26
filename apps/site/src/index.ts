@@ -22,9 +22,12 @@ import { storyList, storyPage } from './pages/story.ts';
 import { topicList, topicPage } from './pages/topic.ts';
 import { FIRST_YEAR, LAST_YEAR, yearList, yearPage } from './pages/year.ts';
 import { type Pictures, previewOf } from './photo.ts';
+import { QUARTER_STYLE } from './quarter.ts';
 import { LOCALES } from './text.ts';
 import { readYear, slugToYear, yearToSlug } from './time.ts';
 import { yearsToFind } from './years.ts';
+
+const STYLE = MAP_STYLE + QUARTER_STYLE;
 
 export interface SiteOptions {
   /** The repository, for the documents in it. */
@@ -187,7 +190,7 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
       const page = find(asked.replace(/\.svg$/, '')) ?? find(asked.replace(/\/\d+\.svg$/, ''));
       const draw = page?.maps?.get(asked);
       if (!draw) return c.notFound();
-      return c.body(standalone(draw()), 200, {
+      return c.body(standalone(draw(), STYLE), 200, {
         'Content-Type': 'image/svg+xml',
         'Cache-Control': SHORT,
       });
@@ -289,7 +292,7 @@ class Files {
       const text = Buffer.from(style.bytes)
         .toString('utf8')
         .replace(/url\("?\/site\/([a-z0-9.-]+)"?\)/g, (_, name) => `url(${this.address(name)})`);
-      this.#add('site.css', Buffer.from(text + MAP_STYLE));
+      this.#add('site.css', Buffer.from(text + STYLE));
     }
     const images = path.join(root, 'docs/images');
     if (existsSync(images))

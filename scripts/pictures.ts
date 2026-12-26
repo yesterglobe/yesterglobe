@@ -63,6 +63,15 @@ const TITANIC: Scene = {
   zoom: 4,
   fly: ['event:sinking-of-the-titanic', 9_900],
 };
+/** The first days of September 1854 in Soho, seen towards the pump in Broad Street. */
+const SOHO: Scene = {
+  t: fromCivil(1854, 9, 3) + 0.9,
+  span: 10,
+  center: [-0.1364, 51.5133],
+  zoom: 16.8,
+  pitch: 52,
+  bearing: -28,
+};
 const ROME: Scene = { t: fromCivil(117, 7, 1), center: [18, 34], zoom: 3.1 };
 const POLAND: Scene = {
   t: fromCivil(1939, 9, 14),
@@ -381,6 +390,11 @@ const STORIES = {
     de: ['Acht Tage zum Mond und zurück', 'Apollo 11, Juli 1969'],
     en: ['Eight days to the Moon and back', 'Apollo 11, July 1969'],
   },
+  'cholera-the-pump-in-broad-street': {
+    scene: SOHO,
+    de: ['Die Pumpe in der Broad Street', 'Cholera in London, Spätsommer 1854'],
+    en: ['The pump in Broad Street', 'Cholera in London, late summer 1854'],
+  },
   'titanic-the-night-of-the-titanic': {
     scene: TITANIC,
     de: ['Die Nacht der Titanic', '15. April 1912, Boot für Boot'],
@@ -575,6 +589,14 @@ function cards(): Map<string, Card> {
     title: 'Titanic',
     line: l === 'de' ? 'Von Belfast bis zum Wrack' : 'From Belfast to the wreck',
   }));
+  both('topic-cholera-1854', (l) => ({
+    scene: SOHO,
+    title: l === 'de' ? 'Die Cholera in Soho 1854' : 'The cholera in Soho, 1854',
+    line:
+      l === 'de'
+        ? 'Und wie die Welt sauberes Wasser lernte'
+        : 'And how the world learned about water',
+  }));
   both('topic-holocaust', (l) => ({
     scene: HOLOCAUST,
     title: l === 'de' ? 'Der Holocaust 1933–1945' : 'The Holocaust, 1933–1945',
@@ -651,7 +673,7 @@ async function take(page: Page, scene: Scene, layers: string[] = ['territories',
       for (const name of ['territories', 'fronts', 'marks', 'movements', 'weather'])
         atlas.setLayer(name, on.includes(name) || (name === 'movements' && s.paths === true));
       // Names on the map would be in one language only.
-      for (const id of ['label-sea', 'unit', 'gate', 'landmark'])
+      for (const id of ['label-sea', 'unit', 'gate', 'landmark', 'street-name'])
         atlas.map.setLayoutProperty(id, 'visibility', 'none');
       for (const id of ['label-state', 'town'])
         atlas.map.setLayoutProperty(id, 'visibility', s.names ? 'visible' : 'none');

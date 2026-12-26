@@ -2,6 +2,7 @@ import { useCallback } from 'react';
 import { gateClock } from '../engine/labels.ts';
 import { useAtlas, useLocale, useValue } from './context.ts';
 import { Icon } from './icons.tsx';
+import { Outbreak } from './Outbreak.tsx';
 import { when } from './time.ts';
 
 /** What is going on right now, for everyone who does not want to search the map for it. */
@@ -12,6 +13,7 @@ export function Now() {
   const selection = useValue(atlas.selection);
   const staged = useValue(atlas.staged);
   const gates = useValue(atlas.gates);
+  const outbreak = useValue(atlas.outbreak);
   const { start, end } = useValue(atlas.window);
   // The names on the map keep clear of this list, wherever it ends.
   const cover = useCallback(
@@ -30,7 +32,8 @@ export function Now() {
     },
     [atlas],
   );
-  if (staged) {
+  if (outbreak) return <Outbreak file={outbreak} cover={cover} />;
+  if (staged && gates.length > 0) {
     const busy = gates.filter(({ state }) => state !== 'closed');
     return (
       <section className="now" aria-label={t.crossings}>

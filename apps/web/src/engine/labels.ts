@@ -113,3 +113,18 @@ export function gateClock(
   const clock = `${about}${two(hour)}:${two(minute)}`;
   return now - since < 0.6 ? clock : `${date}, ${clock}`;
 }
+
+/** How many of a house and of its street fell ill and died. */
+export function houseDetail({ dead, of: street }: HouseCount, locale: Locale): string {
+  const people = street?.people?.toLocaleString(locale === 'de' ? 'de-DE' : 'en-GB');
+  if (locale === 'de') {
+    const all = people ? ` von ${people} Menschen` : '';
+    return `${dead} Tote in diesem Haus${street ? `, ${street.dead}${all} in der Straße` : ''}`;
+  }
+  const all = people ? ` of ${people} people` : '';
+  return `${dead} dead in this house${street ? `, ${street.dead}${all} in the street` : ''}`;
+}
+export interface HouseCount {
+  dead: number;
+  of: { people: number | null; dead: number } | undefined;
+}

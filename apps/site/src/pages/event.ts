@@ -42,6 +42,16 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
   if (narrative?.significance) body.push(plain(tr(narrative.significance, locale)));
   if (narrative?.note) body.push(`> ${plain(tr(narrative.note, locale))}`);
 
+  if (centre) {
+    const src = `${path}/1.svg`;
+    const view = { centre, reach: 0.42 };
+    const quarter = library.quarter(src, record, view, null, locale, t.houses);
+    if (quarter) {
+      maps.set(src, quarter.draw);
+      body.push(`![${plain(t.houses)}](${src} "${t.stroke} ${quarter.note}")`);
+    }
+  }
+
   const picture = media?.find((m) => m.type === 'image');
   if (picture) {
     const credit = `${t.photo}: ${picture.credit}, ${picture.license}`.replace(/"/g, "'");

@@ -72,7 +72,16 @@ const SPLIT = 4.4;
 const COARSE = 10.7;
 
 /** Layers with names that step back where the interface has text of its own. */
-export const NAMES = ['label-people', 'label-state', 'landmark', 'town', 'unit', 'gate', 'mark'];
+export const NAMES = [
+  'label-people',
+  'label-state',
+  'street-name',
+  'landmark',
+  'town',
+  'unit',
+  'gate',
+  'mark',
+];
 const COVERED: ExpressionSpecification = ['boolean', ['feature-state', 'covered'], false];
 const unlessCovered = (opacity: number): ExpressionSpecification => ['case', COVERED, 0, opacity];
 
@@ -250,6 +259,30 @@ function layers(c: Colors): LayerSpecification[] {
       },
     },
     {
+      id: 'street-name',
+      type: 'symbol',
+      source: 'ground',
+      minzoom: 15,
+      filter: ['all', ['==', ['get', 'what'], 'street'], ['has', 'name']],
+      layout: {
+        'symbol-placement': 'line',
+        'symbol-spacing': 420,
+        'text-field': ['get', 'name'],
+        'text-font': [`${SANS} Medium`, SANS],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 15, 9.5, 17.5, 13],
+        'text-letter-spacing': 0.04,
+        'text-max-angle': 28,
+        'text-pitch-alignment': 'viewport',
+        'symbol-sort-key': ['-', ['coalesce', ['get', 'width'], 0]],
+      },
+      paint: {
+        'text-color': 'rgba(214, 219, 224, 0.92)',
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], 15, 0, 15.6, unlessCovered(0.8)],
+        'text-halo-color': 'rgba(8, 11, 15, 0.8)',
+        'text-halo-width': 1.2,
+      },
+    },
+    {
       id: 'landmark',
       type: 'symbol',
       source: 'landmarks',
@@ -260,9 +293,11 @@ function layers(c: Colors): LayerSpecification[] {
         'text-size': ['interpolate', ['linear'], ['zoom'], 11, 11.5, 14, 15],
         'text-max-width': 8,
         'text-padding': 3,
+        'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'],
+        'text-radial-offset': 0.9,
       },
       paint: {
-        'text-color': c.ink,
+        'text-color': placeInk(c),
         'text-opacity': unlessCovered(0.9),
         'text-halo-color': 'rgba(8, 11, 15, 0.85)',
         'text-halo-width': 1.5,
@@ -393,6 +428,11 @@ function layers(c: Colors): LayerSpecification[] {
       layout: { 'icon-image': 'room', 'icon-allow-overlap': true, 'icon-padding': 0 },
     },
   ];
+}
+
+/** Wells and clues of an outbreak have the colours of what is drawn there. */
+function placeInk(c: Colors): ExpressionSpecification {
+  return ['match', ['get', 'tone'], 'well', '#8fd9ff', 'clue', '#ffe2b0', c.ink];
 }
 
 /** Streets, water and walls of a scene. Invisible until there is one, see `paintGround`. */
@@ -574,6 +614,7 @@ export function paintEra(map: MapLibre, c: Colors): void {
   for (const id of ['river', 'river-high']) map.setPaintProperty(id, 'line-color', c.river);
   for (const id of ['coast-low', 'coast-high']) map.setPaintProperty(id, 'line-color', c.coast);
   map.setPaintProperty('label-sea', 'text-color', mixCss(c.river, c.coast, 0.45));
-  for (const id of ['label-people', 'label-state', 'landmark', 'town'])
+  map.setPaintProperty('landmark', 'text-color', placeInk(c));
+  for (const id of ['label-people', 'label-state', 'town'])
     map.setPaintProperty(id, 'text-color', c.ink);
 }

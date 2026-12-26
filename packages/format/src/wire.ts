@@ -49,6 +49,8 @@ export interface AssetInfo {
   bytes: number;
   start: Instant | null;
   end: Instant | null;
+  /** Of a scene: levels of zoom that a story about it adds to its views. */
+  closer?: number;
 }
 
 export interface Manifest {

@@ -67,6 +67,7 @@ export async function build(): Promise<boolean> {
     bytes: Uint8Array,
     start: Instant | null,
     end: Instant | null,
+    more: Pick<AssetInfo, 'closer'> = {},
   ) {
     const hash = createHash('sha256').update(bytes).digest('hex').slice(0, 16);
     const json = type === 'basemap' || type === 'scene' || type === 'voyage' || type === 'sinking';
@@ -91,7 +92,15 @@ export async function build(): Promise<boolean> {
       mime: json ? 'application/geo+json' : 'application/octet-stream',
       packed: true,
     });
-    assets.push({ id, type, url: `/v1/assets/${name}`, bytes: packed.byteLength, start, end });
+    assets.push({
+      id,
+      type,
+      url: `/v1/assets/${name}`,
+      bytes: packed.byteLength,
+      start,
+      end,
+      ...more,
+    });
     console.log(`${id.padEnd(26)} ${(packed.byteLength / 1024).toFixed(0).padStart(6)} KB`);
   }
 
@@ -135,7 +144,8 @@ export async function build(): Promise<boolean> {
     const file = await buildScene(loaded);
     const bytes = new TextEncoder().encode(JSON.stringify(file));
     const id = `scene-${file.record.replace(':', '-')}`;
-    jobs.push(emit(id, 'scene', bytes, file.start, file.end));
+    const { closer } = file.scene;
+    jobs.push(emit(id, 'scene', bytes, file.start, file.end, closer > 0 ? { closer } : {}));
   }
   /** Copies a picture and tells its address. A picture is compressed already. */
   const publish = async (file: string) => {

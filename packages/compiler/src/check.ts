@@ -159,9 +159,11 @@ export function check(atlas: Atlas): boolean {
   return errors.length === 0;
 }
 
-/** Nobody walks through a gate before it opens. */
-function ordered({ gates, crowds }: Scene): string[] {
+/** Nobody walks through a gate before it opens, and an outbreak has one well to ask about. */
+function ordered({ gates, crowds, outbreak }: Scene): string[] {
   const problems: string[] = [];
+  if (outbreak && outbreak.wells.filter(({ suspect }) => suspect).length !== 1)
+    problems.push('x-scene: exactly one well of an outbreak is the suspect');
   for (const { name, checked, opened, passed } of gates) {
     const from = parseDate((checked ?? opened).t).earliest;
     if (from > parseDate(opened.t).earliest)

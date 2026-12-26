@@ -1,0 +1,656 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:broad-street-cholera-outbreak",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Cholera in der Broad Street",
+    "en": "Cholera in Broad Street"
+  },
+  "summary": {
+    "de": "In Soho, mitten in London, sterben in wenigen Wochen mehr als 600 Menschen an der Cholera. Der Arzt John Snow findet, was sie verbindet: das Wasser einer einzigen Pumpe.",
+    "en": "In Soho, in the middle of London, more than 600 people die of cholera within a few weeks. The doctor John Snow finds what connects them: the water of a single pump."
+  },
+  "time": {
+    "start": "1854-08-31",
+    "end": "1854-09-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2035019",
+    "wikipedia": {
+      "en": "1854 Broad Street cholera outbreak"
+    }
+  },
+  "sources": [
+    {
+      "source": "snow-cholera-1855",
+      "locator": "The cholera near Golden Square, pp. 38–55"
+    },
+    {
+      "source": "st-james-cholera-report-1855",
+      "locator": "Report of the Committee, pp. 15–97; Dr. Snow’s Report, pp. 97–120; Rev. H. Whitehead’s Report, pp. 120–167; Mr. York’s Report, pp. 170–174; Appendix B"
+    },
+    {
+      "title": "The John Snow Archive and Research Companion: Dr. Snow’s Report (July 1855)",
+      "url": "https://johnsnow.matrix.msu.edu/work.php/id=15-78-55/"
+    },
+    {
+      "title": "Wikipedia (en): 1854 Broad Street cholera outbreak",
+      "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+    },
+    {
+      "title": "Wikipedia (en): John Snow",
+      "url": "https://en.wikipedia.org/wiki/John_Snow"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.13667, 51.51331],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "In der Nacht auf den 1. September 1854 bricht in Soho die Cholera aus, so heftig wie wohl nie zuvor in England. Nach sechs Tagen sind drei Viertel der Bewohner aus den schlimmsten Straßen geflohen.\n\nDie meisten Ärzte glauben, die Krankheit komme aus schlechter Luft. John Snow vermutet seit Jahren das Trinkwasser. Er lässt sich die Namen von 83 Toten geben und fragt in ihren Häusern nach. 73 von ihnen lebten nahe der Pumpe in der Broad Street. Mindestens 61 hatten daraus getrunken.\n\nEine Witwe bei Hampstead, weit weg von Soho, ließ sich das Wasser jeden Tag bringen, weil es ihr schmeckte. Auch sie starb, und ihre Nichte dazu. In ihrer Gegend gab es sonst keine Cholera.\n\nAm 8. September wird der Griff der Pumpe abgenommen. Da ließ die Seuche schon nach. Ob der Griff noch Leben rettete, kann niemand sagen, schreibt Snow selbst.\n\nEin Komitee der Gemeinde kommt 1855 einstimmig zu dem Schluss, dass der Ausbruch vom Wasser dieses Brunnens kam. Das Gesundheitsamt des Landes glaubt weiter an die schlechte Luft.",
+        "en": "In the night to 1 September 1854 cholera breaks out in Soho, probably worse than ever before in England. After six days three quarters of the people have fled from the worst streets.\n\nMost doctors believe that the disease comes from bad air. John Snow has suspected the drinking water for years. He asks for the names of 83 of the dead and makes inquiries at their houses. 73 of them lived near the pump in Broad Street. At least 61 had drunk from it.\n\nA widow near Hampstead, far away from Soho, had the water brought to her every day because she liked it. She died too, and so did her niece. There was no other cholera where she lived.\n\nOn 8 September the handle of the pump is removed. By then the outbreak was already fading. Whether the handle still saved lives nobody can tell, Snow writes himself.\n\nIn 1855 a committee of the parish comes to the unanimous conclusion that the outbreak came from the water of this well. The country’s Board of Health goes on believing in bad air."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 616,
+        "high": 703,
+        "sources": [
+          {
+            "source": "st-james-cholera-report-1855",
+            "locator": "Appendix B"
+          }
+        ],
+        "note": {
+          "de": "616 zählte Snow, 703 später das Komitee der Gemeinde. Beide Gebiete sind nicht genau gleich.",
+          "en": "Snow counted 616, the committee of the parish later 703. The two areas are not quite the same."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Snow-cholera-map-1.jpg",
+        "caption": {
+          "de": "Die Karte von John Snow, Dezember 1854. Jeder schwarze Strich ist ein Mensch, der starb.",
+          "en": "John Snow’s map, December 1854. Every black bar is a person who died."
+        },
+        "credit": "John Snow",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Portrait of John Snow by Thomas Jones Barker.jpg",
+        "caption": {
+          "de": "John Snow, gemalt 1847.",
+          "en": "John Snow, painted in 1847."
+        },
+        "credit": "Thomas Jones Barker",
+        "license": "Public domain"
+      }
+    ],
+    "x-scene": {
+      "time": {
+        "start": "1854-08-19",
+        "end": "1855-05-31"
+      },
+      "ground": "ground.geojson",
+      "closer": 3,
+      "outbreak": {
+        "houses": "houses.json",
+        "streets": "streets.json",
+        "wells": [
+          {
+            "id": "broad-street",
+            "name": {
+              "de": "Pumpe Broad Street",
+              "en": "Broad Street pump"
+            },
+            "at": [-0.136672, 51.513312],
+            "suspect": true,
+            "closed": {
+              "t": "1854-09-08",
+              "sources": [
+                {
+                  "source": "st-james-cholera-report-1855",
+                  "locator": "Dr. Snow’s Report, p. 102"
+                }
+              ]
+            }
+          },
+          {
+            "id": "little-marlborough-street",
+            "name": {
+              "de": "Little Marlborough Street",
+              "en": "Little Marlborough Street"
+            },
+            "at": [-0.139525, 51.513857]
+          },
+          {
+            "id": "marlborough-mews",
+            "name": {
+              "de": "Marlborough Mews",
+              "en": "Marlborough Mews"
+            },
+            "at": [-0.139628, 51.5149]
+          },
+          {
+            "id": "oxford-market",
+            "name": {
+              "de": "Oxford Market",
+              "en": "Oxford Market"
+            },
+            "at": [-0.139634, 51.516365]
+          },
+          {
+            "id": "castle-street",
+            "name": {
+              "de": "Castle Street",
+              "en": "Castle Street"
+            },
+            "at": [-0.137773, 51.516654]
+          },
+          {
+            "id": "berners-street",
+            "name": {
+              "de": "Berners Street",
+              "en": "Berners Street"
+            },
+            "at": [-0.135892, 51.516097]
+          },
+          {
+            "id": "newman-street",
+            "name": {
+              "de": "Newman Street",
+              "en": "Newman Street"
+            },
+            "at": [-0.134708, 51.516289]
+          },
+          {
+            "id": "dean-street",
+            "name": {
+              "de": "Dean Street",
+              "en": "Dean Street"
+            },
+            "at": [-0.131597, 51.51233]
+          },
+          {
+            "id": "rupert-street",
+            "name": {
+              "de": "Rupert Street",
+              "en": "Rupert Street"
+            },
+            "at": [-0.133563, 51.51211]
+          },
+          {
+            "id": "bridle-lane",
+            "name": {
+              "de": "Bridle Lane",
+              "en": "Bridle Lane"
+            },
+            "at": [-0.135897, 51.511504]
+          },
+          {
+            "id": "warwick-street",
+            "name": {
+              "de": "Warwick Street",
+              "en": "Warwick Street"
+            },
+            "at": [-0.138172, 51.511272]
+          },
+          {
+            "id": "tichborne-street",
+            "name": {
+              "de": "Tichborne Street",
+              "en": "Tichborne Street"
+            },
+            "at": [-0.133963, 51.510057]
+          },
+          {
+            "id": "vigo-street",
+            "name": {
+              "de": "Vigo Street",
+              "en": "Vigo Street"
+            },
+            "at": [-0.139534, 51.510149]
+          }
+        ],
+        "clues": [
+          {
+            "id": "number-40",
+            "name": {
+              "de": "Haus Nummer 40",
+              "en": "Number 40"
+            },
+            "at": [-0.136653, 51.513291],
+            "short": {
+              "de": "hier begann es vielleicht",
+              "en": "perhaps where it began"
+            },
+            "text": {
+              "de": "Am 28. August wird hier ein Mädchen von fünf Monaten krank. Das Wasser, in dem ihre Windeln lagen, kommt zum Teil in eine Grube vor dem Haus. Sie liegt gleich neben dem Brunnen und ist undicht. Ob das Kind Cholera hatte, ist nicht sicher.",
+              "en": "On 28 August a girl of five months falls ill here. Some of the water in which her nappies were soaked goes into a pit in front of the house. It lies right beside the well, and it leaks. Whether the child had cholera is not certain."
+            },
+            "sources": [
+              {
+                "source": "st-james-cholera-report-1855",
+                "locator": "Rev. H. Whitehead’s Report, pp. 159–160"
+              }
+            ]
+          },
+          {
+            "id": "brewery",
+            "name": {
+              "de": "Die Brauerei",
+              "en": "The brewery"
+            },
+            "at": [-0.135542, 51.513433],
+            "short": {
+              "de": "über 70 Arbeiter, keiner starb",
+              "en": "over 70 workers, none died"
+            },
+            "text": {
+              "de": "Nur ein paar Schritte sind es bis zur Pumpe. Die Männer hier trinken Bier, und die Brauerei hat einen eigenen tiefen Brunnen. Zwei fühlten sich krank, aber nicht schwer.",
+              "en": "The pump is only a few steps away. The men here drink beer, and the brewery has a deep well of its own. Two felt ill, but not badly."
+            },
+            "sources": [
+              {
+                "source": "snow-cholera-1855",
+                "locator": "p. 42"
+              }
+            ]
+          },
+          {
+            "id": "workhouse",
+            "name": {
+              "de": "Das Armenhaus",
+              "en": "The workhouse"
+            },
+            "at": [-0.137601, 51.514161],
+            "short": {
+              "de": "535 Menschen, 5 Tote",
+              "en": "535 people, 5 deaths"
+            },
+            "text": {
+              "de": "Auf drei Seiten sterben die Nachbarn. Wäre es hier wie dort, hätte es nach Snows Rechnung mehr als 50 Tote gegeben. Das Armenhaus hatte eine eigene Pumpe und holte nie Wasser aus der Broad Street.",
+              "en": "On three sides the neighbours are dying. Had it been the same in here, there would have been more than 50 deaths by Snow’s reckoning. The workhouse had a pump of its own and never sent to Broad Street for water."
+            },
+            "sources": [
+              {
+                "source": "st-james-cholera-report-1855",
+                "locator": "Dr. Snow’s Report, p. 104"
+              }
+            ]
+          },
+          {
+            "id": "factory",
+            "name": {
+              "de": "Die Fabrik",
+              "en": "The factory"
+            },
+            "at": [-0.136809, 51.51324],
+            "short": {
+              "de": "etwa 200 Arbeiter, 18 starben",
+              "en": "about 200 workers, 18 died"
+            },
+            "text": {
+              "de": "Hier werden Zündhütchen für Gewehre gemacht. Zwei Bottiche stehen immer bereit, gefüllt mit Wasser aus der Pumpe. 18 Menschen, die hier arbeiten, sterben bei sich zu Hause. Auf Snows Karte stehen sie alle an diesem Haus.",
+              "en": "Percussion caps for guns are made here. Two tubs always stand ready, filled with water from the pump. 18 people who work here die at their own homes. On Snow’s map they are all placed at this house."
+            },
+            "sources": [
+              {
+                "source": "st-james-cholera-report-1855",
+                "locator": "Dr. Snow’s Report, p. 104"
+              }
+            ]
+          },
+          {
+            "id": "school",
+            "name": {
+              "de": "Die Schule",
+              "en": "The school"
+            },
+            "at": [-0.137299, 51.513681],
+            "short": {
+              "de": "Kinder tranken im Vorbeigehen",
+              "en": "children drank in passing"
+            },
+            "text": {
+              "de": "Mehrere Kinder sterben, obwohl sie weit weg wohnen und eine andere Pumpe näher war. Sie gingen hier zur Schule. Der Bruder eines Mädchens hat gesehen, wie sie aus der Kelle an der Pumpe trank.",
+              "en": "Several children die although they live far off, with another pump nearer by. They went to school here. The brother of one girl had seen her drink from the ladle at the pump."
+            },
+            "sources": [
+              {
+                "source": "st-james-cholera-report-1855",
+                "locator": "Dr. Snow’s Report, pp. 112–113"
+              }
+            ]
+          },
+          {
+            "id": "peter-street-23",
+            "name": {
+              "de": "Peter Street 23",
+              "en": "23 Peter Street"
+            },
+            "at": [-0.134704, 51.512606],
+            "short": {
+              "de": "12 Tote in einem Haus",
+              "en": "12 deaths in one house"
+            },
+            "text": {
+              "de": "Die Pumpe in der Rupert Street war nur ein paar Meter näher. Zwei Familien verlieren hier neun Menschen. Beide hatten ihr Wasser aus der Broad Street geholt, erzählen eine Mutter und ein Mädchen, die überlebten. Snow kannte nur neun der zwölf Toten.",
+              "en": "The pump in Rupert Street was only a few metres nearer. Two families lose nine people here. Both had fetched their water from Broad Street, say a mother and a girl who survived. Snow knew of only nine of the twelve deaths."
+            },
+            "sources": [
+              {
+                "source": "st-james-cholera-report-1855",
+                "locator": "Rev. H. Whitehead’s Report, pp. 168–169"
+              }
+            ]
+          }
+        ],
+        "border": {
+          "line": [
+            [-0.137274, 51.515051],
+            [-0.137195, 51.515057],
+            [-0.137116, 51.515045],
+            [-0.137048, 51.515006],
+            [-0.136998, 51.514948],
+            [-0.136963, 51.514882],
+            [-0.136932, 51.51482],
+            [-0.136887, 51.514758],
+            [-0.136819, 51.514703],
+            [-0.136729, 51.514676],
+            [-0.136628, 51.514672],
+            [-0.136517, 51.514681],
+            [-0.136405, 51.514698],
+            [-0.136304, 51.514717],
+            [-0.136203, 51.514723],
+            [-0.136091, 51.51472],
+            [-0.136001, 51.514697],
+            [-0.135933, 51.514659],
+            [-0.135888, 51.51461],
+            [-0.135831, 51.514569],
+            [-0.135775, 51.514556],
+            [-0.135708, 51.514559],
+            [-0.135641, 51.514584],
+            [-0.135551, 51.514608],
+            [-0.135461, 51.514599],
+            [-0.135393, 51.514557],
+            [-0.135348, 51.514502],
+            [-0.135313, 51.514433],
+            [-0.135279, 51.514364],
+            [-0.135238, 51.514295],
+            [-0.135187, 51.514219],
+            [-0.135131, 51.514164],
+            [-0.135051, 51.51414],
+            [-0.134961, 51.51414],
+            [-0.134883, 51.514165],
+            [-0.134816, 51.514214],
+            [-0.134772, 51.51427],
+            [-0.134716, 51.514325],
+            [-0.134649, 51.514357],
+            [-0.13456, 51.514381],
+            [-0.134471, 51.514422],
+            [-0.134382, 51.514478],
+            [-0.134294, 51.51453],
+            [-0.134205, 51.514564],
+            [-0.134094, 51.514595],
+            [-0.133983, 51.514614],
+            [-0.133871, 51.514619],
+            [-0.133771, 51.514614],
+            [-0.133703, 51.514582],
+            [-0.133658, 51.514534],
+            [-0.133616, 51.514472],
+            [-0.133588, 51.51441],
+            [-0.133586, 51.514355],
+            [-0.133629, 51.514293],
+            [-0.133706, 51.514238],
+            [-0.13375, 51.51419],
+            [-0.133752, 51.514135],
+            [-0.133702, 51.514087],
+            [-0.133633, 51.51404],
+            [-0.133575, 51.513978],
+            [-0.133539, 51.513917],
+            [-0.13353, 51.513848],
+            [-0.133557, 51.5138],
+            [-0.133646, 51.513765],
+            [-0.133758, 51.513747],
+            [-0.13387, 51.513739],
+            [-0.133983, 51.513739],
+            [-0.134073, 51.513736],
+            [-0.134152, 51.513708],
+            [-0.134184, 51.513652],
+            [-0.134187, 51.513584],
+            [-0.134176, 51.513515],
+            [-0.13416, 51.513446],
+            [-0.134154, 51.513391],
+            [-0.134156, 51.513323],
+            [-0.13415, 51.513254],
+            [-0.134153, 51.513185],
+            [-0.13417, 51.51313],
+            [-0.134238, 51.513074],
+            [-0.134329, 51.513045],
+            [-0.134397, 51.51301],
+            [-0.134431, 51.512948],
+            [-0.134453, 51.512878],
+            [-0.134476, 51.512823],
+            [-0.134509, 51.512767],
+            [-0.134555, 51.512711],
+            [-0.134623, 51.512683],
+            [-0.134714, 51.512662],
+            [-0.134827, 51.512633],
+            [-0.134941, 51.51259],
+            [-0.135031, 51.512562],
+            [-0.135133, 51.512547],
+            [-0.135202, 51.51256],
+            [-0.135247, 51.512608],
+            [-0.135282, 51.512663],
+            [-0.135328, 51.512704],
+            [-0.135408, 51.51272],
+            [-0.135498, 51.512703],
+            [-0.135566, 51.512675],
+            [-0.1356, 51.512633],
+            [-0.135587, 51.512578],
+            [-0.13553, 51.512536],
+            [-0.135473, 51.512495],
+            [-0.135427, 51.512447],
+            [-0.135404, 51.512399],
+            [-0.135415, 51.51235],
+            [-0.135471, 51.512315],
+            [-0.13555, 51.512287],
+            [-0.135618, 51.512265],
+            [-0.135685, 51.512247],
+            [-0.135742, 51.512265],
+            [-0.135799, 51.512306],
+            [-0.135845, 51.512347],
+            [-0.135902, 51.512374],
+            [-0.135981, 51.512381],
+            [-0.13606, 51.512364],
+            [-0.136139, 51.512338],
+            [-0.136218, 51.512307],
+            [-0.136296, 51.512289],
+            [-0.136376, 51.512295],
+            [-0.136444, 51.512329],
+            [-0.13649, 51.512371],
+            [-0.136536, 51.512419],
+            [-0.136594, 51.512467],
+            [-0.136652, 51.512514],
+            [-0.13672, 51.512546],
+            [-0.1368, 51.512555],
+            [-0.13689, 51.512547],
+            [-0.136969, 51.512529],
+            [-0.137047, 51.512498],
+            [-0.137091, 51.51245],
+            [-0.137101, 51.512402],
+            [-0.137078, 51.512347],
+            [-0.137061, 51.512298],
+            [-0.137087, 51.51225],
+            [-0.137143, 51.512208],
+            [-0.137221, 51.512173],
+            [-0.137311, 51.512159],
+            [-0.13739, 51.512173],
+            [-0.137458, 51.512214],
+            [-0.137516, 51.512262],
+            [-0.137562, 51.51231],
+            [-0.137608, 51.512351],
+            [-0.137653, 51.512399],
+            [-0.137688, 51.512455],
+            [-0.137712, 51.51251],
+            [-0.137729, 51.512592],
+            [-0.137738, 51.512675],
+            [-0.137762, 51.512744],
+            [-0.137797, 51.512813],
+            [-0.137832, 51.512882],
+            [-0.137878, 51.512944],
+            [-0.137946, 51.513006],
+            [-0.138013, 51.513076],
+            [-0.13807, 51.513138],
+            [-0.138126, 51.513201],
+            [-0.138172, 51.513257],
+            [-0.138228, 51.513327],
+            [-0.138285, 51.513375],
+            [-0.138314, 51.513424],
+            [-0.138308, 51.513466],
+            [-0.138297, 51.513494],
+            [-0.138242, 51.513536],
+            [-0.138164, 51.513561],
+            [-0.138075, 51.513579],
+            [-0.138009, 51.513614],
+            [-0.137976, 51.51367],
+            [-0.138, 51.513726],
+            [-0.138056, 51.513788],
+            [-0.138101, 51.513857],
+            [-0.138133, 51.513926],
+            [-0.138165, 51.513981],
+            [-0.138208, 51.514044],
+            [-0.138252, 51.514107],
+            [-0.138296, 51.514176],
+            [-0.13833, 51.514246],
+            [-0.138342, 51.514301],
+            [-0.138286, 51.514331],
+            [-0.138185, 51.514356],
+            [-0.138072, 51.514377],
+            [-0.137959, 51.514404],
+            [-0.137845, 51.514431],
+            [-0.137731, 51.514458],
+            [-0.137617, 51.514493],
+            [-0.137503, 51.514527],
+            [-0.137412, 51.514555],
+            [-0.137344, 51.514583],
+            [-0.137304, 51.514631],
+            [-0.137296, 51.514687],
+            [-0.137302, 51.514756],
+            [-0.137315, 51.514825],
+            [-0.137338, 51.51488],
+            [-0.137362, 51.514936],
+            [-0.137374, 51.514984],
+            [-0.137352, 51.515026]
+          ],
+          "note": {
+            "de": "Die gepunktete Linie hat Snow selbst gezeichnet: Hier war der Weg zu zwei Pumpen gleich weit.",
+            "en": "Snow drew the dotted line himself: here the way to two pumps was equally far."
+          }
+        },
+        "section": {
+          "unit": "ft",
+          "parts": [
+            {
+              "what": "cesspool",
+              "name": {
+                "de": "Sickergrube (dahinter)",
+                "en": "Cesspool (behind)"
+              },
+              "from": [5.3, 9.2],
+              "to": [8.97, 12.2],
+              "behind": true
+            },
+            {
+              "what": "vault",
+              "name": {
+                "de": "Keller unter der Straße",
+                "en": "Vault under the street"
+              },
+              "from": [3.85, 3],
+              "to": [13.6, 9.8],
+              "wall": 0.75
+            },
+            {
+              "what": "drain",
+              "name": {
+                "de": "Abwasserkanal",
+                "en": "House drain"
+              },
+              "from": [6.42, 11.17],
+              "to": [7.42, 12.17],
+              "wall": 0.4
+            },
+            {
+              "what": "well",
+              "name": {
+                "de": "Brunnen",
+                "en": "Well"
+              },
+              "from": [-3, 3.5],
+              "to": [3, 28.83],
+              "wall": 0.75
+            },
+            {
+              "what": "water",
+              "name": {
+                "de": "Wasser",
+                "en": "Water"
+              },
+              "from": [-3, 21.33],
+              "to": [3, 28.83]
+            }
+          ],
+          "measures": [
+            {
+              "from": [-5.6, 0],
+              "to": [-5.6, 21.33]
+            },
+            {
+              "from": [3.75, 13.6],
+              "to": [6.42, 13.6]
+            },
+            {
+              "from": [7, 12.17],
+              "to": [7, 21.33]
+            }
+          ],
+          "leak": [[6.4, 11.9], [5.4, 12.6], [4.5, 14], [3.7, 15.8], [2.8, 17.4], [2.5, 21.33]],
+          "note": {
+            "de": "Nach der Zeichnung des Vermessers York von 1855. Wie hoch die Sickergrube lag, ist geschätzt.",
+            "en": "After the drawing by the surveyor York, 1855. How high the cesspool lay is estimated."
+          },
+          "sources": [
+            {
+              "source": "st-james-cholera-report-1855",
+              "locator": "Mr. York’s Report, pp. 170–174, with plan and section"
+            }
+          ]
+        },
+        "note": {
+          "de": "Snows Karte sagt, in welchem Haus die Menschen starben. An welchem Tag sie erkrankten, nennt die Liste der Gemeinde nur für die Straße. Innerhalb einer Straße sind die Tage deshalb verteilt.",
+          "en": "Snow’s map says in which house people died. On which day they fell ill, the list of the parish says only for the street. Within a street the days are therefore spread."
+        }
+      },
+      "clock": {
+        "minutes": 0,
+        "name": {
+          "de": "Uhr in London",
+          "en": "in London"
+        }
+      }
+    }
+  }
+}

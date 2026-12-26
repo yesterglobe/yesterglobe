@@ -15,6 +15,7 @@ import { REPOSITORY } from './links.ts';
 import { Now } from './Now.tsx';
 import { paged, stepped } from './periods.ts';
 import { Search } from './Search.tsx';
+import { Section } from './Section.tsx';
 import { SinkingLog, Tally } from './Sinking.tsx';
 import { Story } from './Story.tsx';
 import { Timeline } from './Timeline.tsx';
@@ -197,6 +198,7 @@ function Interface() {
       <Tools onAbout={() => setDialog('about')} />
       {mode.type === 'explore' &&
         (aboard === 'voyage' ? <Log /> : aboard === 'sinking' ? <SinkingLog /> : <Now />)}
+      {mode.type !== 'intro' && <Section />}
       {mode.type === 'explore' && <Detail />}
       {mode.type !== 'intro' && (aboard === 'sinking' ? <Tally /> : <Instruments />)}
       {mode.type === 'story' && (
@@ -265,14 +267,16 @@ function Interface() {
 /** What stripes and lights on the map mean, for as long as there are any. */
 function Legend() {
   const { t } = useLocale();
-  const { peopled, staged, aboard } = useAtlas();
+  const { peopled, staged, aboard, outbreak } = useAtlas();
   const striped = useValue(peopled);
   const lit = useValue(staged);
   const ship = useValue(aboard);
+  const houses = useValue(outbreak);
   if (ship) {
     const { legend } = ship.type === 'voyage' ? t.flight : t.sinking;
     return <p className="legend plain">{legend}</p>;
   }
+  if (houses) return <p className="legend lit">{t.outbreak.legend}</p>;
   if (!striped && !lit) return null;
   return <p className={lit ? 'legend lit' : 'legend'}>{lit ? t.staged : t.peopled}</p>;
 }
