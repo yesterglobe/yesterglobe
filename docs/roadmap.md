@@ -13,8 +13,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Second sources**: 35 of 1,512 events of our own name no other source than Wikipedia. All of `salience` 5, 4 and 3
-      have a second one, and so do all milestones. The 35 are of `salience` 2, among them 8 of the 42 events on 1939.
+- [ ] **Better sources for our own events**: since December 2026 all 1,512 name at least one source besides Wikipedia.
+      Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 
 ## Later

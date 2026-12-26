@@ -24,6 +24,18 @@
   },
   "sources": [
     {
+      "url": "https://apjjf.org/mark-ealey/1988/article",
+      "title": "M. Ealey, An August Storm: the Soviet-Japan Endgame in the Pacific War (Asia-Pacific Journal)"
+    },
+    {
+      "url": "https://www.japantimes.co.jp/news/2025/09/01/japan/hokkaido-invasion-soviet/",
+      "title": "The Japan Times: Why Stalin didn’t invade Hokkaido still largely unknown, 80 years after WWII"
+    },
+    {
+      "url": "https://kvnews.ru/news-feed/k-75-letiyu-kurilskoy-desantnoy-operatsii",
+      "title": "Коммерческие вести: К 75-летию Курильской десантной операции"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Invasion_of_the_Kuril_Islands",
       "title": "Wikipedia (en): Invasion of the Kuril Islands"
     },
@@ -57,8 +69,8 @@
     ],
     "narrative": {
       "body": {
-        "de": "Stalin hatte sich in Jalta den Süden von Sachalin und die Kurilen zusagen lassen. Am 18. August landeten seine Truppen auf Schumschu, der nördlichsten Insel. Die Japaner wehrten sich, obwohl ihr Land schon aufgegeben hatte. Fast 1.000 sowjetische Soldaten starben.\n\nIn der Hafenstadt Maoka auf Sachalin beschossen Schiffe am 20. August auch Zivilisten, die auf ihre Rettung warteten. 600 bis 1.000 von ihnen starben.\n\nÜber die südlichen Inseln streiten Russland und Japan bis heute.",
-        "en": "At Yalta Stalin had been promised the south of Sakhalin and the Kurils. On 18 August his troops landed on Shumshu, the northernmost island. The Japanese fought back although their country had already given up. Almost 1,000 Soviet soldiers died.\n\nIn the port of Maoka on Sakhalin ships on 20 August also shelled civilians who were waiting to be evacuated. 600 to 1,000 of them died.\n\nRussia and Japan argue over the southern islands to this day."
+        "de": "Stalin hatte sich in Jalta den Süden von Sachalin und die Kurilen zusagen lassen. Am 18. August landeten seine Truppen auf Schumschu, der nördlichsten Insel. Die Japaner wehrten sich, obwohl ihr Land schon aufgegeben hatte. Allein am ersten Tag starben etwa 400 sowjetische Soldaten.\n\nIn der Hafenstadt Maoka auf Sachalin beschossen Schiffe am 20. August auch Zivilisten, die auf ihre Rettung warteten. 600 bis 1.000 von ihnen starben. Zwei Tage später griffen sowjetische U-Boote drei Schiffe mit Flüchtlingen an. Mehr als 1.700 Menschen starben.\n\nÜber die südlichen Inseln streiten Russland und Japan bis heute.",
+        "en": "At Yalta Stalin had been promised the south of Sakhalin and the Kurils. On 18 August his troops landed on Shumshu, the northernmost island. The Japanese fought back although their country had already given up. On the first day alone about 400 Soviet soldiers died.\n\nIn the port of Maoka on Sakhalin ships on 20 August also shelled civilians who were waiting to be evacuated. 600 to 1,000 of them died. Two days later Soviet submarines attacked three ships carrying evacuees. More than 1,700 people died.\n\nRussia and Japan argue over the southern islands to this day."
       }
     },
     "media": [
@@ -77,11 +89,13 @@
       {
         "measure": "killed",
         "of": "state:soviet-union",
-        "best": 962,
         "note": {
-          "de": "Auf den Kurilen, mindestens.",
-          "en": "In the Kurils, at least."
-        }
+          "de": "Auf Schumschu. Russische Angaben nennen etwa 400 Tote am ersten Tag und 123 Vermisste, andere mehr als 1.000 Tote.",
+          "en": "On Shumshu. Russian accounts give about 400 dead on the first day and 123 missing, others more than 1,000 dead."
+        },
+        "low": 400,
+        "high": 1000,
+        "confidence": "disputed"
       },
       {
         "measure": "victims",
@@ -92,6 +106,16 @@
         "note": {
           "de": "Zivilisten in Maoka.",
           "en": "Civilians at Maoka."
+        }
+      },
+      {
+        "measure": "victims",
+        "of": "state:japan",
+        "low": 1700,
+        "confidence": "approximate",
+        "note": {
+          "de": "Menschen auf drei Schiffen mit Flüchtlingen, 22. August.",
+          "en": "People on three ships carrying evacuees, 22 August."
         }
       }
     ],
