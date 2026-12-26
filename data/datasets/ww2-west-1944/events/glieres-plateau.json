@@ -24,6 +24,14 @@
   },
   "sources": [
     {
+      "url": "http://alain.cerri.free.fr/index4.html",
+      "title": "Alain Cerri: Maquis des Glières, la bataille"
+    },
+    {
+      "url": "https://www.plateaudesglieres.fr/le-territoire/histoire-du-plateau/",
+      "title": "Plateau des Glières: Histoire du plateau"
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Maquis_des_Glières",
       "title": "Wikipedia (en): Maquis des Glières"
     }
@@ -52,8 +60,8 @@
     ],
     "narrative": {
       "body": {
-        "de": "Wer im besetzten Frankreich nicht zur Zwangsarbeit nach Deutschland wollte, ging in die Berge. Auf der Hochebene von Glières sammelten sich Anfang 1944 etwa 450 Männer, Franzosen und spanische Flüchtlinge. Britische Flugzeuge warfen dort nachts etwa 300 Behälter mit Waffen ab.\n\nZuerst belagerte sie die Polizei der Vichy-Regierung, dann die französische Miliz. Beide kamen nicht hinauf. Am 26. März griffen deutsche Soldaten an, mehr als 4000 standen bereit, mit Geschützen und Flugzeugen.\n\nIn der Nacht befahl Hauptmann Anjot den Rückzug. In den Tagen danach wurden er, fast alle Offiziere und etwa 120 seiner Männer getötet. Manche hatte man vorher gefoltert.",
-        "en": "Those in occupied France who did not want to go to Germany as forced labourers went to the mountains. In early 1944 about 450 men gathered on the Glières Plateau, Frenchmen and Spanish refugees. At night British aircraft dropped about 300 containers of weapons there.\n\nFirst the police of the Vichy government besieged them, then the French Milice. Neither got up there. On 26 March German soldiers attacked. More than 4,000 stood ready, with guns and aircraft.\n\nDuring the night Captain Anjot ordered the retreat. In the days that followed he, almost all the officers and about 120 of his men were killed. Some had been tortured first."
+        "de": "Wer im besetzten Frankreich nicht zur Zwangsarbeit nach Deutschland wollte, ging in die Berge. Auf der Hochebene von Glières sammelten sich Anfang 1944 etwa 450 Männer, Franzosen und spanische Flüchtlinge. Britische Flugzeuge warfen dort nachts etwa 300 Behälter mit Waffen ab.\n\nZuerst belagerte sie die Polizei der Vichy-Regierung, dann die französische Miliz. Beide kamen nicht hinauf. Am 26. März griffen deutsche Soldaten an, mehr als 4000 standen bereit, mit Geschützen und Flugzeugen.\n\nIn der Nacht befahl Hauptmann Anjot den Rückzug. In den Tagen danach wurden er, fast alle Offiziere und viele seiner Männer getötet. 120 bis 129 Partisanen kamen um, dazu 20 Helfer aus den Tälern. Manche hatte man vorher gefoltert.",
+        "en": "Those in occupied France who did not want to go to Germany as forced labourers went to the mountains. In early 1944 about 450 men gathered on the Glières Plateau, Frenchmen and Spanish refugees. At night British aircraft dropped about 300 containers of weapons there.\n\nFirst the police of the Vichy government besieged them, then the French Milice. Neither got up there. On 26 March German soldiers attacked. More than 4,000 stood ready, with guns and aircraft.\n\nDuring the night Captain Anjot ordered the retreat. In the days that followed he, almost all the officers and many of his men were killed. 120 to 129 partisans lost their lives, and so did 20 helpers from the valleys. Some had been tortured first."
       },
       "significance": {
         "de": "Militärisch war es eine Niederlage. Doch ganz Frankreich hörte davon, dass Franzosen wieder kämpften.",
@@ -76,18 +84,20 @@
       {
         "measure": "strength",
         "of": "state:free-france",
-        "best": 450,
-        "confidence": "approximate"
+        "confidence": "approximate",
+        "low": 450,
+        "high": 465
       },
       {
         "measure": "killed",
         "of": "state:free-france",
-        "best": 121,
         "confidence": "approximate",
         "note": {
           "de": "Im Kampf getötet, erschossen oder verschleppt.",
           "en": "Killed in the fighting, shot or deported."
-        }
+        },
+        "low": 120,
+        "high": 129
       }
     ],
     "relations": [

@@ -7,8 +7,8 @@
     "en": "The snake is smoking"
   },
   "summary": {
-    "de": "Eher raucht eine Schlange, als dass Brasilien in den Krieg zieht, spotteten viele. Dann kommen 25.900 Brasilianer nach Italien, mit einer rauchenden Schlange am Ärmel.",
-    "en": "People joked that a snake would smoke before Brazil went to war. Then 25,900 Brazilians come to Italy, with a smoking snake on their sleeves."
+    "de": "Eher raucht eine Schlange, als dass Brasilien in den Krieg zieht, spotteten viele. Dann kommen rund 25.000 Brasilianer nach Italien, mit einer rauchenden Schlange am Ärmel.",
+    "en": "People joked that a snake would smoke before Brazil went to war. Then about 25,000 Brazilians come to Italy, with a smoking snake on their sleeves."
   },
   "time": {
     "start": "1944-09-16",
@@ -24,6 +24,18 @@
     }
   },
   "sources": [
+    {
+      "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/veteranos-da-feb-viveram-anos-de-abandono-apos-vitoria-em-monte-castelo",
+      "title": "Agência Senado: Veteranos da FEB viveram anos de abandono após vitória em Monte Castelo"
+    },
+    {
+      "url": "https://www.liberationroute.com/en/pois/95/brazilian-military-cemetery-of-pistoia",
+      "title": "Liberation Route Europe: Brazilian Military Cemetery of Pistoia"
+    },
+    {
+      "url": "https://www.defesanet.com.br/terrestre/ha-74-anos-a-forca-expedicionaria-brasileira-forcou-a-capitulacao-de-milhares-de-soldados-alemaes-na-italia/",
+      "title": "DefesaNet: Há 74 anos, a Força Expedicionária Brasileira forçou a capitulação de milhares de soldados alemães na Itália"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Brazilian_Expeditionary_Force",
       "title": "Wikipedia (en): Brazilian Expeditionary Force"
@@ -74,12 +86,18 @@
       {
         "measure": "strength",
         "of": "state:brazil",
-        "best": 25900
+        "best": 25000,
+        "confidence": "approximate"
       },
       {
         "measure": "killed",
         "of": "state:brazil",
-        "best": 948
+        "low": 457,
+        "high": 463,
+        "note": {
+          "de": "457 Tote nennt die Nachrichtenagentur des brasilianischen Senats. Auf dem Friedhof von Pistoia lagen 463.",
+          "en": "The news agency of the Brazilian Senate gives 457 dead. 463 were buried in the cemetery of Pistoia."
+        }
       }
     ],
     "relations": [
