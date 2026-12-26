@@ -136,6 +136,37 @@ there. `import.json` there says from which open map it comes, and `npm run atlas
 it. See `berlin-wall/events/fall-of-the-berlin-wall.json` and
 [ADR 16](adr/0016-scenes-seen-from-close-by.md).
 
+A scene can also follow a disease from house to house:
+
+```json
+"x-scene": {
+  "time": { "start": "1854-08-19", "end": "1855-05-31" },
+  "clock": { "minutes": 0, "name": { "en": "in London" } },
+  "ground": "ground.geojson",
+  "closer": 3,
+  "outbreak": {
+    "houses": "houses.json",
+    "streets": "streets.json",
+    "wells": [{ "id": "broad-street", "name": { "en": "Broad Street pump" }, "at": [-0.136672, 51.513312],
+                "suspect": true, "closed": { "t": "1854-09-08", "sources": [] } }],
+    "clues": [{ "id": "brewery", "name": { "en": "The brewery" }, "at": [-0.135542, 51.513433],
+                "short": { "en": "over 70 workers, none died" }, "text": { "en": "…" }, "sources": [] }],
+    "section": { "unit": "ft", "parts": [], "measures": [], "leak": [], "sources": [] }
+  }
+}
+```
+
+- `houses.json` has a line for every house in which somebody died: `at` is the middle of its front, `facing` where the
+  front looks, `dead` how many. `seized` names the day only where a source tells it about this very house.
+- `streets.json` says for each street how many fell ill on which day. The compiler spreads those days over the houses of
+  the street, always in the same way. Nobody knows more than that, and the legend says so.
+- Streets in the `ground` have a `name` and a `width` in metres. Along them the compiler looks for the nearest well.
+- `section` is a cut through the ground in the unit of its source, counted from the middle of the well.
+- `clock` is for places that did not live by Central European Time, `closer` lets the camera of a story come nearer.
+
+To correct the outbreak, correct one house or one day of a street. See
+`cholera-1854/events/broad-street-cholera-outbreak.json` and [ADR 19](adr/0019-an-outbreak-house-by-house.md).
+
 ### A voyage
 
 The second experiment, `x-voyage`: a way that leads off the map. It lists where a ship was, according to its source, and

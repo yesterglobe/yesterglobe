@@ -1,10 +1,19 @@
 import { existsSync, readFileSync } from 'node:fs';
 import type { Instant, Locale } from '@atlas/chronology';
-import type { I18nText, LonLat, Manifest, RecordDetail, RecordSummary } from '@atlas/format';
+import {
+  type I18nText,
+  type LonLat,
+  type Manifest,
+  type RecordDetail,
+  type RecordSummary,
+  Scene,
+  type SceneFile,
+} from '@atlas/format';
 import { type AtlasStore, type Borders, openBorders } from '@atlas/store';
 import { Cartographer } from './map.ts';
 import { Memory } from './memory.ts';
 import type { ShareImage } from './page.ts';
+import { drawQuarter, type QuarterView } from './quarter.ts';
 
 export interface Entry {
   id: string;
@@ -82,15 +91,37 @@ export class Library {
   /** A map is drawn when someone looks at it, and kept for a while. */
   map(key: string, draw: (maps: Cartographer) => string): (() => string) | null {
     const maps = this.#maps;
-    if (!maps) return null;
+    return maps && this.#keep(key, () => draw(maps));
+  }
+
+  #keep(key: string, draw: () => string): () => string {
     return () => {
       let svg = this.#drawn.get(key);
       if (svg === undefined) {
-        svg = draw(maps);
+        svg = draw();
         this.#drawn.set(key, svg, svg.length);
       }
       return svg;
     };
+  }
+
+  /** The houses of an outbreak, at its end if no day is given. Null if a record has none. */
+  quarter(
+    key: string,
+    record: RecordDetail['record'],
+    view: QuarterView,
+    t: Instant | null,
+    locale: Locale,
+    label: string,
+  ): { draw: () => string; note: string } | null {
+    const scene = Scene.safeParse(record.components['x-scene']).data;
+    const id = `scene-${record.id.replace(':', '-')}`;
+    if (!scene?.outbreak || !this.#asset(id)) return null;
+    const draw = this.#keep(key, () => {
+      const file = this.#read(id) as SceneFile;
+      return drawQuarter(file, view, t ?? file.end, locale, label);
+    });
+    return { draw, note: tr(scene.outbreak.note, locale) };
   }
 
   /** The most specific picture there is for a page. */
@@ -102,12 +133,23 @@ export class Library {
     return { src: '/site/icon-512.png', alt: 'Yesterglobe', width: 512, height: 512 };
   }
 
-  #rings(id: string): LonLat[][] | null {
+  /** Where the file of an asset lies. */
+  #asset(id: string): string | null {
     const url = this.manifest.assets.find((a) => a.id === id)?.url;
     const asset = url && this.store.asset(url.split('/').at(-1) ?? '');
-    if (!asset || !existsSync(asset.file)) return null;
+    return asset && existsSync(asset.file) ? asset.file : null;
+  }
+
+  #read(id: string): unknown {
+    const file = this.#asset(id);
+    return file && JSON.parse(readFileSync(file, 'utf8'));
+  }
+
+  #rings(id: string): LonLat[][] | null {
     type Shape = { geometry: { type: string; coordinates: unknown } };
-    const { features } = JSON.parse(readFileSync(asset.file, 'utf8')) as { features: Shape[] };
+    const shapes = this.#read(id) as { features: Shape[] } | null;
+    if (!shapes) return null;
+    const { features } = shapes;
     return features.flatMap(({ geometry }) =>
       geometry.type === 'Polygon'
         ? (geometry.coordinates as LonLat[][])

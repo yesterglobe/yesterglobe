@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "event:cholera-in-haiti",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Cholera in Haiti",
+    "en": "Cholera in Haiti"
+  },
+  "summary": {
+    "de": "Neun Monate nach dem großen Erdbeben bricht in Haiti die Cholera aus, wohl eingeschleppt aus einem Lager der Vereinten Nationen. Fast 10.000 Menschen sterben.",
+    "en": "Nine months after the great earthquake cholera breaks out in Haiti, probably brought in through a camp of the United Nations. Almost 10,000 people die."
+  },
+  "time": {
+    "start": "2010-10",
+    "end": "2019-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1075913",
+    "wikipedia": {
+      "en": "2010s Haiti cholera outbreak"
+    }
+  },
+  "sources": [
+    {
+      "title": "UN News: UN’s Ban apologizes to people of Haiti, outlines new plan to fight cholera epidemic and help communities",
+      "url": "https://news.un.org/en/story/2016/12/546732"
+    },
+    {
+      "title": "Wikipedia (en): 2010s Haiti cholera outbreak",
+      "url": "https://en.wikipedia.org/wiki/2010s_Haiti_cholera_outbreak"
+    },
+    {
+      "title": "World Health Organization: Cholera, fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-72.105, 18.835],
+      "radiusKm": 40,
+      "name": {
+        "de": "Tal des Artibonite",
+        "en": "Artibonite valley"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Mehr als ein Jahrhundert lang war in Haiti kein Fall bekannt. Der Verdacht fällt auf ein Lager von Blauhelmen aus Nepal. Es liegt an einem Bach, der in den Fluss Artibonite fließt. Aus ihm trinken, darin waschen und baden Zehntausende.\n\nUntersuchungen zeigen, dass der Erreger aus Südasien stammt. Die Vereinten Nationen weisen die Schuld lange zurück. Im Dezember 2016 bittet Generalsekretär Ban Ki-moon die Menschen in Haiti um Entschuldigung.\n\nRund 800.000 Menschen erkranken. 2022 kehrt die Cholera nach Haiti zurück.",
+        "en": "For more than a century no case had been known in Haiti. Suspicion falls on a camp of peacekeepers from Nepal. It lies on a stream that flows into the Artibonite river. Tens of thousands drink from it, wash and bathe in it.\n\nTests show that the germ comes from South Asia. For a long time the United Nations deny their part. In December 2016 Secretary-General Ban Ki-moon apologises to the people of Haiti.\n\nAbout 800,000 people fall ill. In 2022 cholera returns to Haiti."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 9000,
+        "high": 10000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Artibonite River in Haiti (2010).jpg",
+        "caption": {
+          "de": "Der Fluss Artibonite, Oktober 2010.",
+          "en": "The Artibonite river, October 2010."
+        },
+        "credit": "Kendra Helmer, USAID",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

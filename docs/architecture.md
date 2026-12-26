@@ -115,19 +115,24 @@ of a pixel wide.
 MapLibre provides the camera, the globe and the base map. All history is drawn by our own WebGL2
 layers inside its render loop:
 
-| Layer         | Reads            | Draws                                            |
-| ------------- | ---------------- | ------------------------------------------------ |
-| `territories` | territories pack | States in one pass, then borders in screen space |
-| `fronts`      | `advance`        | The front, its glow, earlier positions           |
-| `movements`   | `track`          | Growing ribbons with an arrow head               |
-| `marks`       | `place`          | Events as pulses, impacts, clashes               |
-| `scene`       | `x-scene`        | A place from close by: walls, gates, people      |
-| `weather`     | weather pack     | Clouds, rain and wind                            |
-| `atmosphere`  | nothing          | The rim of the globe and the stars               |
+| Layer         | Reads            | Draws                                               |
+| ------------- | ---------------- | --------------------------------------------------- |
+| `territories` | territories pack | States in one pass, then borders in screen space    |
+| `fronts`      | `advance`        | The front, its glow, earlier positions              |
+| `movements`   | `track`          | Growing ribbons with an arrow head                  |
+| `marks`       | `place`          | Events as pulses, impacts, clashes                  |
+| `scene`       | `x-scene`        | A place from close by: walls, gates, people, houses |
+| `weather`     | weather pack     | Clouds, rain and wind                               |
+| `atmosphere`  | nothing          | The rim of the globe and the stars                  |
 
 Close to a scene the rules change a little: the camera may come nearer, the timeline can show six hours, streets and
 water appear, and the ground darkens when the sun is down there (`engine/sun.ts`). Every light follows from the time
 alone (`engine/crowd.ts`), so a scene also runs backwards. See [ADR 16](adr/0016-scenes-seen-from-close-by.md).
+
+A scene can hold an outbreak (`engine/outbreak`): a quarter of a city with its houses, and a light for everybody who
+died. `model.ts` turns the file into shapes in metres around one well, `painter.ts` draws them inside the map. On which
+day whom it hit, and which well was nearest on foot, is worked out by the compiler (`packages/compiler/src/outbreak`).
+See [ADR 19](adr/0019-an-outbreak-house-by-house.md).
 
 A voyage leaves the map (`engine/voyage`). It has a canvas and a camera of its own, counts in kilometres and is loaded
 with the first record that has `x-voyage`. `director.ts` decides from the time alone where the camera is, `globes.ts`
@@ -168,7 +173,8 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
   names the day on which a state became another one within the same borders. Some gaps in the source are
   still open, such as northern China and Mongolia from 1917 to 1927.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
-- Scenes show the streets and the water of today, and their clock is Central European Time.
+- The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
+  high the houses were is assumed.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need
   packs per region; the asset list in the manifest is made for that.

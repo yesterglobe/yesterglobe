@@ -4,6 +4,7 @@ import { page, type Script, type Sentence } from '@atlas/speech';
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { type LayerName, NEAREST } from '../engine/atlas.ts';
 import { api } from '../engine/data/api.ts';
+import { NO_VIEW } from '../engine/layers/scene.ts';
 import { SHORTEST } from '../engine/window.ts';
 import { narrator } from '../voice/narrator.ts';
 import { typeset, useAtlas, useAudible, useLocale, useValue } from './context.ts';
@@ -83,14 +84,17 @@ export function Story({
     const { start, end } = bounds(step);
     atlas.select(null);
     atlas.marks.highlight = step.focus ?? null;
-    if (step.layers) {
+    const layers = step.layers ?? [];
+    atlas.show({ ways: layers.includes('ways'), section: layers.includes('section') });
+    if (step.layers && !layers.some((name) => name in NO_VIEW)) {
       for (const name of Object.keys(atlas.layers.get()) as LayerName[])
-        atlas.setLayer(name, step.layers.includes(name));
+        atlas.setLayer(name, layers.includes(name));
     }
     atlas.clock.pause();
     // Whoever is close enough to see streets also wants to see the hours.
     const flight = atlas.flies(step.focus);
-    const least = flight ? 0 : step.view.zoom > NEAREST.anywhere ? SHORTEST : 12;
+    const zoom = step.view.zoom + atlas.closer(step.focus);
+    const least = flight ? 0 : zoom > NEAREST.anywhere ? SHORTEST : 12;
     if (flight)
       void atlas.board(step.focus as string, start, ((end - start) * 86_400) / step.seconds);
     else atlas.disembark();
@@ -99,7 +103,7 @@ export function Story({
     atlas.fly(
       {
         center: step.view.center,
-        zoom: atlas.fitZoom(step.view.zoom),
+        zoom: atlas.fitZoom(zoom),
         pitch: step.view.pitch ?? 0,
         bearing: step.view.bearing ?? 0,
       },
@@ -107,6 +111,9 @@ export function Story({
     );
     setRunning(true);
   }, [atlas, step]);
+
+  // What a story has switched on ends with it.
+  useEffect(() => () => atlas.show(NO_VIEW), [atlas]);
 
   // biome-ignore lint/correctness/useExhaustiveDependencies: a new page or language starts over
   useEffect(() => narrator.rewind(), [parts]);

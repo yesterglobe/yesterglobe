@@ -500,6 +500,23 @@ test('the boats of the Titanic leave by the clock on board', async ({ page }) =>
   expect(problems).toEqual([]);
 });
 
+test('the cholera in Soho can be followed from house to house', async ({ page }) => {
+  await open(
+    page,
+    '#t=1855-04-23&s=36&at=51.5133,-0.1366,16&r=event:broad-street-cholera-outbreak',
+  );
+  const outbreak = page.getByRole('region', { name: 'Der Ausbruch' });
+  await expect(outbreak).toBeVisible({ timeout: 90_000 });
+  await outbreak.getByRole('button', { name: 'Welche Pumpe war am nächsten?' }).click();
+  await expect(outbreak).toContainText('hat Snow selbst gezeichnet');
+  await outbreak.getByRole('button', { name: 'Der Brunnen im Schnitt' }).click();
+  const section = page.locator('figure.section');
+  await expect(section).toContainText('6,5 m');
+  await section.getByRole('button', { name: 'Schließen' }).click();
+  await expect(section).toBeHidden();
+  expect(problems).toEqual([]);
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();

@@ -7,7 +7,7 @@ import { escapeHtml, slug } from './markdown.ts';
  * Printed maps for pages: the borders of one day as SVG, without a script and without WebGL.
  * They are drawn in tenths of a pixel, so that all numbers are short and whole.
  */
-const UNIT = 10;
+export const UNIT = 10;
 const EARTH_KM = 6371;
 const RAD = Math.PI / 180;
 
@@ -335,10 +335,10 @@ export class Cartographer {
 type Box = [left: number, top: number, right: number, bottom: number];
 
 /** A map as a file of its own brings its colours along. */
-export function standalone(svg: string): string {
+export function standalone(svg: string, style: string): string {
   return svg
     .replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
-    .replace('">', `"><style>${MAP_STYLE}</style>`);
+    .replace('">', `"><style>${style}</style>`);
 }
 
 /** Equal Earth: true to area, so that no country looks larger than it is. */
@@ -492,7 +492,7 @@ function distanceInside(ring: Point[], x: number, y: number): number {
 }
 
 /** Steps instead of positions: most of them have one or two digits. */
-function path(points: Point[], closed = true): string {
+export function path(points: Point[], closed = true): string {
   const factor = closed ? UNIT : 1;
   let [x, y] = [0, 0];
   let text = '';

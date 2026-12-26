@@ -35,6 +35,13 @@ const WORDS = {
   },
 };
 
+/** From this zoom on a story looks at streets. */
+const QUARTER = 11;
+
+/** How much closer the camera of a scene comes than a view can say. */
+const closerOf = (library: Library, id: string) =>
+  library.manifest.assets.find((a) => a.id === `scene-${id.replace(':', '-')}`)?.closer ?? 0;
+
 const storiesOf = (library: Library) =>
   library.manifest.stories.flatMap((s) => library.entries.get(s.id) ?? []);
 
@@ -58,9 +65,28 @@ export function storyPage(library: Library, entry: Entry, locale: Locale): Page 
     const at = focus?.detail.summary.at ?? undefined;
     // A globe of 512 pixels at zoom 0, seen on a screen of 1440 pixels.
     const reach = Math.min(5200, (40075 * 1440) / (512 * 2 ** step.view.zoom) / 2.6);
-    const draw = library.map(src, (m) =>
-      m.around(step.view.center, reach, moment, locale, caption, { at }),
-    );
+    // So close a map of states would be one empty area.
+    const quarter =
+      focus && step.view.zoom > QUARTER
+        ? library.quarter(
+            src,
+            focus.detail.record,
+            {
+              centre: step.view.center,
+              reach: reach / 2 ** closerOf(library, focus.id),
+              ways: step.layers?.includes('ways') ?? false,
+            },
+            moment,
+            locale,
+            caption,
+          )
+        : null;
+    const draw =
+      quarter?.draw ??
+      library.map(src, (m) => m.around(step.view.center, reach, moment, locale, caption, { at }));
+    const credit = quarter
+      ? `${TEXT[locale].stroke} ${quarter.note}`
+      : mapCredit(library, moment, locale);
     if (draw) maps.set(src, draw);
     return [
       `## ${plain(tr(step.heading, locale))}`,
@@ -72,7 +98,7 @@ export function storyPage(library: Library, entry: Entry, locale: Locale): Page 
       focus?.path
         ? `${w.of}: [${plain(tr(focus.detail.record.title, locale))}](/${locale}/${focus.path})`
         : '',
-      draw ? `![${plain(caption)}](${src} "${mapCredit(library, moment, locale)}")` : '',
+      draw ? `![${plain(caption)}](${src} "${credit}")` : '',
     ]
       .filter(Boolean)
       .join('\n\n');

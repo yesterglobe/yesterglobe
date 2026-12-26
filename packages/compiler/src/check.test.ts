@@ -199,6 +199,20 @@ describe('checks of a scene', () => {
     expect(errors({ crowds: [crowd] })).toContain('a crowd goes back in time');
     expect(errors({ crowds: [{ ...crowd, counts: counts.slice(0, 1) }] })).toBe('');
   });
+  it('wants one well of an outbreak to be the suspect', () => {
+    const well = { id: 'broad-street', name, at };
+    const wells = (...suspects: boolean[]) =>
+      errors({
+        outbreak: {
+          houses: 'houses.json',
+          streets: 'streets.json',
+          wells: suspects.map((suspect, i) => ({ ...well, id: `well-${i}`, suspect })),
+        },
+      });
+    expect(wells(true, false)).toBe('');
+    expect(wells(false, false)).toContain('exactly one well');
+    expect(wells(true, true)).toContain('exactly one well');
+  });
   it('names the field that is wrong', () => {
     expect(errors({ gates: [{ name, at, way }] })).toContain('x-scene.gates.0.opened');
   });

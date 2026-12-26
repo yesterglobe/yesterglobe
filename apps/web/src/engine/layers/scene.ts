@@ -3,12 +3,16 @@ import type { Ground, I18nText, Scene, SceneFile } from '@atlas/format';
 import type { CustomRenderMethodInput, Map as MapLibre } from 'maplibre-gl';
 import { type Crowd, crowdOf, type Light, lightsAt, momentOf } from '../crowd.ts';
 import { flat, Program, toMercator } from '../gl.ts';
+import type { HouseCount } from '../labels.ts';
 import type { Frame, Layer } from '../layer.ts';
+import type { OutbreakPainter } from '../outbreak/painter.ts';
 
 type Gl = WebGL2RenderingContext;
 
 /** From here on streets can be told apart. Farther away a scene is not drawn. */
 export const CLOSE = 10;
+/** From here on houses can. */
+export const HOUSES = 12.6;
 const GATES = 24;
 const PIECE = 40;
 const LIGHT = 3;
@@ -189,6 +193,13 @@ export interface GateLabel {
   note: I18nText | null;
 }
 
+export interface Landmark {
+  name: I18nText;
+  at: [number, number];
+  tone: 'place' | 'well' | 'clue';
+  note?: I18nText;
+}
+
 interface Gate {
   mercator: [number, number];
   checked: Instant;
@@ -203,7 +214,18 @@ interface Stage {
   center: [number, number];
   /** Vertices of all pieces of wall. */
   pieces: Float32Array;
+  /** Draws the houses and those who fell ill in them. Comes with the first scene that has some. */
+  outbreak: OutbreakPainter | null;
 }
+
+/** What a visitor or a story can switch on in a scene. */
+export interface SceneView {
+  /** Which well is the nearest on foot. */
+  ways: boolean;
+  /** The cut through the ground. */
+  section: boolean;
+}
+export const NO_VIEW: SceneView = { ways: false, section: false };
 
 /** A gap in the wall, in metres to each side. Wider than it was, or nobody would see it. */
 const GAP = 75;
@@ -216,7 +238,9 @@ export class SceneLayer implements Layer {
   /** The scene that can be seen right now, if there is one. */
   active: SceneFile | null = null;
   lights: Light[] = [];
+  view: SceneView = NO_VIEW;
 
+  #gl: Gl | null = null;
   #stages: Stage[] = [];
   #stage: Stage | null = null;
   #map: MapLibre | null = null;
@@ -230,8 +254,12 @@ export class SceneLayer implements Layer {
   #lightBuffer: WebGLBuffer | null = null;
   #uploaded: Stage | null = null;
 
-  add(file: SceneFile): void {
-    this.#stages.push(stageOf(file));
+  async add(file: SceneFile): Promise<void> {
+    const stage = stageOf(file);
+    this.#stages.push(stage);
+    if (!file.outbreak || !this.#gl) return;
+    const { OutbreakPainter } = await import('../outbreak/painter.ts');
+    stage.outbreak = OutbreakPainter.of(this.#gl, file);
   }
 
   /** How much of each part of the ground there is, from 0 to 1. */
@@ -265,8 +293,37 @@ export class SceneLayer implements Layer {
       });
   }
 
+  /** Names of places in the scene, and what there is to know about them right now. */
+  landmarks(now: Instant): Landmark[] {
+    const stage = this.#stage;
+    if (!stage) return [];
+    const { landmarks, outbreak } = stage.file.scene;
+    const wells = (outbreak?.wells ?? []).filter((well) => well.suspect || this.view.ways);
+    return [
+      ...landmarks.map(({ name, at }): Landmark => ({ name, at, tone: 'place' })),
+      ...wells.map(({ name, at, closed }): Landmark => {
+        const note = closed && now >= momentOf(closed.t) ? closed.note : undefined;
+        return { name, at, tone: 'well', ...(note ? { note } : {}) };
+      }),
+      ...(outbreak?.clues ?? []).map(({ name, at }): Landmark => ({ name, at, tone: 'clue' })),
+    ];
+  }
+
+  /** The house of an outbreak at a place of the picture, in parts of its width and height. */
+  houseAt(x: number, y: number, near: number): (HouseCount & { street: string }) | null {
+    const stage = this.#stage;
+    const house = this.active?.outbreak && stage?.outbreak?.houseAt(x, y, near);
+    if (!house) return null;
+    return {
+      street: house.street,
+      dead: house.seized.length,
+      of: stage?.file.outbreak?.streets[house.street],
+    };
+  }
+
   attach(map: MapLibre, gl: Gl): void {
     this.#map = map;
+    this.#gl = gl;
     this.#wall = new Program(gl, WALL_VERTEX, WALL_FRAGMENT);
     this.#gate = new Program(gl, GATE_VERTEX, GATE_FRAGMENT);
     this.#light = new Program(gl, LIGHT_VERTEX, LIGHT_FRAGMENT);
@@ -291,7 +348,8 @@ export class SceneLayer implements Layer {
     this.#emptyVao = gl.createVertexArray();
   }
 
-  update({ now, wall, zoom, still }: Frame): boolean {
+  update(frame: Frame): boolean {
+    const { now, wall, zoom, still } = frame;
     const center = this.#map?.getCenter();
     this.#stage =
       (center &&
@@ -309,7 +367,8 @@ export class SceneLayer implements Layer {
       this.visible && this.#stage && zoom > CLOSE
         ? lightsAt(this.#stage.crowd, now, still ? 0 : wall)
         : [];
-    return this.lights.length > 0;
+    const alive = zoom > HOUSES && this.#stage?.outbreak?.update(frame, this.view);
+    return alive || this.lights.length > 0;
   }
 
   render(gl: Gl, args: CustomRenderMethodInput, frame: Frame): void {
@@ -317,6 +376,11 @@ export class SceneLayer implements Layer {
     const [wall, gate, light] = [this.#wall, this.#gate, this.#light];
     if (!this.visible || !stage || !wall || !gate || !light || !this.#map) return;
     const { now, zoom, ratio, speed } = frame;
+    if (stage.file.outbreak) {
+      const there = smooth(HOUSES, HOUSES + 1, zoom);
+      if (there > 0) stage.outbreak?.render(args, frame, there, this.#map.getPitch());
+      return;
+    }
     const fade = smooth(CLOSE - 1.2, CLOSE + 0.4, zoom);
     const near = smooth(CLOSE + 0.2, CLOSE + 1.4, zoom);
     const open = new Float32Array(GATES * 4);
@@ -414,7 +478,9 @@ function stageOf(file: SceneFile): Stage {
         pieces.push(...a, ...b, ...life, (pieces.length * 0.0686) % 1);
     }
   }
-  const at = gates.map((g) => g.source.at);
+  const at = [...gates.map((g) => g.source), ...(file.scene.outbreak?.wells ?? [])].map(
+    (p) => p.at,
+  );
   const middle = (axis: 0 | 1) => at.reduce((sum, p) => sum + p[axis], 0) / Math.max(1, at.length);
   return {
     file,
@@ -422,6 +488,7 @@ function stageOf(file: SceneFile): Stage {
     gates,
     center: [middle(0), middle(1)],
     pieces: Float32Array.from(pieces),
+    outbreak: null,
   };
 }
 

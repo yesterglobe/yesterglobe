@@ -116,6 +116,6 @@ describe('maps', () => {
   });
 
   it('carries its own style when it stands alone', () => {
-    expect(standalone('<svg class="map"><g/></svg>')).toContain('<style>');
+    expect(standalone('<svg class="map"><g/></svg>', '')).toContain('<style>');
   });
 });

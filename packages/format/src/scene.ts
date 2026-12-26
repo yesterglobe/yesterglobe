@@ -1,6 +1,6 @@
 import type { Instant } from '@atlas/chronology';
 import { z } from 'zod';
-import { claim, DateText, fileIn, type LonLat, Position, Span, Text } from './primitives.ts';
+import { claim, DateText, fileIn, type LonLat, Position, Slug, Span, Text } from './primitives.ts';
 
 /**
  * `x-scene`, an experiment: a place seen from close by, for moments that were decided in streets
@@ -9,7 +9,15 @@ import { claim, DateText, fileIn, type LonLat, Position, Span, Text } from './pr
  */
 
 /** What can lie on the ground of a scene, from below to above. */
-export const GROUND = ['water', 'street', 'strip', 'inner-wall', 'wall'] as const;
+export const GROUND = [
+  'water',
+  'garden',
+  'street',
+  'strip',
+  'inner-wall',
+  'wall',
+  'block',
+] as const;
 
 /** People at one place, counted by someone who was there. */
 const crowd = z.strictObject({
@@ -18,8 +26,85 @@ const crowd = z.strictObject({
   ...claim,
 });
 
+/** A point in a cut through the ground. */
+const point = z
+  .tuple([z.number(), z.number().min(0)])
+  .describe('To the right from the middle of the well, and down from the street.');
+
+const outbreak = z.strictObject({
+  houses: fileIn('json').describe('Where people fell ill and later died, see `OutbreakHouses`.'),
+  streets: fileIn('json').describe('How many fell ill on which day, see `OutbreakStreets`.'),
+  sources: claim.sources,
+  note: claim.note,
+  wells: z
+    .array(
+      z.strictObject({
+        id: Slug,
+        name: Text,
+        at: Position,
+        /** The well that the story is about. */
+        suspect: z.boolean().default(false),
+        closed: z.strictObject({ t: DateText, ...claim }).optional(),
+        ...claim,
+      }),
+    )
+    .min(1)
+    .describe('Where people of the quarter fetched their water.'),
+  border: z
+    .strictObject({ line: z.array(Position).min(3), ...claim })
+    .optional()
+    .describe('Where another well was as near, as somebody measured it back then. A closed line.'),
+  clues: z
+    .array(
+      z.strictObject({
+        id: Slug,
+        name: Text,
+        at: Position,
+        short: Text.describe('A few words for the list.'),
+        text: Text,
+        ...claim,
+      }),
+    )
+    .default([])
+    .describe('Places that told something about the cause.'),
+  section: z
+    .strictObject({
+      unit: z
+        .enum(['m', 'ft'])
+        .describe('Of all its numbers, so that they are those of the source.'),
+      parts: z
+        .array(
+          z.strictObject({
+            what: z.enum(['well', 'water', 'vault', 'drain', 'cesspool']),
+            name: Text.optional(),
+            from: point,
+            to: point,
+            wall: z.number().positive().optional().describe('How thick its walls are.'),
+            behind: z.boolean().default(false).describe('Lies farther back than the cut.'),
+          }),
+        )
+        .min(1)
+        .describe('From the left above to the right below.'),
+      measures: z
+        .array(z.strictObject({ from: point, to: point }))
+        .default([])
+        .describe('Distances that somebody measured.'),
+      leak: z.array(point).min(2).describe('The way that dirty water could take.'),
+      ...claim,
+    })
+    .optional()
+    .describe('A cut through the ground, drawn from what was measured when it was opened.'),
+});
+
 export const Scene = z.strictObject({
   time: Span.describe('When the place looked like this.'),
+  clock: z
+    .strictObject({
+      minutes: z.int().describe('How far the clocks were ahead of Greenwich.'),
+      name: Text.describe('What to write after the time.'),
+    })
+    .optional()
+    .describe('If the clocks there did not show Central European Time.'),
   ground: fileIn('geojson').describe('Its features say `what` they are.'),
   landmarks: z
     .array(z.strictObject({ name: Text, at: Position }))
@@ -60,6 +145,13 @@ export const Scene = z.strictObject({
     )
     .default([])
     .describe('Where people got through, and from what minute on.'),
+  outbreak: outbreak.optional().describe('A disease that went from house to house.'),
+  closer: z
+    .number()
+    .min(0)
+    .max(6)
+    .default(0)
+    .describe('Levels of zoom that are added to the views of a story, which end at 14.'),
 });
 export type Scene = z.infer<typeof Scene>;
 
@@ -69,14 +161,76 @@ export const GroundProperties = z.strictObject({
   from: DateText.optional(),
   leaves: DateText.optional().describe('From then on it disappears piece by piece, until `to`.'),
   to: DateText.optional().describe('Exclusive.'),
+  name: z.string().optional().describe('Of a street, as it was called at the time.'),
+  width: z.number().positive().optional().describe('Of a street, in metres.'),
 });
 export type Ground = z.infer<typeof GroundProperties>;
+
+/** The file `houses` of an outbreak: one entry for every house in which somebody fell ill. */
+export const OutbreakHouses = z.array(
+  z.strictObject({
+    street: z.string(),
+    at: Position.describe('The middle of its front.'),
+    facing: z.number().min(0).max(360).describe('Where the front looks, 0 is north.'),
+    dead: z.int().positive(),
+    seized: z
+      .array(z.strictObject({ time: Span, people: z.int().positive() }))
+      .default([])
+      .describe('When they fell ill, where a source says it about this very house.'),
+    listed: z
+      .boolean()
+      .default(true)
+      .describe('Whether the list of the street counts them. It leaves out who only worked there.'),
+  }),
+);
+export type OutbreakHouses = z.infer<typeof OutbreakHouses>;
+
+/** The file `streets` of an outbreak: what is known by street and by day. */
+export const OutbreakStreets = z.strictObject({
+  streets: z.record(
+    z.string(),
+    z.strictObject({
+      people: z.int().positive().optional().describe('Who lived there.'),
+      dead: z.int().nonnegative(),
+      seized: z.record(DateText, z.int().positive()).describe('Who fell ill by day and died.'),
+    }),
+  ),
+  died: z.record(DateText, z.int().positive()).describe('Deaths by day, in all streets.'),
+});
+export type OutbreakStreets = z.infer<typeof OutbreakStreets>;
 
 export interface GroundTimes {
   what: Ground['what'];
   from: Instant | null;
   leaves: Instant | null;
   to: Instant | null;
+  name?: string;
+  width?: number;
+}
+
+/** A piece of a street, and how far it is from there to the nearest well on foot. */
+export interface Way {
+  from: LonLat;
+  to: LonLat;
+  /** Metres. */
+  width: number;
+  /** Metres to walk from each end. */
+  metres: [number, number];
+  /** Index of the well. */
+  well: number;
+}
+
+export interface OutbreakFile {
+  houses: {
+    street: string;
+    at: LonLat;
+    facing: number;
+    /** One for each person, from below to above. Null where no source knows the day. */
+    seized: (Instant | null)[];
+  }[];
+  streets: Record<string, { people: number | null; dead: number; listed: number }>;
+  days: { t: Instant; seized: number; died: number }[];
+  ways: Way[];
 }
 
 /** What the compiler makes of a scene for the browser. */
@@ -85,6 +239,7 @@ export interface SceneFile {
   start: Instant;
   end: Instant;
   scene: Scene;
+  outbreak?: OutbreakFile;
   ground: {
     type: 'FeatureCollection';
     features: {
