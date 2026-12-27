@@ -14,7 +14,7 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Better sources for our own events**: since December 2026 all 1,512 name at least one source besides Wikipedia.
+- [ ] **Better sources for our own events**: since December 2026 all 1,672 name at least one source besides Wikipedia.
       Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 
@@ -31,10 +31,6 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       the last submarines. The land that partisans held in the mountains of Bosnia, Greece and northern Italy is
       still missing on the map. China has a front by day only for 1944. Before that the yearly borders show the
       land that Japan held there only roughly
-- [ ] **The history of the Americas**. Told in five parts until 1945: before and after Columbus until 1600, the
-      colonies, the slave trade and independence until 1783, the way west until 1860, the Civil War with its
-      fronts and what came after it, and the time from 1877 to 1945 between Alaska and Tierra del Fuego. The time
-      since then is still missing
 - [ ] **Videos** next to pictures, from Wikimedia Commons
 - [ ] **Climate**: temperatures over centuries. The dataset that fits best, ModE-RA, has no clear licence yet
 - [ ] **Units as models**: tanks, ships and planes instead of arrows when zoomed in

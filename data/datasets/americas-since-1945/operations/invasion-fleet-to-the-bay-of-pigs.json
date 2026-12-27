@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:invasion-fleet-to-the-bay-of-pigs",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Schiffe zur Schweinebucht",
+    "en": "Ships to the Bay of Pigs"
+  },
+  "summary": {
+    "de": "In der Nacht fahren Exilkubaner aus Nicaragua ab, ausgebildet und bezahlt von der CIA. Drei Tage später stehen sie am Strand.",
+    "en": "In the night exiled Cubans leave Nicaragua, trained and paid by the CIA. Three days later they stand on the beach."
+  },
+  "time": {
+    "start": "1961-04-14",
+    "end": "1961-04-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion",
+      "title": "Wikipedia (en): Bay of Pigs Invasion"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1961-04-14",
+          "at": [-83.38, 14.03],
+          "place": "Puerto Cabezas",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion",
+              "title": "Wikipedia (en): Bay of Pigs Invasion"
+            }
+          ]
+        },
+        {
+          "t": "1961-04-15",
+          "at": [-82.0, 16.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1961-04-16",
+          "at": [-81.4, 19.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1961-04-17",
+          "at": [-81.04, 22.06],
+          "place": "Playa Girón",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bay_of_Pigs_Invasion",
+              "title": "Wikipedia (en): Bay of Pigs Invasion"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:bay-of-pigs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:hurricane-maria",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hurrikan Maria: Puerto Rico ohne Strom",
+    "en": "Hurricane Maria: Puerto Rico without power"
+  },
+  "summary": {
+    "de": "Der Sturm zerstört das ganze Stromnetz der Insel. Die Behörden zählen erst 64 Tote, später fast 3.000.",
+    "en": "The storm destroys the whole power grid of the island. The authorities first count 64 dead, and later almost 3,000."
+  },
+  "time": "2017-09-20",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q40178187",
+    "wikipedia": {
+      "de": "Hurrikan Maria",
+      "en": "Hurricane Maria"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/sju/maria2017",
+      "title": "U.S. National Weather Service, San Juan: Major Hurricane Maria, September 20, 2017"
+    },
+    {
+      "url": "https://www.pbs.org/wgbh/frontline/article/hurricane-marias-uncertain-death-toll-in-puerto-rico/",
+      "title": "PBS Frontline: Hurricane Maria’s Uncertain Death Toll in Puerto Rico"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hurricane_Maria",
+      "title": "Wikipedia (en): Hurricane Maria"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-65.8794, 18.0506],
+      "name": {
+        "de": "Yabucoa, Puerto Rico",
+        "en": "Yabucoa, Puerto Rico"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 20. September 2017 zog Maria mit 250 Kilometern in der Stunde über Puerto Rico. Vorher hatte der Sturm schon die Insel Dominica verwüstet. Es wurde der größte Stromausfall in der Geschichte der USA, manche Orte warteten fast ein Jahr auf Licht. Kranke starben, weil Geräte stillstanden und Straßen gesperrt waren. Die Menschen auf Puerto Rico sind Bürger der USA, dürfen aber den Präsidenten nicht wählen. Viele fühlten sich im Stich gelassen.",
+        "en": "On 20 September 2017 Maria crossed Puerto Rico at 155 miles an hour. The storm had already devastated the island of Dominica. It caused the largest power cut in the history of the United States, and some places waited almost a year for light. Sick people died because equipment stood still and roads were blocked. The people of Puerto Rico are US citizens but cannot vote for the president. Many felt abandoned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Morning after Hurricane Maria (37372721465).jpg",
+        "caption": {
+          "de": "Der Morgen nach dem Sturm auf der Insel Dominica, 19. September 2017.",
+          "en": "The morning after the storm on the island of Dominica, 19 September 2017."
+        },
+        "credit": "Roosevelt Skerrit",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Puerto Rico at night before and after Hurricane Maria.jpg",
+        "caption": {
+          "de": "Puerto Rico bei Nacht, vor und nach dem Sturm.",
+          "en": "Puerto Rico at night, before and after the storm."
+        },
+        "credit": "NOAA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2975,
+        "confidence": "approximate",
+        "note": {
+          "de": "in Puerto Rico, mit den Toten der Monate danach",
+          "en": "in Puerto Rico, including deaths in the months after"
+        }
+      }
+    ]
+  }
+}

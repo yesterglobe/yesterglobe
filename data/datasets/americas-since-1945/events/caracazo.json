@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:caracazo",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der „Caracazo“: Aufstand der Armen in Venezuela",
+    "en": "The “Caracazo”: revolt of the poor in Venezuela"
+  },
+  "summary": {
+    "de": "Über Nacht wird der Bus teurer, und in Caracas plündern Hungernde die Läden. Soldaten erschießen Hunderte.",
+    "en": "Bus fares rise overnight, and in Caracas hungry people loot the shops. Soldiers shoot hundreds."
+  },
+  "time": {
+    "start": "1989-02-27",
+    "end": "1989-03-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1035320",
+    "wikipedia": {
+      "de": "Caracazo",
+      "en": "Caracazo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/1994/WR94/Americas-11.htm",
+      "title": "Human Rights Watch World Report 1994: Americas, Venezuela"
+    },
+    {
+      "url": "https://nacla.org/how-venezuelas-right-discovered-human-rights/",
+      "title": "NACLA: How Venezuela’s Right Discovered Human Rights"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Caracazo",
+      "title": "Wikipedia (en): Caracazo"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-66.9144, 10.5061],
+      "name": {
+        "de": "Caracas",
+        "en": "Caracas"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:venezuela",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Venezuela lebte vom Öl. Als der Ölpreis fiel, blieben Schulden. Präsident Carlos Andrés Pérez hatte im Wahlkampf Wohlstand versprochen und strich nun Zuschüsse, wie es der Internationale Währungsfonds verlangte. Benzin kostete plötzlich das Doppelte. Am Morgen des 27. Februar 1989 weigerten sich Pendler in Guarenas, den höheren Fahrpreis zu zahlen. Der Aufruhr sprang auf Caracas über. Die Regierung schickte die Armee in die Armenviertel. Viele Tote wurden heimlich in Massengräbern verscharrt.",
+        "en": "Venezuela lived on oil. When the oil price fell, debts remained. President Carlos Andrés Pérez had promised prosperity in the campaign and now cut subsidies, as the International Monetary Fund demanded. Petrol suddenly cost twice as much. On the morning of 27 February 1989 commuters in Guarenas refused to pay the higher fare. The unrest jumped to Caracas. The government sent the army into the poor districts. Many of the dead were secretly buried in mass graves."
+      },
+      "significance": {
+        "de": "Die alten Parteien verloren jedes Vertrauen. Drei Jahre später versuchte ein Offizier namens Hugo Chávez einen Putsch.",
+        "en": "The old parties lost all trust. Three years later an officer named Hugo Chávez attempted a coup."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 277,
+        "high": 398,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die erste Zahl nannte die Regierung, die zweite Menschenrechtsgruppen. Andere Schätzungen gehen bis 2.000 und mehr.",
+          "en": "The first figure came from the government, the second from human rights groups. Other estimates go up to 2,000 and more."
+        }
+      }
+    ]
+  }
+}

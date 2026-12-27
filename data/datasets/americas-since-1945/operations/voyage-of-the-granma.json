@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:voyage-of-the-granma",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Fahrt der Granma",
+    "en": "The voyage of the Granma"
+  },
+  "summary": {
+    "de": "82 Männer fahren auf einer Yacht für zwölf von Mexiko nach Kuba. Unter ihnen sind Fidel und Raúl Castro und Che Guevara.",
+    "en": "82 men sail from Mexico to Cuba on a yacht made for twelve. Among them are Fidel and Raúl Castro and Che Guevara."
+  },
+  "time": {
+    "start": "1956-11-25",
+    "end": "1956-12-02"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+      "title": "Wikipedia (en): Cuban Revolution"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:cuba",
+      "means": "person",
+      "path": [
+        {
+          "t": "1956-11-25",
+          "at": [-97.4, 20.96],
+          "place": "Tuxpan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+              "title": "Wikipedia (en): Cuban Revolution"
+            }
+          ]
+        },
+        {
+          "t": "1956-11-28",
+          "at": [-90, 22.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1956-11-29",
+          "at": [-85.9, 22.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1956-11-30",
+          "at": [-84.5, 20.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1956-12-02",
+          "at": [-77.62, 19.9],
+          "place": "Playa Las Coloradas",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+              "title": "Wikipedia (en): Cuban Revolution"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:cuban-revolution"
+      }
+    ]
+  }
+}

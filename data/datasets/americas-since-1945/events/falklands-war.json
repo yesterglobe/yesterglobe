@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:falklands-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Falklandkrieg",
+    "en": "The Falklands War"
+  },
+  "summary": {
+    "de": "Argentiniens Generäle besetzen die britischen Falklandinseln. Großbritannien schickt eine Flotte um die halbe Welt und gewinnt.",
+    "en": "Argentina’s generals occupy the British Falkland Islands. Britain sends a fleet halfway around the world and wins."
+  },
+  "time": {
+    "start": "1982-04-02",
+    "end": "1982-06-14"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q48249",
+    "wikipedia": {
+      "de": "Falklandkrieg",
+      "en": "Falklands War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.history.com/this-day-in-history/june-14/falkland-islands-war-ends",
+      "title": "History.com: Falklands War ends"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Falklands_War",
+      "title": "Wikipedia (en): Falklands War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-57.8506, -51.695],
+      "name": {
+        "de": "Stanley, Falklandinseln",
+        "en": "Stanley, Falkland Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:argentina",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Argentinien nennt die Inseln Malvinas und beansprucht sie seit 1833, als die Briten sie übernahmen. 1982 stand die Militärjunta mit dem Rücken zur Wand: Die Wirtschaft lag am Boden, die Menschen fragten nach den Verschwundenen. Am 2. April landeten argentinische Truppen. Die britische Regierung unter Margaret Thatcher schickte Kriegsschiffe. Ein U-Boot versenkte den Kreuzer „General Belgrano“, 323 Menschen starben. Argentinische Raketen trafen britische Schiffe. Am 14. Juni ergaben sich die Argentinier.",
+        "en": "Argentina calls the islands the Malvinas and has claimed them since 1833, when the British took them over. In 1982 the military junta had its back to the wall: the economy lay in ruins, and people were asking about the disappeared. On 2 April Argentine troops landed. The British government under Margaret Thatcher sent warships. A submarine sank the cruiser “General Belgrano”, and 323 people died. Argentine missiles hit British ships. On 14 June the Argentines surrendered."
+      },
+      "significance": {
+        "de": "Die Niederlage beendete die Diktatur in Argentinien. Auf den Inseln wollen fast alle britisch bleiben, Argentinien erhebt weiter Anspruch.",
+        "en": "The defeat ended the dictatorship in Argentina. Almost everyone on the islands wants to stay British, and Argentina still claims them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HMS Broadsword and Hermes, 1982 (IWM).jpg",
+        "caption": {
+          "de": "Britische Kriegsschiffe im Falklandkrieg: die Broadsword und der Flugzeugträger Hermes.",
+          "en": "British warships in the Falklands War: the Broadsword and the aircraft carrier Hermes."
+        },
+        "credit": "Royal Navy",
+        "license": "OGL v1.0"
+      },
+      {
+        "type": "image",
+        "commons": "Argentine POWs.jpg",
+        "caption": {
+          "de": "Gefangene argentinische Soldaten in Stanley, kurz vor der Heimfahrt.",
+          "en": "Captured Argentine soldiers in Stanley, shortly before going home."
+        },
+        "credit": "Ken Griffiths",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:argentina",
+        "best": 649
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 255
+      }
+    ]
+  }
+}

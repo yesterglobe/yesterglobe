@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:hurricane-katrina",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hurrikan Katrina: New Orleans geht unter",
+    "en": "Hurricane Katrina: New Orleans goes under"
+  },
+  "summary": {
+    "de": "Die Deiche brechen, die Stadt läuft voll. Wer kein Auto hat, bleibt zurück und wartet tagelang auf Hilfe.",
+    "en": "The levees break and the city fills with water. Those without a car are left behind and wait for help for days."
+  },
+  "time": "2005-08-29",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16422",
+    "wikipedia": {
+      "de": "Hurrikan Katrina",
+      "en": "Hurricane Katrina"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.weather.gov/mob/katrina",
+      "title": "U.S. National Weather Service, Mobile: Hurricane Katrina, August 2005"
+    },
+    {
+      "url": "https://www.americanyawp.com/text/30-the-recent-past/",
+      "title": "Joseph L. Locke, Ben Wright (eds.): The American Yawp, chapter 30: The Recent Past",
+      "locator": "section IV, The End of the Bush Years"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+      "title": "Wikipedia (en): Hurricane Katrina"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-90.0783, 29.9761],
+      "name": {
+        "de": "New Orleans",
+        "en": "New Orleans"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 29. August 2005 traf Katrina auf die Küste von Louisiana und Mississippi. Der Sturm zog an New Orleans fast vorbei, doch das Wasser drückte die Deiche an mehr als 50 Stellen ein. Sie waren schlecht gebaut. Vier Fünftel der Stadt standen unter Wasser. Menschen saßen auf Dächern, Tausende drängten sich im Football-Stadion ohne Essen und Toiletten. Die meisten, die nicht fortkonnten, waren arm und schwarz.",
+        "en": "On 29 August 2005 Katrina hit the coast of Louisiana and Mississippi. The storm almost passed New Orleans by, but the water pushed in the levees in more than 50 places. They had been badly built. Four fifths of the city was under water. People sat on roofs, and thousands crowded into the football stadium without food and toilets. Most of those who could not get away were poor and Black."
+      },
+      "significance": {
+        "de": "Die Hilfe kam so spät, dass das Vertrauen in Präsident Bush zerbrach. Viele Familien kehrten nie zurück.",
+        "en": "Help came so late that trust in President Bush was shattered. Many families never returned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KatrinaNewOrleansFlooded edit2.jpg",
+        "caption": {
+          "de": "New Orleans unter Wasser, 29. August 2005.",
+          "en": "New Orleans under water, 29 August 2005."
+        },
+        "credit": "U.S. Coast Guard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1392,
+        "high": 1833,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

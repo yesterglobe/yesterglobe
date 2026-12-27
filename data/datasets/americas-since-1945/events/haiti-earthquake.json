@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:haiti-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Haiti",
+    "en": "The Haiti earthquake"
+  },
+  "summary": {
+    "de": "Keine 30 Sekunden bebt die Erde bei Port-au-Prince. Mehr als hunderttausend Menschen sterben unter schlecht gebautem Beton.",
+    "en": "For less than 30 seconds the earth shakes near Port-au-Prince. More than a hundred thousand people die under badly built concrete."
+  },
+  "time": "2010-01-12",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q43777",
+    "wikipedia": {
+      "de": "Erdbeben in Haiti 2010",
+      "en": "2010 Haiti earthquake"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.paho.org/en/response-haitis-earthquake-2010",
+      "title": "Pan American Health Organization: Response to Haiti’s Earthquake in 2010"
+    },
+    {
+      "url": "https://www.history.com/this-day-in-history/january-12/massive-earthquake-strikes-haiti",
+      "title": "History.com: Massive earthquake strikes Haiti"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2010_Haiti_earthquake",
+      "title": "Wikipedia (en): 2010 Haiti earthquake"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-72.6339, 18.5108],
+      "name": {
+        "de": "Léogâne bei Port-au-Prince",
+        "en": "Léogâne near Port-au-Prince"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:haiti",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 16:53 Uhr brach eine Verwerfung dicht unter der Hauptstadt des ärmsten Landes in Amerika. 250.000 Wohnhäuser und 30.000 andere Gebäude stürzten ein oder wurden schwer beschädigt, auch der Präsidentenpalast, das Parlament und das Hauptquartier der Vereinten Nationen. Mehr als eine Million Menschen schlief danach im Freien und in Zelten. Im Oktober brach die Cholera aus. Blauhelme aus Nepal hatten sie eingeschleppt.",
+        "en": "At 16:53 a fault ruptured close beneath the capital of the poorest country in the Americas. 250,000 homes and 30,000 other buildings collapsed or were badly damaged, including the presidential palace, the parliament and the headquarters of the United Nations. More than a million people slept in the open and in tents afterwards. In October cholera broke out. UN peacekeepers from Nepal had brought it in."
+      },
+      "significance": {
+        "de": "Die Welt spendete Milliarden, doch nur wenig davon kam bei Haitis Behörden und Firmen an.",
+        "en": "The world gave billions, but only a little of it reached Haiti’s own authorities and companies."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Haitian national palace earthquake.jpg",
+        "caption": {
+          "de": "Der eingestürzte Präsidentenpalast in Port-au-Prince, 13. Januar 2010.",
+          "en": "The collapsed presidential palace in Port-au-Prince, 13 January 2010."
+        },
+        "credit": "Logan Abassi, UNDP",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Haiti earthquake camp.jpg",
+        "caption": {
+          "de": "Verletzte in einem Lager, zwei Tage nach dem Beben.",
+          "en": "Injured people in a camp two days after the earthquake."
+        },
+        "credit": "Roosewelt Pinheiro, Agência Brasil",
+        "license": "CC BY 3.0 br"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 100000,
+        "high": 316000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Regierung Haitis nannte 316.000 Tote, viele Fachleute gehen von weniger aus.",
+          "en": "The government of Haiti gave 316,000 dead, and many experts assume fewer."
+        }
+      }
+    ]
+  }
+}
