@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:first-congo-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Mobutu wird gestürzt",
+    "en": "Mobutu is toppled"
+  },
+  "summary": {
+    "de": "Ruanda marschiert im Kongo ein, um Mörder zu jagen. Am Ende fällt der Diktator, und wieder sterben Hunderttausende.",
+    "en": "Rwanda marches into the Congo to hunt murderers. In the end the dictator falls, and once more hundreds of thousands die."
+  },
+  "time": {
+    "start": "1996-10-24",
+    "end": "1997-05-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q838695",
+    "wikipedia": {
+      "de": "Erster Kongokrieg",
+      "en": "First Congo War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2009/08/21/dr-congo-chronology",
+      "title": "Human Rights Watch: DR Congo: Chronology"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Congo_War",
+      "title": "Wikipedia (en): First Congo War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2336, -1.6794],
+      "name": {
+        "de": "Goma, Zaire",
+        "en": "Goma, Zaire"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:dr-congo",
+        "role": "defender"
+      },
+      {
+        "actor": "state:rwanda",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:uganda",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Völkermord waren über eine Million Hutu aus Ruanda in den Kongo geflohen, unter ihnen viele Täter. Aus den Lagern griffen sie weiter an. Ruandas neue Armee marschierte ein und half Rebellen unter Laurent-Désiré Kabila. Mobutus Soldaten liefen davon. Im Mai 1997 nahm Kabila Kinshasa ein und gab dem Land seinen alten Namen zurück. Unterwegs ermordeten seine Truppen und ihre Verbündeten auch Flüchtlinge, vielleicht 200.000.",
+        "en": "After the genocide more than a million Hutu had fled from Rwanda to the Congo, many perpetrators among them. From the camps they went on attacking. Rwanda’s new army marched in and helped rebels under Laurent-Désiré Kabila. Mobutu’s soldiers ran away. In May 1997 Kabila took Kinshasa and gave the country its old name back. On the way his troops and their allies murdered refugees too, perhaps 200,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mobutu.jpg",
+        "caption": {
+          "de": "Mobutu 1983 zu Gast in Washington.",
+          "en": "Mobutu as a guest in Washington, 1983."
+        },
+        "credit": "Frank Hall",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

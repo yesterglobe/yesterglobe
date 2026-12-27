@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:ethiopia-famine-1984",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hunger in Äthiopien",
+    "en": "Famine in Ethiopia"
+  },
+  "summary": {
+    "de": "Dürre und Krieg lassen Hunderttausende verhungern. Fernsehbilder bewegen Menschen in aller Welt zum Spenden.",
+    "en": "Drought and war make hundreds of thousands starve. Television pictures move people all over the world to donate."
+  },
+  "time": {
+    "start": "1983",
+    "end": "1985"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1637896",
+    "wikipedia": {
+      "de": "Hungersnot in Äthiopien 1984–1985",
+      "en": "1983–1985 famine in Ethiopia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/ethiopia/35.htm",
+      "title": "Library of Congress, Country Studies: Ethiopia, “Ethiopia in Crisis: Famine and Its Aftermath,1984-88”"
+    },
+    {
+      "url": "https://countrystudies.us/ethiopia/46.htm",
+      "title": "Library of Congress, Country Studies: Ethiopia, “Refugees, Drought, and Famine”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1983–1985_famine_in_Ethiopia",
+      "title": "Wikipedia (en): 1983–1985 famine in Ethiopia"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.5167, 12.5],
+      "name": {
+        "de": "Korem, Äthiopien",
+        "en": "Korem, Ethiopia"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:ethiopia-since-1974",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Norden fiel kein Regen. Schlimmer war der Krieg: Die Armee kämpfte gegen Rebellen in Tigray und Eritrea, zerstörte Ernten und hielt Hilfe zurück. Im Oktober 1984 zeigte die BBC die Lager, in denen jeden Tag Menschen starben. Musiker sammelten mit Liedern und Konzerten viel Geld. Die Regierung nutzte die Not und siedelte etwa 600.000 Menschen in den Süden um, viele mit Gewalt. Dabei starben Zehntausende.",
+        "en": "In the north there was no rain. Worse was the war: the army fought against rebels in Tigray and Eritrea, destroyed harvests and held back aid. In October 1984 the BBC showed the camps where people died every day. Musicians raised a great deal of money with songs and concerts. The government used the crisis and moved about 600,000 people to the south, many by force. Tens of thousands died in the process."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Famine help (3524682551).jpg",
+        "caption": {
+          "de": "Freiwillige des Äthiopischen Roten Kreuzes verteilen Essen, 1984.",
+          "en": "Volunteers of the Ethiopian Red Cross hand out food, 1984."
+        },
+        "credit": "British Red Cross",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300000,
+        "high": 1200000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

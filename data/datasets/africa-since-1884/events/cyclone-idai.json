@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:cyclone-idai",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Zyklon Idai verwüstet Beira",
+    "en": "Cyclone Idai devastates Beira"
+  },
+  "summary": {
+    "de": "Ein Wirbelsturm trifft Mosambik, Malawi und Simbabwe. Das Land steht unter Wasser, über tausend Menschen sterben.",
+    "en": "A cyclone hits Mozambique, Malawi and Zimbabwe. The land is under water, more than a thousand people die."
+  },
+  "time": "2019-03-14",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q62023294",
+    "wikipedia": {
+      "de": "Zyklon Idai",
+      "en": "Cyclone Idai"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://reliefweb.int/report/mozambique/emergency-recovery-mozambique-one-month-after-cyclone-idai",
+      "title": "ReliefWeb: From emergency to recovery: Mozambique one month after Cyclone Idai - Mozambique"
+    },
+    {
+      "url": "https://wmo.int/media/news/tropical-cyclone-idai-hits-mozambique",
+      "title": "World Meteorological Organization: Tropical Cyclone Idai hits Mozambique"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cyclone_Idai",
+      "title": "Wikipedia (en): Cyclone Idai"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.85, -19.8333],
+      "name": {
+        "de": "Beira, Mosambik",
+        "en": "Beira, Mozambique"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:mozambique",
+        "role": "participant"
+      },
+      {
+        "actor": "state:zimbabwe",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 15. März 2019 traf der Sturm die Hafenstadt mit über 150 Kilometern pro Stunde. Blechdächer flogen durch die Luft, über 110.000 Häuser wurden zerstört. Dann kam das Wasser und überschwemmte ganze Landstriche. Mehr als drei Millionen Menschen in mehreren Ländern waren betroffen. Danach brach die Cholera aus, denn sauberes Wasser fehlte. Fast 750.000 Menschen wurden dagegen geimpft.",
+        "en": "On the night of 14 March 2019 the storm hit the port city at more than 150 kilometres per hour. Sheets of roofing flew through the air, more than 110,000 homes were destroyed. Then the water came and flooded whole regions. More than three million people in several countries were affected. Afterwards cholera broke out because clean water was lacking. Almost 750,000 people were vaccinated against it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destroyed houses in Beira, Mozambique (9409).jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Beira, März 2019.",
+          "en": "Destroyed houses in Beira, March 2019."
+        },
+        "credit": "Rein Skullerud, WFP",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Idai 2019-03-14 1135Z.jpg",
+        "caption": {
+          "de": "Der Zyklon vor der Küste von Mosambik, 14. März 2019.",
+          "en": "The cyclone off the coast of Mozambique, 14 March 2019."
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1593,
+        "confidence": "approximate",
+        "note": {
+          "de": "In allen betroffenen Ländern.",
+          "en": "In all the countries affected."
+        }
+      }
+    ]
+  }
+}

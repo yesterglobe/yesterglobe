@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:massacre-of-el-fasher",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von El Fasher",
+    "en": "The massacre of El Fasher"
+  },
+  "summary": {
+    "de": "Nach anderthalb Jahren Belagerung erobert die RSF die Stadt. In wenigen Tagen ermordet sie Tausende, vielleicht Zehntausende.",
+    "en": "After a siege of a year and a half the RSF captures the city. In a few days it murders thousands, perhaps tens of thousands."
+  },
+  "time": {
+    "start": "2025-10-26",
+    "end": "2025-11-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q136673545",
+    "wikipedia": {
+      "de": "Al-Fāschir-Massaker",
+      "en": "El Fasher massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2026/02/1166997",
+      "title": "UN News: Sudan: ‘Hallmarks of genocide’ found in El Fasher"
+    },
+    {
+      "url": "https://www.amnesty.org/en/latest/news/2026/07/sudan-rsf-atrocities-in-el-fasher-a-stain-on-the-conscience-of-humanity-new-report/",
+      "title": "Amnesty International: Sudan: RSF atrocities in El Fasher"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Fasher_massacre",
+      "title": "Wikipedia (en): El Fasher massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.35, 13.6306],
+      "name": {
+        "de": "El Fasher, Darfur, Sudan",
+        "en": "El Fasher, Darfur, Sudan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sudan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "El Fasher war die letzte große Stadt in Darfur, die sich hielt. 260.000 Menschen waren eingeschlossen und aßen am Ende Tierfutter. Am 26. Oktober 2025 zog die Armee ab. Die RSF jagte die Menschen, die über den Erdwall flohen, und tötete Hunderte in der Geburtsklinik. Ihre Kämpfer stellten Videos davon ins Netz. Auf Satellitenbildern sah man Blut. Ermittler der UNO erkannten Merkmale eines Völkermords an den Zaghawa und Fur. Zwanzig Jahre zuvor hatten die Vorgänger der RSF hier schon gemordet.",
+        "en": "El Fasher was the last large city in Darfur that held out. 260,000 people were trapped and in the end ate animal feed. On 26 October 2025 the army withdrew. The RSF hunted people who fled across the earth wall and killed hundreds in the maternity hospital. Its fighters put videos of it online. Blood could be seen on satellite images. UN investigators recognised hallmarks of genocide against the Zaghawa and Fur. Twenty years earlier the predecessors of the RSF had already murdered here."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tawila refugees setting up shelter.jpg",
+        "caption": {
+          "de": "Menschen aus El Fasher bauen in Tawila eine Unterkunft, Oktober 2025.",
+          "en": "People from El Fasher build a shelter in Tawila, October 2025."
+        },
+        "credit": "Mohamed Elgoni, OCHA",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 10000,
+        "high": 70000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Niemand hat gezählt. Forscher gehen von Zehntausenden aus.",
+          "en": "Nobody has counted. Researchers assume tens of thousands."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:sudan-war-2023"
+      }
+    ]
+  }
+}

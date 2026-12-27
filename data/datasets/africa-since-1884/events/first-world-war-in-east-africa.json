@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:first-world-war-in-east-africa",
+  "kind": "event.war",
+  "title": {
+    "de": "Der vergessene Krieg der Träger",
+    "en": "The forgotten war of the carriers"
+  },
+  "summary": {
+    "de": "Europas Weltkrieg kommt nach Ostafrika. Hunderttausende müssen Lasten schleppen, und Unzählige sterben daran.",
+    "en": "Europe’s world war comes to East Africa. Hundreds of thousands have to carry loads, and countless people die of it."
+  },
+  "time": {
+    "start": "1914-08",
+    "end": "1918-11-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q705571",
+    "wikipedia": {
+      "de": "Erster Weltkrieg in Ostafrika",
+      "en": "East African campaign (World War I)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cwgc.org/stories/stories/carrier-bokari-2303-b-coy-sierra-leone-carrier-corps-waff/",
+      "title": "Commonwealth War Graves Commission: Carrier Bokari"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)",
+      "title": "Wikipedia (en): East African campaign (World War I)",
+      "locator": "Introduction; Belgian Congo; Mozambique; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.0, -9.0],
+      "name": {
+        "de": "Süden Tansanias",
+        "en": "Southern Tanzania"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      },
+      {
+        "actor": "state:portuguese-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Paul von Lettow-Vorbeck zog mit afrikanischen Soldaten, den Askari, vier Jahre lang durch das Land und lebte von den Vorräten der Dörfer. Britische, südafrikanische, indische, belgische und portugiesische Truppen jagten ihn. Straßen gab es kaum, die Tsetsefliege tötete die Tiere. Also trugen Menschen Munition und Essen, viele dazu gezwungen. Bis 1917 starben allein auf britischer Seite 95.000 Träger, 45.000 davon aus Kenia. Lettow-Vorbeck ergab sich erst zwei Wochen nach dem Frieden in Europa.",
+        "en": "For four years Paul von Lettow-Vorbeck moved through the country with African soldiers, the askari, and lived off the stores of the villages. British, South African, Indian, Belgian and Portuguese troops hunted him. There were hardly any roads, and the tsetse fly killed the animals. So people carried ammunition and food, many of them by force. By 1917 95,000 carriers had died on the British side alone, 45,000 of them from Kenya. Lettow-Vorbeck surrendered only two weeks after peace had come to Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ministry of Information First World War Official Collection Q15528.jpg",
+        "caption": {
+          "de": "Träger und Soldaten der Briten auf dem Weg durch Portugiesisch-Ostafrika.",
+          "en": "Carriers and soldiers of the British on the way through Portuguese East Africa."
+        },
+        "credit": "Imperial War Museums",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Lettow's surrender.jpg",
+        "caption": {
+          "de": "Lettow-Vorbeck legt die Waffen nieder, November 1918. Gemälde eines afrikanischen Künstlers.",
+          "en": "Lettow-Vorbeck lays down his arms, November 1918. Painting by an African artist."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 95000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Träger bis 1917",
+          "en": "Carriers up to 1917"
+        }
+      }
+    ]
+  }
+}

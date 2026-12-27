@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:darfur",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Darfur brennt",
+    "en": "Darfur is burning"
+  },
+  "summary": {
+    "de": "Sudans Regierung schickt Reitermilizen gegen die Dörfer in Darfur. Etwa 300.000 Menschen sterben, Millionen fliehen.",
+    "en": "Sudan’s government sends mounted militias against the villages of Darfur. About 300,000 people die, millions flee."
+  },
+  "time": {
+    "start": "2003-02",
+    "end": "2020-08-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q190758",
+    "wikipedia": {
+      "de": "Darfur-Konflikt",
+      "en": "War in Darfur"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.icc-cpi.int/darfur/albashir",
+      "title": "International Criminal Court: Al Bashir Case"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/War_in_Darfur",
+      "title": "Wikipedia (en): War in Darfur"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/El_Fasher_massacre",
+      "title": "Wikipedia (en): El Fasher massacre",
+      "locator": "Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.35, 13.6306],
+      "name": {
+        "de": "Darfur, Sudan",
+        "en": "Darfur, Sudan"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:sudan",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Darfur leben Bauern vom Volk der Fur, Masalit und Zaghawa neben arabischen Hirten. Anfang 2003 griffen Rebellen die Regierung an, weil sie das Gebiet vernachlässigte. Die Regierung bewaffnete Milizen, die Dschandschawid. Flugzeuge warfen Bomben, Reiter überfielen die Dörfer, töteten Menschen und vergewaltigten Frauen. 2009 erließ der Internationale Strafgerichtshof Haftbefehl gegen Präsident Baschir, später auch wegen Völkermords. Ausgeliefert wurde er bis heute nicht. Aus den Milizen wurde später die RSF.",
+        "en": "In Darfur farmers of the Fur, Masalit and Zaghawa peoples live beside Arab herders. In early 2003 rebels attacked the government because it neglected the region. The government armed militias, the Janjaweed. Aircraft dropped bombs, horsemen attacked the villages, killed people and raped women. In 2009 the International Criminal Court issued a warrant for President Bashir, later for genocide too. To this day he has not been handed over. The militias later became the RSF."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Refugee camp Chad.jpg",
+        "caption": {
+          "de": "Lager für Vertriebene aus Darfur im Tschad, 2005.",
+          "en": "Camp for people from Darfur in Chad, 2005."
+        },
+        "credit": "Mark Knobil",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Displaced persons with water tank in Genenia, West Darfur in 2007.jpg",
+        "caption": {
+          "de": "Menschen an einem Wassertank im Lager Ardamata, 2007.",
+          "en": "People at a water tank in the Ardamata camp, 2007."
+        },
+        "credit": "Nite Owl",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

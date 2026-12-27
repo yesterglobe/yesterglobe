@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:mozambique-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Mosambik: Krieg gegen das eigene Volk",
+    "en": "Mozambique: war on its own people"
+  },
+  "summary": {
+    "de": "Rhodesien und Südafrika rüsten Rebellen aus, um das junge Land zu schwächen. Über eine Million Menschen sterben.",
+    "en": "Rhodesia and South Africa arm rebels to weaken the young country. More than a million people die."
+  },
+  "time": {
+    "start": "1977",
+    "end": "1992-10-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q657661",
+    "wikipedia": {
+      "de": "Mosambikanischer Bürgerkrieg",
+      "en": "Mozambican Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/energy-government-and-defense-magazines/mozambique-independence-and-dirty-war",
+      "title": "Encyclopedia.com: Mozambique: Independence and a Dirty War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
+      "title": "Wikipedia (en): Mozambican Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.75, -18.9],
+      "name": {
+        "de": "Provinz Sofala, Mosambik",
+        "en": "Sofala Province, Mozambique"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:mozambique",
+        "role": "defender"
+      },
+      {
+        "actor": "state:rhodesia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:republic-of-south-africa",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mosambik half den Kämpfern gegen die weißen Regierungen der Nachbarländer. Die rächten sich und unterstützten die RENAMO. Diese Truppe zerstörte Schulen, Krankenhäuser und Eisenbahnen, tötete Dorfbewohner und zwang Kinder zum Kämpfen. Auch die Armee beging Verbrechen. Fünf Millionen Menschen flohen. Als die Apartheid zu Ende ging, war kein Geld für den Krieg mehr da. 1992 schlossen beide Seiten in Rom Frieden. Minen lagen noch lange im Boden.",
+        "en": "Mozambique helped the fighters against the white governments of the neighbouring countries. These took revenge and supported RENAMO. This force destroyed schools, hospitals and railways, killed villagers and forced children to fight. The army committed crimes too. Five million people fled. When apartheid came to an end, there was no more money for the war. In 1992 both sides made peace in Rome. Mines stayed in the ground for a long time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Land mine victim 1 (4364925531).jpg",
+        "caption": {
+          "de": "Pita Roque verlor durch eine Mine ein Bein. Foto von 2007.",
+          "en": "Pita Roque was injured by a landmine. Photograph from 2007."
+        },
+        "credit": "Ton Rulkens",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Afonso Dhlakama, 1993 in Maringue.jpg",
+        "caption": {
+          "de": "Afonso Dhlakama, Anführer der RENAMO, 1993.",
+          "en": "Afonso Dhlakama, leader of RENAMO, 1993."
+        },
+        "credit": "Barnaby Phillips",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "best": 5000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

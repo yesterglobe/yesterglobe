@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:ebola-discovered",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ein neues Virus am Ebola",
+    "en": "A new virus by the Ebola River"
+  },
+  "summary": {
+    "de": "In einem Dorf im Kongo sterben fast alle, die krank werden. Das Virus bekommt den Namen eines Flusses.",
+    "en": "In a village in the Congo almost everyone who falls ill dies. The virus is named after a river."
+  },
+  "time": {
+    "start": "1976-08",
+    "end": "1976-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q18534972",
+    "wikipedia": {
+      "en": "1976 Zaire Ebola virus outbreak"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1976_Zaire_Ebola_virus_outbreak",
+      "title": "Wikipedia (en): 1976 Zaire Ebola virus outbreak"
+    },
+    {
+      "url": "https://reliefweb.int/report/congo/who-fact-sheet-ebola-haemorrhagic-fever-revised-may-2004",
+      "title": "ReliefWeb: WHO fact sheet: Ebola haemorrhagic fever (2004)"
+    },
+    {
+      "url": "https://www.encyclopedia.com/media/educational-magazines/virus-hunters",
+      "title": "Encyclopedia.com: Virus Hunters"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.2244, 2.8231],
+      "name": {
+        "de": "Yambuku, Zaire",
+        "en": "Yambuku, Zaire"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:dr-congo",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mabalo Lokela leitete die Schule von Yambuku. Ende August 1976 bekam er Fieber und wurde im Krankenhaus der Mission gegen Malaria behandelt. Die Schwestern dort benutzten dieselben Spritzen für viele Patienten. So steckten sich immer mehr Menschen an, auch bei Beerdigungen. 280 von 318 Kranken starben. Das Krankenhaus schloss, die Gegend wurde abgeriegelt, und die Seuche endete. Das Virus kam seitdem oft wieder.",
+        "en": "Mabalo Lokela was the head of the school in Yambuku. At the end of August 1976 he had a fever and was treated for malaria in the mission hospital. The sisters there used the same syringes for many patients. So more and more people were infected, also at funerals. 280 of 318 patients died. The hospital closed, the area was sealed off, and the epidemic ended. The virus has come back often since."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Community portrait of Yambuku, Zaire -- 1976.jpg",
+        "caption": {
+          "de": "Bewohner von Yambuku, die 1976 untersucht wurden.",
+          "en": "Residents of Yambuku who were examined in 1976."
+        },
+        "credit": "Lyle Conrad, CDC",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ebola virus virion.jpg",
+        "caption": {
+          "de": "Das Ebolavirus unter dem Elektronenmikroskop.",
+          "en": "The Ebola virus under the electron microscope."
+        },
+        "credit": "Cynthia Goldsmith, CDC",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 280,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:battle-of-mogadishu",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht von Mogadischu",
+    "en": "The Battle of Mogadishu"
+  },
+  "summary": {
+    "de": "US-Soldaten wollen Helfer eines Kriegsherrn fangen und geraten in eine Falle. Danach ziehen sich viele Staaten aus Somalia zurück.",
+    "en": "US soldiers want to catch aides of a warlord and end up in a trap. Afterwards many states withdraw from Somalia."
+  },
+  "time": {
+    "start": "1993-10-03",
+    "end": "1993-10-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q52226",
+    "wikipedia": {
+      "de": "Schlacht von Mogadischu",
+      "en": "Battle of Mogadishu (1993)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unosom2backgr1.html",
+      "title": "United Nations Peacekeeping: Somalia, UNOSOM II, Background"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mogadishu_(1993)",
+      "title": "Wikipedia (en): Battle of Mogadishu (1993)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.3419, 2.0392],
+      "name": {
+        "de": "Mogadischu, Somalia",
+        "en": "Mogadishu, Somalia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eigentlich sollten die Truppen dafür sorgen, dass Essen bei den Hungernden ankommt. Doch die UNO geriet in einen Krieg mit dem Kriegsherrn Mohammed Farah Aidid. Am 3. Oktober 1993 schossen seine Leute zwei Hubschrauber über der Stadt ab. Eine Nacht lang wurde gekämpft. 18 Amerikaner und Hunderte Somalier starben. Das Fernsehen zeigte, wie ein Toter durch die Straßen geschleift wurde. Die USA zogen ab. Ein halbes Jahr später griffen sie auch deshalb in Ruanda nicht ein.",
+        "en": "The troops were really meant to make sure that food reached the starving. But the UN got into a war with the warlord Mohamed Farrah Aidid. On 3 October 1993 his men shot down two helicopters over the city. They fought all night. 18 Americans and hundreds of Somalis died. Television showed a dead man being dragged through the streets. The United States withdrew. Half a year later this was one reason why they did not step in in Rwanda."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mogadishu technical.jpg",
+        "caption": {
+          "de": "Bewaffnete auf einem Geländewagen in Mogadischu, 1992 oder 1993.",
+          "en": "Armed men on a pickup in Mogadishu, 1992 or 1993."
+        },
+        "credit": "CT Snow",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Black Hawk Down Rangers under fire October 3, 1993.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten unter Beschuss, 3. Oktober 1993.",
+          "en": "American soldiers under fire, 3 October 1993."
+        },
+        "credit": "US Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 18,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:somalia",
+        "low": 133,
+        "high": 700,
+        "confidence": "disputed",
+        "note": {
+          "de": "Kämpfer und Zivilisten, die Angaben gehen weit auseinander.",
+          "en": "Fighters and civilians, figures differ widely."
+        }
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:somalia-collapses"
+      }
+    ]
+  }
+}

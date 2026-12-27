@@ -1,6 +1,6 @@
 import { fromCivil } from '@atlas/chronology';
 import { describe, expect, it } from 'vitest';
-import type { Polygon } from '../geo/rings.ts';
+import { type Polygon, ringArea } from '../geo/rings.ts';
 import { type Handovers, handOver } from './handover.ts';
 import type { TerritoryRow } from './territories.ts';
 
@@ -72,8 +72,52 @@ describe('land that changes hands on a day', () => {
     expect(owners(result, fromCivil(1962), isle)).toEqual(['Empire']);
   });
 
+  it('is cut out of the land of an empire where a new border runs through it', () => {
+    const strip = (from: number, to: number): Polygon => [
+      [
+        ...[from, to].map((x): [number, number] => [x, 0]),
+        ...[to, from].map((x): [number, number] => [x, 1000]),
+        [from, 0],
+      ],
+    ];
+    const whole: Polygon = [
+      [
+        [0, 0],
+        [1000, 0],
+        [2000, 0],
+        [2000, 1000],
+        [1000, 1000],
+        [0, 1000],
+        [0, 0],
+      ],
+    ];
+    const rows = [
+      row('Empire', 1950, 1962, whole),
+      row('Empire', 1963, 1970, strip(0, 1000)),
+      row('Jamaica', 1963, 2024, strip(1000, 2000)),
+    ];
+    const result = handOver(rows, on('1962-08-06'));
+    const size = (when: number, name: string) =>
+      result
+        .filter((r) => r.name.en === name && r.from <= when && r.to > when)
+        .flatMap((r) => r.polygons)
+        .reduce((sum, p) => sum + Math.abs(ringArea(p[0] ?? [])), 0);
+    expect([size(day - 1, 'Empire'), size(day - 1, 'Jamaica')]).toEqual([2e6, 0]);
+    expect([size(day, 'Empire'), size(day, 'Jamaica')]).toEqual([1e6, 1e6]);
+
+    // The same where the source is years early.
+    const later = handOver(rows, on('1965-08-06'));
+    const early = later.filter((r) => r.name.en === 'Empire' && r.from === fromCivil(1963));
+    expect(early.flatMap((r) => r.polygons)).toHaveLength(2);
+    expect(later.filter((r) => r.name.en === 'Jamaica')).toMatchObject([
+      { from: fromCivil(1965, 8, 6) },
+    ]);
+  });
+
   it('is an error where the names do not fit, so that a typo is not a wrong map', () => {
     const rows = [row('Empire', 1950, 1962, isle), row('Jamaica', 1963, 2024, island)];
     expect(() => handOver(rows, on('1962-08-06'))).toThrow('never held');
+    const late = [row('Empire', 1950, 1960, island), row('Jamaica', 1963, 2024, island)];
+    expect(() => handOver(late, on('1962-08-06'))).toThrow('is gone before');
   });
 });

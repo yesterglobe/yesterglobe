@@ -1,0 +1,150 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:behanzin-into-exile",
+  "kind": "operation.movement",
+  "title": {
+    "de": "König Béhanzin wird verschleppt",
+    "en": "King Béhanzin is taken away"
+  },
+  "summary": {
+    "de": "Der letzte freie König von Dahomey ergibt sich. Frankreich bringt ihn über den Atlantik nach Martinique und später nach Algerien. Dort stirbt er.",
+    "en": "The last free king of Dahomey surrenders. France takes him across the Atlantic to Martinique and later to Algeria. There he dies."
+  },
+  "time": {
+    "start": "1894-01-15",
+    "end": "1906-12-10"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Béhanzin",
+      "title": "Wikipedia (en): Béhanzin"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War",
+      "title": "Wikipedia (en): Second Franco-Dahomean War"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:france",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1894-01-15",
+          "at": [1.99, 7.19],
+          "place": "Abomey",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War",
+              "title": "Wikipedia (en): Second Franco-Dahomean War"
+            }
+          ]
+        },
+        {
+          "t": "1894-02-01",
+          "at": [2.43, 6.37],
+          "place": "Cotonou",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1894-02-12",
+          "at": [-14.0, 4.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1894-02-20",
+          "at": [-19.0, 14.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1894-03-15",
+          "at": [-61.07, 14.6],
+          "place": "Martinique",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War",
+              "title": "Wikipedia (en): Second Franco-Dahomean War"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1906-02",
+          "at": [-61.07, 14.6],
+          "place": "Martinique",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Béhanzin",
+              "title": "Wikipedia (en): Béhanzin"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1906-03",
+          "at": [-10.0, 36.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1906-04",
+          "at": [3.06, 36.77],
+          "place": "Algerien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Béhanzin",
+              "title": "Wikipedia (en): Béhanzin"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1906-12-10",
+          "at": [3.06, 36.77],
+          "place": "Algerien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Béhanzin",
+              "title": "Wikipedia (en): Béhanzin"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:fall-of-dahomey"
+      }
+    ]
+  }
+}

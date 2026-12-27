@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:tigray-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg um Tigray",
+    "en": "The war over Tigray"
+  },
+  "summary": {
+    "de": "Ein Friedensnobelpreisträger führt Krieg im eigenen Land. Tigray wird abgeriegelt, Hunderttausende sterben.",
+    "en": "A Nobel Peace Prize winner wages war in his own country. Tigray is sealed off, hundreds of thousands die."
+  },
+  "time": {
+    "start": "2020-11-03",
+    "end": "2022-11-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q101231200",
+    "wikipedia": {
+      "de": "Bürgerkrieg in Äthiopien ab 2020",
+      "en": "Tigray war"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2023/11/02/ethiopia-atrocities-mar-ceasefire-anniversary",
+      "title": "Human Rights Watch: Ethiopia: Atrocities Mar Ceasefire Anniversary"
+    },
+    {
+      "url": "https://www.hrw.org/news/2022/11/04/ethiopia-truce-needs-robust-rights-monitoring",
+      "title": "Human Rights Watch: Ethiopia: Truce Needs Robust Rights Monitoring"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tigray_war",
+      "title": "Wikipedia (en): Tigray war"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.4769, 13.4969],
+      "name": {
+        "de": "Mekelle, Tigray, Äthiopien",
+        "en": "Mekelle, Tigray, Ethiopia"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:ethiopia-since-1974",
+        "role": "participant"
+      },
+      {
+        "actor": "state:eritrea",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange hatten Politiker aus Tigray Äthiopien regiert. Mit Abiy Ahmed verloren sie die Macht. Im November 2020 griffen ihre Truppen Stützpunkte der Armee an. Abiy schickte Soldaten, auch Eritrea marschierte ein. In Aksum und anderen Orten wurden Hunderte Zivilisten erschossen. Vergewaltigung war eine Waffe. Die Regierung ließ kaum Hilfe durch, Strom, Telefon und Banken waren abgeschaltet. Auch die Truppen aus Tigray töteten Zivilisten. Forscher schätzen die Toten auf 160.000 bis 600.000.",
+        "en": "Politicians from Tigray had long ruled Ethiopia. With Abiy Ahmed they lost power. In November 2020 their troops attacked bases of the army. Abiy sent soldiers, and Eritrea marched in too. In Axum and other places hundreds of civilians were shot. Rape was a weapon. The government let hardly any aid through, and electricity, phones and banks were switched off. The troops from Tigray killed civilians too. Researchers put the dead at 160,000 to 600,000."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A destroyed tank in Axum, Tigray - June 2021.png",
+        "caption": {
+          "de": "Ein zerstörter Panzer in Aksum, Juni 2021.",
+          "en": "A destroyed tank in Axum, June 2021."
+        },
+        "credit": "Yan Boechat, VOA",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Internally displaced people in Shire Tigray April 2021 05.jpg",
+        "caption": {
+          "de": "Vertriebene in Shire, April 2021.",
+          "en": "Displaced people in Shire, April 2021."
+        },
+        "credit": "Rastakwere",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 162000,
+        "high": 600000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Durch Kämpfe, Morde, Hunger und fehlende Medizin.",
+          "en": "From fighting, murders, hunger and lack of medicine."
+        }
+      }
+    ]
+  }
+}

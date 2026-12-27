@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:mali-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg in der Wüste Malis",
+    "en": "War in the desert of Mali"
+  },
+  "summary": {
+    "de": "Tuareg und Islamisten erobern den Norden. Erst hilft Frankreich, dann holt die Regierung Söldner aus Russland.",
+    "en": "Tuareg and Islamists conquer the north. First France helps, then the government brings in mercenaries from Russia."
+  },
+  "time": {
+    "start": "2012-01-16",
+    "end": null
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2946372",
+    "wikipedia": {
+      "de": "Krieg in Mali seit 2012",
+      "en": "Mali War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/violent-extremism-sahel",
+      "title": "Council on Foreign Relations: Violent Extremism in the Sahel"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mali_War",
+      "title": "Wikipedia (en): Mali War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.05, 16.2667],
+      "name": {
+        "de": "Gao, Mali",
+        "en": "Gao, Mali"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:mali",
+        "role": "defender"
+      },
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele Tuareg hatten in Gaddafis Armee gedient und kamen mit seinen Waffen zurück. Sie wollten einen eigenen Staat. Doch bald nahmen ihnen Islamisten die Städte ab und führten strenge religiöse Strafen ein. Frankreichs Armee vertrieb sie Anfang 2013. Der Krieg ging trotzdem weiter, auch in den Nachbarländern. 2021 putschte das Militär zum zweiten Mal. Es holte russische Söldner, die Massaker an Zivilisten verübten. 2022 zog Frankreich ab.",
+        "en": "Many Tuareg had served in Gaddafi’s army and came back with its weapons. They wanted a state of their own. But soon Islamists took the towns from them and brought in harsh religious punishments. France’s army drove them out in early 2013. The war went on all the same, in the neighbouring countries too. In 2021 the military staged its second coup. It brought in Russian mercenaries, who massacred civilians. In 2022 France withdrew."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "French troops in Bamako.PNG",
+        "caption": {
+          "de": "Französische Soldaten in Bamako, 18. Januar 2013.",
+          "en": "French soldiers in Bamako, 18 January 2013."
+        },
+        "credit": "Idrissa Fall, VOA",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Islamist fighters in northern Mali.PNG",
+        "caption": {
+          "de": "Kämpfer der Islamisten in Nordmali, Juli 2012.",
+          "en": "Islamist fighters in northern Mali, July 2012."
+        },
+        "credit": "Idrissa Fall, VOA",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:paris-massacre-1961",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Tote in der Seine",
+    "en": "Bodies in the Seine"
+  },
+  "summary": {
+    "de": "Algerier demonstrieren friedlich in Paris. Polizisten erschlagen sie und werfen Menschen in den Fluss.",
+    "en": "Algerians demonstrate peacefully in Paris. Police beat them to death and throw people into the river."
+  },
+  "time": "1961-10-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q200472",
+    "wikipedia": {
+      "de": "Massaker von Paris",
+      "en": "1961 Paris massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.histoire-immigration.fr/en/node/3356",
+      "title": "Musée de l’histoire de l’immigration: Le 17 octobre 1961 à Paris"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1961_Paris_massacre",
+      "title": "Wikipedia (en): 1961 Paris massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3522, 48.8567],
+      "name": {
+        "de": "Paris, Frankreich",
+        "en": "Paris, France"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:france-since-1944",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:algeria",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nur Algerier durften abends nicht mehr auf die Straße. Dagegen gingen etwa 30.000 von ihnen ins Zentrum. Polizeipräfekt Maurice Papon hatte seinen Leuten Schutz versprochen, egal was sie taten. Im Zweiten Weltkrieg hatte er geholfen, Juden zu verschleppen. Jahrzehntelang leugnete der Staat das Verbrechen. 1998 gab die Regierung 40 Tote zu, Historiker rechnen mit 100 bis 300. Eine Tafel an der Brücke Saint-Michel erinnert daran.",
+        "en": "Only Algerians were no longer allowed on the street in the evening. Against this about 30,000 of them walked to the centre. Police chief Maurice Papon had promised his men protection, whatever they did. In the Second World War he had helped to deport Jews. For decades the state denied the crime. In 1998 the government admitted 40 dead, historians reckon with 100 to 300. A plaque at the Saint-Michel bridge recalls it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Plaque Pont Saint-Michel-2.jpg",
+        "caption": {
+          "de": "Die Tafel am Pont Saint-Michel in Paris: „Zum Gedenken an die vielen Algerier, die getötet wurden“.",
+          "en": "The plaque at the Pont Saint-Michel in Paris: “In memory of the many Algerians killed”."
+        },
+        "credit": "Algeria-SP",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 40,
+        "high": 300,
+        "confidence": "disputed"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:algerian-war"
+      }
+    ]
+  }
+}

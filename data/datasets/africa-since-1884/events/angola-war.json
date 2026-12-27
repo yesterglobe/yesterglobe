@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:angola-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Angola: 27 Jahre Krieg",
+    "en": "Angola: 27 years of war"
+  },
+  "summary": {
+    "de": "Am Tag der Unabhängigkeit kämpfen drei Gruppen um das Land. Kuba, Südafrika, die USA und die Sowjetunion mischen mit.",
+    "en": "On the day of independence three groups fight over the country. Cuba, South Africa, the United States and the Soviet Union join in."
+  },
+  "time": {
+    "start": "1975-11-11",
+    "end": "2002-04-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12055176",
+    "wikipedia": {
+      "de": "Bürgerkrieg in Angola",
+      "en": "Angolan Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/angola/38.htm",
+      "title": "Library of Congress, Country Studies: Angola, “South African Intervention”"
+    },
+    {
+      "url": "https://countrystudies.us/angola/39.htm",
+      "title": "Library of Congress, Country Studies: Angola, “Independence and the Rise of the Mpla Government”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Angolan_Civil_War",
+      "title": "Wikipedia (en): Angolan Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.2439, -8.8272],
+      "name": {
+        "de": "Luanda, Angola",
+        "en": "Luanda, Angola"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:angola",
+        "role": "participant"
+      },
+      {
+        "actor": "state:cuba",
+        "role": "participant"
+      },
+      {
+        "actor": "state:republic-of-south-africa",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Portugal ging am 11. November 1975 und übergab das Land niemandem. Die MPLA hielt die Hauptstadt, mit Soldaten aus Kuba und Waffen aus Moskau. Südafrika marschierte von Süden ein und half der UNITA, die USA auch. Öl und Diamanten bezahlten den Krieg weiter, als der Kalte Krieg längst vorbei war. Erst als UNITA-Chef Savimbi 2002 fiel, schwiegen die Waffen. Minen liegen bis heute in den Feldern.",
+        "en": "Portugal left on 11 November 1975 and handed the country to nobody. The MPLA held the capital, with soldiers from Cuba and weapons from Moscow. South Africa marched in from the south and helped UNITA, as did the United States. Oil and diamonds went on paying for the war long after the Cold War was over. Only when UNITA’s leader Savimbi was killed in 2002 did the guns fall silent. Mines still lie in the fields."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Building with Bullet-holes in Huambo, Angola.jpg",
+        "caption": {
+          "de": "Einschusslöcher in Huambo, 2008.",
+          "en": "Bullet holes in Huambo, 2008."
+        },
+        "credit": "jlrsousa",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Destroyed bridge by Angolan civil war.JPG",
+        "caption": {
+          "de": "Eine im Krieg zerstörte Brücke.",
+          "en": "A bridge destroyed in the war."
+        },
+        "credit": "Paulo César Santos",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 500000,
+        "high": 800000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "low": 1000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

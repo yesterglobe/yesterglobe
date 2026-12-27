@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:district-six",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Ein Stadtviertel wird ausgelöscht",
+    "en": "A neighbourhood is wiped out"
+  },
+  "summary": {
+    "de": "Die Regierung erklärt den District Six in Kapstadt für weiß. Über 60.000 Menschen verlieren ihre Häuser.",
+    "en": "The government declares District Six in Cape Town white. More than 60,000 people lose their homes."
+  },
+  "time": {
+    "start": "1966-02-11",
+    "end": "1982"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1229689",
+    "wikipedia": {
+      "de": "District Six",
+      "en": "District Six"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/District_Six",
+      "title": "Wikipedia (en): District Six",
+      "locator": "History; Apartheid era"
+    },
+    {
+      "url": "https://www.districtsix.co.za/about-district-six/",
+      "title": "District Six Museum: About District Six"
+    },
+    {
+      "url": "https://sahistory.org.za/dated-event/forced-removals-commence-district-six",
+      "title": "South African History Online: Forced Removals commence from District Six"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.433, -33.933],
+      "name": {
+        "de": "District Six, Kapstadt, Südafrika",
+        "en": "District Six, Cape Town, South Africa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:republic-of-south-africa",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im District Six lebten Menschen verschiedener Hautfarben Tür an Tür: Nachkommen befreiter Sklaven, Muslime, Juden, Xhosa, Einwanderer. Genau das sollte es in der Apartheid nicht geben. Am 11. Februar 1966 erklärte die Regierung das Viertel für weiß. Ab 1968 wurden die Familien in Siedlungen vor der Stadt gebracht, etwa 25 Kilometer weit weg. Bagger rissen die Häuser ab. Ein neues weißes Viertel entstand nie. Vieles blieb leer bis heute.",
+        "en": "In District Six people of different skin colours lived door to door: descendants of freed slaves, Muslims, Jews, Xhosa, immigrants. Under apartheid exactly this was not supposed to exist. On 11 February 1966 the government declared the neighbourhood white. From 1968 the families were taken to settlements outside the city, about 25 kilometres away. Bulldozers tore down the houses. The new white neighbourhood was never built. Much of it is empty to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "District Six from Signal Hill.jpg",
+        "caption": {
+          "de": "District Six von oben, 2013. Ein großer Teil liegt noch leer.",
+          "en": "District Six from above, 2013. A large part is still empty."
+        },
+        "credit": "Coolcaesar",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "District-Six-Memory-Plaque.jpg",
+        "caption": {
+          "de": "Tafel für die Vertriebenen an der Kirche der Herrnhuter.",
+          "en": "Plaque for the expelled at the Moravian church."
+        },
+        "credit": "Henry Trotter",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 60000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis 1982.",
+          "en": "Until 1982."
+        }
+      }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
 import { fromCivil } from '@atlas/chronology';
 import type { Dataset } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
+import type { Polygon } from '../geo/rings.ts';
 import type { Atlas } from '../load.ts';
 import {
   applyPriorities,
@@ -87,9 +88,22 @@ describe('a state that became another one within its borders', () => {
       source: 'https://example.org',
     },
   ];
-  const rows = (from: number, to: number) => {
+  const at = (lon: number, lat: number): Polygon => {
+    const [x, y] = [((lon + 180) * 2 ** 22) / 360, ((lat + 90) * 2 ** 22) / 360];
+    return [
+      [
+        [x, y],
+        [x + 9, y],
+        [x, y + 9],
+        [x, y],
+      ],
+    ];
+  };
+  const crete = at(25, 35);
+  const athens = at(23.7, 38);
+  const rows = (from: number, to: number, change = renamed) => {
     const row = fromCliopatria(state(from, to));
-    return row ? rename(row, renamed) : [];
+    return row ? rename({ ...row, dataset: 'world', polygons: [athens, crete] }, change) : [];
   };
   const day = fromCivil(1924, 3, 25);
 
@@ -103,6 +117,23 @@ describe('a state that became another one within its borders', () => {
   it('keeps one name where the day lies outside', () => {
     expect(rows(1920, 1922)).toMatchObject([{ entity: 'kingdom-of-greece' }]);
     expect(rows(1925, 1930)).toMatchObject([{ entity: 'greece', from: fromCivil(1925) }]);
+  });
+
+  it('gets its later name back where the source has it too early', () => {
+    const until = renamed.map((r) => ({ ...r, until: '1926-01-01' }));
+    expect(rows(1920, 1930, until).map((r) => [r.entity, r.to])).toEqual([
+      ['kingdom-of-greece', day],
+      ['greece', fromCivil(1926)],
+      ['kingdom-of-greece', fromCivil(1931)],
+    ]);
+  });
+
+  it('is another one in one place only, where the source mixes two up', () => {
+    const inCrete = renamed.map((r): Renamed[number] => ({ ...r, bbox: [23, 34, 27, 36] }));
+    expect(rows(1925, 1930, inCrete)).toMatchObject([
+      { entity: 'kingdom-of-greece', polygons: [athens] },
+      { entity: 'greece', polygons: [crete] },
+    ]);
   });
 });
 

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:morocco-earthquake-2023",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Erdbeben im Hohen Atlas",
+    "en": "Earthquake in the High Atlas"
+  },
+  "summary": {
+    "de": "Mitten in der Nacht bebt die Erde bei Marrakesch. In den Bergdörfern stürzen die Häuser aus Lehm ein.",
+    "en": "In the middle of the night the earth shakes near Marrakesh. In the mountain villages the houses of clay collapse."
+  },
+  "time": "2023-09-08",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q122351413",
+    "wikipedia": {
+      "de": "Erdbeben in Marokko 2023",
+      "en": "2023 Al Haouz earthquake"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.africanews.com/2023/09/14/all-you-need-to-know-about-the-morocco-earthquake-and-how-you-can-help/",
+      "title": "Africanews: All you need to know about the Morocco earthquake and how you can help"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2023_Al_Haouz_earthquake",
+      "title": "Wikipedia (en): 2023 Al Haouz earthquake"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-7.95, 31.35],
+      "name": {
+        "de": "Provinz Al Haouz, Marokko",
+        "en": "Al Haouz Province, Morocco"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:morocco",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Beben hatte die Stärke 6,8. Fast 3.000 Menschen starben. In manchen Dörfern kam mehr als die Hälfte der Bewohner um. Felsen versperrten die Straßen, und die Nachbarn gruben selbst nach Verschütteten. Viele Länder boten Hilfe an, die Regierung nahm nur wenige Angebote an. In Marrakesch stürzten Teile der alten Stadtmauer ein. Ein Jahr später lebten viele noch immer in Zelten.",
+        "en": "The quake had a magnitude of 6.8. Almost 3,000 people died. In some villages more than half the inhabitants were killed. Rocks blocked the roads, and neighbours dug for the buried themselves. Many countries offered help, but the government accepted only a few offers. In Marrakesh parts of the old city wall collapsed. A year later many still lived in tents."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Damages in Moulay Brahim 05.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Moulay Brahim, 9. September 2023.",
+          "en": "Destroyed houses in Moulay Brahim, 9 September 2023."
+        },
+        "credit": "alyaoum24",
+        "license": "CC BY 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Damaged Tinmal Mosque 14.jpg",
+        "caption": {
+          "de": "Die Moschee von Tinmal nach dem Beben.",
+          "en": "The mosque of Tinmal after the earthquake."
+        },
+        "credit": "Anfas Press",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2960,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

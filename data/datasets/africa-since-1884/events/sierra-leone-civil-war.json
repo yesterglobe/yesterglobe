@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:sierra-leone-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Diamanten und abgehackte Hände",
+    "en": "Diamonds and severed hands"
+  },
+  "summary": {
+    "de": "In Sierra Leone verkaufen Rebellen Diamanten, um Waffen zu bezahlen. Sie verstümmeln Menschen und machen Kinder zu Soldaten.",
+    "en": "In Sierra Leone rebels sell diamonds to pay for weapons. They mutilate people and turn children into soldiers."
+  },
+  "time": {
+    "start": "1991-03-23",
+    "end": "2002-01-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q795269",
+    "wikipedia": {
+      "de": "Bürgerkrieg in Sierra Leone",
+      "en": "Sierra Leone Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unamsil/background.html",
+      "title": "United Nations Peacekeeping: Sierra Leone, UNAMSIL, Background"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sierra_Leone_Civil_War",
+      "title": "Wikipedia (en): Sierra Leone Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-11.1833, 7.8667],
+      "name": {
+        "de": "Kenema, Sierra Leone",
+        "en": "Kenema, Sierra Leone"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:sierra-leone",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Rebellen der RUF kamen aus Liberia, mit Hilfe von Charles Taylor. Sie besetzten die Gebiete mit den Diamanten. Sie raubten Kinder und machten sie zu Soldaten. Vielen Menschen hackten sie mit Macheten die Hände ab. Zweieinhalb Millionen flohen. Truppen der UNO und Großbritanniens halfen, den Krieg zu beenden, und sammelten die Waffen ein. Danach klagte ein eigenes Gericht die Anführer an. Auch Liberias Präsident Taylor kam wegen dieses Krieges ins Gefängnis.",
+        "en": "The rebels of the RUF came from Liberia, with help from Charles Taylor. They occupied the areas with the diamonds. They abducted children and turned them into soldiers. They hacked off many people’s hands with machetes. Two and a half million fled. Troops of the UN and Britain helped to end the war and collected the weapons. Afterwards a special court charged the leaders. Liberia’s president Taylor went to prison for this war too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "School destroyed by Sierra Leone Civil War.jpg",
+        "caption": {
+          "de": "Eine von der RUF zerstörte Schule in Koindu.",
+          "en": "A school in Koindu destroyed by the RUF."
+        },
+        "credit": "Laura Lartigue, USAID",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Alluvial diamond miner Sierra Leone 2005.jpg",
+        "caption": {
+          "de": "Ein Mann sucht in Kono nach Diamanten, 2005.",
+          "en": "A man looks for diamonds in Kono, 2005."
+        },
+        "credit": "Laura Lartigue, USAID",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 50000,
+        "high": 70000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "best": 2500000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

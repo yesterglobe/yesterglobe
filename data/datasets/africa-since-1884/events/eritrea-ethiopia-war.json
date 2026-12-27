@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:eritrea-ethiopia-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg um ein Dorf namens Badme",
+    "en": "War over a village called Badme"
+  },
+  "summary": {
+    "de": "Zwei arme Länder, eben noch Verbündete, kämpfen um ein Stück trockenes Land. Zehntausende junge Leute fallen.",
+    "en": "Two poor countries, allies until recently, fight over a piece of dry land. Tens of thousands of young people are killed."
+  },
+  "time": {
+    "start": "1998-05-06",
+    "end": "2000-06-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q832273",
+    "wikipedia": {
+      "de": "Eritreisch-Äthiopischer Krieg",
+      "en": "Eritrean–Ethiopian War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/2003/ethioerit0103/ethioerit0103-02.htm",
+      "title": "Human Rights Watch: The Horn of Africa War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War",
+      "title": "Wikipedia (en): Eritrean–Ethiopian War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.8033, 14.7261],
+      "name": {
+        "de": "Badme, Grenze von Eritrea und Äthiopien",
+        "en": "Badme, border of Eritrea and Ethiopia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:eritrea",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ethiopia-since-1974",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Als Eritrea sich 1993 löste, wurde die Grenze nie genau gezogen. Im Mai 1998 kam es bei Badme zu Schüssen, dann rückte Eritreas Armee ein. Die Soldaten lagen in langen Gräben. 600.000 Menschen verloren ihr Zuhause. Eine Kommission sprach Badme später Eritrea zu, Äthiopien zog nicht ab. Erst 2018 schlossen Äthiopiens neuer Regierungschef Abiy Ahmed und Eritreas Präsident Frieden.",
+        "en": "When Eritrea broke away in 1993, the border was never drawn exactly. In May 1998 there was shooting near Badme, then Eritrea’s army moved in. The soldiers lay in long trenches. 600,000 people lost their homes. A commission later awarded Badme to Eritrea, but Ethiopia did not withdraw. Only in 2018 did Ethiopia’s new prime minister Abiy Ahmed and Eritrea’s president make peace."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 70000,
+        "high": 300000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Soldaten beider Seiten.",
+          "en": "Soldiers of both sides."
+        }
+      }
+    ]
+  }
+}

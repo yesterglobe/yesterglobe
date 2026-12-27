@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:shark-island",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Haifischinsel: ein Lager des Todes",
+    "en": "Shark Island: a camp of death"
+  },
+  "summary": {
+    "de": "Auf einem Felsen im kalten Atlantik hält das Kaiserreich Herero und Nama gefangen. Die meisten verlassen ihn nicht lebend.",
+    "en": "On a rock in the cold Atlantic the German Empire holds Herero and Nama prisoner. Most do not leave it alive."
+  },
+  "time": {
+    "start": "1905-03",
+    "end": "1907-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1345816",
+    "wikipedia": {
+      "de": "Konzentrationslager in Deutsch-Südwestafrika",
+      "en": "Shark Island concentration camp"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shark_Island_concentration_camp",
+      "title": "Wikipedia (en): Shark Island concentration camp"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/335257/voelkermord-an-herero-und-nama-abkommen-zwischen-deutschland-und-namibia/",
+      "title": "Bundeszentrale für politische Bildung: Völkermord an Herero und Nama: Abkommen zwischen Deutschland und Namibia"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904",
+      "title": "Deutsches Historisches Museum, LeMO: Der Herero-Krieg 1904"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.15, -26.6333],
+      "name": {
+        "de": "Haifischinsel, Lüderitz",
+        "en": "Shark Island, Lüderitz"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:herero",
+        "role": "victim"
+      },
+      {
+        "actor": "people:nama",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Insel vor Lüderitz war das schlimmste der deutschen Lager in Namibia. Männer, Frauen und Kinder lebten im Wind, mit Lumpen am Leib und fast ohne Essen. Tagsüber sprengten und schleppten sie Steine für den Hafen. Zwischen 1.032 und 3.000 Menschen starben. Gefangene Frauen mussten mit Glasscherben das Fleisch von den Köpfen der Toten kratzen. Die Schädel gingen an Forscher in Deutschland, die beweisen wollten, dass Weiße mehr wert seien.",
+        "en": "The island off Lüderitz was the worst of the German camps in Namibia. Men, women and children lived in the wind, in rags and with almost no food. By day they blasted and dragged stones for the harbour. Between 1,032 and 3,000 people died. With shards of glass, women prisoners had to scrape the flesh from the heads of the dead. The skulls went to researchers in Germany who wanted to prove that white people were worth more."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1032,
+        "high": 3000,
+        "confidence": "approximate"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:genocide-of-the-herero-and-nama"
+      }
+    ]
+  }
+}

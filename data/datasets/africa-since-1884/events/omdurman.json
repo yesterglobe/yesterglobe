@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:omdurman",
+  "kind": "event.battle",
+  "title": {
+    "de": "Omdurman: Speere gegen Maschinengewehre",
+    "en": "Omdurman: spears against machine guns"
+  },
+  "summary": {
+    "de": "52.000 Sudanesen greifen an. Nach fünf Stunden liegen etwa 11.000 von ihnen tot im Sand.",
+    "en": "52,000 Sudanese attack. After five hours about 11,000 of them lie dead in the sand."
+  },
+  "time": "1898-09-02",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1137302",
+    "wikipedia": {
+      "de": "Schlacht von Omdurman",
+      "en": "Battle of Omdurman"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/sudan/14.htm",
+      "title": "Library of Congress, Country Studies: Sudan, “Reconquest of Sudan”"
+    },
+    {
+      "url": "https://countrystudies.us/sudan/13.htm",
+      "title": "Library of Congress, Country Studies: Sudan, “The Khalifa”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman",
+      "title": "Wikipedia (en): Battle of Omdurman",
+      "locator": "Battle; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.52, 15.75194444],
+      "name": {
+        "de": "Omdurman, Sudan",
+        "en": "Omdurman, Sudan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:mahdist-state",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem Sieg des Mahdi 1885 war der Sudan ein eigener Staat. Sein Nachfolger, der Kalif Abdallahi, führte Kriege, und das Land litt Hunger. Großbritannien ließ eine Bahn durch die Wüste bauen und schickte Herbert Kitchener mit 25.000 Mann. Die Angreifer kamen kaum an die Linien heran. 48 Soldaten fielen auf Kitcheners Seite. Dass danach auch Verwundete getötet wurden, löste in London Streit aus. Nun regierten Großbritannien und Ägypten den Sudan gemeinsam, in Wahrheit aber London.",
+        "en": "Since the Mahdi’s victory in 1885 Sudan had been a state of its own. His successor, the Khalifa Abdallahi, waged wars, and the country suffered hunger. Britain had a railway built through the desert and sent Herbert Kitchener with 25,000 men. The attackers hardly got near the lines. 48 soldiers fell on Kitchener’s side. That the wounded were killed as well afterwards caused a dispute in London. Now Britain and Egypt ruled Sudan together, but in truth London did."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Omdurman, 2 September 1898, 6.30 a.m.jpg",
+        "caption": {
+          "de": "Die Schlacht um halb sieben am Morgen. Britischer Druck von 1898.",
+          "en": "The battle at half past six in the morning. British print of 1898."
+        },
+        "credit": "A. Sutherland",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:mahdist-state",
+        "low": 11000,
+        "high": 12000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 48,
+        "confidence": "approximate",
+        "note": {
+          "de": "Britische, ägyptische und sudanesische Soldaten",
+          "en": "British, Egyptian and Sudanese soldiers"
+        }
+      }
+    ]
+  }
+}

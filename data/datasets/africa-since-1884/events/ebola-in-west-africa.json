@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:ebola-in-west-africa",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ebola in Westafrika",
+    "en": "Ebola in West Africa"
+  },
+  "summary": {
+    "de": "Ein kleiner Junge in Guinea wird krank. Zwei Jahre später sind über 11.000 Menschen tot, auch viele Pflegekräfte.",
+    "en": "A small boy in Guinea falls ill. Two years later more than 11,000 people are dead, many nurses among them."
+  },
+  "time": {
+    "start": "2013-12",
+    "end": "2016-03-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15989108",
+    "wikipedia": {
+      "de": "Ebolafieber-Epidemie 2014 bis 2016",
+      "en": "Western African Ebola epidemic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.who.int/news-room/spotlight/one-year-into-the-ebola-epidemic/origins-of-the-2014-ebola-epidemic",
+      "title": "World Health Organization: Origins of the Ebola epidemic"
+    },
+    {
+      "url": "https://news.un.org/en/story/2019/12/1053701",
+      "title": "UN News: The 2010 – 2020 UN News Decade in Review, part two"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic",
+      "title": "Wikipedia (en): Western African Ebola epidemic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-10.1333, 8.5667],
+      "name": {
+        "de": "Guéckédou, Guinea",
+        "en": "Guéckédou, Guinea"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "state:liberia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:sierra-leone",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Junge aus dem Dorf Meliandou hatte wohl an einem Baum voller Fledermäuse gespielt. Monatelang erkannte niemand das Virus. So kam es zum ersten Mal in große Städte. Liberia, Sierra Leone und Guinea waren darauf nicht vorbereitet. Kranke steckten Pflegekräfte an und Verwandte, die die Toten wuschen. Grenzen und Schulen schlossen. Am Ende halfen Isolation, Aufklärung und sichere Begräbnisse. In dieser Zeit entstand auch ein Impfstoff, der wirkt.",
+        "en": "The boy from the village of Meliandou had probably played at a tree full of bats. For months nobody recognised the virus. So it reached large cities for the first time. Liberia, Sierra Leone and Guinea were not prepared for it. Patients infected nurses and relatives who washed the dead. Borders and schools closed. In the end isolation, information and safe burials helped. In this time a vaccine that works was developed too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ebola Treatment Unit.jpg",
+        "caption": {
+          "de": "Ein Behandlungszentrum in Liberia, September 2014.",
+          "en": "A treatment centre in Liberia, September 2014."
+        },
+        "credit": "CDC Global",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Kenema Hospital Sierra Leone Ebola.JPG",
+        "caption": {
+          "de": "Das Krankenhaus von Kenema in Sierra Leone, Juni 2014.",
+          "en": "The hospital in Kenema, Sierra Leone, June 2014."
+        },
+        "credit": "Leasmhar",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 11310,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bei 28.616 Kranken. Die WHO geht von mehr aus.",
+          "en": "Out of 28,616 patients. The WHO assumes there were more."
+        }
+      }
+    ]
+  }
+}

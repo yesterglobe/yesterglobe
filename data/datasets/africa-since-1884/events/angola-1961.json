@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:angola-1961",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Angola 1961: der Krieg beginnt",
+    "en": "Angola 1961: the war begins"
+  },
+  "summary": {
+    "de": "In Portugals größter Kolonie bricht ein Aufstand los. Beide Seiten morden. Der Krieg dauert dreizehn Jahre.",
+    "en": "In Portugal’s largest colony an uprising breaks out. Both sides murder. The war lasts thirteen years."
+  },
+  "time": {
+    "start": "1961-02-04",
+    "end": "1961-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1780216",
+    "wikipedia": {
+      "en": "Angolan War of Independence"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/angola/28.htm",
+      "title": "Library of Congress, Country Studies: Angola, “Beginning of Revolution”"
+    },
+    {
+      "url": "https://countrystudies.us/angola/23.htm",
+      "title": "Library of Congress, Country Studies: Angola, “Roots of Discontent”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Angolan_War_of_Independence",
+      "title": "Wikipedia (en): Angolan War of Independence",
+      "locator": "Introduction; Course of the conflict"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.9, -7.1],
+      "name": {
+        "de": "Nordangola",
+        "en": "Northern Angola"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:portugal",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Portugal war selbst eine Diktatur und nannte seine Kolonien „Provinzen“. Bauern mussten Baumwolle anbauen, ob sie davon leben konnten oder nicht. Im Februar griffen Aufständische Gefängnisse in Luanda an. Im März überfielen andere im Norden die Kaffeeplantagen und töteten Weiße und ihre Arbeiter. Siedler und Armee rächten sich an ganzen Dörfern. Bis zu 40.000 Afrikaner und etwa 400 Europäer starben. Bald kämpfte Portugal auch in Guinea-Bissau und Mosambik.",
+        "en": "Portugal was a dictatorship itself and called its colonies “provinces”. Farmers had to grow cotton, whether they could live from it or not. In February rebels attacked prisons in Luanda. In March others raided the coffee plantations in the north and killed white people and their workers. Settlers and the army took revenge on whole villages. Up to 40,000 Africans and about 400 Europeans died. Soon Portugal was fighting in Guinea-Bissau and Mozambique as well."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HoldenRoberto1973.jpg",
+        "caption": {
+          "de": "Holden Roberto, Anführer der Befreiungsbewegung FNLA, 1973.",
+          "en": "Holden Roberto, leader of the liberation movement FNLA, 1973."
+        },
+        "credit": "Anefo",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "F.N.L.A. in Zaïre.jpg",
+        "caption": {
+          "de": "Lager der FNLA in Zaire, 1973.",
+          "en": "Camp of the FNLA in Zaire, 1973."
+        },
+        "credit": "Rob Mieremet, Anefo",
+        "license": "CC BY-SA 3.0 nl"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "high": 40000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Afrikaner, auch durch Hunger und Krankheiten",
+          "en": "Africans, also through hunger and disease"
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:portugal",
+        "best": 400,
+        "confidence": "approximate",
+        "note": {
+          "de": "Europäer",
+          "en": "Europeans"
+        }
+      }
+    ]
+  }
+}

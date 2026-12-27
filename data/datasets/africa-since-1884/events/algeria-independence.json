@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:algeria-independence",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Algerien ist frei",
+    "en": "Algeria is free"
+  },
+  "summary": {
+    "de": "Fast sechs Millionen Menschen stimmen mit Ja. Zugleich fliehen fast alle Europäer, und an den Helfern Frankreichs wird Rache genommen.",
+    "en": "Almost six million people vote yes. At the same time almost all Europeans flee, and revenge is taken on France’s helpers."
+  },
+  "time": {
+    "start": "1962-07-01",
+    "end": "1962-07-05"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1471139",
+    "wikipedia": {
+      "de": "Verträge von Évian",
+      "en": "Évian Accords"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/algeria/34.htm",
+      "title": "Library of Congress, Country Studies: Algeria, “The Generals' Putsch”"
+    },
+    {
+      "url": "https://countrystudies.us/algeria/36.htm",
+      "title": "Library of Congress, Country Studies: Algeria, “Aftermath of the War”"
+    },
+    {
+      "url": "https://www.bpb.de/themen/europa/frankreich/505860/der-algerienkrieg/",
+      "title": "Bundeszentrale für politische Bildung: Der Algerienkrieg"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Algerian_War",
+      "title": "Wikipedia (en): Algerian War",
+      "locator": "End of the war; Harkis"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Évian_Accords",
+      "title": "Wikipedia (en): Évian Accords"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.0872, 36.7325],
+      "name": {
+        "de": "Algier, Algerien",
+        "en": "Algiers, Algeria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:algeria",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im März hatte man sich in Évian am Genfer See geeinigt. Weiße Fanatiker der OAS mordeten weiter, um den Frieden zu verhindern. Nur 16.534 stimmten im Juli mit Nein. Danach feierte Algier tagelang. Etwa 90.000 Harkis, die auf Frankreichs Seite gekämpft hatten, flohen mit ihren Familien übers Meer. Viele andere wurden ermordet. Der neue Staat hatte kaum Lehrer, Ärzte und Ingenieure. Für die Kolonien in aller Welt war Algerien ein Vorbild.",
+        "en": "In March an agreement had been reached at Évian on Lake Geneva. White fanatics of the OAS went on murdering to prevent peace. In July only 16,534 voted no. Then Algiers celebrated for days. About 90,000 Harkis, who had fought on France’s side, and their families fled across the sea. Many others were murdered. The new state had hardly any teachers, doctors or engineers. For colonies all over the world Algeria was a model."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Évian Accords.jpg",
+        "caption": {
+          "de": "Die Abordnung der FLN in Évian, 18. März 1962.",
+          "en": "The delegation of the FLN in Évian, 18 March 1962."
+        },
+        "credit": "UtCon Collection",
+        "license": "Public domain"
+      }
+    ],
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:algerian-war"
+      }
+    ]
+  }
+}

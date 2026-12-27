@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:herero-through-the-omaheke",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Durch die Omaheke nach Betschuanaland",
+    "en": "Through the Omaheke to Bechuanaland"
+  },
+  "summary": {
+    "de": "Deutsche Truppen treiben die Herero in die Wüste. Zehntausende verdursten und verhungern. Samuel Maharero erreicht mit etwa 1.000 Menschen britisches Gebiet.",
+    "en": "German troops drive the Herero into the desert. Tens of thousands die of thirst and hunger. Samuel Maharero reaches British land with about 1,000 people."
+  },
+  "time": {
+    "start": "1904-08-11",
+    "end": "1904-12~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samuel_Maharero",
+      "title": "Wikipedia (en): Samuel Maharero"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+      "title": "Wikipedia (en): Herero and Nama genocide"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:herero",
+      "means": "person",
+      "path": [
+        {
+          "t": "1904-08-11",
+          "at": [17.22, -20.42],
+          "place": "Waterberg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Samuel_Maharero",
+              "title": "Wikipedia (en): Samuel Maharero"
+            }
+          ]
+        },
+        {
+          "t": "1904-08-28",
+          "at": [18.4, -20.9],
+          "place": "Omaheke",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+              "title": "Wikipedia (en): Herero and Nama genocide"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1904-09-25",
+          "at": [19.8, -21.0],
+          "place": "Omaheke",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+              "title": "Wikipedia (en): Herero and Nama genocide"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1904-10-20",
+          "at": [21.0, -20.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1904-11-20",
+          "at": [22.4, -20.2],
+          "place": "Betschuanaland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Samuel_Maharero",
+              "title": "Wikipedia (en): Samuel Maharero"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:genocide-of-the-herero-and-nama"
+      }
+    ]
+  }
+}

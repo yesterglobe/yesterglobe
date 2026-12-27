@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:sahel-drought",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Im Sahel bleibt der Regen aus",
+    "en": "The rain fails in the Sahel"
+  },
+  "summary": {
+    "de": "Mehrere Jahre lang fällt südlich der Sahara zu wenig Regen. Ein Drittel der Tiere verendet, bis zu 100.000 Menschen sterben.",
+    "en": "For several years too little rain falls south of the Sahara. A third of the animals die, up to 100,000 people die."
+  },
+  "time": {
+    "start": "1968",
+    "end": "1974"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q426944",
+    "wikipedia": {
+      "de": "Hungersnot in der Sahelzone",
+      "en": "Droughts in the Sahel"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Droughts_in_the_Sahel",
+      "title": "Wikipedia (en): Droughts in the Sahel"
+    },
+    {
+      "url": "https://reliefweb.int/report/burkina-faso/west-africa-sahels-nutrition-revolution",
+      "title": "ReliefWeb: The Sahel’s nutrition revolution",
+      "locator": "The Great Sahelian Drought, 1968-1974"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.9908, 16.9722],
+      "name": {
+        "de": "Sahelzone, hier Agadez in Niger",
+        "en": "The Sahel, here Agadez in Niger"
+      },
+      "radiusKm": 900
+    },
+    "narrative": {
+      "body": {
+        "de": "Am Südrand der Sahara leben viele Menschen von ihren Tieren. Ab 1968 regnete es Jahr für Jahr zu wenig. Weiden vertrockneten, und viele Familien konnten ihre Herden nie wieder aufbauen. 750.000 Menschen lebten von fremder Hilfe. Lange hieß es, die Hirten seien selbst schuld. Heute sehen Forscher die Ursache vor allem in den Meeren, deren Temperatur sich verändert hatte.",
+        "en": "On the southern edge of the Sahara many people live off their animals. From 1968 there was too little rain year after year. Pastures dried out, and many families were never able to rebuild their herds. 750,000 people lived on outside help. For a long time people said the herders were to blame. Today researchers see the cause above all in the oceans, whose temperature had changed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Massimo Barra Niger 1985.jpeg",
+        "caption": {
+          "de": "Hilfe des Roten Kreuzes in Niger, 1985. Auch in den 1980er Jahren blieb der Regen aus.",
+          "en": "Red Cross aid in Niger, 1985. The rain failed in the 1980s too."
+        },
+        "credit": "Dom&Nick",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vom Ende der 1960er bis Anfang der 1980er Jahre, die meisten bis 1974.",
+          "en": "From the late 1960s to the early 1980s, most of them by 1974."
+        }
+      }
+    ]
+  }
+}

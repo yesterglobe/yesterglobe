@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:liberian-civil-wars",
+  "kind": "event.war",
+  "title": {
+    "de": "Liberia zerfällt",
+    "en": "Liberia falls apart"
+  },
+  "summary": {
+    "de": "Der Rebell Charles Taylor marschiert ein. Es folgen vierzehn Jahre Krieg, in dem auch Kinder kämpfen müssen.",
+    "en": "The rebel Charles Taylor marches in. Fourteen years of war follow, in which children too are made to fight."
+  },
+  "time": {
+    "start": "1989-12-24",
+    "end": "2003-08-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1477500",
+    "wikipedia": {
+      "de": "Bürgerkrieg in Liberia",
+      "en": "First Liberian Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://peacekeeping.un.org/en/mano-river-basin-25-years-of-peacekeeping",
+      "title": "United Nations Peacekeeping: Mano River Basin, 25 years of peacekeeping"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Liberian_Civil_War",
+      "title": "Wikipedia (en): First Liberian Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-10.8014, 6.3133],
+      "name": {
+        "de": "Monrovia, Liberia",
+        "en": "Monrovia, Liberia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:liberia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Liberia war von befreiten Sklaven aus Amerika gegründet worden. Ihre Nachkommen regierten lange über alle anderen. 1980 putschte Samuel Doe. An Weihnachten 1989 kam Charles Taylor mit seinen Leuten über die Grenze. Bald kämpften viele Gruppen gegeneinander, und Kinder wurden zu Soldaten gemacht. 1997 wurde Taylor Präsident, zwei Jahre später brach der Krieg wieder aus. 2003 musste er gehen. Ein Gericht verurteilte ihn zu 50 Jahren Haft, wegen Verbrechen im Nachbarland Sierra Leone.",
+        "en": "Liberia had been founded by freed slaves from America. Their descendants long ruled over everyone else. In 1980 Samuel Doe staged a coup. At Christmas 1989 Charles Taylor crossed the border with his men. Soon many groups were fighting each other, and children were turned into soldiers. In 1997 Taylor became president, two years later the war broke out again. In 2003 he had to go. A court sentenced him to 50 years in prison for crimes in the neighbouring country of Sierra Leone."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ECOMOG checkpoint in Liberia.JPEG",
+        "caption": {
+          "de": "Kontrollpunkt der westafrikanischen Friedenstruppe in Liberia, Februar 1997.",
+          "en": "Checkpoint of the West African peacekeeping force in Liberia, February 1997."
+        },
+        "credit": "Paul R. Caron, US Air Force",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 250000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 200.000 im ersten Krieg bis 1997, bis 2003 bis zu 250.000.",
+          "en": "About 200,000 in the first war until 1997, up to 250,000 by 2003."
+        }
+      }
+    ]
+  }
+}

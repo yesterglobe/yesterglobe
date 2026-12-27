@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:somalia-collapses",
+  "kind": "event.war",
+  "title": {
+    "de": "Somalia ohne Staat",
+    "en": "Somalia without a state"
+  },
+  "summary": {
+    "de": "Rebellen stürzen den Diktator, dann kämpfen sie gegeneinander. Eine Hungersnot tötet Hunderttausende.",
+    "en": "Rebels topple the dictator, then fight each other. A famine kills hundreds of thousands."
+  },
+  "time": {
+    "start": "1991-01",
+    "end": null
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q243620",
+    "wikipedia": {
+      "de": "Somalischer Bürgerkrieg",
+      "en": "Somali Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/somalia/30.htm",
+      "title": "Library of Congress, Country Studies: Somalia, “Oppression of the Isaaq”"
+    },
+    {
+      "url": "https://peacekeeping.un.org/sites/default/files/past/unosom1backgr2.html",
+      "title": "United Nations Peacekeeping: Somalia, UNOSOM I, Background"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Somali_Civil_War",
+      "title": "Wikipedia (en): Somali Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.3419, 2.0392],
+      "name": {
+        "de": "Mogadischu, Somalia",
+        "en": "Mogadishu, Somalia"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:somalia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Siad Barre hatte im Norden sogar Städte des eigenen Landes bombardieren lassen. Im Januar 1991 floh er aus Mogadischu. Niemand konnte ihn ersetzen. Bewaffnete Clans teilten sich die Stadt, Felder blieben leer, Lebensmittel wurden geraubt. Vielleicht 300.000 Menschen verhungerten. Der Norden erklärte sich als Somaliland für unabhängig und fand Frieden. Im Süden kämpft bis heute die Terrorgruppe Al-Schabaab gegen eine schwache Regierung. Eine Million Menschen floh ins Ausland.",
+        "en": "Siad Barre had even bombed cities of his own country in the north. In January 1991 he fled from Mogadishu. Nobody could replace him. Armed clans divided the city, fields lay empty, food was stolen. Perhaps 300,000 people starved. The north declared itself independent as Somaliland and found peace. In the south the terror group Al-Shabaab still fights a weak government. A million people fled abroad."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ruined tank in Hargeisa, Somaliland.jpg",
+        "caption": {
+          "de": "Panzerwrack bei Hargeysa, 2007.",
+          "en": "Wreck of a tank near Hargeisa, 2007."
+        },
+        "credit": "Carl Montgomery",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Aus wheat in Somalia.jpg",
+        "caption": {
+          "de": "Menschen warten auf Weizen aus Australien, Januar 1993.",
+          "en": "People wait for wheat from Australia, January 1993."
+        },
+        "credit": "Terry Mitchell, US Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Hungertote zwischen November 1991 und 1992, geschätzt von der UNO.",
+          "en": "Deaths from hunger between November 1991 and 1992, estimated by the UN."
+        }
+      }
+    ]
+  }
+}

@@ -305,12 +305,9 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
         const polygons = row ? snap(feature.geometry) : [];
         return row && polygons.length > 0 ? [{ ...row, dataset: dataset.id, polygons }] : [];
       });
-      for (const row of handOver(own, handovers)) {
-        for (const head of rename(row, renamed)) {
-          const name = { ...head.name, ...names[head.name.en] };
-          rows.push({ ...head, name, dataset: dataset.id, polygons: row.polygons });
-        }
-      }
+      const called = own.flatMap((row) => rename(row, renamed));
+      for (const row of handOver(called, handovers))
+        rows.push({ ...row, name: { ...row.name, ...names[row.name.en] } });
     }
   }
   return rows;
@@ -346,11 +343,17 @@ async function readYears(folder: string): Promise<Years> {
   return existsSync(file) ? Years.parse(JSON.parse(await readFile(file, 'utf8'))) : {};
 }
 
-/** The day from which a state in the source is another one, though its borders stay the same. */
+/**
+ * The day from which a state in the source is another one, though its borders stay the same.
+ * With `until` the source has the later name for an earlier time. With `bbox` the source is
+ * wrong about one place only.
+ */
 const Renamed = z.array(
   z.object({
     name: z.string().describe('The name in the source.'),
     from: z.string(),
+    until: z.string().optional(),
+    bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
     to: z.object({
       entity: z.string(),
       name: z.object({ de: z.string(), en: z.string() }),
@@ -367,20 +370,30 @@ async function readRenamed(folder: string): Promise<Renamed> {
   return existsSync(file) ? Renamed.parse(JSON.parse(await readFile(file, 'utf8'))) : [];
 }
 
-export function rename(row: RowHead, renamed: Renamed): RowHead[] {
-  const known = renamed.find(({ name }) => name === row.name.en);
-  if (!known) return [row];
-  const day = parseDate(known.from).earliest;
-  if (row.to <= day) return [row];
-  const { entity, name, wikidata } = known.to;
-  const later: RowHead = {
-    entity,
-    name,
-    ...(wikidata ? { wikidata } : {}),
-    from: Math.max(row.from, day),
-    to: row.to,
+export function rename(row: TerritoryRow, renamed: Renamed): TerritoryRow[] {
+  const known = renamed.filter(({ name }) => name === row.name.en);
+  return known.reduce((all, change) => all.flatMap((r) => renameOnce(r, change)), [row]);
+}
+
+function renameOnce(row: TerritoryRow, change: Renamed[number]): TerritoryRow[] {
+  if (row.name.en !== change.name) return [row];
+  const from = Math.max(row.from, parseDate(change.from).earliest);
+  const to = Math.min(row.to, change.until ? parseDate(change.until).earliest : row.to);
+  const { bbox } = change;
+  const meant = ([p]: Polygon) => {
+    const [lon, lat] = unsnap(p?.[0] ?? [0, 0]);
+    return !bbox || (lon >= bbox[0] && lat >= bbox[1] && lon <= bbox[2] && lat <= bbox[3]);
   };
-  return row.from < day ? [{ ...row, to: day }, later] : [later];
+  const polygons = row.polygons.filter(meant);
+  if (to <= from || polygons.length === 0) return [row];
+  const { entity, name, wikidata } = change.to;
+  const { wikidata: _, ...same } = row;
+  return [
+    { ...row, to: from },
+    { ...row, from, to, polygons: row.polygons.filter((p) => !meant(p)) },
+    { ...same, entity, name, ...(wikidata ? { wikidata } : {}), from, to, polygons },
+    { ...row, from: to },
+  ].filter((r) => r.from < r.to && r.polygons.length > 0);
 }
 
 type RowHead = Omit<TerritoryRow, 'dataset' | 'polygons'>;

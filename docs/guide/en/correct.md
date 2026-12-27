@@ -61,7 +61,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
 - **A border changes on the wrong day?** Cliopatria knows only whole years. The day from which its picture of a year holds is written in `data/datasets/borders-world/years.json`, with a reason and a source.
-- **A state became another one, but its borders stayed the same?** That day is written in `renamed.json` next to it. In this way the Weimar Republic turns into the German Reich on 30 January 1933.
+- **A state became another one, but its borders stayed the same?** That day is written in `renamed.json` next to it. In this way the Weimar Republic turns into the German Reich on 30 January 1933. If the source has a name too early, `until` adds the day up to which the older one was true: Burkina Faso was called Upper Volta until 4 August 1984.
 - **A single country changes its state on the wrong day?** That day is written in `handovers.json`. In this way Jamaica becomes independent on 6 August 1962 while the rest of the map stays as it is.
 
 ## Correct an imported event
