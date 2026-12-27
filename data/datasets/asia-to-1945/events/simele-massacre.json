@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:simele-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Simele",
+    "en": "The Simele massacre"
+  },
+  "summary": {
+    "de": "Irak ist seit einem Jahr unabhängig. Seine Armee tötet assyrische Dorfbewohner und wird dafür gefeiert.",
+    "en": "Iraq has been independent for a year. Its army kills Assyrian villagers and is celebrated for it."
+  },
+  "time": "1933-08",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1481878",
+    "wikipedia": {
+      "en": "Simele massacre",
+      "de": "Massaker von Semile"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/iraq/20.htm",
+      "title": "Library of Congress, Country Studies: Iraq",
+      "locator": "Paragraph beginning “The Assyrians had hoped to form …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/assyrians",
+      "title": "Encyclopedia.com: Assyrians",
+      "locator": "Paragraph beginning “Because of many factors, including the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simele_massacre",
+      "title": "Wikipedia (en): Simele massacre",
+      "locator": "Introduction; Aftermath; Responsibility for the massacres"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [42.853, 36.858],
+      "name": {
+        "de": "Simele, Irak",
+        "en": "Simele, Iraq"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:iraq",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:assyrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Assyrer hatten im Weltkrieg ihre Heimat in den Bergen verloren und den Briten als Soldaten gedient. Im neuen Irak galten sie als Verräter. Als einige Hundert im Sommer 1933 vergeblich in Syrien um Schutz baten und zurückkamen, gab es ein Gefecht. Danach schickte General Bakr Sidqi seine Truppen in die Dörfer. In Simele erschossen sie Menschen, die sich in Häusern versteckten, auch Frauen und Kinder. In Bagdad gab es dafür eine Parade. Den Juristen Raphael Lemkin beschäftigte dieses Massaker. Später prägte er das Wort Genozid.",
+        "en": "In the world war the Assyrians had lost their homeland in the mountains and had served the British as soldiers. In the new Iraq they were seen as traitors. When some hundreds asked in vain for protection in Syria in the summer of 1933 and came back, there was a clash. Then General Bakr Sidqi sent his troops into the villages. In Simele they shot people who were hiding in houses, women and children too. In Baghdad there was a parade for it. The lawyer Raphael Lemkin thought about this massacre. Later he coined the word genocide."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 600,
+        "high": 6000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Getötete Assyrer. Allein in Simele waren es etwa 300.",
+          "en": "Assyrians killed. In Simele alone there were some 300."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ankawa Simele Commemoration.jpg",
+        "caption": {
+          "de": "Assyrer gedenken in Ankawa der Opfer von Simele, 2022",
+          "en": "Assyrians in Ankawa remember the victims of Simele, 2022"
+        },
+        "credit": "Noor Matti",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

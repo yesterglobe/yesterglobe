@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kazakh-famine",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Asharshylyk, der große Hunger",
+    "en": "Asharshylyk, the great hunger"
+  },
+  "summary": {
+    "de": "Stalins Staat nimmt den Nomaden die Herden. Mehr als jeder dritte Kasache stirbt.",
+    "en": "Stalin’s state takes the herds from the nomads. More than one in three Kazakhs dies."
+  },
+  "time": {
+    "start": "1930",
+    "end": "1933"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4142069",
+    "wikipedia": {
+      "en": "Kazakh famine of 1930–1933",
+      "de": "Hungersnot in Kasachstan von 1930–33"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kazakhstan-and-kazakhs",
+      "title": "Encyclopedia.com: Kazakhstan and Kazakhs",
+      "locator": "Paragraph beginning “During that conflict the intellectuals of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kazakh_famine_of_1930–1933",
+      "title": "Wikipedia (en): Kazakh famine of 1930–1933",
+      "locator": "Introduction; Refugees"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [73.1, 49.8],
+      "name": {
+        "de": "Kasachstan",
+        "en": "Kazakhstan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:kazakhs",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Kasachen lebten von Schafen, Pferden und Kamelen und zogen mit ihnen durch die Steppe. Die Partei nannte das rückständig. Sie wollte Dörfer, Getreide und Fleisch für die Städte. Parteichef Filipp Goloschtschokin ließ immer mehr Getreide und Vieh einziehen. Wer nicht lieferte, kam auf schwarze Listen und bekam nichts mehr. Bis zu 1,1 Millionen Kasachen flohen, nach China, Usbekistan oder Russland. Manche erschossen die Grenzwachen. 1,3 bis 2,3 Millionen starben, die meisten davon Kasachen. In ihrem eigenen Land waren sie danach jahrzehntelang eine Minderheit.",
+        "en": "The Kazakhs lived off sheep, horses and camels and moved across the steppe with them. The party called that backward. It wanted villages, grain and meat for the cities. Party chief Filipp Goloshchekin had more and more grain and livestock seized. Those who did not deliver were put on blacklists and received nothing more. Up to 1.1 million Kazakhs fled, to China, Uzbekistan or Russia. Border guards shot some of them. 1.3 to 2.3 million died, most of them Kazakhs. For decades afterwards they were a minority in their own country."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1300000,
+        "high": 2300000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Schätzungen schwanken, 38 bis 42 Prozent aller Kasachen starben.",
+          "en": "Estimates vary, 38 to 42 percent of all Kazakhs died."
+        }
+      }
+    ]
+  }
+}

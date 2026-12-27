@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:great-kanto-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das große Kantō-Beben",
+    "en": "The Great Kantō earthquake"
+  },
+  "summary": {
+    "de": "Zwei Minuten vor zwölf bebt die Erde, überall brennen die Herde. Tokio und Yokohama gehen in Flammen auf.",
+    "en": "At two minutes to twelve the earth shakes, and stoves are lit everywhere. Tokyo and Yokohama go up in flames."
+  },
+  "time": {
+    "start": "1923-09-01",
+    "end": "1923-09-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q274498",
+    "wikipedia": {
+      "en": "Great Kantō Earthquake",
+      "de": "Großes Kantō-Erdbeben 1923"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/17576",
+      "title": "Nippon.com: Looking Back on the 1923 Great Kantō Earthquake",
+      "locator": "Paragraphs beginning “It occurred at 11:58 am on …”; “A total of 370,000 houses were …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Kantō_Earthquake",
+      "title": "Wikipedia (en): Great Kantō Earthquake",
+      "locator": "Fires and pandemonium; Damage and devastation"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [139.79, 35.69],
+      "name": {
+        "de": "Tokio, Japan",
+        "en": "Tokyo, Japan"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war Samstagmittag, in den Holzhäusern kochte das Essen über Holzkohle. Innerhalb einer halben Stunde brachen in Tokio über 130 große Brände aus. Ein Taifun vor der Küste blies hinein. Zehntausende retteten sich mit ihrer Habe auf ein freies Gelände in Honjo. Dort erfasste sie ein Feuerwirbel, etwa 40.000 Menschen starben. Zwei Tage lang brannte die Stadt. Über 105.000 Menschen kamen um, neun von zehn durch das Feuer. In diesen Tagen begann auch die Jagd auf Koreaner.",
+        "en": "It was Saturday noon, and in the wooden houses food was cooking over charcoal. Within half an hour more than 130 major fires broke out in Tokyo. A typhoon off the coast fanned them. Tens of thousands fled with their belongings to an open space in Honjo. There a whirl of fire caught them, and some 40,000 people died. The city burned for two days. More than 105,000 people lost their lives, nine out of ten in the fire. In these days the hunt for Koreans also began."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 105000,
+        "low": 105000,
+        "high": 140000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Neuere Zählung. Andere Angaben reichen bis 140.000.",
+          "en": "Newer count. Other figures go up to 140,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marunouchi after the Great Kanto Earthquake.JPG",
+        "caption": {
+          "de": "Das Viertel Marunouchi in Tokio nach dem Beben, 1923",
+          "en": "The district of Marunouchi in Tokyo after the earthquake, 1923"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

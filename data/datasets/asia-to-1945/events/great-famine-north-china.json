@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:great-famine-north-china",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Drei Jahre ohne Regen",
+    "en": "Three years without rain"
+  },
+  "summary": {
+    "de": "Im Norden Chinas bleibt der Regen aus. Etwa zehn Millionen Menschen verhungern oder sterben an Seuchen.",
+    "en": "In the north of China the rain fails. Some ten million people starve or die of disease."
+  },
+  "time": {
+    "start": "1876",
+    "end": "1879"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q27675",
+    "wikipedia": {
+      "en": "Northern Chinese Famine of 1876–1879"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://disasterhistory.org/north-china-famine-1876-79",
+      "title": "DisasterHistory.org: North China famine, 1876-79 | DisasterHistory.org",
+      "locator": "Paragraphs beginning “Between 1876 and 1879, the most …”; “The threat posed by western and …”"
+    },
+    {
+      "url": "https://visualizingcultures.mit.edu/tears_from_iron/tfi_essay02.html",
+      "title": "MIT Visualizing Cultures: Tears from Iron, 2",
+      "locator": "Paragraph beginning “Another Taohuawu illustration, this one titled …”"
+    },
+    {
+      "url": "https://visualizingcultures.mit.edu/tears_from_iron/tfi_essay03.html",
+      "title": "MIT Visualizing Cultures: Tears from Iron, 3",
+      "locator": "Paragraph beginning “Some illustrations of the famine drew …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [112.55, 37.87],
+      "name": {
+        "de": "Shanxi, China",
+        "en": "Shanxi, China"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "state:qing-dynasty",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fast zwei Jahre lang fiel in den Provinzen am Gelben Fluss kaum Regen. Früher hätte der Staat Getreide aus vollen Speichern verteilt. Nach Jahrzehnten von Krieg war das Geld weg, und gerade jetzt kostete der Feldzug nach Xinjiang große Summen. In die Berge von Shanxi führten nur schlechte Wege, das Korn kam nicht an. Menschen aßen Gras und die Rinde der Bäume, manche verkauften Frau und Kinder, um zu überleben. Von 108 Millionen Bewohnern des Gebiets starben 9,5 bis 13 Millionen. Zeitungen in Shanghai sammelten Spenden, mit Bildern, die im ganzen Land Entsetzen auslösten.",
+        "en": "For almost two years hardly any rain fell in the provinces along the Yellow River. In earlier times the state would have handed out grain from full stores. After decades of war the money was gone, and just now the campaign in Xinjiang cost large sums. Only poor roads led into the mountains of Shanxi and the grain did not get through. People ate grass and the bark of trees, some sold their wives and children in order to survive. Of the 108 million inhabitants of the region 9.5 to 13 million died. Newspapers in Shanghai collected donations, with pictures that caused horror across the country."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 9500000,
+        "high": 13000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Geschätzte Tote durch Hunger und Seuchen.",
+          "en": "Estimated deaths from hunger and disease."
+        }
+      }
+    ]
+  }
+}

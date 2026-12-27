@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:hamidian-massacres",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Massaker unter Abdülhamid",
+    "en": "The massacres under Abdulhamid"
+  },
+  "summary": {
+    "de": "Zwei Jahre lang werden im Osmanischen Reich Armenier getötet. Der Sultan lässt es geschehen und lässt es tun.",
+    "en": "For two years Armenians are killed in the Ottoman Empire. The sultan lets it happen and has it done."
+  },
+  "time": {
+    "start": "1894",
+    "end": "1896"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2092950",
+    "wikipedia": {
+      "en": "Hamidian massacres",
+      "de": "Massaker an den Armeniern 1894–1896"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.armenian-genocide.org/hamidian.html",
+      "title": "Armenian National Institute: Hamidian (Armenian) Massacres (1894-1896)",
+      "locator": "Paragraphs beginning “The Armenian Massacres in 1894-1896 were …”; “The massacres marked a new threshold …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hamidian_massacres",
+      "title": "Wikipedia (en): Hamidian massacres",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [38.79, 37.158],
+      "name": {
+        "de": "Urfa, Türkei",
+        "en": "Urfa, Turkey"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Armenier im Bergland Sasun wehrten sich gegen doppelte Steuern und gegen Überfälle. Truppen schlugen sie nieder. Als Europa Reformen verlangte, begann in Trapezunt eine Welle von Morden, die durch fast jede größere Stadt mit Armeniern ging. In Urfa verbrannten 3.000 Menschen, die in der Kathedrale Schutz gesucht hatten. 1896 besetzten junge Armenier in Istanbul eine Bank, um Hilfe von außen zu erzwingen. Es half nichts, Tausende wurden dafür erschlagen. Kaiser Wilhelm II. hielt weiter zum Sultan. Niemand wurde bestraft, auch das lernten die Täter.",
+        "en": "Armenians in the mountains of Sasun resisted double taxes and raids. Troops crushed them. When Europe demanded reforms, a wave of murders began in Trebizond that went through almost every larger town with Armenians. In Urfa 3,000 people who had sought shelter in the cathedral burned to death. In 1896 young Armenians occupied a bank in Istanbul to force help from abroad. It was no use, and thousands were beaten to death for it. Kaiser Wilhelm II continued to stand by the sultan. No one was punished, and the perpetrators learned that too."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 100000,
+        "high": 300000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Getötete Armenier, Schätzungen.",
+          "en": "Armenians killed, estimates."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Armenian woman and her children from Geghi, 1899 (edit).jpg",
+        "caption": {
+          "de": "Eine verwitwete Armenierin mit ihren Kindern aus Geghi, 1899",
+          "en": "A widowed Armenian woman with her children from Geghi, 1899"
+        },
+        "credit": "Bain News Service, publisher",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

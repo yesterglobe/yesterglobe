@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:koreans-deported-to-central-asia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Koreaner werden nach Zentralasien verschleppt",
+    "en": "The Koreans are deported to Central Asia"
+  },
+  "summary": {
+    "de": "In 124 Güterzügen bringt die sowjetische Geheimpolizei sie 6.500 Kilometer weit. Wer unterwegs stirbt, bleibt an einem Bahnhof zurück.",
+    "en": "In 124 freight trains the Soviet secret police takes them 6,500 kilometres. Those who die on the way are left behind at a station."
+  },
+  "time": {
+    "start": "1937-09-01",
+    "end": "1937-10-25"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+      "title": "Wikipedia (en): Deportation of Koreans in the Soviet Union",
+      "locator": "Deportation; Introduction"
+    },
+    {
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/soviet-massive-deportations-chronology.html",
+      "title": "Sciences Po, Mass Violence and Resistance: The Soviet Massive Deportations - A Chronology | Sciences Po Mass Violence and Resistance",
+      "locator": "Paragraph beginning “1937, September-October: The first large-scale operation …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:koreans",
+      "means": "person",
+      "path": [
+        {
+          "t": "1937-09-01",
+          "at": [130.8, 42.65],
+          "place": "Possjet",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+              "title": "Wikipedia (en): Deportation of Koreans in the Soviet Union",
+              "locator": "Deportation; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1937-09-05",
+          "at": [131.95, 43.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-09-08",
+          "at": [135.07, 48.48],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-09-16",
+          "at": [113.5, 52.03],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-09-21",
+          "at": [104.3, 52.29],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-09-29",
+          "at": [82.92, 55.03],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-10-05",
+          "at": [77.98, 45.25],
+          "place": "Kasachstan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+              "title": "Wikipedia (en): Deportation of Koreans in the Soviet Union",
+              "locator": "Deportation; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1937-10-25",
+          "at": [69.24, 41.3],
+          "place": "Taschkent",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+              "title": "Wikipedia (en): Deportation of Koreans in the Soviet Union",
+              "locator": "Deportation; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:deportation-of-koreans"
+      }
+    ]
+  }
+}

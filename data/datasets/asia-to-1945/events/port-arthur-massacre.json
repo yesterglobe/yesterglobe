@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:port-arthur-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Port Arthur",
+    "en": "The Port Arthur massacre"
+  },
+  "summary": {
+    "de": "Japanische Soldaten nehmen den Hafen in einem Tag ein. In den folgenden Tagen töten sie Tausende Bewohner.",
+    "en": "Japanese soldiers take the port in a day. In the days that follow they kill thousands of inhabitants."
+  },
+  "time": {
+    "start": "1894-11-21",
+    "end": "1894-11-24"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q708189",
+    "wikipedia": {
+      "en": "Port Arthur massacre (China)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/shimonoseki-treaty",
+      "title": "Encyclopedia.com: Shimonoseki, Treaty of",
+      "locator": "Paragraph beginning “In November, a steadily improving Japanese …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_Arthur_massacre_(China)",
+      "title": "Wikipedia (en): Port Arthur massacre (China)",
+      "locator": "Death toll; Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [121.262, 38.812],
+      "name": {
+        "de": "Lüshun (Port Arthur), China",
+        "en": "Lüshun (Port Arthur), China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:qing-dynasty",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Port Arthur war Chinas wichtigster Kriegshafen im Norden. Als die Japaner einmarschierten, sahen sie die verstümmelten Leichen gefangener Kameraden. Danach zogen sie durch die Straßen und erschossen oder erstachen, wen sie fanden, auch Unbewaffnete. Der Reporter James Creelman schrieb für eine New Yorker Zeitung darüber, die Berichte erschütterten Japans Ruf. Wie viele Menschen starben, ist umstritten. Ein chinesischer Beamter meldete kurz danach mindestens 2.600 getötete Zivilisten in der Stadt, in China gilt heute die Zahl 20.000.",
+        "en": "Port Arthur was China’s most important naval base in the north. When the Japanese marched in they saw the mutilated bodies of captured comrades. Afterwards they went through the streets and shot or stabbed whoever they found, the unarmed too. The reporter James Creelman wrote about it for a New York newspaper, and the reports shook Japan’s reputation. How many people died is disputed. A Chinese official reported at least 2,600 civilians killed in the city soon afterwards; in China the figure of 20,000 is used today."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2600,
+        "high": 20000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Ein chinesischer Beamter nannte 2.600 bis 2.700 Zivilisten in der Stadt. In China gilt die Zahl 20.000, darin sind Soldaten enthalten.",
+          "en": "A Chinese official gave 2,600 to 2,700 civilians in the city. In China the figure 20,000 is used, which includes soldiers."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lieutenant-General Yamaji leading the attack on Port Arthur.jpg",
+        "caption": {
+          "de": "Der Angriff auf Port Arthur auf einem japanischen Holzschnitt. Vom Massaker danach zeigt er nichts",
+          "en": "The attack on Port Arthur in a Japanese woodcut. It shows nothing of the massacre that followed"
+        },
+        "credit": "Nobukazu Yōsai",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

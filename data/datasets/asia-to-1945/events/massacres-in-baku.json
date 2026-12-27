@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:massacres-in-baku",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Märztage und Septembertage in Baku",
+    "en": "March days and September days in Baku"
+  },
+  "summary": {
+    "de": "Erst werden in der Ölstadt Muslime ermordet, ein halbes Jahr später Armenier.",
+    "en": "First Muslims are murdered in the oil city, half a year later Armenians."
+  },
+  "time": {
+    "start": "1918-03-30",
+    "end": "1918-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2988180",
+    "wikipedia": {
+      "en": "March Days",
+      "de": "März-Ereignisse 1918 in Aserbaidschan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/azerbaijan/9.htm",
+      "title": "Library of Congress, Country Studies: Azerbaijan",
+      "locator": "Paragraph beginning “After the Bolshevik Revolution, a mainly …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/March_Days",
+      "title": "Wikipedia (en): March Days",
+      "locator": "Introduction; Death toll"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/September_Days",
+      "title": "Wikipedia (en): September Days",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [49.84, 40.37],
+      "name": {
+        "de": "Baku, Aserbaidschan",
+        "en": "Baku, Azerbaijan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:azerbaijanis",
+        "role": "victim"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der Revolution kämpften in Baku Bolschewiki, armenische und aserbaidschanische Parteien um die Stadt und das Öl. Ende März 1918 siegten die Bolschewiki mit armenischen Truppen, und in den muslimischen Vierteln begann das Töten. Im September rückte ein osmanisches Heer mit aserbaidschanischen Freiwilligen an, eine kleine britische Truppe zog ab. Nun wurden Armenier ermordet. Jede Seite sah darin Rache. Die Zahlen der Toten sind umstritten, die Erinnerung trennt die Nachbarn bis heute.",
+        "en": "After the revolution Bolsheviks, Armenian and Azerbaijani parties fought in Baku over the city and the oil. At the end of March 1918 the Bolsheviks won with Armenian troops, and the killing began in the Muslim quarters. In September an Ottoman army with Azerbaijani volunteers advanced, and a small British force withdrew. Now Armenians were murdered. Each side saw it as revenge. The numbers of dead are disputed, and the memory divides the neighbours to this day."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 12000,
+        "high": 42000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Muslime im März: 2.000 bis 12.000. Armenier im September: 10.000 bis 30.000.",
+          "en": "Muslims in March: 2,000 to 12,000. Armenians in September: 10,000 to 30,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "2 march days 1918.jpg",
+        "caption": {
+          "de": "Der zerstörte Ismailiyya-Palast in Baku, 1918",
+          "en": "The destroyed Ismailiyya Palace in Baku, 1918"
+        },
+        "credit": "Panteleimon Vylkovsky",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

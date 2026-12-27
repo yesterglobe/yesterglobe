@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bibighar-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Brunnen von Kanpur",
+    "en": "The well of Kanpur"
+  },
+  "summary": {
+    "de": "Freies Geleit wird versprochen und gebrochen. Fast zweihundert gefangene Frauen und Kinder werden ermordet.",
+    "en": "Safe passage is promised and broken. Almost two hundred captive women and children are murdered."
+  },
+  "time": {
+    "start": "1857-06-27",
+    "end": "1857-07-15"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q627881",
+    "wikipedia": {
+      "en": "Siege of Cawnpore",
+      "de": "Belagerung von Kanpur"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nam.ac.uk/explore/decisive-events-indian-mutiny",
+      "title": "National Army Museum: Decisive events of the Indian Rebellion | National Army Museum",
+      "locator": "Paragraph beginning “Nana Sahib learnt that a British …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Cawnpore",
+      "title": "Wikipedia (en): Siege of Cawnpore",
+      "locator": "Introduction; Surrender of the British forces"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [80.352, 26.468],
+      "name": {
+        "de": "Kanpur, Indien",
+        "en": "Kanpur, India"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:indians",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Drei Wochen lang verteidigten sich Soldaten und Familien in Kanpur hinter einem Erdwall. Dann bot Nana Sahib, der Anführer der Aufständischen, freies Geleit an. Am Ufer des Ganges fielen Schüsse, die meisten Männer starben. Etwa 200 Frauen und Kinder kamen in ein Haus namens Bibighar. Als britische Truppen näher rückten, wurden sie am 15. Juli getötet und in einen Brunnen geworfen. Die Vergeltung war grenzenlos: Offiziere ließen Gefangene erst das Blut aufwischen und dann hängen, auch viele, die nichts damit zu tun hatten.",
+        "en": "For three weeks soldiers and families in Kanpur defended themselves behind an earth bank. Then Nana Sahib, the leader of the rebels, offered safe passage. Shots were fired on the bank of the Ganges, and most of the men died. Some 200 women and children were taken to a house called Bibighar. When British troops came closer, they were killed on 15 July and thrown into a well. The retaliation knew no bounds: officers made prisoners first clean up the blood and then had them hanged, many of whom had nothing to do with it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ermordete Frauen und Kinder im Bibighar. Am Ufer waren vorher Hunderte gestorben.",
+          "en": "Women and children murdered in the Bibighar. Hundreds had died on the river bank before."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "1858 Kanpur well monument.jpg",
+        "caption": {
+          "de": "Der Brunnen und das Denkmal in Kanpur, Foto von 1858",
+          "en": "The well and the monument in Kanpur, photograph of 1858"
+        },
+        "credit": "Dr. John Murray",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

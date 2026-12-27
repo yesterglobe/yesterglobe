@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:aceh-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Dreißig Jahre Krieg um Aceh",
+    "en": "Thirty years of war over Aceh"
+  },
+  "summary": {
+    "de": "Das Sultanat an der Nordspitze Sumatras will frei bleiben. Die Niederlande führen dort ihren längsten Kolonialkrieg.",
+    "en": "The sultanate at the northern tip of Sumatra wants to stay free. The Dutch wage their longest colonial war there."
+  },
+  "time": {
+    "start": "1873-03-26",
+    "end": "1904"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q277450",
+    "wikipedia": {
+      "en": "Aceh War",
+      "de": "Aceh-Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aceh-war",
+      "title": "Encyclopedia.com: Aceh War",
+      "locator": "Paragraphs beginning “The Aceh War can be divided …”; “Dutch efforts to establish alliances with …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aceh_War",
+      "title": "Wikipedia (en): Aceh War",
+      "locator": "Background; Pacification"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cut_Nyak_Dhien",
+      "title": "Wikipedia (en): Cut Nyak Dhien",
+      "locator": "Aceh War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [95.32, 5.55],
+      "name": {
+        "de": "Banda Aceh, Sumatra",
+        "en": "Banda Aceh, Sumatra"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:aceh-sultanate",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aceh lieferte einst die Hälfte des Pfeffers der Welt. Der erste Angriff 1873 scheiterte, der General fiel vor der großen Moschee. Danach führten Gelehrte den Widerstand als heiligen Krieg. Der Adlige Teuku Umar ließ sich von den Niederländern Waffen geben und lief damit zurück. Nach seinem Tod kämpfte seine Frau Cut Nyak Dhien weiter, bis sie, schon halb blind, gefangen wurde. 1904 löschten Truppen ganze Dörfer aus, auch Frauen und Kinder. Etwa 50.000 bis 60.000 Menschen aus Aceh kamen um.",
+        "en": "Aceh had once supplied half of the world’s pepper. The first attack in 1873 failed, and the general fell in front of the great mosque. After that scholars led the resistance as a holy war. The nobleman Teuku Umar had the Dutch give him weapons and went back over with them. After his death his wife Cut Nyak Dhien fought on until she was captured, her sight failing. In 1904 troops wiped out entire villages, women and children included. Some 50,000 to 60,000 people of Aceh lost their lives."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 50000,
+        "high": 60000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Menschen aus Aceh. Dazu kamen über 35.000 Soldaten und Arbeiter der Kolonialarmee, die meist an Krankheiten starben.",
+          "en": "People of Aceh. In addition more than 35,000 soldiers and labourers of the colonial army died, mostly of disease."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Samalanga 1878.jpg",
+        "caption": {
+          "de": "Niederländische Truppen stürmen Samalanga, 1877. Zeitgenössische Darstellung",
+          "en": "Dutch troops storm Samalanga, 1877. Contemporary picture"
+        },
+        "credit": "Geschilderd naar Jules Garnier (Collectie Koninklijk Huisarchief in bruikleen aan museum B",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "COLLECTIE TROPENMUSEUM Groepsportret met Cut Nyak Dhien de vrouw van Teuku Umar na haar gevangenneming TMnr 10018822.jpg",
+        "caption": {
+          "de": "Cut Nyak Dhien nach ihrer Gefangennahme, 1905",
+          "en": "Cut Nyak Dhien after her capture, 1905"
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

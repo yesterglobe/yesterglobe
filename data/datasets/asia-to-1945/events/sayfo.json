@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sayfo",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Sayfo, das Schwert",
+    "en": "Sayfo, the sword"
+  },
+  "summary": {
+    "de": "Neben den Armeniern werden auch die assyrischen Christen getötet. „Schwert“ nennen sie das Jahr 1915.",
+    "en": "Alongside the Armenians the Assyrian Christians are killed too. They call the year 1915 “sword”."
+  },
+  "time": "1915",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q852236",
+    "wikipedia": {
+      "en": "Sayfo",
+      "de": "Völkermord an den syrischen Christen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/assyrians",
+      "title": "Encyclopedia.com: Assyrians",
+      "locator": "Paragraph beginning “Because of many factors, including the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sayfo",
+      "title": "Wikipedia (en): Sayfo",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.0, 37.55],
+      "name": {
+        "de": "Hakkâri, Türkei",
+        "en": "Hakkâri, Turkey"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:assyrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den Bergen von Hakkâri und am Urmiasee lebten Christen, die eine Form des Aramäischen sprechen. Osmanische Truppen und kurdische Kämpfer zerstörten 1915 ihre Dörfer. Die Bergstämme wehrten sich bis September und flohen dann nach Persien. Unterwegs und in Lagern starben noch einmal sehr viele. In Paris und Lausanne nannten ihre Vertreter 250.000 bis 275.000 Tote, etwa die Hälfte des Volkes. Niemand gab ihnen ein Land. Außerhalb ihrer Gemeinden wusste jahrzehntelang kaum jemand davon.",
+        "en": "In the mountains of Hakkâri and by Lake Urmia lived Christians who speak a form of Aramaic. In 1915 Ottoman troops and Kurdish fighters destroyed their villages. The mountain tribes resisted until September and then fled to Persia. On the way and in camps very many more died. In Paris and Lausanne their representatives gave figures of 250,000 to 275,000 dead, about half of the people. No one gave them a country. Outside their communities hardly anyone knew of it for decades."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 250000,
+        "high": 275000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Angaben der assyrischen Vertreter nach dem Krieg.",
+          "en": "Figures of the Assyrian representatives after the war."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Assyrian refugees from Tyari and Tkhuma near Urmia in late 1915.jpg",
+        "caption": {
+          "de": "Assyrische Flüchtlinge bei Urmia, Ende 1915",
+          "en": "Assyrian refugees near Urmia, late 1915"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

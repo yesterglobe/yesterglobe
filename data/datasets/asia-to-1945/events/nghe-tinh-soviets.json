@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:nghe-tinh-soviets",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Hungermarsch unter Bomben",
+    "en": "A hunger march under bombs"
+  },
+  "summary": {
+    "de": "Bauern in Zentralvietnam verjagen die Beamten und verteilen Land. Frankreich schickt Flugzeuge.",
+    "en": "Peasants in central Vietnam drive out the officials and share out land. France sends aircraft."
+  },
+  "time": {
+    "start": "1930-05-01",
+    "end": "1931"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7022318",
+    "wikipedia": {
+      "en": "Nghệ-Tĩnh Soviets",
+      "de": "Nghệ-Tĩnh-Sowjets"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/vietnam/19.htm",
+      "title": "Library of Congress, Country Studies: Vietnam",
+      "locator": "Paragraphs beginning “By September the French had realized …”; “Strikes grew more frequent in Nam …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nghệ-Tĩnh_Soviets",
+      "title": "Wikipedia (en): Nghệ-Tĩnh Soviets",
+      "locator": "Sequence of events"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [105.65, 18.67],
+      "name": {
+        "de": "Vinh, Vietnam",
+        "en": "Vinh, Vietnam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vietnamese",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nghệ An war arm, oft überschwemmt und bekannt für seine Aufstände. In der Weltwirtschaftskrise verlangten Arbeiter und Bauern, die Kopfsteuer auszusetzen und das Gemeindeland zurückzugeben. Im September 1930 marschierten Tausende auf die Stadt Vinh zu. Flugzeuge warfen sechs Bomben in die Menge, 140 bis 200 Menschen starben. In vielen Dörfern flohen die Beamten, und Räte übernahmen die Verwaltung, geleitet von Kommunisten. Auch sie töteten Gegner. Dann kamen Fremdenlegion und Hungersnot. Im Frühjahr 1931 war der Aufstand erstickt, Tausende saßen im Gefängnis.",
+        "en": "Nghệ An was poor, often flooded and known for its revolts. In the world economic crisis workers and peasants demanded that the poll tax be suspended and the common land returned. In September 1930 thousands marched on the city of Vinh. Aircraft dropped six bombs into the crowd, and 140 to 200 people died. In many villages the officials fled, and councils led by Communists took over the administration. They too killed opponents. Then came the Foreign Legion and famine. In the spring of 1931 the revolt had been stifled, and thousands were in prison."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 140,
+        "high": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote des Luftangriffs vom September 1930.",
+          "en": "Dead of the air attack of September 1930."
+        }
+      }
+    ]
+  }
+}

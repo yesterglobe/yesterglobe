@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bombay-plague",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Pest in Bombay",
+    "en": "The plague in Bombay"
+  },
+  "summary": {
+    "de": "Suchtrupps holen Kranke aus den Häusern, die halbe Stadt flieht. Ein Forscher spritzt sich den Impfstoff zuerst selbst.",
+    "en": "Search parties take the sick from their homes, half the city flees. A scientist injects the vaccine into himself first."
+  },
+  "time": {
+    "start": "1896-09",
+    "end": "1897"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4940602",
+    "wikipedia": {
+      "en": "Bombay plague epidemic"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/journals/medical-history/article/nursing-the-colonised-the-politics-of-representation-of-the-western-nurse-in-plaguestricken-bombay/83D1582D205D1939D5008AA49C261B36",
+      "title": "Cambridge University Press: Nursing the colonised: the politics of representation of the Western nurse in plague-stricken Bombay",
+      "locator": "Paragraphs beginning “When the plague hit colonial Bombay …”; “The execution of the government’s interventionist …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/haffkine-waldemar-mordecai-wolfe",
+      "title": "Encyclopedia.com: Haffkine, Waldemar Mordecai Wolfe",
+      "locator": "Paragraphs beginning “By December, Haffkine was convinced of …”; “In 1895 Haffkine contracted malaria and …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bombay_plague_epidemic",
+      "title": "Wikipedia (en): Bombay plague epidemic",
+      "locator": "Introduction; Detection"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [72.837, 18.953],
+      "name": {
+        "de": "Mandvi, Bombay, Indien",
+        "en": "Mandvi, Bombay, India"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:british-india",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Pest war in China ausgebrochen und reiste mit den Schiffen. Die Regierung bekam freie Hand: Beamte durchsuchten Züge und Wohnungen, sperrten Verdächtige ein und zerstörten ihre Häuser. Fast niemand kam aus den Krankenhäusern lebend zurück, also versteckten Familien ihre Kranken. In einem Flur der Hochschule für Medizin entwickelte Waldemar Haffkine einen Impfstoff und ließ ihn sich am 10. Januar 1897 heimlich spritzen. Ein paar Monate später erschossen zwei Brüder in Pune den verhassten Pestbeauftragten. Bis zum März waren in Bombay etwa 20.000 Menschen gestorben.",
+        "en": "The plague had broken out in China and travelled with the ships. The government was given a free hand: officials searched trains and homes, locked up suspects and destroyed their houses. Almost no one came back from the hospitals alive, so families hid their sick. In a corridor of the medical college Waldemar Haffkine developed a vaccine and had it secretly injected into himself on 10 January 1897. A few months later two brothers in Pune shot the hated plague commissioner. By March some 20,000 people had died in Bombay."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote in Bombay bis März 1897 nach Schätzung der Stadt.",
+          "en": "Dead in Bombay until March 1897 as estimated by the city."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "A plague house in Bombay; the wall has been marked with circ Wellcome V0029850.jpg",
+        "caption": {
+          "de": "Ein Pesthaus in Bombay. Jeder einfache Kreis an der Wand steht für einen Toten",
+          "en": "A plague house in Bombay. Each plain circle on the wall stands for someone who died"
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

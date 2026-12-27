@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:java-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Prinz Diponegoro gegen die Niederländer",
+    "en": "Prince Diponegoro against the Dutch"
+  },
+  "summary": {
+    "de": "Eine Straße soll über ein heiliges Grab führen. Daraus wird der letzte große Krieg um Java.",
+    "en": "A road is to run across a sacred tomb. It becomes the last great war over Java."
+  },
+  "time": {
+    "start": "1825-07-20",
+    "end": "1830-03-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2045508",
+    "wikipedia": {
+      "en": "Java War",
+      "de": "Java-Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/indonesia/11.htm",
+      "title": "Library of Congress, Country Studies: Indonesia",
+      "locator": "Paragraph beginning “The immediate cause of Diponegoro's revolt …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/java-war-1825-1830",
+      "title": "Encyclopedia.com: Java War (1825–1830)",
+      "locator": "Paragraph beginning “The struggle waged by Prince Diponegoro …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Java_War",
+      "title": "Wikipedia (en): Java War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diponegoro",
+      "title": "Wikipedia (en): Diponegoro",
+      "locator": "Capture and exile"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [110.36, -7.8],
+      "name": {
+        "de": "Yogyakarta, Java",
+        "en": "Yogyakarta, Java"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:javanese",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Diponegoro, ältester Sohn eines Sultans, lebte zurückgezogen und betete viel. Er sah, wie Steuern und Pachten die Bauern erdrückten und wie Europäer am Hof befahlen. Als die Kolonialherren 1825 über sein Land bauten, rief er zum heiligen Krieg. Adlige, Gelehrte und Bauern folgten ihm. Die Niederländer bauten ein Netz kleiner Forts und engten ihn so ein. 1830 kam er zu Verhandlungen und wurde festgenommen. Er starb in der Verbannung. Etwa 200.000 Javaner waren tot, viele durch Hunger und Seuchen.",
+        "en": "Diponegoro, the eldest son of a sultan, lived in seclusion and prayed a great deal. He saw how taxes and leases crushed the peasants and how Europeans gave orders at court. When the colonial rulers built across his land in 1825, he called for a holy war. Nobles, scholars and peasants followed him. The Dutch built a net of small forts and so hemmed him in. In 1830 he came to negotiate and was arrested. He died in exile. Some 200,000 Javanese were dead, many from hunger and disease."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 235000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mindestens 200.000 javanische Zivilisten, dazu rund 20.000 Kämpfer und 15.000 Soldaten der Niederländer.",
+          "en": "At least 200,000 Javanese civilians, plus some 20,000 fighters and 15,000 soldiers of the Dutch."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Diponegoro.jpg",
+        "caption": {
+          "de": "Diponegoro. Lithografie von 1835",
+          "en": "Diponegoro. Lithograph of 1835"
+        },
+        "credit": "Lithograph by C. C. A. Last in 1835 to an original pencil drawing by A. J. Bik from 1830",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Babad Kedhung Kebo p136 (cropped).jpg",
+        "caption": {
+          "de": "Diponegoro (links) in einer javanischen Handschrift von 1843",
+          "en": "Diponegoro (left) in a Javanese manuscript of 1843"
+        },
+        "credit": "Cokronegoro I (b. 1779)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

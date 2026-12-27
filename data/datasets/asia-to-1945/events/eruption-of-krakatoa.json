@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:eruption-of-krakatoa",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Der Knall des Krakatau",
+    "en": "The bang of Krakatoa"
+  },
+  "summary": {
+    "de": "Eine Insel sprengt sich in die Luft. Man hört es fast 5.000 Kilometer weit, die Wellen töten Zehntausende.",
+    "en": "An island blows itself up. It is heard almost 5,000 kilometres away, and the waves kill tens of thousands."
+  },
+  "time": {
+    "start": "1883-08-26",
+    "end": "1883-08-27"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q8094772",
+    "wikipedia": {
+      "en": "1883 eruption of Krakatoa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/publications/krakatau-1883",
+      "title": "U.S. Geological Survey: Krakatau 1883 | U.S. Geological Survey",
+      "locator": "Paragraph beginning “This year marks the 100th anniversary …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+      "title": "Wikipedia (en): 1883 eruption of Krakatoa",
+      "locator": "Introduction; Global optical effects; Later activity"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [105.42, -6.1],
+      "name": {
+        "de": "Sundastraße, Indonesien",
+        "en": "Sunda Strait, Indonesia"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Seit Mai grollte der Vulkan, und Ausflügler fuhren hinüber. Am 27. August 1883 kurz nach zehn Uhr morgens zerriss es ihn. Auf der Insel Rodrigues bei Mauritius dachte man, ein Schiff schieße um Hilfe. Zwei Drittel der Insel versanken. Wellen von über dreißig Metern überrollten die Küsten von Java und Sumatra. Mehr als 36.000 Menschen starben. Der Telegraf trug die Nachricht schnell um die Welt. Der Staub färbte monatelang überall die Sonnenuntergänge rot. Heute wächst dort ein neuer Vulkan, das „Kind des Krakatau“.",
+        "en": "The volcano had been rumbling since May, and day trippers sailed across. Shortly after ten in the morning on 27 August 1883 it tore itself apart. On the island of Rodrigues near Mauritius people thought a ship was firing for help. Two thirds of the island sank. Waves of more than thirty metres rolled over the coasts of Java and Sumatra. More than 36,000 people died. The telegraph carried the news quickly around the world. For months the dust turned sunsets red everywhere. Today a new volcano is growing there, the “child of Krakatoa”."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 36417,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amtliche Zahl der Kolonialverwaltung.",
+          "en": "Official figure of the colonial administration."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "COLLECTIE TROPENMUSEUM Groot brok koraal uit zee dat bij Anjer op land is geworpen na de uitbarsting van de Krakatau in 1883. TMnr 60005541.jpg",
+        "caption": {
+          "de": "Ein Korallenblock, den die Welle bei Anjer an Land warf, Foto um 1885",
+          "en": "A block of coral that the wave threw ashore near Anjer, photograph from around 1885"
+        },
+        "credit": "Woodbury & Page (Fotograaf/photographer)",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Houghton 71-1250 - Krakatoa, twilight and afterglow.jpg",
+        "caption": {
+          "de": "Der Abendhimmel nach dem Ausbruch. Bilder aus dem Bericht der Royal Society, 1888",
+          "en": "The evening sky after the eruption. Pictures from the report of the Royal Society, 1888"
+        },
+        "credit": "Krakatoa Committee of the Royal Society, G. J. Symons (editor)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

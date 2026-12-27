@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:deportation-of-koreans",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Koreaner werden nach Zentralasien verschleppt",
+    "en": "The Koreans are deported to Central Asia"
+  },
+  "summary": {
+    "de": "Stalin lässt 172.000 Koreaner aus dem Fernen Osten in Güterzügen nach Kasachstan und Usbekistan bringen.",
+    "en": "Stalin has 172,000 Koreans taken from the Far East to Kazakhstan and Uzbekistan in freight trains."
+  },
+  "time": {
+    "start": "1937-08-21",
+    "end": "1938-01-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q716521",
+    "wikipedia": {
+      "en": "Deportation of Koreans in the Soviet Union"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/document/soviet-massive-deportations-chronology.html",
+      "title": "Sciences Po, Mass Violence and Resistance: The Soviet Massive Deportations - A Chronology | Sciences Po Mass Violence and Resistance",
+      "locator": "Paragraph beginning “1937, September-October: The first large-scale operation …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Deportation_of_Koreans_in_the_Soviet_Union",
+      "title": "Wikipedia (en): Deportation of Koreans in the Soviet Union",
+      "locator": "Introduction; Deportation; Arrival and distribution in kolkhozes"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [131.95, 43.8],
+      "name": {
+        "de": "Ussurijsk, Sowjetunion",
+        "en": "Ussuriysk, Soviet Union"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele Familien waren vor den Japanern über die Grenze geflohen. Nun hieß es, unter ihnen könnten japanische Spione sein. 124 Züge fuhren Tausende Kilometer nach Westen. Es war das erste Mal, dass die Sowjetunion ein ganzes Volk deportierte. In der Steppe fehlten Häuser und Essen, viele gruben sich für den Winter Erdhütten. Zwischen 16.500 und 50.000 Menschen starben. Wer protestierte, wurde verhaftet und wohl erschossen. Die Überlebenden bauten Kolchosen auf. Ihre Nachkommen nennen sich Koryo-saram und leben bis heute in Zentralasien.",
+        "en": "Many families had fled across the border from the Japanese. Now it was said that there might be Japanese spies among them. 124 trains travelled thousands of kilometres to the west. It was the first time that the Soviet Union deported an entire people. On the steppe there were no houses and no food, and many dug themselves earth huts for the winter. Between 16,500 and 50,000 people died. Those who protested were arrested and probably shot. The survivors built up collective farms. Their descendants call themselves Koryo-saram and still live in Central Asia."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 172000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amtliche Zahl der sowjetischen Geheimpolizei.",
+          "en": "Official figure of the Soviet secret police."
+        }
+      },
+      {
+        "measure": "killed",
+        "low": 16500,
+        "high": 50000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung aus der Bevölkerungsstatistik.",
+          "en": "Estimate from population statistics."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "KPH Reeds Fall 1937--Mid Resolution.jpg",
+        "caption": {
+          "de": "Deportierte Koreaner in Usbekistan, Herbst 1937. Das Foto sollte zeigen, dass es ihnen gut gehe",
+          "en": "Deported Koreans in Uzbekistan, autumn 1937. The photograph was meant to show that they were well"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

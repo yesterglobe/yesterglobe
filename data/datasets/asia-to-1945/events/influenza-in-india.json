@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:influenza-in-india",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Kein Land trifft die Grippe so schwer",
+    "en": "No country is hit harder by the flu"
+  },
+  "summary": {
+    "de": "Truppenschiffe bringen das Virus nach Bombay. In wenigen Monaten sterben in Indien mindestens zwölf Millionen Menschen.",
+    "en": "Troopships bring the virus to Bombay. Within a few months at least twelve million people die in India."
+  },
+  "time": {
+    "start": "1918-06",
+    "end": "1919"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q92296009",
+    "wikipedia": {
+      "en": "1918 flu pandemic in India"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/journals/transactions-of-the-royal-historical-society/article/abs/death-and-the-modern-empire-the-191819-influenza-epidemic-in-india/7108A9A3EC7F29ED7566C9387ED24B73",
+      "title": "Cambridge University Press: DEATH AND THE MODERN EMPIRE: THE 1918–19 INFLUENZA EPIDEMIC IN INDIA",
+      "locator": "Paragraph beginning “In India the 1918–19 influenza pandemic …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1918_flu_pandemic_in_India",
+      "title": "Wikipedia (en): 1918 flu pandemic in India",
+      "locator": "Initial outbreak at Bombay; Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [72.85, 18.94],
+      "name": {
+        "de": "Bombay, Indien",
+        "en": "Bombay, India"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Im Mai 1918 ankerte ein Schiff mit indischen Soldaten zwei Tage im Hafen von Bombay. Wenig später fieberte die Stadt, über Straßen und Bahnen kam die Krankheit bis August ins ganze Land. Die zweite Welle im Herbst tötete vor allem Menschen zwischen 20 und 40, und mehr Frauen als Männer. Das Holz für die Scheiterhaufen ging aus, in den Flüssen stauten sich die Leichen. Viele britische Ärzte waren im Krieg. Freiwillige aus den Städten trugen Essen und Decken in die Dörfer. Auch Gandhi wurde krank und erholte sich nur langsam.",
+        "en": "In May 1918 a ship with Indian soldiers anchored in the port of Bombay for two days. Soon the city was feverish, and by August roads and railways had carried the disease all over the country. The second wave in autumn killed above all people between 20 and 40, and more women than men. Wood for the funeral pyres ran out, and bodies piled up in the rivers. Many British doctors were away at the war. Volunteers from the cities carried food and blankets to the villages. Gandhi fell ill too and recovered only slowly."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 12000000,
+        "high": 18000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Schätzungen reichen von 12 bis 18 Millionen Toten.",
+          "en": "Estimates range from 12 to 18 million dead."
+        }
+      }
+    ]
+  }
+}

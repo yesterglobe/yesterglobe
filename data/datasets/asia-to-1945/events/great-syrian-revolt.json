@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:great-syrian-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Damaskus unter Beschuss",
+    "en": "Damascus under fire"
+  },
+  "summary": {
+    "de": "Die Drusen erheben sich gegen Frankreich, bald halb Syrien. Die Armee richtet ihre Kanonen auf die alte Stadt.",
+    "en": "The Druze rise against France, soon half of Syria does. The army turns its cannon on the old city."
+  },
+  "time": {
+    "start": "1925-07-20",
+    "end": "1927"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1968718",
+    "wikipedia": {
+      "en": "Great Syrian Revolt",
+      "de": "Syrische Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/syria/9.htm",
+      "title": "Library of Congress, Country Studies: Syria",
+      "locator": "Paragraphs beginning “News of the Druze rebellion spread …”; “Devastating proof of the miscalculations of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Syrian_Revolt",
+      "title": "Wikipedia (en): Great Syrian Revolt",
+      "locator": "Course of the war"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.305, 33.509],
+      "name": {
+        "de": "Damaskus, Syrien",
+        "en": "Damascus, Syria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:druze",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Frankreich hatte Syrien in kleine Staaten zerteilt und regierte auch den Drusen in ihre Angelegenheiten hinein. Sultan al-Atrasch, ein Fürst aus den Bergen im Süden, nahm ihnen im Juli 1925 die ersten Orte ab. Nationalisten in Damaskus, Hama und Homs schlossen sich an, Menschen verschiedenen Glaubens. Im Oktober beschoss die Armee Damaskus, etwa 5.000 Menschen starben. 1927 war der Aufstand niedergeschlagen, al-Atrasch floh über die Grenze. Aber zum ersten Mal hatten große Teile des Landes gemeinsam gekämpft.",
+        "en": "France had cut Syria into small states and interfered in the affairs of the Druze too. In July 1925 Sultan al-Atrash, a leader from the mountains in the south, took the first towns from them. Nationalists in Damascus, Hama and Homs joined in, people of different faiths. In October the army shelled Damascus, and some 5,000 people died. By 1927 the revolt had been crushed, and al-Atrash fled across the border. But for the first time large parts of the country had fought together."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 5000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote bei der Beschießung von Damaskus im Oktober 1925, ungefähr.",
+          "en": "Deaths in the shelling of Damascus in October 1925, roughly."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Shahbandar11.jpg",
+        "caption": {
+          "de": "Abd ar-Rahman Schahbandar, Arzt und einer der Anführer",
+          "en": "Abd al-Rahman Shahbandar, a doctor and one of the leaders"
+        },
+        "credit": "موقع التاريخ السوري",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
