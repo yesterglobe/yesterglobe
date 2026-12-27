@@ -19,6 +19,8 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'holocaust:murder-of-sick-and-disabled-people': ['de', 'en'],
   'holocaust:reichstag-fire-decree': ['de'],
   'holocaust:yellow-star-in-germany': ['de'],
+  'africa:black-death-in-cairo': ['en'],
+  'africa:founding-of-cape-town': ['en'],
   'americas:cajamarca-massacre': ['de', 'en'],
   'americas:conquest-of-the-desert': ['de', 'en'],
   'americas:dakota-war': ['de'],

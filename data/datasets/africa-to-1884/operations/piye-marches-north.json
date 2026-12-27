@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:piye-marches-north",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Piye zieht nach Norden",
+    "en": "Piye marches north"
+  },
+  "summary": {
+    "de": "Von Napata im heutigen Sudan nilabwärts bis ins Delta: Der König von Kusch erobert Ägypten.",
+    "en": "From Napata in today’s Sudan down the Nile to the delta: the king of Kush conquers Egypt."
+  },
+  "time": {
+    "start": "-0725~",
+    "end": "-0724~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Piye",
+      "title": "Wikipedia (en): Piye"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:kush",
+      "means": "person",
+      "path": [
+        {
+          "t": "-0725-01",
+          "at": [31.83, 18.54],
+          "place": "Napata",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "-0725-05",
+          "at": [32.64, 25.7],
+          "place": "Theben",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "-0725-08",
+          "at": [30.8, 27.78],
+          "place": "Hermopolis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "-0725-10",
+          "at": [30.93, 29.08],
+          "place": "Herakleopolis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "-0725-12",
+          "at": [31.25, 29.85],
+          "place": "Memphis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "-0724-02",
+          "at": [31.18, 30.47],
+          "place": "Nildelta",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Piye",
+              "title": "Wikipedia (en): Piye"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:piye-conquers-egypt"
+      }
+    ]
+  }
+}

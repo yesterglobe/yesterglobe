@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:isandlwana",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Zulu siegen bei Isandlwana",
+    "en": "The Zulu win at Isandlwana"
+  },
+  "summary": {
+    "de": "Großbritannien greift das Königreich der Zulu an. Vor allem mit Speeren besiegen sie ein Lager voller Gewehre.",
+    "en": "Britain attacks the kingdom of the Zulu. Mostly with spears they defeat a camp full of rifles."
+  },
+  "time": "1879-01-22",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q747589",
+    "wikipedia": {
+      "de": "Schlacht bei Isandhlwana",
+      "en": "Battle of Isandlwana"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/zulu-wars-africa",
+      "title": "Encyclopedia.com: Zulu Wars, Africa"
+    },
+    {
+      "url": "https://sahistory.org.za/article/zulu-community",
+      "title": "South African History Online: Zulu community"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Isandlwana",
+      "title": "Wikipedia (en): Battle of Isandlwana",
+      "locator": "Introduction; Battle; Aftermath"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Ulundi",
+      "title": "Wikipedia (en): Battle of Ulundi"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.6517, -28.3519],
+      "name": {
+        "de": "Isandlwana, KwaZulu-Natal",
+        "en": "Isandlwana, KwaZulu-Natal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:zulu-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Großbritannien wollte alle Gebiete im Süden unter seine Herrschaft bringen. König Cetshwayo sollte sein Heer auflösen, das lehnte er ab. Am 22. Januar umzingelten etwa 20.000 Zulu das britische Lager unter dem Berg Isandlwana. Mehr als 1.300 Mann auf britischer Seite starben, auch 1.000 bis 3.000 Zulu. London schickte ein stärkeres Heer. Am 4. Juli brannte die Hauptstadt Ulundi, der König wurde gefangen und nach Kapstadt gebracht.",
+        "en": "Britain wanted to bring all territories in the south under its rule. King Cetshwayo was to disband his army, which he refused. On 22 January about 20,000 Zulu surrounded the British camp below the mountain of Isandlwana. More than 1,300 men on the British side died, and 1,000 to 3,000 Zulu. London sent a stronger army. On 4 July the capital Ulundi burned, and the king was captured and taken to Cape Town."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Isandlwanazulumem.JPG",
+        "caption": {
+          "de": "Denkmal für die gefallenen Zulu bei Isandlwana.",
+          "en": "Memorial to the Zulu who fell at Isandlwana."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "CetshwayoHead.jpg",
+        "caption": {
+          "de": "König Cetshwayo, um 1875.",
+          "en": "King Cetshwayo, around 1875."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Isandhlwana.jpg",
+        "caption": {
+          "de": "Die Schlacht in einem britischen Gemälde von 1885.",
+          "en": "The battle in a British painting from 1885."
+        },
+        "credit": "Charles Edwin Fripp",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "low": 1300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mit afrikanischen Hilfstruppen",
+          "en": "Including African auxiliaries"
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:zulu-kingdom",
+        "low": 1000,
+        "high": 3000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

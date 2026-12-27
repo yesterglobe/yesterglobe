@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:black-death-in-cairo",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Pest in Kairo",
+    "en": "The plague in Cairo"
+  },
+  "summary": {
+    "de": "Mit einem Schiff kommt die Pest nach Alexandria. In Kairo, der größten Stadt am Mittelmeer, sterben unzählige Menschen.",
+    "en": "The plague arrives in Alexandria by ship. In Cairo, the largest city of the Mediterranean world, countless people die."
+  },
+  "time": {
+    "start": "1347",
+    "end": "1349"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q92159855",
+    "wikipedia": {
+      "en": "Black Death in the Middle East"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/places/africa/egyptian-political-geography/cairo",
+      "title": "Encyclopedia.com: Cairo (Encyclopedia.com)",
+      "locator": "decline from 1348"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Death_in_the_Middle_East",
+      "title": "Wikipedia (en): Black Death in the Middle East",
+      "locator": "Egypt"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.2358, 30.0444],
+      "name": {
+        "de": "Kairo",
+        "en": "Cairo"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1347 legte in Alexandria ein Schiff mit Kranken an. Im September 1348 erreichte die Pest Kairo. Der Sultan floh aus der Stadt. Bauern flüchteten in die Städte, Städter aufs Land. Etwa 200.000 Menschen sollen in Kairo gestorben sein, ein Drittel der Bewohner, aber die Zahl ist unsicher. Bei Asyut in Oberägypten blieben von 6000 Steuerzahlern 116. Ganze Viertel standen danach leer.",
+        "en": "In the autumn of 1347 a ship with the plague on board docked in Alexandria. In September 1348 the disease reached Cairo. The sultan fled the city. Peasants fled to the towns, townspeople to the countryside. About 200,000 people are said to have died in Cairo, a third of the inhabitants, but the figure is uncertain. Near Asyut in Upper Egypt only 116 of 6,000 taxpayers were left. Whole quarters then stood empty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mosque-Madrassa of Sultan Hassan - Cairo 2.jpg",
+        "caption": {
+          "de": "Die Moschee des Sultans Hasan, in den Jahren nach der ersten Welle der Pest gebaut.",
+          "en": "The Mosque of Sultan Hasan, built in the years after the first wave of the plague."
+        },
+        "credit": "Mohammed Moussa",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nur Kairo. Zeitgenossen konnten nicht zählen, die Zahl ist eine Schätzung.",
+          "en": "Cairo only. People at the time could not count, the figure is an estimate."
+        }
+      }
+    ]
+  }
+}

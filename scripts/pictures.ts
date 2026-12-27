@@ -255,6 +255,14 @@ const AMERICAS_1973: Scene = {
   center: [-82, 4],
   zoom: 1.9,
 };
+/** Mansa Musa brings his gold to Cairo. */
+const AFRICA: Scene = {
+  t: fromCivil(1324, 11, 10),
+  span: 500,
+  center: [16, 14],
+  zoom: 2.3,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -301,6 +309,11 @@ const STORIES = {
     scene: AMERICAS_1973,
     de: ['Amerika und die Suche nach Gerechtigkeit', '1947–2022'],
     en: ['The Americas in search of justice', '1947–2022'],
+  },
+  'africa-before-colonial-rule': {
+    scene: AFRICA,
+    de: ['Afrika vor der Kolonialzeit', '3100 v. Chr. – 1884'],
+    en: ['Africa before colonial rule', '3100 BCE – 1884'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -497,6 +510,11 @@ function cards(): Map<string, Card> {
       l === 'de'
         ? 'Bürgerrechte, Diktaturen und neue Freiheit'
         : 'Civil rights, dictatorships, freedom',
+  }));
+  both('topic-africa-to-1884', (l) => ({
+    scene: AFRICA,
+    title: l === 'de' ? 'Afrika bis 1884' : 'Africa until 1884',
+    line: l === 'de' ? 'Reiche, Handel und Widerstand' : 'Kingdoms, trade and resistance',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

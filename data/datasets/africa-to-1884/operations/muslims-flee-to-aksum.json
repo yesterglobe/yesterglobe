@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:muslims-flee-to-aksum",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Muslime fliehen nach Aksum",
+    "en": "Muslims flee to Aksum"
+  },
+  "summary": {
+    "de": "Eine kleine Gruppe verlässt Mekka, fährt über das Rote Meer und findet Schutz beim christlichen König von Aksum.",
+    "en": "A small group leaves Mecca, crosses the Red Sea and finds protection with the Christian king of Aksum."
+  },
+  "time": {
+    "start": "0615~",
+    "end": "0615~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Migration_to_Abyssinia",
+      "title": "Wikipedia (en): Migration to Abyssinia"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "0615-01",
+          "at": [39.83, 21.42],
+          "place": "Mekka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Migration_to_Abyssinia",
+              "title": "Wikipedia (en): Migration to Abyssinia"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "0615-02",
+          "at": [39.1, 21.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0615-03",
+          "at": [39.45, 15.61],
+          "place": "Massawa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Migration_to_Abyssinia",
+              "title": "Wikipedia (en): Migration to Abyssinia"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "0615-04",
+          "at": [38.72, 14.13],
+          "place": "Aksum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Migration_to_Abyssinia",
+              "title": "Wikipedia (en): Migration to Abyssinia"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:first-hijra"
+      }
+    ]
+  }
+}

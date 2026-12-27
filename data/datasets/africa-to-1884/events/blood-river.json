@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:blood-river",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht am Blood River",
+    "en": "The Battle of Blood River"
+  },
+  "summary": {
+    "de": "Weiße Siedler ziehen ins Land der Zulu. Nach einem Mord und einem Gemetzel siegen am Ende ihre Gewehre.",
+    "en": "White settlers move into the land of the Zulu. After a murder and a massacre, their guns win in the end."
+  },
+  "time": "1838-12-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1392699",
+    "wikipedia": {
+      "de": "Schlacht am Blood River",
+      "en": "Battle of Blood River"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/south-africa/12.htm",
+      "title": "Library of Congress, Country Studies: South Africa, “The Great Trek”"
+    },
+    {
+      "url": "https://sahistory.org.za/dated-event/battle-blood-river",
+      "title": "South African History Online: Battle of Blood River"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Blood_River",
+      "title": "Wikipedia (en): Battle of Blood River",
+      "locator": "Prelude; Battle; Legacy"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.5931, -27.8489],
+      "name": {
+        "de": "Fluss Ncome, KwaZulu-Natal",
+        "en": "Ncome River, KwaZulu-Natal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:boers",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:zulu-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tausende Buren verließen ab 1835 die Kapkolonie. Sie wollten nicht unter britischem Recht leben, auch weil Großbritannien die Sklaverei abgeschafft hatte. Im Februar 1838 ließ der Zulu-König Dingane ihren Anführer Retief und siebzig Begleiter töten. Danach starben Hunderte Siedler, auch Frauen und Kinder. Im Dezember verschanzten sich 464 Männer hinter ihren Wagen am Fluss Ncome. Mehr als 3.000 Zulu fielen, auf der anderen Seite niemand. Der 16. Dezember ist bis heute ein Feiertag: früher „Tag des Gelübdes“, seit 1994 „Tag der Versöhnung“.",
+        "en": "From 1835 thousands of Boers left the Cape Colony. They did not want to live under British law, also because Britain had abolished slavery. In February 1838 the Zulu king Dingane had their leader Retief and seventy companions killed. Then hundreds of settlers died, women and children among them. In December 464 men dug in behind their wagons at the Ncome River. More than 3,000 Zulu fell, on the other side nobody. 16 December is still a holiday today: once the “Day of the Vow”, since 1994 the “Day of Reconciliation”."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bloedrivier laer.jpg",
+        "caption": {
+          "de": "Wagen aus Eisen und Kupfer am Ort der Schlacht, ein Denkmal der Buren.",
+          "en": "Wagons of iron and copper at the site of the battle, a monument of the Boers."
+        },
+        "credit": "Renier Maritz",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:zulu-kingdom",
+        "low": 3000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung",
+          "en": "Estimate"
+        }
+      }
+    ]
+  }
+}

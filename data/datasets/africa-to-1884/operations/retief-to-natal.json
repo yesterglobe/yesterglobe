@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:retief-to-natal",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Große Treck nach Natal",
+    "en": "The Great Trek to Natal"
+  },
+  "summary": {
+    "de": "Mit Ochsenwagen ziehen Burenfamilien aus der Kapkolonie über das Hochland und die Drakensberge ins Land der Zulu.",
+    "en": "With ox wagons Boer families move from the Cape Colony across the highlands and the Drakensberg into the land of the Zulu."
+  },
+  "time": {
+    "start": "1836~",
+    "end": "1838-12-16"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://countrystudies.us/south-africa/12.htm",
+      "title": "Library of Congress, Country Studies: South Africa, “The Great Trek”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Trek",
+      "title": "Wikipedia (en): Great Trek"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:boers",
+      "means": "person",
+      "path": [
+        {
+          "t": "1836-06",
+          "at": [26.0, -32.6],
+          "place": "Kapkolonie",
+          "sources": [
+            {
+              "url": "https://countrystudies.us/south-africa/12.htm",
+              "title": "Library of Congress, Country Studies: South Africa, “The Great Trek”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1836-12",
+          "at": [26.85, -29.2],
+          "place": "Hochland",
+          "sources": [
+            {
+              "url": "https://countrystudies.us/south-africa/12.htm",
+              "title": "Library of Congress, Country Studies: South Africa, “The Great Trek”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1837-09",
+          "at": [28.6, -28.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1837-11",
+          "at": [29.45, -28.65],
+          "place": "Drakensberge",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Trek",
+              "title": "Wikipedia (en): Great Trek"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1838-02-06",
+          "at": [31.26, -28.42],
+          "place": "uMgungundlovu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Trek",
+              "title": "Wikipedia (en): Great Trek"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1838-03",
+          "at": [29.9, -28.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1838-12-16",
+          "at": [30.54, -28.1],
+          "place": "Blood River",
+          "sources": [
+            {
+              "url": "https://countrystudies.us/south-africa/12.htm",
+              "title": "Library of Congress, Country Studies: South Africa, “The Great Trek”"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:blood-river"
+      }
+    ]
+  }
+}

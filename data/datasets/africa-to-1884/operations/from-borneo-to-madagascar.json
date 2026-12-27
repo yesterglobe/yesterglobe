@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:from-borneo-to-madagascar",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Borneo nach Madagaskar",
+    "en": "From Borneo to Madagascar"
+  },
+  "summary": {
+    "de": "Menschen aus Südostasien überqueren den Indischen Ozean. Ihren genauen Weg und das Jahr kennt niemand.",
+    "en": "People from South-East Asia cross the Indian Ocean. Nobody knows their exact route or the year."
+  },
+  "time": {
+    "start": "0700~",
+    "end": "0701~"
+  },
+  "salience": 3,
+  "confidence": "disputed",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/History_of_Madagascar",
+      "title": "Wikipedia (en): History of Madagascar",
+      "locator": "First inhabitants and settlements"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "naval",
+      "path": [
+        {
+          "t": "0700-01",
+          "at": [114.6, -3.6],
+          "place": "Borneo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/History_of_Madagascar",
+              "title": "Wikipedia (en): History of Madagascar",
+              "locator": "First inhabitants and settlements"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0700-04",
+          "at": [105.0, -6.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0700-09",
+          "at": [79.0, -8.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0701-03",
+          "at": [50.0, -15.2],
+          "place": "Madagaskar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/History_of_Madagascar",
+              "title": "Wikipedia (en): History of Madagascar",
+              "locator": "First inhabitants and settlements"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:settlement-of-madagascar"
+      }
+    ]
+  }
+}
