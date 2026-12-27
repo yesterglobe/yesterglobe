@@ -62,6 +62,7 @@ Fronten zeichnet niemand von Hand. Der Atlas berechnet sie aus Orten und dem Tag
 - **Der Name eines Staates** ist falsch übersetzt? Das ändern wir hier, in `data/datasets/borders-world/names.json`.
 - **Eine Grenze wechselt am falschen Tag?** Cliopatria kennt nur ganze Jahre. Ab welchem Tag das Bild eines Jahres gilt, steht in `data/datasets/borders-world/years.json`, mit Grund und Quelle.
 - **Aus einem Staat wurde ein anderer, aber die Grenzen blieben gleich?** Dieser Tag steht daneben in `renamed.json`. So wird aus der Weimarer Republik am 30. Januar 1933 das Deutsche Reich.
+- **Ein einzelnes Land wechselt am falschen Tag seinen Staat?** Dieser Tag steht in `handovers.json`. So wird Jamaika am 6. August 1962 unabhängig, während die übrige Karte bleibt, wie sie ist.
 
 ## Ein übernommenes Ereignis korrigieren
 
