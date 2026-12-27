@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:circassian-genocide",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Vertreibung der Tscherkessen",
+    "en": "The expulsion of the Circassians"
+  },
+  "summary": {
+    "de": "Russland leert die Küste am Schwarzen Meer. Wer nicht getötet wird, muss auf überfüllte Schiffe ins Osmanische Reich.",
+    "en": "Russia empties the coast of the Black Sea. Those who are not killed must board overcrowded ships to the Ottoman Empire."
+  },
+  "time": {
+    "start": "1862",
+    "end": "1864-06-02"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2578778",
+    "wikipedia": {
+      "en": "Circassian genocide",
+      "de": "Völkermord an den Tscherkessen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/caucasian-wars",
+      "title": "Encyclopedia.com: Caucasian Wars",
+      "locator": "Paragraph beginning “Although the true center of Shamil's …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Circassian_genocide",
+      "title": "Wikipedia (en): Circassian genocide",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Caucasian_War",
+      "title": "Wikipedia (en): Caucasian War",
+      "locator": "History"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [40.2, 43.68],
+      "name": {
+        "de": "Krasnaja Poljana, Kaukasus",
+        "en": "Krasnaya Polyana, Caucasus"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:circassians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Tscherkessen hatten jahrzehntelang gekämpft und Königin Victoria vergeblich um Hilfe gebeten. Nach Schamils Ende rückte die Armee des Zaren auf ihre Täler vor, verbrannte die Dörfer und trieb die Menschen zum Meer. An den Stränden starben sie an Hunger, Kälte und Seuchen, viele Schiffe sanken. Fast das ganze Volk verschwand aus seiner Heimat. Am 2. Juni 1864, nach altem Kalender der 21. Mai, feierte sie den Sieg mit einer Parade. Die Nachkommen leben in der Türkei, in Syrien und Jordanien. Georgien nennt das Geschehen einen Völkermord, Russland bestreitet das.",
+        "en": "The Circassians had fought for decades and asked Queen Victoria for help in vain. After Shamil’s end the tsar’s army advanced on their valleys, burned the villages and drove the people to the sea. On the beaches they died of hunger, cold and disease, and many ships sank. Almost the whole people disappeared from its homeland. On 2 June 1864, 21 May in the old calendar, the tsar’s army celebrated victory with a parade. The descendants live in Turkey, Syria and Jordan. Georgia calls the events a genocide, Russia denies it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 500000,
+        "high": 1500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Vertriebene, von denen ein großer Teil auf der Flucht starb. Die Zahlen sind umstritten.",
+          "en": "People driven out, a large part of whom died on the way. The figures are disputed."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "CAMPEMENT DE MONTAGNARDS DU CAUCASE DANS LE CIMETIÈRE D'ERZEROUM. — D'après un croquis de M. T.jpg",
+        "caption": {
+          "de": "Vertriebene aus dem Kaukasus lagern auf dem Friedhof von Erzurum, 1864",
+          "en": "Expelled people from the Caucasus camp in the cemetery of Erzurum, 1864"
+        },
+        "credit": "M. T",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

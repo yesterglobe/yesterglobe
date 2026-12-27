@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:central-china-flood",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Land unter dem Jangtse",
+    "en": "The land under the Yangtze"
+  },
+  "summary": {
+    "de": "Im Sommer 1931 steht in China eine Fläche so groß wie England unter Wasser. Bis zu zwei Millionen Menschen sterben.",
+    "en": "In the summer of 1931 an area the size of England is under water in China. Up to two million people die."
+  },
+  "time": {
+    "start": "1931-06",
+    "end": "1931-08-25"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1150973",
+    "wikipedia": {
+      "en": "1931 China floods",
+      "de": "Flutkatastrophe in China 1931"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://disasterhistory.org/central-china-flood-1931",
+      "title": "DisasterHistory.org: Central China flood, 1931 | DisasterHistory.org",
+      "locator": "Paragraphs beginning “In 1931 Central China experienced a …”; “When floodwater coursed into the Middle …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1931_China_floods",
+      "title": "Wikipedia (en): 1931 China floods",
+      "locator": "Introduction; Meteorological causes and physical consequences; Death toll and damage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [114.29, 30.6],
+      "name": {
+        "de": "Wuhan, China",
+        "en": "Wuhan, China"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach einem harten Winter kam die Schneeschmelze, dann regnete es wochenlang. Im Juli brachen in Wuhan die Dämme, 400.000 Menschen verloren ihr Zuhause. In der Nacht zum 25. August stürzte das Wasser des Kaiserkanals bei Gaoyou in schlafende Dörfer. Rund 50 Millionen Menschen waren betroffen. Die meisten Opfer ertranken nicht: Sie starben in den Lagern an Ruhr, Masern und Malaria oder verhungerten. Der Staat hatte die Deiche verfallen lassen, und wenig später überfiel Japan die Mandschurei.",
+        "en": "After a hard winter came the thaw, then it rained for weeks. In July the dykes broke at Wuhan and 400,000 people lost their homes. In the night before 25 August the water of the Grand Canal burst into sleeping villages near Gaoyou. Some 50 million people were affected. Most of the victims did not drown: they died in the camps of dysentery, measles and malaria, or starved. The state had let the dykes decay, and shortly afterwards Japan invaded Manchuria."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 422420,
+        "high": 2000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Chinesische Historiker errechnen 422.420 Tote, der amtliche Bericht nennt 2 Millionen, die meisten durch Seuchen und Hunger.",
+          "en": "Chinese historians calculate 422,420 dead, the official report gives 2 million, most of them from disease and hunger."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 102-12231, China, Überschwemmungsopfer.jpg",
+        "caption": {
+          "de": "Opfer der Flut in China, August 1931",
+          "en": "Victims of the flood in China, August 1931"
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

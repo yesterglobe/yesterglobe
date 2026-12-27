@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:henan-famine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Hunger in Henan",
+    "en": "The hunger in Henan"
+  },
+  "summary": {
+    "de": "Dürre und Heuschrecken vernichten die Ernte, die Armee holt trotzdem ihr Getreide. Hunderttausende verhungern.",
+    "en": "Drought and locusts destroy the harvest, the army collects its grain all the same. Hundreds of thousands starve."
+  },
+  "time": {
+    "start": "1942",
+    "end": "1943"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q11141749",
+    "wikipedia": {
+      "en": "Chinese famine of 1942–1943"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://disasterhistory.org/yellow-river-flood-1938-47",
+      "title": "DisasterHistory.org: Yellow River flood, 1938-47 | DisasterHistory.org",
+      "locator": "Paragraph beginning “Throughout World War II, Chinese and …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chinese_famine_of_1942–1943",
+      "title": "Wikipedia (en): Chinese famine of 1942–1943",
+      "locator": "Introduction; Causes; Political ramifications"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [113.6, 34.2],
+      "name": {
+        "de": "Henan, China",
+        "en": "Henan, China"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:china",
+        "role": "participant"
+      },
+      {
+        "actor": "state:japan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Durch Henan lief die Front, die Bauern mussten Soldaten und Tiere beider Seiten ernähren. 1942 blieb der Regen aus, dann fielen Heuschrecken ein. Die Beamten trieben die Steuer in Getreide trotzdem ein, und die Nachbarprovinzen gaben nichts ab. Der Reporter Theodore White wurde mitten im Elend von Beamten zu einem Festessen mit Huhn, Rind und Kuchen eingeladen. Sein Bericht im Magazin „Time“ erschütterte Amerika. Die Regierung handelte spät und schickte Papiergeld statt Essen. Etwa 700.000 Menschen waren vermutlich tot, manche Historiker rechnen mit zwei bis drei Millionen. Als 1944 die Japaner angriffen, entwaffneten Bauern in Henan die fliehenden chinesischen Soldaten.",
+        "en": "The front ran through Henan, and farmers had to feed soldiers and animals of both sides. In 1942 the rain failed, then locusts came. The officials collected the tax in grain all the same, and the neighbouring provinces gave nothing. In the midst of the misery officials invited the reporter Theodore White to a feast with chicken, beef and cake. His report in “Time” magazine shook America. The government acted late and sent paper money instead of food. Probably some 700,000 people were dead, some historians reckon with two to three million. When the Japanese attacked in 1944, peasants in Henan disarmed the fleeing Chinese soldiers."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 700000,
+        "high": 3000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Neuere Rechnungen nennen etwa 700.000, ältere zwei bis drei Millionen.",
+          "en": "Newer calculations give some 700,000, older ones two to three million."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Agsphoto 11239 full.jpg",
+        "caption": {
+          "de": "Ein hungernder Mensch nagt in Henan an Rinde, 1943",
+          "en": "A starving person in Henan gnaws at bark, 1943"
+        },
+        "credit": "Harrison Forman",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

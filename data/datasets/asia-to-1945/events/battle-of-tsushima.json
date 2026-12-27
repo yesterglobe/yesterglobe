@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:battle-of-tsushima",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Um die halbe Welt in den Untergang",
+    "en": "Half way round the world to destruction"
+  },
+  "summary": {
+    "de": "Die russische Ostseeflotte fährt sieben Monate bis nach Japan. An zwei Tagen wird sie fast völlig vernichtet.",
+    "en": "The Russian Baltic Fleet sails for seven months to Japan. In two days it is almost completely destroyed."
+  },
+  "time": {
+    "start": "1905-05-27",
+    "end": "1905-05-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208127",
+    "wikipedia": {
+      "en": "Battle of Tsushima",
+      "de": "Seeschlacht bei Tsushima"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/people/history/japanese-history-biographies/heihachiro-togo",
+      "title": "Encyclopedia.com: Heihachiro Togo",
+      "locator": "Paragraphs beginning “Heihachiro Togo (1848-1934) was Japan's greatest …”; “As Togo patrolled, the Russian Second …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tsushima",
+      "title": "Wikipedia (en): Battle of Tsushima",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [130.15, 34.45],
+      "name": {
+        "de": "Straße von Tsushima",
+        "en": "Tsushima Strait"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Pazifikflotte war verloren, also schickte der Zar die aus der Ostsee, rund 33.000 Kilometer weit. In der Meerenge zwischen Korea und Japan wartete Admiral Tōgō. Seine Schiffe waren schneller, und seine Leute schossen besser. Am Nachmittag des 27. Mai fuhr er quer vor die russischen Schiffe und konnte so mit allen Geschützen feuern. Bis zum Abend sanken vier Schlachtschiffe, am nächsten Tag ergab sich der Rest. Über 5.000 russische Seeleute starben, auf japanischer Seite waren es 117.",
+        "en": "The Pacific Fleet was lost, so the tsar sent the one from the Baltic, some 33,000 kilometres. Admiral Tōgō was waiting in the strait between Korea and Japan. His ships were faster and his crews shot better. On the afternoon of 27 May he turned across the path of the Russian ships and could thus fire with all his guns. By evening four battleships had sunk, and the next day the rest surrendered. More than 5,000 Russian sailors died, on the Japanese side there were 117."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 5000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Russische Seite: mehr als 5.000 Tote. Japan verlor 117 Mann.",
+          "en": "Russian side: more than 5,000 dead. Japan lost 117 men."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Tsushima, 1905 by Tōjō Shōtarō.jpg",
+        "caption": {
+          "de": "Die Schlacht von Tsushima, gemalt von Tōjō Shōtarō",
+          "en": "The battle of Tsushima, painted by Tōjō Shōtarō"
+        },
+        "credit": "Tōjō Shōtarō",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

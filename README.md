@@ -55,6 +55,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `africa-since-1884`      | Conquest and resistance, independence and the time since, until today     | Curated here                   | CC BY 4.0 |
 | `asia-to-1200`           | The first cities, empires, religions and inventions, from Uruk to 1206    | Curated here                   | CC BY 4.0 |
 | `asia-to-1800`           | Mongols, Ming, Mughals and shoguns, companies from Europe, 1206 to 1800   | Curated here                   | CC BY 4.0 |
+| `asia-to-1945`           | Colonial rule and resistance, reforms, revolutions and wars, 1800 to 1945 | Curated here                   | CC BY 4.0 |
 | `ww2-1939`               | The road to war and the invasion of Poland, with sources                  | Curated here                   | CC BY 4.0 |
 | `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy              | Curated here                   | CC BY 4.0 |
 | `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz        | Curated here                   | CC BY 4.0 |

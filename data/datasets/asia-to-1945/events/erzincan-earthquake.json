@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:erzincan-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Mitten im Winter bricht Erzincan ein",
+    "en": "Erzincan collapses in midwinter"
+  },
+  "summary": {
+    "de": "Kurz nach Weihnachten reißt in der Türkei auf 360 Kilometern die Erde auf. Es liegt Schnee.",
+    "en": "Shortly after Christmas the earth tears open along 360 kilometres in Turkey. There is snow on the ground."
+  },
+  "time": "1939-12-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3045050",
+    "wikipedia": {
+      "en": "1939 Erzincan earthquake",
+      "de": "Erdbeben von Erzincan 1939"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://earthquake.usgs.gov/learn/today/index.php?month=12&day=26",
+      "title": "USGS: Today in Earthquake History",
+      "locator": "Paragraph beginning “M7.8 - Erzincan, Turkey, 1939 …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1939_Erzincan_earthquake",
+      "title": "Wikipedia (en): 1939 Erzincan earthquake",
+      "locator": "Introduction; Damage; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.5, 39.75],
+      "name": {
+        "de": "Erzincan, Türkei",
+        "en": "Erzincan, Turkey"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Nach dem Beben fiel die Temperatur auf minus 30 Grad, Schneestürme und Überschwemmungen kamen dazu. Hilfe kam nur schwer durch. Fast 33.000 Menschen starben, 100.000 wurden verletzt. Die alte Stadt gab man auf und baute weiter nördlich eine neue. Mit diesem Beben begann eine Reihe: Bis 1999 riss die Nordanatolische Verwerfung immer wieder auf, eine Linie von 1.600 Kilometern vom Osten der Türkei bis zum Marmarameer. Zusammen mit dem Beben von 2023 ist es das stärkste, das je in der Türkei gemessen wurde.",
+        "en": "After the quake the temperature fell to minus 30 degrees, and blizzards and floods followed. Help could hardly get through. Almost 33,000 people died, and some 100,000 were injured. The old city was given up and a new one built further north. A series began with this earthquake: again and again the North Anatolian Fault tore open until 1999, along a line of 1,600 kilometres from the east of Turkey to the Sea of Marmara. Together with the quake of 2023 it is the strongest ever measured in Turkey."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 32968
+      }
+    ]
+  }
+}

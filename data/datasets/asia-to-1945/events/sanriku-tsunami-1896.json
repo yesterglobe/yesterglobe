@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sanriku-tsunami-1896",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Die Welle nach dem Fest",
+    "en": "The wave after the festival"
+  },
+  "summary": {
+    "de": "Ein schwaches Beben beachtet niemand. Eine halbe Stunde später treffen bis zu 38 Meter hohe Wellen die Küste.",
+    "en": "No one pays attention to a weak tremor. Half an hour later waves of up to 38 metres hit the coast."
+  },
+  "time": "1896-06-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q715495",
+    "wikipedia": {
+      "en": "1896 Meiji Sanriku earthquake and tsunami",
+      "de": "Meiji-Sanriku-Erdbeben 1896"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/19176",
+      "title": "Nippon.com: Plate Boundary Stress Makes Earthquakes off Northern Japan a Regular Occurrence",
+      "locator": "Paragraph beginning “The 1896 Meiji Sanriku Earthquake (magnitude …”"
+    },
+    {
+      "url": "https://www.nippon.com/en/articles/-/12556",
+      "title": "Nippon.com: The State of Sanriku Today (Part 1)",
+      "locator": "Paragraph beginning “The Tarō district of the city …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1896_Meiji_Sanriku_earthquake_and_tsunami",
+      "title": "Wikipedia (en): 1896 Meiji Sanriku earthquake and tsunami",
+      "locator": "Introduction; Tsunami"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [141.9, 39.35],
+      "name": {
+        "de": "Sanriku-Küste, Japan",
+        "en": "Sanriku coast, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es war ein Feiertag, und die Dörfer begrüßten Soldaten, die aus dem Krieg gegen China heimkamen. Gegen halb acht am Abend wackelte der Boden ein wenig. Kleine Beben war man gewohnt. Das starke Beben aber lag weit draußen unter dem Meer, und niemand spürte seine Kraft. Dann kamen zwei Wellen. Die Fischer waren auf See und merkten nichts. Als sie zurückkehrten, trieben Trümmer und Tote im Wasser. 22.000 Menschen waren gestorben. 1933 und 2011 traf es dieselbe Küste wieder.",
+        "en": "It was a holiday, and the villages were welcoming soldiers home from the war against China. At about half past seven in the evening the ground shook a little. People were used to small tremors. But the strong quake lay far out beneath the sea, and no one felt its power. Then came two waves. The fishermen were at sea and noticed nothing. When they returned, wreckage and bodies were floating in the water. 22,000 people had died. In 1933 and 2011 the same coast was hit again."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 21959,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amtliche Zahl. Andere Angaben sprechen von mindestens 22.000 Toten.",
+          "en": "Official figure. Other accounts give at least 22,000 dead."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Meiji-Sanriku earthquake 02.jpg",
+        "caption": {
+          "de": "Kamaishi nach der Flutwelle, 1896",
+          "en": "Kamaishi after the wave, 1896"
+        },
+        "credit": "Matsuchi Nakajima (1850 - 1915)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

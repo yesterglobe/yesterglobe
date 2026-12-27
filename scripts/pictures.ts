@@ -285,6 +285,13 @@ const ASIA_MONGOLS: Scene = {
   zoom: 2.35,
   paths: true,
 };
+const ASIA_COLONIAL: Scene = {
+  t: fromCivil(1905, 5, 20),
+  span: 2,
+  center: [92, 32],
+  zoom: 2.35,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -351,6 +358,11 @@ const STORIES = {
     scene: ASIA_MONGOLS,
     de: ['Asien von Dschingis Khan bis 1800', '1206–1799'],
     en: ['Asia from Genghis Khan to 1800', '1206–1799'],
+  },
+  'asia-from-1800-to-1945': {
+    scene: ASIA_COLONIAL,
+    de: ['Asien von 1800 bis 1945', '1803–1945'],
+    en: ['Asia from 1800 to 1945', '1803–1945'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -567,6 +579,11 @@ function cards(): Map<string, Card> {
     scene: ASIA_MONGOLS,
     title: l === 'de' ? 'Asien 1206 bis 1800' : 'Asia 1206 to 1800',
     line: l === 'de' ? 'Mongolen, Ming, Moguln, Shogune' : 'Mongols, Ming, Mughals, shoguns',
+  }));
+  both('topic-asia-to-1945', (l) => ({
+    scene: ASIA_COLONIAL,
+    title: l === 'de' ? 'Asien 1800 bis 1945' : 'Asia 1800 to 1945',
+    line: l === 'de' ? 'Kolonien, Aufstände, Aufbruch' : 'Colonies, revolts, new beginnings',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

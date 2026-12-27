@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:haiyuan-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Haiyuan",
+    "en": "The Haiyuan earthquake"
+  },
+  "summary": {
+    "de": "An einem Dezemberabend rutschen im Nordwesten Chinas ganze Hänge ins Tal. Mehr als 200.000 Menschen sterben.",
+    "en": "On a December evening whole hillsides slide into the valleys in north-west China. More than 200,000 people die."
+  },
+  "time": "1920-12-16",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1348866",
+    "wikipedia": {
+      "en": "1920 Haiyuan earthquake",
+      "de": "Erdbeben von Haiyuan 1920"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://earthquake.usgs.gov/learn/today/index.php?month=12&day=16&submit=View+Date",
+      "title": "U.S. Geological Survey: Today in Earthquake History",
+      "locator": "Paragraphs beginning “M7.8 - Gansu-Ningxia Border, China, 1920 …”; “200,000 deaths. One of the world's …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1920_Haiyuan_earthquake",
+      "title": "Wikipedia (en): 1920 Haiyuan earthquake",
+      "locator": "Earthquake; Damage and aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [105.7, 36.5],
+      "name": {
+        "de": "Haiyuan, China",
+        "en": "Haiyuan, China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Hochland am Gelben Fluss besteht aus feinem Staub, den einst der Wind hergetragen hat. Er gibt leicht nach. Am 16. Dezember 1920 kurz nach sieben Uhr abends bebte die Erde mit der höchsten Stufe der Skala. Zehntausende Erdrutsche gingen ab, einer begrub ein ganzes Dorf. Wer überlebte, stand mitten im Winter ohne Haus da. Weil die Erde immer wieder bebte, bauten sich viele nur einfache Hütten und erfroren darin. Lange nannte man etwa 200.000 Tote. Neue Zählungen kommen auf 258.000 bis 273.000.",
+        "en": "The highlands on the Yellow River are made of fine dust once carried there by the wind. It gives way easily. Shortly after seven in the evening on 16 December 1920 the earth shook at the highest level of the scale. Tens of thousands of landslides came down, one buried an entire village. Those who survived were left without a house in the middle of winter. Because the earth kept shaking, many built only simple huts and froze to death in them. For a long time some 200,000 dead were given. New counts arrive at 258,000 to 273,000."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 273407,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ältere Angaben nennen etwa 200.000 Tote, neuere Zählungen bis zu 273.407.",
+          "en": "Older figures give some 200,000 dead, newer counts up to 273,407."
+        }
+      }
+    ]
+  }
+}

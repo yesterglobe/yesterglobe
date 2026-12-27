@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:armenian-genocide",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord an den Armeniern",
+    "en": "The Armenian genocide"
+  },
+  "summary": {
+    "de": "Die Regierung lässt ein ganzes Volk aus seiner Heimat treiben. Mehr als eine Million Menschen überleben es nicht.",
+    "en": "The government has a whole people driven from its homeland. More than a million human beings do not survive."
+  },
+  "time": {
+    "start": "1915-04-24",
+    "end": "1916"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q80034",
+    "wikipedia": {
+      "en": "Armenian genocide",
+      "de": "Völkermord an den Armeniern"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.armenian-genocide.org/genocide.html",
+      "title": "Armenian National Institute: Armenian Genocide (1915-1923)",
+      "locator": "Paragraph beginning “In April 1915 the Ottoman government …”"
+    },
+    {
+      "url": "https://www.armenian-genocide.org/talaat.html",
+      "title": "Armenian National Institute: Mehmet Talaat Pasha and the Armenian Genocide",
+      "locator": "Paragraphs beginning “Mehmet Talaat Pasha (1874-1921) (also known …”; “Aware of the consequences he faced …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+      "title": "Wikipedia (en): Armenian genocide",
+      "locator": "Introduction; Onset"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [40.14, 35.335],
+      "name": {
+        "de": "Deir ez-Zor, Syrien",
+        "en": "Deir ez-Zor, Syria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 24. April 1915 verhaftete die Polizei in Istanbul Hunderte armenische Lehrer, Dichter, Ärzte und Abgeordnete. Innenminister Talat wollte ein Reich ohne Armenier. Vielerorts tötete man zuerst die Männer. Frauen, Kinder und Alte mussten zu Fuß in die syrische Wüste, ohne Brot und Wasser, überfallen und vergewaltigt. In Lagern am Euphrat wurden die Letzten getötet. Bis zu 200.000 Frauen und Kinder zwang man, Muslime zu werden. Das verbündete Deutschland wusste davon und schwieg. Die Türkei bestreitet bis heute, dass es ein Völkermord war.",
+        "en": "In the night to 24 April 1915 the police in Istanbul arrested hundreds of Armenian teachers, poets, doctors and deputies. Interior minister Talaat wanted an empire without Armenians. In many places the men were killed first. Women, children and the old had to walk into the Syrian desert, without bread or water, attacked and raped. In camps on the Euphrates the last of them were killed. Up to 200,000 women and children were forced to become Muslims. Germany, an ally, knew of it and kept silent. Turkey denies to this day that it was genocide."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 600000,
+        "high": 1500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen der getöteten Armenier, je nach Zeitraum.",
+          "en": "Estimates of the Armenians killed, depending on the period."
+        }
+      },
+      {
+        "measure": "displaced",
+        "low": 800000,
+        "high": 1200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In die syrische Wüste getriebene Armenier 1915 und 1916.",
+          "en": "Armenians driven into the Syrian desert in 1915 and 1916."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Column of deportees walking through Harput vilayet during the Armenian genocide (cropped).jpg",
+        "caption": {
+          "de": "Deportierte Armenier auf dem Weg durch die Provinz Harput",
+          "en": "Deported Armenians on their way through the province of Harput"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Armenian woman kneeling beside dead child in field.png",
+        "caption": {
+          "de": "Eine Armenierin kniet neben einem toten Kind bei Aleppo",
+          "en": "An Armenian woman kneels beside a dead child near Aleppo"
+        },
+        "credit": "en:American Committee for Relief in the Near East",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:armenians-driven-to-deir-ez-zor",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Todesmarsch der Armenier nach Deir ez-Zor",
+    "en": "The death march of the Armenians to Deir ez-Zor"
+  },
+  "summary": {
+    "de": "Hunderttausende müssen zu Fuß durch Berge und Wüste. Die meisten sterben unterwegs. Wer ankommt, wird 1916 am Euphrat und am Chabur ermordet.",
+    "en": "Hundreds of thousands must walk through mountains and desert. Most die on the way. Those who arrive are murdered on the Euphrates and the Khabur in 1916."
+  },
+  "time": {
+    "start": "1915-06",
+    "end": "1916-10"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+      "title": "Wikipedia (en): Armenian genocide",
+      "locator": "Death marches; Destination"
+    },
+    {
+      "url": "https://www.armenian-genocide.org/genocide.html",
+      "title": "Armenian National Institute: Armenian Genocide (1915-1923)",
+      "locator": "Paragraph beginning “In April 1915 the Ottoman government …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:armenians",
+      "means": "person",
+      "path": [
+        {
+          "t": "1915-06",
+          "at": [39.25, 38.7],
+          "place": "Harput",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1915-07",
+          "at": [38.35, 38.1],
+          "place": "Ebene südlich von Malatya",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+              "title": "Wikipedia (en): Armenian genocide",
+              "locator": "Death marches; Destination"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-08",
+          "at": [38.79, 37.16],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-09",
+          "at": [37.16, 36.2],
+          "place": "Aleppo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+              "title": "Wikipedia (en): Armenian genocide",
+              "locator": "Death marches; Destination"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1915-12",
+          "at": [40.07, 36.85],
+          "place": "Ras al-Ain",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+              "title": "Wikipedia (en): Armenian genocide",
+              "locator": "Death marches; Destination"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1916-03",
+          "at": [40.14, 35.33],
+          "place": "Deir ez-Zor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+              "title": "Wikipedia (en): Armenian genocide",
+              "locator": "Death marches; Destination"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1916-10",
+          "at": [40.14, 35.33],
+          "place": "Deir ez-Zor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Armenian_genocide",
+              "title": "Wikipedia (en): Armenian genocide",
+              "locator": "Death marches; Destination"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:armenian-genocide"
+      }
+    ]
+  }
+}

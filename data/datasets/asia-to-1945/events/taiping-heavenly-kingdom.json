@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:taiping-heavenly-kingdom",
+  "kind": "event.war",
+  "title": {
+    "de": "Das Himmlische Reich der Taiping",
+    "en": "The Heavenly Kingdom of the Taiping"
+  },
+  "summary": {
+    "de": "Ein gescheiterter Prüfling hält sich für den Bruder Jesu und gründet einen Gegenstaat. Im Bürgerkrieg sterben mindestens 20 Millionen Menschen.",
+    "en": "A failed examination candidate believes he is the brother of Jesus and founds a rival state. At least 20 million people die in the civil war."
+  },
+  "time": {
+    "start": "1851-01-11",
+    "end": "1864-07-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q192408",
+    "wikipedia": {
+      "en": "Taiping Rebellion",
+      "de": "Taiping-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/china/16.htm",
+      "title": "Library of Congress, Country Studies: China",
+      "locator": "Paragraph beginning “The Taiping rebels were led by …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/taiping-rebellion",
+      "title": "Encyclopedia.com: Taiping Rebellion",
+      "locator": "Paragraphs beginning “The Taiping Rebellion (1850–1864) was the …”; “Westerners played an important role during …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Taiping_Rebellion",
+      "title": "Wikipedia (en): Taiping Rebellion",
+      "locator": "Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.79, 32.05],
+      "name": {
+        "de": "Nanjing, China",
+        "en": "Nanjing, China"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:qing-dynasty",
+        "role": "participant"
+      },
+      {
+        "actor": "state:taiping-heavenly-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hong Xiuquan aus dem Süden fiel viermal durch die Beamtenprüfung. Nach einem Zusammenbruch deutete er seine Träume mit christlichen Schriften: Er sei Jesu jüngerer Bruder und solle die Dämonen vertreiben, die Mandschu. Arme Bauern folgten ihm zu Zehntausenden. Seit 1853 herrschten die Taiping in Nanjing. Sie verboten Opium, Sklaverei und das Einbinden der Füße, Land sollte allen gehören. 1864 eroberten Provinzheere des Kaisers die Stadt zurück und töteten massenhaft Bewohner. Es war der blutigste Bürgerkrieg der Geschichte.",
+        "en": "Hong Xiuquan from the south failed the civil service examination four times. After a breakdown he read his dreams with the help of Christian writings: he was the younger brother of Jesus and was to drive out the demons, the Manchu. Poor peasants followed him in their tens of thousands. From 1853 the Taiping ruled in Nanjing. They banned opium, slavery and foot binding, and land was to belong to all. In 1864 provincial armies of the emperor retook the city and killed inhabitants on a massive scale. It was the bloodiest civil war in history."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 20000000,
+        "high": 30000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzungen der Toten durch Krieg, Hunger und Seuchen.",
+          "en": "Estimates of the dead from war, hunger and disease."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Naval battle between Taiping-Qing on Yangtze.jpg",
+        "caption": {
+          "de": "Die Taiping beschießen Kriegsdschunken der Qing auf dem Jangtse. Bild aus den 1860er Jahren",
+          "en": "The Taiping fire at war junks of the Qing on the Yangtze. Picture from the 1860s"
+        },
+        "credit": "http://www.huanghuagang.org/hhgMagazine/issue12/big5/21.htm",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Heavenly king's throne.jpg",
+        "caption": {
+          "de": "Thron in der Gedenkhalle für Hong Xiuquan in Nanjing",
+          "en": "Throne in the memorial hall for Hong Xiuquan in Nanjing"
+        },
+        "credit": "Gisling",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:retreat-from-kabul-to-jalalabad",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Rückzug aus Kabul",
+    "en": "The retreat from Kabul"
+  },
+  "summary": {
+    "de": "Soldaten, Frauen, Kinder und Diener gehen durch Schnee und Beschuss über die Pässe. Von mehr als 16.000 kommen nur einzelne in Dschalalabad an.",
+    "en": "Soldiers, women, children and servants cross the passes through snow and gunfire. Of more than 16,000 only a few reach Jalalabad."
+  },
+  "time": {
+    "start": "1842-01-06",
+    "end": "1842-01-13"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1842_retreat_from_Kabul",
+      "title": "Wikipedia (en): 1842 retreat from Kabul",
+      "locator": "Retreat and massacre; Introduction"
+    },
+    {
+      "url": "https://www.nam.ac.uk/explore/first-afghan-war",
+      "title": "National Army Museum: First Afghan War | National Army Museum",
+      "locator": "Paragraphs beginning “Between 1839 and 1842, British imperial …”; “While in Kabul, Pollock rescued 95 …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:east-india-company",
+      "means": "army",
+      "path": [
+        {
+          "t": "1842-01-06",
+          "at": [69.17, 34.53],
+          "place": "Kabul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1842_retreat_from_Kabul",
+              "title": "Wikipedia (en): 1842 retreat from Kabul",
+              "locator": "Retreat and massacre; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1842-01-09",
+          "at": [69.45, 34.4],
+          "place": "40 Kilometer vor Kabul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1842_retreat_from_Kabul",
+              "title": "Wikipedia (en): 1842 retreat from Kabul",
+              "locator": "Retreat and massacre; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1842-01-11",
+          "at": [69.77, 34.42],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1842-01-12",
+          "at": [69.95, 34.33],
+          "place": "Bei Gandamak",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1842_retreat_from_Kabul",
+              "title": "Wikipedia (en): 1842 retreat from Kabul",
+              "locator": "Retreat and massacre; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1842-01-13",
+          "at": [70.45, 34.43],
+          "place": "Dschalalabad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1842_retreat_from_Kabul",
+              "title": "Wikipedia (en): 1842 retreat from Kabul",
+              "locator": "Retreat and massacre; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:retreat-from-kabul"
+      }
+    ]
+  }
+}

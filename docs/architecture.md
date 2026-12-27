@@ -174,8 +174,8 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
   it had then (`until`), or puts right a name in one place only (`bbox`). `handovers.json` names the day on
   which one country passed from one state to another, such as Jamaica on 6 August 1962. If the source draws the
   old owner as one large area, the country is cut out of it along its own border. So far this covers the
-  Americas since 1945, Africa and single days in Asia before 1206; most new states in Asia still appear on
-  1 January. Some gaps in the source are still open, such as northern China and Mongolia from 1917 to 1927 and Western Sahara since 1976.
+  Americas since 1945, Africa and single days in Asia before 1945; most new states in Asia still appear on
+  1 January. Some gaps in the source are still open, such as Western Sahara since 1976.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
   high the houses were is assumed.

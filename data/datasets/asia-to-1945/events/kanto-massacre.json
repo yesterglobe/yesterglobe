@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kanto-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Mord an den Koreanern von Tokio",
+    "en": "The murder of the Koreans of Tokyo"
+  },
+  "summary": {
+    "de": "Nach dem Beben heißt es, Koreaner vergifteten die Brunnen. Bürger, Polizisten und Soldaten ermorden etwa 6.000 Menschen.",
+    "en": "After the earthquake it is said that Koreans are poisoning the wells. Citizens, police and soldiers murder some 6,000 people."
+  },
+  "time": {
+    "start": "1923-09-02",
+    "end": "1923-09-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16176384",
+    "wikipedia": {
+      "en": "Kantō Massacre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/12271",
+      "title": "Nippon.com: Memorializing Victims of the Kantō Massacre 100 Years On",
+      "locator": "Paragraph beginning “This also means that historical awareness …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kantō_Massacre",
+      "title": "Wikipedia (en): Kantō Massacre",
+      "locator": "Introduction; September 1–2: Police spread false rumors and give permission to kill; September 3–16: Police and army assassinate left-wing leaders"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [139.83, 35.715],
+      "name": {
+        "de": "Tokio und Yokohama, Japan",
+        "en": "Tokyo and Yokohama, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Gerüchte waren falsch, und die Polizei verbreitete sie mit. Schon am Abend des 2. September sagten Beamte, man dürfe Koreaner töten. Bürgerwehren hielten Fremde an und ließen sie Wörter sprechen, an denen man den Akzent hört. Wer sich verriet, wurde erschlagen. Es traf auch Hunderte Chinesen und Japaner, die man für Koreaner hielt. Soldaten ermordeten Sozialisten, einen Anarchisten, seine Gefährtin Itō Noe und einen sechsjährigen Neffen. 735 Beteiligte wurden festgenommen, die Strafen fielen milde aus. Bis heute bestreiten manche Politiker in Japan das Verbrechen.",
+        "en": "The rumours were false, and the police helped spread them. As early as the evening of 2 September officers said that it was permitted to kill Koreans. Vigilantes stopped strangers and made them say words that reveal an accent. Those who gave themselves away were beaten to death. Hundreds of Chinese and Japanese taken for Koreans were victims too. Soldiers murdered socialists, an anarchist, his partner Itō Noe and a six-year-old nephew. 735 participants were arrested, and the sentences were light. To this day some politicians in Japan deny the crime."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 6000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Verbreitete Schätzung. Eine amtliche Untersuchung gab es nie.",
+          "en": "Common estimate. There was never an official investigation."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Yokoamicho Chosenjin Tsuito.JPG",
+        "caption": {
+          "de": "Gedenkstein für die ermordeten Koreaner in Tokio",
+          "en": "Memorial stone for the murdered Koreans in Tokyo"
+        },
+        "credit": "Hotsuregua",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

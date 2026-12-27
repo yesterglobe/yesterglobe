@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:yellow-river-flood-1938",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "China öffnet die Deiche",
+    "en": "China opens the dykes"
+  },
+  "summary": {
+    "de": "Um die japanische Armee aufzuhalten, lässt Chiang Kai-shek den Gelben Fluss in das eigene Land laufen.",
+    "en": "To stop the Japanese army Chiang Kai-shek lets the Yellow River run into his own country."
+  },
+  "time": {
+    "start": "1938-06-09",
+    "end": "1947-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q129151",
+    "wikipedia": {
+      "en": "1938 Yellow River flood",
+      "de": "Überflutung des Gelben Flusses 1938"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://disasterhistory.org/yellow-river-flood-1938-47",
+      "title": "DisasterHistory.org: Yellow River flood, 1938-47 | DisasterHistory.org",
+      "locator": "Paragraphs beginning “In June 1938, Chinese Nationalist armies …”; “But breaking the dikes proved more …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood",
+      "title": "Wikipedia (en): 1938 Yellow River flood",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [113.66, 34.91],
+      "name": {
+        "de": "Huayuankou, China",
+        "en": "Huayuankou, China"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:china",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:japan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Juni 1938 stand Japan kurz vor Zhengzhou, dem Knoten der großen Bahnlinien. Chinesische Soldaten durchstachen bei Huayuankou den Deich. Nur wer ganz in der Nähe wohnte, wurde gewarnt. Das Wasser breitete sich über drei Provinzen aus und suchte sich ein neues Bett. Der Vormarsch stockte für einige Monate, doch dann fiel Wuhan trotzdem. Die Regierung behauptete, japanische Bomben hätten den Deich getroffen. Neun Jahre lang floss der Strom durch die Felder. 400.000 bis über 800.000 Menschen starben, fast vier Millionen mussten fort.",
+        "en": "In June 1938 Japan was close to Zhengzhou, the junction of the great railway lines. Chinese soldiers cut the dyke at Huayuankou. Only those who lived very near were warned. The water spread across three provinces and sought a new bed. The advance halted for some months, but then Wuhan fell all the same. The government claimed that Japanese bombs had hit the dyke. For nine years the river flowed through the fields. 400,000 to more than 800,000 people died, almost four million had to leave."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 400000,
+        "high": 800000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen für die Jahre 1938 bis 1947, durch Ertrinken, Hunger und Seuchen.",
+          "en": "Estimates for 1938 to 1947, from drowning, hunger and disease."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 3900000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Geschätzte Zahl der Vertriebenen.",
+          "en": "Estimated number of displaced people."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "1938 Yellow River flood.jpg",
+        "caption": {
+          "de": "Chinesische Soldaten im Wasser der Flut, Juni 1938",
+          "en": "Chinese soldiers in the water of the flood, June 1938"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

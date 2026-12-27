@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:orissa-famine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hunger in Orissa",
+    "en": "Hunger in Orissa"
+  },
+  "summary": {
+    "de": "Der Regen bleibt aus, aber der Reis geht weiter nach England. Jeder Dritte in Orissa stirbt.",
+    "en": "The rain fails, but the rice still goes to England. In Orissa one in three dies."
+  },
+  "time": {
+    "start": "1865-10",
+    "end": "1867"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3523487",
+    "wikipedia": {
+      "en": "Orissa famine of 1866"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/famines",
+      "title": "Encyclopedia.com: Famines",
+      "locator": "Paragraph beginning “Although famines have a long history …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Orissa_famine_of_1866",
+      "title": "Wikipedia (en): Orissa famine of 1866",
+      "locator": "Introduction; Causes"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [85.88, 20.46],
+      "name": {
+        "de": "Cuttack, Orissa (heute Odisha), Indien",
+        "en": "Cuttack, Orissa (now Odisha), India"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:british-india",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem ausgefallenen Monsun von 1865 meldete der Verwalter von Orissa, es gebe genug Vorräte. Die Händler hatten ihm falsche Preislisten gezeigt. Der Gouverneur weigerte sich, die Preise zu senken: Dann wäre er nicht besser als ein Räuber. Indien führte in dieser Zeit über 200 Millionen Pfund Reis aus. Als die Regierung im Mai 1866 den Ernst begriff, machte der neue Monsun die Küste unerreichbar. Mindestens eine Million Menschen starben. Schiffe mit Hilfe lagen in Sichtweite und konnten in der Brandung nicht ausladen.",
+        "en": "After the failed monsoon of 1865 the administrator of Orissa reported that there were enough supplies. The merchants had shown him false price lists. The governor refused to bring prices down: then he would be no better than a robber. In this period India exported more than 200 million pounds of rice. When the government grasped how serious it was in May 1866, the new monsoon made the coast unreachable. At least one million people died. Ships with relief lay offshore and could not unload in the rough sea."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mindestens, rund ein Drittel der Bevölkerung von Orissa.",
+          "en": "At least, about a third of the population of Orissa."
+        }
+      }
+    ]
+  }
+}

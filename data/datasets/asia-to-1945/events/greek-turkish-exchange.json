@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:greek-turkish-exchange",
+  "kind": "event.society",
+  "title": {
+    "de": "Zwei Völker tauschen die Heimat",
+    "en": "Two peoples swap homelands"
+  },
+  "summary": {
+    "de": "Wer orthodox ist, muss nach Griechenland, wer Muslim ist, in die Türkei. Die Sprache zählt nicht.",
+    "en": "Orthodox Christians must go to Greece, Muslims to Turkey. Language does not count."
+  },
+  "time": {
+    "start": "1923-01-30",
+    "end": "1924"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q131017",
+    "wikipedia": {
+      "en": "Population exchange between Greece and Turkey",
+      "de": "Bevölkerungsaustausch zwischen Griechenland und der Türkei"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://origins.osu.edu/milestones/may-2019-greco-turkish-war-smyrna-sakarya-kemal-ottoman",
+      "title": "Origins, Ohio State University: The Greco-Turkish War | Origins",
+      "locator": "Paragraph beginning “With the Treaty of Lausanne in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Population_exchange_between_Greece_and_Turkey",
+      "title": "Wikipedia (en): Population exchange between Greece and Turkey",
+      "locator": "Introduction; Estimated numbers"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.139, 38.43],
+      "name": {
+        "de": "Izmir, Türkei",
+        "en": "Izmir, Turkey"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:greeks-of-asia-minor",
+        "role": "victim"
+      },
+      {
+        "actor": "state:turkey",
+        "role": "signatory"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hunderttausende Griechen waren schon geflohen oder tot, als die Diplomaten in Lausanne die Regel aufschrieben. Nun mussten auch die Übrigen gehen. Türkisch sprechende Christen kamen in ein Land, dessen Sprache sie nicht konnten. Griechisch sprechende Muslime aus Kreta mussten in der Türkei neu anfangen. Die Griechen von Istanbul durften bleiben. Griechenland, selbst arm, nahm über eine Million Menschen auf. Die Friedensmacher sahen darin einen Weg, weitere Tote zu verhindern. Für die Betroffenen war es eine Vertreibung mit Stempel.",
+        "en": "Hundreds of thousands of Greeks had already fled or were dead when the diplomats in Lausanne wrote down the rule. Now the rest had to go too. Turkish-speaking Christians came to a country whose language they did not know. Greek-speaking Muslims from Crete had to begin again in Turkey. The Greeks of Istanbul were allowed to stay. Greece, poor itself, took in over a million people. The peacemakers saw the exchange as a way to prevent more deaths. For those affected it was an expulsion with an official stamp."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 1577000,
+        "high": 2000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 1,2 Millionen orthodoxe Christen und 355.000 Muslime, nach anderen Angaben zusammen zwei Millionen.",
+          "en": "Some 1.2 million Orthodox Christians and 355,000 Muslims, according to others two million together."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Asia Minor Moudania Port Greek refugees 28 August 1922.jpg",
+        "caption": {
+          "de": "Griechische Flüchtlinge im Hafen von Mudanya, 1922",
+          "en": "Greek refugees in the port of Mudanya, 1922"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Mübadele-Göçü-İç-Anadolu.jpg",
+        "caption": {
+          "de": "Muslimische Umsiedler in Anatolien, 1923",
+          "en": "Muslim resettlers in Anatolia, 1923"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
