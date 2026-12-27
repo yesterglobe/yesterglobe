@@ -31,6 +31,7 @@ import type { Atlas } from '../load.ts';
 import { download } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
 import { readFirstZipEntry } from '../zip.ts';
+import { handOver, readHandovers } from './handover.ts';
 import { unite } from './union.ts';
 
 /** Coordinates are snapped to a grid of 2^22 steps around the globe, about 10 m. */
@@ -293,19 +294,21 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
       const names = await readNames(path.join(DATASETS_DIR, dataset.id));
       const years = await readYears(path.join(DATASETS_DIR, dataset.id));
       const renamed = await readRenamed(path.join(DATASETS_DIR, dataset.id));
+      const handovers = await readHandovers(path.join(DATASETS_DIR, dataset.id));
       const text = (file.endsWith('.zip') ? readFirstZipEntry(bytes) : bytes).toString('utf8');
       const { features } = JSON.parse(text) as GeoJSON.FeatureCollection<
         GeoJSON.Polygon | GeoJSON.MultiPolygon
       >;
-      for (const feature of features) {
+      const own = features.flatMap((feature): TerritoryRow[] => {
         const row =
           content.adapter === 'cliopatria' ? fromCliopatria(feature, years) : fromAtlas(feature);
-        if (!row) continue;
-        const polygons = snap(feature.geometry);
-        if (polygons.length === 0) continue;
+        const polygons = row ? snap(feature.geometry) : [];
+        return row && polygons.length > 0 ? [{ ...row, dataset: dataset.id, polygons }] : [];
+      });
+      for (const row of handOver(own, handovers)) {
         for (const head of rename(row, renamed)) {
           const name = { ...head.name, ...names[head.name.en] };
-          rows.push({ ...head, name, dataset: dataset.id, polygons });
+          rows.push({ ...head, name, dataset: dataset.id, polygons: row.polygons });
         }
       }
     }

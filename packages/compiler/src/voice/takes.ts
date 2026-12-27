@@ -41,9 +41,21 @@ function take(spoken: string, locale: Locale, voice: VoiceModel): Take {
  * name has to move inside, or the voice would not pause there.
  */
 export function spell(text: string, names: Record<string, string>): string {
+  const pattern = patternOf(names);
+  if (!pattern) return text;
+  return text.replace(pattern, (_, name: string, mark: string) => `[[${names[name]}${mark}]]`);
+}
+
+/** Hundreds of names for thousands of sentences, so each list becomes a pattern only once. */
+const patterns = new WeakMap<Record<string, string>, RegExp>();
+
+function patternOf(names: Record<string, string>): RegExp | null {
+  const made = patterns.get(names);
+  if (made) return made;
   const known = Object.keys(names).sort((a, b) => b.length - a.length);
-  if (known.length === 0) return text;
+  if (known.length === 0) return null;
   const any = known.map((name) => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
   const pattern = new RegExp(`(?<![\\p{L}\\d])(${any})(?![\\p{L}\\d])([,;:.!?]*)`, 'gu');
-  return text.replace(pattern, (_, name: string, mark: string) => `[[${names[name]}${mark}]]`);
+  patterns.set(names, pattern);
+  return pattern;
 }

@@ -15,6 +15,7 @@ describe('German', () => {
     ['Er verschiebt es 29-mal.', 'Er verschiebt es neunundzwanzigmal.'],
     ['Im Jahr 2001 und 1066.', 'Im Jahr zweitausendeins und eintausendsechsundsechzig.'],
     ['Um 44 v. Chr. stirbt er.', 'Um vierundvierzig vor Christus stirbt er.'],
+    ['Sie hoffen auf Gaitán.', 'Sie hoffen auf Gaitán.'],
   ])('%s', (written, spoken) => expect(say(written, 'de')).toEqual([spoken]));
 
   it('tells the end of a sentence from an ordinal', () => {

@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:invasion-of-panama",
+  "kind": "event.war",
+  "title": {
+    "de": "Die USA stürzen Panamas Machthaber Noriega",
+    "en": "The United States topples Panama’s ruler Noriega"
+  },
+  "summary": {
+    "de": "Der General stand früher auf der Gehaltsliste der CIA. Nun holen ihn 27.000 US-Soldaten.",
+    "en": "The general used to be on the CIA payroll. Now 27,000 US soldiers come to get him."
+  },
+  "time": {
+    "start": "1989-12-20",
+    "end": "1990-01-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q459282",
+    "wikipedia": {
+      "de": "US-Invasion in Panama",
+      "en": "United States invasion of Panama"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.history.com/this-day-in-history/december-20/the-u-s-invades-panama",
+      "title": "History.com: The U.S. invades Panama"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Panama",
+      "title": "Wikipedia (en): United States invasion of Panama"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-79.5347, 8.9711],
+      "name": {
+        "de": "Panama-Stadt",
+        "en": "Panama City"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:panama",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Manuel Noriega half den USA jahrelang gegen linke Bewegungen und verdiente zugleich am Drogenhandel. In den USA wurde er angeklagt. Als er 1989 eine verlorene Wahl für ungültig erklärte und ein US-Offizier erschossen wurde, griff Präsident George Bush ein. In der Nacht zum 20. Dezember brannte das Armenviertel El Chorrillo nieder. Noriega floh in die Botschaft des Vatikans. Soldaten beschallten sie Tag und Nacht mit Rockmusik. Am 3. Januar 1990 gab er auf.",
+        "en": "Manuel Noriega had helped the United States against left-wing movements for years while earning money from the drug trade. In the United States he was charged. When he annulled an election he had lost in 1989 and a US officer was shot, President George Bush stepped in. In the night to 20 December the poor district of El Chorrillo burned down. Noriega fled to the embassy of the Vatican. Soldiers blasted it with rock music day and night. On 3 January 1990 he gave up."
+      },
+      "significance": {
+        "de": "Die Vereinten Nationen verurteilten den Einmarsch. Menschenrechtler zählten mehr tote Zivilisten als die US-Armee.",
+        "en": "The United Nations condemned the invasion. Human rights groups counted more dead civilians than the US Army."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PanamaM-113JustCauseUS-Invasion.jpg",
+        "caption": {
+          "de": "Ein Panzerfahrzeug der USA in Panama-Stadt am zweiten Tag, 21. Dezember 1989.",
+          "en": "A US armoured vehicle in Panama City on the second day, 21 December 1989."
+        },
+        "credit": "J. Elliott, U.S. Navy",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Panama clashes 1989.JPEG",
+        "caption": {
+          "de": "Ein Haus brennt während der Kämpfe.",
+          "en": "A building burns during the fighting."
+        },
+        "credit": "Morland, U.S. Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:panama",
+        "best": 516,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zahl des US-Verteidigungsministeriums, darunter 202 Zivilisten",
+          "en": "Figure of the US Department of Defense, 202 of them civilians"
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-states",
+        "best": 26
+      }
+    ]
+  }
+}

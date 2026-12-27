@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:challenger-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Raumfähre „Challenger“ zerbricht",
+    "en": "The space shuttle “Challenger” breaks apart"
+  },
+  "summary": {
+    "de": "73 Sekunden nach dem Start sterben sieben Menschen, unter ihnen eine Lehrerin. Ingenieure hatten vor der Kälte gewarnt.",
+    "en": "73 seconds after launch seven people die, a teacher among them. Engineers had warned about the cold."
+  },
+  "time": "1986-01-28",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q858145",
+    "wikipedia": {
+      "de": "Challenger-Katastrophe",
+      "en": "Space Shuttle Challenger disaster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nasa.gov/challenger-sts-51l-accident/",
+      "title": "NASA: Challenger STS-51L Accident"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+      "title": "Wikipedia (en): Space Shuttle Challenger disaster"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-80.6486, 28.5247],
+      "name": {
+        "de": "Cape Canaveral, Florida",
+        "en": "Cape Canaveral, Florida"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Christa McAuliffe sollte als erste Lehrerin aus dem All unterrichten, viele Schulklassen sahen zu. In der Nacht vor dem Start fror es in Florida. Ingenieure der Firma, die die Raketen baute, warnten: Die Gummiringe in den Fugen könnten bei Kälte undicht werden. Die Leitung ließ trotzdem starten. Heißes Gas drang aus einer Fuge und traf den großen Tank. Nach 73 Sekunden brach alles auseinander.",
+        "en": "Christa McAuliffe was to be the first teacher to give lessons from space, and many school classes were watching. In the night before the launch it froze in Florida. Engineers of the company that built the rockets warned that the rubber rings in the joints could leak in the cold. The managers launched all the same. Hot gas escaped from a joint and hit the large tank. After 73 seconds everything broke apart."
+      },
+      "significance": {
+        "de": "Fast drei Jahre lang flog keine Raumfähre. 2003 zerbrach die „Columbia“, wieder nach Warnungen von Ingenieuren.",
+        "en": "No shuttle flew for almost three years. In 2003 the “Columbia” broke apart, again after warnings from engineers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Challenger flight 51-l crew.jpg",
+        "caption": {
+          "de": "Die Besatzung. Hinten die Zweite von links: die Lehrerin Christa McAuliffe.",
+          "en": "The crew. In the back row, second from left: the teacher Christa McAuliffe."
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Icicles on the Launch Tower - GPN-2000-001348.jpg",
+        "caption": {
+          "de": "Eiszapfen am Startturm am Morgen des 28. Januar 1986.",
+          "en": "Icicles on the launch tower on the morning of 28 January 1986."
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 7
+      }
+    ]
+  }
+}

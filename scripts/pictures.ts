@@ -248,6 +248,13 @@ const OREGON: Scene = {
   zoom: 2.1,
   paths: true,
 };
+/** The week of the coup in Chile. */
+const AMERICAS_1973: Scene = {
+  t: fromCivil(1973, 9, 14),
+  span: 400,
+  center: [-82, 4],
+  zoom: 1.9,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -289,6 +296,11 @@ const STORIES = {
     scene: OREGON,
     de: ['Amerika zwischen Freiheit und Macht', '1877–1945'],
     en: ['The Americas between freedom and power', '1877–1945'],
+  },
+  'americas-in-search-of-justice': {
+    scene: AMERICAS_1973,
+    de: ['Amerika und die Suche nach Gerechtigkeit', '1947–2022'],
+    en: ['The Americas in search of justice', '1947–2022'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -477,6 +489,14 @@ function cards(): Map<string, Card> {
     scene: OREGON,
     title: l === 'de' ? 'Amerika 1877 bis 1945' : 'The Americas 1877 to 1945',
     line: l === 'de' ? 'Land, Arbeit und Rechte' : 'Land, work and rights',
+  }));
+  both('topic-americas-since-1945', (l) => ({
+    scene: AMERICAS_1973,
+    title: l === 'de' ? 'Amerika seit 1945' : 'The Americas since 1945',
+    line:
+      l === 'de'
+        ? 'Bürgerrechte, Diktaturen und neue Freiheit'
+        : 'Civil rights, dictatorships, freedom',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

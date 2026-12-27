@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:hurricane-mitch",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hurrikan Mitch verwüstet Mittelamerika",
+    "en": "Hurricane Mitch devastates Central America"
+  },
+  "summary": {
+    "de": "Tagelang steht der Sturm fast still und lässt ungeheuer viel Regen fallen. Mehr als 11.000 Menschen sterben.",
+    "en": "For days the storm hardly moves and drops an enormous amount of rain. More than 11,000 people die."
+  },
+  "time": {
+    "start": "1998-10-26",
+    "end": "1998-11-04"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q390115",
+    "wikipedia": {
+      "de": "Hurrikan Mitch",
+      "en": "Hurricane Mitch"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nhc.noaa.gov/outreach/history/",
+      "title": "U.S. National Hurricane Center: Hurricanes in History, Hurricane Mitch 1998"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hurricane_Mitch",
+      "title": "Wikipedia (en): Hurricane Mitch"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-87.2047, 14.1058],
+      "name": {
+        "de": "Tegucigalpa, Honduras",
+        "en": "Tegucigalpa, Honduras"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:honduras",
+        "role": "participant"
+      },
+      {
+        "actor": "state:nicaragua",
+        "role": "participant"
+      },
+      {
+        "actor": "state:guatemala",
+        "role": "participant"
+      },
+      {
+        "actor": "state:el-salvador",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Oktober 1998 zog einer der stärksten Hurrikane des Jahrhunderts auf Honduras zu, verlor an Wind und blieb dann über den Bergen hängen. Hänge rutschten ab, Flüsse rissen ganze Viertel von Tegucigalpa mit. In Nicaragua brach die Flanke des Vulkans Casita ab. Eine Lawine aus Schlamm begrub mindestens vier Dörfer, mehr als 2.000 Menschen starben allein dort. Honduras verlor die meisten Brücken und den größten Teil der Ernte.",
+        "en": "At the end of October 1998 one of the strongest hurricanes of the century moved towards Honduras, lost its wind and then got stuck over the mountains. Slopes gave way, and rivers swept away whole districts of Tegucigalpa. In Nicaragua the side of the volcano Casita gave way. An avalanche of mud buried at least four villages, and more than 2,000 people died there alone. Honduras lost most of its bridges and most of its harvest."
+      },
+      "significance": {
+        "de": "Präsident Flores sagte, der Sturm habe 50 Jahre Fortschritt zerstört. Viele Menschen gingen danach in die USA.",
+        "en": "President Flores said that the storm had destroyed 50 years of progress. Many people left for the United States afterwards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mitch-Tegucigalpa Cleanup.JPG",
+        "caption": {
+          "de": "Aufräumen in Tegucigalpa, Dezember 1998.",
+          "en": "Clearing up in Tegucigalpa, December 1998."
+        },
+        "credit": "U.S. Geological Survey",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Mitch- Casita Mudslide.JPG",
+        "caption": {
+          "de": "Die Schlammlawine am Vulkan Casita in Nicaragua.",
+          "en": "The mudslide on the Casita volcano in Nicaragua."
+        },
+        "credit": "U.S. Geological Survey",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 11374,
+        "low": 9000,
+        "high": 18000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Der US-Wetterdienst nannte etwa 9.000 Tote und ebenso viele Vermisste.",
+          "en": "The US weather service gave about 9,000 dead and as many missing."
+        }
+      }
+    ]
+  }
+}

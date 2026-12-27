@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:march-from-selma-to-montgomery",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Marsch von Selma nach Montgomery",
+    "en": "The march from Selma to Montgomery"
+  },
+  "summary": {
+    "de": "Fünf Tage gehen sie auf der Landstraße, bewacht von Soldaten. Mit 300 Menschen im Regen, am Ende mit 25.000.",
+    "en": "For five days they walk along the highway, guarded by soldiers. 300 people in the rain, 25,000 at the end."
+  },
+  "time": {
+    "start": "1965-03-21",
+    "end": "1965-03-25"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+      "title": "Wikipedia (en): Selma to Montgomery marches"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "person",
+      "path": [
+        {
+          "t": "1965-03-21",
+          "at": [-87.02, 32.41],
+          "place": "Selma",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+              "title": "Wikipedia (en): Selma to Montgomery marches"
+            }
+          ]
+        },
+        {
+          "t": "1965-03-22",
+          "at": [-86.8, 32.3],
+          "place": "Lowndes County",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+              "title": "Wikipedia (en): Selma to Montgomery marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1965-03-23",
+          "at": [-86.55, 32.27],
+          "place": "Lowndes County",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+              "title": "Wikipedia (en): Selma to Montgomery marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1965-03-24",
+          "at": [-86.36, 32.34],
+          "place": "Montgomery",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+              "title": "Wikipedia (en): Selma to Montgomery marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1965-03-25",
+          "at": [-86.3, 32.377],
+          "place": "Alabama State Capitol",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Selma_to_Montgomery_marches",
+              "title": "Wikipedia (en): Selma to Montgomery marches"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "americas:selma-and-the-voting-rights-act"
+      }
+    ]
+  }
+}

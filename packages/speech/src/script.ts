@@ -23,14 +23,14 @@ const OPENERS =
   /^(Der|Die|Das|Den|Dem|Des|Ein|Eine|Einen|Er|Sie|Es|Wir|In|Im|Am|An|Auf|Aus|Bei|Bis|Doch|Und|Aber|Als|Nach|Noch|Nur|Mit|Mehr|Viele|Vor|Von|Zu|Zum|So|Wer|Was|Wo|Wie|Dann|Damit|Danach|Dort|Hier|Trotzdem|Seit)\b/;
 const ABBREVIATIONS =
   /^[„“"(]?(z\.|B\.|u\.|a\.|d\.|h\.|ca\.|St\.|Dr\.|Nr\.|v\.|n\.|Chr\.|Mr\.|Mrs\.|No\.|U\.S\.|a\.m\.|p\.m\.)$/;
-/** Said differently from how they are written. */
+/** Said differently from how they are written. `\b` alone sees the end of a word in the "á" of "Gaitán." */
 const LEXICON: Record<Locale, [RegExp, string][]> = {
   de: [
     [/\bSS\b/g, 'Es-Es'],
-    [/\bca\./g, 'circa'],
-    [/\bv\./g, 'vor'],
-    [/\bn\./g, 'nach'],
-    [/\bChr\./g, 'Christus'],
+    [/(?<!\p{L})ca\./gu, 'circa'],
+    [/(?<!\p{L})v\./gu, 'vor'],
+    [/(?<!\p{L})n\./gu, 'nach'],
+    [/(?<!\p{L})Chr\./gu, 'Christus'],
     [/°/g, ' Grad'],
     [/%/g, ' Prozent'],
   ],

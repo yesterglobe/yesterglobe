@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "americas:huascaran-avalanche",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Erdbeben und Lawine begraben Yungay",
+    "en": "Earthquake and avalanche bury Yungay"
+  },
+  "summary": {
+    "de": "In Peru löst ein Beben am höchsten Berg des Landes eine Lawine aus Eis und Fels aus. Eine ganze Stadt verschwindet.",
+    "en": "In Peru an earthquake sets off an avalanche of ice and rock on the country’s highest mountain. A whole town disappears."
+  },
+  "time": "1970-05-31",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3245204",
+    "wikipedia": {
+      "de": "Erdbeben in Peru vom 31. Mai 1970",
+      "en": "1970 Ancash earthquake"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://pubs.usgs.gov/of/2001/ofr-01-0276/",
+      "title": "U.S. Geological Survey, Open-File Report 01-0276: Socioeconomic and Environmental Impacts of Landslides"
+    },
+    {
+      "url": "https://pubs.usgs.gov/pp/p1386i/peru/occident.html",
+      "title": "U.S. Geological Survey, Professional Paper 1386-I: Peru, Cordilleras Occidentales"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_Ancash_earthquake",
+      "title": "Wikipedia (en): 1970 Ancash earthquake"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-77.745, -9.1394],
+      "name": {
+        "de": "Yungay, Peru",
+        "en": "Yungay, Peru"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peru",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Sonntagnachmittag des 31. Mai 1970 bebte vor der Küste Perus die Erde. In den Tälern der Anden stürzten die Häuser aus Lehm ein. Am Huascarán brach die Nordwand ab. Eis, Fels und Schlamm rasten ins Tal und deckten Yungay in wenigen Minuten zu. Allein dort und im Nachbarort starben etwa 20.000 Menschen. Gerettet wurden Leute, die auf den Hügel des Friedhofs liefen. Insgesamt kamen in der Region fast 70.000 Menschen um.",
+        "en": "On the Sunday afternoon of 31 May 1970 the ground shook off the coast of Peru. In the valleys of the Andes the houses of mud brick collapsed. On Huascarán the north face broke off. Ice, rock and mud raced into the valley and covered Yungay within minutes. About 20,000 people died there and in the next town alone. Those who ran up the cemetery hill were saved. In the whole region almost 70,000 people lost their lives."
+      },
+      "significance": {
+        "de": "Der Ort durfte nicht ausgegraben werden, er ist ein Friedhof. Der 31. Mai ist in Peru der Tag der Katastrophenvorsorge.",
+        "en": "The town may not be dug up, it is a cemetery. In Peru 31 May is the day of disaster preparedness."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Statue of Christ at Cemetery Hill overlooking old Yungay.jpg",
+        "caption": {
+          "de": "Vom Friedhofshügel, auf den sich einige retteten, blickt eine Christusfigur über das verschüttete Yungay. 1970.",
+          "en": "From the cemetery hill, where some people saved themselves, a statue of Christ looks over buried Yungay. 1970."
+        },
+        "credit": "U.S. Geological Survey",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 66794,
+        "high": 70000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}
