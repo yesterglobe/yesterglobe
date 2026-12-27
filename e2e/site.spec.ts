@@ -269,8 +269,14 @@ test('an event is found under the name people know', async ({ request }) => {
 test('a year with events of our own is listed, and its events lead there', async ({ request }) => {
   const years = await (await request.get('/en/years')).text();
   expect(years).toContain('href="/en/years/1776"');
-  const event = await (await request.get('/en/events/americas/louisiana-purchase')).text();
-  expect(event).not.toContain('href="/en/years/1803"');
+  const party = await (await request.get('/en/events/americas/boston-tea-party')).text();
+  expect(party).toContain('href="/en/years/1773"');
+  // Which years are too thin to be listed changes with the data, so no year is named here.
+  const topic = await (await request.get('/en/topics/americas-to-1783')).text();
+  for (const [, event] of [...topic.matchAll(/href="(\/en\/events\/[^"]+)"/g)].slice(0, 30)) {
+    const page = await (await request.get(event ?? '')).text();
+    for (const [link] of page.matchAll(/href="\/en\/years\/-?\d+"/g)) expect(years).toContain(link);
+  }
   const tea = await (await request.get('/en/years/1773')).text();
   expect(tea).toMatch(/<meta name="description" content="[^"]*The Boston Tea Party/);
 });
