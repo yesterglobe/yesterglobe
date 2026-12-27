@@ -1,0 +1,136 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:hulegu-to-baghdad",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Hülegüs Heer zieht nach Bagdad",
+    "en": "Hulegu’s army marches to Baghdad"
+  },
+  "summary": {
+    "de": "Langsam und mit gewaltigem Tross kommt der Enkel Dschingis Khans aus der Mongolei. Erst fallen die Burgen der Assassinen, dann die Stadt des Kalifen.",
+    "en": "Slowly and with a huge train the grandson of Genghis Khan comes from Mongolia. First the castles of the Assassins fall, then the city of the caliph."
+  },
+  "time": {
+    "start": "1253-10",
+    "end": "1258-01-29"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+      "title": "Wikipedia (en): Siege of Baghdad",
+      "locator": "Campaign against the Assassins; Baghdad campaign; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/south-asian-history-biographies/hulagu-khan",
+      "title": "Encyclopedia.com: Hulagu Khan",
+      "locator": "Paragraph beginning “The summer of 1257 was spent …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:mongol-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1253-10",
+          "at": [102.84, 47.2],
+          "place": "Karakorum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+              "title": "Wikipedia (en): Siege of Baghdad",
+              "locator": "Campaign against the Assassins; Baghdad campaign; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1254-07",
+          "at": [82.0, 44.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1255-09",
+          "at": [66.97, 39.66],
+          "place": "Samarkand",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1256-01",
+          "at": [65.6, 37.3],
+          "place": "Am Oxus",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1256-11-19",
+          "at": [50.45, 36.46],
+          "place": "Alamut-Tal",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+              "title": "Wikipedia (en): Siege of Baghdad",
+              "locator": "Campaign against the Assassins; Baghdad campaign; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1257-07",
+          "at": [48.5, 34.8],
+          "place": "Hamadan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+              "title": "Wikipedia (en): Siege of Baghdad",
+              "locator": "Campaign against the Assassins; Baghdad campaign; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1258-01-17",
+          "at": [44.0, 33.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1258-01-29",
+          "at": [44.4, 33.34],
+          "place": "Bagdad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+              "title": "Wikipedia (en): Siege of Baghdad",
+              "locator": "Campaign against the Assassins; Baghdad campaign; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:baghdad-1258"
+      }
+    ]
+  }
+}

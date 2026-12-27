@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:babur-to-panipat",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Babur zieht von Kabul nach Delhi",
+    "en": "Babur marches from Kabul to Delhi"
+  },
+  "summary": {
+    "de": "Mit einem kleinen Heer und Kanonen überquert der Fürst von Kabul den Indus. Bei Panipat gewinnt er ein Reich, das über 300 Jahre bleibt.",
+    "en": "With a small army and cannon the prince of Kabul crosses the Indus. At Panipat he wins an empire that lasts more than 300 years."
+  },
+  "time": {
+    "start": "1525-11",
+    "end": "1526-04-27"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+      "title": "Wikipedia (en): First Battle of Panipat",
+      "locator": "Background; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/south-asian-history-biographies/babur",
+      "title": "Encyclopedia.com: Babur",
+      "locator": "Paragraph beginning “In 1520 he captured Badakhshan and …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:mughal-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1525-11",
+          "at": [69.17, 34.53],
+          "place": "Kabul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+              "title": "Wikipedia (en): First Battle of Panipat",
+              "locator": "Background; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1525-12",
+          "at": [72.24, 33.9],
+          "place": "Indus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+              "title": "Wikipedia (en): First Battle of Panipat",
+              "locator": "Background; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1526-01",
+          "at": [74.52, 32.5],
+          "place": "Sialkot",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1526-02",
+          "at": [76.5, 30.97],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1526-04-12",
+          "at": [76.97, 29.39],
+          "place": "Panipat",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+              "title": "Wikipedia (en): First Battle of Panipat",
+              "locator": "Background; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1526-04-21",
+          "at": [76.97, 29.39],
+          "place": "Panipat",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+              "title": "Wikipedia (en): First Battle of Panipat",
+              "locator": "Background; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1526-04-27",
+          "at": [77.21, 28.64],
+          "place": "Delhi",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/people/history/south-asian-history-biographies/babur",
+              "title": "Encyclopedia.com: Babur",
+              "locator": "Paragraph beginning “In 1520 he captured Badakhshan and …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:panipat-1526"
+      }
+    ]
+  }
+}

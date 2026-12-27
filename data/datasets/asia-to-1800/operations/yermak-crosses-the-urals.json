@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:yermak-crosses-the-urals",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Jermak fährt über den Ural",
+    "en": "Yermak crosses the Urals"
+  },
+  "summary": {
+    "de": "Auf Flüssen und über einen Pass ziehen einige Hundert Kosaken mit ihren Booten zum Irtysch. Dort steht die Hauptstadt des Khans.",
+    "en": "By rivers and across a pass a few hundred Cossacks move with their boats to the Irtysh. There stands the capital of the khan."
+  },
+  "time": {
+    "start": "1582-09",
+    "end": "1582-10-26"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+      "title": "Wikipedia (en): Yermak Timofeyevich",
+      "locator": "Conquest of Siberia; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/yermak-timofeyevich",
+      "title": "Encyclopedia.com: Yermak Timofeyevich",
+      "locator": "Paragraph beginning “Little is known about Yermak's early …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:tsardom-of-russia",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1582-09",
+          "at": [57.0, 58.3],
+          "place": "Tschussowaja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+              "title": "Wikipedia (en): Yermak Timofeyevich",
+              "locator": "Conquest of Siberia; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1582-09-20",
+          "at": [59.3, 57.9],
+          "place": "Ural",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1582-10-05",
+          "at": [63.0, 58.0],
+          "place": "Tura",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1582-10-15",
+          "at": [67.3, 57.6],
+          "place": "Tobol",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+              "title": "Wikipedia (en): Yermak Timofeyevich",
+              "locator": "Conquest of Siberia; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1582-10-26",
+          "at": [68.52, 58.15],
+          "place": "Kaschlyk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yermak_Timofeyevich",
+              "title": "Wikipedia (en): Yermak Timofeyevich",
+              "locator": "Conquest of Siberia; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:yermak"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:urdaneta-finds-the-way-back",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Urdaneta findet den Rückweg über den Pazifik",
+    "en": "Urdaneta finds the way back across the Pacific"
+  },
+  "summary": {
+    "de": "Von Cebu fährt der Mönch weit nach Norden, bis der Westwind das Schiff nach Amerika trägt. 250 Jahre lang folgen ihm die Galeonen.",
+    "en": "From Cebu the friar sails far to the north until the west wind carries the ship to America. For 250 years the galleons follow him."
+  },
+  "time": {
+    "start": "1565-06",
+    "end": "1565-10"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+      "title": "Wikipedia (en): Manila galleon",
+      "locator": "Introduction; Discovery of the route"
+    },
+    {
+      "url": "https://countrystudies.us/philippines/4.htm",
+      "title": "Library of Congress, Country Studies: Philippines",
+      "locator": "Paragraph beginning “Colonial income derived mainly from entrep�t …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:spanish-empire",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1565-06",
+          "at": [123.9, 10.3],
+          "place": "Cebu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+              "title": "Wikipedia (en): Manila galleon",
+              "locator": "Introduction; Discovery of the route"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1565-06-15",
+          "at": [126.5, 13.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-07-10",
+          "at": [140, 27],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-08-05",
+          "at": [160, 36.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-08-25",
+          "at": [180, 38],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-09-10",
+          "at": [-155, 37],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-09-20",
+          "at": [-125, 34.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-09-28",
+          "at": [-112, 24],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1565-10",
+          "at": [-99.9, 16.84],
+          "place": "Acapulco",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+              "title": "Wikipedia (en): Manila galleon",
+              "locator": "Introduction; Discovery of the route"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:manila-galleon"
+      }
+    ]
+  }
+}

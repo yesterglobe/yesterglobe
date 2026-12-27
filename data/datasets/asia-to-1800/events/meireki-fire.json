@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:meireki-fire",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Edo brennt drei Tage",
+    "en": "Edo burns for three days"
+  },
+  "summary": {
+    "de": "Trockener Wind trägt das Feuer durch die Stadt aus Holz. Mehr als die Hälfte von Edo verschwindet, 100.000 Menschen sterben.",
+    "en": "Dry wind carries the fire through the city of wood. More than half of Edo disappears, 100,000 people die."
+  },
+  "time": {
+    "start": "1657-03-02",
+    "end": "1657-03-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1336847",
+    "wikipedia": {
+      "en": "Great Fire of Meireki",
+      "de": "Meireki-Großbrand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/12792",
+      "title": "Nippon.com: Growth of a Great City from the Seeds of Ieyasu’s Edo",
+      "locator": "Paragraph beginning “One of the most devastating fires …”"
+    },
+    {
+      "url": "https://www.nippon.com/en/articles/-/14882",
+      "title": "Nippon.com: A Spirit of Trust: Prisoners Make a Miracle Return",
+      "locator": "Paragraph beginning “Shiina decided to exercise his authority …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Meireki",
+      "title": "Wikipedia (en): Great Fire of Meireki",
+      "locator": "Introduction; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [139.76, 35.708],
+      "name": {
+        "de": "Edo, heute Tokio, Japan",
+        "en": "Edo, now Tokyo, Japan"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "Der Legende nach wollte ein Priester einen verfluchten Kimono verbrennen, und der Wind riss ihn davon. Auch der große Turm der Burg brannte nieder und wurde nie wieder gebaut. Nach dem Feuer kam ein Schneesturm. Die Toten begrub man in einem Massengrab am Fluss. Die Regierung öffnete die Reisspeicher, gab Geld für neue Häuser und ließ Straßen verbreitern. Der Aufseher des Gefängnisses hatte die Gefangenen freigelassen, wenn sie versprachen zurückzukommen. Später wurde das in Japan Gesetz.",
+        "en": "Legend says a priest wanted to burn a cursed kimono and the wind tore it away. The great tower of the castle burned down too and was never built again. After the fire came a snowstorm. The dead were buried in a mass grave by the river. The government opened the rice stores, gave money for new houses and had streets widened. The warden of the prison had let the prisoners go if they promised to come back. Later this became law in Japan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Meireki fire.JPG",
+        "caption": {
+          "de": "Das Feuer von Edo auf einer japanischen Bildrolle",
+          "en": "The fire of Edo in a Japanese picture scroll"
+        },
+        "credit": "田代幸春",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Geschätzte Zahl der Toten durch Feuer und Schneesturm.",
+          "en": "Estimated number of dead from the fire and the snowstorm."
+        }
+      }
+    ]
+  }
+}

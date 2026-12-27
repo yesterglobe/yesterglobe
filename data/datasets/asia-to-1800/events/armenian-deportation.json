@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:armenian-deportation",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Schah Abbas verschleppt die Armenier",
+    "en": "Shah Abbas deports the Armenians"
+  },
+  "summary": {
+    "de": "Persische Truppen brennen Dörfer nieder und treiben eine Viertelmillion Menschen über den Fluss Aras. Tausende ertrinken.",
+    "en": "Persian troops burn villages and drive a quarter of a million people across the river Aras. Thousands drown."
+  },
+  "time": {
+    "start": "1604-08",
+    "end": "1605"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q28669151",
+    "wikipedia": {
+      "en": "Great Surgun"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/people/history/iranian-history-biographies/abbas-i",
+      "title": "Encyclopedia.com: Abbas I",
+      "locator": "Paragraph beginning “Shah Abbas was fortunate in that …”"
+    },
+    {
+      "url": "https://depts.washington.edu/silkroad/texts/olearius/travels.html",
+      "title": "University of Washington, Silk Road Seattle: Olearius' Travels in Seventeenth-Century Persia",
+      "locator": "Paragraph beginning “The city hath, on all sides …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Surgun",
+      "title": "Wikipedia (en): Great Surgun",
+      "locator": "Introduction; The mass deportation and its reasons"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/New_Julfa",
+      "title": "Wikipedia (en): New Julfa",
+      "locator": "History; Origins and Trade; Notable people"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.6, 38.96],
+      "name": {
+        "de": "Dschulfa am Aras",
+        "en": "Julfa on the Aras"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:safavid-iran",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Krieg gegen die Osmanen wollte Abbas dem Feind nur Asche lassen. Armenien wurde geräumt. Wer zurückblickte, sah sein Haus brennen. Beim Übergang über den Aras kamen Tausende um, weitere starben auf dem Marsch und im ersten Winter. Den Kaufleuten aus Dschulfa ging es besser: Der Schah brauchte ihre Verbindungen im Seidenhandel. Er gab ihnen ein eigenes Viertel bei Isfahan, Neu-Dschulfa, mit Kirchen und eigenem Bürgermeister. Von dort handelten sie bald von Amsterdam bis Manila. Ihre alte Heimat blieb leer zurück.",
+        "en": "In the war against the Ottomans Abbas wanted to leave the enemy nothing but ashes. Armenia was emptied. Those who looked back saw their houses burn. Thousands perished crossing the Aras, more died on the march and in the first winter. The merchants of Julfa fared better: the shah needed their connections in the silk trade. He gave them a quarter of their own near Isfahan, New Julfa, with churches and their own mayor. From there they soon traded from Amsterdam to Manila. Their old homeland was left empty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vank Cathedral, Armenian Quarter, Esfahan, Iran.jpg",
+        "caption": {
+          "de": "Die Vank-Kathedrale in Neu-Dschulfa, dem armenischen Viertel von Isfahan",
+          "en": "The Vank Cathedral in New Julfa, the Armenian quarter of Isfahan"
+        },
+        "credit": "Mike Gadd",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 250000,
+        "high": 300000,
+        "note": {
+          "de": "Geschätzt werden 250.000 bis 300.000 Verschleppte.",
+          "en": "Estimates give 250,000 to 300,000 deported."
+        }
+      }
+    ]
+  }
+}

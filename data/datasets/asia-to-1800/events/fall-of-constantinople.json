@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:fall-of-constantinople",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Konstantinopel wird osmanisch",
+    "en": "Constantinople becomes Ottoman"
+  },
+  "summary": {
+    "de": "Nach 53 Tagen brechen die Truppen Mehmeds II. durch die Mauern. Das Byzantinische Reich, der Rest des alten Rom, ist zu Ende.",
+    "en": "After 53 days the troops of Mehmed II break through the walls. The Byzantine empire, the last of ancient Rome, is over."
+  },
+  "time": {
+    "start": "1453-04-06",
+    "end": "1453-05-29"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q160077",
+    "wikipedia": {
+      "en": "Fall of Constantinople",
+      "de": "Eroberung von Konstantinopel (1453)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/constantinople-fall",
+      "title": "Encyclopedia.com: Constantinople, Fall of",
+      "locator": "Paragraphs beginning “Determined to capture Constantinople, Murad's son …”; “On May 29, 1453, Turkish invaders …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/rise-and-fall-ottoman-empire-fourteenth-seventeenth-centuries",
+      "title": "Encyclopedia.com: Rise and Fall of the Ottoman Empire (Fourteenth to Seventeenth Centuries)",
+      "locator": "Paragraph beginning “By the fourteenth century, those checks …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+      "title": "Wikipedia (en): Fall of Constantinople",
+      "locator": "Introduction; Ottoman dispositions and strategies; Strength; Great Chain of the Golden Horn; Atrocities; Aftermath"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mehmed_II",
+      "title": "Wikipedia (en): Mehmed II",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.949, 41.0136],
+      "name": {
+        "de": "Istanbul, Türkei",
+        "en": "Istanbul, Turkey"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Von der größten Stadt Europas waren etwa 50.000 Menschen übrig und weniger als 7000 Verteidiger. Mehmed war 21. Er ließ von dem Gießer Orban riesige Kanonen bauen. Weil eine Kette den Hafen sperrte, zog man siebzig Schiffe auf Holzrollen über den Berg. Am 29. Mai fiel die Stadt. Drei Tage wurde geplündert, Zehntausende wurden versklavt. Kaiser Konstantin XI. starb im Kampf. Danach siedelte Mehmed Muslime, Christen und Juden an, damit die Stadt wieder lebte. Aus der Hagia Sophia wurde eine Moschee.",
+        "en": "Of the largest city in Europe some 50,000 people were left and fewer than 7,000 defenders. Mehmed was 21. He had the founder Orban build giant cannons. As a chain closed the harbour, some seventy ships were pulled over the hill on wooden rollers. On 29 May the city fell. It was looted for three days, tens of thousands were enslaved. Emperor Constantine XI died in the fighting. Afterwards Mehmed settled Muslims, Christians and Jews so that the city would live again. The Hagia Sophia became a mosque."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Siege constantinople bnf fr2691.jpg",
+        "caption": {
+          "de": "Die Belagerung in einer französischen Handschrift, um 1460.",
+          "en": "The siege in a French manuscript, around 1460."
+        },
+        "credit": "Attributed to Philippe de Mazerolles",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bellini, Gentile - Sultan Mehmet II.jpg",
+        "caption": {
+          "de": "Sultan Mehmed II., gemalt von Gentile Bellini 1480 in Istanbul",
+          "en": "Sultan Mehmed II, painted by Gentile Bellini in Istanbul in 1480"
+        },
+        "credit": "Gentile Bellini",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
