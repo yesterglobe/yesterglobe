@@ -269,6 +269,14 @@ const AFRICA_1960: Scene = {
   center: [17, 3],
   zoom: 2.35,
 };
+/** Xuanzang crosses Asia on foot, between the empires of the Tang, the Turks and the Sasanians. */
+const ASIA: Scene = {
+  t: fromCivil(631, 3, 1),
+  span: 12,
+  center: [84, 30],
+  zoom: 2.45,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -325,6 +333,11 @@ const STORIES = {
     scene: AFRICA_1960,
     de: ['Afrika: Eroberung und Freiheit', '1884–2025'],
     en: ['Africa: conquest and freedom', '1884–2025'],
+  },
+  'asia-from-uruk-to-angkor': {
+    scene: ASIA,
+    de: ['Asien von Uruk bis Angkor', '3200 v. Chr. – 1206'],
+    en: ['Asia from Uruk to Angkor', '3200 BCE – 1206'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -531,6 +544,11 @@ function cards(): Map<string, Card> {
     scene: AFRICA_1960,
     title: l === 'de' ? 'Afrika seit 1884' : 'Africa since 1884',
     line: l === 'de' ? 'Eroberung, Widerstand, Freiheit' : 'Conquest, resistance, freedom',
+  }));
+  both('topic-asia-to-1200', (l) => ({
+    scene: ASIA,
+    title: l === 'de' ? 'Asien bis 1200' : 'Asia until 1200',
+    line: l === 'de' ? 'Städte, Reiche, Religionen' : 'Cities, empires, religions',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

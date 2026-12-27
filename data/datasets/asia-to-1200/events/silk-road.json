@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:silk-road",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Seidenstraße öffnet sich",
+    "en": "The Silk Road opens"
+  },
+  "summary": {
+    "de": "Zhang Qian soll Verbündete suchen und wird zehn Jahre gefangen gehalten. Er bringt etwas Wertvolleres heim: Wissen über den Westen.",
+    "en": "Zhang Qian is to look for allies and is held prisoner for ten years. He brings home something more valuable: knowledge of the west."
+  },
+  "time": {
+    "start": "-0137",
+    "end": "-0113~"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q36288",
+    "wikipedia": {
+      "en": "Silk Road",
+      "de": "Seidenstraße"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/china/7.htm",
+      "title": "Library of Congress, Country Studies: China",
+      "locator": "Paragraph beginning “The Han dynasty, after which the …”"
+    },
+    {
+      "url": "https://depts.washington.edu/silkroad/texts/hantxt1.html",
+      "title": "University of Washington, Silk Road Seattle: Selections from the Han Narrative Histories",
+      "locator": "Paragraph beginning “The strategy of accomodating the nomads …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zhang_Qian",
+      "title": "Wikipedia (en): Zhang Qian",
+      "locator": "Zhang Qian's Missions"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Silk_Road",
+      "title": "Wikipedia (en): Silk Road",
+      "locator": "Introduction; Name and contested significance"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [94.66, 40.14],
+      "name": {
+        "de": "Dunhuang, China",
+        "en": "Dunhuang, China"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:han-dynasty",
+        "role": "participant"
+      },
+      {
+        "actor": "people:xiongnu",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "138 v. Chr. brach Zhang Qian mit 99 Begleitern auf. Die Xiongnu fingen ihn auf dem Hinweg und auf dem Rückweg. Nur er und sein Führer Ganfu kamen zurück. Er berichtete von Städten, Wein und starken Pferden. Bald zogen Karawanen durch die Oasen, meist nur ein Stück weit, dann übernahmen andere. Seide kam so bis nach Rom, Glas und Pferde kamen nach China. Auch Religionen reisten mit und Krankheiten. Den Namen „Seidenstraße“ machte erst 1877 ein deutscher Geograf bekannt.",
+        "en": "In 138 BCE Zhang Qian set out with 99 companions. The Xiongnu captured him on the way there and on the way back. Only he and his guide Ganfu returned. He told of cities, wine and strong horses. Soon caravans moved through the oases, mostly only part of the way, then others took over. In this way silk got as far as Rome, and horses came to China. Religions travelled too, and diseases. The name “Silk Road” was only made popular in 1877 by a German geographer."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "張騫墓 Zhang Qian Tomb.jpg",
+        "caption": {
+          "de": "Das Tor zum Grab von Zhang Qian.",
+          "en": "The gate to the tomb of Zhang Qian."
+        },
+        "credit": "hanming_huang",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Buddha of Miran.png",
+        "caption": {
+          "de": "Buddhistisches Wandbild aus Miran an der Seidenstraße, 3. oder 4. Jahrhundert.",
+          "en": "Buddhist mural from Miran on the Silk Road, 3rd or 4th century."
+        },
+        "credit": "Nomu",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

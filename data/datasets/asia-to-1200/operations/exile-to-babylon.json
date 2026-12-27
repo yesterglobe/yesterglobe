@@ -1,0 +1,135 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:exile-to-babylon",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Jerusalem in die Gefangenschaft",
+    "en": "From Jerusalem into captivity"
+  },
+  "summary": {
+    "de": "Der letzte König von Juda flieht bis Jericho. In Ribla müssen seine Söhne sterben, ihm sticht man die Augen aus. Dann führt man ihn nach Babylon.",
+    "en": "The last king of Judah flees as far as Jericho. In Riblah his sons must die, and his eyes are put out. Then he is taken to Babylon."
+  },
+  "time": {
+    "start": "-0586~",
+    "end": "-0585~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+      "title": "Wikipedia (en): Siege of Jerusalem (587 BC)",
+      "locator": "Siege"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:neo-babylonian-empire",
+      "means": "person",
+      "path": [
+        {
+          "t": "-0586-07",
+          "at": [35.23, 31.77],
+          "place": "Jerusalem",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+              "title": "Wikipedia (en): Siege of Jerusalem (587 BC)",
+              "locator": "Siege"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0586-07-15",
+          "at": [35.45, 31.86],
+          "place": "Jericho",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+              "title": "Wikipedia (en): Siege of Jerusalem (587 BC)",
+              "locator": "Siege"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0586-08",
+          "at": [35.57, 33.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "-0586-08-20",
+          "at": [36.55, 34.46],
+          "place": "Ribla",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+              "title": "Wikipedia (en): Siege of Jerusalem (587 BC)",
+              "locator": "Siege"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0586-10",
+          "at": [37.6, 36.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "-0586-11",
+          "at": [40.9, 34.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "-0585-01",
+          "at": [44.42, 32.54],
+          "place": "Babylon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(587_BC)",
+              "title": "Wikipedia (en): Siege of Jerusalem (587 BC)",
+              "locator": "Siege"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:jerusalem-587"
+      }
+    ]
+  }
+}
