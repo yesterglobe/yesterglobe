@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:biafra-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Biafra: Krieg und Hunger",
+    "en": "Biafra: war and hunger"
+  },
+  "summary": {
+    "de": "Der Südosten Nigerias sagt sich los. Die Armee schließt ihn ein, und bis zu drei Millionen Menschen sterben.",
+    "en": "The south-east of Nigeria breaks away. The army encircles it, and up to three million people die."
+  },
+  "time": {
+    "start": "1967-07-06",
+    "end": "1970-01-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q829875",
+    "wikipedia": {
+      "de": "Biafra-Krieg",
+      "en": "Nigerian Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/nigeria/22.htm",
+      "title": "Library of Congress, Country Studies: Nigeria, “Politics in the Crisis Years”"
+    },
+    {
+      "url": "https://countrystudies.us/nigeria/23.htm",
+      "title": "Library of Congress, Country Studies: Nigeria, “Civil War”"
+    },
+    {
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/nigeria-2021/337816/der-biafra-krieg-als-globales-medien-und-protestereignis/",
+      "title": "Bundeszentrale für politische Bildung: Der Biafra-Krieg als globales Medien- und Protestereignis"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nigerian_Civil_War",
+      "title": "Wikipedia (en): Nigerian Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.4833, 5.5333],
+      "name": {
+        "de": "Umuahia, Biafra, heute Nigeria",
+        "en": "Umuahia, Biafra, now Nigeria"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:nigeria",
+        "role": "participant"
+      },
+      {
+        "actor": "state:biafra",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Norden Nigerias waren 1966 Tausende Igbo ermordet worden, über eine Million flohen in ihre Heimat im Osten. Dort liegt auch viel Öl. Im Mai 1967 rief General Ojukwu die Republik Biafra aus. Nigerias Armee schnitt sie vom Meer ab und ließ kaum Essen hinein. 1968 gingen Bilder hungernder Kinder um die Welt. Kirchen flogen nachts Lebensmittel ein. Im Januar 1970 gab Biafra auf.",
+        "en": "In the north of Nigeria thousands of Igbo had been murdered in 1966, and over a million fled to their homeland in the east. Much of the oil lies there too. In May 1967 General Ojukwu proclaimed the Republic of Biafra. Nigeria’s army cut it off from the sea and let hardly any food in. In 1968 pictures of starving children went around the world. Churches flew in food at night. In January 1970 Biafra gave up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Calabar 1968.png",
+        "caption": {
+          "de": "Ein Hubschrauber wird in Calabar mit Trockenfisch für Flüchtlinge beladen, 1968.",
+          "en": "A helicopter in Calabar is loaded with dried fish for refugees, 1968."
+        },
+        "credit": "Lyle Conrad, CDC",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ongeveer 10.000 kinderen van scholen uit het gehele land demonstreerden in Den H, Bestanddeelnr 922-9928.jpg",
+        "caption": {
+          "de": "10.000 Schulkinder erinnern in Den Haag an den Hunger in Biafra, November 1969.",
+          "en": "10,000 schoolchildren in The Hague point to the hunger in Biafra, November 1969."
+        },
+        "credit": "Rob Mieremet, Anefo",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "Disabled Biafran war veterans.jpg",
+        "caption": {
+          "de": "Versehrte Veteranen aus Biafra, 2017.",
+          "en": "Disabled veterans from Biafra, 2017."
+        },
+        "credit": "Chika Oduah, VOA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 500000,
+        "high": 3000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch Kämpfe, Krankheit und vor allem Hunger. Andere Schätzungen beginnen bei 500.000.",
+          "en": "Deaths from fighting, disease and above all hunger. Other estimates start at 500,000."
+        }
+      }
+    ]
+  }
+}

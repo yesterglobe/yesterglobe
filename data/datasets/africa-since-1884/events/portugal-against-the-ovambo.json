@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:portugal-against-the-ovambo",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Hunger als Waffe in Angola",
+    "en": "Hunger as a weapon in Angola"
+  },
+  "summary": {
+    "de": "Portugal bestraft die Ovambo für einen Aufstand. Soldaten töten, plündern und lösen eine Hungersnot aus, an der Zehntausende sterben.",
+    "en": "Portugal punishes the Ovambo for an uprising. Soldiers kill, plunder and cause a famine in which tens of thousands die."
+  },
+  "time": {
+    "start": "1915-07",
+    "end": "1915-12~"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/ovambo-genocide-the-portuguese-military-campaign-in-southern-angola-1915/FCCDC79B0FD006859CBBAC1006844D9A",
+      "title": "Cambridge University Press: The Ovambo Genocide: The Portuguese Military Campaign in Southern Angola, 1915 (The Journal of African History)"
+    },
+    {
+      "url": "https://countrystudies.us/angola/18.htm",
+      "title": "Library of Congress, Country Studies: Angola, “Military Campaigns”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.7333, -17.0667],
+      "name": {
+        "de": "Ondjiva, Angola",
+        "en": "Ondjiva, Angola"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:portuguese-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:ovambo",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende 1914 hatten deutsche Truppen die Portugiesen im Süden Angolas geschlagen. Die Ovambo nutzten das und jagten die Kolonialherren davon. Mitte 1915 kehrte Portugal mit einem großen Heer zurück. König Mandume leistete Widerstand und floh dann über die Grenze. Die Soldaten töteten Dorfbewohner, verbrannten Siedlungen und nahmen den Hungernden Vieh und Getreide. Ein Historiker, der die Akten gelesen hat, nennt das einen Völkermord. Bekannt ist er kaum.",
+        "en": "At the end of 1914 German troops had beaten the Portuguese in the south of Angola. The Ovambo seized the moment and drove the colonial rulers out. In mid-1915 Portugal returned with a large army. King Mandume resisted and then fled across the border. The soldiers killed villagers, burned settlements and took cattle and grain from the starving. A historian who has read the files calls this a genocide. It is hardly known."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "King Mandume Ya Ndemufayo Grave in Heroes' Acre (Namibia).jpg",
+        "caption": {
+          "de": "Das Denkmal für König Mandume auf dem Heldenacker bei Windhoek.",
+          "en": "The memorial to King Mandume at Heroes’ Acre near Windhoek."
+        },
+        "credit": "Mr Data Angola",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "of": "people:ovambo",
+        "low": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch die Hungersnot: „Zehntausende“",
+          "en": "Deaths from the famine: “tens of thousands”"
+        }
+      }
+    ]
+  }
+}

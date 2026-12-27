@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:lumumba-flown-to-katanga",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Lumumba wird zu seinen Feinden geflogen",
+    "en": "Lumumba is flown to his enemies"
+  },
+  "summary": {
+    "de": "Auf dem Flug nach Katanga schlagen Soldaten die drei Gefangenen. Noch in derselben Nacht werden Lumumba, Mpolo und Okito erschossen.",
+    "en": "On the flight to Katanga soldiers beat the three prisoners. That same night Lumumba, Mpolo and Okito are shot."
+  },
+  "time": {
+    "start": "1961-01-17",
+    "end": "1961-01-17"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba",
+      "title": "Wikipedia (en): Assassination of Patrice Lumumba"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:dr-congo",
+      "means": "air",
+      "path": [
+        {
+          "t": "1961-01-17T08:00Z",
+          "at": [12.35, -5.93],
+          "place": "Moanda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba",
+              "title": "Wikipedia (en): Assassination of Patrice Lumumba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1961-01-17T15:00Z",
+          "at": [27.48, -11.66],
+          "place": "Élisabethville",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Assassination_of_Patrice_Lumumba",
+              "title": "Wikipedia (en): Assassination of Patrice Lumumba"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:murder-of-lumumba"
+      }
+    ]
+  }
+}

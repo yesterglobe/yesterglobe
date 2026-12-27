@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:algerian-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Algeriens dunkles Jahrzehnt",
+    "en": "Algeria’s dark decade"
+  },
+  "summary": {
+    "de": "Die Armee bricht eine Wahl ab, die Islamisten gewonnen hätten. Bis zu 200.000 Menschen sterben im Krieg danach.",
+    "en": "The army cancels an election that Islamists would have won. Up to 200,000 people die in the war that follows."
+  },
+  "time": {
+    "start": "1992-01-11",
+    "end": "2002-02-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q142529",
+    "wikipedia": {
+      "de": "Algerischer Bürgerkrieg",
+      "en": "Algerian Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/340702/algerien/",
+      "title": "Bundeszentrale für politische Bildung: Algerien"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Algerian_Civil_War",
+      "title": "Wikipedia (en): Algerian Civil War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.0872, 36.7325],
+      "name": {
+        "de": "Algier, Algerien",
+        "en": "Algiers, Algeria"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:algeria",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach Protesten durften 1991 zum ersten Mal mehrere Parteien antreten. Die Islamische Heilsfront lag weit vorn. Da übernahm im Januar 1992 die Armee die Macht und verbot die Partei. Bewaffnete Gruppen griffen Soldaten an, dann auch Lehrer, Frauen ohne Schleier und Journalisten. 1997 ermordeten sie ganze Dörfer. Auch auf der Seite des Staates wurde gefoltert, Tausende Menschen verschwanden. Später gab es eine Amnestie. Viele Angehörige der Verschwundenen waren dagegen.",
+        "en": "After protests several parties were allowed to stand in 1991 for the first time. The Islamic Salvation Front was far ahead. Then in January 1992 the army took power and banned the party. Armed groups attacked soldiers, then teachers, women without a veil and journalists too. In 1997 they murdered whole villages. The state’s side tortured too, and thousands of people disappeared. Later there was an amnesty. Many relatives of the disappeared were against it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Arrêt du processus électoral de 1991 en Algérie.jpg",
+        "caption": {
+          "de": "Panzer in Algier am 12. Januar 1992, am Tag nach dem Abbruch der Wahl.",
+          "en": "Tanks in Algiers on 12 January 1992, the day after the election was stopped."
+        },
+        "credit": "Saber68",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 100000,
+        "high": 200000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

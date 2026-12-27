@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:volta-bani-war",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Tausend Dörfer sagen Nein",
+    "en": "A thousand villages say no"
+  },
+  "summary": {
+    "de": "Frankreich will Soldaten für den Weltkrieg. Im Westen Afrikas verbünden sich Bauern zum größten Aufstand dieser Zeit.",
+    "en": "France wants soldiers for the World War. In West Africa farmers join in the greatest uprising of the time."
+  },
+  "time": {
+    "start": "1915",
+    "end": "1917"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7940702",
+    "wikipedia": {
+      "en": "Volta-Bani War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/journals/contemporary-european-history/article/rethinking-the-colonial-in-the-greater-war/B5F4E7196342E4F050E9A56C0EBAAB71",
+      "title": "Cambridge University Press: Rethinking the Colonial in the Greater War (Contemporary European History)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Volta-Bani_War",
+      "title": "Wikipedia (en): Volta-Bani War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.4667, 12.4667],
+      "name": {
+        "de": "Dédougou, Burkina Faso",
+        "en": "Dédougou, Burkina Faso"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:france",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen den Flüssen Volta und Bani lebten viele Völker in freien Dörfern, ohne Könige. Als Beamte ihre Söhne holen wollten, trafen sich Abgesandte und beschlossen zu kämpfen. Rund tausend Dörfer machten mit. Sie glaubten, die Fremden seien durch den Krieg in Europa schwach. Zuerst mussten die Franzosen zurückweichen. Dann machten sie mehr als hundert Dörfer dem Erdboden gleich und unterschieden nicht zwischen Kämpfern und Familien. Mindestens 30.000 Menschen starben, auf französischer Seite etwa 300.",
+        "en": "Between the rivers Volta and Bani many peoples lived in free villages, without kings. When officials wanted to take their sons, envoys met and decided to fight. About a thousand villages joined. They believed that the war in Europe had made the strangers weak. At first the French had to fall back. Then they razed more than a hundred villages to the ground and made no difference between fighters and families. At least 30,000 people died, on the French side about 300."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 30000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bewohner der aufständischen Dörfer",
+          "en": "People of the rebel villages"
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:france",
+        "best": 300,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

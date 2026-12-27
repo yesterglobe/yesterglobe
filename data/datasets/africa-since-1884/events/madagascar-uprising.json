@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:madagascar-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Madagaskar steht auf",
+    "en": "Madagascar rises up"
+  },
+  "summary": {
+    "de": "Bauern mit Speeren greifen Frankreichs Kasernen an. Die Armee antwortet mit Folter und verbrannten Dörfern.",
+    "en": "Farmers with spears attack France’s barracks. The army answers with torture and burned villages."
+  },
+  "time": {
+    "start": "1947-03-29",
+    "end": "1948-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2506639",
+    "wikipedia": {
+      "de": "Madagaskar-Aufstand",
+      "en": "Malagasy Uprising"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.herodote.net/29_mars_1947-evenement-19470329.php",
+      "title": "Herodote.net: 29 mars 1947 - Révolte à Madagascar"
+    },
+    {
+      "url": "https://countrystudies.us/madagascar/3.htm",
+      "title": "Library of Congress, Country Studies: Madagascar, “Colonial Era, 1894-1960”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Malagasy_Uprising",
+      "title": "Wikipedia (en): Malagasy Uprising",
+      "locator": "Introduction; Uprising; Casualties"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [48.23, -18.95],
+      "name": {
+        "de": "Moramanga, Madagaskar",
+        "en": "Moramanga, Madagascar"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:france-since-1944",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Madagassen hatten im Weltkrieg für Frankreich gekämpft und wollten nun frei sein. Ihre Abgeordneten in Paris erreichten nichts. In der Nacht zum 30. März 1947 begann der Aufstand im Osten der Insel. Frankreich schickte Truppen, auch aus dem Senegal und Nordafrika. Sie folterten, verbrannten Dörfer und warfen Gefangene lebend aus Flugzeugen. Wie viele starben, ist umstritten. Drei Abgeordnete kamen ins Gefängnis, obwohl sie vor Gewalt gewarnt hatten. Heute ist der 29. März ein Feiertag.",
+        "en": "Malagasy people had fought for France in the World War and now wanted to be free. Their members of parliament in Paris achieved nothing. On the night of 29 March 1947 the uprising began in the east of the island. France sent troops, also from Senegal and North Africa. They tortured, burned villages and threw prisoners alive from aircraft. How many died is disputed. Three members of parliament went to prison, although they had warned against violence. Today 29 March is a public holiday."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "MoramangaDenkmal.jpg",
+        "caption": {
+          "de": "Denkmal für den Aufstand in Moramanga.",
+          "en": "Memorial to the uprising in Moramanga."
+        },
+        "credit": "Torbenbrinker",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "MoramangaGrabGemälde2.jpg",
+        "caption": {
+          "de": "Gemälde am Friedhof der Opfer in Moramanga.",
+          "en": "Painting at the cemetery of the victims in Moramanga."
+        },
+        "credit": "Torbenbrinker",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 11000,
+        "high": 100000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Frankreich meldete 89.000 Tote, spätere Forscher halten das für zu hoch.",
+          "en": "France reported 89,000 dead, later researchers think that too high."
+        }
+      }
+    ]
+  }
+}

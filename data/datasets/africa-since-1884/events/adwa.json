@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:adwa",
+  "kind": "event.battle",
+  "title": {
+    "de": "Adua: Äthiopien schlägt Italien",
+    "en": "Adwa: Ethiopia defeats Italy"
+  },
+  "summary": {
+    "de": "Ein afrikanisches Heer besiegt eine Kolonialmacht. Äthiopien bleibt frei, und ein ganzer Kontinent hört davon.",
+    "en": "An African army defeats a colonial power. Ethiopia stays free, and a whole continent hears of it."
+  },
+  "time": "1896-03-01",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q302519",
+    "wikipedia": {
+      "de": "Schlacht von Adua",
+      "en": "Battle of Adwa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/ethiopia/15.htm",
+      "title": "Library of Congress, Country Studies: Ethiopia, “The Reign of Menelik II, 1889-1913”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/african-history-biographies/menelik-ii",
+      "title": "Encyclopedia.com: Menelik II"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/european-wars-empire-1803-1902",
+      "title": "Encyclopedia.com: European Wars of Empire (1803–1902)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa",
+      "title": "Wikipedia (en): Battle of Adwa",
+      "locator": "Battle; Aftermath; Casualties"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [38.97333333, 14.01888889],
+      "name": {
+        "de": "Adua, Äthiopien",
+        "en": "Adwa, Ethiopia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ethiopia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kaiser Menelik II. hatte das ganze Land zu den Waffen gerufen. Etwa 100.000 Menschen folgten ihm, viele mit modernen Gewehren. Kaiserin Taytu führte 3.000 eigene Schützen an. Italiens General Baratieri ließ nachts drei Kolonnen vorrücken, die einander in den Bergen verloren. Eine nach der anderen wurde geschlagen. Mehr als 6.000 Mann auf italienischer Seite fielen, auch viele Askari aus Eritrea. Italien musste Äthiopien als freies Land anerkennen. Eritrea behielt es.",
+        "en": "Emperor Menelik II had called the whole country to arms. About 100,000 people followed him, many with modern rifles. Empress Taytu led 3,000 riflemen of her own. Italy’s General Baratieri sent three columns forward by night, and they lost each other in the mountains. One after the other was beaten. More than 6,000 men fell on the Italian side, among them many askari from Eritrea. Italy had to recognise Ethiopia as a free country. It kept Eritrea."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Adoua 1.jpg",
+        "caption": {
+          "de": "Italiener in der Schlacht. Bild aus einer britischen Zeitung, 1896.",
+          "en": "Italians in the battle. Picture from a British newspaper, 1896."
+        },
+        "credit": "The Graphic",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Montagne nei dintorni di adua, sede della battaglia del 1896.jpg",
+        "caption": {
+          "de": "Die Berge bei Adua, wo gekämpft wurde.",
+          "en": "The mountains near Adwa where the battle was fought."
+        },
+        "credit": "Sailko",
+        "license": "CC BY 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Italian prisoners Ethiopia 1897 (cropped).jpg",
+        "caption": {
+          "de": "Italienische Kriegsgefangene in Harar warten auf die Heimkehr, März 1897.",
+          "en": "Italian prisoners of war in Harar wait to go home, March 1897."
+        },
+        "credit": "Charles Michel",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:italy",
+        "low": 6000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mit Askari aus Eritrea",
+          "en": "Including askari from Eritrea"
+        }
+      },
+      {
+        "measure": "captured",
+        "of": "state:italy",
+        "best": 3800,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:ethiopia",
+        "low": 4000,
+        "high": 7000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

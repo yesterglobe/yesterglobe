@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:march-from-the-green-mountains",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Aus den Grünen Bergen in die Lager",
+    "en": "From the Green Mountains to the camps"
+  },
+  "summary": {
+    "de": "Italiens Armee treibt Familien mit ihrem Vieh Hunderte Kilometer weit in die Wüste der Sirte. Wer zurückbleibt, wird erschossen.",
+    "en": "Italy’s army drives families with their animals for hundreds of kilometres into the desert of Sirte. Those who fall behind are shot."
+  },
+  "time": {
+    "start": "1930~",
+    "end": "1931~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Libyan_genocide_(1929–1934)",
+      "title": "Wikipedia (en): Libyan genocide (1929–1934)",
+      "locator": "Death marches"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Italian_concentration_camps_in_Libya",
+      "title": "Wikipedia (en): Italian concentration camps in Libya"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:italy",
+      "means": "person",
+      "path": [
+        {
+          "t": "1930-06",
+          "at": [21.6, 32.6],
+          "place": "Dschabal al-Achdar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Libyan_genocide_(1929–1934)",
+              "title": "Wikipedia (en): Libyan genocide (1929–1934)",
+              "locator": "Death marches"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1930-07",
+          "at": [20.83, 32.49],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1930-08",
+          "at": [20.25, 31.67],
+          "place": "Suluk",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_concentration_camps_in_Libya",
+              "title": "Wikipedia (en): Italian concentration camps in Libya"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1930-09",
+          "at": [20.1, 30.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1930-10",
+          "at": [19.2, 30.26],
+          "place": "El Agheila",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Italian_concentration_camps_in_Libya",
+              "title": "Wikipedia (en): Italian concentration camps in Libya"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:genocide-in-cyrenaica"
+      }
+    ]
+  }
+}

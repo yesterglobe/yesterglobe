@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:pioneer-column",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Zug der Siedler nach Simbabwe",
+    "en": "The settlers’ march to Zimbabwe"
+  },
+  "summary": {
+    "de": "Rhodes’ Gesellschaft schickt Siedler und Polizisten am Reich der Ndebele vorbei ins Land der Shona. Dort bauen sie Fort Salisbury, heute Harare.",
+    "en": "Rhodes’ company sends settlers and police past the kingdom of the Ndebele into the land of the Shona. There they build Fort Salisbury, today’s Harare."
+  },
+  "time": {
+    "start": "1890-06-28",
+    "end": "1890-09-12"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+      "title": "Wikipedia (en): Pioneer Column"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "person",
+      "path": [
+        {
+          "t": "1890-06-28",
+          "at": [27.75, -21.87],
+          "place": "Macloutsie",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+              "title": "Wikipedia (en): Pioneer Column"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1890-07-11",
+          "at": [29.2, -21.92],
+          "place": "Tuli",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+              "title": "Wikipedia (en): Pioneer Column"
+            }
+          ]
+        },
+        {
+          "t": "1890-08-10",
+          "at": [30.83, -20.07],
+          "place": "Fort Victoria",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+              "title": "Wikipedia (en): Pioneer Column"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1890-09-01",
+          "at": [30.9, -19.0],
+          "place": "Fort Charter",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+              "title": "Wikipedia (en): Pioneer Column"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1890-09-12",
+          "at": [31.05, -17.83],
+          "place": "Fort Salisbury",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+              "title": "Wikipedia (en): Pioneer Column"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:rhodes-takes-zimbabwe"
+      }
+    ]
+  }
+}

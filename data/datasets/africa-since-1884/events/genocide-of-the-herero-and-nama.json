@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:genocide-of-the-herero-and-nama",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord an den Herero und Nama",
+    "en": "The genocide of the Herero and Nama"
+  },
+  "summary": {
+    "de": "Deutsche Truppen treiben die Herero in die Wüste. Wer überlebt, kommt ins Lager. Etwa vier von fünf Herero und die Hälfte der Nama sterben.",
+    "en": "German troops drive the Herero into the desert. Those who survive are sent to camps. About four in five Herero and half of the Nama die."
+  },
+  "time": {
+    "start": "1904-01-12",
+    "end": "1908"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q312492",
+    "wikipedia": {
+      "de": "Völkermord an den Herero und Nama",
+      "en": "Herero and Nama genocide"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904",
+      "title": "Deutsches Historisches Museum, LeMO: Der Herero-Krieg 1904"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/335257/voelkermord-an-herero-und-nama-abkommen-zwischen-deutschland-und-namibia/",
+      "title": "Bundeszentrale für politische Bildung: Völkermord an Herero und Nama: Abkommen zwischen Deutschland und Namibia"
+    },
+    {
+      "url": "https://www.bpb.de/themen/kolonialismus-imperialismus/postkolonialismus-und-globalgeschichte/spuren-deutscher-kolonialgeschichte/579110/samuel-maharero/",
+      "title": "Bundeszentrale für politische Bildung: Samuel Maharero"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Herero_and_Nama_genocide",
+      "title": "Wikipedia (en): Herero and Nama genocide",
+      "locator": "Introduction; Herero uprising; Genocide; Concentration camps"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.2167, -20.4167],
+      "name": {
+        "de": "Waterberg, Namibia",
+        "en": "Waterberg, Namibia"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:herero",
+        "role": "victim"
+      },
+      {
+        "actor": "people:nama",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Siedler hatten den Herero immer mehr Land und Vieh genommen. Im Januar 1904 erhoben sie sich unter Samuel Maharero. General Lothar von Trotha umstellte sie im August am Waterberg und trieb sie in die Omaheke-Wüste. Soldaten bewachten die Brunnen. Am 2. Oktober kündigte er an, jeden Herero im Land erschießen zu lassen. Bald traf es auch die Nama. Tausende verdursteten, die Gefangenen mussten in Konzentrationslagern arbeiten, jeder zweite starb. Erst 2021 nannte die Bundesregierung das einen Völkermord.",
+        "en": "Settlers had taken more and more land and cattle from the Herero. In January 1904 they rose up under Samuel Maharero. In August General Lothar von Trotha surrounded them at the Waterberg and drove them into the Omaheke desert. Soldiers guarded the wells. On 2 October he announced that he would have every Herero in the country shot. Soon the Nama were hit as well. Thousands died of thirst, the prisoners had to work in concentration camps, and every second one died. Only in 2021 did the German government call this genocide."
+      },
+      "note": {
+        "de": "Viele Nachkommen lehnen das Abkommen von 2021 ab. Sie saßen nicht mit am Tisch.",
+        "en": "Many descendants reject the agreement of 2021. They did not sit at the table."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Herero and Nama prisoners.jpg",
+        "caption": {
+          "de": "Gefangene Herero und Nama in Ketten.",
+          "en": "Captured Herero and Nama in chains."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Plateau Waterberg.jpg",
+        "caption": {
+          "de": "Der Waterberg in Namibia.",
+          "en": "The Waterberg in Namibia."
+        },
+        "credit": "Harald Süpfle",
+        "license": "CC BY-SA 2.5"
+      },
+      {
+        "type": "image",
+        "commons": "Friedhof Columbiadamm - 11.jpg",
+        "caption": {
+          "de": "Der „Herero-Stein“ in Berlin ehrt deutsche Soldaten. Die Platte davor erinnert erst seit 2009 an die Opfer.",
+          "en": "The “Herero Stone” in Berlin honours German soldiers. The plate in front of it has recalled the victims only since 2009."
+        },
+        "credit": "Aschroet",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:herero",
+        "low": 40000,
+        "high": 80000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "people:nama",
+        "best": 10000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

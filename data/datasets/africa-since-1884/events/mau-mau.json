@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:mau-mau",
+  "kind": "event.war",
+  "title": {
+    "de": "Mau-Mau: Krieg um Land in Kenia",
+    "en": "Mau Mau: a war over land in Kenya"
+  },
+  "summary": {
+    "de": "Kikuyu kämpfen um ihren Boden. Großbritannien sperrt mehr als eine Million Menschen in bewachte Dörfer.",
+    "en": "Kikuyu fight for their soil. Britain locks more than a million people into guarded villages."
+  },
+  "time": {
+    "start": "1952-10-20",
+    "end": "1960-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q476855",
+    "wikipedia": {
+      "de": "Mau-Mau-Krieg",
+      "en": "Mau Mau rebellion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims",
+      "title": "GOV.UK: Statement to Parliament on settlement of Mau Mau claims - GOV.UK"
+    },
+    {
+      "url": "https://sahistory.org.za/article/mau-mau-uprising",
+      "title": "South African History Online: The Mau Mau Uprising"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion",
+      "title": "Wikipedia (en): Mau Mau rebellion",
+      "locator": "Introduction; Detention programme; Hola massacre; Deaths"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.95, -0.4167],
+      "name": {
+        "de": "Nyeri, Kenia",
+        "en": "Nyeri, Kenya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:kikuyu",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Weiße Siedler besaßen das beste Hochland. Kämpfer schworen in den Wäldern einen Eid. Sie töteten Siedler, aber viel öfter Kikuyu, die zu den Briten hielten. Die Regierung rief den Notstand aus. In den Lagern wurden Gefangene geschlagen und gefoltert, in Hola erschlugen Wachen 1959 elf Männer. Mehr als tausend Menschen wurden gehängt. Mindestens 11.000 Menschen starben. 2013 bedauerte London die Folter und zahlte 5.228 Überlebenden Geld.",
+        "en": "White settlers owned the best highlands. In the forests fighters swore an oath. They killed settlers, but far more often Kikuyu who sided with the British. The government declared an emergency. In the camps prisoners were beaten and tortured, and at Hola in 1959 guards beat eleven men to death. More than a thousand people were hanged. At least 11,000 people died. In 2013 London regretted the torture and paid money to 5,228 survivors."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KAR Mau Mau.jpg",
+        "caption": {
+          "de": "Afrikanische Soldaten der Briten in Kenia, zwischen 1952 und 1956.",
+          "en": "African soldiers of the British in Kenya, between 1952 and 1956."
+        },
+        "credit": "Ministry of Defence, UK",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 11000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Manche Schätzungen liegen viel höher.",
+          "en": "Some estimates are much higher."
+        }
+      }
+    ]
+  }
+}

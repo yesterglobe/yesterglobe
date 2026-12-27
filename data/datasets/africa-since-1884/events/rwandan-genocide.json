@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:rwandan-genocide",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Völkermord in Ruanda",
+    "en": "Genocide in Rwanda"
+  },
+  "summary": {
+    "de": "In hundert Tagen ermorden Hutu-Extremisten Hunderttausende Tutsi. Nachbarn töten Nachbarn, und die Welt greift nicht ein.",
+    "en": "In a hundred days Hutu extremists murder hundreds of thousands of Tutsi. Neighbours kill neighbours, and the world does not step in."
+  },
+  "time": {
+    "start": "1994-04-07",
+    "end": "1994-07-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q131297",
+    "wikipedia": {
+      "de": "Völkermord in Ruanda",
+      "en": "Rwandan genocide"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.un.org/en/preventgenocide/rwanda/backgrounders.shtml",
+      "title": "United Nations: Outreach Programme on the 1994 Genocide against the Tutsi in Rwanda and the United Nations"
+    },
+    {
+      "url": "https://www.un.org/en/preventgenocide/rwanda/historical-background.shtml",
+      "title": "United Nations: Outreach Programme on the 1994 Genocide against the Tutsi in Rwanda and the United Nations"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rwandan_genocide",
+      "title": "Wikipedia (en): Rwandan genocide"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.115, -1.9525],
+      "name": {
+        "de": "Kigali, Ruanda",
+        "en": "Kigali, Rwanda"
+      },
+      "radiusKm": 90
+    },
+    "parties": [
+      {
+        "actor": "state:rwanda",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 6. April 1994 wurde das Flugzeug des Präsidenten abgeschossen. In derselben Nacht begannen Armee und Milizen zu morden. Listen und Macheten lagen schon bereit. Das Radio nannte die Tutsi „Kakerlaken“. An Straßensperren entschied der Ausweis über Leben und Tod. Menschen flohen in Kirchen und wurden dort umgebracht. Etwa 250.000 Frauen wurden vergewaltigt. Die UNO hatte Soldaten im Land, aber sie durften nicht eingreifen. Erst als die Rebellen der RPF siegten, endete das Morden.",
+        "en": "On 6 April 1994 the president’s plane was shot down. That same night army and militias began to murder. Lists and machetes were already prepared. The radio called the Tutsi “cockroaches”. At roadblocks the identity card decided over life and death. People fled into churches and were killed there. About 250,000 women were raped. The UN had soldiers in the country, but they were not allowed to intervene. The killing only ended when the rebels of the RPF won."
+      },
+      "note": {
+        "de": "Die Täter sprachen von „Arbeit“, wenn sie Mord meinten.",
+        "en": "The perpetrators said “work” when they meant murder."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bouquets on Mass Grave - Catholic Church Memorial - Nyamata - Rwanda.jpg",
+        "caption": {
+          "de": "Blumen auf einem Massengrab an der Kirche von Nyamata, 2012.",
+          "en": "Flowers on a mass grave at the church of Nyamata, 2012."
+        },
+        "credit": "Adam Jones",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Gacaca trial 2.jpg",
+        "caption": {
+          "de": "Ein Gericht der Dorfgemeinschaft, 2006.",
+          "en": "A village court, 2006."
+        },
+        "credit": "Scott Chacon",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 500000,
+        "high": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vor allem Tutsi, auch Hutu, die sich widersetzten. Die UNO nennt über 800.000 bis zu einer Million, manche Forscher weniger.",
+          "en": "Mostly Tutsi, also Hutu who resisted. The UN gives more than 800,000 up to one million, some researchers fewer."
+        }
+      }
+    ]
+  }
+}

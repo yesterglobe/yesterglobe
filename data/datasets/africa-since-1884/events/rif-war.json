@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:rif-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Republik im Rif",
+    "en": "The republic in the Rif"
+  },
+  "summary": {
+    "de": "Berber besiegen in Marokko ein spanisches Heer und gründen einen eigenen Staat. Zwei Kolonialmächte und Giftgas beenden ihn.",
+    "en": "In Morocco Berbers defeat a Spanish army and found a state of their own. Two colonial powers and poison gas put an end to it."
+  },
+  "time": {
+    "start": "1921-07-22",
+    "end": "1926-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q766437",
+    "wikipedia": {
+      "de": "Rifkrieg (1921–1926)",
+      "en": "Rif War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://journals.openedition.org/conflits/18827",
+      "title": "OpenEdition Journals: L’utilisation des armes chimiques pendant la guerre du Rif (Cultures & Conflits)"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mohamed-ben-abd-el-krim-el-khatabi",
+      "title": "Encyclopedia.com: Mohamed ben Abd el-Krim el-Khatabi"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/rif-war",
+      "title": "Encyclopedia.com: Rif War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rif_War",
+      "title": "Wikipedia (en): Rif War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Annual",
+      "title": "Wikipedia (en): Battle of Annual"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.5833, 35.1333],
+      "name": {
+        "de": "Annual, Marokko",
+        "en": "Annual, Morocco"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:rif-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bei Annual brach Spaniens Front an einem Tag zusammen. Mehr als 13.000 Tote meldete man später dem Parlament in Madrid. Abd el-Krim, ein Richter, der auch für eine spanische Zeitung geschrieben hatte, gründete die Rif-Republik. Spanien warf Bomben mit Senfgas auf Dörfer, Märkte und Flüsse. Frankreich schickte bis zu 160.000 Mann unter Marschall Pétain. 1926 ergab sich Abd el-Krim und wurde nach Réunion verbannt. Bis heute hat Spanien das Gas nicht offiziell zugegeben.",
+        "en": "At Annual Spain’s front collapsed in a day. More than 13,000 dead were later reported to the parliament in Madrid. Abd el-Krim, a judge who had also written for a Spanish newspaper, founded the Rif Republic. Spain dropped bombs with mustard gas on villages, markets and rivers. France sent up to 160,000 men under Marshal Pétain. In 1926 Abd el-Krim surrendered and was banished to Réunion. To this day Spain has not officially admitted the gas."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Guerriers d'Abd-el-Krim, dans le Rif oriental - btv1b53213102c.jpg",
+        "caption": {
+          "de": "Kämpfer Abd el-Krims im östlichen Rif, 1922.",
+          "en": "Fighters of Abd el-Krim in the eastern Rif, 1922."
+        },
+        "credit": "Agence Rol",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Desembarco de Alhucemas, por José Moreno Carbonero.jpg",
+        "caption": {
+          "de": "Die Landung bei Al Hoceima 1925. Spanisches Gemälde von 1929.",
+          "en": "The landing at Al Hoceima in 1925. Spanish painting of 1929."
+        },
+        "credit": "José Moreno Carbonero",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:spain",
+        "best": 13192,
+        "confidence": "approximate",
+        "note": {
+          "de": "Annual, mit marokkanischen Soldaten in Spaniens Dienst",
+          "en": "Annual, including Moroccan soldiers in Spanish service"
+        }
+      }
+    ]
+  }
+}

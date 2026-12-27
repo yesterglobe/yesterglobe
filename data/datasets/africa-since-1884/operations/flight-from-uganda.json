@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:flight-from-uganda",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Aus Uganda in ein fremdes Zuhause",
+    "en": "From Uganda to a strange home"
+  },
+  "summary": {
+    "de": "Mehr als 27.000 vertriebene Asiaten gehen nach Großbritannien. Ihre Häuser, Läden und fast ihr ganzes Geld müssen sie zurücklassen.",
+    "en": "More than 27,000 expelled Asians go to Britain. They have to leave behind their houses, their shops and almost all of their money."
+  },
+  "time": {
+    "start": "1972-09~",
+    "end": "1972-11-08"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda",
+      "title": "Wikipedia (en): Expulsion of Asians from Uganda"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "air",
+      "path": [
+        {
+          "t": "1972-09-18T00:00Z",
+          "at": [32.44, 0.04],
+          "place": "Entebbe",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda",
+              "title": "Wikipedia (en): Expulsion of Asians from Uganda"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1972-09-18T04:00Z",
+          "at": [22.0, 24.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1972-09-18T09:00Z",
+          "at": [0.24, 51.89],
+          "place": "London",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Asians_from_Uganda",
+              "title": "Wikipedia (en): Expulsion of Asians from Uganda"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:asians-expelled-from-uganda"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:sudan-war-2023",
+  "kind": "event.war",
+  "title": {
+    "de": "Zwei Generäle zerstören den Sudan",
+    "en": "Two generals destroy Sudan"
+  },
+  "summary": {
+    "de": "Armee und RSF haben gemeinsam geputscht, nun kämpfen sie um die Macht. Über 14 Millionen Menschen fliehen.",
+    "en": "The army and the RSF staged a coup together, now they fight for power. More than 14 million people flee."
+  },
+  "time": {
+    "start": "2023-04-15",
+    "end": null
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q117716414",
+    "wikipedia": {
+      "de": "Krieg im Sudan (seit 2023)",
+      "en": "Sudanese civil war (2023–present)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2026/02/1166997",
+      "title": "UN News: Sudan: ‘Hallmarks of genocide’ found in El Fasher"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023–present)",
+      "title": "Wikipedia (en): Sudanese civil war (2023–present)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.5, 15.6],
+      "name": {
+        "de": "Khartum, Sudan",
+        "en": "Khartoum, Sudan"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:sudan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "General Burhan führt die Armee, Mohammed Hamdan Daglo, genannt Hemeti, die RSF. Am 15. April 2023 begannen sie mitten in Khartum zu schießen. Die Kämpfe zerstörten die Hauptstadt und griffen auf das ganze Land über. Beide Seiten beschießen Märkte und Wohnviertel. In mehreren Gebieten herrscht Hungersnot. Vier Millionen Kinder sind stark unterernährt. Andere Staaten mischen sich ein und liefern Waffen. Es ist eine der größten Fluchtbewegungen der jüngeren Geschichte.",
+        "en": "General Burhan leads the army, Mohamed Hamdan Dagalo, known as Hemedti, the RSF. On 15 April 2023 they began to shoot in the middle of Khartoum. The fighting destroyed the capital and spread to the whole country. Both sides fire on markets and homes. In several areas there is famine. Four million children are acutely malnourished. Other states interfere and supply weapons. It is one of the largest movements of refugees in recent history."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Confluence of Nile (Khartoum) 001 (cropped).jpg",
+        "caption": {
+          "de": "Khartum vor dem Krieg: der Zusammenfluss von Weißem und Blauem Nil, 2010.",
+          "en": "Khartoum before the war: where the White and the Blue Nile meet, 2010."
+        },
+        "credit": "Petr Adam Dohnálek",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 14000000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "low": 61000,
+        "high": 150000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen gehen weit auseinander, niemand kann zählen.",
+          "en": "Estimates differ widely, nobody is able to count."
+        }
+      }
+    ]
+  }
+}

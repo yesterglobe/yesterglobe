@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:anglo-zanzibar-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Ein Krieg von 38 Minuten",
+    "en": "A war of 38 minutes"
+  },
+  "summary": {
+    "de": "Um neun Uhr beginnen britische Schiffe zu schießen. Vor zehn ist der Palast des Sultans eine Ruine.",
+    "en": "At nine o’clock British ships open fire. Before ten the sultan’s palace is a ruin."
+  },
+  "time": "1896-08-27",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q170850",
+    "wikipedia": {
+      "de": "Britisch-Sansibarischer Krieg",
+      "en": "Anglo-Zanzibar War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+      "title": "Wikipedia (en): Anglo-Zanzibar War",
+      "locator": "War; Aftermath"
+    },
+    {
+      "url": "https://www.bpb.de/themen/kolonialismus-imperialismus/postkolonialismus-und-globalgeschichte/spuren-deutscher-kolonialgeschichte/571519/geschichte-der-deutschen-kolonialherrschaft-in-ostafrika/",
+      "title": "Bundeszentrale für politische Bildung: Geschichte der deutschen Kolonialherrschaft in Ostafrika"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.19, -6.16],
+      "name": {
+        "de": "Sansibar",
+        "en": "Zanzibar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:zanzibar",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Sultan war plötzlich gestorben. Sein Verwandter Khalid zog in den Palast, ohne die Briten zu fragen, die sich dieses Recht gesichert hatten. Sie stellten eine Frist. Als sie ablief, schossen ihre Schiffe auf den Palast, in dem sich fast 3.000 Menschen verschanzt hatten. Etwa 500 wurden getötet oder verletzt, auf britischer Seite ein Matrose. Khalid floh ins deutsche Konsulat. Der neue Sultan tat, was London wollte. Wenige Monate später schaffte er die Sklaverei ab.",
+        "en": "The sultan had died suddenly. His relative Khalid moved into the palace without asking the British, who had secured that right for themselves. They set a deadline. When it passed, their ships fired on the palace, where almost 3,000 people had dug in. About 500 were killed or wounded, on the British side one sailor. Khalid fled to the German consulate. The new sultan did what London wanted. A few months later he abolished slavery."
+      },
+      "note": {
+        "de": "Andere zählen 40 oder 45 Minuten.",
+        "en": "Others count 40 or 45 minutes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "AngloZanzibarWar.jpg",
+        "caption": {
+          "de": "Der zerstörte Palast nach dem Beschuss.",
+          "en": "The destroyed palace after the shelling."
+        },
+        "credit": "Richard Dorsey Mohun",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bombardement de Zanzibar.jpg",
+        "caption": {
+          "de": "Der Beschuss in einer britischen Zeitung von 1896.",
+          "en": "The shelling in a British newspaper of 1896."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "of": "state:zanzibar",
+        "best": 500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verletzte",
+          "en": "Killed and wounded"
+        }
+      }
+    ]
+  }
+}

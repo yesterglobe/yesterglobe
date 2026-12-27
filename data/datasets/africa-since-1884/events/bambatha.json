@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:bambatha",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Bambatha und die Kopfsteuer",
+    "en": "Bambatha and the poll tax"
+  },
+  "summary": {
+    "de": "Ein Pfund Steuer für jeden Mann: Damit will Natal die Zulu in die Arbeit für Weiße zwingen. Einige greifen zu den Waffen.",
+    "en": "A tax of one pound on every man: this is how Natal wants to force the Zulu to work for whites. Some take up arms."
+  },
+  "time": {
+    "start": "1906-04-03",
+    "end": "1906-07-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3274751",
+    "wikipedia": {
+      "en": "Bambatha Rebellion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bambatha_Rebellion",
+      "title": "Wikipedia (en): Bambatha Rebellion"
+    },
+    {
+      "url": "https://sahistory.org.za/article/bambatha-rebellion-1906",
+      "title": "South African History Online: Bambatha Rebellion 1906"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.72, -28.72],
+      "name": {
+        "de": "Mome-Schlucht, Südafrika",
+        "en": "Mome Gorge, South Africa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:zulu",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Häuptling Bambatha wurde abgesetzt, weil man ihn für einen Aufrührer hielt. Er floh in die Wälder und führte einen Kleinkrieg. Am 10. Juni umstellten die Truppen seine Leute in einer Schlucht. Danach durchkämmten sie noch monatelang das Land. Insgesamt starben 3.000 bis 4.000 Zulu, aber nur 36 Soldaten. 7.000 Menschen kamen ins Gefängnis, 4.000 wurden ausgepeitscht. Auf britischer Seite trugen indische Helfer Verwundete, angeführt von einem jungen Anwalt: Mohandas Gandhi.",
+        "en": "Chief Bambatha was deposed because he was thought to be a rebel. He fled into the forests and waged a guerrilla war. On 10 June the troops surrounded his people in a gorge. Afterwards they combed the country for months. In all 3,000 to 4,000 Zulu died, but only 36 soldiers. 7,000 people went to prison, 4,000 were flogged. On the British side Indian helpers carried the wounded, led by a young lawyer: Mohandas Gandhi."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bambatha and helper.png",
+        "caption": {
+          "de": "Bambatha (rechts) mit einem Begleiter, um 1906.",
+          "en": "Bambatha (right) with a companion, around 1906."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:zulu",
+        "low": 3000,
+        "high": 4000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "killed",
+        "of": "state:united-kingdom",
+        "best": 36,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten der Kolonie",
+          "en": "Soldiers of the colony"
+        }
+      }
+    ]
+  }
+}

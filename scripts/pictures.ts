@@ -263,6 +263,12 @@ const AFRICA: Scene = {
   zoom: 2.3,
   paths: true,
 };
+/** The autumn of 1960, when seventeen new states stood on the map. */
+const AFRICA_1960: Scene = {
+  t: fromCivil(1960, 11, 28),
+  center: [17, 3],
+  zoom: 2.35,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -314,6 +320,11 @@ const STORIES = {
     scene: AFRICA,
     de: ['Afrika vor der Kolonialzeit', '3100 v. Chr. – 1884'],
     en: ['Africa before colonial rule', '3100 BCE – 1884'],
+  },
+  'africa-conquest-and-freedom': {
+    scene: AFRICA_1960,
+    de: ['Afrika: Eroberung und Freiheit', '1884–2025'],
+    en: ['Africa: conquest and freedom', '1884–2025'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -515,6 +526,11 @@ function cards(): Map<string, Card> {
     scene: AFRICA,
     title: l === 'de' ? 'Afrika bis 1884' : 'Africa until 1884',
     line: l === 'de' ? 'Reiche, Handel und Widerstand' : 'Kingdoms, trade and resistance',
+  }));
+  both('topic-africa-since-1884', (l) => ({
+    scene: AFRICA_1960,
+    title: l === 'de' ? 'Afrika seit 1884' : 'Africa since 1884',
+    line: l === 'de' ? 'Eroberung, Widerstand, Freiheit' : 'Conquest, resistance, freedom',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:south-sudan-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Südsudan: Krieg nach zwei Jahren",
+    "en": "South Sudan: war after two years"
+  },
+  "summary": {
+    "de": "Der Präsident und sein Stellvertreter lassen ihre Völker gegeneinander kämpfen. Etwa 400.000 Menschen sterben.",
+    "en": "The president and his deputy let their peoples fight each other. About 400,000 people die."
+  },
+  "time": {
+    "start": "2013-12-15",
+    "end": "2020-02-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15353665",
+    "wikipedia": {
+      "de": "Bürgerkrieg im Südsudan 2013 bis 2018",
+      "en": "South Sudanese Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://peacekeeping.un.org/en/news/crisis-in-south-sudan-the-time-for-action-is-now-because-the-alternative-is-too",
+      "title": "United Nations Peacekeeping: Crisis in South Sudan: “The time for action is now because the alternative is too terrible to contemplate” says Head of country’s UN peacekeeping mission"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/South_Sudanese_Civil_War",
+      "title": "Wikipedia (en): South Sudanese Civil War"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/South_Sudan",
+      "title": "Wikipedia (en): South Sudan"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.5608, 6.2125],
+      "name": {
+        "de": "Bor, Südsudan",
+        "en": "Bor, South Sudan"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:south-sudan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Präsident Salva Kiir ist Dinka, sein Vize Riek Machar Nuer. Als Kiir ihn einen Putschisten nannte, schossen Soldaten in Juba auf Soldaten, dann gingen sie von Haus zu Haus und ermordeten Nuer. Bald rächten sich andere an Dinka. Die Kämpfe trafen auch die besten Äcker des Landes, Millionen hungerten. Vier Millionen Menschen flohen. 2020 bildeten die beiden Gegner wieder eine Regierung. Eine Wahl wurde immer wieder verschoben, und seit 2025 wird wieder mehr gekämpft.",
+        "en": "President Salva Kiir is Dinka, his deputy Riek Machar is Nuer. When Kiir accused him of a coup, soldiers in Juba shot at soldiers, then they went from house to house and murdered Nuer. Soon others took revenge on Dinka. The fighting hit the best farmland of the country too, and millions went hungry. Four million people fled. In 2020 the two opponents formed a government again. An election was put off again and again, and since 2025 fighting has increased once more."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nyakuer Rambang and son Wiyual Makuach fled conflict in Nassir, Upper Nile State, now living in Kule Refugee Camp, Gambella, Ethiopia (14950287898).jpg",
+        "caption": {
+          "de": "Nyakuer Rambang floh mit ihrem Sohn. Drei andere Söhne hat sie verloren. August 2014.",
+          "en": "Nyakuer Rambang fled with her son. She has lost three other sons. August 2014."
+        },
+        "credit": "Oxfam East Africa",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 400000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung bis April 2018.",
+          "en": "Estimate until April 2018."
+        }
+      }
+    ]
+  }
+}

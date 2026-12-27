@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:camps-of-the-boer-war",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Lager für Frauen und Kinder",
+    "en": "Camps for women and children"
+  },
+  "summary": {
+    "de": "Um den Krieg zu gewinnen, sperrt das britische Heer Familien in Zelte. Zehntausende sterben, die meisten sind Kinder.",
+    "en": "To win the war, the British army locks families up in tents. Tens of thousands die, most of them children."
+  },
+  "time": {
+    "start": "1900-09",
+    "end": "1902-05-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q55137114",
+    "wikipedia": {
+      "en": "Second Boer War concentration camps"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sahistory.org.za/article/women-and-children-white-concentration-camps-during-anglo-boer-war-1900-1902",
+      "title": "South African History Online: Women and Children in White Concentration Camps during the Anglo-Boer War, 1900-1902"
+    },
+    {
+      "url": "https://sahistory.org.za/article/black-concentration-camps-during-anglo-boer-war-2-1900-1902",
+      "title": "South African History Online: Black Concentration Camps during the Anglo-Boer War 2, 1900-1902"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+      "title": "Wikipedia (en): Second Boer War concentration camps"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.2, -29.15],
+      "name": {
+        "de": "Bloemfontein, Südafrika",
+        "en": "Bloemfontein, South Africa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:boers",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Wer nach dem Niederbrennen der Farmen kein Dach mehr hatte, kam in ein Lager. Es gab wenig Essen, schlechtes Wasser und kaum Ärzte. Masern und Typhus töteten vor allem Kinder. 27.927 weiße Tote wurden gezählt, 24.074 davon jünger als sechzehn. In eigenen Lagern starben auch mindestens 14.000 Schwarze, wahrscheinlich über 20.000. Emily Hobhouse sah die Zelte und klagte in London an. Über die Lager der Schwarzen sprach lange fast niemand.",
+        "en": "Those who had no roof left after the burning of the farms were taken to a camp. There was little food, bad water and hardly a doctor. Measles and typhoid killed above all children. 27,927 white dead were counted, 24,074 of them under sixteen. In separate camps at least 14,000 Black people died as well, probably more than 20,000. Emily Hobhouse saw the tents and spoke out in London. For a long time almost nobody talked about the camps for Black people."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Boercamp1.jpg",
+        "caption": {
+          "de": "Frauen und Kinder der Buren in einem britischen Lager, um 1901.",
+          "en": "Boer women and children in a British camp, around 1901."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bonkerspruit, c.1901. (22472262974).jpg",
+        "caption": {
+          "de": "Menschen in einem Lager für Schwarze bei Mafeking, um 1901.",
+          "en": "People in a camp for Black people near Mafeking, around 1901."
+        },
+        "credit": "LSE Library",
+        "license": "No restrictions"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:boers",
+        "best": 27927
+      },
+      {
+        "measure": "killed",
+        "low": 14154,
+        "high": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schwarze Gefangene",
+          "en": "Black prisoners"
+        }
+      }
+    ]
+  }
+}

@@ -4,12 +4,11 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Africa since 1884**: until the conference in Berlin the continent has a history of its own here. What comes next
-      is missing: the conquest and the resistance to it, the crimes in the Congo and in Namibia, life under colonial
-      rule, independence and the time since. Before 1884 most states have no borders on the map, because no free
-      source has drawn them. Whoever knows one can help most here
 - [ ] **Asia**: from the first cities on the Indus and in China to our time. So far there are only milestones, the war in
       the Pacific and imported events
+- [ ] **Borders of Africa**: before 1884 most states have no borders on the map, because no free source has drawn them.
+      Since then the days of independence are exact, but the source leaves gaps: the Congo from 1885 to 1889, Western
+      Sahara since 1976, the Italian part of Somalia after 1950. Whoever knows a free map can help most here
 - [ ] **More staged scenes**: the night in which the Berlin Wall fell can be seen from close by, crossing by crossing,
       one can fly along with Apollo 11, the Titanic sinks by the clock on board, and the cholera goes through Soho house
       by house. That was the second place for `x-scene`. What both share can become part of the format, `x-voyage` and
@@ -20,7 +19,7 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Better sources for our own events**: since December 2026 all 1,786 name at least one source besides Wikipedia.
+- [ ] **Better sources for our own events**: since December 2026 all 1,964 name at least one source besides Wikipedia.
       Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 

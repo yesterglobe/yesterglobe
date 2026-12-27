@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:congo-crisis",
+  "kind": "event.war",
+  "title": {
+    "de": "Fünf Jahre Chaos im Kongo",
+    "en": "Five years of chaos in the Congo"
+  },
+  "summary": {
+    "de": "Provinzen spalten sich ab, Söldner kommen, Großmächte mischen mit. Am Ende steht ein Diktator: Mobutu.",
+    "en": "Provinces break away, mercenaries come, great powers interfere. At the end stands a dictator: Mobutu."
+  },
+  "time": {
+    "start": "1960-07-05",
+    "end": "1965-11-24"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1773926",
+    "wikipedia": {
+      "de": "Kongo-Krise",
+      "en": "Congo Crisis"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://history.state.gov/milestones/1961-1968/congo-decolonization",
+      "title": "U.S. Department of State, Office of the Historian: The Congo, Decolonization, and the Cold War, 1960–1965"
+    },
+    {
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/mobutu-joseph",
+      "title": "Encyclopedia.com: Mobutu, Joseph"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Congo_Crisis",
+      "title": "Wikipedia (en): Congo Crisis"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.2, 0.5167],
+      "name": {
+        "de": "Kisangani, DR Kongo",
+        "en": "Kisangani, DR Congo"
+      },
+      "radiusKm": 700
+    },
+    "parties": [
+      {
+        "actor": "state:dr-congo",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Belgien stützte die reiche Provinz Katanga, als sie sich lossagte. Die UNO schickte Soldaten, die Sowjetunion und die USA halfen verschiedenen Seiten. 1964 eroberten Anhänger Lumumbas den Osten und machten Kisangani zu ihrer Hauptstadt. Belgien und die USA griffen dort ein und besiegten sie. Etwa 100.000 Menschen starben. 1965 nahm sich Mobutu die Macht und behielt sie 32 Jahre.",
+        "en": "Belgium backed the rich province of Katanga when it broke away. The UN sent soldiers, the Soviet Union and the United States helped different sides. In 1964 followers of Lumumba conquered the east and made Kisangani their capital. Belgium and the United States intervened there and defeated them. About 100,000 people died. In 1965 Mobutu seized power and kept it for 32 years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "UN Baluba camp.jpg",
+        "caption": {
+          "de": "Lager der UNO für Baluba bei Élisabethville, 1962.",
+          "en": "UN camp for Baluba people near Élisabethville, 1962."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 100000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

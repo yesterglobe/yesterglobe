@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:yaa-asantewaa-into-exile",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Yaa Asantewaa wird verbannt",
+    "en": "Yaa Asantewaa is banished"
+  },
+  "summary": {
+    "de": "Die Briten bringen die Anführerin des Aufstands auf die Seychellen, wo schon ihr König gefangen ist. Sie stirbt dort 1921.",
+    "en": "The British take the leader of the uprising to the Seychelles, where her king is already a prisoner. She dies there in 1921."
+  },
+  "time": {
+    "start": "1901~",
+    "end": "1921"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+      "title": "Wikipedia (en): War of the Golden Stool"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Prempeh_I",
+      "title": "Wikipedia (en): Prempeh I"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1901-05",
+          "at": [-1.47, 6.72],
+          "place": "Ejisu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+              "title": "Wikipedia (en): War of the Golden Stool"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1901-05-20",
+          "at": [-1.35, 5.08],
+          "place": "Elmina",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1901-06-05",
+          "at": [6.0, -10.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1901-06-15",
+          "at": [17.0, -34.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1901-06-25",
+          "at": [34.0, -31.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1901-07-05",
+          "at": [45.5, -11.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1901-07-12",
+          "at": [55.45, -4.62],
+          "place": "Seychellen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+              "title": "Wikipedia (en): War of the Golden Stool"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1921",
+          "at": [55.45, -4.62],
+          "place": "Seychellen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/War_of_the_Golden_Stool",
+              "title": "Wikipedia (en): War of the Golden Stool"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:yaa-asantewaa"
+      }
+    ]
+  }
+}

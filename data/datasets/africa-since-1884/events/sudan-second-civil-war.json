@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:sudan-second-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Sudan: Zwei Jahrzehnte Krieg",
+    "en": "Sudan: two decades of war"
+  },
+  "summary": {
+    "de": "Der Präsident will islamisches Recht für alle, auch für den christlichen Süden. Etwa zwei Millionen Menschen sterben.",
+    "en": "The president wants Islamic law for everyone, also for the Christian south. About two million people die."
+  },
+  "time": {
+    "start": "1983-05",
+    "end": "2005-01-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q842380",
+    "wikipedia": {
+      "en": "Second Sudanese Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Sudanese_Civil_War",
+      "title": "Wikipedia (en): Second Sudanese Civil War"
+    },
+    {
+      "url": "https://www.cfr.org/backgrounders/sudan-john-garangs-death",
+      "title": "Council on Foreign Relations: Sudan: John Garang’s Death"
+    },
+    {
+      "url": "https://www.hrw.org/legacy/backgrounder/africa/sudan0306/2.htm",
+      "title": "Human Rights Watch: The Impact of the Comprehensive Peace Agreement: Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.5608, 6.2125],
+      "name": {
+        "de": "Bor, heute Südsudan",
+        "en": "Bor, now South Sudan"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:sudan",
+        "role": "participant"
+      },
+      {
+        "actor": "state:south-sudan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der erste Krieg zwischen Nord und Süd war 1972 zu Ende gegangen. Der Süden durfte sich selbst verwalten. Dann fand man dort Öl. 1983 nahm Präsident Nimeiri dem Süden seine Rechte. In Bor meuterten Soldaten, ihr Anführer wurde John Garang. Dörfer wurden zerstört, viele Menschen verhungerten, vier Millionen mussten fliehen. Der Vertrag von 2005 versprach dem Süden eine Abstimmung über die eigene Freiheit.",
+        "en": "The first war between north and south had ended in 1972. The south was allowed to run its own affairs. Then oil was found there. In 1983 President Nimeiry took away the rights of the south. In Bor soldiers mutinied, and John Garang became their leader. Villages were destroyed, many people starved, and four million had to flee. The treaty of 2005 promised the south a vote on its own freedom."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Operation Lifeline Sudan.jpg",
+        "caption": {
+          "de": "Flugzeuge der Hilfsaktion „Lifeline Sudan“ in Lokichoggio, Kenia.",
+          "en": "Planes of the aid operation “Lifeline Sudan” in Lokichoggio, Kenya."
+        },
+        "credit": "Kai Breker",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2000000,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "best": 4000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

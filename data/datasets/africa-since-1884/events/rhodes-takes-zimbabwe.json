@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:rhodes-takes-zimbabwe",
+  "kind": "event.war",
+  "title": {
+    "de": "Rhodes lässt Simbabwe besetzen",
+    "en": "Rhodes has Zimbabwe occupied"
+  },
+  "summary": {
+    "de": "Eine Firma mit eigener Armee zieht ins Land der Schona und Ndebele. Am Ende trägt es den Namen ihres Chefs: Rhodesien.",
+    "en": "A company with its own army moves into the land of the Shona and Ndebele. In the end it bears its boss’s name: Rhodesia."
+  },
+  "time": {
+    "start": "1890-09-12",
+    "end": "1894-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16932845",
+    "wikipedia": {
+      "en": "Pioneer Column"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://sahistory.org.za/place/zimbabwe",
+      "title": "South African History Online: Zimbabwe"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pioneer_Column",
+      "title": "Wikipedia (en): Pioneer Column"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Matabele_War",
+      "title": "Wikipedia (en): First Matabele War",
+      "locator": "Outbreak of war; Company offensives"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.05, -17.83],
+      "name": {
+        "de": "Harare, damals Fort Salisbury",
+        "en": "Harare, then Fort Salisbury"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:ndebele",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Cecil Rhodes war durch Diamanten reich geworden. König Lobengula hatte einem seiner Leute erlaubt, nach Gold zu suchen, mehr nicht. Rhodes schickte Siedler und Polizisten. Im September 1890 hissten sie die britische Flagge und verteilten Land, das ihnen nicht gehörte. 1893 griffen 700 Mann der Firma die Ndebele an, mit Maschinengewehren. In einer Schlacht starben etwa 2.500 Ndebele. Lobengula verbrannte seine Hauptstadt Bulawayo und floh.",
+        "en": "Cecil Rhodes had grown rich on diamonds. King Lobengula had allowed one of his men to look for gold, no more. Rhodes sent settlers and policemen. In September 1890 they raised the British flag and handed out land that did not belong to them. In 1893 700 men of the company attacked the Ndebele, with machine guns. In one battle about 2,500 Ndebele died. Lobengula burned his capital Bulawayo and fled."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pioneer-corps-officers.jpg",
+        "caption": {
+          "de": "Offiziere der Kolonne, um 1890.",
+          "en": "Officers of the column, around 1890."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Punch Rhodes Colossus.png",
+        "caption": {
+          "de": "Rhodes als Riese über Afrika. Britische Karikatur, 10. Dezember 1892.",
+          "en": "Rhodes as a giant astride Africa. British cartoon, 10 December 1892."
+        },
+        "credit": "Edward Linley Sambourne",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:ndebele",
+        "best": 2500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schlacht am Bembezi",
+          "en": "Battle of Bembezi"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:congo-free-state",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Roter Kautschuk: das Verbrechen im Kongo",
+    "en": "Red rubber: the crime in the Congo"
+  },
+  "summary": {
+    "de": "Das Land gehört einem König in Brüssel. Für seinen Gewinn werden Millionen Menschen zur Arbeit gezwungen, verstümmelt und getötet.",
+    "en": "The country belongs to a king in Brussels. For his profit millions of people are forced to work, mutilated and killed."
+  },
+  "time": {
+    "start": "1885-08-01",
+    "end": "1908-11-15"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q76048",
+    "wikipedia": {
+      "de": "Kongo-Freistaat",
+      "en": "Congo Free State"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/king-leopold-ii-and-congo",
+      "title": "Encyclopedia.com: King Leopold II and the Congo"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/rubber-africa",
+      "title": "Encyclopedia.com: Rubber, Africa"
+    },
+    {
+      "url": "https://www.africamuseum.be/en/about_us/viewpoints",
+      "title": "Royal Museum for Central Africa: The viewpoints of the museum",
+      "locator": "Colonialism and violence"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Congo_Free_State",
+      "title": "Wikipedia (en): Congo Free State",
+      "locator": "Rubber; Humanitarian disaster"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Atrocities_in_the_Congo_Free_State",
+      "title": "Wikipedia (en): Atrocities in the Congo Free State",
+      "locator": "Introduction; Rubber; Mutilation; Population decline"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.27, 0.05],
+      "name": {
+        "de": "Mbandaka und das Becken des Kongo",
+        "en": "Mbandaka and the Congo basin"
+      },
+      "radiusKm": 600
+    },
+    "parties": [
+      {
+        "actor": "state:congo-free-state",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Leopold II., König der Belgier, besaß den „Kongo-Freistaat“ persönlich. Die Dörfer mussten Kautschuk liefern, vier Kilo alle zwei Wochen pro Mann. Wer zu wenig brachte, wurde ausgepeitscht oder erschossen, Frauen nahm man als Geiseln. Für jede Kugel verlangten die Offiziere eine abgeschnittene Hand. Wie viele Menschen durch Gewalt, Hunger und Seuchen starben, ist unsicher. 1908 übernahm der belgische Staat das Land. Zurückgegeben wurde es nicht.",
+        "en": "Leopold II, King of the Belgians, owned the “Congo Free State” in person. The villages had to deliver rubber, four kilos every two weeks for each man. Those who brought too little were flogged or shot, women were taken as hostages. For every bullet the officers demanded a severed hand. How many people died of violence, hunger and disease is uncertain. In 1908 the Belgian state took over the country. It was not given back."
+      },
+      "note": {
+        "de": "Der König nannte sein Gebiet „Freistaat“. Der Punkt steht für ein Gebiet, das so groß ist wie Westeuropa.",
+        "en": "The king called his territory a “free state”. The point stands for an area the size of Western Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cartoon by British caricaturist 'Francis Carruthers Gould' depicting King Leopold 2, and Congo Free State.jpg",
+        "caption": {
+          "de": "Britische Karikatur von 1906: Leopold II. sperrt den Kongo ab. „Privateigentum“ steht am Tor.",
+          "en": "British cartoon of 1906: Leopold II bars the way to the Congo. The gate says “private property”."
+        },
+        "credit": "Francis Carruthers Gould",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 1200000,
+        "high": 10000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Geschätzter Rückgang der Bevölkerung, sehr umstritten",
+          "en": "Estimated decline of the population, highly disputed"
+        }
+      }
+    ]
+  }
+}

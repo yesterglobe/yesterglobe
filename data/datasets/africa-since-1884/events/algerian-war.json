@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:algerian-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg um Algerien",
+    "en": "The war for Algeria"
+  },
+  "summary": {
+    "de": "Acht Jahre lang kämpft Algerien um seine Freiheit von Frankreich. Hunderttausende sterben, Millionen verlieren ihr Zuhause.",
+    "en": "For eight years Algeria fights for its freedom from France. Hundreds of thousands die, millions lose their homes."
+  },
+  "time": {
+    "start": "1954-11-01",
+    "end": "1962-03-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q200790",
+    "wikipedia": {
+      "de": "Algerienkrieg",
+      "en": "Algerian War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bpb.de/themen/europa/frankreich/505860/der-algerienkrieg/",
+      "title": "Bundeszentrale für politische Bildung: Der Algerienkrieg"
+    },
+    {
+      "url": "https://countrystudies.us/algeria/28.htm",
+      "title": "Library of Congress, Country Studies: Algeria, “War of Independence”"
+    },
+    {
+      "url": "https://countrystudies.us/algeria/31.htm",
+      "title": "Library of Congress, Country Studies: Algeria, “Conduct of the War”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Algerian_War",
+      "title": "Wikipedia (en): Algerian War",
+      "locator": "Introduction; War chronology"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.1667, 35.55],
+      "name": {
+        "de": "Aurès-Gebirge, Algerien",
+        "en": "Aurès mountains, Algeria"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:france-since-1944",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:algeria",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für Paris war Algerien kein Fremder, sondern ein Teil Frankreichs. Doch Muslime hatten dort kaum Rechte neben einer Million Europäern. In der Nacht zu Allerheiligen 1954 schlug die Befreiungsfront FLN an vielen Orten zu. Sie tötete auch Zivilisten. Frankreich schickte bis zu 400.000 Soldaten, folterte und zerstörte mehr als 8.000 Dörfer. Über dem Krieg zerbrach in Paris eine Republik, und Charles de Gaulle kam an die Macht. Am Ende verhandelte er.",
+        "en": "For Paris Algeria was not foreign, but a part of France. Yet Muslims had hardly any rights there beside a million Europeans. On the eve of All Saints’ Day 1954 the liberation front FLN struck in many places. It killed civilians too. France sent up to 400,000 soldiers, tortured and destroyed more than 8,000 villages. Over the war a republic broke apart in Paris, and Charles de Gaulle came to power. In the end he negotiated."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Houari Boumediène - War of Independence.jpg",
+        "caption": {
+          "de": "Houari Boumediène, ein Führer der Befreiungsarmee und später Präsident, im Krieg.",
+          "en": "Houari Boumediène, a leader of the liberation army and later president, during the war."
+        },
+        "credit": "Zdravko Pečar",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Gégène - Génératrice pour torture à l'électricité.JPG",
+        "caption": {
+          "de": "Mit solchen Stromerzeugern für Feldtelefone folterten französische Soldaten Gefangene.",
+          "en": "French soldiers tortured prisoners with generators like this one, made for field telephones."
+        },
+        "credit": "PRA",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:algeria",
+        "low": 400000,
+        "high": 1500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Französische Historiker rechnen mit 400.000, Algerien nennt 1,5 Millionen.",
+          "en": "French historians reckon with 400,000, Algeria says 1.5 million."
+        }
+      },
+      {
+        "measure": "killed",
+        "of": "state:france-since-1944",
+        "best": 25600,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten",
+          "en": "Soldiers"
+        }
+      }
+    ]
+  }
+}

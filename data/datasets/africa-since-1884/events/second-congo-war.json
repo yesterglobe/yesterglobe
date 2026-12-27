@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:second-congo-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Afrikas Weltkrieg im Kongo",
+    "en": "Africa’s world war in the Congo"
+  },
+  "summary": {
+    "de": "Neun Staaten kämpfen im Kongo, auch um Gold und Coltan. Millionen Menschen sterben, die meisten an Hunger und Krankheit.",
+    "en": "Nine states fight in the Congo, over gold and coltan too. Millions of people die, most of hunger and disease."
+  },
+  "time": {
+    "start": "1998-08-02",
+    "end": "2003-07-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q75756",
+    "wikipedia": {
+      "de": "Zweiter Kongokrieg",
+      "en": "Second Congo War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2009/08/21/dr-congo-chronology",
+      "title": "Human Rights Watch: DR Congo: Chronology"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Congo_War",
+      "title": "Wikipedia (en): Second Congo War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.2336, -1.6794],
+      "name": {
+        "de": "Goma, Demokratische Republik Kongo",
+        "en": "Goma, Democratic Republic of the Congo"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:dr-congo",
+        "role": "defender"
+      },
+      {
+        "actor": "state:rwanda",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:uganda",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:angola",
+        "role": "defender"
+      },
+      {
+        "actor": "state:zimbabwe",
+        "role": "defender"
+      },
+      {
+        "actor": "state:namibia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kabila warf seine Helfer aus Ruanda und Uganda hinaus. Da griffen sie ihn an. Angola, Simbabwe und Namibia retteten ihn. Ein Bericht der UNO warf Ruanda, Uganda und Simbabwe vor, die Schätze im Boden zu plündern: Gold, Diamanten, Coltan. Vergewaltigung wurde zur Waffe. Eine Studie schätzte 5,4 Millionen Tote bis 2008, andere Forscher halten das für zu hoch. 2003 wurde Frieden geschlossen. Im Osten hat er bis heute nicht begonnen.",
+        "en": "Kabila threw out his helpers from Rwanda and Uganda. Then they attacked him. Angola, Zimbabwe and Namibia saved him. A UN report accused Rwanda, Uganda and Zimbabwe of plundering the treasures in the ground: gold, diamonds, coltan. Rape became a weapon. One study estimated 5.4 million deaths by 2008, other researchers think that is too high. In 2003 peace was made. In the east it has not begun to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cimetière Mémorial de la guerre de 2000.JPG",
+        "caption": {
+          "de": "Friedhof für die Toten des Sechstagekriegs in Kisangani im Jahr 2000.",
+          "en": "Cemetery for the dead of the Six-Day War in Kisangani in 2000."
+        },
+        "credit": "Oasisk",
+        "license": "CC BY 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 5400000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzung einer Hilfsorganisation für die Zeit bis 2008, die meisten durch Hunger und Krankheit. Umstritten.",
+          "en": "Estimate by an aid organisation for the period until 2008, most from hunger and disease. Disputed."
+        }
+      }
+    ]
+  }
+}

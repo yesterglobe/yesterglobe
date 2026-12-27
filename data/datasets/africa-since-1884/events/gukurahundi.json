@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:gukurahundi",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde von Matabeleland",
+    "en": "The murders in Matabeleland"
+  },
+  "summary": {
+    "de": "Simbabwes neue Regierung schickt eine Sondertruppe gegen die Ndebele. Sie ermordet Tausende Zivilisten.",
+    "en": "Zimbabwe’s new government sends a special unit against the Ndebele. It murders thousands of civilians."
+  },
+  "time": {
+    "start": "1983-01",
+    "end": "1987-12-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q490844",
+    "wikipedia": {
+      "de": "Gukurahundi",
+      "en": "Gukurahundi"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2020/04/20/reversing-zimbabwes-dismal-rights-record-1980",
+      "title": "Human Rights Watch: Reversing Zimbabwe's Dismal Rights Record Since 1980"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gukurahundi",
+      "title": "Wikipedia (en): Gukurahundi"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.8, -19.2],
+      "name": {
+        "de": "Matabeleland, Simbabwe",
+        "en": "Matabeleland, Zimbabwe"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:zimbabwe",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:ndebele",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mugabe wollte seinen Rivalen Joshua Nkomo ausschalten, den viele Ndebele wählten. Die Fünfte Brigade, von Nordkorea ausgebildet, zog durch die Dörfer. Sie zwang Menschen, Lieder auf Mugabes Partei zu singen und ihre eigenen Gräber zu graben. Die Täter nannten das Gukurahundi, den Regen, der die Spreu fortwäscht. 1987 gab Nkomo auf, die Parteien schlossen sich zusammen. Für die Täter gab es eine Amnestie. Viele Tote liegen noch in Massengräbern.",
+        "en": "Mugabe wanted to get rid of his rival Joshua Nkomo, for whom many Ndebele voted. The Fifth Brigade, trained by North Korea, moved through the villages. It forced people to sing songs for Mugabe’s party and to dig their own graves. The perpetrators called this Gukurahundi, the rain that washes away the chaff. In 1987 Nkomo gave in, and the parties merged. The perpetrators were given an amnesty. Many of the dead still lie in mass graves."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Joshua Nkomo (1978).jpg",
+        "caption": {
+          "de": "Joshua Nkomo, der Gegenspieler Mugabes aus Matabeleland, 1978.",
+          "en": "Joshua Nkomo, Mugabe’s rival from Matabeleland, 1978."
+        },
+        "credit": "Rob Croes, Anefo",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "people:ndebele",
+        "low": 8000,
+        "high": 20000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Eine kirchliche Kommission belegte über 2.000 Tote und schätzte bis zu 8.000, andere nennen 20.000.",
+          "en": "A church commission proved over 2,000 deaths and estimated up to 8,000, others give 20,000."
+        }
+      }
+    ]
+  }
+}
