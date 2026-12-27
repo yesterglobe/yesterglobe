@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:alamut",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Burg der Assassinen",
+    "en": "The castle of the Assassins"
+  },
+  "summary": {
+    "de": "Hasan-i Sabbah nimmt mit einer List die Bergfestung Alamut. Seine wenigen Anhänger töten Mächtige und halten Reiche in Atem.",
+    "en": "Hassan-i Sabbah takes the mountain fortress of Alamut by a trick. His few followers kill the powerful and keep empires on edge."
+  },
+  "time": "1090",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q187715",
+    "wikipedia": {
+      "en": "Order of Assassins",
+      "de": "Assassinen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://depts.washington.edu/silkroad/cities/iran/alborz.html",
+      "title": "University of Washington, Silk Road Seattle: Alborz Mountains",
+      "locator": "Paragraphs beginning “The Ismailis are an offshoot of …”; “Hassan was the sort of man …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Order_of_Assassins",
+      "title": "Wikipedia (en): Order of Assassins",
+      "locator": "Origins; Introduction; Overview"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [50.5864, 36.4447],
+      "name": {
+        "de": "Alamut, Iran",
+        "en": "Alamut, Iran"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:nizaris-of-alamut",
+        "role": "participant"
+      },
+      {
+        "actor": "state:seljuk-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Nizariten waren eine kleine schiitische Gemeinschaft, verfolgt von den sunnitischen Seldschuken. Ein großes Heer konnten sie nicht aufstellen. Also töteten einzelne ihrer Männer gezielt Fürsten und Minister. Auch der Wesir Nizam al-Mulk starb wohl so. Ihre Gegner nannten sie Haschischesser. Daraus wurde in Europa „assassin“, das Wort für Mörder. Dass sie Drogen nahmen, ist nicht belegt. 1256 zerstörten die Mongolen ihren Staat.",
+        "en": "The Nizaris were a small Shiite community, persecuted by the Sunni Seljuks. They could not raise a large army. So single men of theirs killed lords and ministers one by one. The vizier Nizam al-Mulk probably died this way too. Their opponents called them hashish eaters. In Europe this became “assassin”. That they took drugs is not proven. In 1256 the Mongols destroyed their state."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Assassination of Nizam al-Mulk.jpg",
+        "caption": {
+          "de": "Der Mord an Nizam al-Mulk. Handschrift aus dem 14. Jahrhundert.",
+          "en": "The murder of Nizam al-Mulk. Manuscript of the 14th century."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Iran - Qazvin - Alamout Castle - panoramio (1).jpg",
+        "caption": {
+          "de": "Mauerreste der Burg Alamut im Schnee.",
+          "en": "Remains of the walls of Alamut castle in the snow."
+        },
+        "credit": "Alireza Javaheri",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

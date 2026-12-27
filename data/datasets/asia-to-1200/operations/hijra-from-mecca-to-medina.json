@@ -1,0 +1,130 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:hijra-from-mecca-to-medina",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Mohammed flieht nach Medina",
+    "en": "Muhammad flees to Medina"
+  },
+  "summary": {
+    "de": "Mit Abu Bakr verlässt Mohammed heimlich Mekka. Erst verstecken sich beide in einer Höhle, dann ziehen sie nach Norden.",
+    "en": "With Abu Bakr Muhammad secretly leaves Mecca. First the two hide in a cave, then they head north."
+  },
+  "time": {
+    "start": "0622",
+    "end": "0622"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hijrah",
+      "title": "Wikipedia (en): Hijrah",
+      "locator": "Introduction; Migration"
+    },
+    {
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/muhammad-570-632-ce",
+      "title": "Encyclopedia.com: Muhammad (570–632 C.E.)",
+      "locator": "Paragraph beginning “Meanwhile, the people of Yathrib, unable …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "0622-09-01",
+          "at": [39.826, 21.42],
+          "place": "Mekka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hijrah",
+              "title": "Wikipedia (en): Hijrah",
+              "locator": "Introduction; Migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0622-09-03",
+          "at": [39.85, 21.377],
+          "place": "Höhle am Berg Thaur",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hijrah",
+              "title": "Wikipedia (en): Hijrah",
+              "locator": "Introduction; Migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0622-09-06",
+          "at": [39.85, 21.377],
+          "place": "Höhle am Berg Thaur",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hijrah",
+              "title": "Wikipedia (en): Hijrah",
+              "locator": "Introduction; Migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0622-09-12",
+          "at": [39.2, 22.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0622-09-18",
+          "at": [39.3, 23.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0622-09-24",
+          "at": [39.61, 24.47],
+          "place": "Medina",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/muhammad-570-632-ce",
+              "title": "Encyclopedia.com: Muhammad (570–632 C.E.)",
+              "locator": "Paragraph beginning “Meanwhile, the people of Yathrib, unable …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:hijra"
+      }
+    ]
+  }
+}

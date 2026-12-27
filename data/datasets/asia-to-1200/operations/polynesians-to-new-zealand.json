@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:polynesians-to-new-zealand",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Samoa nach Neuseeland",
+    "en": "From Samoa to New Zealand"
+  },
+  "summary": {
+    "de": "Zweitausend Jahre nach der Ankunft auf Samoa segeln die Nachkommen weiter, zuerst zu den Cookinseln, dann bis nach Neuseeland.",
+    "en": "Two thousand years after the arrival in Samoa the descendants sail on, first to the Cook Islands, then all the way to New Zealand."
+  },
+  "time": {
+    "start": "0990~",
+    "end": "1250~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+      "title": "Wikipedia (en): Polynesian navigation",
+      "locator": "History"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+      "title": "Wikipedia (en): Austronesian peoples",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:austronesians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "0990",
+          "at": [-172.0, -13.85],
+          "place": "Samoa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+              "title": "Wikipedia (en): Polynesian navigation",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1000",
+          "at": [-159.78, -21.24],
+          "place": "Cookinseln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+              "title": "Wikipedia (en): Polynesian navigation",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1249",
+          "at": [-159.78, -21.24],
+          "place": "Cookinseln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+              "title": "Wikipedia (en): Polynesian navigation",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1250",
+          "at": [-176.0, -37.6],
+          "place": "Neuseeland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Austronesian_peoples",
+              "title": "Wikipedia (en): Austronesian peoples",
+              "locator": "Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:from-taiwan-across-the-sea"
+      }
+    ]
+  }
+}

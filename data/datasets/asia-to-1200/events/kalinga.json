@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kalinga",
+  "kind": "event.war",
+  "title": {
+    "de": "Ashoka bereut seinen Sieg",
+    "en": "Ashoka regrets his victory"
+  },
+  "summary": {
+    "de": "Der Kaiser erobert Kalinga und zählt die Toten. Dann lässt er in Stein schreiben, dass es ihm leid tut.",
+    "en": "The emperor conquers Kalinga and counts the dead. Then he has it written in stone that he is sorry."
+  },
+  "time": "-0260~",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q714557",
+    "wikipedia": {
+      "en": "Kalinga War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.livius.org/sources/content/ashoka-s-rock-edicts",
+      "title": "Livius.org: Ashoka's Rock Edicts",
+      "locator": "Paragraphs beginning “After the Mauryan emperor Ashoka (269-232) …”; “[13] The beloved of the gods …”"
+    },
+    {
+      "url": "https://countrystudies.us/india/7.htm",
+      "title": "Library of Congress, Country Studies: India",
+      "locator": "Paragraph beginning “Ashoka, grandson of Chandragupta, ruled from …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kalinga_War",
+      "title": "Wikipedia (en): Kalinga War",
+      "locator": "Introduction; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [85.8394, 20.1925],
+      "name": {
+        "de": "Dhauli, Odisha, Indien",
+        "en": "Dhauli, Odisha, India"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:maurya-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "„Hundertfünfzigtausend wurden verschleppt, hunderttausend getötet, und noch viel mehr starben.“ Das schreibt kein Gegner, sondern der Sieger selbst. Ashoka herrschte über fast ganz Indien. Nach diesem Krieg wandte er sich dem Buddhismus zu und warb für Güte, Wahrheit und Mitgefühl. Einen größeren Eroberungskrieg führte er nicht mehr. Die Menschen aus Kalinga aber blieben verschleppt, und auch die Provinz gab er nicht zurück.",
+        "en": "“One hundred and fifty thousand were deported, one hundred thousand were killed and many more died.” This was written not by an enemy but by the victor himself. Ashoka ruled over almost all of India. After this war he turned to Buddhism and promoted kindness, truth and compassion. He fought no other great war of conquest. But the people of Kalinga remained deported, and he did not give the province back."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dhauli Shanti Stupa, Bhubaneswar.jpg",
+        "caption": {
+          "de": "Der Friedensstupa in Dhauli, errichtet im 20. Jahrhundert.",
+          "en": "The peace stupa in Dhauli, built in the 20th century."
+        },
+        "credit": "Sailesh Patnaik",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete nach Ashokas eigener Inschrift",
+          "en": "People killed according to Ashoka’s own inscription"
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 150000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verschleppte nach Ashokas eigener Inschrift",
+          "en": "People deported according to Ashoka’s own inscription"
+        }
+      }
+    ]
+  }
+}

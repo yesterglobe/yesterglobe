@@ -1,0 +1,174 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:chola-fleet-to-srivijaya",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Flotte der Chola fährt nach Sumatra",
+    "en": "The Chola fleet sails to Sumatra"
+  },
+  "summary": {
+    "de": "Statt durch die bewachte Straße von Malakka kommt Rajendras Flotte vermutlich von Süden. So überrascht sie die Hauptstadt Palembang.",
+    "en": "Instead of the guarded Strait of Malacca Rajendra’s fleet probably comes from the south. So it takes the capital Palembang by surprise."
+  },
+  "time": {
+    "start": "1025",
+    "end": "1025"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+      "title": "Wikipedia (en): Chola invasion of Srivijaya",
+      "locator": "Invasion"
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/nagapattinam-to-suvarnadwipa/military-campaigns-of-rajendra-chola-and-the-cholasrivijayachina-triangle/36E17A821F83D1081AF8A7C8FBB6B234",
+      "title": "Cambridge University Press: The Military Campaigns of Rajendra Chola and the Chola-Srivijaya-China Triangle (Chapter 3) - Nagapattinam to Suvarnadwipa",
+      "locator": "Paragraph beginning “The Military Campaigns of Rajendra Chola …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:chola-empire",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1025-01",
+          "at": [79.85, 10.77],
+          "place": "Nagapattinam",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-02",
+          "at": [88.0, 6.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-03",
+          "at": [97.2, 1.0],
+          "place": "Westküste von Sumatra",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-04-01",
+          "at": [103.5, -5.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-04-05",
+          "at": [105.75, -5.95],
+          "place": "Sundastraße",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-04-15",
+          "at": [106.4, -3.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1025-04-20",
+          "at": [104.76, -2.95],
+          "place": "Palembang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1025-05",
+          "at": [103.61, -1.6],
+          "place": "Malayu (Jambi)",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1025-06",
+          "at": [100.4, 5.7],
+          "place": "Kedah",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+              "title": "Wikipedia (en): Chola invasion of Srivijaya",
+              "locator": "Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:chola-raid"
+      }
+    ]
+  }
+}

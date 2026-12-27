@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:assyrian-deportations",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Assyrer verschleppen Israel",
+    "en": "The Assyrians deport Israel"
+  },
+  "summary": {
+    "de": "Nach drei Jahren Belagerung fällt Samaria. Zehntausende müssen fort. So brechen die Könige Assyriens den Widerstand ganzer Völker.",
+    "en": "After three years of siege Samaria falls. Tens of thousands have to leave. This is how the kings of Assyria break the resistance of whole peoples."
+  },
+  "time": "-0721~",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3625264",
+    "wikipedia": {
+      "en": "Assyrian captivity"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/israel/4.htm",
+      "title": "Library of Congress, Country Studies: Israel",
+      "locator": "Paragraph beginning “When Solomon died in 925 or …”"
+    },
+    {
+      "url": "https://archaeology.org/issues/july-august-2024/features/the-assyrian-renaissance/",
+      "title": "Archaeology Magazine: The Assyrian Renaissance",
+      "locator": "Paragraph beginning “The lamassu once stood as a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assyrian_captivity",
+      "title": "Wikipedia (en): Assyrian captivity",
+      "locator": "Assyrian cuneiform; Biblical account"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Lachish",
+      "title": "Wikipedia (en): Siege of Lachish",
+      "locator": "Subjugation"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.1903, 32.2761],
+      "name": {
+        "de": "Samaria",
+        "en": "Samaria"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:neo-assyrian-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Assyrien besaß das stärkste Heer seiner Zeit. Wer keinen Tribut zahlte, verlor nicht nur seine Stadt, sondern auch seine Heimat. Die Inschriften Sargons II. zählen 27.290 Gefangene aus Samaria. Man siedelte sie weit im Osten an, und Fremde kamen an ihre Stelle. Das Königreich Israel verschwand. Übrig blieb das kleinere Juda mit Jerusalem. Ein Bild aus dem Palast in Ninive zeigt einen solchen Zug aus der Stadt Lachisch: Familien mit ihrer Habe und ihren Tieren.",
+        "en": "Assyria had the strongest army of its time. Those who paid no tribute lost not only their city but also their homeland. The inscriptions of Sargon II count 27,290 captives from Samaria. They were settled far to the east, and strangers came in their place. The Kingdom of Israel disappeared. What remained was the smaller Judah with Jerusalem. A picture from the palace in Nineveh shows such a column from the city of Lachish: families with their goods and their animals."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Judaean people are being deported into exile after the capture of Lachish.jpg",
+        "caption": {
+          "de": "Familien aus Lachisch in Juda auf dem Weg in die Verbannung. Relief aus dem Palast in Ninive.",
+          "en": "Families from Lachish in Judah on the way into exile. Relief from the palace in Nineveh."
+        },
+        "credit": "Osama Shukir Muhammed Amin",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 27290,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verschleppte aus Samaria nach den Inschriften Sargons II.",
+          "en": "People deported from Samaria according to the inscriptions of Sargon II"
+        }
+      }
+    ]
+  }
+}
