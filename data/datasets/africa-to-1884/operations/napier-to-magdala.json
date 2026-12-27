@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:napier-to-magdala",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Marsch nach Magdala",
+    "en": "The march to Magdala"
+  },
+  "summary": {
+    "de": "13.000 britische und indische Soldaten steigen vom Roten Meer ins Hochland auf. Elefanten tragen die Kanonen.",
+    "en": "13,000 British and Indian soldiers climb from the Red Sea into the highlands. Elephants carry the guns."
+  },
+  "time": {
+    "start": "1868-01-25",
+    "end": "1868-04-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+      "title": "Wikipedia (en): British expedition to Abyssinia",
+      "locator": "The campaign"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "person",
+      "path": [
+        {
+          "t": "1868-01-25",
+          "at": [39.67, 15.25],
+          "place": "Zula",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+              "title": "Wikipedia (en): British expedition to Abyssinia",
+              "locator": "The campaign"
+            }
+          ]
+        },
+        {
+          "t": "1868-02-02",
+          "at": [39.42, 14.72],
+          "place": "Senafe",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+              "title": "Wikipedia (en): British expedition to Abyssinia",
+              "locator": "The campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1868-02-20",
+          "at": [39.47, 13.33],
+          "place": "Antalo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+              "title": "Wikipedia (en): British expedition to Abyssinia",
+              "locator": "The campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1868-03-20",
+          "at": [39.5, 12.55],
+          "place": "Aschangi",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1868-04-10",
+          "at": [39.25, 11.28],
+          "place": "Arogye",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+              "title": "Wikipedia (en): British expedition to Abyssinia",
+              "locator": "The campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1868-04-13",
+          "at": [39.27, 11.2],
+          "place": "Magdala",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+              "title": "Wikipedia (en): British expedition to Abyssinia",
+              "locator": "The campaign"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:tewodros-at-magdala"
+      }
+    ]
+  }
+}

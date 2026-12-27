@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:tewodros-at-magdala",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Kaiser Tewodros stirbt in Magdala",
+    "en": "Emperor Tewodros dies at Magdala"
+  },
+  "summary": {
+    "de": "Ein Brief an Königin Victoria bleibt ohne Antwort. Der Kaiser nimmt Briten als Geiseln, und Großbritannien schickt ein Heer.",
+    "en": "A letter to Queen Victoria goes unanswered. The emperor takes Britons hostage, and Britain sends an army."
+  },
+  "time": {
+    "start": "1868-04-10",
+    "end": "1868-04-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q743652",
+    "wikipedia": {
+      "de": "Britische Äthiopienexpedition von 1868",
+      "en": "British expedition to Abyssinia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/ethiopia/14.htm",
+      "title": "Library of Congress, Country Studies: Ethiopia, “From Tewodros II to Menelik II, 1855–89”"
+    },
+    {
+      "url": "https://www.vam.ac.uk/blog/museum-life/maqdala-1868",
+      "title": "Victoria and Albert Museum: Maqdala 1868"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/British_expedition_to_Abyssinia",
+      "title": "Wikipedia (en): British expedition to Abyssinia",
+      "locator": "Hostages; The campaign; Looted objects"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tewodros_II",
+      "title": "Wikipedia (en): Tewodros II"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [39.2267, 11.2094],
+      "name": {
+        "de": "Magdala, Äthiopien",
+        "en": "Magdala, Ethiopia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ethiopia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tewodros hatte 1855 nach Jahrzehnten der Zersplitterung die Krone genommen. Er wollte ein Berufsheer, bezahlte Beamte und Technik aus Europa. Als London auf seinen Brief nicht antwortete, ließ er den Konsul und Missionare einsperren. 13.000 Soldaten kamen mit Elefanten aus Indien, um sie zu befreien. Als sie die Festung stürmten, erschoss sich der Kaiser. Die Sieger plünderten Kronen, Kelche und Handschriften. Vieles davon liegt bis heute in britischen Museen. Schon Premierminister Gladstone fand, man hätte es nie wegbringen dürfen.",
+        "en": "In 1855, after decades of division, Tewodros had taken the crown. He wanted a professional army, salaried officials and technology from Europe. When London did not reply to his letter, he had the consul and missionaries imprisoned. 13,000 soldiers came with elephants from India to free them. When they stormed the fortress, the emperor shot himself. The victors looted crowns, chalices and manuscripts. Many of them are still in British museums today. Even Prime Minister Gladstone thought they should never have been taken away."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Burning of Magdala. (cropped).png",
+        "caption": {
+          "de": "Britische Soldaten brennen Magdala nieder. Stich von 1874.",
+          "en": "British soldiers burn down Magdala. Engraving from 1874."
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The Abyssinian Expedition, Ethiopia 1868 Q69832.jpg",
+        "caption": {
+          "de": "Britische Truppen in Äthiopien, 1868.",
+          "en": "British troops in Ethiopia, 1868."
+        },
+        "credit": "Royal Engineers",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "of": "state:ethiopia",
+        "low": 700,
+        "high": 800,
+        "confidence": "approximate",
+        "note": {
+          "de": "In der Schlacht am 10. April",
+          "en": "In the battle of 10 April"
+        }
+      }
+    ]
+  }
+}

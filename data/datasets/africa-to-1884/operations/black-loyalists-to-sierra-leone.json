@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:black-loyalists-to-sierra-leone",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Von Neuschottland nach Sierra Leone",
+    "en": "From Nova Scotia to Sierra Leone"
+  },
+  "summary": {
+    "de": "Fünfzehn Schiffe bringen fast 1.200 Schwarze im Winter über den Atlantik. Sie wollen in Afrika frei leben.",
+    "en": "Fifteen ships carry almost 1,200 Black people across the Atlantic in winter. They want to live in freedom in Africa."
+  },
+  "time": {
+    "start": "1792-01-15",
+    "end": "1792-03-11"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Clarkson_(abolitionist)",
+      "title": "Wikipedia (en): John Clarkson (abolitionist)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Freetown",
+      "title": "Wikipedia (en): Freetown",
+      "locator": "History"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "naval",
+      "path": [
+        {
+          "t": "1792-01-15",
+          "at": [-63.55, 44.6],
+          "place": "Neuschottland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/John_Clarkson_(abolitionist)",
+              "title": "Wikipedia (en): John Clarkson (abolitionist)"
+            }
+          ]
+        },
+        {
+          "t": "1792-02-05",
+          "at": [-42.0, 34.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1792-02-24",
+          "at": [-22.5, 16.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1792-03-08",
+          "at": [-13.35, 8.5],
+          "place": "Sierra Leone",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/John_Clarkson_(abolitionist)",
+              "title": "Wikipedia (en): John Clarkson (abolitionist)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:freetown"
+      }
+    ]
+  }
+}

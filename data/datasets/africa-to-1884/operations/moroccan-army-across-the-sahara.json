@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "africa:moroccan-army-across-the-sahara",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Marokkos Heer zieht durch die Sahara",
+    "en": "Morocco’s army crosses the Sahara"
+  },
+  "summary": {
+    "de": "Vier Monate lang marschiert ein Heer mit Gewehren und Kanonen durch die Wüste, um Songhai zu erobern.",
+    "en": "For four months an army with guns and cannon marches through the desert to conquer Songhai."
+  },
+  "time": {
+    "start": "1590-10",
+    "end": "1591-03-13"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+      "title": "Wikipedia (en): Battle of Tondibi"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:morocco",
+      "means": "person",
+      "path": [
+        {
+          "t": "1590-10-20",
+          "at": [-7.99, 31.63],
+          "place": "Marrakesch",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+              "title": "Wikipedia (en): Battle of Tondibi"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1590-11-10",
+          "at": [-5.6, 30.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1590-12-28",
+          "at": [-5.0, 23.6],
+          "place": "Taghaza",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+              "title": "Wikipedia (en): Battle of Tondibi"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Tag ist geschätzt.",
+            "en": "The day is estimated."
+          }
+        },
+        {
+          "t": "1591-02-28",
+          "at": [-1.6, 16.95],
+          "place": "Niger",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+              "title": "Wikipedia (en): Battle of Tondibi"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1591-03-13",
+          "at": [-0.15, 16.6],
+          "place": "Tondibi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
+              "title": "Wikipedia (en): Battle of Tondibi"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "africa:battle-of-tondibi"
+      }
+    ]
+  }
+}
