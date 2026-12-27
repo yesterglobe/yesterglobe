@@ -277,6 +277,14 @@ const ASIA: Scene = {
   zoom: 2.45,
   paths: true,
 };
+/** Marco Polo reaches China, and the Mongols rule from Korea to the Black Sea. */
+const ASIA_MONGOLS: Scene = {
+  t: fromCivil(1275, 5, 20),
+  span: 12,
+  center: [80, 36],
+  zoom: 2.35,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -338,6 +346,11 @@ const STORIES = {
     scene: ASIA,
     de: ['Asien von Uruk bis Angkor', '3200 v. Chr. – 1206'],
     en: ['Asia from Uruk to Angkor', '3200 BCE – 1206'],
+  },
+  'asia-from-genghis-khan-to-1800': {
+    scene: ASIA_MONGOLS,
+    de: ['Asien von Dschingis Khan bis 1800', '1206–1799'],
+    en: ['Asia from Genghis Khan to 1800', '1206–1799'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -549,6 +562,11 @@ function cards(): Map<string, Card> {
     scene: ASIA,
     title: l === 'de' ? 'Asien bis 1200' : 'Asia until 1200',
     line: l === 'de' ? 'Städte, Reiche, Religionen' : 'Cities, empires, religions',
+  }));
+  both('topic-asia-to-1800', (l) => ({
+    scene: ASIA_MONGOLS,
+    title: l === 'de' ? 'Asien 1206 bis 1800' : 'Asia 1206 to 1800',
+    line: l === 'de' ? 'Mongolen, Ming, Moguln, Shogune' : 'Mongols, Ming, Mughals, shoguns',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kalmyks-to-dzungaria",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Kalmücken ziehen von der Wolga nach China",
+    "en": "The Kalmyks move from the Volga to China"
+  },
+  "summary": {
+    "de": "Fast 170.000 Menschen fliehen mitten im Winter vor der Herrschaft Russlands. Hunger, Kälte und Überfälle töten die meisten.",
+    "en": "Almost 170,000 people flee Russian rule in the middle of winter. Hunger, cold and attacks kill most of them."
+  },
+  "time": {
+    "start": "1771-01",
+    "end": "1771-07"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-chinese-history/article/cultivating-torghut-mongols-in-a-semiarid-steppe/E0858F0DE3DB0222A64FC6E5A99FA676",
+      "title": "Cambridge University Press: CULTIVATING TORGHUT MONGOLS IN A SEMI-ARID STEPPE",
+      "locator": "Paragraphs beginning “In their official communications over the …”; “The Torghuts arrived in Xinjiang in …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/historians-european-biographies/kalmyks",
+      "title": "Encyclopedia.com: Kalmyks",
+      "locator": "Paragraph beginning “Under the reign of Catherine the …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:kalmyks",
+      "means": "person",
+      "path": [
+        {
+          "t": "1771-01",
+          "at": [47.5, 47.8],
+          "place": "Wolga",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/people/history/historians-european-biographies/kalmyks",
+              "title": "Encyclopedia.com: Kalmyks",
+              "locator": "Paragraph beginning “Under the reign of Catherine the …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1771-02",
+          "at": [54.5, 48.0],
+          "place": "Emba",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1771-04",
+          "at": [66.0, 48.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1771-05",
+          "at": [74.5, 46.5],
+          "place": "Balchaschsee",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1771-07",
+          "at": [81.3, 43.9],
+          "place": "Ili",
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/journals/journal-of-chinese-history/article/cultivating-torghut-mongols-in-a-semiarid-steppe/E0858F0DE3DB0222A64FC6E5A99FA676",
+              "title": "Cambridge University Press: CULTIVATING TORGHUT MONGOLS IN A SEMI-ARID STEPPE",
+              "locator": "Paragraphs beginning “In their official communications over the …”; “The Torghuts arrived in Xinjiang in …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:return-of-the-torghuts"
+      }
+    ]
+  }
+}

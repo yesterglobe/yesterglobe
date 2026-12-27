@@ -1,0 +1,188 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:timur-to-delhi",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Timur fällt in Indien ein",
+    "en": "Timur invades India"
+  },
+  "summary": {
+    "de": "Von Samarkand über Kabul und den Indus zieht das Heer nach Delhi. Zurück nimmt es Gold, Elefanten und Tausende Handwerker mit.",
+    "en": "From Samarkand the army marches by way of Kabul and the Indus to Delhi. It takes back gold, elephants and thousands of craftsmen."
+  },
+  "time": {
+    "start": "1398-03",
+    "end": "1399-05"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+      "title": "Wikipedia (en): Sack of Delhi (1398)",
+      "locator": "Prelude; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/mongolian-history-biographies/tamerlane",
+      "title": "Encyclopedia.com: Timur",
+      "locator": "Paragraph beginning “In 1398 he advanced on India …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:timurid-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1398-03",
+          "at": [66.97, 39.66],
+          "place": "Samarkand",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/people/history/mongolian-history-biographies/tamerlane",
+              "title": "Encyclopedia.com: Timur",
+              "locator": "Paragraph beginning “In 1398 he advanced on India …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1398-06",
+          "at": [69.17, 34.53],
+          "place": "Kabul",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1398-09-30",
+          "at": [71.3, 32.95],
+          "place": "Indus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+              "title": "Wikipedia (en): Sack of Delhi (1398)",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1398-10-10",
+          "at": [72.25, 30.52],
+          "place": "Tulamba",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+              "title": "Wikipedia (en): Sack of Delhi (1398)",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1398-10-25",
+          "at": [71.47, 30.2],
+          "place": "Multan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+              "title": "Wikipedia (en): Sack of Delhi (1398)",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1398-12-17",
+          "at": [77.21, 28.64],
+          "place": "Delhi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+              "title": "Wikipedia (en): Sack of Delhi (1398)",
+              "locator": "Prelude; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1399-01",
+          "at": [77.21, 28.64],
+          "place": "Delhi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sack_of_Delhi_(1398)",
+              "title": "Wikipedia (en): Sack of Delhi (1398)",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1399-01-15",
+          "at": [78.1, 29.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1399-03",
+          "at": [71.3, 32.95],
+          "place": "Indus",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1399-05",
+          "at": [66.97, 39.66],
+          "place": "Samarkand",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/people/history/mongolian-history-biographies/tamerlane",
+              "title": "Encyclopedia.com: Timur",
+              "locator": "Paragraph beginning “In 1398 he advanced on India …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:timur-in-delhi"
+      }
+    ]
+  }
+}

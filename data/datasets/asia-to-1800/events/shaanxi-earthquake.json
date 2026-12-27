@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:shaanxi-earthquake",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das tödlichste Erdbeben der Geschichte",
+    "en": "The deadliest earthquake in history"
+  },
+  "summary": {
+    "de": "Millionen leben in Höhlen im weichen Löss. In einer Januarnacht stürzen sie ein. Genannt werden 830.000 Tote.",
+    "en": "Millions live in caves in the soft loess. In a January night they collapse. The death toll given is 830,000."
+  },
+  "time": "1556-01-23",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q191293",
+    "wikipedia": {
+      "en": "1556 Shaanxi earthquake",
+      "de": "Erdbeben in Shaanxi 1556"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+      "title": "U.S. Geological Survey: Cool Earthquake Facts | U.S. Geological Survey",
+      "locator": "Paragraph beginning “The world’s deadliest recorded earthquake occurred …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1556_Shaanxi_earthquake",
+      "title": "Wikipedia (en): 1556 Shaanxi earthquake",
+      "locator": "Introduction; Earthquake"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [109.7, 34.5],
+      "name": {
+        "de": "Huaxian, Shaanxi, China",
+        "en": "Huaxian, Shaanxi, China"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:ming-dynasty",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Wohnhöhlen waren im Winter warm und im Sommer kühl, und sie kosteten nichts. Beim Beben am frühen Morgen begruben sie die Schlafenden. Flüsse änderten ihren Lauf, Mauern sanken ein. Der Gelehrte Qin Keda überlebte und schrieb einen Rat auf: Beim ersten Stoß nicht hinauslaufen, sondern ducken und warten. Die Zahl 830.000 stammt aus den Akten der Zeit. Neuere Forschung vermutet, dass etwa 100.000 Menschen direkt starben und die übrigen durch Hunger und Seuchen oder dass sie fortzogen.",
+        "en": "The cave homes were warm in winter and cool in summer, and they cost nothing. In the quake in the early morning they buried the sleepers. Rivers changed their course, walls sank. The scholar Qin Keda survived and wrote down some advice: at the first shock do not run out, but crouch and wait. The figure 830,000 comes from the files of the time. Newer research thinks that some 100,000 people died directly and that the others died of hunger and disease or moved away."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 100000,
+        "high": 830000,
+        "note": {
+          "de": "Die alte Zahl ist 830.000, darunter wohl Hungertote und Fortgezogene. Direkt starben etwa 100.000.",
+          "en": "The old figure is 830,000, probably including victims of hunger and people who left. Some 100,000 died directly."
+        }
+      }
+    ]
+  }
+}

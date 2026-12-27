@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:manila-massacre-1603",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker an den Chinesen von Manila",
+    "en": "The massacre of the Chinese of Manila"
+  },
+  "summary": {
+    "de": "Ohne chinesische Händler und Bäcker läuft in Manila nichts. Aus Angst vor ihnen töten Spanier und Verbündete mindestens 15.000.",
+    "en": "Nothing works in Manila without Chinese traders and bakers. Out of fear the Spanish and their allies kill at least 15,000."
+  },
+  "time": "1603-10",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7418039",
+    "wikipedia": {
+      "en": "Sangley Rebellion (1603)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://journals.openedition.org/sourcesarche/984",
+      "title": "OpenEdition Journals: The Invention of the “Sangley” in the Early Modern Spanish Philippines",
+      "locator": "Paragraph beginning “23Even Miguel de Benavides, whose protection …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sangley_Rebellion_(1603)",
+      "title": "Wikipedia (en): Sangley Rebellion (1603)",
+      "locator": "Background; Introduction; Spanish control"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.975, 14.596],
+      "name": {
+        "de": "Manila, Philippinen",
+        "en": "Manila, Philippines"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:chinese-of-the-philippines",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Manila lebten viel mehr Chinesen als Spanier, in einem eigenen Viertel, dem Parián. Im März 1603 kamen chinesische Beamte und fragten nach einem Berg aus Gold. Die Spanier glaubten, eine Flotte werde folgen. Drohungen und Gerüchte machten beiden Seiten Angst, im Oktober brach ein Aufstand los. In drei Wochen töteten Spanier und ihre Verbündeten 15.000 bis 30.000 Menschen. Danach ging in der Stadt vieles nicht mehr, denn Chinesen hatten das Brot gebacken, Bücher gebunden und Häuser gemauert. Bald kamen neue Händler.",
+        "en": "Many more Chinese than Spanish lived in Manila, in a quarter of their own, the Parián. In March 1603 Chinese officials came and asked about a mountain of gold. The Spanish believed a fleet would follow. Threats and rumours frightened both sides, and in October an uprising broke out. In three weeks the Spanish and their allies killed 15,000 to 30,000 people. Afterwards much in the city stood still, for the Chinese had baked the bread, bound the books and built the houses. Soon new traders came."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 15000,
+        "high": 30000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Chinesen nach verschiedenen zeitgenössischen Angaben.",
+          "en": "Chinese killed, according to different figures of the time."
+        }
+      }
+    ]
+  }
+}

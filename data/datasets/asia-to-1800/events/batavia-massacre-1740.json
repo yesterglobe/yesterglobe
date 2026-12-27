@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:batavia-massacre-1740",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker an den Chinesen von Batavia",
+    "en": "The massacre of the Chinese of Batavia"
+  },
+  "summary": {
+    "de": "In zwei Wochen töten Soldaten, Matrosen und Nachbarn etwa 10.000 Menschen. Die Kompanie hatte das Feuer eröffnet.",
+    "en": "In two weeks soldiers, sailors and neighbours kill some 10,000 people. The company had opened fire."
+  },
+  "time": {
+    "start": "1740-10-09",
+    "end": "1740-10-22"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1150578",
+    "wikipedia": {
+      "en": "1740 Batavia massacre",
+      "de": "Massaker von Batavia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/batavia",
+      "title": "Encyclopedia.com: Batavia",
+      "locator": "Paragraph beginning “Second was the massacre inflicted upon …”"
+    },
+    {
+      "url": "https://journals.openedition.org/archipel/3526",
+      "title": "OpenEdition Journals: Review of Leonard Blussé, De Chinezenmoord",
+      "locator": "Paragraph beginning “Leonard Blussé, De Chinezen Moord. De …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1740_Batavia_massacre",
+      "title": "Wikipedia (en): 1740 Batavia massacre",
+      "locator": "Introduction; Background; Follow-up and further violence; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.813, -6.135],
+      "name": {
+        "de": "Batavia, heute Jakarta, Indonesien",
+        "en": "Batavia, now Jakarta, Indonesia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:dutch-east-india-company",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:chinese-of-indonesia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tausende Chinesen arbeiteten in den Zuckermühlen vor der Stadt. Als der Preis fiel, verloren viele ihre Arbeit. Der Gouverneur drohte, sie nach Ceylon zu bringen, und es hieß, man werfe sie unterwegs ins Meer. Arbeiter griffen Wachposten an. Darauf wurden in Batavia die Häuser aller Chinesen durchsucht und beschossen, auch Kranke und Gefangene wurden getötet. Die Behörden setzten Kopfgeld aus. Gouverneur Valckenier kam später ins Gefängnis. Die Überlebenden mussten in ein eigenes Viertel ziehen, das heutige Glodok.",
+        "en": "Thousands of Chinese worked in the sugar mills outside the city. When the price fell, many lost their work. The governor threatened to take them to Ceylon, and it was said that they were thrown into the sea on the way. Workers attacked guard posts. Then the houses of all Chinese in Batavia were searched and fired at, and even the sick and prisoners were killed. The authorities offered head money. Governor Valckenier was later imprisoned. The survivors had to move to a quarter of their own, today’s Glodok."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tableau de la Partie de Batavia, ou s'est fait proprement le terrible Massacre des Chinois, le 9 Octob. 1740.jpg",
+        "caption": {
+          "de": "Der Mord an den Chinesen von Batavia auf einem Stich des 18. Jahrhunderts",
+          "en": "The murder of the Chinese of Batavia in an 18th-century print"
+        },
+        "credit": "Jakob van der Schley / Adolf van der Laan",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mindestzahl der getöteten Chinesen nach Schätzungen.",
+          "en": "Minimum number of Chinese killed, according to estimates."
+        }
+      }
+    ]
+  }
+}

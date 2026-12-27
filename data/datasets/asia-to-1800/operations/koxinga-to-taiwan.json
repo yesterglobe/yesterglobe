@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:koxinga-to-taiwan",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Koxinga setzt nach Taiwan über",
+    "en": "Koxinga crosses to Taiwan"
+  },
+  "summary": {
+    "de": "Mit Hunderten Dschunken und 25.000 Leuten fährt er von Kinmen über die Penghu-Inseln zur Festung der Niederländer.",
+    "en": "With hundreds of junks and 25,000 people he sails from Kinmen by way of the Penghu Islands to the fort of the Dutch."
+  },
+  "time": {
+    "start": "1661-03-23",
+    "end": "1661-04-07"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+      "title": "Wikipedia (en): Siege of Fort Zeelandia",
+      "locator": "Landing"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/cheng-cheng-kung",
+      "title": "Encyclopedia.com: Koxinga",
+      "locator": "Paragraph beginning “Koxinga (kŏksĬng´gə), Mandarin Kuo-hsing-yeh [lord of …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:kingdom-of-tungning",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1661-03-23",
+          "at": [118.32, 24.43],
+          "place": "Kinmen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+              "title": "Wikipedia (en): Siege of Fort Zeelandia",
+              "locator": "Landing"
+            }
+          ]
+        },
+        {
+          "t": "1661-03-24",
+          "at": [119.58, 23.57],
+          "place": "Penghu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+              "title": "Wikipedia (en): Siege of Fort Zeelandia",
+              "locator": "Landing"
+            }
+          ]
+        },
+        {
+          "t": "1661-03-30",
+          "at": [119.58, 23.57],
+          "place": "Penghu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+              "title": "Wikipedia (en): Siege of Fort Zeelandia",
+              "locator": "Landing"
+            }
+          ]
+        },
+        {
+          "t": "1661-04-02",
+          "at": [120.13, 23.05],
+          "place": "Tayoan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+              "title": "Wikipedia (en): Siege of Fort Zeelandia",
+              "locator": "Landing"
+            }
+          ]
+        },
+        {
+          "t": "1661-04-07",
+          "at": [120.16, 23.0],
+          "place": "Fort Zeelandia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia",
+              "title": "Wikipedia (en): Siege of Fort Zeelandia",
+              "locator": "Landing"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:koxinga"
+      }
+    ]
+  }
+}

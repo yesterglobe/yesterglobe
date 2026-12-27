@@ -4,8 +4,8 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Asia since 1200**: from the Mongols to our time. The time before is done, from the first cities to 1206. After it
-      there are only milestones, the war in the Pacific and imported events
+- [ ] **Asia since 1800**: from the colonial time to today. The time before is done, from the first cities to 1800. After
+      it there are only milestones, the war in the Pacific and imported events
 - [ ] **Borders of Africa**: before 1884 most states have no borders on the map, because no free source has drawn them.
       Since then the days of independence are exact, but the source leaves gaps: the Congo from 1885 to 1889, Western
       Sahara since 1976, the Italian part of Somalia after 1950. Whoever knows a free map can help most here
@@ -19,7 +19,7 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Better sources for our own events**: since December 2026 all 2,143 name at least one source besides Wikipedia.
+- [ ] **Better sources for our own events**: since December 2026 all 2,335 name at least one source besides Wikipedia.
       Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 

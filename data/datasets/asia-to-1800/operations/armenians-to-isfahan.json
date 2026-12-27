@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:armenians-to-isfahan",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Armenier von Dschulfa werden verschleppt",
+    "en": "The Armenians of Julfa are deported"
+  },
+  "summary": {
+    "de": "Schah Abbas lässt ihre Stadt räumen und niederbrennen. Viele ertrinken im Aras oder sterben im Winter. Die Händler müssen sich bei Isfahan ansiedeln.",
+    "en": "Shah Abbas has their town cleared and burned down. Many drown in the Aras or die in winter. The merchants have to settle near Isfahan."
+  },
+  "time": {
+    "start": "1604-08",
+    "end": "1605"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Surgun",
+      "title": "Wikipedia (en): Great Surgun",
+      "locator": "The mass deportation and its reasons; Consequences and assessments"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/iranian-history-biographies/abbas-i",
+      "title": "Encyclopedia.com: Abbas I",
+      "locator": "Paragraph beginning “Shah Abbas was fortunate in that …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/New_Julfa",
+      "title": "Wikipedia (en): New Julfa",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:armenians",
+      "means": "person",
+      "path": [
+        {
+          "t": "1604-08",
+          "at": [45.57, 38.97],
+          "place": "Dschulfa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Surgun",
+              "title": "Wikipedia (en): Great Surgun",
+              "locator": "The mass deportation and its reasons; Consequences and assessments"
+            }
+          ]
+        },
+        {
+          "t": "1604-10",
+          "at": [46.29, 38.08],
+          "place": "Täbris",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1605-02",
+          "at": [49.7, 34.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1605-06",
+          "at": [51.65, 32.63],
+          "place": "Neu-Dschulfa bei Isfahan",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Surgun",
+              "title": "Wikipedia (en): Great Surgun",
+              "locator": "The mass deportation and its reasons; Consequences and assessments"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:armenian-deportation"
+      }
+    ]
+  }
+}

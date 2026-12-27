@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:shimabara",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand von Shimabara",
+    "en": "The Shimabara Rebellion"
+  },
+  "summary": {
+    "de": "Hungernde Bauern, viele von ihnen Christen, besetzen eine alte Burg. Ihr Anführer ist 16 Jahre alt.",
+    "en": "Starving peasants, many of them Christians, occupy an old castle. Their leader is 16 years old."
+  },
+  "time": {
+    "start": "1637-12-17",
+    "end": "1638-04-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q696217",
+    "wikipedia": {
+      "en": "Shimabara Rebellion",
+      "de": "Shimabara-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/13776",
+      "title": "Nippon.com: Shimabara and the Suppression of Christianity in Japan",
+      "locator": "Paragraphs beginning “Shimabara’s feudal lord Matsukura Shigemasa maintained …”; “The castle was destroyed by the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shimabara_Rebellion",
+      "title": "Wikipedia (en): Shimabara Rebellion",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [130.255, 32.629],
+      "name": {
+        "de": "Burg Hara, Japan",
+        "en": "Hara Castle, Japan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:tokugawa-shogunate",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Fürst von Shimabara ließ sich eine Burg bauen und verlangte dafür immer mehr Reis. Wer nicht zahlte oder Christ war, wurde gefoltert. Ende 1637 erhoben sich die Bauern unter dem Jungen Amakusa Shiro. In der Burg Hara hielten sie monatelang gegen mehr als 120.000 Soldaten aus. Auch ein niederländisches Schiff beschoss sie. Als sie nichts mehr zu essen hatten, stürmte das Heer. Etwa 37.000 Menschen wurden getötet. Der Fürst wurde später ebenfalls hingerichtet. Die Regierung wies danach die Portugiesen aus.",
+        "en": "The lord of Shimabara had a castle built and demanded ever more rice for it. Those who did not pay or were Christians were tortured. At the end of 1637 the peasants rose under the boy Amakusa Shiro. In Hara Castle they held out for months against more than 120,000 soldiers. A Dutch ship fired at them too. When they had nothing left to eat, the army stormed. Some 37,000 people were killed. The lord was later executed as well. The government then expelled the Portuguese."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Shimabara Rebellion Battle Folding Screen by Saito Shuho.jpg",
+        "caption": {
+          "de": "Der Sturm auf die Burg Hara. Japanischer Wandschirm von 1837",
+          "en": "The storming of Hara castle. Japanese folding screen of 1837"
+        },
+        "credit": "Saito Shuho (1772-1859), 斎藤 秋圃",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 37000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Aufständische und ihre Familien nach der Überlieferung.",
+          "en": "Rebels and their families killed, according to tradition."
+        }
+      }
+    ]
+  }
+}
