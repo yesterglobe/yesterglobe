@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:spanish-inquisition",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Inquisition kommt nach Spanien",
+    "en": "The Inquisition comes to Spain"
+  },
+  "summary": {
+    "de": "Sie jagt Christen, deren Eltern oder Großeltern Juden waren. In den ersten Jahrzehnten sterben etwa 2.000 Menschen.",
+    "en": "It hunts Christians whose parents or grandparents were Jews. In the first decades about 2,000 people die."
+  },
+  "time": {
+    "start": "1478-11-01",
+    "end": "1530"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q184725",
+    "wikipedia": {
+      "en": "Spanish Inquisition",
+      "de": "Spanische Inquisition"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+      "title": "Wikipedia (en): Spanish Inquisition",
+      "locator": "Introduction; Trials; End of the Inquisition"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/08026a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Inquisition",
+      "locator": "Paragraphs beginning “The Spanish Inquisition, however, properly begins …”; “Fray Tomás Torquemada (b. at Valladolid …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/4373-chronology",
+      "title": "Jewish Encyclopedia: CHRONOLOGY",
+      "locator": "Paragraph beginning “1481. The Inquisition against the Maranos …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.998, 37.385],
+      "name": {
+        "de": "Sevilla",
+        "en": "Seville"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:castile",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1391 haben Christen in Spanien jüdische Viertel überfallen, und viele Juden ließen sich aus Angst taufen. Ihren Kindern und Enkeln traut man nicht. Isabella und Ferdinand bekommen vom Papst die Erlaubnis für ein eigenes Gericht. Nachbarn zeigen Nachbarn an: Am Samstag steigt kein Rauch aus dem Schornstein, also hält jemand heimlich den Sabbat. Wer beschuldigt wird, erfährt nicht, von wem, und wird oft gefoltert. Auf großen Plätzen liest man die Urteile vor. In 350 Jahren werden wohl 3.000 bis 5.000 Menschen hingerichtet, die meisten in den ersten fünfzig. Abgeschafft wird das Gericht erst 1834.",
+        "en": "In 1391 Christians in Spain attacked Jewish quarters, and many Jews were baptised out of fear. Their children and grandchildren are not trusted. Isabella and Ferdinand get permission from the pope for a court of their own. Neighbours report neighbours: no smoke rises from the chimney on Saturday, so someone is secretly keeping the Sabbath. The accused do not learn who accused them, and many are tortured. On great squares the sentences are read out. In 350 years probably 3,000 to 5,000 people are executed, most of them in the first fifty. The court is abolished only in 1834."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 2000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Hingerichtete zwischen 1480 und 1530, geschätzt.",
+          "en": "Executed between 1480 and 1530, an estimate."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "La Virgen de los Reyes Católicos.jpg",
+        "caption": {
+          "de": "Das Königspaar kniet vor Maria, hinter dem König der Großinquisitor. Bild um 1491",
+          "en": "The royal couple kneels before Mary, behind the king the Grand Inquisitor. Painting of about 1491"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Francisco rizi-auto de fe.jpg",
+        "caption": {
+          "de": "Ein Urteilstag in Madrid, 1680. Gemälde von Francisco Rizi",
+          "en": "A day of judgment in Madrid, 1680. Painting by Francisco Rizi"
+        },
+        "credit": "Francisco Rizi",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

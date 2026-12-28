@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:montsegur",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Feuer am Montségur",
+    "en": "The fire at Montségur"
+  },
+  "summary": {
+    "de": "Nach neun Monaten ergibt sich die letzte große Burg der Katharer. Etwa 210 Menschen gehen lieber in die Flammen.",
+    "en": "After nine months the last great castle of the Cathars surrenders. About 210 people prefer the flames."
+  },
+  "time": {
+    "start": "1243-05",
+    "end": "1244-03-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2750233",
+    "wikipedia": {
+      "en": "Siege of Montségur",
+      "de": "Belagerung des Montségur"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Montségur",
+      "title": "Wikipedia (en): Siege of Montségur",
+      "locator": "Introduction; Surrender"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Albigensian_Crusade",
+      "title": "Wikipedia (en): Albigensian Crusade",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/03435a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Cathari",
+      "locator": "Paragraph beginning “The essential characteristic of the Catharist …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.8326, 42.8757],
+      "name": {
+        "de": "Montségur, Pyrenäen",
+        "en": "Montségur, Pyrenees"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cathars",
+        "role": "victim"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Burg liegt auf einem steilen Felsen. Oben leben die „Vollkommenen“, die Prediger der Katharer, Frauen wie Männer. 1242 haben Ritter aus Montségur zwei Inquisitoren getötet, danach schickt der König ein Heer. Wer seinem Glauben abschwört, darf gehen. Die anderen bekommen zwei Wochen Bedenkzeit. In dieser Zeit treten sogar noch einige Söldner zu den Katharern über. Am Fuß des Berges brennt dann der Scheiterhaufen. Die Inquisition spürt in den folgenden Jahrzehnten die Übrigen auf. Der Süden gehört nun fest zu Frankreich.",
+        "en": "The castle lies on a steep rock. Up there live the “perfect ones”, the preachers of the Cathars, women as well as men. In 1242 knights from Montségur killed two inquisitors, after which the king sends an army. Whoever renounces the faith may go. The others get two weeks to think it over. In that time some mercenaries even join the Cathars. Then the pyre burns at the foot of the mountain. In the decades that follow the Inquisition tracks down the rest. The south now belongs firmly to France."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 210,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 210 Menschen wurden verbrannt.",
+          "en": "About 210 people were burned."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Montsegur montagne.jpg",
+        "caption": {
+          "de": "Der Montségur. Die Ruine gehört zu einer späteren Festung",
+          "en": "Montségur. The ruin belongs to a later fortress"
+        },
+        "credit": "Jean-Yves Didier The original uploader was Jydidier at French Wikipedia",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

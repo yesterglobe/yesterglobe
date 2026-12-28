@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:templars-destroyed",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Frankreich vernichtet die Templer",
+    "en": "France destroys the Templars"
+  },
+  "summary": {
+    "de": "An einem Morgen lässt König Philipp alle Tempelritter verhaften. Unter der Folter gestehen sie fast alles.",
+    "en": "On one morning King Philip has all the Templars arrested. Under torture they confess almost anything."
+  },
+  "time": {
+    "start": "1307-10-13",
+    "end": "1314-03-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q685604",
+    "wikipedia": {
+      "en": "Trials of the Knights Templar",
+      "de": "Templerprozess"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Trials_of_the_Knights_Templar",
+      "title": "Wikipedia (en): Trials of the Knights Templar",
+      "locator": "Introduction; Charges against the Templars; Plan and the arrest"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/14493a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: The Knights Templar",
+      "locator": "Paragraphs beginning “The second phase of the process …”; “Philip the Fair made a preliminary …”; “The pope reserved to his own …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3611, 48.8644],
+      "name": {
+        "de": "Temple, Paris",
+        "en": "Temple, Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "formation:knights-templar",
+        "role": "victim"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Verlust des Heiligen Landes sind die Templer vor allem eines: reich. König Philipp hat Schulden, auch bei ihnen. Er wirft ihnen vor, sie würden auf das Kreuz spucken und Götzen anbeten. Die Befehle gehen heimlich an alle Orte, geöffnet am selben Tag. Gefolterte gestehen, viele widerrufen später. 54 von ihnen werden deshalb in Paris verbrannt. Der Papst löst den Orden 1312 auf, der Besitz geht an die Johanniter. 1314 stirbt der letzte Großmeister Jacques de Molay auf dem Scheiterhaufen. Vorher nimmt er sein Geständnis zurück: Der Orden sei unschuldig.",
+        "en": "After the loss of the Holy Land the Templars are above all one thing: rich. King Philip has debts, with them too. He accuses them of spitting on the cross and worshipping idols. The orders go out secretly to all places, opened on the same day. Under torture men confess, and many later take it back. For that 54 of them are burned in Paris. In 1312 the pope dissolves the order; its property goes to the Hospitallers. In 1314 the last grand master, Jacques de Molay, dies at the stake. First he takes back his confession: the order, he says, is innocent."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Templars on Stake.jpg",
+        "caption": {
+          "de": "Templer werden verbrannt. Chronik des 14. Jahrhunderts",
+          "en": "Templars are burned. Chronicle of the 14th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Templars Burning.jpg",
+        "caption": {
+          "de": "Der letzte Großmeister auf dem Scheiterhaufen. Handschrift, um 1380",
+          "en": "The last grand master at the stake. Manuscript, about 1380"
+        },
+        "credit": "Workshop of Virgil Master",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

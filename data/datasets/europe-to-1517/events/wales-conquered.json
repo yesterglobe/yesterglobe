@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:wales-conquered",
+  "kind": "event.war",
+  "title": {
+    "de": "England nimmt Wales",
+    "en": "England takes Wales"
+  },
+  "summary": {
+    "de": "Eduard I. besiegt den letzten walisischen Fürsten und sperrt das Land mit Burgen ein.",
+    "en": "Edward I defeats the last Welsh prince and locks the country in with castles."
+  },
+  "time": {
+    "start": "1277",
+    "end": "1283"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5162450",
+    "wikipedia": {
+      "en": "Conquest of Wales by Edward I",
+      "de": "Eroberung von Wales durch König Eduard I."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conquest_of_Wales_by_Edward_I",
+      "title": "Wikipedia (en): Conquest of Wales by Edward I",
+      "locator": "Introduction; Background: Wales in the High Middle Ages; Colonisation and castle building; Campaign of 1282–83"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/edward-i",
+      "title": "Encyclopedia.com: Edward I",
+      "locator": "Paragraph beginning “On his tomb in Westminster abbey …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.2767, 53.1393],
+      "name": {
+        "de": "Caernarfon",
+        "en": "Caernarfon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:welsh",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Llywelyn herrscht über den Norden von Wales und trägt den Titel Fürst von Wales. Nach dem ersten Krieg behält er nur noch den Westen. 1282 erheben sich die Waliser erneut. Llywelyn wird in eine Falle gelockt und getötet. Sein Bruder Dafydd wird ein Jahr später als Verräter hingerichtet. Um das Land zu halten, baut Eduard einen Ring aus Burgen: Conwy, Harlech, Caernarfon. Englische Siedler ziehen in neue Städte, walisische Bauern verlieren ihr Land. Den Titel „Fürst von Wales“ trägt später der englische Thronfolger.",
+        "en": "Llywelyn rules the north of Wales and bears the title Prince of Wales. After the first war he keeps only the west. In 1282 the Welsh rise again. Llywelyn is lured into a trap and killed. A year later his brother Dafydd is executed as a traitor. To hold the land Edward builds a ring of castles: Conwy, Harlech, Caernarfon. English settlers move into new towns, and Welsh peasants lose their land. Later the heir to the English throne bears the title “Prince of Wales”."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "North Wales Caernarfon Castle.jpg",
+        "caption": {
+          "de": "Caernarfon, eine der Burgen Eduards",
+          "en": "Caernarfon, one of Edward’s castles"
+        },
+        "credit": "Manfred Heyde",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

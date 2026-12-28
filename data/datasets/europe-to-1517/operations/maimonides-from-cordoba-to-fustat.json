@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:maimonides-from-cordoba-to-fustat",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Maimonides flieht von Córdoba nach Kairo",
+    "en": "Maimonides flees from Córdoba to Cairo"
+  },
+  "summary": {
+    "de": "Mit etwa zehn Jahren verliert er seine Heimat. Erst zwanzig Jahre später findet die Familie in Ägypten Ruhe.",
+    "en": "At about the age of ten he loses his home. Only twenty years later does the family find rest in Egypt."
+  },
+  "time": {
+    "start": "1148",
+    "end": "1168"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maimonides",
+      "title": "Wikipedia (en): Maimonides",
+      "locator": "Exile from Spain; Settlement in Egypt"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/09540b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Teaching of Moses Maimonides",
+      "locator": "Paragraph beginning “Moses ben Maimun (Arabic, Abu Amran …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:jews",
+      "means": "person",
+      "path": [
+        {
+          "t": "1148",
+          "at": [-4.78, 37.88],
+          "place": "Córdoba",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maimonides",
+              "title": "Wikipedia (en): Maimonides",
+              "locator": "Exile from Spain; Settlement in Egypt"
+            }
+          ]
+        },
+        {
+          "t": "1160",
+          "at": [-4.98, 34.06],
+          "place": "Fès",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maimonides",
+              "title": "Wikipedia (en): Maimonides",
+              "locator": "Exile from Spain; Settlement in Egypt"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1165-04",
+          "at": [-5.5, 35.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1165-04-20",
+          "at": [12.0, 37.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1165-05-16",
+          "at": [35.07, 32.92],
+          "place": "Akko",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maimonides",
+              "title": "Wikipedia (en): Maimonides",
+              "locator": "Exile from Spain; Settlement in Egypt"
+            }
+          ]
+        },
+        {
+          "t": "1165-10",
+          "at": [35.23, 31.78],
+          "place": "Jerusalem",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maimonides",
+              "title": "Wikipedia (en): Maimonides",
+              "locator": "Exile from Spain; Settlement in Egypt"
+            }
+          ]
+        },
+        {
+          "t": "1168",
+          "at": [31.23, 30.0],
+          "place": "Fustat, heute Kairo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maimonides",
+              "title": "Wikipedia (en): Maimonides",
+              "locator": "Exile from Spain; Settlement in Egypt"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:maimonides-flees"
+      }
+    ]
+  }
+}

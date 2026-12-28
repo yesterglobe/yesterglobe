@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:peasants-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Als Adam grub und Eva spann",
+    "en": "When Adam delved and Eve span"
+  },
+  "summary": {
+    "de": "Englands Bauern ziehen nach London. Ein Junge von 14 Jahren verspricht ihnen die Freiheit und bricht sein Wort.",
+    "en": "England’s peasants march on London. A boy of 14 promises them freedom and breaks his word."
+  },
+  "time": {
+    "start": "1381-05-30",
+    "end": "1381-07-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q498871",
+    "wikipedia": {
+      "en": "Peasants' Revolt",
+      "de": "Bauernaufstand von 1381 in England"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+      "title": "Wikipedia (en): Peasants' Revolt",
+      "locator": "War and finance; March on the capital; Overview; Economics"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/11/how-medieval-writers-responded-to-the-peasants-revolt/",
+      "title": "Medievalists.net: How Medieval Writers Responded to the Peasants' Revolt",
+      "locator": "Paragraph beginning “They were then transformed by God’s …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0759, 51.5081],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:english-commons",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit der Pest fehlen Arbeiter, doch ein Gesetz verbietet höhere Löhne. Nun soll jeder zum dritten Mal eine Kopfsteuer zahlen, arm so viel wie reich. „Als Adam grub und Eva spann, wer war denn da der Edelmann?“, fragt der Prediger John Ball. Zehntausende kommen aus Kent und Essex. Sie verbrennen Schuldbücher und töten den Erzbischof von Canterbury. König Richard verspricht das Ende der Leibeigenschaft. Am nächsten Tag erschlägt der Bürgermeister den Anführer Wat Tyler vor seinen Augen. Danach nimmt der König alles zurück, mindestens 1.500 Menschen sterben. Eine Kopfsteuer wagt England lange nicht mehr.",
+        "en": "Since the plague workers are scarce, but a law forbids higher wages. Now everyone is to pay a poll tax for the third time, the poor as much as the rich. “When Adam delved and Eve span, who was then a gentleman?” asks the preacher John Ball. Tens of thousands come from Kent and Essex. They burn records of debts and kill the archbishop of Canterbury. King Richard promises an end to serfdom. The next day the mayor strikes down the leader Wat Tyler before his eyes. Then the king takes everything back, and at least 1,500 people die. England does not dare another poll tax for a long time."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Aufständische, mindestens.",
+          "en": "Rebels killed, at least."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "John Ball encouraging Wat Tyler rebels from ca 1470 MS of Froissart Chronicles in BL.jpg",
+        "caption": {
+          "de": "John Ball zu Pferd vor den Aufständischen. Miniatur aus den Chroniken von Jean Froissart, 15. Jahrhundert",
+          "en": "John Ball on horseback in front of the rebels. Miniature from the chronicles of Jean Froissart, 15th century"
+        },
+        "credit": "Unknown medieval artist illustrating Froissart's Chronicles",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "DeathWatTylerFull.jpg",
+        "caption": {
+          "de": "Wat Tyler wird erschlagen, rechts spricht der junge König zu den Bauern",
+          "en": "Wat Tyler is killed, on the right the young king speaks to the peasants"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

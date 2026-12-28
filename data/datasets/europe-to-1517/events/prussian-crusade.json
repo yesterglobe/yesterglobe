@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:prussian-crusade",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Deutsche Orden erobert Preußen",
+    "en": "The Teutonic Order conquers Prussia"
+  },
+  "summary": {
+    "de": "Ein polnischer Herzog ruft Ritter gegen seine heidnischen Nachbarn. Sie bleiben und gründen einen eigenen Staat.",
+    "en": "A Polish duke calls in knights against his pagan neighbours. They stay and found a state of their own."
+  },
+  "time": {
+    "start": "1230",
+    "end": "1283"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2665664",
+    "wikipedia": {
+      "en": "Prussian Crusade",
+      "de": "Preußenfahrt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Prussian_Crusade",
+      "title": "Wikipedia (en): Prussian Crusade",
+      "locator": "Introduction; Invitation of the Teutonic Order"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/State_of_the_Teutonic_Order",
+      "title": "Wikipedia (en): State of the Teutonic Order",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.medievalists.net/2020/01/the-prussian-uprisings-a-story-of-knights-pagans-traitors-and-miracles/",
+      "title": "Medievalists.net: The Prussian Uprisings: A Story of Knights, Pagans, Traitors, and Miracles",
+      "locator": "Paragraph beginning “The Prussian Uprisings: A Story of …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/12519c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Prussia",
+      "locator": "Paragraph beginning “The beginnings of the state are …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/middle-eastern-history/teutonic-knights",
+      "title": "Encyclopedia.com: Teutonic Knights",
+      "locator": "Paragraph beginning “Founding and Organization. The Teutonic Order …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.612, 53.01],
+      "name": {
+        "de": "Thorn, heute Toruń",
+        "en": "Thorn, today Toruń"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:teutonic-order",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:prussians",
+        "role": "defender"
+      },
+      {
+        "actor": "state:poland-piast",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Prußen sind ein baltisches Volk mit eigenen Göttern und heiligen Hainen. Weil sie sein Land überfallen, holt Konrad von Masowien den Deutschen Orden. Kaiser und Papst schenken den Rittern das Land, das sie erobern. Sie bauen Burg um Burg und holen deutsche Siedler. Die Prußen wehren sich in mehreren Aufständen. Am Ende sind sie unterworfen und getauft, manche fliehen nach Litauen. Ihre Sprache und ihr Glaube verschwinden mit der Zeit. Ihr Name geht auf die Eroberer über: Preußen.",
+        "en": "The Old Prussians are a Baltic people with gods of their own and sacred groves. Because they raid his land, Konrad of Masovia calls in the Teutonic Order. Emperor and pope grant the knights the land they conquer. They build castle after castle and bring German settlers. The Prussians resist in several uprisings. In the end they are subdued and baptised; some flee to Lithuania. In time their language and their faith disappear. Their name passes to the conquerors: Prussia."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Panorama of Malbork Castle, part 4.jpg",
+        "caption": {
+          "de": "Die Marienburg, später der Hauptsitz des Ordens",
+          "en": "Malbork Castle, later the headquarters of the Order"
+        },
+        "credit": "DerHexer ; derivate work: Carschten",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

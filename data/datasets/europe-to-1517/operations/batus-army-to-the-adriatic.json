@@ -1,0 +1,157 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:batus-army-to-the-adriatic",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Mongolen reiten bis an die Adria",
+    "en": "The Mongols ride as far as the Adriatic"
+  },
+  "summary": {
+    "de": "Von Kyiv über die Karpaten in die ungarische Ebene, dann hinter dem König her bis ans Meer. Im Frühjahr 1242 kehren sie um.",
+    "en": "From Kyiv across the Carpathians into the Hungarian plain, then after the king as far as the sea. In spring 1242 they turn back."
+  },
+  "time": {
+    "start": "1240-12-06",
+    "end": "1242-03"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+      "title": "Wikipedia (en): Siege of Kiev (1240)",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+      "title": "Wikipedia (en): Battle of Mohi",
+      "locator": "Mongol invasions in Europe; Initial actions; Introduction; Aftermath"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary",
+      "title": "Wikipedia (en): First Mongol invasion of Hungary",
+      "locator": "Croatia and Dalmatia; Mongol withdrawal"
+    },
+    {
+      "url": "https://www.medievalists.net/2022/02/mongol-conquest-hungary/",
+      "title": "Medievalists.net: The Mongol Conquest of Hungary in 1241-2",
+      "locator": "Paragraphs beginning “On the night of April 10 …”; “The events of the year 1241 …”; “There were very few places where …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:mongol-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "1240-12-06",
+          "at": [30.52, 50.45],
+          "place": "Kyiv",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+              "title": "Wikipedia (en): Siege of Kiev (1240)",
+              "locator": "Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1241-03-12",
+          "at": [23.1, 48.8],
+          "place": "Pass von Verecke in den Karpaten",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+              "title": "Wikipedia (en): Battle of Mohi",
+              "locator": "Mongol invasions in Europe; Initial actions; Introduction; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1241-03-15",
+          "at": [19.05, 47.5],
+          "place": "Pest",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+              "title": "Wikipedia (en): Battle of Mohi",
+              "locator": "Mongol invasions in Europe; Initial actions; Introduction; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1241-04-11",
+          "at": [20.9, 47.95],
+          "place": "Muhi am Sajó",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+              "title": "Wikipedia (en): Battle of Mohi",
+              "locator": "Mongol invasions in Europe; Initial actions; Introduction; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1242-01",
+          "at": [18.74, 47.8],
+          "place": "Gran, heute Esztergom",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Mohi",
+              "title": "Wikipedia (en): Battle of Mohi",
+              "locator": "Mongol invasions in Europe; Initial actions; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1242-03-10",
+          "at": [16.25, 43.55],
+          "place": "Traù, heute Trogir",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary",
+              "title": "Wikipedia (en): First Mongol invasion of Hungary",
+              "locator": "Croatia and Dalmatia; Mongol withdrawal"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1242-03-31",
+          "at": [18.0, 43.6],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary",
+              "title": "Wikipedia (en): First Mongol invasion of Hungary",
+              "locator": "Croatia and Dalmatia; Mongol withdrawal"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:kyiv-1240"
+      },
+      {
+        "type": "part-of",
+        "to": "europe:mongols-in-hungary"
+      }
+    ]
+  }
+}

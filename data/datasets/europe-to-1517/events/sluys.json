@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sluys",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Eine Flotte in Ketten",
+    "en": "A fleet in chains"
+  },
+  "summary": {
+    "de": "Frankreichs Schiffe liegen aneinandergebunden im Hafen von Sluis. Kaum eines entkommt.",
+    "en": "France’s ships lie bound together in the harbour of Sluys. Hardly one escapes."
+  },
+  "time": "1340-06-24",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q871366",
+    "wikipedia": {
+      "en": "Battle of Sluys",
+      "de": "Seeschlacht von Sluis"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sluys",
+      "title": "Wikipedia (en): Battle of Sluys",
+      "locator": "Introduction; Prelude; Battle"
+    },
+    {
+      "url": "https://www.medievalists.net/2023/04/the-battle-of-sluys-1340/",
+      "title": "Medievalists.net: The Battle of Sluys (1340)",
+      "locator": "Paragraph beginning “The Battle of Sluys (1340) - …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.3869, 51.3086],
+      "name": {
+        "de": "Sluis, Flandern",
+        "en": "Sluys, Flanders"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Franzosen wollen den Kanal sperren und binden ihre 230 Schiffe mit Ketten zu schwimmenden Burgen zusammen. Das hilft den Engländern: Sie greifen ein Schiff nach dem anderen an. Von den Masten schießen Bogenschützen auf die Decks, dann springen Ritter hinüber. Wer ins Wasser fällt, ertrinkt meist. 16.000 bis 20.000 Menschen sterben an einem Tag. Beide Befehlshaber werden gefangen und getötet. Von nun an kann England seine Heere fast ungestört über das Meer bringen.",
+        "en": "The French want to block the Channel and bind their 230 ships together with chains into floating castles. That helps the English: they attack one ship after another. From the masts archers shoot down on the decks, then knights leap across. Whoever falls into the water usually drowns. Between 16,000 and 20,000 people die in one day. Both commanders are captured and killed. From now on England can bring its armies across the sea almost undisturbed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 16000,
+        "high": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Fast nur Franzosen.",
+          "en": "Almost all French."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "BattleofSluys.jpeg",
+        "caption": {
+          "de": "Die Seeschlacht. Miniatur aus den Chroniken von Jean Froissart, 15. Jahrhundert",
+          "en": "The sea battle. Miniature from the chronicles of Jean Froissart, 15th century"
+        },
+        "credit": "Loyset Liédet",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Edward III noble.jpg",
+        "caption": {
+          "de": "Goldmünze Eduards III. mit dem König im Schiff",
+          "en": "Gold coin of Edward III with the king in a ship"
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

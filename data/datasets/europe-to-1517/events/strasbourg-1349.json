@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:strasbourg-1349",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Straßburg verbrennt seine Juden",
+    "en": "Strasbourg burns its Jews"
+  },
+  "summary": {
+    "de": "Ein Gerücht macht die Juden schuld an der Pest. Noch ist kein Mensch in der Stadt daran gestorben.",
+    "en": "A rumour blames the Jews for the plague. No one in the city has yet died of it."
+  },
+  "time": "1349-02-14",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q476345",
+    "wikipedia": {
+      "en": "Strasbourg massacre",
+      "de": "Judenpogrom in Straßburg 1349"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strasbourg_massacre",
+      "title": "Wikipedia (en): Strasbourg massacre",
+      "locator": "Introduction; Antisemitism in the population"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jacob-von-konigshofen",
+      "title": "Encyclopedia.com: Jacob von Königshofen",
+      "locator": "Paragraph beginning “On Saturday—that was St. Valentine's Day—they …”"
+    },
+    {
+      "url": "https://jewishencyclopedia.com/articles/14069-strasburg",
+      "title": "Jewish Encyclopedia: STRASBURG",
+      "locator": "Paragraph beginning “On Saturday, Feb. 14, 1349, the …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/3349-black-death",
+      "title": "Jewish Encyclopedia: BLACK DEATH",
+      "locator": "Paragraph beginning “The first outbreak seems to have …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.7521, 48.5846],
+      "name": {
+        "de": "Straßburg",
+        "en": "Strasbourg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:citizens-of-strasbourg",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Genfer See haben Juden unter der Folter gestanden, sie hätten Brunnen vergiftet. Briefe tragen die Lüge von Stadt zu Stadt. Der Rat von Straßburg glaubt sie nicht und schützt die Juden. Da stürzen die Zünfte den Rat. Am Valentinstag treibt man die Juden auf ihren Friedhof und verbrennt sie auf einem Gerüst aus Holz. Wer sich taufen lässt, darf leben, viele kleine Kinder nimmt man den Eltern weg. Alle Schulden sind gestrichen, das Bargeld teilen sich die Handwerker. „Das Geld war das Gift, das die Juden tötete“, schreibt ein Chronist der Stadt.",
+        "en": "On Lake Geneva Jews have confessed under torture that they poisoned wells. Letters carry the lie from town to town. The council of Strasbourg does not believe it and protects the Jews. So the guilds overthrow the council. On St Valentine’s Day the Jews are driven to their cemetery and burned on a wooden platform. Those who accept baptism may live, and many small children are taken from their parents. All debts are cancelled, and the craftsmen share the cash. “The money was the poison that killed the Jews”, writes a chronicler of the city."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 2000,
+        "low": 200,
+        "high": 2000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Ältere Berichte nennen 2.000. Heutige Schätzungen liegen oft viel niedriger.",
+          "en": "Old reports give 2,000. Estimates today are often much lower."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Doutielt1.jpg",
+        "caption": {
+          "de": "Juden werden wegen der Pest verbrannt. Handschrift aus Tournai, um 1353",
+          "en": "Jews are burned because of the plague. Manuscript from Tournai, about 1353"
+        },
+        "credit": "Pierart dou Tielt (fl. 1340-1360)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

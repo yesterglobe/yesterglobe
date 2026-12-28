@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:inquisition",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Der Papst schickt Ermittler",
+    "en": "The pope sends investigators"
+  },
+  "summary": {
+    "de": "Gregor IX. beauftragt Mönche, Andersgläubige aufzuspüren. Die Inquisition fragt nach, schreibt mit und bestraft.",
+    "en": "Gregory IX charges friars with tracking down people of other beliefs. The Inquisition asks, records and punishes."
+  },
+  "time": {
+    "start": "1231",
+    "end": "1233"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2553591",
+    "wikipedia": {
+      "en": "Medieval Inquisition"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Medieval_Inquisition",
+      "title": "Wikipedia (en): Medieval Inquisition",
+      "locator": "Introduction; Papal inquisition; Cathars"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/08026a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Inquisition",
+      "locator": "Paragraphs beginning “What was the immediate provocation? Contemporary …”; “In other words, he tells us …”; “When no voluntary admission was made …”"
+    },
+    {
+      "url": "https://www.medievalists.net/2012/10/ruthless-oppressors-unraveling-the-myth-about-the-spanish-inquisition/",
+      "title": "Medievalists.net: Ruthless Oppressors? Unraveling the Myth About the Spanish Inquisition",
+      "locator": "Paragraph beginning “Ruthless Oppressors? Unraveling the Myth About …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.5057, 41.8859],
+      "name": {
+        "de": "Lateran, Rom",
+        "en": "Lateran, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:papacy",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:cathars",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bisher sollten Bischöfe gegen Abweichler vorgehen, oder es tat eine wütende Menge. Nun reisen Dominikaner und Franziskaner als Richter des Papstes durchs Land. Sie verhören Zeugen, legen Register an und vergleichen Aussagen noch nach Jahren. Der Angeklagte erfährt nicht, wer ihn beschuldigt. Bald ist auch Folter erlaubt. Die meisten müssen Kreuze auf der Kleidung tragen oder pilgern. Wer nicht abschwört, wird der weltlichen Macht übergeben und verbrannt. Viele Bilder im Kopf stammen aber aus späterer Zeit und aus Spanien.",
+        "en": "Until now bishops were meant to act against dissenters, or an angry crowd did it. Now Dominicans and Franciscans travel the country as judges of the pope. They question witnesses, keep registers and compare statements even years later. The accused does not learn who has charged them. Soon torture is allowed too. Most have to wear crosses on their clothes or go on pilgrimage. Whoever does not recant is handed over to the secular power and burned. But many images in our heads come from later times and from Spain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Berruguete ordeal.jpg",
+        "caption": {
+          "de": "Dominikus lässt Bücher der Katharer verbrennen. Gemälde von Pedro Berruguete, 1490er Jahre",
+          "en": "Dominic has books of the Cathars burned. Painting by Pedro Berruguete, 1490s"
+        },
+        "credit": "Pedro Berruguete",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kalka",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Mongolen kommen zum ersten Mal",
+    "en": "The Mongols come for the first time"
+  },
+  "summary": {
+    "de": "Fürsten der Rus und Kumanen kämpfen an der Kalka gegen ein unbekanntes Heer. Kaum jemand kommt zurück.",
+    "en": "Princes of the Rus and Cumans fight an unknown army on the Kalka. Hardly anyone returns."
+  },
+  "time": "1223-05-31",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q570204",
+    "wikipedia": {
+      "en": "Battle of the Kalka River",
+      "de": "Schlacht an der Kalka"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River",
+      "title": "Wikipedia (en): Battle of the Kalka River",
+      "locator": "Introduction; Prelude; Aftermath; Rus' attack"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)",
+      "title": "Wikipedia (en): Siege of Kiev (1240)",
+      "locator": "Background"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/alexander-nevsky",
+      "title": "Encyclopedia.com: Alexander Nevsky",
+      "locator": "Paragraph beginning “N umbered among the greatest of …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/13231c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Russia",
+      "locator": "Paragraph beginning “The ethnographical history of primitive Russia …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.77, 47.25],
+      "name": {
+        "de": "Kalka, heute Gebiet Donezk",
+        "en": "Kalka, today Donetsk region"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mongol-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kyivan-rus",
+        "role": "defender"
+      },
+      {
+        "actor": "people:cumans",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Niemand in der Rus weiß, wer diese Fremden sind. Die Reiter haben gerade Persien durchquert und den Kaukasus überwunden. Die Kumanen bitten ihre alten Feinde um Hilfe: Heute nehmen sie unser Land, morgen eures. Mehrere Fürsten ziehen los, doch jeder für sich. Neun Tage lang weichen die Mongolen aus, dann schlagen sie zu. Gefangene Fürsten werden unter Brettern erdrückt, auf denen die Sieger essen. Danach verschwinden die Fremden wieder. Vierzehn Jahre später kommen sie zurück.",
+        "en": "No one in the Rus knows who these strangers are. The horsemen have just crossed Persia and overcome the Caucasus. The Cumans ask their old enemies for help: today they take our land, tomorrow yours. Several princes set out, but each on his own. For nine days the Mongols give way, then they strike. Captured princes are crushed under boards on which the victors dine. Then the strangers vanish again. Fourteen years later they return."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "MongolCavalrymen.jpg",
+        "caption": {
+          "de": "Mongolische Reiter in einer persischen Handschrift, 14. Jahrhundert",
+          "en": "Mongol horsemen in a Persian manuscript, 14th century"
+        },
+        "credit": "Sayf al-Vâhidî. Hérât. Afghanistan",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

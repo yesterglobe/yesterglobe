@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:knights-templar",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Mönche, die kämpfen",
+    "en": "Monks who fight"
+  },
+  "summary": {
+    "de": "Aus neun Rittern in Jerusalem wird ein Orden mit Burgen, Höfen und einer Art Bank in ganz Europa.",
+    "en": "Nine knights in Jerusalem become an order with castles, farms and a kind of bank all over Europe."
+  },
+  "time": "1129",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Knights_Templar",
+      "title": "Wikipedia (en): Knights Templar",
+      "locator": "Rise; Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/14493a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: The Knights Templar",
+      "locator": "Paragraphs beginning “Immediately after the deliverance of Jerusalem …”; “The Templars had as yet neither …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.0744, 48.2973],
+      "name": {
+        "de": "Troyes, Champagne",
+        "en": "Troyes, Champagne"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:knights-templar",
+        "role": "participant"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 1119 schwören Hugo von Payns und acht Gefährten, Pilger im Heiligen Land zu schützen. Sie leben von Almosen. In Troyes bestätigt nun eine Kirchenversammlung ihren Orden, Bernhard von Clairvaux wirkt an der Regel mit. Mönche, die töten dürfen, sind etwas Neues. Danach strömen Schenkungen herein. Der Orden baut fast 1.000 Niederlassungen auf und verwaltet Geld für Pilger und Könige. Genau dieser Reichtum wird ihm später zum Verhängnis.",
+        "en": "Around 1119 Hugues de Payens and eight companions swear to protect pilgrims in the Holy Land. They live on alms. In Troyes a church council now confirms their order, and Bernard of Clairvaux helps with the rule. Monks who may kill are something new. Donations pour in afterwards. The order builds up nearly 1,000 houses and manages money for pilgrims and kings. It is this wealth that later becomes its undoing."
+      },
+      "note": {
+        "de": "Ältere Bücher nennen 1118 und 1128. Damals begann das Jahr nicht überall im Januar, daher die Unterschiede.",
+        "en": "Older books give 1118 and 1128. In those days the year did not begin in January everywhere, hence the differences."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "King Baldwin II and the Templars.jpg",
+        "caption": {
+          "de": "König Balduin hält Rat, rechts reiten die Templer los. Miniatur um 1280",
+          "en": "King Baldwin holds council, on the right the Templars ride off. Miniature of about 1280"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "TempleChurch-Exterior.jpg",
+        "caption": {
+          "de": "Die Kirche der Templer in London",
+          "en": "The Templars’ church in London"
+        },
+        "credit": "AlanFord",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

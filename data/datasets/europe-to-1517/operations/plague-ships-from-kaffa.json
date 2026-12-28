@@ -1,0 +1,152 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:plague-ships-from-kaffa",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Pest kommt mit den Schiffen",
+    "en": "The plague comes with the ships"
+  },
+  "summary": {
+    "de": "Kaufleute aus Genua fliehen von der Krim. In jedem Hafen, den sie anlaufen, beginnt wenig später das Sterben.",
+    "en": "Merchants from Genoa flee from the Crimea. In every port they call at, the dying begins a little later."
+  },
+  "time": {
+    "start": "1347",
+    "end": "1348-01"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Death",
+      "title": "Wikipedia (en): Black Death",
+      "locator": "Europe"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/11/labour-conditions-in-medieval-florence-revealed-in-new-study/",
+      "title": "Medievalists.net: Labour Conditions in Medieval Florence Revealed in New Study",
+      "locator": "Paragraph beginning “The findings offer a more complicated …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:genoa",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1347-05",
+          "at": [35.42, 44.98],
+          "place": "Kaffa auf der Krim",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1347-07",
+          "at": [29.0, 41.02],
+          "place": "Konstantinopel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1347-08-20",
+          "at": [25.6, 38.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1347-09-10",
+          "at": [22.9, 36.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1347-10",
+          "at": [15.57, 38.19],
+          "place": "Messina",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1347-12",
+          "at": [12.0, 40.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1348-01",
+          "at": [8.9, 44.38],
+          "place": "Genua",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ]
+        },
+        {
+          "t": "1348-01-25",
+          "at": [5.35, 43.28],
+          "place": "Marseille",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:black-death"
+      }
+    ]
+  }
+}

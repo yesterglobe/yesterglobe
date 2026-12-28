@@ -1,0 +1,55 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:york-1190",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Tod im Turm von York",
+    "en": "Death in the tower of York"
+  },
+  "summary": {
+    "de": "Etwa 150 Juden fliehen vor einer Menge in die Burg. Viele nehmen sich das Leben, die übrigen werden ermordet.",
+    "en": "About 150 Jews flee from a mob into the castle. Many take their own lives, the rest are murdered."
+  },
+  "time": "1190-03-16",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/cliffords-tower-york/history-and-stories/massacre-of-the-jews/",
+      "title": "English Heritage: The Massacre of the Jews at Clifford's Tower",
+      "locator": "Paragraphs beginning “Just before their deaths, they also …”; “Friday 16 March coincided with Shabbat …”; “One of the mob’s ringleaders, Richard …”; “A reconstruction of York Castle with …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.08, 53.9559],
+      "name": {
+        "de": "Clifford’s Tower, York",
+        "en": "Clifford’s Tower, York"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Richard Löwenherz ist gerade König geworden, und in England sammeln sich Kreuzfahrer. In mehreren Städten fallen sie über jüdische Nachbarn her. In York steckt Berechnung dahinter: Adlige haben Schulden bei Juden und wollen sie loswerden. Die Verfolgten suchen Schutz im hölzernen Turm der Burg. Als es keinen Ausweg mehr gibt, wählen viele den Tod von eigener Hand. Wer herauskommt und sich taufen lassen will, wird trotzdem getötet. Danach verbrennen die Täter im Münster die Schuldscheine.",
+        "en": "Richard the Lionheart has just become king, and crusaders are gathering in England. In several towns they fall upon Jewish neighbours. In York there is calculation behind it: nobles owe money to Jews and want to be rid of the debts. The persecuted seek shelter in the wooden tower of the castle. When there is no way out, many choose to die by their own hand. Those who come out and ask to be baptised are killed all the same. Then the perpetrators burn the records of the debts in the Minster."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 150,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ein späterer hebräischer Bericht nennt etwa 150 Menschen, andere Schätzungen 20 bis 40 Familien.",
+          "en": "A later Hebrew account speaks of about 150 people, other estimates of 20 to 40 families."
+        }
+      }
+    ]
+  }
+}

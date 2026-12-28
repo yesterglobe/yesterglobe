@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:becket",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Mord in der Kathedrale",
+    "en": "Murder in the cathedral"
+  },
+  "summary": {
+    "de": "Vier Ritter erschlagen Erzbischof Thomas Becket vor dem Altar. Der König muss öffentlich büßen.",
+    "en": "Four knights kill Archbishop Thomas Becket before the altar. The king has to do public penance."
+  },
+  "time": "1170-12-29",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thomas_Becket",
+      "title": "Wikipedia (en): Thomas Becket",
+      "locator": "Introduction; After Becket's death"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/05/how-thomas-becket-was-really-murdered-in-canterbury-cathedral/",
+      "title": "Medievalists.net: How Thomas Becket Was Really Murdered in Canterbury Cathedral",
+      "locator": "Paragraphs beginning “Becket resisted, clinging to a pillar …”; “The Murder: A Scene of Calculated …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/14676a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: St. Thomas Becket",
+      "locator": "Paragraphs beginning “It was just at this period …”; “A tremendous reaction of feeling followed …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.083, 51.2798],
+      "name": {
+        "de": "Kathedrale von Canterbury",
+        "en": "Canterbury Cathedral"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Thomas war Heinrichs Kanzler und Freund. Der König macht ihn zum Erzbischof und hofft auf einen gehorsamen Mann. Doch Becket verteidigt nun die Rechte der Kirche: Geistliche sollen nicht vor königliche Gerichte. Nach Jahren im Exil kehrt er zurück und bannt wieder Bischöfe. Der König tobt, und vier Ritter nehmen ihn beim Wort. Ein Mönch, der dabei war und selbst verletzt wird, beschreibt die Tat genau. Gut zwei Jahre später ist Becket heilig. Canterbury wird zum Pilgerziel. Heinrich lässt sich dort von Mönchen schlagen.",
+        "en": "Thomas was Henry’s chancellor and friend. The king makes him archbishop and hopes for an obedient man. But Becket now defends the rights of the Church: clergy should not stand before royal courts. After years in exile he returns and excommunicates bishops again. The king rages, and four knights take him at his word. A monk who was there and is wounded himself describes the deed in detail. A little over two years later Becket is a saint. Canterbury becomes a place of pilgrimage. Henry has himself whipped there by monks."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Reliquary Thomas Becket MNMA Cl23296.jpg",
+        "caption": {
+          "de": "Der Mord auf einem Kästchen für Reliquien, Limoges, um 1190 bis 1200",
+          "en": "The murder on a box for relics, Limoges, about 1190 to 1200"
+        },
+        "credit": "Master Alpais",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Canterbury Cathedral, window n.III (36940593903).jpg",
+        "caption": {
+          "de": "Fenster mit den Wundern Beckets in der Kathedrale von Canterbury, um 1215",
+          "en": "Window with Becket’s miracles in Canterbury Cathedral, about 1215"
+        },
+        "credit": "Jules & Jenny from Lincoln, UK",
+        "license": "CC BY 2.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:jacquerie",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Bauern stehen gegen die Ritter auf",
+    "en": "The peasants rise against the knights"
+  },
+  "summary": {
+    "de": "Sie sollen zahlen, aber keiner schützt sie. Auf ihren Zorn folgt die Rache der Adligen.",
+    "en": "They are to pay, but no one protects them. After their fury comes the revenge of the nobles."
+  },
+  "time": {
+    "start": "1358-05",
+    "end": "1358-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7126013",
+    "wikipedia": {
+      "en": "Jacquerie",
+      "de": "Jacquerie"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jacquerie",
+      "title": "Wikipedia (en): Jacquerie",
+      "locator": "Introduction; Uprising; Suppression"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/french-history/jacquerie",
+      "title": "Encyclopedia.com: Jacquerie",
+      "locator": "Paragraph beginning “jacquerie a communal uprising or revolt …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.418, 49.37],
+      "name": {
+        "de": "Tal der Oise, nördlich von Paris",
+        "en": "Valley of the Oise, north of Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:french-peasants",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der König sitzt in London, Söldner plündern die Dörfer. „Jacques Bonhomme“ nennen die Herren spöttisch jeden Bauern. Im Mai 1358 sagen sich einige: Der Adel hat das Reich verraten, man muss ihn vernichten. Burgen brennen, ganze Familien werden ermordet. Die Chronisten, die davon erzählen, stehen auf der Seite der Herren und malen es grausam aus. Der Anführer Guillaume Cale kommt zu Verhandlungen und wird gefangen und hingerichtet. Danach verbrennen Ritter Hütten und Scheunen und töten alle Bauern, die sie finden. Von da an heißen Bauernaufstände „Jacquerie“.",
+        "en": "The king sits in London and mercenaries plunder the villages. “Jacques Bonhomme” is what the lords mockingly call every peasant. In May 1358 some say to each other: the nobles have betrayed the realm, they must be destroyed. Castles burn and whole families are murdered. The chroniclers who tell of it are on the side of the lords and paint it in cruel colours. The leader Guillaume Cale comes to negotiate and is seized and executed. Then knights burn cottages and barns and kill all the peasants they can find. From then on peasant revolts are called “jacquerie”."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jacquerie meaux.jpg",
+        "caption": {
+          "de": "Aufständische werden in Meaux niedergemacht. Miniatur aus den Chroniken von Jean Froissart, 15. Jahrhundert",
+          "en": "Rebels are cut down in Meaux. Miniature from the chronicles of Jean Froissart, 15th century"
+        },
+        "credit": "Loyset Liédet",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

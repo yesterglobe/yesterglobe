@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:ciompi",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Wollarbeiter regieren Florenz",
+    "en": "The wool workers rule Florence"
+  },
+  "summary": {
+    "de": "Wer Wolle kämmt, darf keine Zunft gründen. Im Juli 1378 stürmen die Ciompi den Palast.",
+    "en": "Whoever cards wool may not found a guild. In July 1378 the Ciompi storm the palace."
+  },
+  "time": {
+    "start": "1378-06",
+    "end": "1378-08-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1092673",
+    "wikipedia": {
+      "en": "Ciompi Revolt",
+      "de": "Ciompi-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ciompi_Revolt",
+      "title": "Wikipedia (en): Ciompi Revolt",
+      "locator": "Introduction; Revolt"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/06105c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Florence",
+      "locator": "Paragraph beginning “It was now the turn of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.256, 43.7694],
+      "name": {
+        "de": "Florenz",
+        "en": "Florence"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:ciompi",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:florence",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Florenz nennt sich Republik, doch regieren dürfen nur Mitglieder der Zünfte. Tausende Arbeiter in den Werkstätten gehören zu keiner. Sie verdienen wenig und dürfen sich nicht zusammenschließen. Im Juli 1378 besetzen sie das Rathaus und setzen den Wollkämmer Michele di Lando an die Spitze. Drei neue Zünfte entstehen. Doch viele bleiben ohne Arbeit. Als die Ärmsten Ende August noch mehr fordern, gehen die alten Zünfte gemeinsam mit di Lando gegen sie vor. Bis 1382 sind auch die übrigen neuen Rechte verloren.",
+        "en": "Florence calls itself a republic, but only members of the guilds may govern. Thousands of workers in the workshops belong to none. They earn little and may not form an association. In July 1378 they occupy the town hall and put the wool carder Michele di Lando at the head. Three new guilds are founded. But many remain without work. When the poorest demand even more at the end of August, the old guilds move against them together with di Lando. By 1382 the other new rights are lost as well."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Italy-0948 - Palazzo Vecchio (5193197417).jpg",
+        "caption": {
+          "de": "Der Palazzo Vecchio in Florenz, den die Ciompi stürmten",
+          "en": "The Palazzo Vecchio in Florence, which the Ciompi stormed"
+        },
+        "credit": "Dennis G. Jarvis",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Michele di lando.JPG",
+        "caption": {
+          "de": "Statue des Michele di Lando in Florenz",
+          "en": "Statue of Michele di Lando in Florence"
+        },
+        "credit": "Sailko",
+        "license": "CC BY 2.5"
+      }
+    ]
+  }
+}

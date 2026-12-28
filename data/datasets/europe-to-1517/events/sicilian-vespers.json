@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sicilian-vespers",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Beim Läuten der Abendglocke",
+    "en": "At the ringing of the evening bell"
+  },
+  "summary": {
+    "de": "Ein Soldat belästigt eine Frau vor einer Kirche. Sechs Wochen später ist kein Franzose mehr in Sizilien.",
+    "en": "A soldier harasses a woman outside a church. Six weeks later there is hardly a Frenchman left in Sicily."
+  },
+  "time": {
+    "start": "1282-03-30",
+    "end": "1282-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q207327",
+    "wikipedia": {
+      "en": "Sicilian Vespers",
+      "de": "Sizilianische Vesper"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sicilian_Vespers",
+      "title": "Wikipedia (en): Sicilian Vespers",
+      "locator": "Introduction; The uprising; Charles of Anjou and Sicilian unrest"
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/vespro/",
+      "title": "Treccani: Vespro",
+      "locator": "Paragraph beginning “Nome dato all’insurrezione scoppiata nel 1282 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/italian-history/sicilian-vespers",
+      "title": "Encyclopedia.com: Sicilian Vespers",
+      "locator": "Paragraphs beginning “Sicilian Vespers a massacre of French …”; “Sicilian Vespers. A massacre of 3,000–4,000 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3558, 38.1013],
+      "name": {
+        "de": "Santo Spirito, Palermo",
+        "en": "Santo Spirito, Palermo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-sicily",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "victim"
+      },
+      {
+        "actor": "state:crown-of-aragon",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Karl von Anjou presst Sizilien aus, um einen Krieg gegen Konstantinopel zu bezahlen. Seine Beamten sind Franzosen. Am Ostermontag feiern die Leute vor der Kirche Santo Spirito. Ein Soldat zerrt eine Frau aus der Menge, ihr Mann ersticht ihn. Die Glocken läuten zur Vesper, und die Menge geht auf alle Franzosen los. Der Aufstand wird zum Massaker: Auch Frauen sterben. Die Sizilianer rufen Peter von Aragon als König. Süditalien ist nun für lange Zeit geteilt, Neapel hier, Sizilien dort.",
+        "en": "Charles of Anjou squeezes Sicily to pay for a war against Constantinople. His officials are French. On Easter Monday people celebrate outside the church of Santo Spirito. A soldier drags a woman from the crowd, and her husband stabs him. The bells ring for vespers, and the crowd turns on all the French. The uprising becomes a massacre: women die too. The Sicilians call Peter of Aragon as king. Southern Italy is now divided for a long time, Naples here, Sicily there."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3000,
+        "high": 13000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Ältere Angaben nennen 3.000 bis 4.000 Tote. Mit den Vertriebenen waren es etwa 13.000 Menschen.",
+          "en": "Older works give 3,000 to 4,000 dead. Including those expelled it was about 13,000 people."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vespro22.jpg",
+        "caption": {
+          "de": "Die Kirche Santo Spirito in Palermo",
+          "en": "The church of Santo Spirito in Palermo"
+        },
+        "credit": "Enzian44",
+        "license": "CC BY 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Francesco Hayez 022.jpg",
+        "caption": {
+          "de": "Der Aufstand, gemalt von Francesco Hayez im 19. Jahrhundert",
+          "en": "The uprising, painted by Francesco Hayez in the 19th century"
+        },
+        "credit": "Francesco Hayez",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

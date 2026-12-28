@@ -1,0 +1,184 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:plague-across-europe",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Pest zieht durch Europa",
+    "en": "The plague moves across Europe"
+  },
+  "summary": {
+    "de": "Von Pisa nach Paris, über das Meer nach England und Norwegen, zuletzt bis Moskau. Der Bogen dauert fünf Jahre.",
+    "en": "From Pisa to Paris, across the sea to England and Norway, in the end as far as Moscow. The arc takes five years."
+  },
+  "time": {
+    "start": "1348-02",
+    "end": "1353"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Death",
+      "title": "Wikipedia (en): Black Death",
+      "locator": "Europe"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/11/labour-conditions-in-medieval-florence-revealed-in-new-study/",
+      "title": "Medievalists.net: Labour Conditions in Medieval Florence Revealed in New Study",
+      "locator": "Paragraph beginning “The findings offer a more complicated …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1348-02",
+          "at": [10.4, 43.72],
+          "place": "Pisa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1348-05",
+          "at": [2.35, 48.86],
+          "place": "Paris",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Deaths"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1348-06",
+          "at": [-2.45, 50.7],
+          "place": "Südküste Englands",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1349-03",
+          "at": [-0.1, 51.5],
+          "place": "London",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Deaths"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1349-06",
+          "at": [2.5, 56.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1349-07",
+          "at": [5.32, 60.39],
+          "place": "Bergen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1350",
+          "at": [10.69, 53.87],
+          "place": "Norddeutschland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1352",
+          "at": [30.5, 58.6],
+          "place": "Nordrussland",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1353",
+          "at": [37.62, 55.75],
+          "place": "Moskau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Black_Death",
+              "title": "Wikipedia (en): Black Death",
+              "locator": "Europe"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:black-death"
+      }
+    ]
+  }
+}

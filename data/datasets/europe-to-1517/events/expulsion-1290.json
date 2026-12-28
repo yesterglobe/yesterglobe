@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:expulsion-1290",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "England verbannt alle Juden",
+    "en": "England banishes all Jews"
+  },
+  "summary": {
+    "de": "Eduard I. gibt ihnen drei Monate. Erst nach 365 Jahren dürfen Juden wieder offen in England leben.",
+    "en": "Edward I gives them three months. Only after 365 years may Jews live openly in England again."
+  },
+  "time": {
+    "start": "1290-07-18",
+    "end": "1290-11-01"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q29662",
+    "wikipedia": {
+      "en": "Edict of Expulsion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Edict_of_Expulsion",
+      "title": "Wikipedia (en): Edict of Expulsion",
+      "locator": "Introduction; The Jewish refugees; Expulsion"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/4373-chronology",
+      "title": "Jewish Encyclopedia: CHRONOLOGY",
+      "locator": "Paragraph beginning “1290. (Nov. 1) Jews banished from …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/6262-france",
+      "title": "Jewish Encyclopedia: FRANCE",
+      "locator": "Paragraph beginning “Advised in 1302 that the Inquisitors …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1276, 51.5074],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der König hat die Juden jahrelang mit Steuern ausgeplündert und ihnen dann das Verleihen von Geld verboten. Viele leben in Armut. Jetzt braucht er vom Parlament eine hohe Steuer. Die Vertreibung ist Teil des Handels. Mindestens 2.000 Menschen müssen gehen. Bargeld dürfen sie mitnehmen, Häuser und offene Schulden bekommt der König. Auf der Überfahrt werden manche von Piraten getötet, andere ertrinken. England ist das erste Land Europas, das alle Juden dauerhaft verbannt. Andere folgen: Frankreich 1306, Spanien 1492.",
+        "en": "For years the king has plundered the Jews with taxes and then forbidden them to lend money. Many live in poverty. Now he needs a high tax from parliament. The expulsion is part of the deal. At least 2,000 people have to go. They may take cash with them; houses and open debts go to the king. On the crossing some are killed by pirates, others drown. England is the first country in Europe to ban all Jews for good. Others follow: France in 1306, Spain in 1492."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 2000,
+        "low": 2000,
+        "high": 16000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Vielleicht nur 2.000, die Schätzungen gehen auseinander. Ältere Bücher nennen bis zu 16.000.",
+          "en": "Perhaps only 2,000; estimates differ. Older books give up to 16,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "BritLibCottonNeroDiiFol183vPersecutedJews.jpg",
+        "caption": {
+          "de": "Juden werden geschlagen und vertrieben. Englische Handschrift, 14. Jahrhundert",
+          "en": "Jews are beaten and driven out. English manuscript, 14th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Letter from King Edward I to the Treasurer and Barons of the Exchequer, dated 5th November 1290 C54 107, m. 1.jpg",
+        "caption": {
+          "de": "Brief des Königs vom 5. November 1290 über den Besitz der Vertriebenen",
+          "en": "The king’s letter of 5 November 1290 about the property of the expelled"
+        },
+        "credit": "The Crown",
+        "license": "OGL v1.0"
+      }
+    ]
+  }
+}
