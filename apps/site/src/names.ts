@@ -269,6 +269,7 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'europe:darby-coke-iron': ['de', 'en'],
   'europe:datini': ['de', 'en'],
   'europe:defenestration-of-prague': ['en'],
+  'europe:demoiselles-davignon': ['de'],
   'europe:descartes-discourse': ['de', 'en'],
   'europe:diet-of-worms-1495': ['en'],
   'europe:dozsa': ['de', 'en'],
