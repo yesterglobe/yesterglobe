@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hastings",
+  "kind": "event.battle",
+  "title": {
+    "de": "Hastings: England bekommt neue Herren",
+    "en": "Hastings: England gets new lords"
+  },
+  "summary": {
+    "de": "Herzog Wilhelm von der Normandie schlägt König Harold. Danach verlieren fast alle englischen Herren ihr Land.",
+    "en": "Duke William of Normandy beats King Harold. Afterwards almost all English lords lose their land."
+  },
+  "time": "1066-10-14",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q83224",
+    "wikipedia": {
+      "en": "Battle of Hastings",
+      "de": "Schlacht bei Hastings"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+      "title": "Wikipedia (en): Battle of Hastings",
+      "locator": "Introduction; Feigned flights; Death of Harold"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+      "title": "Wikipedia (en): William the Conqueror",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
+      "title": "English Heritage: History of Battle Abbey and Battlefield",
+      "locator": "Paragraphs beginning “The Battle of Hastings was exceptionally …”; “Norman knights on horseback attempt to …”"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/learn/histories/1066-and-the-norman-conquest/after-the-battle/",
+      "title": "English Heritage: What happened after the Battle of Hastings?",
+      "locator": "Paragraph beginning “Perhaps fearing further unrest, William had …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.4875, 50.9145],
+      "name": {
+        "de": "Battle bei Hastings",
+        "en": "Battle, near Hastings"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:normandy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Harolds Leute sind müde, sie kommen gerade aus Yorkshire. Auf einem Hügel stehen sie Schild an Schild, den ganzen Tag, und die Reiter kommen nicht durch. Da tun die Normannen so, als würden sie fliehen, und wer ihnen nachrennt, wird getötet. Am Abend fällt Harold, vielleicht durch einen Pfeil ins Auge. Zu Weihnachten wird Wilhelm in Westminster gekrönt. In den nächsten Jahren verlieren fast alle englischen Herren ihr Land an Normannen. Ihre Sprache, das Französische, prägt das Englische bis heute.",
+        "en": "Harold’s men are tired; they have just come from Yorkshire. On a hill they stand shield to shield all day, and the horsemen cannot break through. Then the Normans pretend to flee, and those who run after them are killed. In the evening Harold falls, perhaps by an arrow in the eye. At Christmas William is crowned in Westminster. In the years that follow almost all English lords lose their land to Normans. Their language, French, shapes English to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bayeux Tapestry scene51 Battle of Hastings Norman knights and archers.jpg",
+        "caption": {
+          "de": "Normannische Reiter und Bogenschützen auf dem Teppich von Bayeux, 11. Jahrhundert",
+          "en": "Norman knights and archers on the Bayeux Tapestry, 11th century"
+        },
+        "credit": "Myrabella",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bayeuxtapestryscene52.jpg",
+        "caption": {
+          "de": "Reiter greifen das Fußvolk an, Szene 52 des Teppichs",
+          "en": "Horsemen attack the foot soldiers, scene 52 of the tapestry"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

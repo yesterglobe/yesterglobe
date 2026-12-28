@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:ibn-fadlan-to-the-volga",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Ibn Fadlan reist von Bagdad an die Wolga",
+    "en": "Ibn Fadlan travels from Baghdad to the Volga"
+  },
+  "summary": {
+    "de": "Elf Monate ist die Gesandtschaft des Kalifen unterwegs. Am Ziel trifft sie Händler der Rus und sieht eine Bestattung im Schiff.",
+    "en": "The caliph’s embassy is on the road for eleven months. At its goal it meets traders of the Rus and sees a ship burial."
+  },
+  "time": {
+    "start": "0921-06-21",
+    "end": "0922-05-12"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+      "title": "Wikipedia (en): Ahmad ibn Fadlan",
+      "locator": "The embassy"
+    },
+    {
+      "url": "https://muslimheritage.com/scandinavia-ibn-fadlan/",
+      "title": "Muslim Heritage: Scandinavia and Ibn Fadlan",
+      "locator": "Paragraphs beginning “I saw the Rusiyyah when they …”; “They are the filthiest of all …”; “They cannot, of course, avoid washing …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:abbasid-caliphate",
+      "means": "person",
+      "path": [
+        {
+          "t": "0921-06-21",
+          "at": [44.4, 33.34],
+          "place": "Bagdad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+              "title": "Wikipedia (en): Ahmad ibn Fadlan",
+              "locator": "The embassy"
+            }
+          ]
+        },
+        {
+          "t": "0921-09",
+          "at": [64.42, 39.77],
+          "place": "Buchara",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+              "title": "Wikipedia (en): Ahmad ibn Fadlan",
+              "locator": "The embassy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0921-12",
+          "at": [59.15, 42.3],
+          "place": "Gurgandsch in Choresmien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+              "title": "Wikipedia (en): Ahmad ibn Fadlan",
+              "locator": "The embassy"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0922-04",
+          "at": [54.0, 48.5],
+          "place": "Steppe nördlich des Kaspischen Meers",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0922-05-12",
+          "at": [49.06, 54.98],
+          "place": "Bolgar an der Wolga",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+              "title": "Wikipedia (en): Ahmad ibn Fadlan",
+              "locator": "The embassy"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:ibn-fadlan"
+      }
+    ]
+  }
+}

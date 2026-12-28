@@ -300,6 +300,14 @@ const ASIA_FREE: Scene = {
   zoom: 2.35,
   paths: true,
 };
+/** Vikings sail to Seville, a year after the grandsons of Charlemagne divided his empire. */
+const EUROPE_EARLY: Scene = {
+  t: fromCivil(844, 9, 28),
+  span: 60,
+  center: [6, 45],
+  zoom: 3.5,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -376,6 +384,11 @@ const STORIES = {
     scene: ASIA_FREE,
     de: ['Asien von 1945 bis heute', '1945–2026'],
     en: ['Asia from 1945 to today', '1945–2026'],
+  },
+  'europe-from-the-end-of-rome-to-1100': {
+    scene: EUROPE_EARLY,
+    de: ['Europa vom Ende Roms bis 1100', '449–1100'],
+    en: ['Europe from the end of Rome to 1100', '449–1100'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -602,6 +615,11 @@ function cards(): Map<string, Card> {
     scene: ASIA_FREE,
     title: l === 'de' ? 'Asien seit 1945' : 'Asia since 1945',
     line: l === 'de' ? 'Freiheit, Kriege, Aufstieg' : 'Freedom, wars, growth',
+  }));
+  both('topic-europe-to-1100', (l) => ({
+    scene: EUROPE_EARLY,
+    title: l === 'de' ? 'Europa bis 1100' : 'Europe until 1100',
+    line: l === 'de' ? 'Könige, Mönche, Wikinger' : 'Kings, monks, Vikings',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

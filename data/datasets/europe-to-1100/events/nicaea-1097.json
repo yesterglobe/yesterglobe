@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:nicaea-1097",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Nicäa ergibt sich über Nacht",
+    "en": "Nicaea surrenders overnight"
+  },
+  "summary": {
+    "de": "Die Kreuzfahrer wollen die Stadt stürmen. Da gehört sie schon dem Kaiser.",
+    "en": "The crusaders want to storm the city. By then it already belongs to the emperor."
+  },
+  "time": {
+    "start": "1097-05-14",
+    "end": "1097-06-19"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q642117",
+    "wikipedia": {
+      "en": "Siege of Nicaea",
+      "de": "Belagerung von Nicäa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Nicaea",
+      "title": "Wikipedia (en): Siege of Nicaea",
+      "locator": "Introduction; Byzantine arrival"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/04543c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Crusades",
+      "locator": "Paragraph beginning “Transported into Asia Minor, the crusaders …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.72, 40.43],
+      "name": {
+        "de": "Nicäa, heute İznik",
+        "en": "Nicaea, now İznik"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:crusaders",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:seljuk-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fünf Wochen haben die Ritter belagert, doch über den See kommt Nachschub in die Stadt. Alexios lässt Boote über Land schleppen und ins Wasser setzen. Gleichzeitig verhandelt sein General heimlich mit den Türken. Sie öffnen lieber ihm die Tore als den Fremden. Die Kreuzfahrer hatten auf Beute gehofft und fühlen sich betrogen. Sie ziehen weiter nach Osten, das Misstrauen bleibt. Bis Jerusalem brauchen sie noch zwei Jahre.",
+        "en": "For five weeks the knights have been besieging, but supplies reach the city across the lake. Alexios has boats dragged overland and launched on the water. At the same time his general negotiates in secret with the Turks. They would rather open the gates to him than to the strangers. The crusaders had hoped for loot and feel cheated. They march on eastwards, and the mistrust remains. Jerusalem is still two years away."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nikája3.jpg",
+        "caption": {
+          "de": "Die Belagerung von Nicäa, Buchmalerei des 13. Jahrhunderts",
+          "en": "The siege of Nicaea, 13th-century book painting"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

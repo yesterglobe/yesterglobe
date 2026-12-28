@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:orleans",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Verbrannt, weil sie anders glaubten",
+    "en": "Burned for believing differently"
+  },
+  "summary": {
+    "de": "In Orléans lässt König Robert angesehene Geistliche verbrennen. Es ist die erste Hinrichtung dieser Art im Mittelalter.",
+    "en": "In Orléans King Robert has respected clergymen burned. It is the first execution of its kind in the Middle Ages."
+  },
+  "time": "1022-12-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4336522",
+    "wikipedia": {
+      "en": "Orléans heresy",
+      "de": "Häresie von Orléans"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Orléans_heresy",
+      "title": "Wikipedia (en): Orléans heresy",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.medievalists.net/2011/07/wellsprings-of-heresy-monks-myth-and-making-manichaeans-in-orleans-and-aquitaine/",
+      "title": "Medievalists.net: Wellsprings of Heresy: Monks, Myth and Making Manichaeans in Orleans and Aquitaine",
+      "locator": "Paragraph beginning “Heresy was in the air throughout …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.9106, 47.9018],
+      "name": {
+        "de": "Orléans",
+        "en": "Orléans"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwei gelehrte Domherren und ihre Freunde leben streng, essen kein Fleisch und zweifeln an Taufe und Abendmahl. Ihre Köpfe stehen dem König nahe. Gerade das macht die Sache gefährlich, denn in der Stadt streiten zwei Bischöfe um die Macht. Zehn bis vierzehn Menschen werden vor den Mauern in eine Hütte gesperrt, dann zündet man sie an. Nur zwei bleiben am Leben. Bald wird der Scheiterhaufen zur üblichen Strafe für Menschen, die anders glauben.",
+        "en": "Two learned canons and their friends live strictly, eat no meat and doubt baptism and communion. Their leaders are close to the king. That is what makes the matter dangerous, for in the city two bishops are fighting for power. Ten to fourteen people are locked in a cottage outside the walls, and it is set alight. Only two stay alive. Soon the stake becomes the usual punishment for people who believe differently."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Orléans heresy in 1022 (É. Bayard).png",
+        "caption": {
+          "de": "Die Verbrennung, wie Émile Bayard sie um 1867 zeichnete",
+          "en": "The burning as Émile Bayard drew it about 1867"
+        },
+        "credit": "Émile Bayard",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 12,
+        "low": 10,
+        "high": 14,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verbrannte",
+          "en": "People burned"
+        }
+      }
+    ]
+  }
+}

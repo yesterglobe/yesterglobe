@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:domesday",
+  "kind": "event.politics",
+  "title": {
+    "de": "Kein Ochse, keine Kuh, kein Schwein vergessen",
+    "en": "Not one ox, cow or pig left out"
+  },
+  "summary": {
+    "de": "König Wilhelm will wissen, wem was gehört. Seine Leute zählen ganz England und schreiben es in ein Buch.",
+    "en": "King William wants to know who owns what. His men count all England and write it down in a book."
+  },
+  "time": {
+    "start": "1085-12-25",
+    "end": "1086"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q19867",
+    "wikipedia": {
+      "en": "Domesday Book",
+      "de": "Domesday Book"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Domesday_Book",
+      "title": "Wikipedia (en): Domesday Book",
+      "locator": "Name; Content and organisation"
+    },
+    {
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday/",
+      "title": "The National Archives (UK): Domesday - The National Archives",
+      "locator": "Paragraphs beginning “It contains abbreviated records of an …”; “Such was the detail of the …”; “Great Domesday is a large volume …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.3148, 51.0632],
+      "name": {
+        "de": "Winchester",
+        "en": "Winchester"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In jedem Ort fragen sie, wem das Land gehört, wie viele Pflüge, Mühlen und Menschen es dort gibt und was es wert ist. Mehr als 13.000 Orte kommen vor, 5600 Mühlen und 28.000 Sklaven. Ein Chronist schimpft, es sei eine Schande. Ein einziger Schreiber fasst das meiste auf Latein zusammen, über 800 Seiten. Weil gegen das Buch keine Berufung möglich war, nannten es die Engländer Domesday, nach dem Jüngsten Gericht. Wahrscheinlich gab es damals in Europa nichts Vergleichbares.",
+        "en": "In every place they ask who holds the land, how many ploughs, mills and people there are and what it is worth. More than 13,000 places appear, 5,600 mills and 28,000 slaves. A chronicler complains that it is shameful. A single scribe sums up most of it in Latin, more than 800 pages. Because there was no appeal against the book, the English called it Domesday, after the Last Judgement. There was probably nothing like it in Europe at the time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Domesday Book - Warwickshire.png",
+        "caption": {
+          "de": "Die Seite über Warwickshire, auf der auch Birmingham steht",
+          "en": "The page on Warwickshire, which also lists Birmingham"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Domesday-book-1804x972.jpg",
+        "caption": {
+          "de": "Die Bände des Domesday Book, Zeichnung von 1900",
+          "en": "The volumes of Domesday Book, drawing of 1900"
+        },
+        "credit": "Andrews, William",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

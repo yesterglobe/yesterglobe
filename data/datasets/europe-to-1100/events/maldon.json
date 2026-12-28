@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:maldon",
+  "kind": "event.battle",
+  "title": {
+    "de": "Lösegeld für ein ganzes Land",
+    "en": "Ransom for a whole country"
+  },
+  "summary": {
+    "de": "Nach der Niederlage von Maldon zahlt England zehntausend Pfund Silber. In den nächsten Jahren wird es immer teurer.",
+    "en": "After the defeat at Maldon England pays ten thousand pounds of silver. In the years that follow the price keeps rising."
+  },
+  "time": "0991-08-10~",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1442050",
+    "wikipedia": {
+      "en": "Battle of Maldon",
+      "de": "Schlacht von Maldon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Maldon",
+      "title": "Wikipedia (en): Battle of Maldon",
+      "locator": "Introduction; The poem \"The Battle of Maldon\""
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Danegeld",
+      "title": "Wikipedia (en): Danegeld",
+      "locator": "Anglo-Saxon era"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/657/pg657-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg eBook of The Anglo-Saxon Chronicle, by",
+      "locator": "Paragraph beginning “A.D. 991. This year was Ipswich …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.7, 51.715],
+      "name": {
+        "de": "Maldon, Essex",
+        "en": "Maldon, Essex"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Wikinger sitzen auf einer Insel, nur ein schmaler Damm führt ans Ufer. Graf Byrhtnoth lässt sie herüber, damit es ein fairer Kampf wird, und fällt. Ein berühmtes Gedicht beklagt ihn und fragt, ob das Mut war oder Übermut. König Aethelred zahlt nun lieber, der Erzbischof von Canterbury hat es geraten. Die Flotten kommen wieder. 1002 kostet der Friede 24.000 Pfund, 1012 schon 48.000. Insgesamt landen etwa sechzig Millionen Silberpfennige im Norden.",
+        "en": "The Vikings sit on an island; only a narrow causeway leads to the shore. Earl Byrhtnoth lets them cross so that it will be a fair fight, and falls. A famous poem mourns him and asks whether this was courage or pride. King Aethelred now prefers to pay, as the archbishop of Canterbury has advised. The fleets come back. In 1002 peace costs 24,000 pounds, in 1012 already 48,000. In all about sixty million silver pennies end up in the North."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Northey Island Essex.jpg",
+        "caption": {
+          "de": "Northey Island, bei der gekämpft wurde, 2010",
+          "en": "Northey Island, where the fighting took place, 2010"
+        },
+        "credit": "terry joyce",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

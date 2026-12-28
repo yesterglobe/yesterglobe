@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:augustine",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Vierzig Mönche landen in Kent",
+    "en": "Forty monks land in Kent"
+  },
+  "summary": {
+    "de": "Papst Gregor schickt Missionare zu den Angelsachsen. Die Königin von Kent ist schon Christin.",
+    "en": "Pope Gregory sends missionaries to the Anglo-Saxons. The queen of Kent is already a Christian."
+  },
+  "time": "0597",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3044905",
+    "wikipedia": {
+      "en": "Gregorian mission"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gregorian_mission",
+      "title": "Wikipedia (en): Gregorian mission",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/38326/pg38326-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg EBook of Bede's Ecclesiastical History of England by Bede",
+      "locator": "Paragraphs beginning “Augustine, thus strengthened by the encouragement …”; “To his most beloved son, the …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/02081a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: St. Augustine of Canterbury",
+      "locator": "Paragraph beginning “Some five years after his elevation …”"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/st-augustines-abbey/history-and-stories/history/",
+      "title": "English Heritage: History of St Augustine’s Abbey",
+      "locator": "Paragraph beginning “In 597 St Augustine landed on …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.083, 51.28],
+      "name": {
+        "de": "Canterbury",
+        "en": "Canterbury"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-kent",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Unterwegs bekommen die Mönche Angst und wollen umkehren, Gregor schickt sie weiter. König Æthelberht empfängt sie im Freien, denn er fürchtet Zauberei. Seine Frau Bertha ist eine fränkische Prinzessin und betet seit Jahren in einer alten Kirche. Er erlaubt den Fremden zu predigen und lässt sich später selbst taufen. Augustinus wird der erste Erzbischof von Canterbury. Gregor rät, die Tempel nicht zu zerstören, sondern zu Kirchen zu machen.",
+        "en": "On the way the monks grow afraid and want to turn back, but Gregory sends them on. King Æthelberht receives them in the open air, for he fears magic. His wife Bertha is a Frankish princess and has prayed in an old church for years. He allows the strangers to preach and is later baptised himself. Augustine becomes the first archbishop of Canterbury. Gregory advises them not to destroy the temples but to turn them into churches."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "AugsutineGospelsFolio129vStLuke.jpg",
+        "caption": {
+          "de": "Der Evangelist Lukas im Augustinus-Evangeliar, 6. Jahrhundert",
+          "en": "Luke the Evangelist in the St Augustine Gospels, 6th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Staugustinescanterburyruins.jpg",
+        "caption": {
+          "de": "Reste der Abtei St. Augustine in Canterbury, 2010",
+          "en": "Remains of St Augustine’s Abbey in Canterbury, 2010"
+        },
+        "credit": "Ealdgyth",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

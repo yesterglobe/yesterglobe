@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:seville-844",
+  "kind": "event.battle",
+  "title": {
+    "de": "Wikinger plündern Sevilla",
+    "en": "Vikings plunder Seville"
+  },
+  "summary": {
+    "de": "Eine Flotte aus dem Norden fährt den Guadalquivir hinauf. Der Emir von Córdoba schlägt sie zurück und baut Schiffe.",
+    "en": "A fleet from the North sails up the Guadalquivir. The emir of Córdoba beats it back and builds ships."
+  },
+  "time": {
+    "start": "0844-09-25",
+    "end": "0844-11-11~"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q30603516",
+    "wikipedia": {
+      "en": "Viking raid on Seville"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+      "title": "Wikipedia (en): Viking raid on Seville",
+      "locator": "Introduction; Raid and reconquest; Historiography"
+    },
+    {
+      "url": "https://www.spainthenandnow.com/spanish-history/9th-c-al-andalus",
+      "title": "Spain Then and Now: Al-Andalus. 9th Century.",
+      "locator": "Paragraph beginning “Events show that the son, Abd …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.985, 37.389],
+      "name": {
+        "de": "Sevilla",
+        "en": "Seville"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:cordoba",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Niemand hat hier mit Feinden vom Meer gerechnet. Wochenlang rauben und töten die Fremden in der Stadt und nehmen Frauen und Kinder mit. Dann kommt das Heer Abd al-Rahmans II. Seine Leute schleudern Griechisches Feuer, viele Schiffe verbrennen, Gefangene hängen sie an die Palmen. Danach lässt der Emir eine Flotte und Wachtürme bauen. Die Muslime nennen die Angreifer „Madschus“, Feueranbeter. Der Plan geht auf: Die nächsten Überfälle scheitern.",
+        "en": "Nobody here expected enemies from the sea. For weeks the strangers rob and kill in the city and take women and children with them. Then the army of Abd al-Rahman II arrives. His people hurl Greek fire, many ships burn, and they hang prisoners from the palm trees. Afterwards the emir has a fleet and watchtowers built. The Muslims call the attackers “Majus”, fire worshippers. The plan works: the next raids fail."
+      }
+    }
+  }
+}

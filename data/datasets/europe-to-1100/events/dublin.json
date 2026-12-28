@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:dublin",
+  "kind": "event.society",
+  "title": {
+    "de": "Wikinger gründen Dublin",
+    "en": "Vikings found Dublin"
+  },
+  "summary": {
+    "de": "An der Mündung des Liffey bauen Männer aus Norwegen ein Lager für ihre Schiffe. Daraus wird eine Stadt und ein Sklavenmarkt.",
+    "en": "At the mouth of the Liffey men from Norway build a camp for their ships. It grows into a city and a slave market."
+  },
+  "time": "0841",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q436994",
+    "wikipedia": {
+      "en": "Kingdom of Dublin",
+      "de": "Königreich Dublin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Dublin",
+      "title": "Wikipedia (en): Kingdom of Dublin",
+      "locator": "History; Timeline of Kings of Dublin"
+    },
+    {
+      "url": "https://archaeology.org/issues/online/digs-discoveries/irelands-viking-fortress/",
+      "title": "Archaeology Magazine: Digs & Discoveries - Ireland's Viking Fortress",
+      "locator": "Paragraph beginning “Linn Duachaill was founded in A.D …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/viking-dublin",
+      "title": "Encyclopedia.com: Viking Dublin",
+      "locator": "Paragraphs beginning “Ireland is blessed with rich historical …”; “Specialized crafts including those of nonferrous …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.267, 53.344],
+      "name": {
+        "de": "Dublin",
+        "en": "Dublin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:irish",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bisher kamen die Fremden im Sommer und fuhren im Herbst wieder heim. Nun bleiben sie über den Winter. Von Dublin aus plündern sie Klöster und verschleppen Menschen, die sie in ferne Länder verkaufen. 902 vertreiben irische Könige sie, fünfzehn Jahre später sind sie zurück. Um 995 lassen sie in Dublin Münzen prägen. Unter der heutigen Innenstadt fanden Archäologen ihre Häuser mit Resten von Bernstein, Seide und Walrosszahn.",
+        "en": "Until now the strangers came in summer and sailed home in autumn. Now they stay for the winter. From Dublin they plunder monasteries and carry off people, whom they sell to distant countries. In 902 Irish kings drive them out; fifteen years later they are back. Around 995 they have coins minted in Dublin. Under today’s city centre archaeologists found their houses, with remains of amber, silk and walrus ivory."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sihtric 989 1036 ruler of Dublin.jpg",
+        "caption": {
+          "de": "Münze König Sigtryggs von Dublin",
+          "en": "Coin of King Sihtric of Dublin"
+        },
+        "credit": "PHGCOM",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

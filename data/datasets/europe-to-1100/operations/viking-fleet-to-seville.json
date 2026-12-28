@@ -1,0 +1,143 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:viking-fleet-to-seville",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Eine Flotte der Wikinger fährt bis Sevilla",
+    "en": "A Viking fleet sails as far as Seville"
+  },
+  "summary": {
+    "de": "Von der Garonne geht es um ganz Spanien herum. In Sevilla rauben sie wochenlang, bis das Heer des Emirs kommt.",
+    "en": "From the Garonne they sail all the way round Spain. In Seville they plunder for weeks, until the emir’s army comes."
+  },
+  "time": {
+    "start": "0844",
+    "end": "0844-11"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+      "title": "Wikipedia (en): Viking raid on Seville",
+      "locator": "Before the raid; Raid and reconquest; Introduction"
+    },
+    {
+      "url": "https://www.spainthenandnow.com/spanish-history/9th-c-al-andalus",
+      "title": "Spain Then and Now: Al-Andalus. 9th Century.",
+      "locator": "Paragraph beginning “Events show that the son, Abd …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:vikings",
+      "means": "naval",
+      "path": [
+        {
+          "t": "0844-06",
+          "at": [-1.1, 45.6],
+          "place": "Mündung der Garonne",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+              "title": "Wikipedia (en): Viking raid on Seville",
+              "locator": "Before the raid; Raid and reconquest; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0844-08-01",
+          "at": [-8.4, 43.4],
+          "place": "A Coruña",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+              "title": "Wikipedia (en): Viking raid on Seville",
+              "locator": "Before the raid; Raid and reconquest; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0844-08-20",
+          "at": [-9.9, 41.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0844-09-01",
+          "at": [-9.25, 38.68],
+          "place": "Lissabon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+              "title": "Wikipedia (en): Viking raid on Seville",
+              "locator": "Before the raid; Raid and reconquest; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0844-09-12",
+          "at": [-9.1, 37.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0844-09-17",
+          "at": [-6.35, 36.53],
+          "place": "Cádiz",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+              "title": "Wikipedia (en): Viking raid on Seville",
+              "locator": "Before the raid; Raid and reconquest; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0844-09-25",
+          "at": [-6.0, 37.38],
+          "place": "Sevilla",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Viking_raid_on_Seville",
+              "title": "Wikipedia (en): Viking raid on Seville",
+              "locator": "Before the raid; Raid and reconquest; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:seville-844"
+      }
+    ]
+  }
+}

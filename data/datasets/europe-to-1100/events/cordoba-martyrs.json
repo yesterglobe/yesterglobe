@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:cordoba-martyrs",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Märtyrer von Córdoba",
+    "en": "The martyrs of Córdoba"
+  },
+  "summary": {
+    "de": "Christen beschimpfen öffentlich den Propheten und werden hingerichtet. Ihr eigener Bischof bittet sie, damit aufzuhören.",
+    "en": "Christians insult the Prophet in public and are executed. Their own bishop asks them to stop."
+  },
+  "time": {
+    "start": "0850",
+    "end": "0859"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1582818",
+    "wikipedia": {
+      "en": "Martyrs of Córdoba",
+      "de": "Märtyrer von Córdoba"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Martyrs_of_Córdoba",
+      "title": "Wikipedia (en): Martyrs of Córdoba",
+      "locator": "Introduction; Charged with blasphemy"
+    },
+    {
+      "url": "https://www.spainthenandnow.com/spanish-history/mozarabs-resistance-accommodation",
+      "title": "Spain Then and Now: Mozarabs: Resistance and Accommodation.",
+      "locator": "Paragraphs beginning “Both Muslim and Christian leaders had …”; “Living in the midst of a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.779, 37.879],
+      "name": {
+        "de": "Córdoba",
+        "en": "Córdoba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:cordoba",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:mozarabs",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Christen dürfen in Córdoba ihren Glauben behalten, aber sie zahlen eine Steuer und sollen leise sein. Viele junge Leute lesen lieber arabische Gedichte als lateinische Gebete, klagt ein Gelehrter. Da geht der Mönch Isaak zum Richter und verflucht Mohammed. Darauf steht der Tod. Etwa fünfzig Männer und Frauen folgen seinem Beispiel, darunter Flora, Tochter eines Muslims. Der Priester Eulogius schreibt ihre Geschichten auf, 859 wird er selbst enthauptet.",
+        "en": "Christians in Córdoba may keep their faith, but they pay a tax and are supposed to be quiet. Many young people would rather read Arabic poems than Latin prayers, a scholar complains. Then the monk Isaac goes to the judge and curses Muhammad. The penalty is death. About fifty men and women follow his example, among them Flora, daughter of a Muslim. The priest Eulogius writes down their stories; in 859 he is beheaded himself."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "EulogioCordovamart.JPG",
+        "caption": {
+          "de": "Der Tod des Eulogius, Gemälde des 17. Jahrhunderts in der Kathedrale von Córdoba",
+          "en": "The death of Eulogius, 17th-century painting in the cathedral of Córdoba"
+        },
+        "credit": "Anonymous, Andalusian",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

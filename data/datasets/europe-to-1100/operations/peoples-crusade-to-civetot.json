@@ -1,0 +1,156 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:peoples-crusade-to-civetot",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die armen Kreuzfahrer ziehen nach Osten",
+    "en": "The poor crusaders go east"
+  },
+  "summary": {
+    "de": "Etwa 40.000 Menschen brechen in Köln auf. Sechs Monate später sind die meisten tot.",
+    "en": "About 40,000 people set out from Cologne. Six months later most of them are dead."
+  },
+  "time": {
+    "start": "1096-04-20",
+    "end": "1096-10-21"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+      "title": "Wikipedia (en): People's Crusade",
+      "locator": "Cologne to Constantinople; Leadership breakdown"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11775b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Peter the Hermit",
+      "locator": "Paragraph beginning “In March, 1096, he led one …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "formation:crusaders",
+      "means": "person",
+      "path": [
+        {
+          "t": "1096-04-20",
+          "at": [6.96, 50.94],
+          "place": "Köln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ]
+        },
+        {
+          "t": "1096-05-20",
+          "at": [16.59, 47.68],
+          "place": "Ödenburg, heute Sopron",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1096-06-20",
+          "at": [20.41, 44.84],
+          "place": "Zemun",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1096-07-03",
+          "at": [21.9, 43.32],
+          "place": "Niš",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ]
+        },
+        {
+          "t": "1096-07-12",
+          "at": [23.32, 42.7],
+          "place": "Sofia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ]
+        },
+        {
+          "t": "1096-08-01",
+          "at": [28.96, 41.01],
+          "place": "Konstantinopel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ]
+        },
+        {
+          "t": "1096-08-06",
+          "at": [29.02, 41.03],
+          "place": "Am Bosporus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ]
+        },
+        {
+          "t": "1096-10-21",
+          "at": [29.5, 40.7],
+          "place": "Civetot",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+              "title": "Wikipedia (en): People's Crusade",
+              "locator": "Cologne to Constantinople; Leadership breakdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:peoples-crusade"
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lombards-into-italy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Langobarden ziehen über die Alpen",
+    "en": "The Lombards cross the Alps"
+  },
+  "summary": {
+    "de": "Am Ostermontag 568 brechen sie in Ungarn auf. Nach vier Jahren halten sie den ganzen Norden Italiens.",
+    "en": "On Easter Monday 568 they set out from Hungary. After four years they hold the whole north of Italy."
+  },
+  "time": {
+    "start": "0568-04-02",
+    "end": "0572"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alboin",
+      "title": "Wikipedia (en): Alboin",
+      "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lombards",
+      "title": "Wikipedia (en): Lombards",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/re-dei-longobardi-alboino_(Dizionario-Biografico)/",
+      "title": "Treccani: ALBOINO, re dei Longobardi",
+      "locator": "Paragraph beginning “La decisione di muovere alla conquista …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:lombards",
+      "means": "army",
+      "path": [
+        {
+          "t": "0568-04-02",
+          "at": [17.6, 46.9],
+          "place": "In Pannonien, heute Ungarn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0568-05",
+          "at": [15.87, 46.42],
+          "place": "Poetovio, heute Ptuj",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0568-06",
+          "at": [13.43, 46.09],
+          "place": "Cividale",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0568-10",
+          "at": [12.24, 45.67],
+          "place": "Treviso",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0568-12",
+          "at": [10.99, 45.44],
+          "place": "Verona",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0569-09-03",
+          "at": [9.19, 45.46],
+          "place": "Mailand",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alboin",
+              "title": "Wikipedia (en): Alboin",
+              "locator": "March to Italy; Foundation of the Duchy of Friuli; Conquest of Milan; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "0572",
+          "at": [9.16, 45.19],
+          "place": "Pavia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lombards",
+              "title": "Wikipedia (en): Lombards",
+              "locator": "Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:lombards"
+      }
+    ]
+  }
+}

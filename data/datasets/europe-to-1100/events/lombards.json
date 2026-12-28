@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lombards",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Langobarden ziehen nach Italien",
+    "en": "The Lombards move to Italy"
+  },
+  "summary": {
+    "de": "Ein ganzes Volk überquert mit Wagen und Vieh die Alpen. Italien zerfällt, erst 1861 wird es wieder ein Staat.",
+    "en": "A whole people crosses the Alps with wagons and cattle. Italy breaks apart and becomes one state again only in 1861."
+  },
+  "time": "0568-04",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q152877",
+    "wikipedia": {
+      "en": "Alboin",
+      "de": "Alboin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lombards",
+      "title": "Wikipedia (en): Lombards",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.treccani.it/enciclopedia/re-dei-longobardi-alboino_(Dizionario-Biografico)/",
+      "title": "Treccani: ALBOINO, re dei Longobardi",
+      "locator": "Paragraph beginning “La decisione di muovere alla conquista …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alboin",
+      "title": "Wikipedia (en): Alboin",
+      "locator": "Introduction; Skull cup"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.43, 46.09],
+      "name": {
+        "de": "Cividale del Friuli",
+        "en": "Cividale del Friuli"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:lombards",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der lange Gotenkrieg hat Italien entvölkert, es gibt kaum noch Truppen. König Alboin führt sein Volk aus dem heutigen Ungarn herein. Bis 569 fällt der Norden, Pavia hält drei Jahre stand und wird dann Hauptstadt. Rom, Ravenna und der Süden bleiben beim Kaiser. Alboin wird 572 ermordet. Man erzählt, er habe seine Frau Rosamunde gezwungen, aus dem Schädel ihres Vaters zu trinken, und sie habe sich gerächt. Vom Volk der Langobarden hat die Lombardei ihren Namen.",
+        "en": "The long Gothic War has emptied Italy of people, and there are hardly any troops. King Alboin leads his people in from what is now Hungary. By 569 the north has fallen; Pavia holds out for three years and then becomes the capital. Rome, Ravenna and the south remain with the emperor. Alboin is murdered in 572. It is told that he forced his wife Rosamund to drink from her father’s skull, and that she took revenge. Lombardy has its name from the people of the Lombards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bronzetto di guerriero (VI secolo). Musei civici (Pavia).jpg",
+        "caption": {
+          "de": "Langobardischer Krieger aus Bronze, 6. Jahrhundert, Museum in Pavia",
+          "en": "Bronze warrior, 6th century, museum in Pavia"
+        },
+        "credit": "Markkv",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Cividale fibula1.jpg",
+        "caption": {
+          "de": "Langobardische Gewandspangen im Museum von Cividale",
+          "en": "Lombard brooches in the museum at Cividale"
+        },
+        "credit": "Welleschik",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

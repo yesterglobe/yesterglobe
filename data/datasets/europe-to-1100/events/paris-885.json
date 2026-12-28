@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:paris-885",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung von Paris",
+    "en": "The siege of Paris"
+  },
+  "summary": {
+    "de": "Ein Graf und wenige hundert Mann halten eine kleine Insel gegen eine riesige Flotte. Der Kaiser kommt spät und zahlt lieber.",
+    "en": "A count and a few hundred men hold a small island against a huge fleet. The emperor comes late and prefers to pay."
+  },
+  "time": {
+    "start": "0885-11-25~",
+    "end": "0886-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815192",
+    "wikipedia": {
+      "en": "Siege of Paris (885–886)",
+      "de": "Belagerung von Paris (885–886)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Paris_(885–886)",
+      "title": "Wikipedia (en): Siege of Paris (885–886)",
+      "locator": "Introduction; Siege; Background"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/07/viking-sieges-medieval-paris/",
+      "title": "Medievalists.net: The Viking Sieges of Medieval Paris",
+      "locator": "Paragraphs beginning “The Viking Age roughly spanned from …”; “France’s waterways proved critical in Viking …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3472, 48.8547],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:west-francia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Paris ist nicht viel mehr als die Insel in der Seine. Zwei niedrige Brücken sperren den Fluss. Die Wikinger wollen nur durch, Graf Odo sagt Nein. Von den Türmen gießen die Verteidiger heißes Wachs und Pech. Die Angreifer schieben brennende Schiffe an die Brücke und füllen den Graben mit toten Tieren und erschlagenen Gefangenen. Der Mönch Abbo macht daraus ein langes Gedicht. Nach fast einem Jahr erscheint Kaiser Karl der Dicke, zahlt 700 Pfund Silber und lässt sie weiterfahren. Zwei Jahre später ist Odo König.",
+        "en": "Paris is not much more than the island in the Seine. Two low bridges block the river. The Vikings only want to get through; Count Odo says no. From the towers the defenders pour hot wax and pitch. The attackers push burning ships at the bridge and fill the ditch with dead animals and slain prisoners. The monk Abbo turns it into a long poem. After almost a year Emperor Charles the Fat appears, pays 700 pounds of silver and lets them sail on. Two years later Odo is king."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "NorthmenBarques.jpg",
+        "caption": {
+          "de": "Die Schiffe vor Paris, Bild von Alphonse de Neuville, 1883",
+          "en": "The ships before Paris, picture by Alphonse de Neuville, 1883"
+        },
+        "credit": "Alphonse de Neuville",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

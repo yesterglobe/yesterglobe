@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:plague-541",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die erste Pest",
+    "en": "The first plague"
+  },
+  "summary": {
+    "de": "Ratten und Flöhe bringen die Beulenpest ans Mittelmeer. In Konstantinopel sterben zeitweise Tausende am Tag.",
+    "en": "Rats and fleas bring bubonic plague to the Mediterranean. In Constantinople thousands die each day for a time."
+  },
+  "time": {
+    "start": "0541",
+    "end": "0544"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q821711",
+    "wikipedia": {
+      "en": "Plague of Justinian",
+      "de": "Justinianische Pest"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/16764/pg16764-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg eBook of History of the Wars, Books I and II (of 8), by Procopius",
+      "locator": "Paragraphs beginning “It started from the Aegyptians who …”; “Not many days later one of …”"
+    },
+    {
+      "url": "https://origins.osu.edu/connecting-history/covid-justinianic-plague-lessons",
+      "title": "Origins, Ohio State University: The Justinianic Plague",
+      "locator": "Paragraphs beginning “The “Justinianic Plague” is the popular …”; “We call it the “Justinianic” plague …”"
+    },
+    {
+      "url": "https://archaeology.org/news/2025/09/05/ancient-dna-pinpoints-culprit-responsible-for-worlds-first-pandemic/",
+      "title": "Archaeology Magazine: News - Ancient DNA Pinpoints Culprit Responsible for World's First Pandemic",
+      "locator": "Paragraph beginning “JERASH, JORDAN—The world’s first pandemic, known …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plague_of_Justinian",
+      "title": "Wikipedia (en): Plague of Justinian",
+      "locator": "Onset of the first plague pandemic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.98, 41.012],
+      "name": {
+        "de": "Pelusium in Ägypten, dann Konstantinopel",
+        "en": "Pelusium in Egypt, then Constantinople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:byzantine-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zuerst erkranken Menschen in Pelusium, einem Hafen in Ägypten. Mit den Getreideschiffen reist die Krankheit weiter. Prokop sieht in Konstantinopel, wie Beulen in der Leiste und unter den Achseln wachsen. Die Friedhöfe sind voll, man wirft die Toten in die Türme der Stadtmauer. Auch Justinian erkrankt, er überlebt. Bis um 750 kehrt die Pest immer wieder. Wie viele starben, ist umstritten: Schätzungen reichen bis zu hundert Millionen für zwei Jahrhunderte, manche Forscher halten viel weniger für richtig. In alten Gräbern fanden Forscher das Bakterium, das auch im 14. Jahrhundert tötete.",
+        "en": "First people in Pelusium, a port in Egypt, fall ill. The disease travels on with the grain ships. In Constantinople Procopius sees swellings grow in the groin and under the armpits. The cemeteries are full, and the dead are thrown into the towers of the city wall. Justinian falls ill too; he survives. Until about 750 the plague returns again and again. How many died is disputed: estimates go up to a hundred million over two centuries, and some researchers think far fewer is right. In old graves researchers found the bacterium that also killed in the 14th century."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 15000000,
+        "high": 100000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen für alle Wellen bis um 750 reichen von 15 bis 100 Millionen. Manche Forscher halten sie für zu hoch.",
+          "en": "Estimates for all waves until about 750 range from 15 to 100 million. Some researchers think they are too high."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:henry-iv-over-the-alps-to-canossa",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Heinrich IV. geht im Winter über die Alpen",
+    "en": "Henry IV crosses the Alps in winter"
+  },
+  "summary": {
+    "de": "Die Fürsten sperren ihm die kurzen Pässe. Mit Frau und kleinem Sohn nimmt der König den Weg durch Burgund.",
+    "en": "The princes block the short passes. With his wife and small son the king takes the road through Burgundy."
+  },
+  "time": {
+    "start": "1076-12",
+    "end": "1077-01-25"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Road_to_Canossa",
+      "title": "Wikipedia (en): Road to Canossa",
+      "locator": "Journey"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/06791c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Pope St. Gregory VII",
+      "locator": "Paragraph beginning “Henry's position was now precarious. At …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:holy-roman-empire",
+      "means": "person",
+      "path": [
+        {
+          "t": "1076-12-15",
+          "at": [8.44, 49.32],
+          "place": "Speyer",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_to_Canossa",
+              "title": "Wikipedia (en): Road to Canossa",
+              "locator": "Journey"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1076-12-26",
+          "at": [6.02, 47.24],
+          "place": "Burgund",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_to_Canossa",
+              "title": "Wikipedia (en): Road to Canossa",
+              "locator": "Journey"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1077-01-08",
+          "at": [6.9, 45.26],
+          "place": "Mont Cenis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_to_Canossa",
+              "title": "Wikipedia (en): Road to Canossa",
+              "locator": "Journey"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1077-01-15",
+          "at": [7.69, 45.07],
+          "place": "Oberitalien",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1077-01-25",
+          "at": [10.456, 44.576],
+          "place": "Canossa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Road_to_Canossa",
+              "title": "Wikipedia (en): Road to Canossa",
+              "locator": "Journey"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:canossa"
+      }
+    ]
+  }
+}

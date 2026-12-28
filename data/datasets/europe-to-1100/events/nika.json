@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:nika",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Nika! Der Aufstand der Zirkusparteien",
+    "en": "Nika! The revolt of the circus factions"
+  },
+  "summary": {
+    "de": "Die Fans der Wagenrennen verbünden sich gegen Kaiser Justinian. Halb Konstantinopel brennt, dann schickt er Soldaten.",
+    "en": "The fans of chariot racing join forces against Emperor Justinian. Half of Constantinople burns, then he sends in soldiers."
+  },
+  "time": {
+    "start": "0532-01-13",
+    "end": "0532-01-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q162665",
+    "wikipedia": {
+      "en": "Nika riots",
+      "de": "Nika-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/16764/pg16764-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg eBook of History of the Wars, Books I and II (of 8), by Procopius",
+      "locator": "Paragraphs beginning “When Hypatius reached the hippodrome, he …”; “Now the emperor and his court …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nika_riots",
+      "title": "Wikipedia (en): Nika riots",
+      "locator": "Introduction; Riots"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/justinian-i",
+      "title": "Encyclopedia.com: Justinian I",
+      "locator": "Paragraph beginning “Theodora demonstrated her importance to the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.9758, 41.0065],
+      "name": {
+        "de": "Hippodrom, Konstantinopel",
+        "en": "Hippodrome, Constantinople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:byzantine-empire",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die „Blauen“ und die „Grünen“ feuern ihre Wagenlenker an und prügeln sich danach. Als der Kaiser zwei Verurteilte beider Seiten nicht begnadigt, rufen alle gemeinsam „Nika!“, siege! Fast eine Woche lang brennt die Stadt. Sie rufen einen Gegenkaiser aus. Justinian will fliehen. Theodora soll gesagt haben, der Purpur sei ein schönes Leichentuch. Er bleibt. Seine Feldherren Belisar und Mundus dringen in das Hippodrom ein und lassen die Eingeschlossenen töten. Prokop spricht von mehr als 30.000 Toten.",
+        "en": "The “Blues” and the “Greens” cheer on their charioteers and fight each other afterwards. When the emperor will not pardon two condemned men, one from each side, they all shout together “Nika!”, win! The city burns for almost a week. They proclaim a rival emperor. Justinian wants to flee. Theodora is said to have said that purple makes a fine burial shroud. He stays. His generals Belisarius and Mundus enter the Hippodrome and have the trapped people killed. Procopius speaks of more than 30,000 dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Turkey-03228 - Hippodrome of Constantinople (11312626353).jpg",
+        "caption": {
+          "de": "Obelisk auf dem Platz der Rennbahn in Istanbul, 2013",
+          "en": "Obelisk on the site of the racecourse in Istanbul, 2013"
+        },
+        "credit": "Dennis G. Jarvis",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 30000,
+        "confidence": "disputed",
+        "note": {
+          "de": "„Mehr als dreißigtausend“, schreibt Prokop. Nachprüfen lässt sich die Zahl nicht.",
+          "en": "“More than thirty thousand,” writes Procopius. The number cannot be checked."
+        }
+      }
+    ]
+  }
+}

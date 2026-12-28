@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:skellig",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Mönche auf einem Felsen im Atlantik",
+    "en": "Monks on a rock in the Atlantic"
+  },
+  "summary": {
+    "de": "Auf Skellig Michael leben sie in Hütten aus Stein. Sogar hierher kommen die Wikinger und holen den Abt.",
+    "en": "On Skellig Michael they live in huts of stone. Even here the Vikings come and take the abbot."
+  },
+  "time": "0824",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q207193",
+    "wikipedia": {
+      "en": "Skellig Michael",
+      "de": "Skellig Michael"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Skellig_Michael",
+      "title": "Wikipedia (en): Skellig Michael",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://the-past.com/current-archaeology/398/feature/at-the-edge-of-the-world-exploring-early-medieval-asceticism-on-the-skelligs/",
+      "title": "Current Archaeology: At the edge of the world: exploring early medieval asceticism on the Skelligs – The Past",
+      "locator": "Paragraphs beginning “Later medieval tradition attributes the founding …”; “The photographs in the newly published …”; “The monastery itself stands on a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-10.5386, 51.7711],
+      "name": {
+        "de": "Skellig Michael, Irland",
+        "en": "Skellig Michael, Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "victim"
+      },
+      {
+        "actor": "people:vikings",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Fels ragt 218 Meter aus dem Meer, fast zwölf Kilometer vor der Küste, ohne Strand und ohne Schutz vor dem Wind. Irische Mönche wollen dort allein mit Gott sein. Sie bauen lange Treppen in den Stein und Mauern ohne Mörtel, auf denen ihr Kloster steht. 824 plündern Wikinger die Insel und verschleppen den Abt Etgal, wohl um Lösegeld zu bekommen. Er stirbt bei ihnen vor Hunger. Trotzdem leben noch lange Mönche hier.",
+        "en": "The rock rises 218 metres out of the sea, almost twelve kilometres off the coast, without a beach or shelter from the wind. Irish monks want to be alone with God there. They build long flights of steps into the stone and walls without mortar, on which their monastery stands. In 824 Vikings plunder the island and carry off Abbot Etgal, presumably for a ransom. He dies of hunger in their hands. Even so, monks go on living here for a long time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Skellig Michael - cell E and F.jpg",
+        "caption": {
+          "de": "Zwei der steinernen Zellen, 2004",
+          "en": "Two of the stone cells, 2004"
+        },
+        "credit": "Rob Burke",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Skellig 1.JPG",
+        "caption": {
+          "de": "Die Felseninsel Skellig Michael, 2014",
+          "en": "The rock island of Skellig Michael, 2014"
+        },
+        "credit": "Ronan Mac Giollapharaic",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:roncevaux",
+  "kind": "event.battle",
+  "title": {
+    "de": "Rolands Tod in den Pyrenäen",
+    "en": "Roland’s death in the Pyrenees"
+  },
+  "summary": {
+    "de": "Auf dem Rückweg aus Spanien überfallen Basken die Nachhut Karls. Aus der Niederlage wird ein berühmtes Heldenlied.",
+    "en": "On the way back from Spain Basques attack Charlemagne’s rearguard. The defeat becomes a famous heroic song."
+  },
+  "time": "0778-08-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1233475",
+    "wikipedia": {
+      "en": "Battle of Roncevaux Pass",
+      "de": "Schlacht von Roncesvalles"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Roncevaux_Pass",
+      "title": "Wikipedia (en): Battle of Roncevaux Pass",
+      "locator": "Introduction; Battle; Background"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/48870/pg48870-images.html",
+      "title": "Project Gutenberg: Early Lives of Charlemagne",
+      "locator": "Paragraph beginning “9. Whilst the war with the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.324, 43.02],
+      "name": {
+        "de": "Roncesvalles",
+        "en": "Roncesvalles"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:basques",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Statthalter aus Barcelona hat Karl nach Spanien gerufen, doch Saragossa öffnet ihm die Tore nicht. Auf dem Heimweg reißt er die Mauern von Pamplona nieder, der Stadt der Basken. Am Pass überfallen sie die Nachhut, plündern den Tross und verschwinden in der Dunkelheit. Unter den Toten ist Roland, der Befehlshaber in der Bretagne. Dreihundert Jahre später macht das Rolandslied aus den Basken Muslime und aus dem Überfall einen Glaubenskampf.",
+        "en": "A governor from Barcelona has called Charlemagne to Spain, but Zaragoza does not open its gates to him. On the way home he tears down the walls of Pamplona, the city of the Basques. At the pass they fall on the rearguard, plunder the baggage train and vanish into the dark. Among the dead is Roland, commander of the Breton March. Three hundred years later the Song of Roland turns the Basques into Muslims and the ambush into a battle of faith."
+      }
+    }
+  }
+}

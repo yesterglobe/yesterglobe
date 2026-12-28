@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:constantinople-626",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Awaren und Perser vor Konstantinopel",
+    "en": "Avars and Persians at Constantinople"
+  },
+  "summary": {
+    "de": "Zwei Heere greifen die Stadt von beiden Seiten des Bosporus an. Der Kaiser ist fern, doch die Mauern und die Flotte halten.",
+    "en": "Two armies attack the city from both sides of the Bosporus. The emperor is far away, but walls and fleet hold."
+  },
+  "time": {
+    "start": "0626-06-29~",
+    "end": "0626-08-07~"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q312268",
+    "wikipedia": {
+      "en": "Siege of Constantinople (626)",
+      "de": "Belagerung von Konstantinopel (626)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Constantinople_(626)",
+      "title": "Wikipedia (en): Siege of Constantinople (626)",
+      "locator": "Introduction; Siege"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/heraclius",
+      "title": "Livius: Heraclius – Livius.org",
+      "locator": "Paragraph beginning “However, Heraclius was not distracted. He …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.94, 41.02],
+      "name": {
+        "de": "Konstantinopel",
+        "en": "Constantinople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:avar-khaganate",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:sasanian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:slavs",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Persien hat Syrien und Ägypten erobert und lagert am asiatischen Ufer. Der Khagan der Awaren kommt mit einem riesigen Heer von Westen, dazu viele Slawen in Einbäumen. Kaiser Herakleios kämpft im Osten und kehrt nicht um. Patriarch Sergios trägt ein Bild der Gottesmutter über die Mauern. Als die Flotte die Boote der Slawen versenkt, können sich die Verbündeten nicht mehr vereinen. Sie ziehen ab. Die Macht der Awaren ist gebrochen, und Herakleios besiegt bald darauf Persien.",
+        "en": "Persia has conquered Syria and Egypt and camps on the Asian shore. The khagan of the Avars comes from the west with a huge army, along with many Slavs in dugout boats. Emperor Heraclius is fighting in the East and does not turn back. Patriarch Sergius carries an image of the Mother of God along the walls. When the fleet sinks the boats of the Slavs, the allies can no longer join up. They withdraw. The power of the Avars is broken, and soon afterwards Heraclius defeats Persia."
+      }
+    }
+  }
+}

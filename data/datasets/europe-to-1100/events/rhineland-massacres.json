@@ -1,0 +1,73 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:rhineland-massacres",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Kreuzfahrer ermorden die Juden am Rhein",
+    "en": "Crusaders murder the Jews on the Rhine"
+  },
+  "summary": {
+    "de": "Bevor sie aufbrechen, überfallen Banden die Gemeinden in Speyer, Worms und Mainz. Tausende Menschen sterben.",
+    "en": "Before they set out, bands attack the communities in Speyer, Worms and Mainz. Thousands of people die."
+  },
+  "time": {
+    "start": "1096-05-03",
+    "end": "1096-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rhineland_massacres",
+      "title": "Wikipedia (en): Rhineland massacres",
+      "locator": "Emicho"
+    },
+    {
+      "url": "https://www.medievalists.net/2023/02/rhineland-massacres-first-crusade/",
+      "title": "Medievalists.net: The Rhineland Massacres of the First Crusade",
+      "locator": "Paragraphs beginning “The launch of the crusade would …”; “I do not know if it …”"
+    },
+    {
+      "url": "https://schumstaedte.de/en/shum/mainz/",
+      "title": "SchUM-Städte: Mainz",
+      "locator": "Paragraph beginning “After destruction caused by fires and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.271, 50.0],
+      "name": {
+        "de": "Mainz, Worms und Speyer",
+        "en": "Mainz, Worms and Speyer"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "formation:crusaders",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Feinde Christi, sagen sie, leben doch auch hier. Der Bischof von Speyer nimmt die Gemeinde in Schutz, trotzdem werden zwölf Menschen getötet. In Worms brechen sie den Palast des Bischofs auf. In Mainz kauft sich die Gemeinde mit Gold frei, und Graf Emicho greift dennoch an. Auch Bürger der Stadt machen mit. Wer die Taufe verweigert, wird erschlagen. Manche töten erst ihre Kinder und dann sich selbst. Kaiser Heinrich hatte befohlen, die Juden zu schützen. Es ist die erste große Mordwelle gegen Juden in Mitteleuropa.",
+        "en": "The enemies of Christ, they say, live here too. The bishop of Speyer shelters the community, yet twelve people are killed. In Worms they break into the bishop’s palace. In Mainz the community pays gold to be spared, and Count Emicho attacks all the same. Some citizens of the town join in. Whoever refuses baptism is killed. Some kill their children first and then themselves. Emperor Henry had ordered the Jews to be protected. It is the first great wave of murder against Jews in Central Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SpeyerMahnmalJuden.JPG",
+        "caption": {
+          "de": "Mahnmal am Platz der früheren Synagoge in Speyer. Es erinnert an die Juden, die im 20. Jahrhundert verschleppt wurden",
+          "en": "Memorial on the site of the former synagogue in Speyer. It remembers the Jews who were deported in the 20th century"
+        },
+        "credit": "Sundar1",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

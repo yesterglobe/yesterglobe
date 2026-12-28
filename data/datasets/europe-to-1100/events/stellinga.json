@@ -1,0 +1,63 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:stellinga",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Stellinga: Bauern gegen ihre Herren",
+    "en": "The Stellinga: farmers against their lords"
+  },
+  "summary": {
+    "de": "In Sachsen verjagen Freie und Halbfreie den Adel. Sie wollen ihr altes Recht zurück.",
+    "en": "In Saxony free and half-free people drive out the nobles. They want their old law back."
+  },
+  "time": {
+    "start": "0841",
+    "end": "0843"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q328979",
+    "wikipedia": {
+      "en": "Stellinga",
+      "de": "Stellinga"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stellinga",
+      "title": "Wikipedia (en): Stellinga",
+      "locator": "Uprising; Introduction"
+    },
+    {
+      "url": "https://www.medievalists.net/2014/11/conferences-stellinga-saxon-elite-carolingian-politics/",
+      "title": "Medievalists.net: CONFERENCES: The Stellinga, the Saxon Elite, and Carolingian Politics",
+      "locator": "Paragraphs beginning “The Stellinga, a name meaning ‘comrades’ …”; “During the peak of the Carolingian …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.8, 52.2],
+      "name": {
+        "de": "Sachsen",
+        "en": "Saxony"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:saxons",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Karl der Große hat den Sachsen neue Gesetze und einen neuen Gott gebracht. Der Adel hat davon profitiert, die anderen kaum. Als die Enkel des Kaisers gegeneinander kämpfen, verspricht Lothar den einfachen Leuten ihre alten Sitten, wenn sie ihm helfen. Sie nennen sich Stellinga, Gefährten. Ein Chronist ist entsetzt, dass „Sklaven“ ihre Herren verfolgen und demütigen. Ludwig der Deutsche schlägt den Aufstand nieder und lässt die Anführer töten. 843 macht der sächsische Adel der Bewegung brutal ein Ende.",
+        "en": "Charlemagne brought the Saxons new laws and a new god. The nobles did well out of it, the others hardly. When the emperor’s grandsons fight each other, Lothair promises the ordinary people their old customs if they help him. They call themselves Stellinga, companions. A chronicler is horrified that “slaves” persecute and humiliate their lords. Louis the German puts the rising down and has its leaders killed. In 843 the Saxon nobles brutally end the movement."
+      }
+    }
+  }
+}

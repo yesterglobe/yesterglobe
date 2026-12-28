@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:varangians",
+  "kind": "event.society",
+  "title": {
+    "de": "Halfdan war hier",
+    "en": "Halfdan was here"
+  },
+  "summary": {
+    "de": "Die Leibwache der Kaiser kommt aus dem Norden. Einer ihrer Männer ritzt in der Hagia Sophia seinen Namen in den Marmor.",
+    "en": "The emperors’ bodyguard comes from the North. One of its men scratches his name into the marble of Hagia Sophia."
+  },
+  "time": "1000~",
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q1464130",
+    "wikipedia": {
+      "en": "Varangian Guard",
+      "de": "Warägergarde"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Varangian_Guard",
+      "title": "Wikipedia (en): Varangian Guard",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+      "title": "Wikipedia (en): Harald Hardrada",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/expeditions-and-raids/viking-graffiti/",
+      "title": "National Museum of Denmark: Viking ”graffiti”",
+      "locator": "Paragraph beginning “One of the most well-known examples …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.98, 41.0084],
+      "name": {
+        "de": "Hagia Sophia, Konstantinopel",
+        "en": "Hagia Sophia, Constantinople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "participant"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Basilius II. vertrauen die Kaiser lieber Fremden als den eigenen Leuten. Die Waräger tragen lange Äxte, dienen für viel Gold und mischen sich nicht in die Intrigen am Hof. Auch Harald, der spätere König von Norwegen, macht hier sein Vermögen. Nach 1066 kommen viele Engländer dazu. Oben auf der Galerie steht in Runen der Name Halfdan, mehr ist kaum zu lesen. Vielleicht hat er sich während eines langen Gottesdienstes gelangweilt.",
+        "en": "Since Basil II the emperors would rather trust strangers than their own people. The Varangians carry long axes, serve for much gold and stay out of the intrigues at court. Harald, the later king of Norway, also makes his fortune here. After 1066 many Englishmen join. Up on the gallery the name Halfdan stands in runes; little more can be read. Perhaps he was bored during a long service."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hagia-sofia-viking.jpg",
+        "caption": {
+          "de": "Runen in der Hagia Sophia, vermutlich von Warägern geritzt",
+          "en": "Runes in Hagia Sophia, probably scratched by Varangians"
+        },
+        "credit": "Not home at English Wikipedia",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kleidion",
+  "kind": "event.battle",
+  "title": {
+    "de": "Basilius blendet ein Heer",
+    "en": "Basil blinds an army"
+  },
+  "summary": {
+    "de": "Der Kaiser siegt im Tal der Struma und lässt Tausende gefangene Bulgaren blenden. Vier Jahre später gibt es ihr Reich nicht mehr.",
+    "en": "The emperor wins in the Struma valley and has thousands of captured Bulgarians blinded. Four years later their realm is gone."
+  },
+  "time": "1014-07-29",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q584047",
+    "wikipedia": {
+      "en": "Battle of Kleidion",
+      "de": "Schlacht von Kleidion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kleidion",
+      "title": "Wikipedia (en): Battle of Kleidion",
+      "locator": "Introduction; Prisoners; Aftermath; Prelude"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/basil-ii",
+      "title": "Encyclopedia.com: Basil Ii",
+      "locator": "Paragraph beginning “In 1014, Samuel sent some fifteen …”"
+    },
+    {
+      "url": "https://countrystudies.us/bulgaria/6.htm",
+      "title": "Library of Congress, Country Studies: Bulgaria - The First Golden Age",
+      "locator": "Paragraph beginning “After reaching its peak under Simeon …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.0, 41.366],
+      "name": {
+        "de": "Kleidion, heute Kljutsch",
+        "en": "Kleidion, now Klyuch"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:byzantine-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:first-bulgarian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit fast dreißig Jahren kämpfen Kaiser Basilius II. und Zar Samuil gegeneinander. Samuil sperrt den Pass mit Wällen und Türmen. Ein General führt seine Truppen über den Berg und greift von hinten an. Von je hundert Gefangenen lässt Basilius 99 die Augen ausstechen, dem letzten bleibt eines, damit er die anderen heimführt. So berichten es die Chroniken, Historiker halten ihre Zahlen für übertrieben. Als Samuil die Männer sieht, bricht er zusammen und stirbt. 1018 reicht Byzanz wieder bis zur Donau.",
+        "en": "For almost thirty years Emperor Basil II and Tsar Samuel have been fighting each other. Samuel blocks the pass with walls and towers. A general leads his troops over the mountain and attacks from behind. Of every hundred prisoners Basil has 99 blinded; the last keeps one eye so that he can lead the others home. So the chronicles report, though historians think their numbers exaggerated. When Samuel sees the men, he collapses and dies. In 1018 Byzantium reaches the Danube again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SamuilsDeathBGhistory.jpg",
+        "caption": {
+          "de": "Oben die Schlacht, unten Samuel vor seinen geblendeten Soldaten, bulgarische Handschrift",
+          "en": "Above the battle, below Samuel before his blinded soldiers, Bulgarian manuscript"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 14000,
+        "low": 8000,
+        "high": 15000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Gefangene, geblendet. Die Quellen nennen 8000 bis 15000, vermutlich übertrieben",
+          "en": "Prisoners, blinded. The sources give 8,000 to 15,000, probably exaggerated"
+        }
+      }
+    ]
+  }
+}
