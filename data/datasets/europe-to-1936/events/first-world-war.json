@@ -1,0 +1,134 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:first-world-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Erste Weltkrieg",
+    "en": "The First World War"
+  },
+  "summary": {
+    "de": "Aus einem Streit um Serbien wird in wenigen Tagen ein Krieg der halben Welt.",
+    "en": "Within days a quarrel over Serbia becomes a war of half the world."
+  },
+  "time": {
+    "start": "1914-07-28",
+    "end": "1918-11-11"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q361",
+    "wikipedia": {
+      "en": "World War I",
+      "de": "Erster Weltkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/World_War_I",
+      "title": "Wikipedia (en): World War I",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/world-war-i",
+      "title": "Encyclopedia.com: World War I",
+      "locator": "Paragraph beginning “While diplomatic historians and political scientists …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.9, 49.8],
+      "name": {
+        "de": "Westfront, Nordfrankreich",
+        "en": "Western Front, northern France"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:austria-hungary",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:bulgaria",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:serbia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Österreich-Ungarn erklärt Serbien am 28. Juli 1914 den Krieg. Russland hilft Serbien, Deutschland hilft Österreich, Frankreich und Großbritannien stehen auf Russlands Seite. In wenigen Tagen ist ganz Europa verstrickt, später kämpfen auch das Osmanische Reich, Italien, Japan und die USA mit. Viele rechnen mit einem kurzen Krieg. Er dauert mehr als vier Jahre. Maschinengewehre, Geschütze, Giftgas, Panzer und Flugzeuge töten in nie gekannter Zahl. 15 bis 22 Millionen Menschen sterben, Soldaten und Zivilisten. Am Ende sind vier Kaiserreiche verschwunden.",
+        "en": "Austria-Hungary declares war on Serbia on 28 July 1914. Russia helps Serbia, Germany helps Austria, France and Britain are on Russia’s side. Within days all Europe is entangled; later the Ottoman Empire, Italy, Japan and the USA fight too. Many expect a short war. It lasts more than four years. Machine guns, artillery, poison gas, tanks and aircraft kill in numbers never known before. Between 15 and 22 million people die, soldiers and civilians. At the end four empires have disappeared."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 15000000,
+        "high": 22000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote, Soldaten und Zivilisten",
+          "en": "Dead, soldiers and civilians"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "American troops going forward to the battle line in the Forest of Argonne. France, September 26, 1918. - NARA - 530748.jpg",
+        "caption": {
+          "de": "Amerikanische Soldaten auf dem Weg an die Front in den Argonnen, 26. September 1918",
+          "en": "American soldiers on the way to the front in the Argonne, 26 September 1918"
+        },
+        "credit": "U.S. National Archives",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Affiche-guerre Femmes-au-travail.jpg",
+        "caption": {
+          "de": "„Frauen arbeiten Tag und Nacht, um den Krieg zu gewinnen“, britisches Plakat von 1915",
+          "en": "“Women are working day and night to win the war”, British poster of 1915"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:war-in-the-vendee",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Krieg in der Vendée",
+    "en": "The war in the Vendée"
+  },
+  "summary": {
+    "de": "Bauern wollen nicht für die Republik in den Krieg. Die Antwort sind brennende Dörfer.",
+    "en": "Peasants refuse to go to war for the Republic. The answer is burning villages."
+  },
+  "time": {
+    "start": "1793-03",
+    "end": "1796-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q8628",
+    "wikipedia": {
+      "en": "War in the Vendée",
+      "de": "Aufstand der Vendée"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/War_in_the_Vendée",
+      "title": "Wikipedia (en): War in the Vendée",
+      "locator": "Introduction; Genocide controversy"
+    },
+    {
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/war-terror-and-resistance/",
+      "title": "Liberty, Equality, Fraternity (George Mason University): War, Terror, and Resistance to the Revolution · LIBERTY, EQUALITY, FRATERNITY: EXPLORING THE FRENCH REVOUTION",
+      "locator": "Paragraph beginning “The Vendée—Description of the Counterrevolution …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.05, 46.87],
+      "name": {
+        "de": "Vendée",
+        "en": "Vendée"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-first-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:french-peasants-of-the-vendee",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Westen hängen die Leute an ihren Pfarrern, und die Pfarrer lehnen die Revolution ab. Als Paris im Frühjahr 1793 Soldaten verlangt, bricht der Aufstand los. Die „Königliche und Katholische Armee“ erobert Städte und tötet Anhänger der Republik. Ende des Jahres ist sie geschlagen. Danach ziehen Truppen durch das Land, die man Höllenkolonnen nennt. Sie zünden Höfe an und erschießen Männer, Frauen und Kinder. In Nantes werden Gefangene in der Loire ertränkt. Etwa 200.000 Menschen sterben. Ob man von Völkermord sprechen soll, ist unter Historikern umstritten.",
+        "en": "In the west people are attached to their priests, and the priests reject the Revolution. When Paris demands soldiers in the spring of 1793, a revolt breaks out. The “Catholic and Royal Army” takes towns and kills supporters of the Republic. By the end of the year it is beaten. Then troops move through the land that people call the infernal columns. They set fire to farms and shoot men, women and children. In Nantes prisoners are drowned in the Loire. About 200,000 people die. Whether to call it genocide is disputed among historians."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Beide Seiten, davon etwa 170.000 Einwohner der Region",
+          "en": "Both sides, about 170,000 of them inhabitants of the region"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fusillades de Nantes.jpg",
+        "caption": {
+          "de": "Soldaten der Republik erschießen Gefangene in Nantes, 1793. Druck aus dem 18. oder 19. Jahrhundert",
+          "en": "Soldiers of the republic shoot prisoners in Nantes, 1793. Print of the 18th or 19th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Noyades de Nantes (Joseph Aubert).jpg",
+        "caption": {
+          "de": "Gefangene werden bei Nantes in der Loire ertränkt. Gemälde von Joseph Aubert aus den 1880er Jahren",
+          "en": "Prisoners are drowned in the Loire near Nantes. Painting by Joseph Aubert of the 1880s"
+        },
+        "credit": "Joseph Aubert",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

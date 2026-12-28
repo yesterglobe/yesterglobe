@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:murder-of-the-romanovs",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Zarenfamilie wird ermordet",
+    "en": "The tsar’s family is murdered"
+  },
+  "summary": {
+    "de": "In einem Haus in Jekaterinburg töten Bolschewiki auch die fünf Kinder.",
+    "en": "In a house in Yekaterinburg Bolsheviks kill the five children too."
+  },
+  "time": "1918-07-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1356047",
+    "wikipedia": {
+      "en": "Murder of the Romanov family",
+      "de": "Ermordung der Zarenfamilie"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Murder_of_the_Romanov_family",
+      "title": "Wikipedia (en): Murder of the Romanov family",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/nicholas-ii-russia",
+      "title": "Encyclopedia.com: Nicholas Ii (russia)",
+      "locator": "Paragraph beginning “In the aftermath of the revolution …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [60.609, 56.844],
+      "name": {
+        "de": "Jekaterinburg",
+        "en": "Yekaterinburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-russia",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach seinem Sturz wird Nikolaus II. mit seiner Familie gefangen gehalten, zuletzt in Jekaterinburg am Ural. In der Nacht zum 17. Juli 1918 werden die Eltern, die Töchter Olga, Tatjana, Maria und Anastasia, der Sohn Alexei, ein Arzt und drei Angestellte erschossen und erstochen. Die Leichen werden im Wald versteckt. Ob der Befehl aus Moskau kam, ist unter Historikern umstritten. Erst 1926 geben die Sowjets den Mord an der ganzen Familie zu. 1998 werden Überreste in Sankt Petersburg begraben.",
+        "en": "After his fall Nicholas II is held prisoner with his family, finally in Yekaterinburg in the Urals. On the night to 17 July 1918 the parents, the daughters Olga, Tatiana, Maria and Anastasia, the son Alexei, a doctor and three servants are shot and stabbed to death. The bodies are hidden in the forest. Whether the order came from Moscow is disputed among historians. Only in 1926 do the Soviets admit the killing of the whole family. In 1998 remains are buried in Saint Petersburg."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 11,
+        "note": {
+          "de": "Ermordete",
+          "en": "Murdered"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "1918 Jekateringburg - Ipatieff merchant's house where he was in captivity throughout the Romanov family - Ma Este - Hungarian Magasin 30 july 1925.jpg",
+        "caption": {
+          "de": "Das Haus Ipatjew in Jekaterinburg mit dem hohen Zaun, 1918",
+          "en": "The Ipatiev House in Yekaterinburg with its high fence, 1918"
+        },
+        "credit": "Alexei Nametkin",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Ipatyev house basement.jpg",
+        "caption": {
+          "de": "Der Keller, in dem die Familie erschossen wurde. Ermittler haben die Wand nach Kugeln abgesucht",
+          "en": "The basement where the family was shot. Investigators have searched the wall for bullets"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

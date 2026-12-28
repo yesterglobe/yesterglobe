@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:franco-prussian-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Deutsch-Französische Krieg",
+    "en": "The Franco-Prussian War"
+  },
+  "summary": {
+    "de": "Bismarck kürzt ein Telegramm. Wenige Tage später erklärt Frankreich den Krieg.",
+    "en": "Bismarck shortens a telegram. Within days France declares war."
+  },
+  "time": {
+    "start": "1870-07-19",
+    "end": "1871-01-28"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q46083",
+    "wikipedia": {
+      "en": "Franco-Prussian War",
+      "de": "Deutsch-Französischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Franco-Prussian_War",
+      "title": "Wikipedia (en): Franco-Prussian War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/franco-prussian-war",
+      "title": "Encyclopedia.com: Franco-prussian War",
+      "locator": "Paragraph beginning “Napoleon III, who had escaped encirclement …”"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ems-dispatch-original-pages-1-and-2-july-13-1870",
+      "title": "German History in Documents and Images: Ems Dispatch, Original (Pages 1 and 2) (July 13, 1870) | German History in Documents and Images",
+      "locator": "Paragraph beginning “Ems Dispatch, Original (Pages 1 and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.94, 49.702],
+      "name": {
+        "de": "Sedan",
+        "en": "Sedan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:second-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:kingdom-of-bavaria",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Spanien sucht einen König, ein Verwandter des preußischen Königs ist im Gespräch. Frankreich verlangt, dass Preußen für immer verzichtet. Bismarck veröffentlicht den Bericht darüber mit verändertem Wortlaut, sodass er wie eine Beleidigung klingt. In Paris ruft die Menge nach Krieg. Aber die deutschen Heere sind größer und schneller. Bei Sedan wird im September Kaiser Napoleon III. selbst gefangen. Frankreich ruft die Republik aus und kämpft weiter, Paris hungert, von den Deutschen belagert. Am Ende verliert es das Elsass und einen Teil Lothringens und zahlt Milliarden. Der Hass bleibt.",
+        "en": "Spain is looking for a king, and a relative of the Prussian king is mentioned. France demands that Prussia renounce for ever. Bismarck publishes the report on this with altered wording, so that it sounds like an insult. In Paris the crowd calls for war. But the German armies are bigger and faster. In September Emperor Napoleon III himself is captured at Sedan. France proclaims the republic and fights on; Paris starves under siege. In the end it loses Alsace and part of Lorraine and pays billions. The hatred remains."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jean-Baptiste-Édouard Detaille Champigny Décembre 1870 (1879).jpg",
+        "caption": {
+          "de": "Französische Soldaten bei Champigny im Dezember 1870, gemalt von Édouard Detaille, 1879",
+          "en": "French soldiers at Champigny in December 1870, painted by Édouard Detaille, 1879"
+        },
+        "credit": "Édouard Detaille",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bapaume-tableau-Faidherbe.jpg",
+        "caption": {
+          "de": "General Faidherbe bei Bapaume im Januar 1871, gemalt von Charles Armand-Dumaresq, 1883",
+          "en": "General Faidherbe at Bapaume in January 1871, painted by Charles Armand-Dumaresq, 1883"
+        },
+        "credit": "Charles Édouard Armand-Dumaresq",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

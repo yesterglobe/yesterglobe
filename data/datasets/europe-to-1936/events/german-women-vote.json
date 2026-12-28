@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:german-women-vote",
+  "kind": "event.politics",
+  "title": {
+    "de": "Deutschlands Frauen dürfen wählen",
+    "en": "Germany’s women can vote"
+  },
+  "summary": {
+    "de": "Am 19. Januar 1919 gehen sie zum ersten Mal wählen. Es war ein langer Kampf.",
+    "en": "On 19 January 1919 they go to the polls for the first time. It was a long struggle."
+  },
+  "time": "1919-01-19",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/innenpolitik/frauenwahlrecht",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Kaiserreich - Innenpolitik - Frauenwahlrecht",
+      "locator": "Paragraph beginning “Unter dem Motto \"Heraus mit dem …”"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution/einfuehrung-frauenwahlrecht",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Weimarer Republik - Revolution 1918/19 - Einführung des Frauenwahlrechts",
+      "locator": "Paragraphs beginning “Zur Wahl der Nationalversammlung am 19 …”; “Explizit wurde der Kampf um das …”; “Schnell erkannten die Parteien, dass sie …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Representation_of_the_People_Act_1918",
+      "title": "Wikipedia (en): Representation of the People Act 1918",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.405, 52.52],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:weimar-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "people:womens-movement",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am ersten Internationalen Frauentag 1911 demonstrieren mehr als eine Million Menschen für das Wahlrecht der Frauen. Der Kampf hat schon im 19. Jahrhundert begonnen. Erst die Revolution macht es möglich: Am 12. November 1918, drei Tage nach dem Sturz des Kaisers, führt die neue Regierung das demokratische Wahlrecht für alle ein. Am 19. Januar 1919 wählen Frauen zum ersten Mal und können gewählt werden. Die Parteien werben nun schnell um sie. In Großbritannien dürfen seit 1918 Frauen über dreißig wählen.",
+        "en": "On the first International Women’s Day in 1911 more than a million people demonstrate for the vote for women. The struggle had begun in the 19th century. Only the revolution makes it possible: on 12 November 1918, three days after the fall of the emperor, the new government introduces the democratic vote for all. On 19 January 1919 women vote for the first time and can be elected. The parties now quickly try to win them. In Britain women over thirty may vote from 1918."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Frauentag 1914 Heraus mit dem Frauenwahlrecht.jpg",
+        "caption": {
+          "de": "„Heraus mit dem Frauenwahlrecht“: Plakat zum Frauentag am 8. März 1914 von Karl Maria Stadler",
+          "en": "“Give us women’s suffrage”: poster for Women’s Day on 8 March 1914 by Karl Maria Stadler"
+        },
+        "credit": "Karl Maria Stadler",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Kladderadatsch Damenwahl Gustav Brand 1919.jpg",
+        "caption": {
+          "de": "„Damenwahl am 19. Januar“: So sah ein Berliner Witzblatt die Wählerin. Gustav Brandt, 1919",
+          "en": "“Ladies’ choice on 19 January”: how a Berlin satirical magazine saw the woman voter. Gustav Brandt, 1919"
+        },
+        "credit": "Gustav Brandt",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:czechoslovakia-founded",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Die Tschechoslowakei entsteht",
+    "en": "Czechoslovakia is founded"
+  },
+  "summary": {
+    "de": "Tschechen und Slowaken gründen gemeinsam einen Staat. Ein Professor wird Präsident.",
+    "en": "Czechs and Slovaks found a state together. A professor becomes president."
+  },
+  "time": "1918-10-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3565888",
+    "wikipedia": {
+      "en": "Origins of Czechoslovakia",
+      "de": "Männer des 28. Oktober"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Origins_of_Czechoslovakia",
+      "title": "Wikipedia (en): Origins of Czechoslovakia",
+      "locator": "World War I (1914–1918); Introduction"
+    },
+    {
+      "url": "https://ww1.habsburger.net/en/chapters/founding-czechoslovakia",
+      "title": "Der Erste Weltkrieg und das Ende der Habsburgermonarchie: The Founding of Czechoslovakia | Der Erste Weltkrieg",
+      "locator": "Paragraphs beginning “Nevertheless, it was impossible to gauge …”; “Demonstration in Teplitz-Schönau (Bohemia) by German …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/czech-and-slovak-history/czechoslovakia",
+      "title": "Encyclopedia.com: Czechoslovakia",
+      "locator": "Paragraph beginning “Czechoslovakia was a small country in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.427, 50.081],
+      "name": {
+        "de": "Prag",
+        "en": "Prague"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:czechoslovakia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:czechs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:austria-hungary",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange wurden die Tschechen aus Österreich regiert und die Slowaken aus Ungarn. Der Professor Tomáš Masaryk wirbt im Krieg im Ausland für einen gemeinsamen Staat. Am 28. Oktober 1918 erklärt ein Nationalausschuss in Prag die Unabhängigkeit. Masaryk wird Präsident und zieht im Dezember im Triumph in Prag ein. In dem neuen Land leben viele Deutsche, die diesen Staat nicht wollten. Zwanzig Jahre später wird Hitler das ausnutzen.",
+        "en": "For a long time the Czechs were ruled from Austria and the Slovaks from Hungary. During the war the professor Tomáš Masaryk campaigns abroad for a common state. On 28 October 1918 a national committee in Prague declares independence. Masaryk becomes president, and in December he enters Prague in triumph. Many Germans live in the new country who did not want this state. Twenty years later Hitler will exploit that."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "28. říjen 1918.jpg",
+        "caption": {
+          "de": "Der Wenzelsplatz in Prag am 28. Oktober 1918",
+          "en": "Wenceslas Square in Prague on 28 October 1918"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-terror-in-the-soviet-union",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Große Terror",
+    "en": "The Great Terror"
+  },
+  "summary": {
+    "de": "Erst klagt Stalin alte Genossen an. Dann werden fast 700.000 Menschen erschossen.",
+    "en": "First Stalin accuses old comrades. Then nearly 700,000 people are shot."
+  },
+  "time": {
+    "start": "1936-08",
+    "end": "1938-11"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q187650",
+    "wikipedia": {
+      "en": "Great Purge",
+      "de": "Großer Terror (Sowjetunion)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moscow_trials",
+      "title": "Wikipedia (en): Moscow trials",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Purge",
+      "title": "Wikipedia (en): Great Purge",
+      "locator": "First and second Moscow trials; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/purges-great",
+      "title": "Encyclopedia.com: Purges, The Great",
+      "locator": "Paragraphs beginning “More than 680,000 people were killed …”; “Seen as a preventive strike before …”; “The Great Purges resulted in chaos …”"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1936/great-terror/",
+      "title": "Seventeen Moments in Soviet History: The Great Terror | Seventeen Moments in Soviet History",
+      "locator": "Paragraph beginning “Between the second and third show …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.616, 55.758],
+      "name": {
+        "de": "Haus der Gewerkschaften, Moskau",
+        "en": "House of the Unions, Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im August 1936 stehen in Moskau alte Weggefährten Lenins vor Gericht, unter ihnen Grigori Sinowjew und Lew Kamenew. Sie gestehen Verbrechen, die es nie gab, und werden erschossen. 1937 trifft es alle: Offiziere, Bauern, Priester, Polen, Deutsche. Moskau schickt den Bezirken Zahlen, wie viele zu erschießen und wie viele ins Lager zu bringen sind. Mehr als 680.000 Menschen werden in zwei Jahren hingerichtet. Im November 1938 beendet Stalin die Massenmorde und lässt den Chef der Geheimpolizei töten.",
+        "en": "In August 1936 old companions of Lenin stand trial in Moscow, among them Grigory Zinoviev and Lev Kamenev. They confess to crimes that never happened, and are shot. In 1937 it hits everyone: officers, peasants, priests, Poles, Germans. Moscow sends the districts numbers of how many are to be shot and how many sent to the camps. More than 680,000 people are executed in two years. In November 1938 Stalin ends the mass murders and has the head of the secret police killed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 680000,
+        "high": 1200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Hingerichtete und Tote in Haft",
+          "en": "People executed and dead in custody"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "NKVD Mandelstam.jpg",
+        "caption": {
+          "de": "Der Dichter Ossip Mandelstam auf dem Foto der Geheimpolizei, 1938",
+          "en": "The poet Osip Mandelstam in the photo of the secret police, 1938"
+        },
+        "credit": "NKVD",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Babel NKWD.png",
+        "caption": {
+          "de": "Der Schriftsteller Isaak Babel auf dem Foto der Geheimpolizei, Mai 1939",
+          "en": "The writer Isaac Babel in the photo of the secret police, May 1939"
+        },
+        "credit": "NKVD",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

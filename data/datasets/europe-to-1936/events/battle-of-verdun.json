@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-verdun",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht um Verdun",
+    "en": "The Battle of Verdun"
+  },
+  "summary": {
+    "de": "Zehn Monate kämpfen sie um ein paar Hügel. Soldaten nennen den Ort die Hölle.",
+    "en": "For ten months they fight over a few hills. Soldiers call the place hell."
+  },
+  "time": {
+    "start": "1916-02-21",
+    "end": "1916-12-18"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q130847",
+    "wikipedia": {
+      "en": "Battle of Verdun",
+      "de": "Schlacht um Verdun"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Verdun",
+      "title": "Wikipedia (en): Battle of Verdun",
+      "locator": "Introduction; Analysis"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/verdun-1916",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Kriegsverlauf - Verdun 1916",
+      "locator": "Paragraphs beginning “Im Frühjahr 1916 entschied sich der …”; “In Verdun begann im Februar 1916 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-verdun",
+      "title": "Encyclopedia.com: Battle Of Verdun",
+      "locator": "Paragraph beginning “Verdun, Battle of (February–December 1916) Campaign …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.389, 49.208],
+      "name": {
+        "de": "Fort Douaumont bei Verdun",
+        "en": "Fort Douaumont near Verdun"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der deutsche General Falkenhayn will die französische Armee bei Verdun ausbluten lassen. Am 21. Februar 1916 beginnt der Angriff. Vier Tage später fällt das Fort Douaumont. Philippe Pétain lässt nicht zurückweichen. Auf engstem Raum schlagen Millionen Granaten ein, im Schlamm quälen Durst und Ratten die Soldaten. Ein Dorf wechselt sechzehnmal den Besitzer. Bis Dezember haben die Franzosen das verlorene Land fast ganz zurückgewonnen. Mehr als 700.000 Männer sind tot, verwundet oder vermisst, auf beiden Seiten fast gleich viele.",
+        "en": "The German general Falkenhayn wants the French army to bleed to death at Verdun. On 21 February 1916 the attack begins. Four days later Fort Douaumont falls. Philippe Pétain allows no retreat. Millions of shells strike in a tiny space; in the mud thirst and rats torment the soldiers. One village changes hands sixteen times. By December the French have won back almost all the lost ground. More than 700,000 men are dead, wounded or missing, almost as many on one side as on the other."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 714231,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote, Verwundete und Vermisste beider Seiten",
+          "en": "Dead, wounded and missing on both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fort Douaumont Ende 1916.jpg",
+        "caption": {
+          "de": "Die Festung Douaumont, zerschossen, Ende 1916",
+          "en": "The fortress of Douaumont, shot to pieces, end of 1916"
+        },
+        "credit": "\"Photographisches Bild- und Film-Amt\"",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battelfield Verdun.JPG",
+        "caption": {
+          "de": "Noch 2005 ist der Boden bei Verdun voller Granattrichter",
+          "en": "In 2005 the ground near Verdun is still full of shell craters"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

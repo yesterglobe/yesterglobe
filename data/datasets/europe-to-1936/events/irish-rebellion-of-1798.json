@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irish-rebellion-of-1798",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Irland erhebt sich",
+    "en": "Ireland rises"
+  },
+  "summary": {
+    "de": "Katholiken und Protestanten wollen zusammen eine Republik. Der Sommer kostet Tausende das Leben.",
+    "en": "Catholics and Protestants together want a republic. The summer costs thousands of lives."
+  },
+  "time": {
+    "start": "1798-05-23",
+    "end": "1798-10-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q944941",
+    "wikipedia": {
+      "en": "Irish Rebellion of 1798",
+      "de": "Irische Rebellion von 1798"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Irish_Rebellion_of_1798",
+      "title": "Wikipedia (en): Irish Rebellion of 1798",
+      "locator": "Leinster; Introduction; Preparation"
+    },
+    {
+      "url": "https://www.theirishstory.com/2017/10/28/the-1798-rebellion-a-brief-overview/",
+      "title": "The Irish Story: The 1798 Rebellion – a brief overview – The Irish Story",
+      "locator": "Paragraphs beginning “However the reforms did not go …”; “The rebels failed to take the …”; “Another, final, French attempt to land …”; “The main fighting in the 1798 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.565, 52.502],
+      "name": {
+        "de": "Vinegar Hill, Enniscorthy",
+        "en": "Vinegar Hill, Enniscorthy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Irland dürfen Katholiken nicht im Parlament sitzen, obwohl sie die große Mehrheit sind. Der Protestant Wolfe Tone gründet die Vereinigten Iren: Alle Konfessionen gemeinsam, los von England, nach dem Vorbild Frankreichs. Im Mai 1798 schlagen sie los. In Wexford erobern Männer mit Piken die Grafschaft, am Vinegar Hill werden sie von Kanonen besiegt. Auf beiden Seiten werden Gefangene getötet. Frankreich schickt zu wenige und zu spät. Je nach Schätzung sterben 10.000 bis 70.000 Menschen. Wolfe Tone wird zum Tod verurteilt und nimmt sich in der Haft das Leben.",
+        "en": "In Ireland Catholics may not sit in parliament although they are the great majority. The Protestant Wolfe Tone founds the United Irishmen: all denominations together, away from England, after the model of France. In May 1798 they strike. In Wexford men with pikes take the county; at Vinegar Hill cannons defeat them. On both sides prisoners are killed. France sends too few and too late. Depending on the estimate, 10,000 to 70,000 people die. Wolfe Tone is sentenced to death and takes his own life in prison."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 10000,
+        "high": 70000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Je nach Schätzung",
+          "en": "Depending on the estimate"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Ballynahinch.jpg",
+        "caption": {
+          "de": "Die Schlacht bei Ballynahinch, gemalt von Thomas Robinson um 1800",
+          "en": "The Battle of Ballynahinch, painted by Thomas Robinson about 1800"
+        },
+        "credit": "Thomas Robinson",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "United irishmen 1.jpg",
+        "caption": {
+          "de": "Anführer der United Irishmen auf einem Druck aus dem 19. Jahrhundert",
+          "en": "Leaders of the United Irishmen in a print of the 19th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

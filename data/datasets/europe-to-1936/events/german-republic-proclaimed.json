@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:german-republic-proclaimed",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Deutschland wird Republik",
+    "en": "Germany becomes a republic"
+  },
+  "summary": {
+    "de": "Scheidemann steht vom Mittagessen auf und ruft vom Fenster aus die Republik aus.",
+    "en": "Scheidemann gets up from lunch and proclaims the republic from a window."
+  },
+  "time": "1918-11-09",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q170306",
+    "wikipedia": {
+      "en": "German revolution of 1918–1919",
+      "de": "Novemberrevolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_revolution_of_1918–1919",
+      "title": "Wikipedia (en): German revolution of 1918–1919",
+      "locator": "Abdication and proclamations of a republic; Introduction"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/abdankung-wilhelms-ii",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Weimarer Republik - Revolution 1918/19 - Abdankung Wilhelms II.",
+      "locator": "Paragraphs beginning “Wilhelm II. neigte zunächst dazu, als …”; “Am 11. November, dem Tag der …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3762, 52.5186],
+      "name": {
+        "de": "Reichstag, Berlin",
+        "en": "Reichstag, Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:weimar-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 9. November 1918 erreicht die Revolution Berlin. Der Kanzler gibt bekannt, dass der Kaiser auf den Thron verzichtet, ohne ihn zu fragen. Er übergibt sein Amt Friedrich Ebert von den Sozialdemokraten. Philipp Scheidemann sitzt gerade beim Mittagessen, als er hört, dass Karl Liebknecht eine sozialistische Republik ausrufen will. Er tritt an ein Fenster und kommt ihm zuvor. Ebert hätte die Entscheidung einem gewählten Parlament überlassen. Der Kaiser flieht in die Niederlande.",
+        "en": "On 9 November 1918 the revolution reaches Berlin. The chancellor announces that the emperor is giving up the throne, without asking him. He hands his office to Friedrich Ebert of the Social Democrats. Philipp Scheidemann is just having lunch when he hears that Karl Liebknecht wants to proclaim a socialist republic. He steps to a window and forestalls him. Ebert would have left the decision to an elected parliament. The emperor flees to the Netherlands."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-J0908-0600-002, Novemberrevolution, Matrosenaufstand.jpg",
+        "caption": {
+          "de": "„Es lebe die sozialistische Republik“: der Soldatenrat des Kriegsschiffs Prinzregent Luitpold, November 1918",
+          "en": "“Long live the socialist republic”: the soldiers’ council of the battleship Prinzregent Luitpold, November 1918"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Rat der Volksbeauftragten.jpg",
+        "caption": {
+          "de": "Der Rat der Volksbeauftragten regiert nach dem Umsturz, Dezember 1918. Dritter von links: Friedrich Ebert",
+          "en": "The Council of the People’s Deputies governs after the overthrow, December 1918. Third from left: Friedrich Ebert"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:paris-commune",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Die Pariser Kommune",
+    "en": "The Paris Commune"
+  },
+  "summary": {
+    "de": "Zwei Monate lang regieren sich die Pariser selbst. Dann kommt die blutige Woche.",
+    "en": "For two months Parisians govern themselves. Then comes the Bloody Week."
+  },
+  "time": {
+    "start": "1871-03-18",
+    "end": "1871-05-28"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q133132",
+    "wikipedia": {
+      "en": "Paris Commune",
+      "de": "Pariser Kommune"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paris_Commune",
+      "title": "Wikipedia (en): Paris Commune",
+      "locator": "Introduction; Feminist initiatives"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/french-history/commune-paris",
+      "title": "Encyclopedia.com: Commune Of Paris",
+      "locator": "Paragraph beginning “The final week of the Commune …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.343, 48.886],
+      "name": {
+        "de": "Montmartre, Paris",
+        "en": "Montmartre, Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:communards",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Krieg ist verloren, Paris hat gehungert, und die neue Regierung sitzt in Versailles. Am 18. März übernimmt die Nationalgarde die Macht in der Stadt. Paris wählt einen eigenen Rat. Er trennt Kirche und Staat, erlässt Mieten und verbietet Kinderarbeit. Arbeiter dürfen verlassene Betriebe übernehmen. Am 21. Mai dringt die Armee ein. Eine Woche lang wird Straße um Straße gekämpft, Tausende werden getötet oder erschossen. Auch die Kommune tötet Geiseln, der Palast der Könige brennt. Mehr als 43.000 Menschen werden gefangen genommen.",
+        "en": "The war is lost, Paris has starved, and the new government sits in Versailles. On 18 March the National Guard takes control of the city. Paris elects a council of its own. It separates church and state, cancels rents and bans child labour. Workers may take over deserted firms. On 21 May the army moves in. For a week there is fighting street by street; thousands are killed or shot. The Commune too kills hostages, and the palace of the kings burns. More than 43,000 people are taken prisoner."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Barricade18March1871 (cropped).jpg",
+        "caption": {
+          "de": "Eine Barrikade in Ménilmontant am 18. März 1871",
+          "en": "A barricade in Ménilmontant on 18 March 1871"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Colonne Vendôme à terre.jpg",
+        "caption": {
+          "de": "Das gestürzte Standbild Napoleons von der Siegessäule am Vendôme-Platz. Foto von Bruno Braquehais, Mai 1871",
+          "en": "The toppled statue of Napoleon from the victory column in Place Vendôme. Photo by Bruno Braquehais, May 1871"
+        },
+        "credit": "Bruno Braquehais",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

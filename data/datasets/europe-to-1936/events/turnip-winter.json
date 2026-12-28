@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:turnip-winter",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Kohlrübenwinter in Deutschland",
+    "en": "The turnip winter in Germany"
+  },
+  "summary": {
+    "de": "Die Kartoffelernte ist missraten, die Häfen sind gesperrt. Was es gibt, sind Kohlrüben.",
+    "en": "The potato harvest has failed, the ports are blockaded. What there is are turnips."
+  },
+  "time": {
+    "start": "1916-12",
+    "end": "1917-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1525064",
+    "wikipedia": {
+      "en": "Turnip Winter",
+      "de": "Steckrübenwinter"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Turnip_Winter",
+      "title": "Wikipedia (en): Turnip Winter",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/kohlruebenwinter-191617",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Alltagsleben - \"Kohlrübenwinter\" 1916/17",
+      "locator": "Paragraphs beginning “Kein kriegführendes Land hatte Vorbereitungen für …”; “Während der Kriegsjahre stieg die Kindersterblichkeit …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.41, 52.52],
+      "name": {
+        "de": "Deutsche Städte",
+        "en": "German cities"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kein Land hat sich auf einen langen Krieg vorbereitet. Britische Schiffe lassen nichts mehr nach Deutschland durch, Landarbeiter und Pferde sind an der Front. Im Herbst 1916 fällt die Kartoffelernte auf die Hälfte. Als Ersatz werden Kohlrüben ausgegeben. Im Jahr darauf gibt es im Winter nur noch 1.000 Kalorien am Tag, ein Drittel von dem, was ein Mann braucht. Hungernde Kinder brechen in Scheunen ein. Viel mehr Kinder und Mütter sterben als vor dem Krieg.",
+        "en": "No country has prepared for a long war. British ships let nothing more through to Germany; farm workers and horses are at the front. In the autumn of 1916 the potato harvest falls to half. Turnips are handed out instead. The following winter there are only 1,000 calories a day, a third of what a man needs. Starving children break into barns. Many more children and mothers die than before the war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kohlrübenkarte stadt erfurt 1917.png",
+        "caption": {
+          "de": "Eine Karte für Kohlrüben aus Erfurt, 1917",
+          "en": "A ration card for turnips from Erfurt, 1917"
+        },
+        "credit": "Stadt Erfurt",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

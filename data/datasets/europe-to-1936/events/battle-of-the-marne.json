@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-the-marne",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht an der Marne",
+    "en": "The Battle of the Marne"
+  },
+  "summary": {
+    "de": "Die Deutschen stehen kurz vor Paris. Taxis bringen Soldaten an die Front, und der Plan scheitert.",
+    "en": "The Germans are close to Paris. Taxis take soldiers to the front, and the plan fails."
+  },
+  "time": {
+    "start": "1914-09-05",
+    "end": "1914-09-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q190712",
+    "wikipedia": {
+      "en": "First Battle of the Marne",
+      "de": "Schlacht an der Marne (1914)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Marne",
+      "title": "Wikipedia (en): First Battle of the Marne",
+      "locator": "Introduction; Kluck; The combatants"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/marne",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Kriegsverlauf - Marne 1914",
+      "locator": "Paragraphs beginning “Im September 1914 standen fünf deutsche …”; “Deutscher Lederhelm und französisches Stoffképi erwiesen …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.3, 49.0],
+      "name": {
+        "de": "an der Marne",
+        "en": "on the Marne"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In sechs Wochen soll Frankreich besiegt sein, so sieht es der deutsche Plan vor. Anfang September 1914 stehen die Deutschen 40 Kilometer vor Paris, erschöpft und ohne genug Nachschub. Da greifen Franzosen und Briten an und stoßen in eine Lücke zwischen zwei deutschen Armeen. In Paris bringen rund 600 Taxis Soldaten zur Front. Die Deutschen müssen zurück und graben sich ein. Beide Seiten bauen nun Schützengräben. Vier Jahre lang wird sich diese Front kaum bewegen.",
+        "en": "France is to be defeated in six weeks, according to the German plan. In early September 1914 the Germans are 40 kilometres from Paris, exhausted and short of supplies. Then the French and British attack and push into a gap between two German armies. In Paris some 600 taxis carry soldiers to the front. The Germans have to retreat and dig in. Now both sides build trenches. For four years this front will hardly move."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German soldiers Battle of Marne WWI.jpg",
+        "caption": {
+          "de": "Deutsche Soldaten an der Marne, September 1914. Vielleicht ist das Bild gestellt",
+          "en": "German soldiers at the Marne, September 1914. The picture may be staged"
+        },
+        "credit": "German Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Taxi de la Marne, Musée de l'Armée-IMG 0987.jpg",
+        "caption": {
+          "de": "Ein Taxi von der Marne im Armeemuseum in Paris, 2006",
+          "en": "A taxi of the Marne in the army museum in Paris, 2006"
+        },
+        "credit": "Rama",
+        "license": "CC BY-SA 2.0 fr"
+      }
+    ]
+  }
+}

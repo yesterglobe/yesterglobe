@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kingdom-of-italy",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Italien wird ein Königreich",
+    "en": "Italy becomes a kingdom"
+  },
+  "summary": {
+    "de": "Aus vielen Staaten wird einer. Rom und Venedig fehlen noch.",
+    "en": "Out of a patchwork of states comes one. Rome and Venice are still missing."
+  },
+  "time": "1861-03-17",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q51122",
+    "wikipedia": {
+      "en": "Unification of Italy",
+      "de": "Risorgimento"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unification_of_Italy",
+      "title": "Wikipedia (en): Unification of Italy",
+      "locator": "Defeat of the Kingdom of the Two Sicilies; Introduction; Reaction (1815–1848)"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/italian-history/risorgimento",
+      "title": "Encyclopedia.com: Risorgimento",
+      "locator": "Paragraph beginning “impressed on Pius IX the incompatibility …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.685, 45.068],
+      "name": {
+        "de": "Turin",
+        "en": "Turin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-sardinia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem Wiener Kongress ist Italien geteilt unter Österreich, den Papst und mehrere Fürsten. Camillo di Cavour, Minister in Piemont-Sardinien, hat mit Verträgen und Kriegen den Norden geeint, Garibaldi den Süden gebracht. Am 17. März 1861 ruft das Parlament in Turin Viktor Emanuel zum König von Italien aus. Venetien kommt 1866 dazu, Rom 1870. Cavour erlebt es nicht mehr, er stirbt weniger als drei Monate nach der Gründung.",
+        "en": "Since the Congress of Vienna Italy has been divided among Austria, the pope and several princes. Camillo di Cavour, minister in Piedmont-Sardinia, has united the north with treaties and wars; Garibaldi has brought the south. On 17 March 1861 the parliament in Turin proclaims Victor Emmanuel king of Italy. Venetia is added in 1866, Rome in 1870. Cavour does not live to see it; he dies less than three months after the founding."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Camillo benso Conte di Cavour iii.jpg",
+        "caption": {
+          "de": "Graf Cavour, gemalt von Michele Gordigiani in den 1850er Jahren",
+          "en": "Count Cavour, painted by Michele Gordigiani in the 1850s"
+        },
+        "credit": "Michele Gordigiani",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

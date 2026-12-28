@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:crimean-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krimkrieg",
+    "en": "The Crimean War"
+  },
+  "summary": {
+    "de": "Briten und Franzosen kämpfen zusammen gegen den Zaren. Zeitungen berichten fast live.",
+    "en": "British and French fight together against the tsar. Newspapers report almost live."
+  },
+  "time": {
+    "start": "1853-10",
+    "end": "1856-03-30"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q254106",
+    "wikipedia": {
+      "en": "Crimean War",
+      "de": "Krimkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Crimean_War",
+      "title": "Wikipedia (en): Crimean War",
+      "locator": "Introduction; Caucasus theatre"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/crimean-war",
+      "title": "Encyclopedia.com: Crimean War",
+      "locator": "Paragraph beginning “While the spark for war came …”"
+    },
+    {
+      "url": "https://www.nam.ac.uk/explore/crimean-war",
+      "title": "National Army Museum: Crimean War | National Army Museum",
+      "locator": "Paragraph beginning “Crimean War | National Army Museum …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.1, 44.95],
+      "name": {
+        "de": "Krim",
+        "en": "Crimea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:second-french-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-sardinia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zar Nikolaus verlangt, die orthodoxen Christen im Osmanischen Reich beschützen zu dürfen. Der Sultan lehnt ab, russische Truppen rücken an die Donau vor. Frankreich und Großbritannien wollen nicht, dass Russland zu stark wird, und helfen dem Sultan. 1854 landen ihre Heere auf der Krim, um den Hafen Sewastopol zu erobern. Zum ersten Mal spielen Eisenbahn und Telegraf eine Rolle, Fotos und Berichte zeigen den Krieg den Leuten zu Hause. Kälte, Hunger und Krankheiten töten unzählige Soldaten. 1856 schließt Russland geschlagen Frieden.",
+        "en": "Tsar Nicholas demands to be allowed to protect the Orthodox Christians in the Ottoman Empire. The sultan refuses; Russian troops advance to the Danube. France and Britain do not want Russia to become too strong and help the sultan. In 1854 their armies land in Crimea to take the port of Sevastopol. For the first time railways and telegraphs play a part; photographs and reports show the war to people at home. Cold, hunger and disease kill countless soldiers. In 1856 Russia, beaten, makes peace."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Attaque du mamelon vert et des ouvrages blancs, 7 juin 1855.jpg",
+        "caption": {
+          "de": "Französische Truppen greifen am 7. Juni 1855 vor Sewastopol an, gemalt von Alexandre Protais, 1858",
+          "en": "French troops attack before Sevastopol on 7 June 1855, painted by Alexandre Protais, 1858"
+        },
+        "credit": "Paul-Alexandre Protais",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

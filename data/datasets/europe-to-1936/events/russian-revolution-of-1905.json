@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:russian-revolution-of-1905",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Der Zar verspricht ein Parlament",
+    "en": "The tsar promises a parliament"
+  },
+  "summary": {
+    "de": "Ein Generalstreik legt Russland lahm. Zar Nikolaus gibt nach, für eine Weile.",
+    "en": "When a general strike paralyses Russia, Nicholas gives way, for a while."
+  },
+  "time": {
+    "start": "1905-10-17",
+    "end": "1906-05-06",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q184928",
+    "wikipedia": {
+      "en": "Russian Revolution of 1905",
+      "de": "Russische Revolution 1905"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_Revolution_of_1905",
+      "title": "Wikipedia (en): Russian Revolution of 1905",
+      "locator": "Introduction; Start of the revolution"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/revolution-1905",
+      "title": "Encyclopedia.com: Revolution of 1905",
+      "locator": "Paragraphs beginning “Incapable of coping with the growing …”; “During the Days of Liberty, the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.617, 55.756],
+      "name": {
+        "de": "Moskau und Sankt Petersburg",
+        "en": "Moscow and Saint Petersburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das ganze Jahr 1905 über streiken Arbeiter, erheben sich Bauern, meutern Soldaten. In Sankt Petersburg wählen Arbeiter einen Rat, auf Russisch Sowjet. Im Oktober legt ein Generalstreik das Land lahm. Zar Nikolaus II. unterschreibt ein Manifest: Ende der Zensur, Freiheit für Vereine, ein gewähltes Parlament, die Duma. Anhänger der alten Ordnung überfallen nun Juden, mehr als 3.000 werden getötet. Im Dezember schlägt die Armee einen Aufstand in Moskau nieder. Später nimmt der Zar vieles zurück. Zwölf Jahre danach gibt es keinen Zaren mehr.",
+        "en": "All through 1905 workers strike, peasants revolt, soldiers mutiny. In Saint Petersburg workers elect a council, in Russian a soviet. In October a general strike paralyses the country. Tsar Nicholas II signs a manifesto: an end to censorship, freedom to form associations, an elected parliament, the Duma. Supporters of the old order now attack Jews; more than 3,000 are killed. In December the army puts down a rising in Moscow. Later the tsar takes much of it back. Twelve years on there is no tsar any more."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Repin 17October.jpg",
+        "caption": {
+          "de": "Jubel über das Versprechen vom 17. Oktober 1905, gemalt von Ilja Repin, 1907 bis 1911",
+          "en": "Joy at the promise of 17 October 1905, painted by Ilya Repin, 1907 to 1911"
+        },
+        "credit": "Ilya Repin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Moscow uprising of 1905 27.jpg",
+        "caption": {
+          "de": "Eine zerschossene Apotheke in Moskau, Dezember 1905",
+          "en": "A shelled pharmacy in Moscow, December 1905"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

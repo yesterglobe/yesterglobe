@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:pogroms-in-ukraine-1919",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Pogrome in der Ukraine",
+    "en": "Pogroms in Ukraine"
+  },
+  "summary": {
+    "de": "1.500 Überfälle auf Juden in drei Jahren. Jede Armee, die durchzieht, macht mit.",
+    "en": "1,500 attacks on Jews in three years. Every army that passes through takes part."
+  },
+  "time": {
+    "start": "1918",
+    "end": "1920"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4173148",
+    "wikipedia": {
+      "en": "Pogroms during the Russian Civil War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pogroms_during_the_Russian_Civil_War",
+      "title": "Wikipedia (en): Pogroms during the Russian Civil War",
+      "locator": "Introduction; Ukrainian pogroms (January–July 1919)"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/pogroms",
+      "title": "Encyclopedia.com: Pogroms",
+      "locator": "Paragraph beginning “The term is used in the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.987, 49.423],
+      "name": {
+        "de": "Proskurow, heute Chmelnyzkyj",
+        "en": "Proskuriv, today Khmelnytskyi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:ukrainian-peoples-republic",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Bürgerkrieg kommen in der Ukraine viele Gruppen an Waffen und Macht: Soldaten der ukrainischen Republik, Weiße, Rote, Banden. Sie alle sind an der Gewalt gegen Juden beteiligt, vor allem die Truppen der Republik und die Weißen. In mehr als 1.300 Orten werden Juden überfallen und ermordet. Eines der schlimmsten Massaker geschieht im Februar 1919 in Proskurow. Wie viele Menschen starben, ist nicht sicher: Die Schätzungen reichen von 35.000 bis 250.000.",
+        "en": "In the civil war many groups gain weapons and power in Ukraine: soldiers of the Ukrainian republic, Whites, Reds, gangs. All of them take part in violence against Jews, above all the troops of the republic and the Whites. In more than 1,300 places Jews are attacked and murdered. One of the worst massacres happens in February 1919 in Proskuriv. How many people died is not certain: estimates range from 35,000 to 250,000."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 35000,
+        "high": 250000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Ermordete Juden",
+          "en": "Jews murdered"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pogrom, damaged Torah scrolls.jpg",
+        "caption": {
+          "de": "Männer retten nach einem Pogrom Thorarollen aus einer Synagoge in Kyjiw, 1920",
+          "en": "Men save Torah scrolls from a synagogue in Kyiv after a pogrom, 1920"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Khodorkiv Pogrom.jpg",
+        "caption": {
+          "de": "Verletzte aus Chodorkiw nach einem Pogrom, 1919",
+          "en": "Injured people from Khodorkiv after a pogrom, 1919"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

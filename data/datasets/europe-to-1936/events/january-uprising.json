@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:january-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Januaraufstand in Polen",
+    "en": "The January Uprising in Poland"
+  },
+  "summary": {
+    "de": "Junge Männer sollen in die Armee des Zaren. Sie gehen stattdessen in die Wälder.",
+    "en": "Young men are to join the tsar’s army. They go into the forests instead."
+  },
+  "time": {
+    "start": "1863-01-22",
+    "end": "1864"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q473670",
+    "wikipedia": {
+      "en": "January Uprising",
+      "de": "Januaraufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/January_Uprising",
+      "title": "Wikipedia (en): January Uprising",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/polish-rebellion-1863",
+      "title": "Encyclopedia.com: Polish Rebellion of 1863",
+      "locator": "Paragraph beginning “Polish Rebellion of 1863 | Encyclopedia.com …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.012, 52.23],
+      "name": {
+        "de": "Warschau",
+        "en": "Warsaw"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:poles",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Russland will in Polen junge Männer zum Militär holen, gerade die, die Unruhe stiften. Sie verschwinden in die Wälder, und am 22. Januar 1863 ruft ein geheimes Komitee zum Aufstand. Eine richtige Armee haben die Polen nicht, dafür eine Regierung im Untergrund. Mehr als ein Jahr dauern die kleinen Gefechte. Dann werden Anführer hingerichtet, Tausende nach Sibirien verschleppt, Güter eingezogen. Die letzten eigenen Rechte des Landes verschwinden, die polnische Sprache auch, aus Ämtern und Schulen.",
+        "en": "Russia wants to draft young men in Poland, especially those who cause unrest. They vanish into the forests, and on 22 January 1863 a secret committee calls for a rising. The Poles have no proper army, but they have a government underground. The small battles last more than a year. Then leaders are executed, thousands deported to Siberia, estates seized. The last autonomy of the country disappears; Polish is banned from offices and schools."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Polish partisans from 1863.PNG",
+        "caption": {
+          "de": "Aufständische von 1863, gemalt von Juliusz Kossak, 1892",
+          "en": "Insurgents of 1863, painted by Juliusz Kossak, 1892"
+        },
+        "credit": "Juliusz Kossak",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Jan Matejko - Polonia 1863 (Poland Enchained) - MNK XII-453 - National Museum Kraków.jpg",
+        "caption": {
+          "de": "„Polonia“: Polen als Frau, die in Ketten gelegt wird. Jan Matejko, 1864",
+          "en": "“Polonia”: Poland as a woman being put in chains. Jan Matejko, 1864"
+        },
+        "credit": "Jan Matejko",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

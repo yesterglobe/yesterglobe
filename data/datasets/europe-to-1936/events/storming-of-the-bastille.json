@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:storming-of-the-bastille",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Paris stürmt die Bastille",
+    "en": "Paris storms the Bastille"
+  },
+  "summary": {
+    "de": "Eine Festung mit sieben Gefangenen. Ihr Fall erschüttert die Macht des Königs von Frankreich.",
+    "en": "A fortress with seven prisoners. Its fall shakes the power of the king of France."
+  },
+  "time": "1789-07-14",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6539",
+    "wikipedia": {
+      "en": "Storming of the Bastille",
+      "de": "Sturm auf die Bastille"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+      "title": "Wikipedia (en): Storming of the Bastille",
+      "locator": "Introduction; Attack"
+    },
+    {
+      "url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/paris-and-the-politics-of-rebe/",
+      "title": "Liberty, Equality, Fraternity (George Mason University): Paris and the Politics of Rebellion · LIBERTY, EQUALITY, FRATERNITY: EXPLORING THE FRENCH REVOUTION",
+      "locator": "Paragraph beginning “Fears for the Bastille: A General’s …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3691, 48.8532],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Brot ist teuer, um Paris stehen Truppen des Königs. Am Morgen des 14. Juli holen sich Tausende im Hôtel des Invalides rund 30.000 Gewehre, aber kein Pulver. Das Pulver liegt in der Bastille, einem alten Gefängnis mitten in der Stadt. Vier Stunden wird gekämpft, 98 Angreifer sterben. Dann öffnet Kommandant de Launay die Tore. Er wird auf der Straße getötet. In den Zellen sitzen noch sieben Menschen. Trotzdem ist klar, was geschehen ist: Der König hat die Hauptstadt verloren. Heute ist der 14. Juli der Nationalfeiertag Frankreichs.",
+        "en": "Bread is dear, and the king’s troops stand around Paris. On the morning of 14 July thousands fetch about 30,000 muskets from the Hôtel des Invalides, but no powder. The powder is in the Bastille, an old prison in the middle of the city. The fighting lasts four hours, 98 attackers die. Then governor de Launay opens the gates. He is killed in the street. Only seven people are left in the cells. Even so it is clear what has happened: the king has lost his capital. Today 14 July is the national day of France."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 98,
+        "note": {
+          "de": "Angreifer",
+          "en": "Attackers"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Anonymous - Prise de la Bastille.jpg",
+        "caption": {
+          "de": "Der Sturm auf die Bastille, der Kommandant wird abgeführt. Gemälde eines Unbekannten",
+          "en": "The storming of the Bastille, the governor is led away. Painting by an unknown artist"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The Bastille in the first days of its demolition, by Hubert Robert (cropped).jpg",
+        "caption": {
+          "de": "Die Bastille in den ersten Tagen des Abrisses, gemalt von Hubert Robert",
+          "en": "The Bastille in the first days of its demolition, painted by Hubert Robert"
+        },
+        "credit": "Hubert Robert",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

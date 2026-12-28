@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:november-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Polen erhebt sich gegen den Zaren",
+    "en": "Poland rises against the tsar"
+  },
+  "summary": {
+    "de": "Junge Offiziere stürmen nachts den Palast des Statthalters. Ein Jahr später ist Warschau erobert.",
+    "en": "Young officers storm the governor’s palace at night. A year later Warsaw is conquered."
+  },
+  "time": {
+    "start": "1830-11-29",
+    "end": "1831-10-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q462964",
+    "wikipedia": {
+      "en": "November Uprising",
+      "de": "Novemberaufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/November_Uprising",
+      "title": "Wikipedia (en): November Uprising",
+      "locator": "Introduction; Outbreak"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/polish-national-movement",
+      "title": "Encyclopedia.com: Polish National Movement",
+      "locator": "Paragraph beginning “The defeat of the November Uprising …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.029, 52.212],
+      "name": {
+        "de": "Warschau",
+        "en": "Warsaw"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:congress-poland",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem Wiener Kongress ist der Zar auch König von Polen, mit Verfassung und eigenem Heer. Daran halten sich die Russen immer weniger. Als polnische Soldaten gegen die Revolution in Frankreich marschieren sollen, schlagen Kadetten in Warschau los. Das Parlament setzt den Zaren als König ab. Monatelang kämpft das kleine Heer, im September 1831 fällt Warschau. Danach verliert das Land Verfassung und Armee. Tausende gehen ins Exil, die meisten nach Frankreich, unter ihnen Dichter. Auch Frédéric Chopin schreibt seine Musik in der Fremde.",
+        "en": "Since the Congress of Vienna the tsar has also been king of Poland, with a constitution and an army of its own. The Russians keep to this less and less. When Polish soldiers are to march against the revolution in France, cadets in Warsaw strike. The parliament deposes the tsar as king. For months the small army fights; in September 1831 Warsaw falls. Then the country loses constitution and army. Thousands go into exile, most of them to France, poets among them. Frédéric Chopin too writes his music abroad."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marcin Zaleski, Wzięcie Arsenału.jpg",
+        "caption": {
+          "de": "Der Sturm auf das Zeughaus in Warschau, gemalt von Marcin Zaleski, 1831",
+          "en": "The taking of the arsenal in Warsaw, painted by Marcin Zaleski, 1831"
+        },
+        "credit": "Marcin Zaleski",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battle of Grochów 1831.JPG",
+        "caption": {
+          "de": "Die Schlacht bei Grochów, gemalt von Bogdan Willewalde um 1850",
+          "en": "The Battle of Grochów, painted by Bogdan Willewalde about 1850"
+        },
+        "credit": "Bogdan Willewalde",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

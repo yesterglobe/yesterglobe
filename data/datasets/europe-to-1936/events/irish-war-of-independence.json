@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irish-war-of-independence",
+  "kind": "event.war",
+  "title": {
+    "de": "Irland kämpft um seine Unabhängigkeit",
+    "en": "Ireland fights for its independence"
+  },
+  "summary": {
+    "de": "Ein kleiner Krieg aus Hinterhalten. Am „Bloody Sunday“ schießt Polizei ins Stadion.",
+    "en": "A small war of ambushes. On “Bloody Sunday” police fire into a stadium."
+  },
+  "time": {
+    "start": "1919-01-21",
+    "end": "1921-07-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208297",
+    "wikipedia": {
+      "en": "Irish War of Independence",
+      "de": "Irischer Unabhängigkeitskrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Irish_War_of_Independence",
+      "title": "Wikipedia (en): Irish War of Independence",
+      "locator": "Introduction; Casualties"
+    },
+    {
+      "url": "https://www.theirishstory.com/2012/09/18/the-irish-war-of-independence-a-brief-overview/",
+      "title": "The Irish Story: The Irish War of Independence – A Brief Overview – The Irish Story",
+      "locator": "Paragraphs beginning “To put down this insurgency, the …”; “The autumn and winter of 1920 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.2513, 53.3607],
+      "name": {
+        "de": "Croke Park, Dublin",
+        "en": "Croke Park, Dublin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Partei Sinn Féin hat die Wahl von 1918 in Irland haushoch gewonnen. Statt nach London zu gehen, gründet sie in Dublin ein eigenes Parlament und erklärt die Unabhängigkeit. Die Irisch-Republikanische Armee greift Polizisten an, geleitet auch von Michael Collins. London schickt Hilfspolizisten, die „Black and Tans“, die sich an Zivilisten rächen. Am 21. November 1920 lässt Collins vierzehn britische Agenten töten. Am selben Tag schießt die Polizei bei einem Fußballspiel in die Menge. Bis zum Waffenstillstand sterben mehr als 2.300 Menschen.",
+        "en": "The party Sinn Féin has won the election of 1918 in Ireland by a landslide. Instead of going to London it sets up its own parliament in Dublin and declares independence. The Irish Republican Army attacks policemen, led also by Michael Collins. London sends auxiliary police, the “Black and Tans”, who take revenge on civilians. On 21 November 1920 Collins has fourteen British agents killed. On the same day the police fire into the crowd at a football match. By the ceasefire more than 2,300 people die."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2346,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote von 1917 bis Ende 1921",
+          "en": "Dead from 1917 to the end of 1921"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Burning of Cork (9713428703).jpg",
+        "caption": {
+          "de": "Cork im Dezember 1920, nachdem britische Hilfstruppen die Innenstadt angezündet hatten",
+          "en": "Cork in December 1920, after British auxiliaries had set fire to the city centre"
+        },
+        "credit": "National Library of Ireland",
+        "license": "No restrictions"
+      },
+      {
+        "type": "image",
+        "commons": "Ballykinlar Camp prisoners.webp",
+        "caption": {
+          "de": "Gefangene im Lager Ballykinlar",
+          "en": "Prisoners in Ballykinlar camp"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

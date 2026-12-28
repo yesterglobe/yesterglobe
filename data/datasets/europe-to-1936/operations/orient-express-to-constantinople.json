@@ -1,0 +1,194 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:orient-express-to-constantinople",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Mit dem Orient-Express nach Konstantinopel",
+    "en": "By Orient Express to Constantinople"
+  },
+  "summary": {
+    "de": "Zug, Fähre, noch ein Zug und dann ein Schiff. So kommt man 1883 von Paris an den Bosporus.",
+    "en": "Train, ferry, another train and then a ship. That is how people get from Paris to the Bosporus in 1883."
+  },
+  "time": {
+    "start": "1883-10-04",
+    "end": "1883-10~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Orient_Express",
+      "title": "Wikipedia (en): Orient Express",
+      "locator": "History"
+    },
+    {
+      "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-orient-express-id169390.html",
+      "title": "Radio Romania International: The Orient Express - Radio Romania International",
+      "locator": "Paragraph beginning “In 1883, when the story of …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1883-10-04",
+          "at": [2.359, 48.877],
+          "place": "Paris, Gare de l’Est",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ]
+        },
+        {
+          "t": "1883-10-05T04:00Z",
+          "at": [7.74, 48.58],
+          "place": "Straßburg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1883-10-05T14:00Z",
+          "at": [11.56, 48.14],
+          "place": "München",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1883-10-06T00:00Z",
+          "at": [16.37, 48.21],
+          "place": "Wien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1883-10-06T08:00Z",
+          "at": [19.05, 47.5],
+          "place": "Budapest",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1883-10-07T10:00Z",
+          "at": [26.1, 44.43],
+          "place": "Bukarest",
+          "sources": [
+            {
+              "url": "https://www.rri.ro/en/features-and-reports/rri-encyclopaedia/the-orient-express-id169390.html",
+              "title": "Radio Romania International: The Orient Express - Radio Romania International",
+              "locator": "Paragraph beginning “In 1883, when the story of …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1883-10-07T20:00Z",
+          "at": [25.97, 43.9],
+          "place": "Giurgiu und Russe",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1883-10-08T08:00Z",
+          "at": [27.92, 43.2],
+          "place": "Varna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1883-10-08T20:00Z",
+          "at": [28.9, 42.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1883-10-09T08:00Z",
+          "at": [28.98, 41.01],
+          "place": "Konstantinopel, heute Istanbul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Orient_Express",
+              "title": "Wikipedia (en): Orient Express",
+              "locator": "History"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:orient-express"
+      }
+    ]
+  }
+}

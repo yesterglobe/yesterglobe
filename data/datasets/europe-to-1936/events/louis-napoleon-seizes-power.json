@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:louis-napoleon-seizes-power",
+  "kind": "event.politics",
+  "title": {
+    "de": "Louis-Napoleon stürzt die Republik",
+    "en": "Louis-Napoleon overthrows the republic"
+  },
+  "summary": {
+    "de": "Er ist Präsident und darf nicht wieder antreten. Also schickt er das Parlament nach Hause.",
+    "en": "He is president and may not stand again. So he sends parliament home."
+  },
+  "time": {
+    "start": "1851-12-02",
+    "end": "1852-12-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1315743",
+    "wikipedia": {
+      "en": "1851 French coup d'état",
+      "de": "Staatsstreich vom 2. Dezember 1851"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1851_French_coup_d'état",
+      "title": "Wikipedia (en): 1851 French coup d'état",
+      "locator": "Introduction; The coup of 2 December 1851"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/french-history-biographies/napoleon-iii",
+      "title": "Encyclopedia.com: Napoleon Iii",
+      "locator": "Paragraph beginning “Initially, Louis-Napoleon sought collaboration with conservative …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3166, 48.8705],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-second-republic",
+        "role": "defender"
+      },
+      {
+        "actor": "state:second-french-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Den Neffen Napoleons hat das Volk zum Präsidenten gewählt. 1852 müsste er abtreten. Am 2. Dezember 1851, dem Jahrestag der Kaiserkrönung und der Schlacht bei Austerlitz, lässt er nachts Gegner verhaften und löst die Nationalversammlung auf. In Paris ruft der Dichter Victor Hugo zum Widerstand, er wird rasch gebrochen. Dann lässt Louis-Napoleon das Volk abstimmen, und es stimmt zu. Ein Jahr später ist er Kaiser Napoleon III. Der zweite Bonaparte auf dem Thron regiert Frankreich achtzehn Jahre lang.",
+        "en": "The people elected Napoleon’s nephew president. In 1852 he would have to step down. On 2 December 1851, the anniversary of the imperial coronation and of the battle of Austerlitz, he has opponents arrested at night and dissolves the National Assembly. In Paris the poet Victor Hugo calls for resistance; it is quickly broken. Then Louis-Napoleon lets the people vote, and they agree. A year later he is Emperor Napoleon III. The second Bonaparte on the throne rules France for eighteen years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cavalerie rues paris (1851).jpg",
+        "caption": {
+          "de": "Reiter in den Straßen von Paris am 2. Dezember. Illustrated London News, 13. Dezember 1851",
+          "en": "Cavalry in the streets of Paris on 2 December. Illustrated London News, 13 December 1851"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Coup d'État 2 décembre 1851.jpg",
+        "caption": {
+          "de": "Louis-Napoléon gibt in der Nacht seine Befehle, über ihm die Büste des Onkels. Druck von 1853",
+          "en": "Louis-Napoléon gives his orders at night, above him the bust of his uncle. Print of 1853"
+        },
+        "credit": "Eugène Leguay, Henri Philippoteaux",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

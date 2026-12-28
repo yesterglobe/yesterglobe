@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:burning-of-leuven",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Deutsche Soldaten brennen Leuven nieder",
+    "en": "German soldiers burn Leuven"
+  },
+  "summary": {
+    "de": "230.000 Bücher verbrennen, 248 Bewohner sterben. Belgien war neutral.",
+    "en": "230,000 books burn, 248 inhabitants die. Belgium was neutral."
+  },
+  "time": {
+    "start": "1914-08-25",
+    "end": "1914-08-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q196742",
+    "wikipedia": {
+      "en": "Sack of Louvain",
+      "de": "Zerstörung Löwens im Ersten Weltkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Louvain",
+      "title": "Wikipedia (en): Sack of Louvain",
+      "locator": "Introduction; Prelude; Events"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rape_of_Belgium",
+      "title": "Wikipedia (en): Rape of Belgium",
+      "locator": "Sack of Leuven; Death toll; Overview; Introduction"
+    },
+    {
+      "url": "https://historyofinformation.com/detail.php?id=1586",
+      "title": "History of Information: History of Information",
+      "locator": "Paragraph beginning “The German Army Destroys the University …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.7005, 50.8792],
+      "name": {
+        "de": "Leuven",
+        "en": "Leuven"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:belgium",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Belgien ist neutral, auch Preußen hat das einst garantiert. Trotzdem marschieren am 4. August 1914 deutsche Truppen ein, denn ihr Plan führt durch Belgien nach Paris. Sie fürchten Schützen aus dem Hinterhalt und rächen sich an Unschuldigen. In Leuven zünden sie die alte Bibliothek der Universität an, plündern und schießen. 248 Menschen werden getötet, 1.500 nach Deutschland verschleppt. In ganz Belgien ermorden deutsche Soldaten etwa 6.000 Zivilisten. Anderthalb Millionen Belgier fliehen. Die Welt ist entsetzt.",
+        "en": "Belgium is neutral; Prussia too once guaranteed it. Nevertheless German troops march in on 4 August 1914, because their plan leads through Belgium to Paris. They fear snipers and take revenge on innocent people. In Leuven they set fire to the old university library, loot and shoot. 248 people are killed, 1,500 deported to Germany. In all of Belgium German soldiers murder about 6,000 civilians. One and a half million Belgians flee. The world is horrified."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 248,
+        "note": {
+          "de": "Getötete Einwohner von Leuven",
+          "en": "Inhabitants of Leuven killed"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Interior of the Famous Library at Louvain destroyed during World War I.jpg",
+        "caption": {
+          "de": "Die ausgebrannte Bibliothek von Löwen",
+          "en": "The burnt-out library of Leuven"
+        },
+        "credit": "N. J. Boon",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Louvain1915.jpg",
+        "caption": {
+          "de": "Die zerstörte Stadt, 1915",
+          "en": "The destroyed city, 1915"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

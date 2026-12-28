@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:finnish-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Finnische Bürgerkrieg",
+    "en": "The Finnish Civil War"
+  },
+  "summary": {
+    "de": "Kaum ist Finnland frei, schießen Rote und Weiße aufeinander. Viele sterben in Lagern.",
+    "en": "Hardly is Finland free when Reds and Whites shoot at each other. Many die in camps."
+  },
+  "time": {
+    "start": "1918-01-27",
+    "end": "1918-05-15"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q211855",
+    "wikipedia": {
+      "en": "Finnish Civil War",
+      "de": "Finnischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Finnish_Civil_War",
+      "title": "Wikipedia (en): Finnish Civil War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://finland.fi/life-society/how-finland-found-a-road-to-reconciliation-after-the-civil-war-of-1918/",
+      "title": "thisisFINLAND: How Finland found a road to reconciliation after the Civil War of 1918 - thisisFINLAND",
+      "locator": "Paragraph beginning “The Civil War lasted from January …”"
+    },
+    {
+      "url": "https://tampere1918.fi/en/war/the-conclusion-of-the-civil-war-1918/",
+      "title": "Tampere 1918: The Conclusion of the Civil War - Tampere 1918",
+      "locator": "Paragraph beginning “The decisive battles of the Civil …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.761, 61.498],
+      "name": {
+        "de": "Tampere",
+        "en": "Tampere"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:finns",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Finnland hat sich gerade von Russland gelöst. Doch das Land ist gespalten: hier die Weißen, dort die Roten, Arbeiter und Landarbeiter. Ende Januar übernehmen die Roten Helsinki. Carl Gustaf Mannerheim führt die Weißen, Deutschland schickt Truppen. Tampere fällt am 6. April. Etwa 9.700 Menschen werden hingerichtet. In den Gefangenenlagern sterben mehr als 12.000 Rote an Hunger und Krankheit. Insgesamt verlieren mehr als 36.000 Menschen ihr Leben, sechsmal so viele Rote wie Weiße. Die Versöhnung beginnt bald und dauert lange.",
+        "en": "Finland has just broken away from Russia. But the country is divided: here the Whites, there the Reds, workers and farm labourers. At the end of January the Reds take Helsinki. Carl Gustaf Mannerheim leads the Whites; Germany sends troops. Tampere falls on 6 April. About 9,700 people are executed. In the prison camps more than 12,000 Reds die of hunger and disease. In all more than 36,000 people lose their lives, six times as many Reds as Whites. Reconciliation begins soon and takes a long time."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 36600,
+        "high": 38000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote",
+          "en": "Deaths"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tampereen taistelun aikana tuhoutunutta Tammelan kaupunginosaa (26696844330).jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Tampere, April 1918",
+          "en": "Destroyed houses in Tampere, April 1918"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Civil War Prison Camp in Helsinki.png",
+        "caption": {
+          "de": "Gefangene der Roten Garden auf Suomenlinna, 1918",
+          "en": "Prisoners of the Red Guards on Suomenlinna, 1918"
+        },
+        "credit": "Niilo Toivonen",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

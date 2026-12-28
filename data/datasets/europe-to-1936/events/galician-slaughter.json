@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:galician-slaughter",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Bauern erschlagen ihre Gutsherren",
+    "en": "Peasants kill their landlords"
+  },
+  "summary": {
+    "de": "Polnische Adlige rufen zum Aufstand gegen Österreich. Die Bauern erheben sich, aber gegen den Adel.",
+    "en": "Polish nobles call for a rising against Austria. The peasants rise, but against the nobles."
+  },
+  "time": {
+    "start": "1846-02",
+    "end": "1846-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4132516",
+    "wikipedia": {
+      "en": "Galician peasant uprising of 1846",
+      "de": "Galizischer Bauernaufstand 1846"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Galician_peasant_uprising_of_1846",
+      "title": "Wikipedia (en): Galician peasant uprising of 1846",
+      "locator": "Introduction; Legacy"
+    },
+    {
+      "url": "https://zpe.gov.pl/a/przeczytaj/DRZWovREw",
+      "title": "Zintegrowana Platforma Edukacyjna: Przeczytaj - Wiosna Ludów na ziemiach polskich. Na fali europejskiego buntu - zpe.gov.pl",
+      "locator": "Paragraph beginning “Polskie powstanie było szykowane na długo …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.987, 50.012],
+      "name": {
+        "de": "Tarnów",
+        "en": "Tarnów"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:austrian-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "people:poles",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Krakau planen polnische Adlige und Gelehrte, ihr geteiltes Land zu befreien. Die Bauern in Galizien denken an etwas anderes: an die Fronarbeit, an die Gefängnisse auf den Gütern. Rund um Tarnów ziehen sie im Februar 1846 von Hof zu Hof und töten etwa tausend Menschen aus Adelsfamilien, 500 Güter werden verwüstet. Die österreichischen Beamten lassen sie anfangs gewähren, denn das schadet dem Aufstand. Der bricht bald zusammen. Zwei Jahre später endet in Galizien die Leibeigenschaft.",
+        "en": "In Kraków Polish nobles and scholars plan to free their divided country. The peasants in Galicia think of something else: of forced labour, of the prisons on the estates. Around Tarnów they go from manor to manor in February 1846 and kill about a thousand members of noble families; 500 manors are laid waste. The Austrian officials let them do as they like at first, because it harms the rising. That soon collapses. Two years later serfdom ends in Galicia."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung",
+          "en": "Estimate"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Galician slaughter in 1846.PNG",
+        "caption": {
+          "de": "Bauern überfallen einen Gutshof. Bild von Jan Nepomuk Lewicki aus dem 19. Jahrhundert",
+          "en": "Peasants attack a manor. Picture by Jan Nepomuk Lewicki of the 19th century"
+        },
+        "credit": "Jan Nepomuk Lewicki",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

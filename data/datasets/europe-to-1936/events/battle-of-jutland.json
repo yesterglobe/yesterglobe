@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-jutland",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht am Skagerrak",
+    "en": "The Battle of Jutland"
+  },
+  "summary": {
+    "de": "Die größte Seeschlacht des Krieges. Die Deutschen versenken mehr, und nichts ändert sich.",
+    "en": "The greatest naval battle of the war. The Germans sink more, and nothing changes."
+  },
+  "time": {
+    "start": "1916-05-31",
+    "end": "1916-06-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q156554",
+    "wikipedia": {
+      "en": "Battle of Jutland",
+      "de": "Skagerrakschlacht"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Jutland",
+      "title": "Wikipedia (en): Battle of Jutland",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/seeschlacht-im-skagerrak-1916",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Kriegsverlauf - Seeschlacht im Skagerrak 1916",
+      "locator": "Paragraph beginning “Die Bilanz der Schlacht war ein …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-jutland",
+      "title": "Encyclopedia.com: Battle Of Jutland",
+      "locator": "Paragraph beginning “But although Jutland was a tactical …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kiel_mutiny",
+      "title": "Wikipedia (en): Kiel mutiny",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.0, 56.7],
+      "name": {
+        "de": "Nordsee vor Jütland",
+        "en": "North Sea off Jutland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:german-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Briten sperren die Nordsee, in Deutschland wird das Essen knapp. Die deutsche Flotte will einen Teil der britischen herauslocken und vernichten. Am 31. Mai 1916 treffen die großen Flotten vor Dänemark aufeinander. Die Briten verlieren mehr Schiffe und mehr Männer, 6.094 gegen 2.551. Aber sie bleiben stärker, und die Sperre bleibt. Die deutschen Schlachtschiffe suchen den Kampf mit ihnen nie wieder. Als sie zwei Jahre später noch einmal auslaufen sollen, weigern sich die Matrosen.",
+        "en": "The British close off the North Sea; in Germany food becomes scarce. The German fleet wants to lure out part of the British one and destroy it. On 31 May 1916 the great fleets meet off Denmark. The British lose more ships and more men, 6,094 against 2,551. But they remain stronger, and the blockade remains. The German battleships never again seek a fight with the British fleet. Two years later, when they are ordered out once more, the sailors refuse."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 8645,
+        "note": {
+          "de": "Tote beider Seiten",
+          "en": "Dead on both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destruction of HMS Queen Mary.jpg",
+        "caption": {
+          "de": "Das britische Kriegsschiff Queen Mary explodiert, 31. Mai 1916",
+          "en": "The British battlecruiser Queen Mary explodes, 31 May 1916"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

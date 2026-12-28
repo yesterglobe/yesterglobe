@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:german-hyperinflation",
+  "kind": "event.society",
+  "title": {
+    "de": "Ein Brot kostet Milliarden",
+    "en": "A loaf of bread costs billions"
+  },
+  "summary": {
+    "de": "Im November 1923 ist ein Dollar 4,2 Billionen Mark wert. Die Ersparnisse sind weg.",
+    "en": "In November 1923 a dollar is worth 4.2 trillion marks. Savings are gone."
+  },
+  "time": {
+    "start": "1923-01",
+    "end": "1923-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q695052",
+    "wikipedia": {
+      "en": "Hyperinflation in the Weimar Republic",
+      "de": "Deutsche Inflation 1914 bis 1923"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+      "title": "Wikipedia (en): Hyperinflation in the Weimar Republic",
+      "locator": "Hyperinflation; Introduction"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Weimarer Republik - Innenpolitik - Inflation 1923",
+      "locator": "Paragraphs beginning “Die Geldschein-Nominale erhöhten sich nun in …”; “Seit Beginn des Ersten Weltkrieges 1914 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4, 52.515],
+      "name": {
+        "de": "Berlin",
+        "en": "Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:weimar-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Schon für den Krieg hat Deutschland Schulden gemacht. Als es 1923 auch den Streik im Ruhrgebiet bezahlt, laufen die Druckmaschinen ohne Pause. Ein Brot kostet in Berlin Ende 1922 noch 160 Mark, ein Jahr später 200 Milliarden. Ein Geldschein über 100 Billionen Mark erscheint. Wer gespart hat, verliert alles. Im November bringt eine neue Währung, die Rentenmark, Ruhe. Das Vertrauen in den Staat ist beschädigt.",
+        "en": "Germany already ran up debts for the war. When it also pays for the strike in the Ruhr in 1923, the printing presses never stop. A loaf of bread in Berlin costs 160 marks at the end of 1922 and 200 billion a year later. A banknote for 100 trillion marks appears. Those who have saved lose everything. In November a new currency, the Rentenmark, brings calm. Trust in the state is damaged."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 102-00104, Inflation, Tapezieren mit Geldscheinen.jpg",
+        "caption": {
+          "de": "Geldscheine sind billiger als Tapete. Foto von Georg Pahl, 1923",
+          "en": "Banknotes are cheaper than wallpaper. Photo by Georg Pahl, 1923"
+        },
+        "credit": "Georg Pahl / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg",
+        "caption": {
+          "de": "Berge von Papiergeld in der Reichsbank, Oktober 1923",
+          "en": "Mountains of paper money in the Reichsbank, October 1923"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

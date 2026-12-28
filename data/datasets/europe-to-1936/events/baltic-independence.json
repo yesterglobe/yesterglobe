@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:baltic-independence",
+  "kind": "event.politics.declaration",
+  "title": {
+    "de": "Die baltischen Länder werden unabhängig",
+    "en": "The Baltic countries become independent"
+  },
+  "summary": {
+    "de": "Drei kleine Völker rufen eigene Staaten aus und müssen sofort um sie kämpfen.",
+    "en": "Three small peoples proclaim states of their own and have to fight for them at once."
+  },
+  "time": {
+    "start": "1918-02-16",
+    "end": "1920-08-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence",
+      "title": "Wikipedia (en): Estonian War of Independence",
+      "locator": "Preface; Soviet westward offensive; Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Baltic_states",
+      "title": "Wikipedia (en): Occupation of the Baltic states",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lithuania",
+      "title": "Encyclopedia.com: Lithuania",
+      "locator": "Paragraph beginning “On 16 February 1918, Lithuania proclaimed …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/latvia",
+      "title": "Encyclopedia.com: Latvia",
+      "locator": "Paragraph beginning “On 18 November 1918, the independent …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/estonia",
+      "title": "Encyclopedia.com: Estonia",
+      "locator": "Paragraph beginning “Newly independent in 1918, Estonia was …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.745, 59.437],
+      "name": {
+        "de": "Tallinn, Riga und Vilnius",
+        "en": "Tallinn, Riga and Vilnius"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:estonia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:latvia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:lithuania",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-russia",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen den Fronten rufen die Litauer am 16. Februar 1918 ihren Staat aus, die Esten am 24. Februar. Am nächsten Tag marschieren deutsche Truppen in Tallinn ein. Als Deutschland verliert, folgt am 18. November Lettland. Jetzt greifen die Sowjets an. Die Esten halten stand, mit Gewehren aus Finnland und Schiffen aus Großbritannien. Litauen kämpft auch gegen Polen. 1920 erkennt Sowjetrussland alle drei an. Die Freiheit dauert zwanzig Jahre, dann verleibt sich die Sowjetunion die Länder ein.",
+        "en": "Between the fronts the Lithuanians proclaim their state on 16 February 1918, the Estonians on 24 February. The next day German troops march into Tallinn. When Germany loses, Latvia follows on 18 November. Now the Soviets attack. The Estonians hold out, with rifles from Finland and ships from Britain. Lithuania also fights Poland. In 1920 Soviet Russia recognises all three. The freedom lasts twenty years; then the Soviet Union annexes the countries."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tallinn24Feb1919.jpg",
+        "caption": {
+          "de": "Tallinn feiert den ersten Jahrestag der Unabhängigkeit, 24. Februar 1919",
+          "en": "Tallinn celebrates the first anniversary of independence, 24 February 1919"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "EstRcrtPstr1918.jpg",
+        "caption": {
+          "de": "Estland wirbt mit einem Plakat um Soldaten, 1918",
+          "en": "Estonia calls for soldiers with a poster, 1918"
+        },
+        "credit": "G. Mamberg",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

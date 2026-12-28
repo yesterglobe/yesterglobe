@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:potemkin-across-the-black-sea",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Potemkin irrt über das Schwarze Meer",
+    "en": "The Potemkin wanders across the Black Sea"
+  },
+  "summary": {
+    "de": "Kein Hafen gibt den Meuterern Kohle. Nach elf Tagen geben sie das Schiff in Rumänien ab.",
+    "en": "No port gives the mutineers coal. After eleven days they hand over the ship in Romania."
+  },
+  "time": {
+    "start": "1905-06-27",
+    "end": "1905-07-07"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin",
+      "title": "Wikipedia (en): Russian battleship Potemkin",
+      "locator": "Mutiny"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/potemkin-mutiny",
+      "title": "Encyclopedia.com: Potemkin Mutiny",
+      "locator": "Paragraphs beginning “On June 15, the Potemkin arrived …”; “On June 18 the Potemkin set …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "naval",
+      "path": [
+        {
+          "t": "1905-06-27",
+          "at": [31.6, 46.3],
+          "place": "Tendra-Nehrung",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin",
+              "title": "Wikipedia (en): Russian battleship Potemkin",
+              "locator": "Mutiny"
+            }
+          ]
+        },
+        {
+          "t": "1905-06-28",
+          "at": [30.76, 46.49],
+          "place": "Odessa, heute Odesa",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/potemkin-mutiny",
+              "title": "Encyclopedia.com: Potemkin Mutiny",
+              "locator": "Paragraphs beginning “On June 15, the Potemkin arrived …”; “On June 18 the Potemkin set …”"
+            }
+          ]
+        },
+        {
+          "t": "1905-06-30",
+          "at": [30.85, 46.45],
+          "place": "Odessa, heute Odesa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin",
+              "title": "Wikipedia (en): Russian battleship Potemkin",
+              "locator": "Mutiny"
+            }
+          ]
+        },
+        {
+          "t": "1905-07-02",
+          "at": [28.75, 44.15],
+          "place": "Constanța",
+          "sources": [
+            {
+              "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/potemkin-mutiny",
+              "title": "Encyclopedia.com: Potemkin Mutiny",
+              "locator": "Paragraphs beginning “On June 15, the Potemkin arrived …”; “On June 18 the Potemkin set …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1905-07-05",
+          "at": [35.45, 45.0],
+          "place": "Feodossija",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin",
+              "title": "Wikipedia (en): Russian battleship Potemkin",
+              "locator": "Mutiny"
+            }
+          ]
+        },
+        {
+          "t": "1905-07-07",
+          "at": [28.7, 44.15],
+          "place": "Constanța",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_battleship_Potemkin",
+              "title": "Wikipedia (en): Russian battleship Potemkin",
+              "locator": "Mutiny"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:potemkin-mutiny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hungarian-revolution-of-1848",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Ungarn kämpft um seine Freiheit",
+    "en": "Hungary fights for its freedom"
+  },
+  "summary": {
+    "de": "Ein Dichter liest vor, eine Stadt geht auf die Straße. Am Ende marschiert der Zar ein.",
+    "en": "A poet reads, a city takes to the streets. In the end the tsar marches in."
+  },
+  "time": {
+    "start": "1848-03-15",
+    "end": "1849-08-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q473716",
+    "wikipedia": {
+      "en": "Hungarian Revolution of 1848",
+      "de": "Ungarische Revolution 1848/1849"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
+      "title": "Wikipedia (en): Hungarian Revolution of 1848",
+      "locator": "Introduction; Szemere government and Regent-President Lajos Kossuth; The Hungarian Jacobin Club; Relations with the Nationalities; Parliamentary monarchy, the Batthyány government"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kossuth-lajos",
+      "title": "Encyclopedia.com: Kossuth, Lajos",
+      "locator": "Paragraph beginning “In June, Serbs revolted in southern …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.058, 47.491],
+      "name": {
+        "de": "Pest, heute Budapest",
+        "en": "Pest, today Budapest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:magyars",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:austrian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 15. März 1848 führen junge Leute um den Dichter Sándor Petőfi die Revolution in Pest an. Im April beschließt der Landtag neue Gesetze: Die Vorrechte des Adels fallen, ein gewähltes Parlament regiert. Der neue Kaiser Franz Joseph nimmt das zurück, und es kommt zum Krieg. Die Ungarn unter Lajos Kossuth siegen mehrmals. Da ruft der Kaiser den Zaren zu Hilfe. Im August 1849 legt General Görgey bei Világos die Waffen nieder. Kroaten und Rumänen hatten gegen die Ungarn gekämpft, viele Slowaken und Juden für sie. Der 15. März ist heute Nationalfeiertag.",
+        "en": "On 15 March 1848 young people around the poet Sándor Petőfi lead the revolution in Pest. In April the diet passes new laws: the privileges of the nobility fall, and an elected parliament governs. The new emperor Franz Joseph takes this back, and it comes to war. The Hungarians under Lajos Kossuth win several times. Then the emperor calls the tsar to help. In August 1849 General Görgey lays down arms at Világos. Croats and Romanians had fought against the Hungarians, many Slovaks and Jews for them. 15 March is a national holiday today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Isaszegi csata.jpg",
+        "caption": {
+          "de": "Die Schlacht bei Isaszeg am 6. April 1849. Farbdruck aus dem 19. Jahrhundert",
+          "en": "The Battle of Isaszeg on 6 April 1849. Colour print of the 19th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "A szabadsajtó első terméke Pesten 1848. március 15.JPG",
+        "caption": {
+          "de": "In Pest erscheint am 15. März 1848 der erste Druck ohne Zensur. Zeitungsbild von 1868",
+          "en": "In Pest the first print without censorship appears on 15 March 1848. Newspaper picture of 1868"
+        },
+        "credit": "Vasárnapi Ujság",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

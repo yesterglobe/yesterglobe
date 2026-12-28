@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:batak-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Batak",
+    "en": "The Batak massacre"
+  },
+  "summary": {
+    "de": "Nach dem Aufstand der Bulgaren töten Freischärler die Menschen eines ganzen Ortes.",
+    "en": "After the Bulgarian uprising irregular troops kill the people of a whole town."
+  },
+  "time": {
+    "start": "1876-04-30",
+    "end": "1876-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1785811",
+    "wikipedia": {
+      "en": "Batak massacre",
+      "de": "Massaker von Batak"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Batak_massacre",
+      "title": "Wikipedia (en): Batak massacre",
+      "locator": "Introduction; Massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/April_Uprising_of_1876",
+      "title": "Wikipedia (en): April Uprising of 1876",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://bnrnews.bg/en/post/457235/januarius-macgahan-and-the-liberation-of-bulgaria",
+      "title": "Radio Bulgaria: Januarius MacGahan and the Liberation of Bulgaria - Radio Bulgaria in English",
+      "locator": "Paragraph beginning “He visited the places where the …”"
+    },
+    {
+      "url": "https://bnrnews.bg/en/post/127859/batak-is-the-symbol-of-history-written-in-blood-that-must-not-be-forgotten",
+      "title": "Radio Bulgaria: Batak is the symbol of history written in blood that must not be forgotten - Radio Bulgaria in English",
+      "locator": "Paragraph beginning “During the first days after the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.219, 41.943],
+      "name": {
+        "de": "Batak",
+        "en": "Batak"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:bulgarians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im April 1876 erheben sich Bulgaren gegen den Sultan. Der schickt Freischärler, die Baschi-Bosuks. In Batak ergeben sich die Bewohner, weil man ihnen das Leben verspricht. Das Versprechen wird gebrochen. Männer, Frauen und Kinder werden getötet, viele in der Kirche, in der sie Schutz suchten. Meist nennt man 5.000 Opfer, die Schätzungen reichen von 1.200 bis 8.000. Der Reporter Januarius MacGahan sieht den Ort und schreibt darüber. In ganz Europa sind die Menschen entsetzt. Ein Jahr später marschiert Russland ein.",
+        "en": "In April 1876 Bulgarians rise against the sultan. He sends irregulars, the bashi-bazouks. In Batak people surrender because their lives are promised to them. The promise is broken. Men, women and children are killed, many in the church where they sought shelter. Usually 5,000 victims are named; estimates range from 1,200 to 8,000. The reporter Januarius MacGahan sees the town and writes about it. All over Europe people are horrified. A year later Russia marches in."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 5000,
+        "low": 1200,
+        "high": 8000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Meistgenannte Schätzung",
+          "en": "Most common estimate"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "The interior of the church in Batak two years after the suppression of the April Uprising.jpg",
+        "caption": {
+          "de": "Das Innere der Kirche von Batak, zwei Jahre nach dem Massaker",
+          "en": "The inside of the church of Batak, two years after the massacre"
+        },
+        "credit": "Dimitar Kavra",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Batak's Old Church.jpg",
+        "caption": {
+          "de": "Die Kirche von Batak in den 1880er Jahren",
+          "en": "The church of Batak in the 1880s"
+        },
+        "credit": "Unknown",
+        "license": "CC0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:peterloo-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Peterloo",
+    "en": "The Peterloo Massacre"
+  },
+  "summary": {
+    "de": "60.000 Menschen wollen das Wahlrecht. Die Reiterei reitet mit gezogenen Säbeln hinein.",
+    "en": "60,000 people want the vote. The cavalry rides in with drawn sabres."
+  },
+  "time": "1819-08-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q876357",
+    "wikipedia": {
+      "en": "Peterloo Massacre",
+      "de": "Peterloo-Massaker"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peterloo_Massacre",
+      "title": "Wikipedia (en): Peterloo Massacre",
+      "locator": "Introduction; Meeting"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/peterloo-massacre",
+      "title": "Encyclopedia.com: Peterloo Massacre",
+      "locator": "Paragraph beginning “The Peterloo Massacre took place at …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.247, 53.478],
+      "name": {
+        "de": "St Peter’s Field, Manchester",
+        "en": "St Peter’s Field, Manchester"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In England darf nur jeder zehnte Mann wählen, Manchester hat gar keinen eigenen Abgeordneten. Brot ist teuer, Arbeit knapp. Am 16. August kommen Familien aus allen Dörfern nach Manchester, um den Redner Henry Hunt zu hören. Frauen in weißen Kleidern gehen vorn. Kaum spricht Hunt, lassen die Richter ihn festnehmen und schicken Reiter in die Menge. Etwa 18 Menschen sterben, 400 bis 700 werden verletzt. Eine Zeitung nennt es „Peterloo“, ein bitterer Scherz auf Waterloo. Die Regierung erlässt danach sechs Gesetze gegen solche Versammlungen.",
+        "en": "In England only one man in ten may vote; Manchester has no member of parliament of its own at all. Bread is dear, work scarce. On 16 August families from all the villages come to Manchester to hear the speaker Henry Hunt. Women in white dresses walk at the front. Hunt has hardly begun when the magistrates have him arrested and send horsemen into the crowd. About 18 people die, 400 to 700 are injured. A newspaper calls it “Peterloo”, a bitter joke on Waterloo. Afterwards the government passes six acts against such meetings."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 18,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung",
+          "en": "Estimate"
+        }
+      },
+      {
+        "measure": "casualties",
+        "low": 400,
+        "high": 700,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verletzte",
+          "en": "Injured"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Peterloo Massacre.png",
+        "caption": {
+          "de": "Reiter schlagen in die Menge. Druck von Richard Carlile, Oktober 1819",
+          "en": "Horsemen strike into the crowd. Print by Richard Carlile, October 1819"
+        },
+        "credit": "Richard Carlile",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Peterloo poster.jpg",
+        "caption": {
+          "de": "Ein Anschlag vom Tag danach, 17. August 1819",
+          "en": "A poster of the following day, 17 August 1819"
+        },
+        "credit": "Salford Local History Library",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-the-somme",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht an der Somme",
+    "en": "The Battle of the Somme"
+  },
+  "summary": {
+    "de": "Am ersten Tag sterben 19.240 britische Soldaten. Der Angriff geht noch viereinhalb Monate weiter.",
+    "en": "On the first day 19,240 British soldiers die. The attack goes on for another four and a half months."
+  },
+  "time": {
+    "start": "1916-07-01",
+    "end": "1916-11-18"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q132568",
+    "wikipedia": {
+      "en": "Battle of the Somme",
+      "de": "Schlacht an der Somme"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme",
+      "title": "Wikipedia (en): Battle of the Somme",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-somme",
+      "title": "Encyclopedia.com: Battle Of The Somme",
+      "locator": "Paragraph beginning “Somme, Battle of the Major World …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.7, 50.03],
+      "name": {
+        "de": "an der Somme",
+        "en": "on the Somme"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hier soll der Durchbruch gelingen. Viele britische Soldaten sind Freiwillige. Am Morgen des 1. Juli 1916 steigen sie aus den Gräben und laufen in das deutsche Feuer. 57.470 werden an diesem Tag getötet, verwundet oder vermisst. Es ist der schlimmste in der Geschichte der britischen Armee. Im September rollen die ersten Panzer. Im November haben die Verbündeten etwa zehn Kilometer gewonnen. Mehr als eine Million Männer sind tot oder verwundet.",
+        "en": "Here the breakthrough is to succeed. Many British soldiers are wartime volunteers. On the morning of 1 July 1916 they climb out of the trenches and walk into the German fire. 57,470 are killed, wounded or missing on this day, the worst in the history of the British Army. In September the first tanks roll. By November the Allies have gained about ten kilometres. More than a million men are dead or wounded."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verwundete, mehr als",
+          "en": "Dead and wounded, more than"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Royal Irish Rifles ration party Somme July 1916.jpg",
+        "caption": {
+          "de": "Irische Soldaten der britischen Armee im Graben, Juli 1916",
+          "en": "Irish soldiers of the British army in a trench, July 1916"
+        },
+        "credit": "Royal Engineers No 1 Printing Company",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "British Mark I male tank Somme 25 September 1916.jpg",
+        "caption": {
+          "de": "Zum ersten Mal fahren Panzer in den Krieg. Foto von Ernest Brooks, 25. September 1916",
+          "en": "Tanks go to war for the first time. Photo by Ernest Brooks, 25 September 1916"
+        },
+        "credit": "Ernest Brooks",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

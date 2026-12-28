@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:tyrolean-rebellion",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Tirol kämpft gegen Bayern und Franzosen",
+    "en": "Tyrol fights Bavarians and French"
+  },
+  "summary": {
+    "de": "Ein Gastwirt führt die Bauern an. Am Bergisel siegen sie mehrmals, am Ende wird er verraten.",
+    "en": "An innkeeper leads the farmers. On Bergisel they win several times; in the end he is betrayed."
+  },
+  "time": {
+    "start": "1809-04-09",
+    "end": "1810-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q664364",
+    "wikipedia": {
+      "en": "Tyrolean Rebellion",
+      "de": "Tiroler Volksaufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tyrolean_Rebellion",
+      "title": "Wikipedia (en): Tyrolean Rebellion",
+      "locator": "Introduction; Outbreak and course of the rebellion; Policies; Aftermath and execution of Andreas Hofer"
+    },
+    {
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/andreas-hofer-and-the-insurrection-in-the-tyrol-1809/",
+      "title": "Fondation Napoléon: Andreas Hofer and the insurrection in the Tyrol, 1809 - napoleon.org",
+      "locator": "Paragraphs beginning “In 1809, Napoleon and France dominated …”; “As negotiations between France and Austria …”; “The Tyrol region had been part …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.398, 47.248],
+      "name": {
+        "de": "Bergisel bei Innsbruck",
+        "en": "Bergisel near Innsbruck"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-bavaria",
+        "role": "defender"
+      },
+      {
+        "actor": "state:first-french-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "people:tyroleans",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1805 hat Napoleon Tirol den Bayern geschenkt. Die neuen Herren verlangen höhere Steuern und Soldaten und mischen sich in den Gottesdienst ein. Im April 1809 steht das Land auf, zugleich greift Österreich an. Andreas Hofer, Wirt aus dem Passeiertal, führt die Schützen. Am Bergisel über Innsbruck schlagen sie die Bayern mehrmals. Dann verliert Österreich den Krieg und lässt Tirol fallen. Hofer kämpft weiter, wird verraten und auf Napoleons Befehl in Mantua erschossen. Später macht man aus ihm einen Volkshelden.",
+        "en": "In 1805 Napoleon gave Tyrol to the Bavarians. The new masters demand higher taxes and soldiers and interfere with worship. In April 1809 the land rises; at the same time Austria attacks. Andreas Hofer, an innkeeper from the Passeier valley, leads the riflemen. On Bergisel above Innsbruck they beat the Bavarians several times. Then Austria loses the war and drops Tyrol. Hofer fights on, is betrayed and is shot in Mantua on Napoleon’s orders. Later he is turned into a folk hero."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tiroler Landsturm 1809.jpg",
+        "caption": {
+          "de": "Der Tiroler Landsturm, gemalt von Joseph Anton Koch um 1820",
+          "en": "The Tyrolean militia, painted by Joseph Anton Koch about 1820"
+        },
+        "credit": "Joseph Anton Koch",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Siège de Kufstein par les insurgés tyroliens, 1809.jpg",
+        "caption": {
+          "de": "Aufständische vor der Festung Kufstein mit Kanonen aus Holz. Bild aus dem 19. Jahrhundert",
+          "en": "Rebels before the fortress of Kufstein with cannons made of wood. Picture of the 19th century"
+        },
+        "credit": "John Heaviside Clark",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

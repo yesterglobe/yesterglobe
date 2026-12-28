@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-valmy",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Kanonade von Valmy",
+    "en": "The Cannonade of Valmy"
+  },
+  "summary": {
+    "de": "Die junge Armee der Revolution bleibt im Kugelhagel stehen. Zwei Tage später ist Frankreich Republik.",
+    "en": "The young army of the Revolution stands firm under fire. Two days later France is a republic."
+  },
+  "time": "1792-09-20",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4411",
+    "wikipedia": {
+      "en": "Battle of Valmy",
+      "de": "Kanonade von Valmy"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+      "title": "Wikipedia (en): Battle of Valmy",
+      "locator": "Battle; Legacy"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/french-history/french-revolution",
+      "title": "Encyclopedia.com: French Revolution",
+      "locator": "Paragraph beginning “About two weeks after these \"September …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.765, 49.08],
+      "name": {
+        "de": "Valmy",
+        "en": "Valmy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Preußen und Österreich marschieren auf Paris, sie wollen dem König seine Macht zurückgeben. Bei Valmy stellen sich ihnen 36.000 Franzosen in den Weg. Stundenlang feuern die Kanonen durch den Nebel. General Kellermann ruft: „Es lebe die Nation!“ Niemand läuft davon. Auf beiden Seiten fallen nur ein paar Hundert Menschen, dann ziehen die Preußen ab. Goethe ist dabei. Später schreibt er, er habe an diesem Abend von einer neuen Epoche gesprochen. In Paris schafft das neue Parlament das Königtum ab.",
+        "en": "Prussia and Austria are marching on Paris; they want to give the king his power back. At Valmy 36,000 Frenchmen stand in their way. For hours the cannons fire through the fog. General Kellermann shouts: “Long live the nation!” Nobody runs. Only a few hundred fall on both sides, then the Prussians withdraw. Goethe is there. Later he writes that he spoke that evening of a new era. In Paris the new parliament abolishes the monarchy."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Beide Seiten, höchstens",
+          "en": "Both sides, at most"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Valmy Battle painting.jpg",
+        "caption": {
+          "de": "Die Schlacht bei Valmy, gemalt von Horace Vernet, 1826",
+          "en": "The Battle of Valmy, painted by Horace Vernet, 1826"
+        },
+        "credit": "Horace Vernet",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

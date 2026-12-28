@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:messina-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Messina",
+    "en": "The Messina earthquake"
+  },
+  "summary": {
+    "de": "37 Sekunden bebt die Erde, dann kommt das Meer. Es ist das tödlichste Beben in Europas Geschichte.",
+    "en": "The earth shakes for 37 seconds, then the sea comes. It is the deadliest earthquake in European history."
+  },
+  "time": "1908-12-28",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1348910",
+    "wikipedia": {
+      "en": "1908 Messina earthquake",
+      "de": "Erdbeben von Messina 1908"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1908_Messina_earthquake",
+      "title": "Wikipedia (en): 1908 Messina earthquake",
+      "locator": "Introduction; International response; Earthquake"
+    },
+    {
+      "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/earthquake-and-tsunami-messina-and-reggio-calabria/",
+      "title": "Dipartimento della Protezione Civile: The earthquake and tsunami in Messina and Reggio Calabria",
+      "locator": "Paragraphs beginning “On the morning of December 28 …”; “About 10 minutes after the earthquake …”; “The damages were mainly caused by …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.554, 38.194],
+      "name": {
+        "de": "Messina",
+        "en": "Messina"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 5.20 Uhr am Morgen, fast alle schlafen noch, bebt die Erde an der Straße von Messina, 37 Sekunden lang. Messina und Reggio Calabria werden fast völlig zerstört. Etwa zehn Minuten später kommt eine riesige Flutwelle. Russische und britische Matrosen helfen, Überlebende zu suchen, ihre Schiffe liegen in der Nähe. Etwa 120.000 Menschen sterben. Viele Häuser waren schlecht gebaut. Kein Erdbeben in der Geschichte Europas war tödlicher.",
+        "en": "At 5.20 in the morning, while almost everyone is still asleep, the earth shakes on the Strait of Messina, for 37 seconds. Messina and Reggio Calabria are almost completely destroyed. About ten minutes later a huge tidal wave comes. Russian and British sailors, whose ships are nearby, help to search for survivors. About 120,000 people die. Many houses were badly built. No earthquake in the history of Europe has been deadlier."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 120000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung",
+          "en": "Estimate"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Survivors of the earthquake - Messina- Sicily.jpg",
+        "caption": {
+          "de": "Überlebende in Messina, um 1909",
+          "en": "Survivors in Messina, about 1909"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Comerio, Luca (1878-1940) - Dopo il terremoto di Messina.jpg",
+        "caption": {
+          "de": "Zwei Reporter in den Trümmern, Dezember 1908. Foto von Luca Comerio",
+          "en": "Two reporters in the ruins, December 1908. Photo by Luca Comerio"
+        },
+        "credit": "Luca Comerio",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

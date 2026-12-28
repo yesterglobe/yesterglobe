@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sinking-of-the-lusitania",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Ein U-Boot versenkt die Lusitania",
+    "en": "A submarine sinks the Lusitania"
+  },
+  "summary": {
+    "de": "Ein Torpedo, achtzehn Minuten, fast 1.200 Tote. Auch Kinder waren an Bord.",
+    "en": "One torpedo, eighteen minutes, almost 1,200 dead. There were children on board too."
+  },
+  "time": "1915-05-07",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania",
+      "title": "Wikipedia (en): Sinking of RMS Lusitania",
+      "locator": "Introduction; Departure"
+    },
+    {
+      "url": "https://www.rmg.co.uk/stories/maritime-history/sinking-lusitania",
+      "title": "Royal Museums Greenwich: The Sinking of the Lusitania | Royal Museums Greenwich",
+      "locator": "Paragraphs beginning “A second explosion followed which has …”; “The attack on an unarmed passenger …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/lusitania",
+      "title": "Encyclopedia.com: Lusitania",
+      "locator": "Paragraph beginning “Lusitania, Sinking of the (1915).On 3 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-8.53, 51.42],
+      "name": {
+        "de": "vor der Südküste Irlands",
+        "en": "off the south coast of Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "victim"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Britische Schiffe schneiden Deutschland von der Einfuhr ab. Deutschland antwortet mit U-Booten und erklärt das Meer um Großbritannien zum Kriegsgebiet. Am 7. Mai 1915 trifft ein Torpedo ohne Warnung den Passagierdampfer Lusitania, der aus New York kommt. Eine zweite Explosion folgt, nach 18 Minuten ist er weg. Knapp 1.200 Menschen sterben, darunter 128 aus den USA. An Bord war auch Munition, das gaben die Briten nicht zu. Die Empörung ist riesig. Zwei Jahre später ziehen auch die USA in den Krieg.",
+        "en": "British ships cut Germany off from imports. Germany answers with submarines and declares the sea around Britain a war zone. On 7 May 1915 a torpedo hits the liner Lusitania, coming from New York, without warning. A second explosion follows; after 18 minutes she is gone. Almost 1,200 people die, 128 of them from the USA. There was also ammunition on board, which the British denied. The outrage is enormous. Two years later the USA joins the war too."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 1198,
+        "note": {
+          "de": "Tote",
+          "en": "Deaths"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Last photo of Lusitania May 1 1915 (cropped).jpg",
+        "caption": {
+          "de": "Eines der letzten Fotos des Schiffs, New York, 1. Mai 1915",
+          "en": "One of the last photos of the ship, New York, 1 May 1915"
+        },
+        "credit": "G. R. Rance",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv DVM 10 Bild-23-61-17, Untergang der \"Lusitania\".jpg",
+        "caption": {
+          "de": "Der Untergang, so wie ihn ein Zeichner sich vorstellte",
+          "en": "The sinking as an artist imagined it"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

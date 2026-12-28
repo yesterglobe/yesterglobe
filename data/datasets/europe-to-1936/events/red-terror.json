@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:red-terror",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Rote Terror",
+    "en": "The Red Terror"
+  },
+  "summary": {
+    "de": "Nach Schüssen auf Lenin darf die Geheimpolizei töten, wen sie für einen Feind hält.",
+    "en": "After shots at Lenin the secret police may kill whomever it takes for an enemy."
+  },
+  "time": {
+    "start": "1918-09",
+    "end": "1922"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q542291",
+    "wikipedia": {
+      "en": "Red Terror",
+      "de": "Roter Terror"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Red_Terror",
+      "title": "Wikipedia (en): Red Terror",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/red-terror",
+      "title": "Encyclopedia.com: Red Terror",
+      "locator": "Paragraph beginning “Initiated in 1918, Red Terror was …”"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1917/state-security/",
+      "title": "Seventeen Moments in Soviet History: State-Building: State Security | Seventeen Moments in Soviet History",
+      "locator": "Paragraph beginning “With broad powers to investigate and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.628, 55.76],
+      "name": {
+        "de": "Moskau",
+        "en": "Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-russia",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Bolschewiki haben eine eigene Geheimpolizei, die Tscheka. Im Sommer 1918 wird ihr Chef in Petrograd ermordet, und auf Lenin wird geschossen. Im September lässt die Regierung der Tscheka freie Hand. Sie verhaftet, nimmt Geiseln und erschießt, vor allem frühere Offiziere, Polizisten, Adlige, Besitzer und Führer anderer Parteien. Nicht die Schuld zählt, sondern die Klasse. Allein 1918 werden etwa 15.000 Menschen hingerichtet. Auch die Weißen, ihre Gegner, setzen auf Terror.",
+        "en": "The Bolsheviks have a secret police of their own, the Cheka. In the summer of 1918 its head in Petrograd is murdered, and shots are fired at Lenin. In September the government gives the Cheka a free hand. It arrests, takes hostages and shoots, chiefly former officers, policemen, nobles, property owners and leaders of other parties. It is not guilt that counts but class. In 1918 alone about 15,000 people are executed. The Whites, their opponents, use terror too."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 15000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Hingerichtete allein 1918, etwa",
+          "en": "Executed in 1918 alone, about"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "19180902-red terror-banner.jpg",
+        "caption": {
+          "de": "„Tod den Bürgern und ihren Helfern. Es lebe der Rote Terror“, steht auf dem Banner. Petrograd, September 1918",
+          "en": "“Death to the bourgeois and their helpers. Long live the Red Terror”, says the banner. Petrograd, September 1918"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Lenin attempt.jpg",
+        "caption": {
+          "de": "Der Anschlag auf Lenin, gemalt von Wladimir Ptschelin, 1927",
+          "en": "The attack on Lenin, painted by Vladimir Pchelin, 1927"
+        },
+        "credit": "Vladimir Pchelin",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

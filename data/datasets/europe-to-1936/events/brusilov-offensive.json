@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:brusilov-offensive",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Brussilow-Offensive",
+    "en": "The Brusilov Offensive"
+  },
+  "summary": {
+    "de": "Russlands größter Erfolg im Krieg kostet mehr als eine Million Mann.",
+    "en": "Russia’s greatest success of the war costs more than a million men."
+  },
+  "time": {
+    "start": "1916-06-04",
+    "end": "1916-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q221967",
+    "wikipedia": {
+      "en": "Brusilov offensive",
+      "de": "Brussilow-Offensive"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brusilov_offensive",
+      "title": "Wikipedia (en): Brusilov offensive",
+      "locator": "Introduction; Prelude"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/brussilow-offensive-1916",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Kriegsverlauf - Brussilow-Offensive 1916",
+      "locator": "Paragraphs beginning “Die drei Brussilow-Offensiven hatten zwar keine …”; “Die Entente wollte im Kriegsjahr 1916 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brusilov-offensive",
+      "title": "Encyclopedia.com: Brusilov Offensive",
+      "locator": "Paragraph beginning “In accordance with Allied negotiations at …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.32, 50.74],
+      "name": {
+        "de": "Luzk und Galizien",
+        "en": "Lutsk and Galicia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:austria-hungary",
+        "role": "defender"
+      },
+      {
+        "actor": "state:german-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um die Franzosen bei Verdun zu entlasten, greift Russland im Sommer 1916 auf 300 Kilometern Breite an. General Alexei Brussilow täuscht den Gegner mit falschen Funksprüchen und Attrappen von Geschützen. Die Armee Österreich-Ungarns bricht fast zusammen, sie verliert eine Million Mann, viele geben sich gefangen. Rumänien tritt daraufhin in den Krieg ein. Aber auch Russland verliert anderthalb Millionen Soldaten. Dieser Preis ist zu hoch. Im nächsten Winter stürzt der Zar.",
+        "en": "To relieve the French at Verdun, Russia attacks in the summer of 1916 on a front of 300 kilometres. General Alexei Brusilov deceives the enemy with false radio messages and dummy guns. The army of Austria-Hungary almost collapses; it loses a million men, many of whom give themselves up. Romania then enters the war. But Russia too loses one and a half million soldiers. This price is too high. The next winter the tsar falls."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 2850000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verluste aller Seiten, geschätzt",
+          "en": "Losses of all sides, estimated"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "В атаку! (1916).jpg",
+        "caption": {
+          "de": "Russische Soldaten beim Angriff, 1916",
+          "en": "Russian soldiers attacking, 1916"
+        },
+        "credit": "Sergey Korsakov",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

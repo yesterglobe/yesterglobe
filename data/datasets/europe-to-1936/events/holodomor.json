@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:holodomor",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Holodomor: Hunger in der Ukraine",
+    "en": "The Holodomor: famine in Ukraine"
+  },
+  "summary": {
+    "de": "Der Staat holt das letzte Korn. Millionen verhungern, und Moskau leugnet es.",
+    "en": "The state takes the last grain. Millions starve, and Moscow denies it."
+  },
+  "time": {
+    "start": "1932",
+    "end": "1933"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q165058",
+    "wikipedia": {
+      "en": "Holodomor",
+      "de": "Holodomor"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Holodomor",
+      "title": "Wikipedia (en): Holodomor",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CF%5CA%5CFamine6Genocideof1932hD73.htm",
+      "title": "Internet Encyclopedia of Ukraine: Famine-Genocide of 1932–3",
+      "locator": "Paragraphs beginning “The most important of the new …”; “Although grain-requisition targets (see Grain procurement) …”; “Famine-Genocide of 1932–3 (Голодомор; Holodomor). The …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/famine-1932-1933",
+      "title": "Encyclopedia.com: Famine of 1932–1933",
+      "locator": "Paragraphs beginning “The authorities repeatedly reduced procurement quotas …”; “The regime allocated much more food …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.2304, 49.9935],
+      "name": {
+        "de": "Charkiw und die ganze Ukraine",
+        "en": "Kharkiv and all of Ukraine"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Ukraine liefert der Sowjetunion so viel Getreide wie mehrere andere Gebiete zusammen. 1932 ist die Ernte klein, doch Stalin verlangt weiter Getreide. Wer auf dem Feld Ähren aufsammelt, dem droht der Tod. Hungernde dürfen ihre Dörfer nicht verlassen. Etwa 3,5 bis 5 Millionen Ukrainer sterben. Hilfe aus dem Ausland lehnt die Regierung ab, es gebe keine Hungersnot. Bis 1987 darf niemand darüber sprechen. Die Ukraine und viele andere Staaten nennen es Völkermord. Forscher streiten, ob Stalin die Ukrainer als Volk treffen wollte.",
+        "en": "Ukraine supplies the Soviet Union with as much grain as several other regions together. In 1932 the harvest is small, but Stalin goes on demanding grain. Those who gather ears of grain in the fields face death. The starving may not leave their villages. About 3.5 to 5 million Ukrainians die. The government refuses help from abroad; there is no famine, it says. Until 1987 nobody may speak about it. Ukraine and many other states call it genocide. Scholars argue over whether Stalin meant to strike the Ukrainians as a people."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 3500000,
+        "high": 5000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verhungerte in der Ukraine",
+          "en": "People starved to death in Ukraine"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "HolodomorKharkiv 1933 Wienerberger.jpg",
+        "caption": {
+          "de": "Verhungernde auf einer Straße in Charkiw, 1933. Foto von Alexander Wienerberger",
+          "en": "Starving people in a street in Kharkiv, 1933. Photo by Alexander Wienerberger"
+        },
+        "credit": "Alexander Wienerberger",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

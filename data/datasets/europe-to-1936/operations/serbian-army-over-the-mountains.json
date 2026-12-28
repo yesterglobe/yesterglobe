@@ -1,0 +1,180 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:serbian-army-over-the-mountains",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die serbische Armee zieht über die Berge",
+    "en": "The Serbian army crosses the mountains"
+  },
+  "summary": {
+    "de": "Soldaten, Gefangene und Familien gehen im Schnee über die Pässe. Schiffe bringen die Überlebenden nach Korfu.",
+    "en": "Soldiers, prisoners and families cross the passes in the snow. Ships take the survivors to Corfu."
+  },
+  "time": {
+    "start": "1915-11-25",
+    "end": "1916-02~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+      "title": "Wikipedia (en): Great Retreat (Serbia)",
+      "locator": "The northern route; Introduction; Order of retreat, 25 November"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yugoslavia",
+      "title": "Encyclopedia.com: Yugoslavia",
+      "locator": "Paragraph beginning “Serbia's war aims included a territorial …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:serbia",
+      "means": "army",
+      "path": [
+        {
+          "t": "1915-11-25",
+          "at": [20.87, 42.89],
+          "place": "Kosovo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-12-07",
+          "at": [20.29, 42.66],
+          "place": "Peć, heute Peja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ]
+        },
+        {
+          "t": "1915-12-09",
+          "at": [20.17, 42.84],
+          "place": "Rožaje",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1915-12-11",
+          "at": [19.79, 42.73],
+          "place": "Andrijevica",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1915-12-13",
+          "at": [19.26, 42.44],
+          "place": "Podgorica",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1915-12-15",
+          "at": [19.51, 42.07],
+          "place": "Shkodra",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ]
+        },
+        {
+          "t": "1916-01-05",
+          "at": [19.44, 41.32],
+          "place": "Durrës",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The central route"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1916-01-25",
+          "at": [19.1, 40.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1916-02-01",
+          "at": [19.92, 39.62],
+          "place": "Korfu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Retreat_(Serbia)",
+              "title": "Wikipedia (en): Great Retreat (Serbia)",
+              "locator": "The northern route; Introduction; Order of retreat, 25 November"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:serbian-retreat-1915"
+      }
+    ]
+  }
+}

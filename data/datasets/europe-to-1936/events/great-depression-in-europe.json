@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-depression-in-europe",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Weltwirtschaftskrise erreicht Europa",
+    "en": "The Great Depression reaches Europe"
+  },
+  "summary": {
+    "de": "In Wien bricht die größte Bank zusammen. In Deutschland sind sechs Millionen ohne Arbeit.",
+    "en": "In Vienna the largest bank collapses. In Germany six million are out of work."
+  },
+  "time": {
+    "start": "1931",
+    "end": "1933"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Creditanstalt",
+      "title": "Wikipedia (en): Creditanstalt",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Depression",
+      "title": "Wikipedia (en): Great Depression",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.citeco.fr/10000-years-history-economics/industrial-revolutions/bankruptcy-of-the-creditanstalt-first-bank-in-austria",
+      "title": "Citéco: 10000 years of economy - Bankruptcy of the Creditanstalt, first bank in Austria",
+      "locator": "Paragraphs beginning “The Great Depression of 1929 in …”; “Panic at the Savings Bank of …”"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/industrie-und-wirtschaft/weltwirtschaftskrise",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Weimarer Republik - Industrie und Wirtschaft - Weltwirtschaftskrise",
+      "locator": "Paragraphs beginning “Firmenzusammenbrüche, Bankenschließungen und Massenarbeitslosigkeit waren die …”; “Die allgemeine Katastrophenstimmung veränderte zunehmend die …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.364, 48.212],
+      "name": {
+        "de": "Wien",
+        "en": "Vienna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-austrian-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "state:weimar-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1929 ist die Börse in New York zusammengebrochen. Europa hängt am Geld aus Amerika, nun wird es abgezogen. 1931 geht in Wien die Creditanstalt pleite, die größte Bank Österreichs. Danach stürmen auch in Berlin die Menschen die Sparkassen. Fabriken schließen. In Deutschland steigt die Zahl der Arbeitslosen von 1,3 auf über sechs Millionen, die Einkommen sinken um ein Drittel. Bei den Wahlen gewinnen die Nationalsozialisten und auch die Kommunisten.",
+        "en": "In 1929 the stock market in New York crashed. Europe depends on money from America, and now it is withdrawn. In 1931 the Creditanstalt in Vienna, Austria’s largest bank, goes bankrupt. After that people storm the savings banks in Berlin too. Factories close. In Germany the number of unemployed rises from 1.3 to more than six million; incomes fall by a third. At the elections the Nazis gain votes, and so do the Communists."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 102-11008, Hamburg, Arbeitslose Hafenarbeiter im Hafenviertel.jpg",
+        "caption": {
+          "de": "Arbeitslose im Hafen von Hamburg, Januar 1931",
+          "en": "Unemployed people in the port of Hamburg, January 1931"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Agence Mondial 1932 - Soupe populaire offerte aux chômeurs en 1932 2.jpg",
+        "caption": {
+          "de": "Suppe für Arbeitslose in Frankreich, 1932",
+          "en": "Soup for unemployed people in France, 1932"
+        },
+        "credit": "Agence de presse Mondial Photo-Presse",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

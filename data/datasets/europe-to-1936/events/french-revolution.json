@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:french-revolution",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Französische Revolution",
+    "en": "The French Revolution"
+  },
+  "summary": {
+    "de": "Aus Untertanen werden Bürger. Aus der Freiheit wird Terror, und am Ende steht ein General.",
+    "en": "Subjects become citizens. Freedom turns into terror, and at the end stands a general."
+  },
+  "time": {
+    "start": "1789-05-05",
+    "end": "1799-11-09"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6534",
+    "wikipedia": {
+      "en": "French Revolution",
+      "de": "Französische Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/French_Revolution",
+      "title": "Wikipedia (en): French Revolution",
+      "locator": "Introduction; Causes; Financial and political crisis"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/french-history/french-revolution",
+      "title": "Encyclopedia.com: French Revolution",
+      "locator": "Paragraphs beginning “Later, on 27 August, the National …”; “The Directory's military ambitions were increasingly …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.1204, 48.8049],
+      "name": {
+        "de": "Versailles",
+        "en": "Versailles"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "participant"
+      },
+      {
+        "actor": "state:french-first-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Frankreich ist hoch verschuldet, zwei schlechte Ernten haben das Brot teuer gemacht. Der König ruft im Mai 1789 die Generalstände zusammen, zum ersten Mal seit 1614. Die Vertreter des dritten Standes erklären sich zur Nationalversammlung. Nach dem Sturm auf die Bastille fallen die Vorrechte von Adel und Kirche, und alle sollen vor dem Gesetz gleich sein. Doch dann beginnt der Krieg mit den Nachbarn. Frankreich wird Republik, der König wird hingerichtet. In der Schreckensherrschaft werden etwa 16.000 Menschen verurteilt und hingerichtet. 1799 übernimmt General Napoleon Bonaparte die Macht.",
+        "en": "France is deep in debt, and two bad harvests have made bread expensive. In May 1789 the king summons the Estates General, for the first time since 1614. The representatives of the Third Estate declare themselves a National Assembly. After the storming of the Bastille the privileges of nobility and Church fall, and all are to be equal before the law. But then war with the neighbours begins. France becomes a republic, and the king is executed. In the Reign of Terror about 16,000 people are sentenced and executed. In 1799 General Napoleon Bonaparte takes power."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Federation.jpg",
+        "caption": {
+          "de": "Das Fest der Föderation auf dem Marsfeld in Paris, 14. Juli 1790. Stich von Isidore Helman nach Charles Monnet",
+          "en": "The Festival of the Federation on the Champ de Mars in Paris, 14 July 1790. Engraving by Isidore Helman after Charles Monnet"
+        },
+        "credit": "Isidore Stanislas Helman, Charles Monnet",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "L'Ami du peuple 1.jpg",
+        "caption": {
+          "de": "Eine Ausgabe von Marats Zeitung „Der Freund des Volkes“, befleckt mit seinem Blut",
+          "en": "An issue of Marat’s newspaper “The Friend of the People”, stained with his blood"
+        },
+        "credit": "Jean-Paul Marat",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
