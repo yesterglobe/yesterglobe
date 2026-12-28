@@ -236,6 +236,7 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'asia:thich-quang-duc': ['de', 'en'],
   'asia:turkish-guest-workers': ['de', 'en'],
   'asia:uae': ['de', 'en'],
+  'asia:untac': ['de'],
   'asia:xiaogang': ['en'],
   'americas:andersonville': ['de'],
   'americas:air-traffic-controllers-strike': ['en'],
