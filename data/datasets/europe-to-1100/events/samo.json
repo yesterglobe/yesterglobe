@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:samo",
+  "kind": "event.politics",
+  "title": {
+    "de": "Ein Kaufmann wird König der Slawen",
+    "en": "A merchant becomes king of the Slavs"
+  },
+  "summary": {
+    "de": "Slawen erheben sich gegen die Awaren. Der Franke Samo hilft ihnen und regiert danach 35 Jahre lang.",
+    "en": "Slavs rise up against the Avars. The Frank Samo helps them and then rules for 35 years."
+  },
+  "time": {
+    "start": "0623~",
+    "end": "0658~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q295168",
+    "wikipedia": {
+      "en": "Samo",
+      "de": "Samo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Samo",
+      "title": "Wikipedia (en): Samo",
+      "locator": "Introduction; Prelude"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/02612b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Bohemia",
+      "locator": "Paragraph beginning “Bohemia (home of the Boii) owes …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.6, 48.9],
+      "name": {
+        "de": "Mähren, genaue Lage unbekannt",
+        "en": "Moravia, exact place unknown"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:slavs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:avar-khaganate",
+        "role": "defender"
+      },
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Samo kommt mit einer Handelskarawane zu den Slawen. Als sie gegen ihre awarischen Herren kämpfen, kämpft er mit, und sie wählen ihn zum König. Es ist das erste Reich der Slawen, von dem wir wissen. 631 greift ihn der Frankenkönig Dagobert an und verliert nach drei Tagen vor der Burg Wogastisburg. Bis heute weiß niemand, wo sie lag. Der Chronist Fredegar erzählt, Samo habe zwölf slawische Frauen gehabt und 37 Kinder. Mit seinem Tod zerfällt das Reich.",
+        "en": "Samo comes to the Slavs with a trading caravan. When they fight against their Avar lords, he fights with them, and they choose him as king. It is the first realm of the Slavs that we know of. In 631 the Frankish king Dagobert attacks him and loses after three days before the fort of Wogastisburg. To this day nobody knows where it was. The chronicler Fredegar says that Samo had twelve Slavic wives and 37 children. With his death the realm falls apart."
+      }
+    }
+  }
+}

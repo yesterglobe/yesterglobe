@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lechfeld",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht auf dem Lechfeld",
+    "en": "The Battle of Lechfeld"
+  },
+  "summary": {
+    "de": "König Otto besiegt die ungarischen Reiter vor Augsburg. Nach sechzig Jahren enden die Überfälle.",
+    "en": "King Otto defeats the Hungarian horsemen outside Augsburg. After sixty years the raids end."
+  },
+  "time": {
+    "start": "0955-08-10",
+    "end": "0955-08-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q273069",
+    "wikipedia": {
+      "en": "Battle of Lechfeld",
+      "de": "Schlacht auf dem Lechfeld"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lechfeld",
+      "title": "Wikipedia (en): Battle of Lechfeld",
+      "locator": "Introduction; Historical sources"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/07547a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Hungary",
+      "locator": "Paragraph beginning “The Magyars settled in the neighbourhood …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11354a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Otto I (The Great)",
+      "locator": "Paragraph beginning “The apparently united realm now reverted …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.9, 48.3],
+      "name": {
+        "de": "Lechfeld bei Augsburg",
+        "en": "Lechfeld near Augsburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:east-francia",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:magyars",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Tausende Reiter belagern Augsburg. Bischof Ulrich hält die Stadt, bis Ottos Heer aus Franken, Bayern, Schwaben und Böhmen da ist. Die Ungarn überfallen es von hinten, halten aber an, um den Tross zu plündern. Das rettet die Deutschen. Auf der Flucht lässt Regen die Flüsse steigen. Die ungarischen Anführer werden gehängt. In den nächsten fünfzig Jahren werden aus Plünderern Bauern und Christen. Otto rufen seine Krieger zum Kaiser aus.",
+        "en": "Thousands of horsemen besiege Augsburg. Bishop Ulrich holds the city until Otto’s army of Franks, Bavarians, Swabians and Bohemians is there. The Hungarians attack it from behind but stop to plunder the baggage. That saves the Germans. During the flight rain makes the rivers rise. The Hungarian leaders are hanged. In the next fifty years raiders become farmers and Christians. Otto is hailed as emperor by his warriors."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lechfeld1457.jpg",
+        "caption": {
+          "de": "Die Schlacht in einer Augsburger Handschrift von 1457",
+          "en": "The battle in a manuscript of 1457"
+        },
+        "credit": "Hektor Mülich [ 1 ] (d. 1490)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

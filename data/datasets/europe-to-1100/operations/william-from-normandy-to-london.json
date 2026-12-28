@@ -1,0 +1,166 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:william-from-normandy-to-london",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Wilhelm erobert England",
+    "en": "William conquers England"
+  },
+  "summary": {
+    "de": "Wochenlang wartet seine Flotte auf Wind. Zwischen Landung und Krönung liegen dann nur drei Monate.",
+    "en": "For weeks his fleet waits for wind. Then only three months lie between the landing and the coronation."
+  },
+  "time": {
+    "start": "1066-08-12",
+    "end": "1066-12-25"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+      "title": "Wikipedia (en): Battle of Hastings",
+      "locator": "William's preparations and landing; Introduction; Aftermath"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
+      "title": "English Heritage: History of Battle Abbey and Battlefield",
+      "locator": "Paragraphs beginning “The Battle of Hastings was exceptionally …”; “Norman knights on horseback attempt to …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:normandy",
+      "means": "army",
+      "path": [
+        {
+          "t": "1066-08-12",
+          "at": [-0.09, 49.29],
+          "place": "Küste der Normandie",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1066-09-27",
+          "at": [1.63, 50.18],
+          "place": "Saint-Valery",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-09-28",
+          "at": [0.335, 50.82],
+          "place": "Pevensey",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1066-10-14",
+          "at": [0.4875, 50.91],
+          "place": "Bei Hastings",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1066-10-25",
+          "at": [1.31, 51.13],
+          "place": "Dover",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-11-15",
+          "at": [-0.09, 51.49],
+          "place": "Southwark",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-12-01",
+          "at": [-1.12, 51.6],
+          "place": "Wallingford",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-12-25",
+          "at": [-0.13, 51.5],
+          "place": "Westminster",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "William's preparations and landing; Introduction; Aftermath"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:hastings"
+      }
+    ]
+  }
+}

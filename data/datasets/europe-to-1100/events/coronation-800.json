@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:coronation-800",
+  "kind": "event.politics",
+  "title": {
+    "de": "Karl wird Kaiser",
+    "en": "Charlemagne becomes emperor"
+  },
+  "summary": {
+    "de": "Am Weihnachtstag setzt der Papst dem Frankenkönig in Rom eine Krone auf. Im Westen gibt es wieder einen Kaiser.",
+    "en": "On Christmas Day in Rome the pope places a crown on the head of the Frankish king. The West has an emperor again."
+  },
+  "time": "0800-12-25",
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/48870/pg48870-images.html",
+      "title": "Project Gutenberg: Early Lives of Charlemagne",
+      "locator": "Paragraph beginning “28. But such were not the …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/09157b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Pope St. Leo III",
+      "locator": "Paragraph beginning “Prompted by jealousy or ambition, or …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pope_Leo_III",
+      "title": "Wikipedia (en): Pope Leo III",
+      "locator": "Attack on Leo in 799"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Holy_Roman_Emperor",
+      "title": "Wikipedia (en): Holy Roman Emperor",
+      "locator": "Introduction; Title"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4534, 41.9022],
+      "name": {
+        "de": "Petersdom, Rom",
+        "en": "St Peter’s, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Jahr zuvor haben Gegner Papst Leo III. überfallen und wollten ihm Augen und Zunge herausreißen. Er flieht zu Karl nach Paderborn, der bringt ihn nach Rom zurück. Als Karl zu Weihnachten vom Gebet aufsteht, krönt ihn Leo, und das Volk jubelt. Karl soll gesagt haben, er wäre nicht in die Kirche gegangen, hätte er das gewusst. In Konstantinopel ist man empört, denn dort regieren die Kaiser seit jeher. Erst 1806 legt der letzte Nachfolger die Krone nieder.",
+        "en": "The year before, enemies attacked Pope Leo III and tried to tear out his eyes and tongue. He flees to Charlemagne in Paderborn, who brings him back to Rome. When Charlemagne rises from prayer at Christmas, Leo crowns him, and the people cheer. Charlemagne is said to have said that he would not have entered the church had he known. In Constantinople people are outraged, for emperors have always ruled there. Only in 1806 does the last successor lay down the crown."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pope Leo III portrait – Triclinium Leoninum.jpg",
+        "caption": {
+          "de": "Papst Leo III. auf einem Mosaik im Lateran, aus den Jahren vor der Krönung, später stark erneuert",
+          "en": "Pope Leo III in a mosaic in the Lateran, from the years before the coronation, later much restored"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

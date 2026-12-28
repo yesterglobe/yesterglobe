@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:goths-to-italy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Theoderichs Goten ziehen nach Italien",
+    "en": "Theodoric’s Goths move to Italy"
+  },
+  "summary": {
+    "de": "Ein ganzes Volk bricht im Herbst auf, mit Wagen, Frauen und Kindern. Fünf Jahre später gehört ihm Italien.",
+    "en": "A whole people sets out in autumn, with wagons, women and children. Five years later it holds Italy."
+  },
+  "time": {
+    "start": "0488",
+    "end": "0493-03-05"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+      "title": "Wikipedia (en): Theodoric the Great",
+      "locator": "Reign"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/odoacer",
+      "title": "Encyclopedia.com: Odoacer",
+      "locator": "Paragraphs beginning “Theodoric remained the major threat. In …”; “The Germanic chieftain Odoacer (433-493), by …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:goths",
+      "means": "army",
+      "path": [
+        {
+          "t": "0488-10",
+          "at": [25.4, 43.6],
+          "place": "An der unteren Donau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+              "title": "Wikipedia (en): Theodoric the Great",
+              "locator": "Reign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0489-08",
+          "at": [19.61, 44.98],
+          "place": "Sirmium",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+              "title": "Wikipedia (en): Theodoric the Great",
+              "locator": "Reign"
+            }
+          ]
+        },
+        {
+          "t": "0489-08-28",
+          "at": [13.5, 45.85],
+          "place": "Am Isonzo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+              "title": "Wikipedia (en): Theodoric the Great",
+              "locator": "Reign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0489-09-30",
+          "at": [10.99, 45.44],
+          "place": "Verona",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+              "title": "Wikipedia (en): Theodoric the Great",
+              "locator": "Reign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0493-03-05",
+          "at": [12.2, 44.42],
+          "place": "Ravenna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+              "title": "Wikipedia (en): Theodoric the Great",
+              "locator": "Reign"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:theodoric"
+      }
+    ]
+  }
+}

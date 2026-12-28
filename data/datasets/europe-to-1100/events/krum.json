@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:krum",
+  "kind": "event.battle",
+  "title": {
+    "de": "Khan Krum und der Schädel des Kaisers",
+    "en": "Khan Krum and the emperor’s skull"
+  },
+  "summary": {
+    "de": "Kaiser Nikephoros verbrennt die Hauptstadt der Bulgaren. Auf dem Rückweg sitzt sein Heer im Gebirge in der Falle.",
+    "en": "Emperor Nikephoros burns the capital of the Bulgars. On the way back his army is trapped in the mountains."
+  },
+  "time": "0811-07-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q403416",
+    "wikipedia": {
+      "en": "Battle of Pliska",
+      "de": "Schlacht am Warbizapass"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Pliska",
+      "title": "Wikipedia (en): Battle of Pliska",
+      "locator": "Introduction; Sack of Pliska; Initial campaigns"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Krum",
+      "title": "Wikipedia (en): Krum",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.medievalists.net/2024/10/grisly-power-plays-did-medieval-rulers-drink-from-enemy-skulls/",
+      "title": "Medievalists.net: Grisly Power Plays: Did Medieval Rulers Drink from Enemy Skulls?",
+      "locator": "Paragraph beginning “Krum, Khan of the Bulgars (811 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.6, 42.95],
+      "name": {
+        "de": "Pass im Balkangebirge, vermutlich Warbiza",
+        "en": "Pass in the Balkan Mountains, probably Varbitsa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-bulgarian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Krum hat um Frieden gebeten, der Kaiser lehnt ab, plündert Pliska und lässt auch kleine Kinder töten. Unterdessen sperren die Bulgaren die Pässe mit Holzwänden. In der Nacht greifen sie an. Nikephoros fällt, als erster Kaiser seit der Niederlage von Adrianopel 378 in einer Schlacht. Krum lässt den Schädel mit Silber fassen und trinkt daraus, berichten die Chronisten. Später gibt er den Bulgaren geschriebene Gesetze. Kurz vor einem Angriff auf Konstantinopel stirbt er 814.",
+        "en": "Krum has asked for peace; the emperor refuses, plunders Pliska and has even small children killed. Meanwhile the Bulgars block the passes with wooden walls. At night they attack. Nikephoros falls, the first emperor to die in battle since the defeat at Adrianople in 378. Krum has the skull set in silver and drinks from it, the chroniclers report. Later he gives the Bulgarians written laws. Shortly before an attack on Constantinople he dies in 814."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "52-manasses-chronicle.jpg",
+        "caption": {
+          "de": "Krums Heer verfolgt die Byzantiner, Buchmalerei des 14. Jahrhunderts",
+          "en": "Krum’s army chases the Byzantines, 14th-century book painting"
+        },
+        "credit": "Original: Constantine Manasses",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

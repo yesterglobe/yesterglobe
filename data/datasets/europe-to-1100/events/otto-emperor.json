@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:otto-emperor",
+  "kind": "event.politics",
+  "title": {
+    "de": "Otto der Große wird Kaiser",
+    "en": "Otto the Great becomes emperor"
+  },
+  "summary": {
+    "de": "Der Papst krönt den deutschen König in Rom. Aus dem Osten des Frankenreichs wird das Heilige Römische Reich.",
+    "en": "The pope crowns the German king in Rome. The eastern half of the Frankish empire turns into the Holy Roman Empire."
+  },
+  "time": "0962-02-02",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Otto_the_Great",
+      "title": "Wikipedia (en): Otto the Great",
+      "locator": "Introduction; Disputed Italian throne; Rise of the Ottonians; France"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11354a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Otto I (The Great)",
+      "locator": "Paragraphs beginning “The Ottonian system, a close alliance …”; “The apparently united realm now reverted …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/08426b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Pope John XII",
+      "locator": "Paragraph beginning “The younger Alberic, after the downfall …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4534, 41.9022],
+      "name": {
+        "de": "Petersdom, Rom",
+        "en": "St Peter’s, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Otto hat die Ungarn geschlagen und durch seine Frau Adelheid Anspruch auf Italien. Papst Johannes XII., Mitte zwanzig, braucht Schutz vor einem Nachbarn und bereut es bald. Schon im nächsten Jahr setzt Otto ihn ab. Kaiser und Papst werden nun dreihundert Jahre lang streiten, wer über wem steht. Deutsche Könige ziehen immer wieder über die Alpen. Otto stützt sich auf Bischöfe, denn die vererben ihr Amt nicht an Söhne. Das Reich besteht bis 1806.",
+        "en": "Otto has beaten the Hungarians and through his wife Adelaide has a claim to Italy. Pope John XII, in his mid-twenties, needs protection from a neighbour and soon regrets it. The very next year Otto deposes him. For three hundred years emperor and pope will now quarrel over who stands above whom. German kings cross the Alps again and again. Otto relies on bishops, for they do not hand their office down to sons. The empire lasts until 1806."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Siegel Otto I Posse.JPG",
+        "caption": {
+          "de": "Siegel Ottos I., Abbildung von 1913",
+          "en": "Seal of Otto I, illustration of 1913"
+        },
+        "credit": "Otto Posse",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Christ Magdeburg Cathedral Met 41.100.157.jpg",
+        "caption": {
+          "de": "Otto I. gibt Christus das Modell einer Kirche, Elfenbein aus dem Magdeburger Dom",
+          "en": "Otto I gives Christ the model of a church, ivory from Magdeburg Cathedral"
+        },
+        "credit": "Marie-Lan Nguyen",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

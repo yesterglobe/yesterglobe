@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:verden",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Blutgericht von Verden",
+    "en": "The massacre of Verden"
+  },
+  "summary": {
+    "de": "Karl lässt an einem Tag 4.500 gefangene Sachsen enthaupten. So steht es in den Annalen seines eigenen Hofes.",
+    "en": "Charlemagne has 4,500 captured Saxons beheaded in one day. So say the annals of his own court."
+  },
+  "time": "0782-10",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q820211",
+    "wikipedia": {
+      "en": "Massacre of Verden",
+      "de": "Blutgericht von Verden"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_of_Verden",
+      "title": "Wikipedia (en): Massacre of Verden",
+      "locator": "Introduction; Legacy"
+    },
+    {
+      "url": "https://www.medievalists.net/2023/07/charlemagne-mass-murderer/",
+      "title": "Medievalists.net: Was Charlemagne a Mass Murderer?",
+      "locator": "Paragraph beginning “This entry for the year 782 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.235, 52.922],
+      "name": {
+        "de": "Verden an der Aller",
+        "en": "Verden an der Aller"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:saxons",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sachsen unter Widukind haben ein fränkisches Heer am Süntel vernichtet. Karl eilt herbei und verlangt die Auslieferung der Beteiligten. Sächsische Adlige liefern sie ihm aus, nur Widukind ist zu den Dänen geflohen. Die Gefangenen werden getötet. Der Krieg geht noch über zwanzig Jahre weiter. Ob es wirklich 4.500 waren, bezweifeln manche Historiker, die Tat selbst bestreitet kaum jemand. Die Nationalsozialisten bauten hier 1935 den „Sachsenhain“ und benutzten die Toten für ihre Propaganda.",
+        "en": "Saxons under Widukind have destroyed a Frankish army at the Süntel. Charlemagne hurries there and demands that those involved be handed over. Saxon nobles hand them over; only Widukind has fled to the Danes. The prisoners are killed. The war goes on for more than twenty years. Some historians doubt that there were really 4,500; hardly anyone disputes the deed itself. In 1935 the Nazis built the “Sachsenhain” here and used the dead for their propaganda."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sachsenhain Halsmühlen.jpg",
+        "caption": {
+          "de": "Der Sachsenhain bei Verden, 2008. Die Nationalsozialisten legten ihn mit 4.500 Steinen an",
+          "en": "The Sachsenhain near Verden, 2008. The Nazis laid it out with 4,500 stones"
+        },
+        "credit": "Gestaltenohneverstand",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 4500,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zahl der Reichsannalen. Manche Historiker halten sie für übertrieben.",
+          "en": "Figure of the Royal Frankish Annals. Some historians think it exaggerated."
+        }
+      }
+    ]
+  }
+}

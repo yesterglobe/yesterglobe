@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:knights",
+  "kind": "event.society",
+  "title": {
+    "de": "Aus Reitern werden Ritter",
+    "en": "Horsemen become knights"
+  },
+  "summary": {
+    "de": "Ein Mann mit Pferd, Lanze und Rüstung ist teuer. Für seinen Dienst bekommt er Land und schwört Treue.",
+    "en": "A man with horse, lance and armour is expensive. In return for his service he gets land and swears loyalty."
+  },
+  "time": "1000~",
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Knight",
+      "title": "Wikipedia (en): Knight",
+      "locator": "Etymology"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/ancient-history-middle-ages-and-feudalism/feudalism",
+      "title": "Encyclopedia.com: Feudalism",
+      "locator": "Paragraph beginning “The feudal contract In the manorial …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/03691a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Chivalry",
+      "locator": "Paragraphs beginning “No knight was thought to be …”; “The career of a knight was …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.35, 47.6],
+      "name": {
+        "de": "Anjou, an der Loire",
+        "en": "Anjou, on the Loire"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Er legt seine Hände in die Hände seines Herrn und schwört Treue. Der Herr küsst ihn und gibt ihm ein Lehen: Land und die Bauern, die darauf arbeiten. So hat jeder jemanden über sich, bis hinauf zum König. Schon als Junge kommt er an einen fremden Hof und lernt reiten und kämpfen. Später braucht er drei Pferde und mehrere Helfer. Das englische „knight“ und das deutsche „Knecht“ waren einmal dasselbe Wort. Edel klingt es erst später.",
+        "en": "He places his hands in the hands of his lord and swears loyalty. The lord kisses him and gives him a fief, land with the people who work it. So everyone has someone above him, up to the king. As a boy he is sent to another court to learn riding and fighting. Later he needs three horses and several helpers. The English word “knight” and the German “Knecht”, servant, were once the same. It sounds noble only later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Codex Manesse (Herzog) von Anhalt.jpg",
+        "caption": {
+          "de": "Ritter im Kampf, Codex Manesse, um 1305 bis 1315",
+          "en": "Knights in combat, Codex Manesse, about 1305 to 1315"
+        },
+        "credit": "Meister des Codex Manesse",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

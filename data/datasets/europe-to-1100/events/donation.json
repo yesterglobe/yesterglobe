@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:donation",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der Papst bekommt einen Staat",
+    "en": "The pope gets a state"
+  },
+  "summary": {
+    "de": "Pippin schenkt dem Papst Land, das er den Langobarden abgenommen hat. Dazu taucht eine Urkunde auf, die eine Fälschung ist.",
+    "en": "Pepin gives the pope land he has taken from the Lombards. And a charter turns up that is a forgery."
+  },
+  "time": "0756",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q973573",
+    "wikipedia": {
+      "en": "Donation of Pepin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Donation_of_Constantine",
+      "title": "Wikipedia (en): Donation of Constantine",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/05118a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Donation of Constantine",
+      "locator": "Paragraph beginning “This document is without doubt a …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11662b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Pepin the Short",
+      "locator": "Paragraph beginning “When Stephen II performed the ceremony …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pepin_the_Short",
+      "title": "Wikipedia (en): Pepin the Short",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4534, 41.9],
+      "name": {
+        "de": "Rom",
+        "en": "Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-the-lombards",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Langobarden haben Ravenna erobert und bedrohen Rom. Zweimal zieht Pippin über die Alpen. Er zwingt sie, die Städte herauszugeben, und legt die Schlüssel am Grab des Petrus nieder. So entsteht der Kirchenstaat, er besteht bis 1870. In diesen Jahrzehnten entsteht auch ein Schriftstück: Schon Kaiser Konstantin habe dem Papst Rom und den ganzen Westen geschenkt. Jahrhundertelang berufen sich Päpste darauf. Erst 1440 beweist Lorenzo Valla an der Sprache, dass es gefälscht ist.",
+        "en": "The Lombards have conquered Ravenna and threaten Rome. Twice Pepin crosses the Alps. He forces them to hand over the cities and lays the keys on the tomb of Peter. So the Papal States come into being; they last until 1870. In these decades a document is also written: Emperor Constantine himself, it says, had given the pope Rome and the whole West. For centuries popes appeal to it. Only in 1440 does Lorenzo Valla prove from its language that it is forged."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sylvester I and Constantine.jpg",
+        "caption": {
+          "de": "Konstantin gibt dem Papst die Krone: So stellte man die Fälschung 1247 in Rom dar",
+          "en": "Constantine gives the pope the crown: how the forgery was shown in Rome in 1247"
+        },
+        "credit": "Unknown medieval artist in Rome",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

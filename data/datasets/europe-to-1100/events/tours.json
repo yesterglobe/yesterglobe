@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:tours",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht von Tours und Poitiers",
+    "en": "The Battle of Tours and Poitiers"
+  },
+  "summary": {
+    "de": "Karl Martell hält ein Heer aus Spanien auf. Ob das Europas Schicksal entschied, ist umstritten. Seine Familie machte es mächtig.",
+    "en": "Charles Martel stops an army from Spain. Whether it decided Europe’s fate is disputed. It made his family powerful."
+  },
+  "time": "0732-10-10~",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q173077",
+    "wikipedia": {
+      "en": "Battle of Tours",
+      "de": "Schlacht von Tours und Poitiers"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Tours",
+      "title": "Wikipedia (en): Battle of Tours",
+      "locator": "Introduction; Background; Umayyad conquests from Hispania; Umayyad advance towards the Loire"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/french-history-biographies/charles-martel",
+      "title": "Encyclopedia.com: Charles Martel",
+      "locator": "Paragraph beginning “In October 732 Charles won a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.5, 46.8],
+      "name": {
+        "de": "Zwischen Tours und Poitiers",
+        "en": "Between Tours and Poitiers"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:umayyad-caliphate",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Statthalter von al-Andalus, Abd ar-Rahman al-Ghafiqi, plündert Bordeaux und zieht nach Norden, wo die reiche Kirche des heiligen Martin lockt. Eine Woche lang stehen sich die Heere gegenüber. Die Franken kämpfen zu Fuß, die Angreifer zu Pferd. Der Statthalter fällt, in der Nacht zieht sein Heer ab. Wo genau das war, weiß niemand. Überfälle gibt es noch jahrzehntelang. Manche sehen hier die Rettung des Christentums, andere nur einen großen Raubzug, der scheiterte.",
+        "en": "The governor of al-Andalus, Abd al-Rahman al-Ghafiqi, plunders Bordeaux and moves north, where the rich church of Saint Martin beckons. For a week the armies face each other. The Franks fight on foot, the attackers on horseback. The governor falls, and at night his army withdraws. Nobody knows exactly where it was. Raids continue for decades. Some see the rescue of Christianity here, others only a great raid that failed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Charles Martel at Battle of Tours, Great Chronicles of France (27686528435).jpg",
+        "caption": {
+          "de": "Karl Martell in der Schlacht, Buchmalerei aus den Großen Chroniken von Frankreich",
+          "en": "Charles Martel in the battle, from the Great Chronicles of France"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

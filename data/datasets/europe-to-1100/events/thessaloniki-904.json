@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:thessaloniki-904",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Thessaloniki wird geplündert",
+    "en": "Thessaloniki is sacked"
+  },
+  "summary": {
+    "de": "Eine arabische Flotte überrascht die zweite Stadt des Reichs. 22.000 junge Menschen werden auf die Schiffe getrieben und verkauft.",
+    "en": "An Arab fleet surprises the second city of the empire. 22,000 young people are driven onto the ships and sold."
+  },
+  "time": {
+    "start": "0904-07-29",
+    "end": "0904-08"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1109261",
+    "wikipedia": {
+      "en": "Sack of Thessalonica (904)",
+      "de": "Plünderung von Thessalonike (904)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Thessalonica_(904)",
+      "title": "Wikipedia (en): Sack of Thessalonica (904)",
+      "locator": "Aftermath; Battle and the sack"
+    },
+    {
+      "url": "https://www.medievalists.net/2022/12/sack-thessaloniki/",
+      "title": "Medievalists.net: The Sack of Thessaloniki in 904",
+      "locator": "Paragraphs beginning “The Thessalonians spent the next several …”; “Much of our understanding of what …”; “Kaminiates, along with his father, brothers …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.944, 40.64],
+      "name": {
+        "de": "Thessaloniki",
+        "en": "Thessaloniki"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:abbasid-caliphate",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Leo von Tripolis ist Grieche, als Junge wurde er verschleppt, jetzt führt er die Schiffe des Kalifen. Auf der Landseite sind die Mauern stark, zum Hafen hin niedrig. Man will noch Steine aus alten Gräbern im Wasser versenken, damit sie die Schiffe aufreißen. Wenige Tage später sind die Angreifer in der Stadt. Der Priester Johannes Kaminiates rettet sein Leben, weil er ein Versteck mit Gold verrät. Er wird selbst verschleppt und schreibt auf, was er gesehen hat: Junge und Schöne kommen auf den Markt, getrennt von ihren Eltern.",
+        "en": "Leo of Tripoli is a Greek who was carried off as a boy; now he leads the caliph’s ships. On the land side the walls are strong, towards the harbour they are low. People try to sink stones from old tombs in the water to tear open the ships. A few days later the attackers are in the city. The priest John Kaminiates saves his life by betraying a hiding place with gold. He is carried off himself and writes down what he saw: the young and beautiful are taken to market, parted from their parents."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sack of Thessalonica by Arabs, 904.png",
+        "caption": {
+          "de": "Die Flotte vor Thessaloniki. Bild aus der Chronik des Skylitzes, einer byzantinischen Handschrift",
+          "en": "The fleet before Thessaloniki. Picture from the chronicle of Skylitzes, a Byzantine manuscript"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 22000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Verschleppte nach dem Augenzeugen Kaminiates.",
+          "en": "People carried off according to the eyewitness Kaminiates."
+        }
+      }
+    ]
+  }
+}

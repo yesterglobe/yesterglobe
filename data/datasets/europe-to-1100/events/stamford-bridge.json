@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:stamford-bridge",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der letzte große Wikingerkönig fällt",
+    "en": "The last great Viking king falls"
+  },
+  "summary": {
+    "de": "Harald von Norwegen landet mit 300 Schiffen in England. Nach der Schlacht reichen 24 für die Heimfahrt.",
+    "en": "Harald of Norway lands in England with 300 ships. After the battle 24 are enough for the journey home."
+  },
+  "time": "1066-09-25",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q203225",
+    "wikipedia": {
+      "en": "Battle of Stamford Bridge",
+      "de": "Schlacht von Stamford Bridge"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+      "title": "Wikipedia (en): Battle of Stamford Bridge",
+      "locator": "Background; Battle; Aftermath"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
+      "title": "English Heritage: History of Battle Abbey and Battlefield",
+      "locator": "Paragraph beginning “Following news of Hardrada’s Norwegian army …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.914, 53.992],
+      "name": {
+        "de": "Stamford Bridge, Yorkshire",
+        "en": "Stamford Bridge, Yorkshire"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-norway",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Harald Hardrada war Leibwächter in Konstantinopel und kam reich zurück. Nun will er England. König Harold von England marschiert mit seinen Leuten in vier Tagen von London nach Yorkshire und überrascht ihn. Die Norweger haben ihre Rüstungen zurückgelassen. Einer von ihnen hält mit der Axt allein die Brücke, bis ihn jemand von unten durch die Planken ersticht. Harald und die meisten seiner Männer sterben. Drei Tage später landet im Süden der nächste Gegner: Wilhelm aus der Normandie.",
+        "en": "Harald Hardrada was a bodyguard in Constantinople and came back rich. Now he wants England. King Harold of England marches his men from London to Yorkshire in four days and surprises him. The Norwegians have left their armour behind. One of them holds the bridge alone with an axe until someone stabs him from below through the planks. Harald and most of his men die. Three days later the next enemy lands in the south: William of Normandy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Stamford Bridge Battlefield Memorial.jpg",
+        "caption": {
+          "de": "Gedenkstein in Stamford Bridge, 2013",
+          "en": "Memorial stone at Stamford Bridge, 2013"
+        },
+        "credit": "Æthelred",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

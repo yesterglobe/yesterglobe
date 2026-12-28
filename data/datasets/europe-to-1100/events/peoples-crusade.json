@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:peoples-crusade",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Kreuzzug der armen Leute",
+    "en": "The crusade of the poor"
+  },
+  "summary": {
+    "de": "Bauern, Frauen und Kinder laufen dem Prediger Peter nach. Bei Nicäa endet ihr Weg in einem Gemetzel.",
+    "en": "Peasants, women and children follow the preacher Peter. Near Nicaea their road ends in a slaughter."
+  },
+  "time": {
+    "start": "1096-04",
+    "end": "1096-10-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q51650",
+    "wikipedia": {
+      "en": "People's Crusade",
+      "de": "Volkskreuzzug"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/People's_Crusade",
+      "title": "Wikipedia (en): People's Crusade",
+      "locator": "Background; Introduction; Cologne to Constantinople"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11775b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Peter the Hermit",
+      "locator": "Paragraph beginning “In March, 1096, he led one …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.5, 40.7],
+      "name": {
+        "de": "Civetot bei Nicäa",
+        "en": "Civetot near Nicaea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:crusaders",
+        "role": "defender"
+      },
+      {
+        "actor": "state:seljuk-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Jahren gibt es Dürre, Hunger und Krankheiten. Peter der Einsiedler predigt, und Zehntausende brechen auf, ohne auf die Ritter zu warten. Unterwegs in Ungarn und auf dem Balkan gibt es Streit um Essen, Plünderungen und Kämpfe. Der Kaiser lässt sie nach Asien übersetzen. Peter ist gerade in Konstantinopel, um Hilfe zu holen, als die Türken das Heer vernichten. Einige Überlebende schließen sich im nächsten Jahr dem Heer der Ritter an.",
+        "en": "For years there has been drought, hunger and disease. Peter the Hermit preaches, and tens of thousands set out without waiting for the knights. On the way through Hungary and the Balkans there are quarrels over food, plundering and fights. The emperor has them ferried over to Asia. Peter is in Constantinople to fetch help when the Turks destroy the army. Some survivors join the army of the knights the next year."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "PeoplesCrusadeMassacre.jpg",
+        "caption": {
+          "de": "Das Ende des Zuges, Buchmalerei um 1474",
+          "en": "The end of the crusade, book painting of about 1474"
+        },
+        "credit": "Jean Colombe",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:avar-ring",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Schatz der Awaren",
+    "en": "The treasure of the Avars"
+  },
+  "summary": {
+    "de": "Die Franken stürmen das Lager des Awaren-Khagans. Die Beute aus zwei Jahrhunderten geht an Karl und den Papst.",
+    "en": "The Franks storm the camp of the Avar khagan. The booty of two centuries goes to Charlemagne and the pope."
+  },
+  "time": {
+    "start": "0795",
+    "end": "0796"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/48870/pg48870-images.html",
+      "title": "Project Gutenberg: Early Lives of Charlemagne",
+      "locator": "Paragraph beginning “13. The greatest of all his …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eric_of_Friuli",
+      "title": "Wikipedia (en): Eric of Friuli",
+      "locator": "Military Campaigns"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Avar_March",
+      "title": "Wikipedia (en): Avar March",
+      "locator": "The aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.7, 46.9],
+      "name": {
+        "de": "Zwischen Donau und Theiß (vermutet)",
+        "en": "Between Danube and Tisza (presumed)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:frankish-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:avar-khaganate",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit den Tagen Kaiser Justinians haben die Awaren Tribut und Beute gesammelt. Karl führt selbst einen Feldzug gegen sie. Dann streiten sie untereinander. Markgraf Erich von Friaul lässt den „Ring“ plündern, das Hauptlager des Khagans, und schickt den Schatz nach Aachen. Karl verteilt ihn an seine Leute, an den Papst und an fremde Könige wie Offa von Mercia. Kein Krieg habe die Franken so reich gemacht, schreibt Einhard. Die Awaren verschwinden bald als Volk.",
+        "en": "Since the days of Emperor Justinian the Avars have gathered tribute and booty. Charlemagne leads one campaign against them himself. Then they quarrel among themselves. Margrave Eric of Friuli has the “Ring” plundered, the khagan’s main camp, and sends the treasure to Aachen. Charlemagne gives it out to his people, to the pope and to foreign kings such as Offa of Mercia. No war had made the Franks so rich, writes Einhard. The Avars soon vanish as a people."
+      }
+    }
+  }
+}

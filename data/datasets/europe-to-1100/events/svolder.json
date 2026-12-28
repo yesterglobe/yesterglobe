@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:svolder",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Olaf springt ins Meer",
+    "en": "Olaf leaps into the sea"
+  },
+  "summary": {
+    "de": "Drei Gegner lauern dem König von Norwegen auf. Von seinem Schiff „Lange Schlange“ springt er über Bord und taucht nicht wieder auf.",
+    "en": "Three enemies lie in wait for the king of Norway. From his ship “Long Serpent” he jumps overboard and is not seen again."
+  },
+  "time": "1000-09-09~",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1163186",
+    "wikipedia": {
+      "en": "Battle of Svolder",
+      "de": "Seeschlacht von Svold"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Svolder",
+      "title": "Wikipedia (en): Battle of Svolder",
+      "locator": "Introduction; Composition of the fleets"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/598/pg598-images.html",
+      "title": "Project Gutenberg: Heimskringla, by Snorri Sturlason",
+      "locator": "Paragraph beginning “Norway, king, from thy hands,\" cried …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.5, 54.3],
+      "name": {
+        "de": "Westliche Ostsee, genauer Ort unbekannt",
+        "en": "Western Baltic, exact place unknown"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-norway",
+        "role": "defender"
+      },
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:swedes",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Olaf Tryggvason hat Norwegen mit Schwert und Taufe unterworfen. Dänemark, Schweden und ein vertriebener Jarl tun sich gegen ihn zusammen. Er hat nur elf Schiffe, die anderen viel mehr. In der Saga zerspringt dem besten Schützen der Bogen. „Was brach da so laut?“, fragt der König. „Norwegen, Herr, aus deinen Händen.“ Die Sieger teilen sich das Land. Viele wollten nicht glauben, dass Olaf tot war. Den Ort der Schlacht kennt niemand.",
+        "en": "Olaf Tryggvason has subdued Norway with sword and baptism. Denmark, Sweden and an exiled jarl join forces against him. He has only eleven ships, the others many more. In the saga the best archer’s bow breaks. “What was it that broke so loudly?” asks the king. “Norway, my lord, from your hands.” The victors share the country. Many refused to believe that Olaf was dead. Nobody knows the place of the battle."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Svolder, by Otto Sinding.jpg",
+        "caption": {
+          "de": "Die Seeschlacht, Gemälde von Otto Sinding, 1883/84",
+          "en": "The battle at sea, painting by Otto Sinding, 1883/84"
+        },
+        "credit": "Otto Sinding",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

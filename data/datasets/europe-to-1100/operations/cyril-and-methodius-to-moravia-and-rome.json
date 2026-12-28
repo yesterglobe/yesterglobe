@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:cyril-and-methodius-to-moravia-and-rome",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Kyrill und Method reisen nach Mähren und Rom",
+    "en": "Cyril and Methodius travel to Moravia and Rome"
+  },
+  "summary": {
+    "de": "Zwei Brüder bringen den Slawen eine Schrift. In Rom müssen sie erklären, warum sie nicht Latein beten.",
+    "en": "Two brothers bring the Slavs a script. In Rome they have to explain why they do not pray in Latin."
+  },
+  "time": {
+    "start": "0863",
+    "end": "0868"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+      "title": "Wikipedia (en): Cyril and Methodius",
+      "locator": "Great Moravia; Journey to Rome and death of Cyril"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Trilingual_heresy",
+      "title": "Wikipedia (en): Trilingual heresy",
+      "locator": "Origins"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:byzantine-empire",
+      "means": "person",
+      "path": [
+        {
+          "t": "0863",
+          "at": [28.96, 41.01],
+          "place": "Konstantinopel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+              "title": "Wikipedia (en): Cyril and Methodius",
+              "locator": "Great Moravia; Journey to Rome and death of Cyril"
+            }
+          ]
+        },
+        {
+          "t": "0863-10",
+          "at": [17.06, 49.05],
+          "place": "Großmähren",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+              "title": "Wikipedia (en): Cyril and Methodius",
+              "locator": "Great Moravia; Journey to Rome and death of Cyril"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0867-06",
+          "at": [17.2, 46.7],
+          "place": "Am Plattensee",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+              "title": "Wikipedia (en): Cyril and Methodius",
+              "locator": "Great Moravia; Journey to Rome and death of Cyril"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "0867-10",
+          "at": [12.34, 45.44],
+          "place": "Venedig",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "0868-01",
+          "at": [12.48, 41.9],
+          "place": "Rom",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cyril_and_Methodius",
+              "title": "Wikipedia (en): Cyril and Methodius",
+              "locator": "Great Moravia; Journey to Rome and death of Cyril"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:cyril-methodius"
+      }
+    ]
+  }
+}

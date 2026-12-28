@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:clontarf",
+  "kind": "event.battle",
+  "title": {
+    "de": "Brian Boru stirbt im Sieg",
+    "en": "Brian Boru dies in victory"
+  },
+  "summary": {
+    "de": "Vor Dublin schlägt der Hochkönig von Irland die Männer von Leinster und ihre Wikinger. Er selbst wird erschlagen.",
+    "en": "Outside Dublin the high king of Ireland beats the men of Leinster and their Vikings. He himself is killed."
+  },
+  "time": "1014-04-23",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q868027",
+    "wikipedia": {
+      "en": "Battle of Clontarf",
+      "de": "Schlacht von Clontarf"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Clontarf",
+      "title": "Wikipedia (en): Battle of Clontarf",
+      "locator": "Introduction; Battle"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/08098b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Ireland",
+      "locator": "Paragraph beginning “It was a bitter humiliation for …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.21, 53.365],
+      "name": {
+        "de": "Clontarf bei Dublin",
+        "en": "Clontarf near Dublin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:normans",
+        "role": "defender"
+      },
+      {
+        "actor": "people:vikings",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf beiden Seiten kämpfen Iren und Nordmänner. Sigtrygg von Dublin hat Hilfe von den Orkneyinseln und der Insel Man geholt und sieht von der Mauer aus zu, neben ihm seine Frau, Brians Tochter. Von Sonnenaufgang bis Sonnenuntergang wird gekämpft, es ist Karfreitag. Auch Brians Sohn und sein fünfzehnjähriger Enkel fallen. Später erzählt man, Brian habe die Wikinger aus Irland vertrieben. Sie blieben, als Händler in Dublin. Doch einen Hochkönig wie ihn gab es lange nicht mehr.",
+        "en": "Irish and Norsemen fight on both sides. Sigtrygg of Dublin has fetched help from Orkney and the Isle of Man and watches from the wall, beside him his wife, Brian’s daughter. They fight from sunrise to sunset; it is Good Friday. Brian’s son and his fifteen-year-old grandson fall too. Later people say that Brian drove the Vikings out of Ireland. They stayed, as traders in Dublin. But for a long time there was no high king like him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "'Battle of Clontarf', oil on canvas painting by Hugh Frazer, 1826.jpg",
+        "caption": {
+          "de": "Die Schlacht, wie Hugh Frazer sie 1826 malte",
+          "en": "The battle as Hugh Frazer painted it in 1826"
+        },
+        "credit": "Hugh Frazer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 8500,
+        "low": 7000,
+        "high": 10000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote auf beiden Seiten, geschätzt",
+          "en": "Dead on both sides, estimated"
+        }
+      }
+    ]
+  }
+}

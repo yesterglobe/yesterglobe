@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:harold-marches-through-england",
+  "kind": "operation.movement",
+  "title": {
+    "de": "König Harold marschiert zweimal durch England",
+    "en": "King Harold marches through England twice"
+  },
+  "summary": {
+    "de": "In vier Tagen nach Norden, um die Norweger zu schlagen. Dann zurück, denn im Süden ist Wilhelm gelandet.",
+    "en": "Four days north to beat the Norwegians. Then back again, for William has landed in the south."
+  },
+  "time": {
+    "start": "1066-09-20",
+    "end": "1066-10-14"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+      "title": "Wikipedia (en): Battle of Stamford Bridge",
+      "locator": "Background; Aftermath"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+      "title": "Wikipedia (en): Battle of Hastings",
+      "locator": "Harold moves south; Introduction"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/",
+      "title": "English Heritage: History of Battle Abbey and Battlefield",
+      "locator": "Paragraph beginning “Following news of Hardrada’s Norwegian army …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:england",
+      "means": "army",
+      "path": [
+        {
+          "t": "1066-09-20",
+          "at": [-0.12, 51.51],
+          "place": "London",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+              "title": "Wikipedia (en): Battle of Stamford Bridge",
+              "locator": "Background; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-09-24",
+          "at": [-1.08, 53.96],
+          "place": "Bei York",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+              "title": "Wikipedia (en): Battle of Stamford Bridge",
+              "locator": "Background; Aftermath"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-09-25",
+          "at": [-0.914, 53.99],
+          "place": "Stamford Bridge",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Stamford_Bridge",
+              "title": "Wikipedia (en): Battle of Stamford Bridge",
+              "locator": "Background; Aftermath"
+            }
+          ]
+        },
+        {
+          "t": "1066-10-06",
+          "at": [-0.12, 51.51],
+          "place": "London",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "Harold moves south; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1066-10-14",
+          "at": [0.4875, 50.91],
+          "place": "Bei Hastings",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+              "title": "Wikipedia (en): Battle of Hastings",
+              "locator": "Harold moves south; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:stamford-bridge"
+      },
+      {
+        "type": "part-of",
+        "to": "europe:hastings"
+      }
+    ]
+  }
+}

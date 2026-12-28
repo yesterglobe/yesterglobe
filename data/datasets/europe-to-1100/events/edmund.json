@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:edmund",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Tod des Königs Edmund",
+    "en": "The death of King Edmund"
+  },
+  "summary": {
+    "de": "Wikinger töten den König der Ostangeln. Bald gilt er als Heiliger, und die Enkel seiner Mörder prägen Münzen mit seinem Namen.",
+    "en": "Vikings kill the king of the East Angles. Soon he is a saint, and his killers’ grandchildren mint coins in his name."
+  },
+  "time": "0869-11-20",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q381815",
+    "wikipedia": {
+      "en": "Edmund the Martyr",
+      "de": "Edmund von Ostanglien"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Edmund_the_Martyr",
+      "title": "Wikipedia (en): Edmund the Martyr",
+      "locator": "Introduction; Commemoration and attributes; In art"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/657/pg657-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg eBook of The Anglo-Saxon Chronicle, by",
+      "locator": "Paragraph beginning “A.D. 870. This year the army …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.2, 52.35],
+      "name": {
+        "de": "Hoxne oder Bradfield, Suffolk (umstritten)",
+        "en": "Hoxne or Bradfield, Suffolk (disputed)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vikings",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:east-anglia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Angelsächsische Chronik schreibt nur: Er kämpfte, und die Dänen erschlugen ihn. Hundert Jahre später erzählt ein Mönch mehr. Edmund habe seinen Glauben nicht aufgeben wollen, da banden sie ihn an einen Baum und schossen mit Pfeilen auf ihn. Dann schlugen sie ihm den Kopf ab. Ein Wolf soll den Kopf bewacht haben, bis man ihn fand. Über seinem Grab wächst die Stadt Bury St Edmunds. Lange war er der Schutzheilige Englands, dann verdrängte ihn der heilige Georg.",
+        "en": "The Anglo-Saxon Chronicle writes only: he fought, and the Danes killed him. A hundred years later a monk tells more. Edmund, he says, would not give up his faith, so they tied him to a tree and shot arrows at him. Then they cut off his head. A wolf is said to have guarded the head until it was found. The town of Bury St Edmunds grows over his grave. For a long time he was the patron saint of England, until Saint George replaced him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "12th-century painters - Life of St Edmund - WGA15723.jpg",
+        "caption": {
+          "de": "König Edmund wird getötet, Buchmalerei um 1130",
+          "en": "King Edmund is killed, book painting of about 1130"
+        },
+        "credit": "Unknown Miniaturist, English (active 1130s in Bury)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

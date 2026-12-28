@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:dun-nechtain",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Pikten bleiben frei",
+    "en": "The Picts stay free"
+  },
+  "summary": {
+    "de": "Der König von Northumbria folgt den fliehenden Pikten zwischen die Hügel und fällt. Schottland wird nicht englisch.",
+    "en": "The king of Northumbria follows the fleeing Picts between the hills and falls. Scotland does not become English."
+  },
+  "time": "0685-05-20",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q961243",
+    "wikipedia": {
+      "en": "Battle of Dun Nechtain",
+      "de": "Schlacht bei Dunnichen Mere"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Dun_Nechtain",
+      "title": "Wikipedia (en): Battle of Dun Nechtain",
+      "locator": "Introduction; Dunnichen"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/38326/pg38326-images.html",
+      "title": "Project Gutenberg: The Project Gutenberg EBook of Bede's Ecclesiastical History of England by Bede",
+      "locator": "Paragraph beginning “Chap. XXI. How Bishop Theodore made …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.75, 56.64],
+      "name": {
+        "de": "Dunnichen, Schottland (vermutet)",
+        "en": "Dunnichen, Scotland (presumed)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:northumbria",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:picts",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Northumbria ist das mächtigste Reich der Insel und verlangt von den Pikten Tribut. König Ecgfrith rückt gegen den Rat seiner Freunde nach Norden. Die Pikten unter Bridei täuschen eine Flucht vor und locken sein Heer in eine Falle. Der König und die meisten seiner Männer sterben. Danach wagt sich Northumbria nicht mehr weit nach Norden. Auf dem Stein im Kirchhof von Aberlemno ist eine Schlacht eingemeißelt, vielleicht ist es diese. Die Pikten haben kaum Schrift hinterlassen, aber Hunderte solcher Steine.",
+        "en": "Northumbria is the most powerful realm on the island and demands tribute from the Picts. King Ecgfrith advances north against the advice of his friends. The Picts under Bridei feign flight and lure his army into a trap. The king and most of his men die. After that Northumbria does not venture far north again. A battle is carved on the stone in the churchyard of Aberlemno; perhaps it is this one. The Picts have left hardly any writing, but hundreds of such stones."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pictish Stone at Aberlemno Church Yard - Battle Scene Detail.jpg",
+        "caption": {
+          "de": "Krieger auf dem Bildstein von Aberlemno in Schottland",
+          "en": "Warriors on the picture stone at Aberlemno, Scotland"
+        },
+        "credit": "Greenshed",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
