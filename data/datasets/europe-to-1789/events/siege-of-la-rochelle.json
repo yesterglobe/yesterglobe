@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:siege-of-la-rochelle",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Richelieu hungert La Rochelle aus",
+    "en": "Richelieu starves out La Rochelle"
+  },
+  "summary": {
+    "de": "Ein Damm schließt den Hafen der Hugenotten. Von 27.000 Menschen sind am Ende noch 5.000 in der Stadt.",
+    "en": "A sea wall closes the harbour of the Huguenots. Of 27,000 people 5,000 are left in the city at the end."
+  },
+  "time": {
+    "start": "1627-09",
+    "end": "1628-10-28"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815170",
+    "wikipedia": {
+      "en": "Siege of La Rochelle",
+      "de": "Belagerung von La Rochelle (1627–1628)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_La_Rochelle",
+      "title": "Wikipedia (en): Siege of La Rochelle",
+      "locator": "Siege; Third La Rochelle expedition; Epilogue"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/la-rochelle",
+      "title": "Encyclopedia.com: La Rochelle",
+      "locator": "Paragraph beginning “By the 1620s, however, La Rochelle's …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.152, 46.159],
+      "name": {
+        "de": "La Rochelle",
+        "en": "La Rochelle"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:huguenots",
+        "role": "defender"
+      },
+      {
+        "actor": "state:england",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kardinal Richelieu lenkt Frankreich für König Ludwig XIII. Er duldet keine Stadt, die eigene Soldaten hat und mit England verhandelt. La Rochelle ist die stärkste Festung der Hugenotten. Weil Schiffe sie versorgen, lässt er einen 1.400 Meter langen Damm ins Meer bauen. Englische Schiffe kommen nicht durch. Vierzehn Monate hält die Stadt aus. Viele fliehen oder werden fortgeschafft, viele verhungern. Als sie aufgibt, leben hier nur noch etwa 5.000 Menschen. Ihren Glauben dürfen die Hugenotten behalten, ihre Festungen nicht.",
+        "en": "Cardinal Richelieu steers France for King Louis XIII. He tolerates no city that has soldiers of its own and negotiates with England. La Rochelle is the strongest fortress of the Huguenots. Because ships supply it, he has a wall 1,400 metres long built into the sea. English ships do not get through. For fourteen months the city holds out. Many flee or are taken away, many starve. When it gives up, only about 5,000 people live here. The Huguenots may keep their faith, but not their fortresses."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "La Rochelle during the 1628 siege.jpg",
+        "caption": {
+          "de": "La Rochelle während der Belagerung, 17. Jahrhundert",
+          "en": "La Rochelle during the siege, 17th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Siege of La Rochelle 1881 Henri Motte.png",
+        "caption": {
+          "de": "Richelieu auf dem Damm im Meer, gemalt von Henri-Paul Motte, 1881",
+          "en": "Richelieu on the dyke in the sea, painted by Henri-Paul Motte, 1881"
+        },
+        "credit": "Henri-Paul Motte",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:spanish-armada",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Armada scheitert an England",
+    "en": "The Armada fails against England"
+  },
+  "summary": {
+    "de": "130 Schiffe sollen eine Königin stürzen. Brennende Boote und Stürme zerstreuen sie.",
+    "en": "130 ships are to topple a queen. Burning boats and storms scatter them."
+  },
+  "time": {
+    "start": "1588-05-28",
+    "end": "1588-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q179684",
+    "wikipedia": {
+      "en": "Spanish Armada",
+      "de": "Spanische Armada"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armada",
+      "title": "Wikipedia (en): Spanish Armada",
+      "locator": "Introduction; Fireships at Calais"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/armada-spanish",
+      "title": "Encyclopedia.com: Armada, Spanish",
+      "locator": "Paragraph beginning “Armada, Spanish. The invasion fleet sent …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/spanish-and-portuguese-history-biographies/philip-ii-spain",
+      "title": "Encyclopedia.com: Philip Ii (spain)",
+      "locator": "Paragraph beginning “Elizabeth's (ruled 1558–1603) interference spurred a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [1.85, 51.04],
+      "name": {
+        "de": "Gravelines, Ärmelkanal",
+        "en": "Gravelines, English Channel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      },
+      {
+        "actor": "state:dutch-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Philipp II. will England wieder katholisch machen und die Hilfe für die Niederlande beenden. Rund 130 Schiffe sollen das spanische Heer in Flandern abholen und übersetzen. Vor Calais warten sie vergeblich, holländische Schiffe sperren die Küste. In der Nacht lassen die Engländer acht brennende Schiffe treiben. Die Spanier kappen die Anker und verlieren ihre Ordnung. Nach einem Kampf bei Gravelines treibt der Wind sie nach Norden, um Schottland und Irland herum. Dort zerschellen Dutzende Schiffe an den Klippen. England feiert den Wind als Gottes Hilfe. Der Krieg dauert noch sechzehn Jahre.",
+        "en": "Philip II wants to make England Catholic again and end its help for the Netherlands. About 130 ships are to pick up the Spanish army in Flanders and carry it across. Off Calais they wait in vain, for Dutch ships block the coast. At night the English let eight burning ships drift. The Spaniards cut their anchors and lose their order. After a fight off Gravelines the wind drives them north, around Scotland and Ireland. There many ships are smashed on the cliffs. England celebrates the wind as God’s help. The war goes on for another sixteen years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Spanish Armada fireships.jpg",
+        "caption": {
+          "de": "Englische Brandschiffe treiben auf die Armada zu. Flämisches Gemälde, um 1590",
+          "en": "English fire ships drift towards the Armada. Flemish painting, about 1590"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Elizabeth I (Armada Portrait).jpg",
+        "caption": {
+          "de": "Elisabeth I. nach dem Sieg, im Hintergrund die beiden Flotten, um 1588",
+          "en": "Elizabeth I after the victory, with the two fleets in the background, about 1588"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

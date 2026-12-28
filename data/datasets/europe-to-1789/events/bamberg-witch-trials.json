@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:bamberg-witch-trials",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Hexenprozesse von Bamberg",
+    "en": "The witch trials of Bamberg"
+  },
+  "summary": {
+    "de": "In Europa sterben 40.000 bis 60.000 Menschen als angebliche Hexen. Bamberg ist einer der schlimmsten Orte.",
+    "en": "In Europe 40,000 to 60,000 people die as alleged witches. Bamberg is one of the worst places."
+  },
+  "time": {
+    "start": "1626",
+    "end": "1631"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4853364",
+    "wikipedia": {
+      "en": "Bamberg witch trials",
+      "de": "Hexenverfolgung in Bamberg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bamberg_witch_trials",
+      "title": "Wikipedia (en): Bamberg witch trials",
+      "locator": "Introduction; Legal process"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period",
+      "title": "Wikipedia (en): Witch trials in the early modern period",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://history.hanover.edu/courses/excerpts/244bamb.html",
+      "title": "Hanover College, Department of History: Bamberg",
+      "locator": "Paragraphs beginning “On Wednesday, June 28, 1628, was …”; “On Friday, June 30, 1628, the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.8866, 49.8917],
+      "name": {
+        "de": "Bamberg",
+        "en": "Bamberg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:accused-of-witchcraft",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Sommer sind kalt, die Ernten schlecht, es ist Krieg. Viele glauben, dass jemand schuld sein muss. Der Bischof von Bamberg lässt ein eigenes Gefängnis für angebliche Hexen bauen. Unter der Folter nennt jeder neue Namen, und so trifft es bald auch Reiche. Bürgermeister Johannes Junius schmuggelt einen Brief an seine Tochter hinaus: Unschuldig sei er hineingekommen, unschuldig gefoltert worden, unschuldig müsse er sterben. Rund 900 Menschen werden im Bistum hingerichtet. In ganz Europa sind vier von fünf Opfern Frauen.",
+        "en": "The summers are cold, the harvests bad, and there is war. Many believe that someone must be to blame. The bishop of Bamberg has a special prison built for alleged witches. Under torture everyone gives new names, and so it soon strikes the rich as well. Mayor Johannes Junius smuggles out a letter to his daughter: innocent he came in, innocent he was tortured, innocent he must die. About 900 people are executed in the bishopric. In all of Europe four out of five victims are women."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bamberger Malefizhaus 1627 Staatsbiblithek Bamberg.jpg",
+        "caption": {
+          "de": "Das „Malefizhaus“ in Bamberg, das Gefängnis für die Angeklagten, 1627",
+          "en": "The “Malefizhaus” in Bamberg, the prison for the accused, 1627"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Johann Georg Fuchs von Dornheim.jpg",
+        "caption": {
+          "de": "Bischof Johann Georg Fuchs von Dornheim, der die Verfolgung befahl",
+          "en": "Bishop Johann Georg Fuchs von Dornheim, who ordered the persecution"
+        },
+        "credit": "Johann Salver, Hofkupferstecher in Würzburg (*1670 +1738)",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 900,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

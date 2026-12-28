@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:gordon-riots",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "London brennt aus Hass auf Katholiken",
+    "en": "London burns out of hatred of Catholics"
+  },
+  "summary": {
+    "de": "Ein Gesetz erlaubt Katholiken ein wenig mehr. Eine Woche lang gehört die Stadt der Menge.",
+    "en": "A law permits Catholics a little more. For a week the city belongs to the crowd."
+  },
+  "time": {
+    "start": "1780-06-02",
+    "end": "1780-06-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1538124",
+    "wikipedia": {
+      "en": "Gordon Riots",
+      "de": "Gordon Riots"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gordon_Riots",
+      "title": "Wikipedia (en): Gordon Riots",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/11611c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Penal Laws",
+      "locator": "Paragraph beginning “Even this lengthy enumeration is not …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.102, 51.516],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit hundert Jahren haben Katholiken in Großbritannien weniger Rechte. 1778 lockert das Parlament die Gesetze etwas, auch weil die Armee im Krieg gegen Amerika Soldaten braucht. Lord George Gordon warnt vor Verrat und führt am 2. Juni 1780 einen riesigen Zug zum Parlament. Danach brennen Kapellen, Häuser von Katholiken und das Gefängnis Newgate, die Menge greift sogar die Bank von England an. Erst nach Tagen schickt die Regierung Soldaten. Sie erschießen Hunderte Menschen. In der Geschichte Londons gab es keine schlimmeren Unruhen.",
+        "en": "For a hundred years Catholics in Great Britain have had fewer rights. In 1778 Parliament loosens the laws a little, also because the army needs soldiers for the war against America. Lord George Gordon warns of treason and on 2 June 1780 leads a huge march to Parliament. Afterwards chapels, homes of Catholics and Newgate prison burn, and the crowd even attacks the Bank of England. Only after days does the government send soldiers. They shoot hundreds of people. There have been no worse riots in the history of London."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Charles Green13.jpg",
+        "caption": {
+          "de": "Die Unruhen, wie sie Charles Green im 19. Jahrhundert malte",
+          "en": "The riots as Charles Green painted them in the 19th century"
+        },
+        "credit": "Charles Green",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "P247 The No Popery Rioters Burning the Prison of Newgate.jpg",
+        "caption": {
+          "de": "Das Gefängnis Newgate brennt. Bild aus einem Geschichtsbuch, 1865",
+          "en": "Newgate Prison burns. Picture from a history book, 1865"
+        },
+        "credit": "John Cassell",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300,
+        "high": 700,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

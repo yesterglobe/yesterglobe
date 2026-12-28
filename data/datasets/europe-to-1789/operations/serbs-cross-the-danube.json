@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:serbs-cross-the-danube",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Serbische Familien ziehen über die Donau",
+    "en": "Serbian families cross the Danube"
+  },
+  "summary": {
+    "de": "Zehntausende folgen ihrem Patriarchen nach Norden, bis kurz vor Buda. Viele hoffen, bald heimzukehren.",
+    "en": "Tens of thousands follow their patriarch north, almost as far as Buda. Many hope to return home soon."
+  },
+  "time": {
+    "start": "1690",
+    "end": "1690"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+      "title": "Wikipedia (en): Great Migrations of the Serbs",
+      "locator": "Background; First migration"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/serbia",
+      "title": "Encyclopedia.com: Serbia",
+      "locator": "Paragraph beginning “Over the course of the Ottoman …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:serbs",
+      "means": "person",
+      "path": [
+        {
+          "t": "1690-01",
+          "at": [20.29, 42.66],
+          "place": "Peć, heute Peja",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+              "title": "Wikipedia (en): Great Migrations of the Serbs",
+              "locator": "Background; First migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1690-05",
+          "at": [21.9, 43.32],
+          "place": "Niš",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+              "title": "Wikipedia (en): Great Migrations of the Serbs",
+              "locator": "First migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1690-08",
+          "at": [20.45, 44.82],
+          "place": "Belgrad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+              "title": "Wikipedia (en): Great Migrations of the Serbs",
+              "locator": "Background; First migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1690-10",
+          "at": [19.9, 45.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1690-12",
+          "at": [19.07, 47.67],
+          "place": "Szentendre",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+              "title": "Wikipedia (en): Great Migrations of the Serbs",
+              "locator": "Background; First migration"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:great-serb-migration"
+      }
+    ]
+  }
+}

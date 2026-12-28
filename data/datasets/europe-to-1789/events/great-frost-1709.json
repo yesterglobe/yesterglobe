@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-frost-1709",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der kälteste Winter Europas",
+    "en": "Europe’s coldest winter"
+  },
+  "summary": {
+    "de": "Anfang Januar fällt der Frost. In Frankreich sterben danach 600.000 Menschen am Hunger.",
+    "en": "In early January the frost falls. In France 600,000 people then die in the famine."
+  },
+  "time": {
+    "start": "1709-01-05",
+    "end": "1710"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q600402",
+    "wikipedia": {
+      "en": "Great Frost of 1709",
+      "de": "Jahrtausendwinter von 1708/1709"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Frost_of_1709",
+      "title": "Wikipedia (en): Great Frost of 1709",
+      "locator": "Notability; Introduction"
+    },
+    {
+      "url": "https://www.nationalgeographic.com/premium/history-magazine/article/1709-deep-freeze-europe-winter",
+      "title": "National Geographic: Could Europe’s freakish winter of 1709 happen again? | National Geographic",
+      "locator": "Paragraph beginning “The Great Frost” and its deadly …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.35, 48.8566],
+      "name": {
+        "de": "Paris und fast ganz Europa",
+        "en": "Paris and almost all of Europe"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 6. Januar 1709 misst ein Pfarrer bei London minus zwölf Grad, so wenig wie nie zuvor. Es ist der kälteste Winter Europas seit 500 Jahren. In der Ukraine erfrieren in einer einzigen Nacht 2.000 schwedische Soldaten. Liselotte von der Pfalz sitzt in Pelzen vor dem Kamin und kann kaum die Feder halten. Danach fehlt das Brot. In Frankreich, das auch noch Krieg führt, sterben bis Ende 1710 rund 600.000 Menschen am Hunger. Viele Pfälzer wandern aus, bis nach Amerika. Warum es so kalt wurde, weiß man bis heute nicht.",
+        "en": "In the night to 6 January 1709 a clergyman near London measures minus twelve degrees, lower than ever before. It is Europe’s coldest winter in 500 years. In Ukraine 2,000 Swedish soldiers freeze to death in a single night. Liselotte of the Palatinate sits in furs by the fire and can hardly hold her pen. Then there is no bread. In France, which is also at war, about 600,000 people die of hunger by the end of 1710. Many people of the Palatinate emigrate, as far as America. Why it became so cold is unknown to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Venice frozen lagoon 1708.jpg",
+        "caption": {
+          "de": "Die zugefrorene Lagune von Venedig, gemalt von Gabriele Bella",
+          "en": "The frozen lagoon of Venice, painted by Gabriele Bella"
+        },
+        "credit": "Gabriele Bella",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 600000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Hungertote in Frankreich bis Ende 1710.",
+          "en": "Famine deaths in France by the end of 1710."
+        }
+      }
+    ]
+  }
+}

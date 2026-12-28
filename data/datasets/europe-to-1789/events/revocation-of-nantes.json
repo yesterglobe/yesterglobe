@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:revocation-of-nantes",
+  "kind": "event.politics",
+  "title": {
+    "de": "Ludwig XIV. verbietet den Protestantismus",
+    "en": "Louis XIV bans Protestantism"
+  },
+  "summary": {
+    "de": "Kirchen werden abgerissen, Kinder katholisch getauft. Rund 200.000 Menschen fliehen, obwohl es verboten ist.",
+    "en": "Churches are torn down, children baptised as Catholics. About 200,000 people flee although it is forbidden."
+  },
+  "time": "1685-10-18",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q512443",
+    "wikipedia": {
+      "en": "Edict of Fontainebleau",
+      "de": "Edikt von Fontainebleau"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Edict_of_Fontainebleau",
+      "title": "Wikipedia (en): Edict of Fontainebleau",
+      "locator": "Introduction; Revocation"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/huguenots",
+      "title": "Encyclopedia.com: Huguenots",
+      "locator": "Paragraph beginning “The Edict of Nantes granted French …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/07527b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Huguenots",
+      "locator": "Paragraph beginning “The history of French Protestantism may …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.7003, 48.402],
+      "name": {
+        "de": "Schloss Fontainebleau",
+        "en": "Palace of Fontainebleau"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:huguenots",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1598 dürfen Hugenotten in Frankreich ihren Glauben leben. Ludwig XIV. will nur einen König und einen Glauben. Ab 1681 legt er ihnen Soldaten ins Haus, die plündern und quälen, bis die Familie übertritt. 1685 hebt er das Edikt von Nantes auf. Pfarrer müssen gehen, alle anderen bleiben. Männer, die man an der Grenze fängt, kommen auf die Galeeren. Trotzdem fliehen etwa 200.000, viele von ihnen Handwerker und Händler. Sie bringen ihr Können nach Berlin, London, Amsterdam und bis ans Kap in Afrika. Frankreich verliert sie für immer.",
+        "en": "Since 1598 Huguenots have been allowed to live their faith in France. Louis XIV wants only one king and one faith. From 1681 he quarters soldiers in their homes who plunder and torment until the family converts. In 1685 he revokes the Edict of Nantes. Pastors must leave, all others must stay. Men caught at the border are sent to the galleys. Still about 200,000 flee, many of them craftsmen and traders. They bring their skills to Berlin, London, Amsterdam and as far as the Cape in Africa. France loses them for ever."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Revocation of the Edict of Nantes.jpg",
+        "caption": {
+          "de": "Das Edikt von Fontainebleau, 1685",
+          "en": "The Edict of Fontainebleau, 1685"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 200000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

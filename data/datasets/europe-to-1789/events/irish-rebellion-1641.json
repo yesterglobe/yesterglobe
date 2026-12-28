@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irish-rebellion-1641",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "In Irland erheben sich die Katholiken",
+    "en": "The Catholics of Ireland rise up"
+  },
+  "summary": {
+    "de": "Aus einem Handstreich wird ein Morden. Tausende Siedler sterben, dann rächen sich die Protestanten.",
+    "en": "A coup turns into killing. Thousands of settlers die, then the Protestants take revenge."
+  },
+  "time": {
+    "start": "1641-10-23",
+    "end": "1642",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1461147",
+    "wikipedia": {
+      "en": "Irish Rebellion of 1641",
+      "de": "Irische Rebellion (1641)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Irish_Rebellion_of_1641",
+      "title": "Wikipedia (en): Irish Rebellion of 1641",
+      "locator": "Introduction; Ulster massacres; Rebellion"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plantation_of_Ulster",
+      "title": "Wikipedia (en): Plantation of Ulster",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ireland",
+      "title": "Encyclopedia.com: Ireland",
+      "locator": "Paragraph beginning “Toward the end of the 8th …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.748, 54.503],
+      "name": {
+        "de": "Ulster",
+        "en": "Ulster"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:england",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Irische Adlige wollen Dublin im Handstreich nehmen, um Land und Glauben zu retten. Der Plan wird verraten, doch im Norden bricht der Aufstand los. Nachbarn vertreiben Siedler im Winter aus ihren Häusern, viele erfrieren oder werden erschlagen. In Portadown ertränkt man etwa hundert Menschen im Fluss. Etwa 4.000 Protestanten werden wohl getötet, mit denen, die an Kälte und Krankheit sterben, sind es bis zu 12.000. In London spricht man von Hunderttausenden. Protestanten töten nun ebenso wahllos Katholiken. Zwischen König und Parlament beginnt der Streit, wer das Heer für Irland führen darf.",
+        "en": "Irish nobles want to take Dublin in a coup to save land and faith. The plan is betrayed, but in the north the uprising breaks out. Neighbours drive settlers from their houses in winter, many freeze or are beaten to death. At Portadown about a hundred people are drowned in the river. Probably about 4,000 Protestants are killed; with those who die of cold and disease it is up to 12,000. In London people speak of hundreds of thousands. Protestants now kill Catholics just as indiscriminately. Between king and Parliament a dispute begins over who may lead the army for Ireland."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Portadown Massacre.png",
+        "caption": {
+          "de": "Protestanten werden bei Portadown von der Brücke getrieben. Englische Flugschrift von 1642",
+          "en": "Protestants are driven off the bridge at Portadown. English pamphlet of 1642"
+        },
+        "credit": "Wenceslaus Hollar",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 4000,
+        "high": 12000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete protestantische Siedler, mit den Folgen bis zu 12.000; Opfer auf katholischer Seite sind nicht gezählt.",
+          "en": "Protestant settlers killed, up to 12,000 with the consequences; Catholic victims are not counted."
+        }
+      }
+    ]
+  }
+}

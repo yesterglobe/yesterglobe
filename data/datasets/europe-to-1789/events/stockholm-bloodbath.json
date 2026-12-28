@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:stockholm-bloodbath",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Blutbad von Stockholm",
+    "en": "The Stockholm Bloodbath"
+  },
+  "summary": {
+    "de": "König Christian hat Verzeihung versprochen. Nach dem Krönungsfest lässt er seine Gegner töten.",
+    "en": "King Christian has promised a pardon. After the coronation feast he has his opponents killed."
+  },
+  "time": {
+    "start": "1520-11-07",
+    "end": "1520-11-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q846876",
+    "wikipedia": {
+      "en": "Stockholm Bloodbath",
+      "de": "Stockholmer Blutbad"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stockholm_Bloodbath",
+      "title": "Wikipedia (en): Stockholm Bloodbath",
+      "locator": "Introduction; Massacre"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gustav_Vasa",
+      "title": "Wikipedia (en): Gustav Vasa",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sweden",
+      "title": "Encyclopedia.com: Sweden",
+      "locator": "Paragraph beginning “In a series of episodes that …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.0709, 59.325],
+      "name": {
+        "de": "Stortorget, Stockholm",
+        "en": "Stortorget, Stockholm"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der dänische König Christian II. hat Schweden erobert und lässt sich in Stockholm krönen. Drei Tage wird gefeiert. Dann schließen sich die Tore des Schlosses. Ein Erzbischof klagt die Gegner des Königs als Ketzer an, das versprochene Verzeihen gilt nun nicht mehr. Auf dem großen Platz werden rund achtzig bis hundert Menschen enthauptet oder gehängt, darunter zwei Bischöfe, viele Adlige und Bürger. Auch der Vater des jungen Gustav Eriksson ist unter den Toten. Der Mord soll Schweden unterwerfen. Er bewirkt das Gegenteil.",
+        "en": "The Danish king Christian II has conquered Sweden and has himself crowned in Stockholm. For three days there is feasting. Then the gates of the castle are closed. An archbishop accuses the king’s opponents of heresy, and the promised pardon no longer counts. On the main square about eighty to a hundred people are beheaded or hanged, among them two bishops, many nobles and citizens. The father of young Gustav Eriksson is one of the dead. The murder is meant to subdue Sweden. It does the opposite."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Stockholm Bloodbath.jpg",
+        "caption": {
+          "de": "Das Blutbad in einem Stich von 1676 nach einem Holzschnitt von 1524",
+          "en": "The bloodbath in an engraving of 1676 after a woodcut of 1524"
+        },
+        "credit": "Dionysius Padt-Brugge",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 80,
+        "high": 100,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

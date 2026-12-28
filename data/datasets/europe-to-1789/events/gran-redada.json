@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:gran-redada",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Spanien lässt an einem Tag alle Roma verhaften",
+    "en": "Spain has all Roma arrested in one day"
+  },
+  "summary": {
+    "de": "Soldaten umstellen im ganzen Land die Häuser. Männer und Frauen werden getrennt, damit das Volk ausstirbt.",
+    "en": "Soldiers surround the houses all over the country. Men and women are separated so that the people dies out."
+  },
+  "time": {
+    "start": "1749-07-30",
+    "end": "1763"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3819505",
+    "wikipedia": {
+      "en": "Great Gypsy Round-up"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Gypsy_Round-up",
+      "title": "Wikipedia (en): Great Gypsy Round-up",
+      "locator": "Introduction; Case of genocide; Organization; The definition of a Gypsy; Reversal"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/roma-gypsies",
+      "title": "Encyclopedia.com: Roma (Gypsies)",
+      "locator": "Paragraph beginning “Roma (Gypsies) | Encyclopedia.com Skip to …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.993, 37.383],
+      "name": {
+        "de": "Sevilla und ganz Spanien",
+        "en": "Seville and all of Spain"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:roma",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die meisten Gitanos sind längst sesshaft, sie sind Schmiede, Bauern und Händler. Der Minister Ensenada will sie trotzdem loswerden. Am 30. Juli 1749 schlagen Soldaten überall zugleich zu und verhaften 9.000 bis 12.000 Menschen. Männer schickt man in Werften und Bergwerke, Frauen und Kinder in Nähwerkstätten, damit keine Kinder mehr geboren werden. Bezahlt wird das aus dem Besitz, den man ihnen wegnimmt. Nachbarn setzen sich für viele ein, nach drei Monaten kommen 5.000 frei. Die letzten müssen bis 1763 warten.",
+        "en": "Most Gitanos have long been settled; they are smiths, farmers and traders. The minister Ensenada wants to get rid of them all the same. On 30 July 1749 soldiers strike everywhere at once and arrest 9,000 to 12,000 people. Men are sent to shipyards and mines, women and children to sewing workshops, so that no more children are born. It is paid for with the property taken from them. Neighbours speak up for many, and after three months 5,000 are freed. The last have to wait until 1763."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Zenon de Somodevilla y Bengoechea, Marquis de Ensenada (ca. 1750) - Jacopo Amigoni (Museo El Prado).jpg",
+        "caption": {
+          "de": "Der Minister Ensenada, der die Verhaftungen plante, 1750",
+          "en": "The minister Ensenada, who planned the arrests, 1750"
+        },
+        "credit": "Jacopo Amigoni",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 9000,
+        "high": 12000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:culloden",
+  "kind": "event.battle",
+  "title": {
+    "de": "Culloden: Das Ende der Clans",
+    "en": "Culloden: the end of the clans"
+  },
+  "summary": {
+    "de": "Bonnie Prince Charlie will den Thron zurück. In weniger als einer Stunde ist alles vorbei.",
+    "en": "Bonnie Prince Charlie wants the throne back. In less than an hour it is all over."
+  },
+  "time": {
+    "start": "1746-04-16",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q651919",
+    "wikipedia": {
+      "en": "Battle of Culloden",
+      "de": "Schlacht bei Culloden"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden",
+      "title": "Wikipedia (en): Battle of Culloden",
+      "locator": "Introduction; Jacobite collapse and rout; Culloden battlefield today; Casualties"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jacobite_rising_of_1745",
+      "title": "Wikipedia (en): Jacobite rising of 1745",
+      "locator": "Introduction; Road to Culloden; Aftermath"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/jacobitism",
+      "title": "Encyclopedia.com: Jacobitism",
+      "locator": "Paragraph beginning “That Scotland was central to Jacobitism …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.094, 57.478],
+      "name": {
+        "de": "Culloden bei Inverness",
+        "en": "Culloden near Inverness"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jacobites",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Charles Stuart, Enkel des vertriebenen Königs Jakob, landet 1745 in Schottland. Viele Clans der Highlands folgen ihm, Edinburgh fällt, sie kommen bis Derby. Dann kehren sie um. Im Moor von Culloden stehen sie hungrig und übermüdet einem gut bewaffneten Heer gegenüber. Kanonen reißen ihre Reihen auf. Cumberlands Truppen geben den Fliehenden keine Gnade. Danach verbietet London die Tracht der Highlands und beendet die Macht der Clanchefs. Charles entkommt mit Hilfe von Flora MacDonald auf ein französisches Schiff. Es ist die letzte große Schlacht auf britischem Boden.",
+        "en": "Charles Stuart, grandson of the exiled King James, lands in Scotland in 1745. Many Highland clans follow him, Edinburgh falls, they get as far as Derby. Then they turn back. On the moor of Culloden they stand hungry and exhausted before a well-armed army. Cannon tear their ranks open. Cumberland’s troops give the fleeing no quarter. Afterwards London bans Highland dress and ends the power of the clan chiefs. With the help of Flora MacDonald Charles escapes to a French ship. It is the last great battle on British soil."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Battle of Culloden.jpg",
+        "caption": {
+          "de": "Die Schlacht, gemalt von David Morier bald danach",
+          "en": "The battle, painted by David Morier soon afterwards"
+        },
+        "credit": "David Morier",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Culloden grave (road and three graves).jpg",
+        "caption": {
+          "de": "Gräber der Clans auf dem Schlachtfeld, 2007",
+          "en": "Graves of the clans on the battlefield, 2007"
+        },
+        "credit": "Shadowgate",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "low": 1500,
+        "high": 2000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verwundete der Aufständischen.",
+          "en": "Dead and wounded of the rebels."
+        }
+      }
+    ]
+  }
+}

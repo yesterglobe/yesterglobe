@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-famine-in-finland",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Finnland verliert ein Drittel seiner Menschen",
+    "en": "Finland loses a third of its people"
+  },
+  "summary": {
+    "de": "Zwei Sommer ohne Ernte. Die Leute backen Brot aus Rinde.",
+    "en": "Two summers without a harvest. People bake bread from bark."
+  },
+  "time": {
+    "start": "1695",
+    "end": "1697"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5599175",
+    "wikipedia": {
+      "en": "Great Famine of 1695–1697"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Famine_of_1695–1697",
+      "title": "Wikipedia (en): Great Famine of 1695–1697",
+      "locator": "Finland; Sweden"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/famine",
+      "title": "Encyclopedia.com: famine",
+      "locator": "Paragraph beginning “England's Celtic neighbours experienced more severe …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.464, 61.0],
+      "name": {
+        "de": "Finnland",
+        "en": "Finland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:finns",
+        "role": "victim"
+      },
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Finnland gehört zu Schweden. Der Sommer 1695 ist kalt, der Roggen reift nicht, und früher Frost zerstört den Rest. Im nächsten Jahr geschieht es wieder. Familien essen Rindenbrot und betteln auf den Straßen. In zwei Jahren sterben rund 150.000 von 500.000 Menschen. Auch in Estland, Livland, Schweden, Norwegen und Schottland hungern die Leute in diesem Jahrzehnt. Ein Pfarrer schreibt ein Lied, in dem er um einen guten Sommer bittet; in Schweden singt man es bis heute. In Finnland heißen sie „die Jahre der vielen Toten“.",
+        "en": "Finland belongs to Sweden. The summer of 1695 is cold, the rye does not ripen, and early frost destroys the rest. The next year it happens again. Families eat bark bread and beg in the streets. In two years about 150,000 of 500,000 people die. In Estonia, Livonia, Sweden, Norway and Scotland, too, people starve in this decade. A clergyman writes a hymn praying for a good summer; in Sweden it is sung to this day. In Finland they are called “the years of many deaths”."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 150000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

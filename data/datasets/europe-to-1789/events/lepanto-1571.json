@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lepanto-1571",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Seeschlacht von Lepanto",
+    "en": "The sea battle of Lepanto"
+  },
+  "summary": {
+    "de": "An einem Tag sterben Zehntausende auf dem Wasser. Es ist die letzte große Schlacht der Rudergaleeren.",
+    "en": "In one day tens of thousands die on the water. It is the last great battle of rowed galleys."
+  },
+  "time": "1571-10-07",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q165425",
+    "wikipedia": {
+      "en": "Battle of Lepanto",
+      "de": "Seeschlacht von Lepanto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+      "title": "Wikipedia (en): Battle of Lepanto",
+      "locator": "Introduction; Turkish deployment; Poetry and fiction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/09181b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Lepanto",
+      "locator": "Paragraph beginning “Occupied by the Turks in 1498 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lepanto-battle",
+      "title": "Encyclopedia.com: Lepanto, Battle of",
+      "locator": "Paragraphs beginning “LEPANTO, BATTLE OF. The Battle of …”; “This defeat occurred only one month …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/spanish-and-portuguese-literature-biographies/miguel-de-cervantes",
+      "title": "Encyclopedia.com: Miguel De Cervantes Saavedra",
+      "locator": "Paragraph beginning “In 1570 Cervantes joined the company …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.08, 38.23],
+      "name": {
+        "de": "Golf von Patras",
+        "en": "Gulf of Patras"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:venice",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Papst hat Spanien, Venedig und andere zu einer Heiligen Liga vereint. Vor der Küste Griechenlands treffen über 400 Galeeren aufeinander. An den Rudern sitzen auf beiden Seiten Sklaven, Gefangene und Verurteilte, angekettet. Nach vier Stunden hat die Liga gewonnen. Rund 200 osmanische Schiffe sind verloren, wohl 30.000 Osmanen und 7.500 Christen tot. Mehr als 12.000 christliche Rudersklaven kommen frei. Ein junger Soldat verliert den Gebrauch der linken Hand: Miguel de Cervantes. Schon ein Jahr später hat der Sultan eine neue Flotte, und Zypern behält er.",
+        "en": "The pope has united Spain, Venice and others in a Holy League. Off the coast of Greece more than 400 galleys meet. On both sides slaves, prisoners and convicts sit chained at the oars. After four hours the League has won. About 200 Ottoman ships are lost, probably 30,000 Ottomans and 7,500 Christians are dead. More than 12,000 Christian galley slaves are freed. A young soldier loses the use of his left hand: Miguel de Cervantes. Only a year later the sultan has a new fleet, and he keeps Cyprus."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Giorgio-vasari-battle-of-lepanto.jpg",
+        "caption": {
+          "de": "Die Flotten vor der Schlacht. Fresko von Giorgio Vasari im Vatikan, 1572",
+          "en": "The fleets before the battle. Fresco by Giorgio Vasari in the Vatican, 1572"
+        },
+        "credit": "Giorgio Vasari",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "'The Battle of Lepanto', painting by Andries van Eertvelt.jpg",
+        "caption": {
+          "de": "Die Schlacht, gemalt von Andries van Eertvelt, 1640",
+          "en": "The battle, painted by Andries van Eertvelt, 1640"
+        },
+        "credit": "Andries van Eertvelt",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 27500,
+        "high": 50000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Opfer beider Seiten zusammen; die Angaben gehen weit auseinander.",
+          "en": "Dead of both sides together; the figures differ widely."
+        }
+      }
+    ]
+  }
+}

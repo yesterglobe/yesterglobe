@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:algiers-raid-iceland",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Korsaren verschleppen Isländer nach Algier",
+    "en": "Corsairs carry Icelanders off to Algiers"
+  },
+  "summary": {
+    "de": "Drei Schiffe landen auf den Westmännerinseln. Rund 400 Menschen werden als Sklaven verkauft.",
+    "en": "Three ships land on the Westman Islands. About 400 people are sold as slaves."
+  },
+  "time": {
+    "start": "1627-06-20",
+    "end": "1627-07-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2149737",
+    "wikipedia": {
+      "en": "Turkish Abductions"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+      "title": "Wikipedia (en): Turkish Abductions",
+      "locator": "Introduction; Vestmannaeyjar; Raids"
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/news-archive/2018/christian-muslim-relations-from-iceland-to-algiers",
+      "title": "University of Birmingham: Christian-Muslim relations from Iceland to Algiers - University of Birmingham",
+      "locator": "Paragraph beginning “It transpires that in 1627 there …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/piracy",
+      "title": "Encyclopedia.com: Piracy",
+      "locator": "Paragraph beginning “Things changed again after the Ottoman …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-20.27, 63.44],
+      "name": {
+        "de": "Heimaey, Westmännerinseln",
+        "en": "Heimaey, Westman Islands"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vom Atlantik bis ins Mittelmeer machen beide Seiten Jagd auf Menschen: Christen verkaufen Muslime auf Malta, Korsaren aus Nordafrika holen Christen. Im Sommer 1627 kommen sie bis nach Island, geführt auch von Männern aus den Niederlanden. Auf der Insel Heimaey treiben sie die Bewohner zusammen, töten Alte und zünden die Kirche an. Der Pfarrer Ólafur Egilsson wird mit seiner Familie verschleppt. In Algier schickt man ihn zum König von Dänemark, um Lösegeld zu holen. Erst nach neun Jahren und mehr kommen etwa fünfzig frei. Viele andere sehen Island nie wieder.",
+        "en": "From the Atlantic to the Mediterranean both sides hunt people: Christians sell Muslims on Malta, corsairs from North Africa take Christians. In the summer of 1627 they come as far as Iceland, led among others by men from the Netherlands. On the island of Heimaey they round up the inhabitants, kill old people and set fire to the church. The pastor Ólafur Egilsson is carried off with his family. In Algiers he is sent to the king of Denmark to fetch a ransom. Only after nine years and more are about fifty freed. Many others never see Iceland again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marche aux esclaves d alger gravure.jpg",
+        "caption": {
+          "de": "Verkauf christlicher Gefangener in Algier. Stich von Jan Luyken, 1684",
+          "en": "Sale of Christian captives in Algiers. Engraving by Jan Luyken, 1684"
+        },
+        "credit": "Jan Luyken",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "En kort Beretning om De Tyrkiske Søe-Røveres.png",
+        "caption": {
+          "de": "Der Bericht des entführten Pfarrers Ólafur Egilsson, gedruckt 1741",
+          "en": "The report of the captured pastor Ólafur Egilsson, printed in 1741"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 400,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

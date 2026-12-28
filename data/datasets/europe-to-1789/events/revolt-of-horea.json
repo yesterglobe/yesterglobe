@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:revolt-of-horea",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Horea: Die Bauern Siebenbürgens stehen auf",
+    "en": "Horea: the peasants of Transylvania rise"
+  },
+  "summary": {
+    "de": "Er ist zu Fuß bis Wien gegangen, um dem Kaiser zu erzählen, wie es den Leuten geht.",
+    "en": "He went all the way to Vienna to tell the emperor how his people live."
+  },
+  "time": {
+    "start": "1784-10-31",
+    "end": "1785-02-28"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q694246",
+    "wikipedia": {
+      "en": "Revolt of Horea, Cloșca, and Crișan",
+      "de": "Horea-Aufstand in Siebenbürgen 1784"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Revolt_of_Horea,_Cloșca,_and_Crișan",
+      "title": "Wikipedia (en): Revolt of Horea, Cloșca, and Crișan",
+      "locator": "Introduction; The revolt; Legacy"
+    },
+    {
+      "url": "https://adevarul.ro/stiri-locale/botosani/de-ce-a-izbucnit-rascoala-lui-horea-closca-si-2120579.html",
+      "title": "Adevărul: De ce a izbucnit răscoala lui Horea, Cloşca şi Crişan. Care era situaţia iobagilor în anul 1784 | adevarul.ro",
+      "locator": "Paragraph beginning “Horea, un moţ din Apuseni, fostă …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.056, 46.363],
+      "name": {
+        "de": "Câmpeni, Siebenbürgen",
+        "en": "Câmpeni, Transylvania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:romanians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:transylvania",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Siebenbürgen haben Ungarn, Sachsen und Szekler Rechte, die Rumänen haben keine, obwohl sie viele sind. Horea, ein Bauer aus den Bergen, reist mehrmals nach Wien und bittet für sie. Nichts geschieht. Als der Kaiser Grenzsoldaten sucht, hoffen Tausende auf Freiheit, doch der Adel verhindert es. Im Herbst 1784 schlagen sie los, gegen den Adel und gegen alle, die nicht orthodox sind. Etwa 4.000 Menschen in 133 Orten werden getötet, die meisten Ungarn. Dann kommt das Heer. Horea und Cloșca werden in Alba Iulia gerädert. Ein halbes Jahr später hebt Joseph die Leibeigenschaft auch hier auf.",
+        "en": "In Transylvania Hungarians, Saxons and Szeklers have rights; the Romanians have none, although they are many. Horea, a farmer from the mountains, travels to Vienna several times and pleads for them. Nothing happens. When the emperor is looking for border soldiers, thousands hope for freedom, but the nobles prevent it. In the autumn of 1784 they strike, against the nobles and against all who are not Orthodox. About 4,000 people in 133 places are killed, most of them Hungarians. Then the army comes. Horea and Cloșca are broken on the wheel in Alba Iulia. Half a year later Joseph abolishes serfdom here too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hora und Klotschka.jpg",
+        "caption": {
+          "de": "Die Hinrichtung von Horea und Cloșca auf einem Druck aus dieser Zeit",
+          "en": "The execution of Horea and Cloșca in a print of that time"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Vasile Ursu Nicola (portrait gravé).jpg",
+        "caption": {
+          "de": "Horea, der eigentlich Vasile Ursu Nicola hieß",
+          "en": "Horea, whose real name was Vasile Ursu Nicola"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 4000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete durch die Aufständischen.",
+          "en": "People killed by the rebels."
+        }
+      }
+    ]
+  }
+}

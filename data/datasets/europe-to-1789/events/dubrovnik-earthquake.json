@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:dubrovnik-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Ein Erdbeben zerstört Dubrovnik",
+    "en": "An earthquake destroys Dubrovnik"
+  },
+  "summary": {
+    "de": "Die kleine Republik lebt vom Handel zwischen Sultan und Venedig. An einem Morgen fällt sie in Trümmer.",
+    "en": "The little republic lives on trade between sultan and Venice. In one morning it falls to rubble."
+  },
+  "time": "1667-04-06",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2576277",
+    "wikipedia": {
+      "en": "1667 Dubrovnik earthquake",
+      "de": "Erdbeben von Dubrovnik 1667"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1667_Dubrovnik_earthquake",
+      "title": "Wikipedia (en): 1667 Dubrovnik earthquake",
+      "locator": "Introduction; Earthquake; Aftermath"
+    },
+    {
+      "url": "https://www.croatiaweek.com/croatia-largest-earthquake-1667-dubrovnik/",
+      "title": "Croatia Week: Croatia's biggest ever earthquake in 1667 | Croatia Week",
+      "locator": "Paragraph beginning “The entire city was almost destroyed …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.1105, 42.641],
+      "name": {
+        "de": "Dubrovnik",
+        "en": "Dubrovnik"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:republic-of-ragusa",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ragusa, das heutige Dubrovnik, zahlt dem Sultan Tribut und regiert sich selbst. Seine Schiffe fahren bis nach England. Am Morgen des 6. April 1667 bebt die Erde. Drei Viertel der öffentlichen Gebäude werden zerstört, danach brennt es. Unter den Toten ist auch der Rektor, das gewählte Oberhaupt. Je nach Schätzung sterben 2.000 bis 5.000 Menschen. Es ist der Anfang vom Ende der Republik. Die Überlebenden bauen sie wieder auf, einheitlich und in hellem Stein, so wie man sie heute kennt.",
+        "en": "Ragusa, today’s Dubrovnik, pays tribute to the sultan and governs itself. Its ships sail as far as England. On the morning of 6 April 1667 the earth shakes. Three quarters of the public buildings are destroyed, and then fires burn. Among the dead is the rector, the elected head. Depending on the estimate, 2,000 to 5,000 people die. It is the beginning of the end of the republic. The survivors rebuild it, uniform and in pale stone, as we know it today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dubrovnik before 1667.jpg",
+        "caption": {
+          "de": "Dubrovnik vor dem Erdbeben, 17. Jahrhundert",
+          "en": "Dubrovnik before the earthquake, 17th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2000,
+        "high": 5000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

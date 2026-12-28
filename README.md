@@ -59,6 +59,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `asia-since-1945`        | Independence, wars and uprisings, growth and daily life, 1945 to 2026     | Curated here                   | CC BY 4.0 |
 | `europe-to-1100`         | Kingdoms after Rome, monks, Vikings, Córdoba and Kyiv, 449 to 1100        | Curated here                   | CC BY 4.0 |
 | `europe-to-1517`         | Cathedrals, the plague, Joan of Arc, Granada and Luther, 1100 to 1517     | Curated here                   | CC BY 4.0 |
+| `europe-to-1789`         | Reformation, wars of religion, science and enlightenment, 1517 to 1789    | Curated here                   | CC BY 4.0 |
 | `ww2-1939`               | The road to war and the invasion of Poland, with sources                  | Curated here                   | CC BY 4.0 |
 | `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy              | Curated here                   | CC BY 4.0 |
 | `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz        | Curated here                   | CC BY 4.0 |

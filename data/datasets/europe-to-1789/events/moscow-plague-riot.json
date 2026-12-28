@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:moscow-plague-riot",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Pest und Aufstand in Moskau",
+    "en": "Plague and revolt in Moscow"
+  },
+  "summary": {
+    "de": "Der Erzbischof verbietet das Gebet vor einer Ikone, damit sich niemand ansteckt. Die Menge bringt ihn um.",
+    "en": "The archbishop forbids praying before an icon so that nobody is infected. The crowd kills him."
+  },
+  "time": {
+    "start": "1771-09-15",
+    "end": "1771-09-17",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4518057",
+    "wikipedia": {
+      "en": "Moscow plague riot of 1771",
+      "de": "Moskauer Pestrevolte"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moscow_plague_riot_of_1771",
+      "title": "Wikipedia (en): Moscow plague riot of 1771",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1770–1772_Russian_plague",
+      "title": "Wikipedia (en): 1770–1772 Russian plague",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/catherine-ii",
+      "title": "Encyclopedia.com: Catherine Ii",
+      "locator": "Paragraph beginning “Catherine's government followed a general policy …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.626, 55.756],
+      "name": {
+        "de": "Kitai-Gorod, Moskau",
+        "en": "Kitay-gorod, Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Pest kommt aus dem Krieg gegen die Osmanen nach Norden. 1771 breitet sie sich in Moskau aus. Märkte, Fabriken und Bäder sind geschlossen, Kranke werden weggesperrt und ihre Sachen vernichtet, ohne Ersatz. Viele beten vor einer Ikone am Stadttor. Als Erzbischof Ambrosius das verhindern will, läutet die Sturmglocke, Tausende stürmen in den Kreml. Am nächsten Tag finden sie ihn und schlagen ihn tot. Die Armee schießt. Mindestens 52.000 Menschen sterben an der Pest, jeder sechste oder mehr. Der Glocke lässt Katharina den Klöppel herausschneiden.",
+        "en": "The plague comes north from the war against the Ottomans. In 1771 it spreads in Moscow. Markets, factories and baths are closed, the sick are locked away and their belongings destroyed without compensation. Many pray before an icon at the city gate. When Archbishop Ambrose tries to prevent this the alarm bell rings, and thousands storm the Kremlin. The next day they find him and beat him to death. The army shoots. At least 52,000 people die of the plague, one in six or more. Catherine has the clapper cut out of the bell."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Chumbunt.png",
+        "caption": {
+          "de": "Der Aufstand, gemalt von Ernst Lissner in den 1930er Jahren",
+          "en": "The riot, painted by Ernst Lissner in the 1930s"
+        },
+        "credit": "Ernst Lissner",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 52000,
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch die Pest in Moskau, nicht durch den Aufstand.",
+          "en": "Deaths from the plague in Moscow, not from the revolt."
+        }
+      }
+    ]
+  }
+}

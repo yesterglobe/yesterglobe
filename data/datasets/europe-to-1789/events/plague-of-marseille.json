@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:plague-of-marseille",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Pest kommt noch einmal: Marseille 1720",
+    "en": "The plague comes once more: Marseille 1720"
+  },
+  "summary": {
+    "de": "Ein Schiff voller Stoffe darf zu früh in den Hafen. Die Hälfte der Stadt stirbt.",
+    "en": "A ship full of cloth is let into port too early. Half the city dies."
+  },
+  "time": {
+    "start": "1720-05-25",
+    "end": "1722"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1936002",
+    "wikipedia": {
+      "en": "Great Plague of Marseille",
+      "de": "Große Pest von Marseille"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Plague_of_Marseille",
+      "title": "Wikipedia (en): Great Plague of Marseille",
+      "locator": "Introduction; Outbreak and fatalities"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/plague",
+      "title": "Encyclopedia.com: Plague",
+      "locator": "Paragraph beginning “Plague, whatever its cause or causes …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.3698, 43.2965],
+      "name": {
+        "de": "Marseille",
+        "en": "Marseille"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf der „Grand-Saint-Antoine“ aus dem Orient sind unterwegs Menschen gestorben. Eigentlich müsste sie lange in Quarantäne. Doch die Ladung gehört auch mächtigen Kaufleuten der Stadt, und sie soll zur Messe. Bald liegen Tote in den Straßen. In zwei Jahren sterben in Marseille etwa 50.000 von rund 90.000 Menschen, im Umland noch einmal so viele. Eine Mauer aus Steinen, die Pestmauer, soll die Provence abriegeln, wer sie überwindet, dem droht der Tod. Es ist der letzte große Ausbruch der Pest in Westeuropa.",
+        "en": "On the “Grand-Saint-Antoine” from the Orient people have died on the way. She ought to stay in quarantine for a long time. But the cargo belongs partly to powerful merchants of the city, and it is meant for the fair. Soon the dead are lying in the streets. In two years about 50,000 of some 90,000 people die in Marseille, and as many again in the country around. A wall of stones, the plague wall, is to seal off Provence; whoever gets across faces death. It is the last great outbreak of plague in western Europe."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Michel Serre-Peste-Cours Belsunce.jpg",
+        "caption": {
+          "de": "Marseille während der Pest, gemalt von Michel Serre, der dabei war, 1721",
+          "en": "Marseille during the plague, painted by Michel Serre, who was there, 1721"
+        },
+        "credit": "Michel Serre",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Mur de la peste.jpg",
+        "caption": {
+          "de": "Reste der Pestmauer in der Provence, 2004",
+          "en": "Remains of the plague wall in Provence, 2004"
+        },
+        "credit": "Psycho Chicken",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Davon rund 50.000 in der Stadt.",
+          "en": "About 50,000 of them in the city."
+        }
+      }
+    ]
+  }
+}

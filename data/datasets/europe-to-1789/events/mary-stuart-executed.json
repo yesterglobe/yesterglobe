@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:mary-stuart-executed",
+  "kind": "event.politics",
+  "title": {
+    "de": "Maria Stuart wird geköpft",
+    "en": "Mary, Queen of Scots, is beheaded"
+  },
+  "summary": {
+    "de": "Neunzehn Jahre ist die Königin der Schotten in England gefangen. Dann unterschreibt Elisabeth das Urteil.",
+    "en": "For nineteen years the Queen of Scots is a prisoner in England. Then Elizabeth signs the sentence."
+  },
+  "time": {
+    "start": "1587-02-08",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q131412",
+    "wikipedia": {
+      "en": "Mary, Queen of Scots",
+      "de": "Maria Stuart"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots",
+      "title": "Wikipedia (en): Mary, Queen of Scots",
+      "locator": "Introduction; Execution"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Union_of_the_Crowns",
+      "title": "Wikipedia (en): Union of the Crowns",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/09764a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Mary Queen of Scots",
+      "locator": "Paragraph beginning “Mary Stuart, born at Linlithgow, 8 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mary-queen-scots",
+      "title": "Encyclopedia.com: Mary Queen of Scots",
+      "locator": "Paragraph beginning “Various negotiations for Mary's marriage took …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.4367, 52.5243],
+      "name": {
+        "de": "Schloss Fotheringhay",
+        "en": "Fotheringhay Castle"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-scotland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Maria Stuart ist mit sechs Tagen Königin von Schottland geworden, mit sechzehn Königin von Frankreich, mit achtzehn Witwe. In Schottland heiratet sie den Mann, der wohl ihren zweiten Mann ermordet hat. Der Adel stürzt sie, sie flieht zu ihrer Verwandten Elisabeth. Die sperrt sie ein, denn viele Katholiken halten Maria für die rechtmäßige Königin Englands. Nach fast neunzehn Jahren wird ihr die Mitwissenschaft an einem Mordplan nachgewiesen. Der Henker braucht mehr als einen Schlag. Ihr Sohn Jakob wird 1603 König von beiden Ländern.",
+        "en": "Mary Stuart became Queen of Scotland at six days old, Queen of France at sixteen and a widow at eighteen. In Scotland she marries the man who probably murdered her second husband. The nobles overthrow her, and she flees to her relative Elizabeth. Elizabeth locks her up, for many Catholics see Mary as the rightful queen of England. After almost nineteen years it is proved that she knew of a plan for murder. The executioner needs more than one blow. Her son James becomes king of both countries in 1603."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mary Queen of Scots by Nicholas Hilliard 1578.jpg",
+        "caption": {
+          "de": "Maria Stuart, gemalt von Nicholas Hilliard, um 1578",
+          "en": "Mary, Queen of Scots, painted by Nicholas Hilliard, about 1578"
+        },
+        "credit": "Nicholas Hilliard",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "ExecutionOf MaryQueenOfScots DrawingBy RobertBeale 1587.png",
+        "caption": {
+          "de": "Die Hinrichtung im Saal, gezeichnet von Robert Beale, der dabei war",
+          "en": "The execution in the hall, drawn by Robert Beale, who was there"
+        },
+        "credit": "Robert Beale (1541-1601), Clerk of the Privy Council to Queen Elizabeth I",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

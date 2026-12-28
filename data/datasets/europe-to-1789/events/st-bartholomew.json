@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:st-bartholomew",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Bartholomäusnacht",
+    "en": "The St Bartholomew’s Day massacre"
+  },
+  "summary": {
+    "de": "Zu einer Hochzeit sind die Hugenotten nach Paris gekommen. In der Nacht beginnt das Morden.",
+    "en": "The Huguenots have come to Paris for a wedding. At night the killing begins."
+  },
+  "time": {
+    "start": "1572-08-24",
+    "end": "1572-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q163891",
+    "wikipedia": {
+      "en": "St. Bartholomew's Day massacre",
+      "de": "Bartholomäusnacht"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Bartholomew's_Day_massacre",
+      "title": "Wikipedia (en): St. Bartholomew's Day massacre",
+      "locator": "Background; Introduction; Reactions; Paris"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/st-bartholomews-day-massacre",
+      "title": "Encyclopedia.com: St. Bartholomew's Day Massacre",
+      "locator": "Paragraph beginning “ST. BARTHOLOMEW'S DAY MASSACRE. Early on …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/13333b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Saint Bartholomew's Day Massacre",
+      "locator": "Paragraph beginning “The first point argued was whether …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.341, 48.8596],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:huguenots",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine Hochzeit soll Frieden bringen: Heinrich von Navarra, der Führer der Hugenotten, heiratet die Schwester des Königs. Vier Tage später wird Admiral Coligny, ihr klügster Kopf, angeschossen. Der Hof fürchtet Rache und beschließt, die Anführer zu töten. In der Nacht auf den 24. August wird Coligny ermordet. Dann fallen Nachbarn über Nachbarn her, tagelang, erst in Paris, danach in vielen anderen Städten. Leichen treiben in der Seine. Schätzungen reichen von 5.000 bis 30.000 Toten in ganz Frankreich. Der Papst lässt ein Dankfest feiern.",
+        "en": "A wedding is meant to bring peace: Henry of Navarre, the leader of the Huguenots, marries the king’s sister. Four days later Admiral Coligny, their wisest head, is shot and wounded. The court fears revenge and decides to kill the leaders. In the night to 24 August Coligny is murdered. Then neighbours fall upon neighbours, for days, first in Paris, then in many other towns. Bodies drift in the Seine. Estimates range from 5,000 to 30,000 dead in all of France. The pope has a service of thanksgiving held."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "La masacre de San Bartolomé, por François Dubois.jpg",
+        "caption": {
+          "de": "Das Massaker, gemalt von François Dubois, einem Hugenotten",
+          "en": "The massacre, painted by François Dubois, a Huguenot"
+        },
+        "credit": "François Dubois",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Gregory XIII medal.jpg",
+        "caption": {
+          "de": "Papst Gregor XIII. ließ 1572 diese Medaille auf den Mord an den Hugenotten prägen",
+          "en": "Pope Gregory XIII had this medal struck in 1572 for the killing of the Huguenots"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 5000,
+        "high": 30000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

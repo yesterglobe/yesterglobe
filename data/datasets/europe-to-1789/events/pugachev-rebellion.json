@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:pugachev-rebellion",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Pugatschow: Ein Kosake gibt sich als Zar aus",
+    "en": "Pugachev: a Cossack claims to be the tsar"
+  },
+  "summary": {
+    "de": "Peter III. sei gar nicht tot, sagt er. Er verspricht Land und Freiheit, und das halbe Reich brennt.",
+    "en": "Peter III is not dead at all, he says. He promises land and freedom, and half the empire burns."
+  },
+  "time": {
+    "start": "1773-09",
+    "end": "1775-01-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154100",
+    "wikipedia": {
+      "en": "Pugachev's Rebellion",
+      "de": "Pugatschow-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pugachev's_Rebellion",
+      "title": "Wikipedia (en): Pugachev's Rebellion",
+      "locator": "Introduction; Challenge to the Russian state; Defeat"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pugachev-revolt-1773-1775",
+      "title": "Encyclopedia.com: Pugachev Revolt (1773–1775)",
+      "locator": "Paragraphs beginning “PUGACHEV REVOLT (1773–1775). Emelian Pugachev (1742–1775) …”; “Part of Pugachev's unique appeal was …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/emelian-ivanovich-pugachev",
+      "title": "Encyclopedia.com: Emelian Ivanovich Pugachev",
+      "locator": "Paragraphs beginning “Pugachev fled southward down the Volga …”; “About sixty rebels issued a first …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [55.1, 51.768],
+      "name": {
+        "de": "Orenburg",
+        "en": "Orenburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cossacks",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:russian-serfs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Jemeljan Pugatschow ist ein entlaufener Soldat vom Don. Am Fluss Jaik sagt er den Kosaken, er sei der ermordete Zar. Kosaken, Baschkiren, Tataren, Arbeiter aus den Eisenhütten und Leibeigene schließen sich an. Er verspricht ihnen Land und das Ende der Leibeigenschaft. Sie belagern Orenburg, plündern Kasan, und wohl 3.000 Gutsbesitzer sterben. Dann verliert er, und die eigenen Leute liefern ihn aus. Im Januar 1775 wird er in Moskau hingerichtet. Für die Bauern wird nichts besser. Den Fluss lässt Katharina umbenennen.",
+        "en": "Yemelyan Pugachev is a runaway soldier from the Don. By the river Yaik he tells the Cossacks that he is the murdered tsar. Cossacks, Bashkirs, Tatars, workers from the ironworks and serfs join him. He promises them land and an end to serfdom. They besiege Orenburg, plunder Kazan, and probably 3,000 landowners die. Then he loses, and his own people hand him over. In January 1775 he is executed in Moscow. Nothing gets better for the peasants. Catherine has the river renamed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pugachyov.jpg",
+        "caption": {
+          "de": "Jemeljan Pugatschow, 18. Jahrhundert",
+          "en": "Yemelyan Pugachev, 18th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Суд Пугачева.jpg",
+        "caption": {
+          "de": "Pugatschow hält Gericht, gemalt von Wassili Perow, 1879",
+          "en": "Pugachev sits in judgement, painted by Vasily Perov, 1879"
+        },
+        "credit": "Vasily Perov",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

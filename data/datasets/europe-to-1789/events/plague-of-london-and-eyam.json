@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:plague-of-london-and-eyam",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Pest in London, und ein Dorf sperrt sich ein",
+    "en": "Plague in London, and a village locks itself in"
+  },
+  "summary": {
+    "de": "In London sterben 100.000. In Eyam bleiben die Menschen freiwillig, damit niemand sonst krank wird.",
+    "en": "In London 100,000 die. In Eyam people stay of their own will so that nobody else falls ill."
+  },
+  "time": {
+    "start": "1665",
+    "end": "1666-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q917048",
+    "wikipedia": {
+      "en": "Great Plague of London",
+      "de": "Große Pest von London"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Plague_of_London",
+      "title": "Wikipedia (en): Great Plague of London",
+      "locator": "Introduction; The recording of deaths"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eyam",
+      "title": "Wikipedia (en): Eyam",
+      "locator": "1665 plague outbreak"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/english-literature-1500-1799-biographies/samuel-pepys",
+      "title": "Encyclopedia.com: Samuel Pepys",
+      "locator": "Paragraph beginning “Increased Naval Responsibilities When the Dutch …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.675, 53.284],
+      "name": {
+        "de": "Eyam, Derbyshire",
+        "en": "Eyam, Derbyshire"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1665 stirbt in London fast ein Viertel der Menschen. Wer kann, flieht. Häuser mit Kranken bekommen ein rotes Kreuz an die Tür und einen Wächter davor. Ein Schneider im Dorf Eyam bekommt ein Bündel Stoff aus der Stadt, darin sind Flöhe. Bald sterben die ersten. Pfarrer William Mompesson überzeugt das Dorf, sich abzuriegeln. Nachbarn legen Essen an einen Stein, das Geld liegt in Essig. Jede Familie begräbt ihre Toten selbst. Nach vierzehn Monaten sind wohl 260 Menschen tot. Ob das Opfer nötig war, wird bis heute diskutiert.",
+        "en": "In 1665 almost a quarter of London’s people die. Whoever can, flees. Houses with the sick get a red cross on the door and a watchman outside. A tailor in the village of Eyam receives a bundle of cloth from the city, with fleas in it. Soon the first die. The rector William Mompesson persuades the village to shut itself off. Neighbours leave food at a stone, and the money lies in vinegar. Each family buries its own dead. After fourteen months probably 260 people are dead. Whether the sacrifice was needed is debated to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nine images of the plague in London, 17th century Wellcome L0016640.jpg",
+        "caption": {
+          "de": "Bilder aus der Pestzeit in London, 17. Jahrhundert",
+          "en": "Scenes from the plague in London, 17th century"
+        },
+        "credit": "Unknown (Wellcome Collection)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Boundary Stone, Eyam.jpg",
+        "caption": {
+          "de": "Der Grenzstein von Eyam. In die Löcher legte man wohl Münzen für die Waren",
+          "en": "The boundary stone of Eyam. Coins for goods were probably put in the holes"
+        },
+        "credit": "Smb1001",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In London. In Eyam etwa 260.",
+          "en": "In London. In Eyam about 260."
+        }
+      }
+    ]
+  }
+}

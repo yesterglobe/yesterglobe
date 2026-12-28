@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:vasa-sinks",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das stolzeste Schiff Schwedens sinkt sofort",
+    "en": "Sweden’s proudest ship sinks at once"
+  },
+  "summary": {
+    "de": "Die „Vasa“ kommt 1.300 Meter weit. 333 Jahre später holt man sie fast ganz wieder herauf.",
+    "en": "The “Vasa” gets 1,300 metres. 333 years later she is raised almost whole."
+  },
+  "time": {
+    "start": "1628-08-10",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q219821",
+    "wikipedia": {
+      "en": "Vasa (ship)",
+      "de": "Vasa"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+      "title": "Wikipedia (en): Vasa (ship)",
+      "locator": "Introduction; Sinking"
+    },
+    {
+      "url": "https://www.vasamuseet.se/en/explore/short-facts-about-vasa",
+      "title": "Vasa Museum: Short facts about Vasa",
+      "locator": "Paragraph beginning “Vasa sailed for only about 20 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.101, 59.323],
+      "name": {
+        "de": "Hafen von Stockholm",
+        "en": "Stockholm harbour"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "König Gustav Adolf braucht Schiffe für seinen Krieg und drängt zur Eile. Die „Vasa“ trägt Kanonen auf zwei Decks und Hunderte bunt bemalter Figuren. Sie ist oben zu schwer. Beim Test im Hafen schwankt sie so, dass man abbricht, doch niemand wagt es, dem König zu schreiben. Am 10. August 1628 läuft sie aus. Ein Windstoß legt sie auf die Seite, Wasser schießt durch die offenen Luken. Etwa dreißig Menschen ertrinken. Bestraft wird keiner. 1961 wird das Schiff gehoben. Heute steht es in Stockholm in einem eigenen Museum.",
+        "en": "King Gustavus Adolphus needs ships for his war and presses for haste. The “Vasa” carries cannon on two decks and hundreds of brightly painted figures. She is too heavy at the top. In a test in the harbour she rocks so much that it is broken off, but nobody dares to write to the king. On 10 August 1628 she sets sail. A gust lays her on her side, and water pours through the open ports. About thirty people drown. Nobody is punished. In 1961 the ship is raised. Today she stands in a museum of her own in Stockholm."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Vasa from the Bow.jpg",
+        "caption": {
+          "de": "Die Vasa im Museum in Stockholm",
+          "en": "The Vasa in the museum in Stockholm"
+        },
+        "credit": "JavierKohen",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Vasa 14 maj 1961.jpg",
+        "caption": {
+          "de": "Die geborgene Vasa auf dem Weg ins Trockendock, Mai 1961",
+          "en": "The recovered Vasa on the way to the dry dock, May 1961"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 30,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

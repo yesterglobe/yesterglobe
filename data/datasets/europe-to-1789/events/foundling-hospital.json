@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:foundling-hospital",
+  "kind": "event.society",
+  "title": {
+    "de": "London nimmt ausgesetzte Kinder auf",
+    "en": "London takes in abandoned children"
+  },
+  "summary": {
+    "de": "Ein alter Kapitän sieht jeden Tag Säuglinge am Straßenrand. Er braucht viele Jahre, bis man ihm zuhört.",
+    "en": "An old sea captain sees babies by the roadside every day. It takes him many years to be heard."
+  },
+  "time": {
+    "start": "1741-03-25",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1439887",
+    "wikipedia": {
+      "en": "Foundling Hospital",
+      "de": "Foundling Hospital"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foundling_Hospital",
+      "title": "Wikipedia (en): Foundling Hospital",
+      "locator": "Foundation; The new hospital"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/childhood-and-childrearing",
+      "title": "Encyclopedia.com: Childhood and Childrearing",
+      "locator": "Paragraph beginning “Infant abandonment was also a fairly …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.12, 51.5245],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:great-britain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Thomas Coram war Seemann. In London stößt er sich daran, dass neugeborene Kinder auf der Straße sterben. Er sammelt Unterschriften, zuerst von 21 adligen Frauen. 1741 öffnet sein Findelhaus. Mütter lassen ein Zeichen zurück, eine Münze oder ein Stück Stoff, damit sie ihr Kind später erkennen. Als der Staat ab 1756 verlangt, dass alle aufgenommen werden, kommen in knapp vier Jahren fast 15.000 Kinder. Nur etwa 4.400 davon werden alt genug für eine Lehre. Händel spielt für das Haus den „Messias“.",
+        "en": "Thomas Coram was a seaman. In London it troubles him that newborn children die in the street. He collects signatures, first from 21 noblewomen. In 1741 his Foundling Hospital opens. Mothers leave a token, a coin or a piece of cloth, so that they can recognise their child later. When the state demands from 1756 that all be admitted, almost 15,000 children come in under four years. Only about 4,400 of them live long enough to be apprenticed. Handel performs “Messiah” for the house."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hogarth coram.jpg",
+        "caption": {
+          "de": "Thomas Coram, gemalt von William Hogarth, 1740",
+          "en": "Thomas Coram, painted by William Hogarth, 1740"
+        },
+        "credit": "William Hogarth",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Microcosm of London Plate 037 - Foundling Hospital.jpg",
+        "caption": {
+          "de": "Die Kapelle des Heims, 1809",
+          "en": "The chapel of the hospital, 1809"
+        },
+        "credit": "Thomas Rowlandson (1756–1827) and Augustus Charles Pugin (1762–1832) (after) John Bluck (f",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

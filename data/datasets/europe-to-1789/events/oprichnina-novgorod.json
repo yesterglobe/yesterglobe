@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:oprichnina-novgorod",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Iwan der Schreckliche lässt Nowgorod morden",
+    "en": "Ivan the Terrible has Novgorod massacred"
+  },
+  "summary": {
+    "de": "Männer in Schwarz mit Hundekopf und Besen am Sattel überziehen Russland mit Angst.",
+    "en": "Men in black with a dog’s head and a broom at the saddle spread fear through Russia."
+  },
+  "time": {
+    "start": "1570-01-06",
+    "end": "1570-02-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2663703",
+    "wikipedia": {
+      "en": "Massacre of Novgorod"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Oprichnina",
+      "title": "Wikipedia (en): Oprichnina",
+      "locator": "Establishment; Operations; Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_of_Novgorod",
+      "title": "Wikipedia (en): Massacre of Novgorod",
+      "locator": "Casualties; Trials at Gorodishche; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/oprichnina",
+      "title": "Encyclopedia.com: Oprichnina",
+      "locator": "Paragraphs beginning “The Oprichnina affected various local communities …”; “The tsar sought to maintain a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.275, 58.521],
+      "name": {
+        "de": "Nowgorod",
+        "en": "Novgorod"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:tsardom-of-russia",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1565 teilt Zar Iwan sein Land. Im einen Teil herrschen seine eigenen Leute, die Opritschniki. Sie tragen Schwarz wie Mönche, am Sattel hängen ein Hundekopf und ein Besen: Verrat erschnüffeln und hinausfegen. Sie morden, wen der Zar verdächtigt. Im Januar 1570 zieht er mit ihnen nach Nowgorod, weil die Stadt angeblich zu Polen will. Wochenlang wird gefoltert. Frauen und Kinder werden gefesselt in den eisigen Fluss geworfen. Forscher schätzen die Toten auf 2.500 bis 15.000. Beweise für den Verrat gibt es kaum. Zwei Jahre später schafft Iwan die Opritschnina ab.",
+        "en": "In 1565 Tsar Ivan divides his country. In one part his own men rule, the oprichniki. They wear black like monks, and a dog’s head and a broom hang from the saddle: to sniff out treason and sweep it away. They murder whomever the tsar suspects. In January 1570 he marches with them to Novgorod because the city allegedly wants to go over to Poland. For weeks people are tortured. Women and children are bound and thrown into the icy river. Scholars put the dead at 2,500 to 15,000. There is hardly any proof of the treason. Two years later Ivan abolishes the oprichnina."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Khudiakov-Oprichniki.jpg",
+        "caption": {
+          "de": "Männer der Opritschnina vor einem Tor. Gemälde von Wassili Chudjakow, vor 1871",
+          "en": "Men of the oprichnina at a gate. Painting by Vasily Khudyakov, before 1871"
+        },
+        "credit": "Vasily Khudiakov",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Oprichnik by Vasnetsov.jpg",
+        "caption": {
+          "de": "Reiter der Opritschnina kommen, alle laufen fort. Bühnenbild von Apollinari Wasnezow, 1911",
+          "en": "Riders of the oprichnina come and everyone runs. Stage design by Apollinary Vasnetsov, 1911"
+        },
+        "credit": "Apollinary Vasnetsov",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2500,
+        "high": 15000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

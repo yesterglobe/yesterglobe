@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:salzburg-protestants-to-east-prussia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Salzburger ziehen nach Ostpreußen",
+    "en": "The people of Salzburg walk to East Prussia"
+  },
+  "summary": {
+    "de": "Sechsundzwanzig Züge mit je 800 Menschen gehen quer durch Deutschland. In protestantischen Städten schenken die Leute ihnen Essen und Geld.",
+    "en": "Twenty-six columns of 800 people each walk across Germany. In Protestant towns people give them food and money."
+  },
+  "time": {
+    "start": "1732-04",
+    "end": "1732-08"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Salzburg_Protestants",
+      "title": "Wikipedia (en): Salzburg Protestants",
+      "locator": "Emigration to Prussia"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-salzburg-protestants-are-driven-out-of-austria-and-settle-in-prussia-in-the-year-1732-1734",
+      "title": "German History in Documents and Images: The Salzburg Protestants are Driven out of Austria and Settle in Prussia in the Year 1732 (1734) | German History in Documents and Images",
+      "locator": "Paragraph beginning “In 1731, the Archbishop of Salzburg …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:protestants",
+      "means": "person",
+      "path": [
+        {
+          "t": "1732-04-10",
+          "at": [13.05, 47.8],
+          "place": "Salzburg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Salzburg_Protestants",
+              "title": "Wikipedia (en): Salzburg Protestants",
+              "locator": "Emigration to Prussia"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1732-04-22",
+          "at": [10.9, 48.37],
+          "place": "Augsburg",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1732-05-05",
+          "at": [12.37, 51.34],
+          "place": "Leipzig",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1732-05-14",
+          "at": [13.4, 52.52],
+          "place": "Berlin",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1732-05-20",
+          "at": [14.55, 53.43],
+          "place": "Stettin, heute Szczecin",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1732-05-24",
+          "at": [17.5, 55.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1732-05-28",
+          "at": [20.5, 54.71],
+          "place": "Königsberg, heute Kaliningrad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Salzburg_Protestants",
+              "title": "Wikipedia (en): Salzburg Protestants",
+              "locator": "Emigration to Prussia"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:salzburg-protestants"
+      }
+    ]
+  }
+}

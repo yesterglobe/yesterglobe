@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:marian-burnings",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Maria I. verbrennt Protestanten",
+    "en": "Mary I burns Protestants"
+  },
+  "summary": {
+    "de": "Die Tochter Heinrichs VIII. macht England wieder katholisch. Über 280 Menschen sterben auf dem Scheiterhaufen.",
+    "en": "The daughter of Henry VIII makes England Catholic again. More than 280 people die at the stake."
+  },
+  "time": {
+    "start": "1555-02-04",
+    "end": "1558-11-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q82674",
+    "wikipedia": {
+      "en": "Mary I",
+      "de": "Maria I. (England)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mary_I",
+      "title": "Wikipedia (en): Mary I",
+      "locator": "Introduction; Religious policy; Legacy"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/puritanism",
+      "title": "Encyclopedia.com: Puritanism",
+      "locator": "Paragraph beginning “Puritanism was born out of dissatisfaction …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1017, 51.5187],
+      "name": {
+        "de": "Smithfield, London",
+        "en": "Smithfield, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:protestants",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Maria hat nie verziehen, wie ihr Vater ihre Mutter verstieß. Als sie 1553 Königin wird, führt sie England zum Papst zurück und heiratet Philipp von Spanien. Wer beim neuen Glauben bleibt, gilt als Ketzer. Mehr als 280 Menschen werden lebendig verbrannt, darunter vier Bischöfe, die meisten aber sind einfache Leute. Der alte Erzbischof Cranmer muss zusehen, wie zwei Freunde brennen, und widerruft. Verbrannt wird er trotzdem und nimmt vorher alles zurück. Ein Buch von John Foxe macht diese Toten berühmt. Protestanten nennen die Königin später die blutige Maria.",
+        "en": "Mary has never forgiven how her father cast off her mother. When she becomes queen in 1553 she leads England back to the pope and marries Philip of Spain. Whoever keeps the new faith counts as a heretic. More than 280 people are burned alive, among them four bishops, but most are ordinary people. The old archbishop Cranmer has to watch two friends burn, and recants. He is burned all the same, and first takes everything back. A book by John Foxe makes these dead famous. Protestants later call the queen Bloody Mary."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mary1 by Eworth 3.jpg",
+        "caption": {
+          "de": "Maria I., gemalt von Hans Eworth",
+          "en": "Mary I, painted by Hans Eworth"
+        },
+        "credit": "Hans Eworth",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 280,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:koliivshchyna",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Aufstand der Hajdamaken und das Massaker von Uman",
+    "en": "The haidamak uprising and the massacre of Uman"
+  },
+  "summary": {
+    "de": "Bauern und Kosaken erheben sich gegen den polnischen Adel. In Uman töten sie Tausende, vor allem Juden.",
+    "en": "Peasants and Cossacks rise against the Polish nobles. In Uman they kill thousands, above all Jews."
+  },
+  "time": {
+    "start": "1768-05",
+    "end": "1768-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1659789",
+    "wikipedia": {
+      "en": "Koliivshchyna",
+      "de": "Kolijiwschtschyna-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CO%5CKoliivshchynarebellion.htm",
+      "title": "Internet Encyclopedia of Ukraine: Koliivshchyna rebellion",
+      "locator": "Paragraphs beginning “A major achievement of the uprising …”; “Koliivshchyna rebellion. A major haidamaka rebellion …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Koliivshchyna",
+      "title": "Wikipedia (en): Koliivshchyna",
+      "locator": "Events"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.222, 48.75],
+      "name": {
+        "de": "Uman",
+        "en": "Uman"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cossacks",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:polish-lithuanian-commonwealth",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Westlich des Dnipro gehört das Land polnischen Herren, die Bauern sind orthodox und unfrei. 1768 ruft Maksym Salisnjak zum Aufstand. Seine Leute heißen Hajdamaken. In Uman haben sich polnische Adlige und Juden in Sicherheit gebracht. Der Hauptmann Iwan Gonta läuft über, das Tor geht auf. In Kirchen und Synagoge werden Männer, Frauen und Kinder getötet, viele tausend Menschen. Russische Truppen beenden den Aufstand, Polen lässt Gonta zu Tode foltern. In Liedern ist er ein Held. Für Polen und Juden steht sein Name für den Mord.",
+        "en": "West of the Dnipro the land belongs to Polish lords; the peasants are Orthodox and unfree. In 1768 Maksym Zalizniak calls for an uprising. His people are called haidamaks. In Uman Polish nobles and Jews have taken refuge. The captain Ivan Gonta changes sides, and the gate opens. In churches and the synagogue men, women and children are killed, many thousands of people. Russian troops end the uprising, and Poland has Gonta tortured to death. In songs he is a hero. For Poles and Jews his name stands for the murder."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Camp of haidamakas.PNG",
+        "caption": {
+          "de": "Lager von Hajdamaken, gemalt von Juliusz Kossak, 1874",
+          "en": "Camp of haidamakas, painted by Juliusz Kossak, 1874"
+        },
+        "credit": "Juliusz Kossak",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2000,
+        "high": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die Zahlen gehen weit auseinander.",
+          "en": "The figures differ widely."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-fire-of-london",
+  "kind": "event.disaster",
+  "title": {
+    "de": "London brennt vier Tage",
+    "en": "London burns for four days"
+  },
+  "summary": {
+    "de": "In einer Bäckerei bleibt Glut im Ofen. Am Ende sind 13.200 Häuser weg.",
+    "en": "In a bakery embers are left in the oven. In the end 13,200 houses are gone."
+  },
+  "time": {
+    "start": "1666-09-02",
+    "end": "1666-09-06",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q164679",
+    "wikipedia": {
+      "en": "Great Fire of London",
+      "de": "Großer Brand von London"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+      "title": "Wikipedia (en): Great Fire of London",
+      "locator": "Sunday; Reaction; Introduction"
+    },
+    {
+      "url": "https://www.pepysdiary.com/diary/1666/09/04/",
+      "title": "The Diary of Samuel Pepys: Tuesday 4 September 1666 (The Diary of Samuel Pepys)",
+      "locator": "Paragraph beginning “Sir W. Pen and I to …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/london",
+      "title": "Encyclopedia.com: London",
+      "locator": "Paragraph beginning “The two foci of court and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.086, 51.511],
+      "name": {
+        "de": "Pudding Lane, London",
+        "en": "Pudding Lane, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurz nach Mitternacht brennt am 2. September 1666 die Bäckerei von Thomas Farriner in der Pudding Lane. Die Häuser sind aus Holz und stehen dicht, der Sommer war trocken. Der Bürgermeister zögert, Häuser abreißen zu lassen. Der Beamte Samuel Pepys rennt zum König und vergräbt daheim seinen Parmesankäse. St Paul’s stürzt ein. Eine wütende Menge jagt Franzosen und Holländer. Ein verwirrter Uhrmacher gesteht und wird gehängt, obwohl er gar nicht in der Stadt war. Danach baut man London aus Stein, und Christopher Wren die neue Kathedrale.",
+        "en": "Shortly after midnight on 2 September 1666 Thomas Farriner’s bakery in Pudding Lane is burning. The houses are of wood and stand close together, and the summer was dry. The mayor hesitates to have houses pulled down. The official Samuel Pepys runs to the king and at home buries his Parmesan cheese. St Paul’s collapses. An angry crowd hunts Frenchmen and Dutchmen. A confused watchmaker confesses and is hanged, although he was not even in the city. Afterwards London is built of stone, and Christopher Wren builds the new cathedral."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Great Fire of London, with Ludgate and Old St. Paul's.JPG",
+        "caption": {
+          "de": "Der Brand, vorn das Stadttor Ludgate, dahinter die alte Kathedrale St. Paul. Gemälde um 1670",
+          "en": "The fire, with the city gate of Ludgate in front and Old St Paul’s Cathedral behind. Painting of about 1670"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Great Fire London.jpg",
+        "caption": {
+          "de": "Der Brand von einem Boot auf der Themse gesehen. Gemälde von 1675",
+          "en": "The fire seen from a boat on the Thames. Painting of 1675"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

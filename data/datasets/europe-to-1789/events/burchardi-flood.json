@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:burchardi-flood",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Burchardiflut zerreißt die Nordseeküste",
+    "en": "The Burchardi flood tears the North Sea coast apart"
+  },
+  "summary": {
+    "de": "In einer Nacht ertrinken Tausende. Aus einer großen Insel werden mehrere kleine.",
+    "en": "In one night thousands drown. One large island becomes several small ones."
+  },
+  "time": "1634-10-11",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6740",
+    "wikipedia": {
+      "en": "Burchardi flood",
+      "de": "Burchardiflut"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Burchardi_flood",
+      "title": "Wikipedia (en): Burchardi flood",
+      "locator": "Course of events; Introduction; Direct consequences"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strand_(island)",
+      "title": "Wikipedia (en): Strand (island)",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/netherlands-journal-of-geosciences/article/dyke-failures-in-the-province-of-groningen-netherlands-associated-with-the-1717-christmas-flood-a-reconstruction-based-on-geoscientific-field-data-and-numerical-simulations/37E8BB57DE4EFCF3BF27D09F178622CF/core-reader",
+      "title": "Cambridge University Press: Dyke failures in the Province of Groningen (Netherlands) associated with the 1717 Christmas flood: a reconstruction based on geoscientific field data and numerical simulations | Netherlands Journal of Geosciences | Cambridge Core",
+      "locator": "Paragraph beginning “Catastrophic flooding of the Frisian coast …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.75, 54.52],
+      "name": {
+        "de": "Insel Strand, Nordfriesland",
+        "en": "Strand Island, North Frisia"
+      }
+    },
+    "narrative": {
+      "body": {
+        "de": "An der Westküste von Schleswig liegt die reiche Insel Strand. Krieg und frühere Fluten haben die Deiche geschwächt. In der Nacht zum 12. Oktober 1634 treibt ein Orkan das Meer darüber. Häuser stürzen ein, andere brennen, weil niemand mehr auf das Herdfeuer achtet. Zwischen 8.000 und 15.000 Menschen sterben an der Küste. Zwei Drittel der Bewohner von Strand sind tot. Übrig bleiben Nordstrand, Pellworm und ein paar Halligen. Holländer bauen später neue Deiche.",
+        "en": "On the west coast of Schleswig lies the rich island of Strand. War and earlier floods have weakened the dikes. In the night to 12 October 1634 a hurricane drives the sea over them. Houses collapse, others burn because nobody is minding the hearth any more. Between 8,000 and 15,000 people die along the coast. Two thirds of the inhabitants of Strand are dead. What remains is Nordstrand, Pellworm and a few small islets. Dutchmen later build new dikes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Die erschreckliche Wasser-Fluth (Burchardiflut 1634, Stich).jpg",
+        "caption": {
+          "de": "„Die erschreckliche Wasserflut“, ein Bild aus dem Jahr der Flut",
+          "en": "“The Terrible Water Flood”, a picture from the year of the flood"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Reste von Alt-Nordstrand.png",
+        "caption": {
+          "de": "Was von der Insel Strand übrig blieb",
+          "en": "What was left of the island of Strand"
+        },
+        "credit": "Wikimedia Commons, after a map by Schnargel",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 8000,
+        "high": 15000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:comuneros",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Städte Kastiliens gegen ihren König",
+    "en": "The cities of Castile against their king"
+  },
+  "summary": {
+    "de": "Der neue König spricht kaum Spanisch und will Geld. Die Städte jagen seine Leute davon.",
+    "en": "The new king hardly speaks Spanish and wants money. The cities chase his men away."
+  },
+  "time": {
+    "start": "1520-04",
+    "end": "1521-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151663",
+    "wikipedia": {
+      "en": "Revolt of the Comuneros",
+      "de": "Comuneros-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros",
+      "title": "Wikipedia (en): Revolt of the Comuneros",
+      "locator": "Introduction; Origins"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/comuneros-revolt-1520-1521",
+      "title": "Encyclopedia.com: Comuneros Revolt (1520–1521)",
+      "locator": "Paragraphs beginning “Meanwhile, schisms regarding leadership and goals …”; “Adrian tried to put down the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.0967, 41.548],
+      "name": {
+        "de": "Villalar, Kastilien",
+        "en": "Villalar, Castile"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:castilian-towns",
+        "role": "participant"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Karl ist in den Niederlanden aufgewachsen. Als er mit 17 nach Spanien kommt, gibt er die besten Ämter seinen flämischen Freunden und verlangt Steuern, um Kaiser zu werden. Toledo, Segovia, Salamanca und andere Städte erheben sich. Sie bitten seine Mutter Johanna um Hilfe, die rechtmäßige Königin, die man seit Jahren in Tordesillas einsperrt. Sie unterschreibt nichts. Am 23. April 1521 siegt das Heer des Königs bei Villalar, die Anführer werden am nächsten Tag enthauptet. In Toledo hält María Pacheco noch Monate aus. Danach redet Kastilien weniger mit und zahlt mehr.",
+        "en": "Charles has grown up in the Netherlands. When he comes to Spain at 17 he gives the best offices to his Flemish friends and demands taxes to become emperor. Toledo, Segovia, Salamanca and other cities rise. They ask his mother Joanna for help, the rightful queen, who has been locked up in Tordesillas for years. She signs nothing. On 23 April 1521 the king’s army wins at Villalar, and the leaders are beheaded the next day. In Toledo María Pacheco holds out for months. After that Castile has less say and pays more."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Comuneros.jpg",
+        "caption": {
+          "de": "Die drei Anführer vor ihrer Hinrichtung, gemalt von Antonio Gisbert, 1860",
+          "en": "The three leaders before their execution, painted by Antonio Gisbert, 1860"
+        },
+        "credit": "Antonio Gisbert",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Pendón gigante en la Plaza Mayor de Villalar.jpg",
+        "caption": {
+          "de": "Fest zum Gedenken an die Comuneros in Villalar",
+          "en": "Celebration in memory of the Comuneros in Villalar"
+        },
+        "credit": "Rastrojo",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

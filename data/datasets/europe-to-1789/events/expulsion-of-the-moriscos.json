@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:expulsion-of-the-moriscos",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Spanien vertreibt die Morisken",
+    "en": "Spain expels the Moriscos"
+  },
+  "summary": {
+    "de": "300.000 Nachkommen der Muslime müssen gehen, obwohl sie getauft sind.",
+    "en": "300,000 descendants of the Muslims must leave although they are baptised."
+  },
+  "time": {
+    "start": "1609-04-09",
+    "end": "1614"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2345573",
+    "wikipedia": {
+      "en": "Expulsion of the Moriscos"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Moriscos",
+      "title": "Wikipedia (en): Expulsion of the Moriscos",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rebellion_of_the_Alpujarras_(1568–1571)",
+      "title": "Wikipedia (en): Rebellion of the Alpujarras (1568–1571)",
+      "locator": "Dispersal and resettlement; Causes of the second rebellion"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/moriscos-expulsion-spain",
+      "title": "Encyclopedia.com: Moriscos, Expulsion of (Spain)",
+      "locator": "Paragraph beginning “MORISCOS, EXPULSION OF (SPAIN). Between 1609 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.323, 39.456],
+      "name": {
+        "de": "Valencia",
+        "en": "Valencia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:moriscos",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit hundert Jahren sind die Muslime Spaniens zwangsweise getauft. Man nennt sie Morisken und traut ihnen nicht. Als Philipp II. ihnen die arabische Sprache, ihre Kleider und Bäder verbietet, erheben sie sich 1568 bei Granada. 80.000 werden danach über das Land verteilt. 1609 befiehlt sein Sohn, alle aus Spanien zu bringen. In Valencia müssen ganze Dörfer in wenigen Tagen auf die Schiffe. Viele sterben unterwegs oder werden ausgeraubt. Kleine Kinder nimmt man manchen Eltern weg. Wer übrig ist, baut in Tunis, Algier und Marokko neu auf. In Valencia fehlt nun ein großer Teil der Bauern.",
+        "en": "For a hundred years the Muslims of Spain have been baptised by force. They are called Moriscos and are not trusted. When Philip II forbids them the Arabic language, their dress and their baths, they rise up near Granada in 1568. Afterwards 80,000 are scattered across the country. In 1609 his son orders all of them out of Spain. In Valencia whole villages have to board the ships within a few days. Many die on the way or are robbed. Small children are taken from some parents. Those who are left start again in Tunis, Algiers and Morocco. In Valencia a large part of the peasants is now missing."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Embarco moriscos en el Grao de valencia.jpg",
+        "caption": {
+          "de": "Morisken müssen in Valencia an Bord. Gemälde von Pere Oromig, 1616",
+          "en": "Moriscos are made to board ships at Valencia. Painting by Pere Oromig, 1616"
+        },
+        "credit": "Pere Oromig",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "La Expulsión en el Puerto de Denia. Vicente Mestre.jpg",
+        "caption": {
+          "de": "Die Vertreibung im Hafen von Dénia, gemalt von Vicente Mestre, 1613",
+          "en": "The expulsion in the port of Dénia, painted by Vicente Mestre, 1613"
+        },
+        "credit": "Vicente Mestre",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 300000,
+        "low": 275000,
+        "high": 400000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

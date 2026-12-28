@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-chesma",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Çeşme: Eine Flotte verbrennt in der Bucht",
+    "en": "Çeşme: a fleet burns in the bay"
+  },
+  "summary": {
+    "de": "Russland schickt Schiffe von der Ostsee um ganz Europa herum. In einer Nacht vernichten sie die osmanische Flotte.",
+    "en": "Russia sends ships from the Baltic all the way round Europe. In one night they destroy the Ottoman fleet."
+  },
+  "time": {
+    "start": "1770-07-05",
+    "end": "1770-07-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1620408",
+    "wikipedia": {
+      "en": "Battle of Chesma",
+      "de": "Seeschlacht von Çeşme"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Chesma",
+      "title": "Wikipedia (en): Battle of Chesma",
+      "locator": "Introduction; Prelude; Significance; Battle"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire",
+      "title": "Encyclopedia.com: Ottoman Empire",
+      "locator": "Paragraph beginning “A rare period of peace followed …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.293, 38.33],
+      "name": {
+        "de": "Bucht von Çeşme",
+        "en": "Bay of Çeşme"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Russland und das Osmanische Reich kämpfen seit 1768. Katharina lässt Schiffe von der Ostsee ins Mittelmeer segeln, damit die Griechen aufstehen. Der Aufstand scheitert blutig. Vor Chios trifft die Flotte auf die viel größere der Osmanen, die sich in die Bucht von Çeşme zurückzieht. In der Nacht auf den 7. Juli schicken die Russen brennende Schiffe hinein. Das Feuer springt von Mast zu Mast, zwei große Schiffe explodieren. Fast die ganze osmanische Flotte verbrennt. Es ist die schwerste Niederlage der Flotte seit Lepanto.",
+        "en": "Russia and the Ottoman Empire have been fighting since 1768. Catherine has ships sail from the Baltic to the Mediterranean so that the Greeks will rise. The uprising fails bloodily. Off Chios the fleet meets the much larger Ottoman one, which withdraws into the bay of Çeşme. In the night to 7 July the Russians send burning ships in. The fire leaps from mast to mast, and two large ships explode. Almost the entire Ottoman fleet burns. It is the worst defeat of that fleet since Lepanto."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hackert, Die Zerstörung der türkischen Flotte in der Schlacht von Tschesme, 1771.jpg",
+        "caption": {
+          "de": "Die brennende Flotte, gemalt von Jacob Philipp Hackert, 1771",
+          "en": "The burning fleet, painted by Jacob Philipp Hackert, 1771"
+        },
+        "credit": "Jacob Philipp Hackert",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Gezicht op het afbranden van Turkse schepen in de haven van Cesme op 7 jui 1770 Vuë de la ruine, et de l'embrasement des flottes Turques dans le port de Cismin le 7. juillet 1770 (titel op object), RP-P-1932-281.jpg",
+        "caption": {
+          "de": "Die osmanischen Schiffe brennen in der Bucht, Druck aus dem späten 18. Jahrhundert",
+          "en": "The Ottoman ships burn in the bay, print of the late 18th century"
+        },
+        "credit": "Rijksmuseum",
+        "license": "CC0"
+      }
+    ]
+  }
+}
