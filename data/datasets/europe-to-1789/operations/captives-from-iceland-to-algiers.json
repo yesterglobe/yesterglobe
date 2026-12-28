@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:captives-from-iceland-to-algiers",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Seeräuber verschleppen Isländer nach Algier",
+    "en": "Raiders carry Icelanders off to Algiers"
+  },
+  "summary": {
+    "de": "Wochenlang liegen Familien im Bauch der Schiffe. In Algier werden sie auf dem Markt verkauft.",
+    "en": "For weeks families lie in the hold of the ships. In Algiers they are sold in the market."
+  },
+  "time": {
+    "start": "1627-07-05",
+    "end": "1627-08"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+      "title": "Wikipedia (en): Turkish Abductions",
+      "locator": "East Fjords; Vestmannaeyjar"
+    },
+    {
+      "url": "https://www.birmingham.ac.uk/news-archive/2018/christian-muslim-relations-from-iceland-to-algiers",
+      "title": "University of Birmingham: Christian-Muslim relations from Iceland to Algiers - University of Birmingham",
+      "locator": "Paragraph beginning “It transpires that in 1627 there …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "naval",
+      "path": [
+        {
+          "t": "1627-07-05",
+          "at": [-14.0, 64.7],
+          "place": "Ostfjorde",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+              "title": "Wikipedia (en): Turkish Abductions",
+              "locator": "East Fjords; Vestmannaeyjar"
+            }
+          ]
+        },
+        {
+          "t": "1627-07-16",
+          "at": [-20.27, 63.42],
+          "place": "Westmännerinseln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+              "title": "Wikipedia (en): Turkish Abductions",
+              "locator": "East Fjords; Vestmannaeyjar"
+            }
+          ]
+        },
+        {
+          "t": "1627-07-19",
+          "at": [-20.3, 63.35],
+          "place": "Westmännerinseln",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+              "title": "Wikipedia (en): Turkish Abductions",
+              "locator": "East Fjords; Vestmannaeyjar"
+            }
+          ]
+        },
+        {
+          "t": "1627-07-28",
+          "at": [-14.5, 54.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1627-08-06",
+          "at": [-11.5, 41.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1627-08-11",
+          "at": [-6.2, 35.95],
+          "place": "Straße von Gibraltar",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1627-08-17",
+          "at": [3.07, 36.8],
+          "place": "Algier",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+              "title": "Wikipedia (en): Turkish Abductions",
+              "locator": "East Fjords; Vestmannaeyjar"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:algiers-raid-iceland"
+      }
+    ]
+  }
+}

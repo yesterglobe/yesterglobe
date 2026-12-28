@@ -316,6 +316,14 @@ const EUROPE_LATE: Scene = {
   zoom: 3.5,
   paths: true,
 };
+/** The Armada on its way home around Scotland and Ireland, chased by storms. */
+const EUROPE_MODERN: Scene = {
+  t: fromCivil(1588, 9, 28),
+  span: 60,
+  center: [-3, 53],
+  zoom: 3.7,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -402,6 +410,11 @@ const STORIES = {
     scene: EUROPE_LATE,
     de: ['Europa von 1100 bis Luther', '1100–1517'],
     en: ['Europe from 1100 to Luther', '1100–1517'],
+  },
+  'europe-from-luther-to-1789': {
+    scene: EUROPE_MODERN,
+    de: ['Europa von Luther bis 1789', '1517–1789'],
+    en: ['Europe from Luther to 1789', '1517–1789'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -638,6 +651,11 @@ function cards(): Map<string, Card> {
     scene: EUROPE_LATE,
     title: l === 'de' ? 'Europa bis 1517' : 'Europe until 1517',
     line: l === 'de' ? 'Kathedralen, Pest, Luther' : 'Cathedrals, plague, Luther',
+  }));
+  both('topic-europe-to-1789', (l) => ({
+    scene: EUROPE_MODERN,
+    title: l === 'de' ? 'Europa bis 1789' : 'Europe until 1789',
+    line: l === 'de' ? 'Glaube, Kriege, Aufklärung' : 'Faith, wars, enlightenment',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

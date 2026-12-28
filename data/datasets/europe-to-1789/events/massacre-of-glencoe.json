@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:massacre-of-glencoe",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Glencoe: Die Gäste ermorden ihre Gastgeber",
+    "en": "Glencoe: the guests murder their hosts"
+  },
+  "summary": {
+    "de": "Fast zwei Wochen wohnen die Soldaten bei den MacDonalds. Dann kommt vor Tagesanbruch der Befehl.",
+    "en": "For almost two weeks the soldiers lodge with the MacDonalds. Then before daybreak comes the order."
+  },
+  "time": {
+    "start": "1692-02-13",
+    "calendar": "julian"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1254804",
+    "wikipedia": {
+      "en": "Massacre of Glencoe",
+      "de": "Massaker von Glencoe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_of_Glencoe",
+      "title": "Wikipedia (en): Massacre of Glencoe",
+      "locator": "Introduction; Oath of allegiance to William and Mary; Massacre; Investigation"
+    },
+    {
+      "url": "https://www.nls.uk/collections/stories/scottish-history/jacobites-timeline/",
+      "title": "National Library of Scotland: Jacobites: A timeline | National Library of Scotland",
+      "locator": "Paragraph beginning “38 MacDonalds were killed by government …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-5.102, 56.682],
+      "name": {
+        "de": "Glencoe, Schottland",
+        "en": "Glencoe, Scotland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-scotland",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:kingdom-of-scotland",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Clans der Highlands sollen dem neuen König Wilhelm bis Neujahr Treue schwören. Der alte MacIain von den MacDonalds schwört ein paar Tage zu spät, weil er erst beim falschen Beamten war. Die Regierung will ein Beispiel. Soldaten nehmen im Winter Quartier in den Häusern von Glencoe und essen mit den Familien. Am 13. Februar 1692 stehen sie vor Tagesanbruch auf und schießen. Dreißig bis vierzig Menschen sterben, auch der alte MacIain. Seine beiden Söhne entkommen. Eine Untersuchung stellt 1695 fest, dass es Mord war.",
+        "en": "The Highland clans are to swear loyalty to the new King William by New Year. Old MacIain of the MacDonalds swears a few days late because he first went to the wrong official. The government wants an example. In winter soldiers take quarters in the houses of Glencoe and eat with the families. On 13 February 1692 they get up before daybreak and shoot. Thirty to forty people die, old MacIain among them. His two sons escape. In 1695 an inquiry finds that it was murder."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "GlencoeOrder.jpg",
+        "caption": {
+          "de": "Der Befehl zum Massaker, 1692",
+          "en": "The order for the massacre, 1692"
+        },
+        "credit": "Anilocra",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Glencoe winter2.jpg",
+        "caption": {
+          "de": "Glencoe im Winter, 2007",
+          "en": "Glencoe in winter, 2007"
+        },
+        "credit": "Nicolesabrina",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 30,
+        "high": 38,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

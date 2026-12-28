@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sack-of-antwerp-1576",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Soldaten ohne Sold plündern Antwerpen",
+    "en": "Unpaid soldiers sack Antwerp"
+  },
+  "summary": {
+    "de": "Der spanische König ist pleite. Seine Truppen holen sich ihr Geld und töten Tausende.",
+    "en": "The Spanish king is bankrupt. His troops take their money themselves and kill thousands."
+  },
+  "time": {
+    "start": "1576-11-04",
+    "end": "1576-11-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q874235",
+    "wikipedia": {
+      "en": "Sack of Antwerp",
+      "de": "Spanische Furie"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Antwerp",
+      "title": "Wikipedia (en): Sack of Antwerp",
+      "locator": "Events; Causes; Introduction; Consequences"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/antwerp",
+      "title": "Encyclopedia.com: Antwerp",
+      "locator": "Paragraph beginning “The new religious ideas that divided …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dutch-revolt-1568-1648",
+      "title": "Encyclopedia.com: Dutch Revolt (1568–1648)",
+      "locator": "Paragraph beginning “The Spanish troop mutinies of 1576 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.3997, 51.2213],
+      "name": {
+        "de": "Antwerpen",
+        "en": "Antwerp"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:dutch",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Philipp II. kann seine Schulden nicht zahlen, und die Soldaten in den Niederlanden warten seit Langem auf Sold. Am 4. November 1576 fallen sie über Antwerpen her, die reichste Stadt des Landes. Drei Tage rauben, foltern und morden sie. Das neue Rathaus brennt aus. Mindestens 7.000 Menschen sterben, ein englischer Augenzeuge schätzt sogar 17.000. Die Tat vereint, was der Glaube getrennt hat. Vier Tage später verbünden sich katholische und protestantische Provinzen in Gent, um die Soldaten zu vertreiben. Es hält nicht lange.",
+        "en": "Philip II cannot pay his debts, and the soldiers in the Netherlands have long been waiting for their wages. On 4 November 1576 they fall upon Antwerp, the richest city of the country. For three days they rob, torture and murder. The new town hall burns out. At least 7,000 people die, an English eyewitness even puts it at 17,000. The deed unites what faith has divided. Four days later Catholic and Protestant provinces join forces in Ghent to drive out the soldiers. It does not last long."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "De Spaanse Furie, anoniem, ca 1585, MAS.jpg",
+        "caption": {
+          "de": "Die Plünderung auf einem Gemälde aus dieser Zeit",
+          "en": "The sack in a painting of that time"
+        },
+        "credit": "Unknown",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 8000,
+        "low": 7000,
+        "high": 17000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

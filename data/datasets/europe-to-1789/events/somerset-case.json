@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:somerset-case",
+  "kind": "event.politics",
+  "title": {
+    "de": "Ein Richter lässt James Somerset frei",
+    "en": "A judge sets James Somerset free"
+  },
+  "summary": {
+    "de": "Sein Besitzer will ihn nach Jamaika verkaufen. Ganz London redet über seinen Fall.",
+    "en": "His owner wants to sell him to Jamaica. All London talks about his case."
+  },
+  "time": "1772-06-22",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q18529918",
+    "wikipedia": {
+      "en": "Somerset v Stewart"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Somerset_v_Stewart",
+      "title": "Wikipedia (en): Somerset v Stewart",
+      "locator": "Facts; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/social-sciences-and-law/social-reformers/granville-sharp",
+      "title": "Encyclopedia.com: Granville Sharp",
+      "locator": "Paragraphs beginning “As an indefatigable abolitionist, Sharp initiated …”; “Sharp, Granville (1735–1813). Anti-slavery campaigner. Born …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.125, 51.4996],
+      "name": {
+        "de": "Westminster Hall, London",
+        "en": "Westminster Hall, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:enslaved-africans",
+        "role": "participant"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "James Somerset ist in Afrika geraubt und in Amerika verkauft worden. In London läuft er davon. Sein Besitzer lässt ihn fangen und auf ein Schiff nach Jamaika sperren. Seine Taufpaten gehen vor Gericht, und Granville Sharp, ein kleiner Beamter, besorgt die Anwälte. Richter Mansfield, der lieber einen Vergleich hätte, sagt am Ende: Sklaverei ist so abscheulich, dass nur ein Gesetz sie erlauben kann, und in England gibt es keines. Somerset ist frei. In den Kolonien ändert sich nichts, aber die Gegner der Sklaverei haben nun ein Urteil.",
+        "en": "James Somerset was kidnapped in Africa and sold in America. In London he runs away. His owner has him caught and locked on a ship bound for Jamaica. His godparents go to court, and Granville Sharp, a minor clerk, finds the lawyers. Judge Mansfield, who would have preferred a settlement, says in the end: slavery is so odious that only a law can permit it, and in England there is none. Somerset is free. In the colonies nothing changes, but the opponents of slavery now have a judgment."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Dido Elizabeth Belle.jpg",
+        "caption": {
+          "de": "Dido Elizabeth Belle mit ihrer Cousine, um 1778. Sie war die Großnichte des Richters Mansfield und Tochter einer versklavten Frau",
+          "en": "Dido Elizabeth Belle with her cousin, about 1778. She was the great-niece of the judge Mansfield and the daughter of an enslaved woman"
+        },
+        "credit": "David Martin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "William Murray, 1st Earl of Mansfield.jpg",
+        "caption": {
+          "de": "William Murray, später Lord Mansfield, um 1737",
+          "en": "William Murray, later Lord Mansfield, about 1737"
+        },
+        "credit": "Jean-Baptiste van Loo",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

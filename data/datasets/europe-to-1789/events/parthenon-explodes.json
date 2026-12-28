@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:parthenon-explodes",
+  "kind": "event.war",
+  "title": {
+    "de": "Eine Bombe zerreißt den Parthenon",
+    "en": "A bomb tears the Parthenon apart"
+  },
+  "summary": {
+    "de": "Zweitausend Jahre stand der Tempel fast ganz. Dann lagern die Osmanen Pulver darin, und Venedig schießt.",
+    "en": "For two thousand years the temple stood almost whole. Then the Ottomans store powder in it, and Venice fires."
+  },
+  "time": "1687-09-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q10288",
+    "wikipedia": {
+      "en": "Parthenon",
+      "de": "Parthenon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_the_Acropolis_(1687)",
+      "title": "Wikipedia (en): Siege of the Acropolis (1687)",
+      "locator": "Siege; Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Parthenon",
+      "title": "Wikipedia (en): Parthenon",
+      "locator": "Introduction; West pediment"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/58665/58665-h/58665-h.htm",
+      "title": "Project Gutenberg: The Parthenon at Athens, Greece and at Nashville, Tennessee, by Benjamin Franklin Wilson, III: a Project Gutenberg eBook",
+      "locator": "Paragraph beginning “Except for the minor changes to …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7266, 37.9715],
+      "name": {
+        "de": "Akropolis, Athen",
+        "en": "Acropolis, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:venice",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Parthenon war Tempel, Kirche und Moschee und hatte noch sein Dach und fast alle Säulen. Venedig nutzt die Schwäche der Osmanen und belagert Athen. Die Verteidiger bringen Pulver und ihre Familien in den Tempel. Am 26. September 1687 trifft ein Mörser. Rund 300 Menschen sterben, die Mitte des Baus fliegt auseinander. Der Feldherr Morosini will die Pferde des Poseidon mitnehmen, beim Herunterlassen zerbrechen sie. Nach wenigen Monaten zieht Venedig wieder ab. Was herumliegt, nehmen später Reisende mit, am meisten Lord Elgin.",
+        "en": "The Parthenon was temple, church and mosque and still had its roof and almost all its columns. Venice uses the weakness of the Ottomans and besieges Athens. The defenders bring powder and their families into the temple. On 26 September 1687 a mortar hits. About 300 people die, and the middle of the building is blown apart. The commander Morosini wants to take Poseidon’s horses with him; they break while being lowered. After a few months Venice withdraws again. What lies about is later taken by travellers, most of it by Lord Elgin."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Manuscript Hamilton 254 Page 85 (recto).jpg",
+        "caption": {
+          "de": "Die älteste erhaltene Zeichnung des Parthenon, um 1440. Da war er noch fast ganz",
+          "en": "The oldest surviving drawing of the Parthenon, about 1440, when it was still almost whole"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Parthenon XL.jpg",
+        "caption": {
+          "de": "Eine Ecke des Parthenon, 2005",
+          "en": "A corner of the Parthenon, 2005"
+        },
+        "credit": "Thermos",
+        "license": "CC BY-SA 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

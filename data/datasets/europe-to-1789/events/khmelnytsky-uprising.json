@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:khmelnytsky-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Chmelnyzkyj führt die Kosaken gegen Polen",
+    "en": "Khmelnytsky leads the Cossacks against Poland"
+  },
+  "summary": {
+    "de": "Für die einen ein Befreier, für die anderen ein Mörder: Der Aufstand schafft einen Staat und tötet Tausende Juden.",
+    "en": "For some a liberator, for others a murderer: the uprising creates a state and kills thousands of Jews."
+  },
+  "time": {
+    "start": "1648-05-16",
+    "end": "1657-08-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q641479",
+    "wikipedia": {
+      "en": "Khmelnytsky Uprising",
+      "de": "Chmelnyzkyj-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Khmelnytsky_Uprising",
+      "title": "Wikipedia (en): Khmelnytsky Uprising",
+      "locator": "Mass killings of Jews; Introduction"
+    },
+    {
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CH%5CKhmelnytskyBohdan.htm",
+      "title": "Internet Encyclopedia of Ukraine: Khmelnytsky, Bohdan",
+      "locator": "Paragraph beginning “Khmelnytsky, Bohdan (Fedir) Zinovii [Хмельницький, Богдан …”"
+    },
+    {
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CJ%5CE%5CJews.htm",
+      "title": "Internet Encyclopedia of Ukraine: Jews",
+      "locator": "Paragraph beginning “The situation of the Jewish population …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/4685-cossacks-uprising",
+      "title": "Jewish Encyclopedia: COSSACKS' UPRISING",
+      "locator": "Paragraphs beginning “One of the paragraphs of this …”; “After the defeat of the Poles …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/khmelnytsky-uprising",
+      "title": "Encyclopedia.com: Khmelnytsky Uprising",
+      "locator": "Paragraphs beginning “KHMELNYTSKY UPRISING. The uprising in the …”; “The Cossack revolt turned into a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [31.462, 49.418],
+      "name": {
+        "de": "Korsun, Ukraine",
+        "en": "Korsun, Ukraine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cossacks",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:polish-lithuanian-commonwealth",
+        "role": "defender"
+      },
+      {
+        "actor": "state:crimean-khanate",
+        "role": "participant"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Ukraine herrscht der polnische Adel. Die orthodoxen Bauern werden Leibeigene, die Kosaken verlieren ihre Rechte. Bohdan Chmelnyzkyj, dem ein Beamter den Hof genommen hat, verbündet sich mit den Krimtataren und schlägt die Heere der Krone. Im ganzen Land erheben sich Bauern. Sie töten Adlige, katholische Priester und vor allem Juden, die oft als Pächter für den Adel arbeiten. Neuere Forschung schätzt 18.000 bis 20.000 tote Juden, etwa jeder zweite in der Ukraine. Die Kosaken gründen einen eigenen Staat, das Hetmanat. In der jüdischen Erinnerung ist es eine der größten Katastrophen.",
+        "en": "In Ukraine the Polish nobility rules. The Orthodox peasants become serfs, the Cossacks lose their rights. Bohdan Khmelnytsky, whose farm an official has taken, allies himself with the Crimean Tatars and beats the armies of the Crown. All over the country peasants rise up. They kill nobles, Catholic priests and above all Jews, who often work as leaseholders for the nobles. More recent research puts the Jewish dead at 18,000 to 20,000, about every second Jew in Ukraine. The Cossacks found a state of their own, the Hetmanate. In Jewish memory it is one of the greatest catastrophes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of the Bila Tserkva by Westerveld.jpg",
+        "caption": {
+          "de": "Kampf bei Bila Zerkwa 1651, gezeichnet von Abraham van Westerveld",
+          "en": "Fighting at Bila Tserkva in 1651, drawn by Abraham van Westerveld"
+        },
+        "credit": "Abraham van Westerveld",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Matejko Khmelnytsky with Tugay Bey.jpg",
+        "caption": {
+          "de": "Chmelnyzkyj mit seinem Verbündeten Tugay Bey vor Lwiw, gemalt von Jan Matejko, 1885",
+          "en": "Khmelnytsky with his ally Tugay Bey outside Lviv, painted by Jan Matejko, 1885"
+        },
+        "credit": "Jan Matejko",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 18000,
+        "high": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Getötete Juden. Ältere Angaben nennen 100.000 und mehr.",
+          "en": "Jews killed. Older accounts give 100,000 and more."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:peasants-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Bauernkrieg wird niedergeschlagen",
+    "en": "The Peasants’ War is crushed"
+  },
+  "summary": {
+    "de": "Von Tirol bis Thüringen erheben sich die Bauern. Die Fürsten töten Zehntausende.",
+    "en": "From Tyrol to Thuringia the peasants rise. The princes kill tens of thousands."
+  },
+  "time": {
+    "start": "1524",
+    "end": "1526"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154031",
+    "wikipedia": {
+      "en": "German Peasants' War",
+      "de": "Deutscher Bauernkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_Peasants'_War",
+      "title": "Wikipedia (en): German Peasants' War",
+      "locator": "Introduction; Luther and Müntzer"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/peasants-war-german",
+      "title": "Encyclopedia.com: Peasants' War, German",
+      "locator": "Paragraphs beginning “As these rebellions ended, disturbances broke …”; “One should not assume that the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.102, 51.355],
+      "name": {
+        "de": "Frankenhausen, Thüringen",
+        "en": "Frankenhausen, Thuringia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:peasants-of-1525",
+        "role": "defender"
+      },
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Südwesten des Reichs beginnt es, bald stehen Bauern und Städter von Tirol bis Thüringen auf. Burgen und Klöster brennen. Luther gibt ihnen zuerst in manchem recht, dann fordert er die Fürsten auf, sie zu erschlagen. Am 15. Mai 1525 stehen bei Frankenhausen Tausende mit dem Prediger Thomas Müntzer gegen ein Heer mit Kanonen. Es wird ein Gemetzel, Müntzer wird gefoltert und enthauptet. Insgesamt sterben einige Zehntausend bis 100.000 Aufständische. Es ist der größte Volksaufstand Europas vor der Französischen Revolution.",
+        "en": "It begins in the south-west of the Empire, and soon peasants and townspeople are rising from Tyrol to Thuringia. Castles and monasteries burn. At first Luther agrees with them on some points, then he calls on the princes to strike them dead. On 15 May 1525 thousands stand with the preacher Thomas Müntzer near Frankenhausen against an army with cannon. It becomes a slaughter. Müntzer is tortured and beheaded. In all, several tens of thousands to 100,000 rebels die. It is the largest popular uprising in Europe before the French Revolution."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Weinsberg 1578.jpg",
+        "caption": {
+          "de": "Weinsberg auf einer Karte von 1578",
+          "en": "Weinsberg on a map of 1578"
+        },
+        "credit": "Hans Peter Eberlin",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Rohrbach-verbrennung-1525.jpg",
+        "caption": {
+          "de": "Der Bauernführer Jäcklein Rohrbach wird verbrannt. Bild von 1551",
+          "en": "The peasant leader Jäcklein Rohrbach is burned. Picture of 1551"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 30000,
+        "high": 100000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:swedish-deluge",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Sintflut: Schweden überrennt Polen",
+    "en": "The Deluge: Sweden overruns Poland"
+  },
+  "summary": {
+    "de": "Ein Kloster hält stand, das Land versinkt. Polen verliert wohl ein Drittel seiner Menschen.",
+    "en": "A monastery holds out, the country goes under. Poland probably loses a third of its people."
+  },
+  "time": {
+    "start": "1655-07",
+    "end": "1660-05-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q631163",
+    "wikipedia": {
+      "en": "Deluge (history)",
+      "de": "Schwedische Sintflut"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deluge_(history)",
+      "title": "Wikipedia (en): Deluge (history)",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Jasna_Góra",
+      "title": "Wikipedia (en): Siege of Jasna Góra",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/northern-wars",
+      "title": "Encyclopedia.com: Northern Wars",
+      "locator": "Paragraph beginning “The next phase of the wars …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/poland-lithuania-commonwealth-1569-1795",
+      "title": "Encyclopedia.com: Poland-Lithuania, Commonwealth of, 1569–1795",
+      "locator": "Paragraph beginning “Claims to the Swedish throne raised …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.097, 50.8125],
+      "name": {
+        "de": "Jasna Góra, Tschenstochau",
+        "en": "Jasna Góra, Częstochowa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:polish-lithuanian-commonwealth",
+        "role": "defender"
+      },
+      {
+        "actor": "state:tsardom-of-russia",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Russland greift Polen-Litauen im Osten an, da kommt 1655 der König von Schweden von Norden. Der Adel läuft zu ihm über, der König flieht. Doch die Schweden rauben Kirchen, Bibliotheken und Schlösser aus und brennen Warschau nieder. Im Winter belagern sie das Kloster von Tschenstochau mit dem Bild der Schwarzen Madonna. Ein paar Hundert Mönche, Söldner und Freiwillige halten gut einen Monat stand. Die Nachricht macht dem Land Mut, und die Schweden müssen gehen. Krieg, Hunger und Pest haben wohl ein Drittel der Menschen getötet. Polen erholt sich davon nie ganz.",
+        "en": "Russia attacks Poland-Lithuania in the east, and in 1655 the king of Sweden comes from the north. The nobles go over to him, the king flees. But the Swedes plunder churches, libraries and castles and burn down Warsaw. In winter they besiege the monastery of Częstochowa with the picture of the Black Madonna. A few hundred monks, hired soldiers and volunteers hold out for about a month. The news gives the country courage, and the Swedes have to leave. War, famine and plague have probably killed a third of the people. Poland never fully recovers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Warsaw 1656 second day (middle size) (101795262).jpg",
+        "caption": {
+          "de": "Der zweite Tag der Schlacht von Warschau 1656, gestochen nach Erik Dahlbergh",
+          "en": "The second day of the Battle of Warsaw in 1656, engraved after Erik Dahlbergh"
+        },
+        "credit": "Erik Dahlbergh",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Oblężenie Jasnej Góry przez Szwedów w 1655.jpg",
+        "caption": {
+          "de": "Die Belagerung des Klosters Jasna Góra, Gemälde aus dem 17. Jahrhundert",
+          "en": "The siege of the monastery of Jasna Góra, painting of the 17th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

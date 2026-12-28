@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sicily-earthquake-1693",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Sizilien bebt, und Noto zieht um",
+    "en": "Sicily shakes, and Noto moves"
+  },
+  "summary": {
+    "de": "60.000 Menschen sterben. Danach entstehen die schönsten Barockstädte Italiens.",
+    "en": "60,000 people die. Afterwards the finest Baroque towns in Italy arise."
+  },
+  "time": "1693-01-11",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2706283",
+    "wikipedia": {
+      "en": "1693 Sicily earthquake",
+      "de": "Erdbeben auf Sizilien 1693"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1693_Sicily_earthquake",
+      "title": "Wikipedia (en): 1693 Sicily earthquake",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://digitalhistory.unite.it/en/territories/urban-routes/catania/1693-a-disastrous-earthquake/",
+      "title": "Digital History, University of Teramo: 1693, a disastrous earthquake – Digital History and Culture Heritage",
+      "locator": "Paragraph beginning “From 9 to 11 January 1693 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.069, 36.891],
+      "name": {
+        "de": "Noto, Sizilien",
+        "en": "Noto, Sicily"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spanish-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 9. Januar warnt ein erster Stoß, am 11. Januar kommt der große. Wellen schlagen an die Küste, Dutzende Orte sind zerstört. In Catania stirbt weit mehr als die Hälfte der Menschen. Zusammen sind es rund 60.000 Tote, im ganzen Südosten der Insel. Die Überlebenden bauen Noto an einem anderen Ort ganz neu. Catania bekommt am alten Platz einen neuen Plan, Ragusa hat seitdem zwei Städte, eine alte und eine neue. Überall entsteht derselbe späte Barock, der die Gegend heute berühmt macht.",
+        "en": "On 9 January a first shock gives warning; on 11 January the big one comes. Waves hit the coast, and dozens of places are destroyed. In Catania far more than half of the people die. In all there are some 60,000 dead across the south-east of the island. The survivors build Noto completely anew in another place. Catania gets a new plan on the old site; Ragusa has had two towns since, an old one and a new one. Everywhere the same late Baroque arises that makes the region famous today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Noto BW 2025-04-26 10-12-43 (cropped).jpg",
+        "caption": {
+          "de": "Der Dom im neu gebauten Noto, 2025",
+          "en": "The cathedral in the rebuilt town of Noto, 2025"
+        },
+        "credit": "Berthold Werner",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "1693 Sicily earthquake.jpg",
+        "caption": {
+          "de": "Das Erdbeben auf einem deutschen Stich von 1696",
+          "en": "The earthquake in a German engraving of 1696"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 60000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

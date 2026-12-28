@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-narva",
+  "kind": "event.battle",
+  "title": {
+    "de": "Narwa: Schweden schlägt Peter im Schneesturm",
+    "en": "Narva: Sweden beats Peter in a snowstorm"
+  },
+  "summary": {
+    "de": "Der König ist achtzehn, sein Gegner viel stärker. Peter lernt daraus.",
+    "en": "The king is eighteen, his enemy much stronger. Peter learns from it."
+  },
+  "time": {
+    "start": "1700-11-20",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q155726",
+    "wikipedia": {
+      "en": "Battle of Narva (1700)",
+      "de": "Schlacht bei Narva"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Narva_(1700)",
+      "title": "Wikipedia (en): Battle of Narva (1700)",
+      "locator": "Introduction; Action; Preparations"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/northern-wars",
+      "title": "Encyclopedia.com: Northern Wars",
+      "locator": "Paragraph beginning “Charles XII of Sweden, a talented …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peter_the_Great",
+      "title": "Wikipedia (en): Peter the Great",
+      "locator": "Great Northern War"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.19, 59.375],
+      "name": {
+        "de": "Narva",
+        "en": "Narva"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:tsardom-of-russia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Dänemark, Sachsen-Polen und Russland glauben, der junge Karl XII. sei leichte Beute, und greifen Schweden gemeinsam an. Er zwingt erst Dänemark zum Frieden. Dann marschiert er mit gut 10.000 Mann gegen das Lager der Russen vor Narva, wo ein Vielfaches davon liegt. Ein Schneesturm bläst ihnen ins Gesicht, und in kurzer Zeit ist das Heer des Zaren geschlagen. Karl wendet sich nun gegen Polen und bleibt dort jahrelang. Peter lässt Kirchenglocken zu Kanonen gießen und baut sein Heer neu auf.",
+        "en": "Denmark, Saxony-Poland and Russia believe that young Charles XII is easy prey and attack Sweden together. First he forces Denmark to make peace. Then he marches with a good 10,000 men against the Russian camp before Narva, where many times that number lie. A snowstorm blows in their faces, and in a short time the tsar’s army is beaten. Charles now turns against Poland and stays there for years. Peter has church bells cast into cannon and rebuilds his army."
+      },
+      "note": {
+        "de": "Nach dem heutigen Kalender am 30. November. In Schweden galt damals ein eigener Kalender.",
+        "en": "30 November by today’s calendar. Sweden had a calendar of its own at the time."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Narva (Gustaf Cederström) - Nationalmuseum - 18638.tif",
+        "caption": {
+          "de": "Russische Soldaten übergeben ihre Fahnen, gemalt von Gustaf Cederström, 1905",
+          "en": "Russian soldiers hand over their flags, painted by Gustaf Cederström, 1905"
+        },
+        "credit": "Gustaf Cederström",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battle of Narva 1700.JPG",
+        "caption": {
+          "de": "Die Schlacht, wie sie ein Maler im 19. Jahrhundert sah",
+          "en": "The battle as a painter saw it in the 19th century"
+        },
+        "credit": "Alexander von Kotzebue",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

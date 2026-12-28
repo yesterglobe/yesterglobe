@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:english-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "König gegen Parlament: Bürgerkrieg in England",
+    "en": "King against Parliament: civil war in England"
+  },
+  "summary": {
+    "de": "Karl I. will ohne Parlament regieren. Nachbarn, Brüder, ganze Dörfer stehen gegeneinander.",
+    "en": "Charles I wants to rule without Parliament. Neighbours, brothers, whole villages stand against each other."
+  },
+  "time": {
+    "start": "1642-08-22",
+    "end": "1646-05",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q80330",
+    "wikipedia": {
+      "en": "English Civil War",
+      "de": "Englischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_Civil_War",
+      "title": "Wikipedia (en): English Civil War",
+      "locator": "Introduction; 1642 battles; 1645 battles"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+      "title": "Wikipedia (en): Charles I of England",
+      "locator": "Introduction; Parliament prorogued"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/english-civil-war-radicalism",
+      "title": "Encyclopedia.com: English Civil War Radicalism",
+      "locator": "Paragraph beginning “Manning, Brian. The English People and …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cromwell-oliver-1599-1658",
+      "title": "Encyclopedia.com: Cromwell, Oliver (1599–1658)",
+      "locator": "Paragraph beginning “CROMWELL, OLIVER (1599–1658), military leader and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.154, 52.949],
+      "name": {
+        "de": "Nottingham",
+        "en": "Nottingham"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:royalists",
+        "role": "participant"
+      },
+      {
+        "actor": "people:parliamentarians",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Karl I. glaubt, dass Gott ihn eingesetzt hat und niemand sonst ihm etwas sagen darf. Elf Jahre ruft er kein Parlament. Dann braucht er Geld gegen die Schotten, und das Parlament stellt Bedingungen. Im August 1642 hebt er in Nottingham seine Fahne. Das Parlament baut ein neues Heer auf, in dem Leistung mehr zählt als Herkunft. Sein bester Reiterführer ist ein Landedelmann, Oliver Cromwell. Bei Naseby wird der König geschlagen. Doch er gibt nicht nach, und bald wird wieder gekämpft.",
+        "en": "Charles I believes that God has put him in place and nobody else may tell him anything. For eleven years he calls no Parliament. Then he needs money against the Scots, and Parliament sets conditions. In August 1642 he raises his standard at Nottingham. Parliament builds a new army in which merit counts more than birth. Its best cavalry leader is a country gentleman, Oliver Cromwell. At Naseby the king is beaten. But he does not give in, and soon there is fighting again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Marston Moor 1644 by John Barker.png",
+        "caption": {
+          "de": "Die Schlacht von Marston Moor 1644, gemalt im 19. Jahrhundert",
+          "en": "The Battle of Marston Moor in 1644, painted in the 19th century"
+        },
+        "credit": "John Barker (1811-1886)",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Battle of Naseby, hand-coloured copper engraving.jpg",
+        "caption": {
+          "de": "Die Schlacht von Naseby in einem Stich von 1727",
+          "en": "The Battle of Naseby in an engraving of 1727"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

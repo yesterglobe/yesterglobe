@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-serb-migration",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Serben ziehen mit ihrem Patriarchen nach Norden",
+    "en": "The Serbs move north with their patriarch"
+  },
+  "summary": {
+    "de": "Der Kaiser verliert den Kosovo wieder. Wer ihm geholfen hat, muss fort.",
+    "en": "The emperor loses Kosovo again. Those who helped him have to go."
+  },
+  "time": "1690",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q470265",
+    "wikipedia": {
+      "en": "Great Migrations of the Serbs"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Migrations_of_the_Serbs",
+      "title": "Wikipedia (en): Great Migrations of the Serbs",
+      "locator": "First migration; Background"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/serbia",
+      "title": "Encyclopedia.com: Serbia",
+      "locator": "Paragraph beginning “Over the course of the Ottoman …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.076, 47.669],
+      "name": {
+        "de": "Szentendre, Ungarn",
+        "en": "Szentendre, Hungary"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:serbs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:habsburg-monarchy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1689 stehen kaiserliche Truppen im Kosovo, und viele Christen schließen sich ihnen an. Dann siegen die Osmanen, und ihre Hilfstruppen nehmen Rache an der Bevölkerung. Patriarch Arsenije Čarnojević führt Zehntausende nach Norden, über Belgrad und die Donau nach Ungarn. Kaiser Leopold verspricht ihnen eigene Kirche und eigene Gerichte, dafür sollen sie die Grenze bewachen. Sie siedeln bis Szentendre und Buda. Aus dem Kosovo kamen weniger, als spätere Erzählungen sagen. In Serbien ist dieser Zug bis heute ein großes Bild von Verlust.",
+        "en": "In 1689 imperial troops stand in Kosovo, and many Christians join them. Then the Ottomans win, and their auxiliaries take revenge on the population. Patriarch Arsenije Čarnojević leads tens of thousands north, past Belgrade and the Danube to Hungary. Emperor Leopold promises them a Church and courts of their own; in return they are to guard the border. They settle as far as Szentendre and Buda. Fewer came from Kosovo than later tales say. In Serbia this trek is still a great image of loss."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Seoba Srba 1690. Franc Juza.jpg",
+        "caption": {
+          "de": "Zeichnung des Zuges, wohl von 1690",
+          "en": "Drawing of the migration, probably of 1690"
+        },
+        "credit": "Franc Juza",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Arsenije III.jpg",
+        "caption": {
+          "de": "Patriarch Arsenije, gemalt 1744",
+          "en": "Patriarch Arsenije, painted in 1744"
+        },
+        "credit": "Jov Vasilijevič",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 30000,
+        "high": 40000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

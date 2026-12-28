@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:bank-of-england",
+  "kind": "event.politics",
+  "title": {
+    "de": "England borgt sich Geld bei den eigenen Bürgern",
+    "en": "England borrows money from its own citizens"
+  },
+  "summary": {
+    "de": "Eine Bank leiht dem Staat 1,2 Millionen Pfund für Kriegsschiffe. In zwölf Tagen ist das Geld da.",
+    "en": "A bank lends the state 1.2 million pounds for warships. In twelve days the money is there."
+  },
+  "time": {
+    "start": "1694-07-27",
+    "calendar": "julian"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q183231",
+    "wikipedia": {
+      "en": "Bank of England",
+      "de": "Bank of England"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bank_of_England",
+      "title": "Wikipedia (en): Bank of England",
+      "locator": "Incorporation; Founding; Concept; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/banking-and-credit",
+      "title": "Encyclopedia.com: Banking and Credit",
+      "locator": "Paragraph beginning “In England, banking took a different …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0885, 51.5141],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Frankreich hat die englische Flotte geschlagen, und der König hat kein Geld für eine neue. Der Schotte William Paterson schlägt vor: Bürger legen zusammen, leihen dem Staat und bekommen dafür Zinsen und das Recht, Banknoten auszugeben. 1.268 Menschen zeichnen, auch Handwerker und Witwen. So entsteht die Bank von England. Ein Staat, dem man vertraut, kann billig Schulden machen, und damit gewinnt England Kriege gegen viel größere Länder. Notenbanken in aller Welt sind nach diesem Vorbild gebaut.",
+        "en": "France has beaten the English fleet, and the king has no money for a new one. The Scot William Paterson proposes: citizens pool their money, lend it to the state and in return receive interest and the right to issue banknotes. 1,268 people subscribe. This is how the Bank of England comes about. A state that people trust can borrow cheaply, and with this England wins wars against much larger countries. Central banks all over the world are built on this model."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A view of the Bank of England, Threadneedle Street, London (NYPL Hades-280166-1253467).tiff",
+        "caption": {
+          "de": "Die Bank von England, 1797",
+          "en": "The Bank of England, 1797"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bank of England Charter sealing 1694.jpg",
+        "caption": {
+          "de": "Die Urkunde der Bank wird gesiegelt. Gemälde von Jane Lindsay, 1905",
+          "en": "The charter of the bank is sealed. Painting by Jane Lindsay, 1905"
+        },
+        "credit": "Lady Jane Lindsay",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

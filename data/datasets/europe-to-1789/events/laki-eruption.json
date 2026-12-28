@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:laki-eruption",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Laki: Ein Vulkan vergiftet den Himmel Europas",
+    "en": "Laki: a volcano poisons Europe’s sky"
+  },
+  "summary": {
+    "de": "Auf Island reißt die Erde auf, 25 Kilometer lang. In Paris und Prag ist die Sonne rot wie Blut.",
+    "en": "In Iceland the earth splits open for 25 kilometres. In Paris and Prague the sun is red as blood."
+  },
+  "time": {
+    "start": "1783-06-08",
+    "end": "1784-02-07"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q203726",
+    "wikipedia": {
+      "en": "Laki",
+      "de": "Laki-Krater"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Laki",
+      "title": "Wikipedia (en): Laki",
+      "locator": "Introduction; Consequences in Iceland; Consequences in Europe; 1783 eruption"
+    },
+    {
+      "url": "https://nhess.copernicus.org/articles/24/2971/2024/index.html",
+      "title": "Natural Hazards and Earth System Sciences: NHESS - “More poison than words can describe”: what did people die of after the 1783 Laki eruption in Iceland?",
+      "locator": "Paragraph beginning “The 1783 Laki eruption in Iceland …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-18.237, 64.065],
+      "name": {
+        "de": "Laki, Island",
+        "en": "Laki, Iceland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Acht Monate lang spuckt eine Spalte auf Island Lava und Gift. Die Weiden sind verseucht, vier von fünf Schafen und die Hälfte der Kühe und Pferde sterben. Hunger und Seuchen töten danach etwa 8.000 Menschen, fast jeden fünften. Pfarrer Jón Steingrímsson hält mit seiner Gemeinde Gottesdienst, während die Lava kurz vor der Kirche anhält. Der Nebel zieht über Europa. Schiffe bleiben im Hafen, Feldarbeiter ringen nach Luft, im Osten Englands sterben zwei- bis dreimal so viele Menschen wie sonst. Es folgt ein bitterer Winter mit Wochen voller Frost und danach Hochwasser.",
+        "en": "For eight months a fissure in Iceland spews lava and poison. The pastures are contaminated; four out of five sheep and half of the cows and horses die. Hunger and disease then kill about 8,000 people, almost one in five. The parson Jón Steingrímsson holds a service with his parish while the lava stops just short of the church. The haze drifts over Europe. Ships stay in port, field workers gasp for air, and in the east of England two or three times as many people die as usual. A bitter winter follows, with weeks of frost and then floods."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Laki fissure (2).jpg",
+        "caption": {
+          "de": "Die Spalte des Laki heute",
+          "en": "The Laki fissure today"
+        },
+        "credit": "Chmee2 / Valtameri",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Laki fissure (3).jpg",
+        "caption": {
+          "de": "Krater reiht sich an Krater",
+          "en": "Crater after crater"
+        },
+        "credit": "Chmee2 / Valtameri",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 8000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nur auf Island.",
+          "en": "In Iceland only."
+        }
+      }
+    ]
+  }
+}

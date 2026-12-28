@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irish-famine-1740",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Irland: Das Jahr des Schlachtens",
+    "en": "Ireland: the year of slaughter"
+  },
+  "summary": {
+    "de": "Der Frost verdirbt die Kartoffeln in der Erde. Dann kommt kein Regen.",
+    "en": "Frost freezes potatoes in the ground. Then no rain comes."
+  },
+  "time": {
+    "start": "1740-01",
+    "end": "1741"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2517366",
+    "wikipedia": {
+      "en": "Irish Famine (1740–1741)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Irish_Famine_(1740–1741)",
+      "title": "Wikipedia (en): Irish Famine (1740–1741)",
+      "locator": "Introduction; Protestants and alms-giving; Food riots; Cause"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/famine",
+      "title": "Encyclopedia.com: famine",
+      "locator": "Paragraph beginning “England's Celtic neighbours experienced more severe …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-7.7, 52.8],
+      "name": {
+        "de": "Irland",
+        "en": "Ireland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um die Jahreswende 1740 fällt ein Frost über Irland, wie ihn niemand kennt. Flüsse und Mühlräder frieren ein, die Kartoffeln verderben in ihren Erdlagern. Im Frühling fehlt der Regen, Schafe und Rinder verenden, das Brot wird kleiner und teurer. In Dublin stürmen Hungrige die Bäckereien, Soldaten schießen. Dann kommen die Seuchen. Zwischen 13 und 20 von hundert Iren sterben, anteilig mehr als in der berühmten Hungersnot hundert Jahre später. Die Witwe Katherine Conolly gibt Hungernden Arbeit beim Bau eines Turms.",
+        "en": "At the turn of 1740 a frost falls over Ireland such as nobody has known. Rivers and mill wheels freeze, and the potatoes rot in their earthen stores. In spring there is no rain, sheep and cattle die, loaves get smaller and dearer. In Dublin hungry people storm the bakeries, and soldiers shoot. Then come the epidemics. Between 13 and 20 of every hundred Irish people die, proportionally more than in the famous famine a hundred years later. The widow Katherine Conolly gives the hungry work building a tower."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Conollys Folly - the obelisk.jpg",
+        "caption": {
+          "de": "Dieser Bau bei Castletown gab Hungernden im Winter 1740/41 Arbeit",
+          "en": "This folly near Castletown gave work to the hungry in the winter of 1740/41"
+        },
+        "credit": "Ilja Klutman from Ballinakill, Ireland",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 250000,
+        "high": 480000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

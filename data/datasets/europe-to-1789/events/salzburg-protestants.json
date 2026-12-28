@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:salzburg-protestants",
+  "kind": "event.society",
+  "title": {
+    "de": "Der Erzbischof von Salzburg vertreibt 20.000 Protestanten",
+    "en": "The archbishop of Salzburg expels 20,000 Protestants"
+  },
+  "summary": {
+    "de": "Mitten im Winter müssen die Ärmsten zuerst gehen. Preußen nimmt sie auf.",
+    "en": "In the middle of winter the poorest have to go first. Prussia takes them in."
+  },
+  "time": {
+    "start": "1731-10-31",
+    "end": "1732"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q328163",
+    "wikipedia": {
+      "en": "Salzburg Protestants",
+      "de": "Salzburger Exulanten"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Salzburg_Protestants",
+      "title": "Wikipedia (en): Salzburg Protestants",
+      "locator": "Final expulsion in 1731; Emigration to Prussia; Other destinations"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-salzburg-protestants-are-driven-out-of-austria-and-settle-in-prussia-in-the-year-1732-1734",
+      "title": "German History in Documents and Images: The Salzburg Protestants are Driven out of Austria and Settle in Prussia in the Year 1732 (1734) | German History in Documents and Images",
+      "locator": "Paragraph beginning “In 1731, the Archbishop of Salzburg …”"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-salzburg-protestants-on-their-way-to-prussia-in-the-year-1732-1734",
+      "title": "German History in Documents and Images: The Salzburg Protestants on their Way to Prussia in the Year 1732 (1734) | German History in Documents and Images",
+      "locator": "Paragraph beginning “This engraving shows a group of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.043, 47.798],
+      "name": {
+        "de": "Salzburg",
+        "en": "Salzburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:protestants",
+        "role": "victim"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den Bergtälern lesen viele Bauern und Bergleute heimlich Luthers Bibel. Erzbischof Firmian unterschreibt am 31. Oktober 1731 den Befehl: Protestanten müssen binnen acht Tagen gehen. Mägde und Knechte ohne Land treiben Soldaten im November hinaus, Familien dürfen nach Protesten bis zum Frühjahr bleiben. Der Friede von 1648 hätte ihnen drei Jahre gegeben. In Zügen von je 800 Menschen wandern sie durch Deutschland, und in den Städten bringt man ihnen Essen und Geld. König Friedrich Wilhelm siedelt die meisten in Ostpreußen an, wo die Pest viele Höfe geleert hat. Einige gehen bis nach Georgia in Amerika.",
+        "en": "In the mountain valleys many farmers and miners secretly read Luther’s Bible. On 31 October 1731 Archbishop Firmian signs the order: Protestants must leave within eight days. Soldiers drive out maids and farmhands without land in November; after protests families may stay until spring. The peace of 1648 would have given them three years. In columns of 800 people each they walk through Germany, and in the towns they are brought food and money. King Frederick William settles most of them in East Prussia, where the plague has emptied many farms. Some go as far as Georgia in America."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Empfang der Salzburger Exulanten.JPG",
+        "caption": {
+          "de": "Die Vertriebenen werden in Preußen empfangen, 18. Jahrhundert",
+          "en": "The exiles are welcomed in Prussia, 18th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 20000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

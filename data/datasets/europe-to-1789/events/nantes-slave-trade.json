@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:nantes-slave-trade",
+  "kind": "event.society",
+  "title": {
+    "de": "Nantes wird reich am Menschenhandel",
+    "en": "Nantes grows rich on trade in people"
+  },
+  "summary": {
+    "de": "Reeder bauen sich schöne Häuser und Schlösser. Bezahlt haben dafür Menschen aus Afrika mit ihrer Freiheit.",
+    "en": "Shipowners build themselves fine houses and castles. People from Africa paid for them with their freedom."
+  },
+  "time": {
+    "start": "1783",
+    "end": "1793"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nantes_slave_trade",
+      "title": "Wikipedia (en): Nantes slave trade",
+      "locator": "Introduction; 1763 to 1793; Context; Industry"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slavery-and-slave-trade",
+      "title": "Encyclopedia.com: Slavery and the Slave Trade",
+      "locator": "Paragraph beginning “Constantius II (ruled 337–361), the Christian …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.56, 47.211],
+      "name": {
+        "de": "Quai de la Fosse, Nantes",
+        "en": "Quai de la Fosse, Nantes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:enslaved-africans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus keinem Hafen Frankreichs fahren so viele Sklavenschiffe wie aus Nantes, insgesamt 1.744. Sie laden bunte Baumwollstoffe und Muschelgeld, tauschen sie in Afrika gegen Menschen und verkaufen diese in der Karibik, meist in Saint-Domingue, dem heutigen Haiti. Zurück bringen sie Zucker, Kaffee und Baumwolle. Über 500.000 Menschen verschleppen die Schiffe der Stadt. Die Kirche nennt es ein gewöhnliches Geschäft. Noch 1789, als man in Paris über Freiheit redet, laufen 46 Schiffe aus. Erst 1831 endet der Handel ganz.",
+        "en": "No port in France sends out as many slave ships as Nantes, 1,744 in all. They load printed cottons and cowrie shells, exchange them in Africa for people and sell these in the Caribbean, mostly in Saint-Domingue, today’s Haiti. They bring back sugar, coffee and cotton. The city’s ships carry off more than 500,000 people. The Church calls it an ordinary business. Even in 1789, when people in Paris talk about freedom, 46 ships set sail. Only in 1831 does the trade end completely."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vue du cap Français et du Nvr La Marie Séraphique de Nantes.jpg",
+        "caption": {
+          "de": "Das Sklavenschiff „La Marie-Séraphique“ aus Nantes vor Cap Français, dem heutigen Cap-Haïtien, 1773",
+          "en": "The slave ship “La Marie-Séraphique” from Nantes off Cap Français, today Cap-Haïtien, 1773"
+        },
+        "credit": "Jean-René L'Hermite",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Vue du port de Nantes prise de l'île Gloriette.jpg",
+        "caption": {
+          "de": "Der Hafen von Nantes im 18. Jahrhundert",
+          "en": "The port of Nantes in the 18th century"
+        },
+        "credit": "attributed to Nicolas Ozanne",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 500000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Von Schiffen aus Nantes verschleppte Menschen im ganzen Zeitraum des Handels.",
+          "en": "People carried off by ships from Nantes over the whole period of the trade."
+        }
+      }
+    ]
+  }
+}

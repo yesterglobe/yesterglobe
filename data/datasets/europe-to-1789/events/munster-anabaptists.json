@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:munster-anabaptists",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Das Reich der Täufer in Münster",
+    "en": "The kingdom of the Anabaptists in Münster"
+  },
+  "summary": {
+    "de": "Eine Stadt erwartet das Ende der Welt. Es kommen Belagerung, Zwang und Hunger.",
+    "en": "A city expects the end of the world. What comes is siege, coercion and hunger."
+  },
+  "time": {
+    "start": "1534-02",
+    "end": "1535-06-24"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q691882",
+    "wikipedia": {
+      "en": "Münster rebellion",
+      "de": "Täuferreich von Münster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Münster_rebellion",
+      "title": "Wikipedia (en): Münster rebellion",
+      "locator": "Introduction; Rebellion; Siege"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/01445b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Anabaptists",
+      "locator": "Paragraph beginning “The spread of the Anabaptists in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.6257, 51.963],
+      "name": {
+        "de": "Münster",
+        "en": "Münster"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:anabaptists",
+        "role": "participant"
+      },
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Februar 1534 übernehmen Täufer den Rat von Münster. Aus den Niederlanden strömen Menschen herbei, die hier das neue Jerusalem erwarten. Wer sich nicht taufen lässt, muss gehen. Aller Besitz soll allen gehören. Der Bischof belagert die Stadt. Der Schneider Jan van Leiden macht sich zum König, lässt Gegner köpfen und führt die Vielehe ein, er selbst nimmt sechzehn Frauen. Die Menschen verhungern. Im Juni 1535 fällt Münster. Die Anführer werden gefoltert und getötet, ihre Leichen in Käfigen an den Kirchturm gehängt. Die Käfige hängen noch dort.",
+        "en": "In February 1534 Anabaptists take over the council of Münster. From the Netherlands people stream in who expect the new Jerusalem here. Whoever refuses baptism has to leave. All property is to belong to everyone. The bishop besieges the city. The tailor John of Leiden makes himself king, has opponents beheaded and introduces polygamy; he himself takes sixteen wives. People starve. In June 1535 Münster falls. The leaders are tortured and killed, their bodies hung in cages from the church tower. The cages still hang there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Muenster Lamberti Koerbe 6428.jpg",
+        "caption": {
+          "de": "Die Käfige am Turm der Lambertikirche, 2006",
+          "en": "The cages on the tower of St Lambert’s Church, 2006"
+        },
+        "credit": "Rüdiger Wölk",
+        "license": "CC BY-SA 2.5"
+      },
+      {
+        "type": "image",
+        "commons": "MuensterUnderSiege1534.jpg",
+        "caption": {
+          "de": "Münster wird belagert. Holzschnitt von Erhard Schön, 1535",
+          "en": "Münster under siege. Woodcut by Erhard Schön, 1535"
+        },
+        "credit": "Erhard Schön",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

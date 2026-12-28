@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:zurich-sausages",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Ein Wurstessen verändert Zürich",
+    "en": "A sausage supper changes Zurich"
+  },
+  "summary": {
+    "de": "Mitten in der Fastenzeit essen Zürcher Wurst. Der Pfarrer Ulrich Zwingli verteidigt sie.",
+    "en": "In the middle of Lent people in Zurich eat sausage. The priest Huldrych Zwingli defends them."
+  },
+  "time": {
+    "start": "1522-03",
+    "end": "1531-10-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4688848",
+    "wikipedia": {
+      "en": "Affair of the Sausages",
+      "de": "Wurstessen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Affair_of_the_Sausages",
+      "title": "Wikipedia (en): Affair of the Sausages",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Huldrych_Zwingli",
+      "title": "Wikipedia (en): Huldrych Zwingli",
+      "locator": "First Kappel War (1529); Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/zwingli-huldrych-1484-1531",
+      "title": "Encyclopedia.com: Zwingli, Huldrych (1484–1531)",
+      "locator": "Paragraph beginning “Zwingli's position in Zurich was never …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.5441, 47.3702],
+      "name": {
+        "de": "Zürich",
+        "en": "Zurich"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:protestants",
+        "role": "participant"
+      },
+      {
+        "actor": "state:swiss-confederation",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Fastenzeit 1522 lässt ein Zürcher Drucker seinen Leuten Wurst auftischen, obwohl die Kirche Fleisch verbietet. Der Pfarrer Ulrich Zwingli sitzt dabei, isst nicht mit und verteidigt die Esser in einer Predigt: In der Bibel stehe von diesem Verbot nichts, also sei jeder frei. Der Rat der Stadt lässt öffentlich streiten und entscheidet sich für Zwingli. Bilder kommen aus den Kirchen, Klöster werden geschlossen. Mit Luther zerstreitet er sich 1529 über das Abendmahl. Andere Orte der Schweiz bleiben katholisch. 1531 stirbt Zwingli in der Schlacht bei Kappel gegen sie.",
+        "en": "During Lent in 1522 a printer in Zurich has sausage served to his men, although the Church forbids meat. The priest Huldrych Zwingli sits with them, does not eat and defends the eaters in a sermon: the Bible says nothing about such a ban, so everyone is free. The city council holds public debates and decides for Zwingli. Images are taken out of the churches, monasteries are closed. In 1529 he falls out with Luther over the Lord’s Supper. Other parts of Switzerland stay Catholic. In 1531 Zwingli dies fighting them in the battle of Kappel."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ulrich-Zwingli-1.jpg",
+        "caption": {
+          "de": "Huldrych Zwingli, gemalt von Hans Asper, 1531",
+          "en": "Huldrych Zwingli, painted by Hans Asper, 1531"
+        },
+        "credit": "Hans Asper",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

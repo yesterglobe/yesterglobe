@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:camisards",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Kamisarden kämpfen für ihre Kirche",
+    "en": "The Camisards fight for their church"
+  },
+  "summary": {
+    "de": "Bauern in den Cevennen gegen das Heer des Sonnenkönigs. Jean Cavalier führt sie an.",
+    "en": "Peasants of the Cévennes against the Sun King’s army. Jean Cavalier leads them."
+  },
+  "time": {
+    "start": "1702-07-24",
+    "end": "1704"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16640426",
+    "wikipedia": {
+      "en": "War of the Camisards"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/War_of_the_Camisards",
+      "title": "Wikipedia (en): War of the Camisards",
+      "locator": "Beginning; Timeline; Background"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Huguenots",
+      "title": "Wikipedia (en): Huguenots",
+      "locator": "Links to nobility"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/07527b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Huguenots",
+      "locator": "Paragraph beginning “The Revocation did not produce the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.743, 44.364],
+      "name": {
+        "de": "Le Pont-de-Montvert, Cevennen",
+        "en": "Le Pont-de-Montvert, Cévennes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:huguenots",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den Bergen der Cevennen beten die Hugenotten heimlich weiter. Kinder und Mägde geraten in Verzückung und verkünden das Ende der Verfolgung. Am 24. Juli 1702 ziehen sechzig Männer singend nach Pont-de-Montvert, befreien Gefangene und töten den Abbé, der sie foltern ließ. Daraus wird ein Krieg von Haus zu Haus. Beide Seiten morden, die Aufständischen auch Frauen und Kinder. Das Heer brennt die Dörfer der Hugenotten nieder und hängt oder rädert, wer sich ergibt. Der Anführer Jean Cavalier handelt 1704 ein Ende der Kämpfe aus. In den Cevennen leben bis heute viele Protestanten.",
+        "en": "In the mountains of the Cévennes the Huguenots go on praying in secret. Children and maids fall into ecstasy and proclaim the end of persecution. On 24 July 1702 sixty men march singing to Pont-de-Montvert, free prisoners and kill the abbé who had them tortured. It becomes a war from house to house. Both sides murder, the rebels women and children too. The army burns down the villages of the Huguenots and hangs or breaks on the wheel those who surrender. The leader Jean Cavalier negotiates an end to the fighting in 1704. Many Protestants live in the Cévennes to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Assemblée surprise.jpg",
+        "caption": {
+          "de": "Soldaten überfallen einen verbotenen Gottesdienst. Gemälde von Karl Girardet, 1842",
+          "en": "Soldiers surprise a forbidden service. Painting by Karl Girardet, 1842"
+        },
+        "credit": "Karl Girardet",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Jean Cavalier chef camisard.jpg",
+        "caption": {
+          "de": "Jean Cavalier, der Anführer der Kamisarden, gemalt 1864",
+          "en": "Jean Cavalier, the leader of the Camisards, painted in 1864"
+        },
+        "credit": "Pierre-Antoine Labouchère",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
