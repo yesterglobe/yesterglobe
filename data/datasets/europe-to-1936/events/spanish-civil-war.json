@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:spanish-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Spanische Bürgerkrieg",
+    "en": "The Spanish Civil War"
+  },
+  "summary": {
+    "de": "Generäle greifen die Republik an. Hitler und Mussolini helfen ihnen.",
+    "en": "Generals attack the republic. Hitler and Mussolini help them."
+  },
+  "time": {
+    "start": "1936-07-17",
+    "end": "1939-04-01"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q10859",
+    "wikipedia": {
+      "en": "Spanish Civil War",
+      "de": "Spanischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_Civil_War",
+      "title": "Wikipedia (en): Spanish Civil War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/spanish-and-portuguese-history/spanish-civil-war",
+      "title": "Encyclopedia.com: Spanish Civil War",
+      "locator": "Paragraphs beginning “The Spanish civil war (July 1936–April …”; “As the war dragged on, both …”"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/spanischerbk",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - NS-Regime - Außenpolitik - Spanischer Bürgerkrieg",
+      "locator": "Paragraph beginning “Der Spanische Bürgerkrieg wurde auf beiden …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.73, 40.44],
+      "name": {
+        "de": "Madrid und ganz Spanien",
+        "en": "Madrid and all of Spain"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "state:second-spanish-republic",
+        "role": "defender"
+      },
+      {
+        "actor": "state:spain",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:german-reich",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italy",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Februar 1936 gewinnt die Linke die Wahl in Spanien. Im Juli putschen Generäle, bald führt sie Francisco Franco. In der einen Hälfte des Landes siegen sie, in der anderen verteidigen Arbeiter und treue Soldaten die Republik. Deutschland und Italien schicken Flugzeuge und Truppen, die Sowjetunion hilft der Republik. Großbritannien und Frankreich halten sich heraus. Beide Seiten morden. Im April 1939 hat Franco gewonnen. Hunderttausende fliehen nach Frankreich. Er herrscht bis zu seinem Tod 1975.",
+        "en": "In February 1936 the left wins the election in Spain. In July generals stage a coup; soon Francisco Franco leads them. In one half of the country they win, in the other workers and loyal soldiers defend the republic. Germany and Italy send aircraft and troops, the Soviet Union helps the republic. Britain and France keep out. Both sides murder. In April 1939 Franco has won. Hundreds of thousands flee to France. He rules until his death in 1975."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Children during the Madrid bombing.jpg",
+        "caption": {
+          "de": "Kinder suchen in einem Abwasserkanal Schutz vor Francos Bomben, Madrid 1937",
+          "en": "Children take shelter in a sewer from Franco’s bombs, Madrid 1937"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Barcelona bombing (1938).jpg",
+        "caption": {
+          "de": "Die italienische Luftwaffe bombardiert Barcelona, 17. März 1938",
+          "en": "The Italian air force bombs Barcelona, 17 March 1938"
+        },
+        "credit": "Italian Airforce",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:swiss-federal-state",
+  "kind": "event.politics",
+  "title": {
+    "de": "Aus dem Bürgerkrieg wird die moderne Schweiz",
+    "en": "A civil war gives birth to modern Switzerland"
+  },
+  "summary": {
+    "de": "Der Krieg dauert 27 Tage, 93 Menschen sterben. Ein Jahr später hat das Land eine Verfassung.",
+    "en": "The war lasts 27 days, 93 people die. A year later the country has a constitution."
+  },
+  "time": {
+    "start": "1847-11",
+    "end": "1848-09-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q688297",
+    "wikipedia": {
+      "en": "Sonderbund War",
+      "de": "Sonderbundskrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sonderbund_War",
+      "title": "Wikipedia (en): Sonderbund War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Federalism_in_Switzerland",
+      "title": "Wikipedia (en): Federalism in Switzerland",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://blog.nationalmuseum.ch/2019/08/der-sonderbundskrieg/",
+      "title": "Schweizerisches Nationalmuseum: Schweizer Geschichte - Der Sonderbundskrieg von 1847",
+      "locator": "Paragraph beginning “«Nous devons sortir non seulement victorieux …”"
+    },
+    {
+      "url": "https://blog.nationalmuseum.ch/en/2023/06/the-confederations-policy-of-concordance/",
+      "title": "Schweizerisches Nationalmuseum: The Confederation's policy of concordance – Swiss National Museum - Swiss history blog",
+      "locator": "Paragraph beginning “The Swiss Confederation has had a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.444, 46.947],
+      "name": {
+        "de": "Bern",
+        "en": "Bern"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:switzerland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Kantone streiten: Soll die Schweiz ein richtiger Staat werden oder ein loser Bund bleiben? Dahinter steckt auch der Glaube. Sieben katholische Kantone verbünden sich. Die Mehrheit erklärt das für verboten und schickt General Guillaume-Henri Dufour mit 100.000 Mann. Der achtet darauf, dass kaum geplündert wird. Nach 27 Tagen ist der Krieg gewonnen. Am 12. September 1848 bekommt das Land eine Verfassung mit einer gemeinsamen Regierung. Während ringsum Revolutionen scheitern, bleibt diese bestehen. Mit Änderungen gilt sie bis heute.",
+        "en": "The cantons quarrel: should Switzerland become a real state or stay a loose league? Religion is behind it too. Seven Catholic cantons form an alliance. The majority declares it forbidden and sends General Guillaume-Henri Dufour with 100,000 men. He sees to it that there is hardly any looting. After 27 days the war is won. On 12 September 1848 the country gets a constitution with a common government. While revolutions fail all around, this one lasts. With changes it is still in force today."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 93,
+        "confidence": "documented",
+        "note": {
+          "de": "Beide Seiten",
+          "en": "Both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gefecht bei Airolo - Jakob Ziegler.png",
+        "caption": {
+          "de": "Ein Gefecht im Sonderbundskrieg bei Airolo, gezeichnet von Jakob Ziegler, 1848",
+          "en": "A fight of the Sonderbund War near Airolo, drawn by Jakob Ziegler, 1848"
+        },
+        "credit": "Jakob Ziegler",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "General Dufour IMG 3236.JPG",
+        "caption": {
+          "de": "General Dufour führte die Truppen des Bundes. Druck von etwa 1848",
+          "en": "General Dufour led the federal troops. Print of about 1848"
+        },
+        "credit": "H. Fischer",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

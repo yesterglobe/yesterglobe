@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:finnish-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Schweden verliert Finnland an Russland",
+    "en": "Sweden loses Finland to Russia"
+  },
+  "summary": {
+    "de": "Die stärkste Festung des Nordens gibt auf. Nach Jahrhunderten endet die schwedische Zeit in Finnland.",
+    "en": "The strongest fortress of the north gives up. After centuries the Swedish era in Finland ends."
+  },
+  "time": {
+    "start": "1808-02-21",
+    "end": "1809-09-17"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q736268",
+    "wikipedia": {
+      "en": "Finnish War",
+      "de": "Russisch-Schwedischer Krieg (1808–1809)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Finnish_War",
+      "title": "Wikipedia (en): Finnish War",
+      "locator": "Introduction; February–May 1808"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/finland",
+      "title": "Encyclopedia.com: Finland",
+      "locator": "Paragraph beginning “Finland, a country of approximately five …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.985, 60.145],
+      "name": {
+        "de": "Sveaborg, heute Suomenlinna",
+        "en": "Sveaborg, today Suomenlinna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "defender"
+      },
+      {
+        "actor": "people:finns",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zar Alexander und Napoleon haben sich verbündet, und Schweden will nicht mitmachen. Im Februar 1808 marschieren russische Truppen über die Grenze nach Finnland. In der Seefestung Sveaborg vor Helsinki liegen 6.000 Mann und 700 Kanonen, zum Stürmen ist sie zu stark. Am 6. Mai gibt sie trotzdem auf. Bauern führen einen Kleinkrieg gegen die Besatzer. Im September 1809 tritt Schweden das Land ab, ein Drittel seines Gebiets. Finnland wird ein Großfürstentum mit eigener Verwaltung, der Zar ist sein Großfürst.",
+        "en": "Tsar Alexander and Napoleon have become allies, and Sweden will not join in. In February 1808 Russian troops cross the border into Finland. In the sea fortress of Sveaborg off Helsinki are 6,000 men and 700 cannons; it is too strong to storm. On 6 May it gives up all the same. Farmers wage a small war against the occupiers. In September 1809 Sweden cedes the land, a third of its territory. Finland becomes a grand duchy with its own administration, with the tsar as grand duke."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kuopio 1808 (cropped).jpg",
+        "caption": {
+          "de": "Kampf in Kuopio, gezeichnet von Gunnar Hallström, 1898",
+          "en": "Fighting in Kuopio, drawn by Gunnar Hallström, 1898"
+        },
+        "credit": "Gunnar Hallström",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ratan battle.jpg",
+        "caption": {
+          "de": "Das Gefecht bei Ratan in Schweden, einer der letzten Kämpfe des Krieges. Carl Gustaf Gillberg, 19. Jahrhundert",
+          "en": "The battle at Ratan in Sweden, one of the last of the war. Carl Gustaf Gillberg, 19th century"
+        },
+        "credit": "Carl Gustaf Gillberg",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

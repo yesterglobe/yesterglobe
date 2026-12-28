@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irish-famine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Große Hungersnot in Irland",
+    "en": "The Great Famine in Ireland"
+  },
+  "summary": {
+    "de": "Die Kartoffeln verfaulen in der Erde. Trotzdem werden weiter Lebensmittel ausgeführt.",
+    "en": "The potatoes rot in the ground. Food is exported all the same."
+  },
+  "time": {
+    "start": "1845-09",
+    "end": "1852"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q188371",
+    "wikipedia": {
+      "en": "Great Famine (Ireland)",
+      "de": "Große Hungersnot in Irland"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+      "title": "Wikipedia (en): Great Famine (Ireland)",
+      "locator": "Introduction; Emigration; Tory government"
+    },
+    {
+      "url": "https://www.theirishstory.com/2016/10/18/the-great-irish-famine-1845-1851-a-brief-overview/",
+      "title": "The Irish Story: The Great Irish Famine 1845-1851 – A Brief Overview – The Irish Story",
+      "locator": "Paragraphs beginning “The Great Famine was a disaster …”; “They did however have to continue …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-9.05, 53.27],
+      "name": {
+        "de": "Westirland",
+        "en": "Western Ireland"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "people:irish",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Millionen Iren leben fast nur von Kartoffeln, auf Land, das Gutsbesitzern gehört, die oft weit weg wohnen. 1845 kommt eine Pflanzenkrankheit und vernichtet die Ernte, dann noch einmal und noch einmal. Die Regierung in London kauft erst Mais, dann überlässt sie die Sache dem Markt. Lebensmittel werden weiter ausgeführt. Wer die Pacht nicht zahlt, verliert das Haus. Etwa eine Million Menschen sterben an Hunger und Seuchen, noch mehr wandern aus, viele auf überfüllten Schiffen. Vor der Not lebten mehr als acht Millionen Menschen in Irland.",
+        "en": "Millions of Irish people live almost only on potatoes, on land owned by landlords who often live far away. In 1845 a plant disease comes and destroys the harvest, then again and again. The government in London first buys maize, then leaves the matter to the market. Food is still exported. Whoever does not pay the rent loses their home. About a million people die of hunger and disease; even more emigrate, many on overcrowded ships. Before the famine more than eight million people lived in Ireland."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verhungert oder an Seuchen gestorben, etwa",
+          "en": "Died of hunger and disease, about"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Irish potato famine Bridget O'Donnel.jpg",
+        "caption": {
+          "de": "Bridget O’Donnel und ihre Kinder, aus dem Haus vertrieben. Illustrated London News, 22. Dezember 1849",
+          "en": "Bridget O’Donnel and her children, driven from their home. Illustrated London News, 22 December 1849"
+        },
+        "credit": "Illustrated London News",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Skibbereen by James Mahony, 1847.JPG",
+        "caption": {
+          "de": "Zwei hungrige Kinder suchen auf einem Feld nach Kartoffeln. Gezeichnet von James Mahony bei Skibbereen, Februar 1847",
+          "en": "Two hungry children search a field for potatoes. Drawn by James Mahony near Skibbereen, February 1847"
+        },
+        "credit": "James Mahony",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:canuts-revolt-in-lyon",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Seidenweber von Lyon",
+    "en": "The silk weavers of Lyon"
+  },
+  "summary": {
+    "de": "„Arbeitend leben oder kämpfend sterben“ ist ihr Spruch. Für ein paar Tage gehört ihnen die Stadt.",
+    "en": "“Live working or die fighting” is their motto. For a few days the city is theirs."
+  },
+  "time": {
+    "start": "1831-11-21",
+    "end": "1831-12-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4125",
+    "wikipedia": {
+      "en": "Canut revolts",
+      "de": "Aufstand der Seidenweber in Lyon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Canut_revolts",
+      "title": "Wikipedia (en): Canut revolts",
+      "locator": "Insurrection; Introduction; Consequences"
+    },
+    {
+      "url": "https://www.herodote.net/22_novembre_1831-evenement-18311122.php",
+      "title": "Herodote.net: 22 novembre 1831 - La révolte des canuts de Lyon - Herodote.net",
+      "locator": "Paragraphs beginning “Le revenu des uns et des …”; “Deux jours plus tard, les canuts …”; “Le 22 novembre 1831 éclate sur …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.831, 45.779],
+      "name": {
+        "de": "Croix-Rousse, Lyon",
+        "en": "Croix-Rousse, Lyon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france-1814",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Weber von Lyon arbeiten etwa fünfzehn Stunden am Tag für Händler, die den Preis festsetzen. Als der Preis immer weiter fällt, vermittelt der Präfekt einen Mindestpreis. Viele Händler halten sich nicht daran. Am 21. November ziehen die Weber vom Hügel Croix-Rousse mit einer schwarzen Fahne in die Stadt. Nach blutigen Kämpfen mit etwa 170 Toten gehört Lyon den Arbeitern. Sie plündern nicht, wissen aber auch nicht weiter. Anfang Dezember rückt ein Heer von 20.000 Mann ein, und der Mindestpreis ist gestrichen. Es ist einer der ersten großen Arbeiteraufstände der Industriezeit.",
+        "en": "The weavers of Lyon work about fifteen hours a day for merchants who set the price. When the price keeps falling, the prefect arranges a minimum price. Many merchants do not keep to it. On 21 November the weavers march from the hill of Croix-Rousse into the city with a black flag. After bloody fighting with about 170 dead Lyon belongs to the workers. They do not loot, but they do not know what to do next either. In early December an army of 20,000 moves in, and the minimum price is struck out. It is one of the first great workers’ risings of the industrial age."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 169,
+        "confidence": "approximate",
+        "note": {
+          "de": "Beide Seiten",
+          "en": "Both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Horrible Massacre à Lyon - 1834.jpg",
+        "caption": {
+          "de": "Der zweite Aufstand der Seidenweber von 1834 auf einem Druck der Zeit",
+          "en": "The second revolt of the silk weavers in 1834 in a print of the time"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Maisonbrunet.jpg",
+        "caption": {
+          "de": "Ein Haus im Weberviertel Croix-Rousse unter Beschuss, 1834. Gemälde aus dem 19. Jahrhundert",
+          "en": "A house in the weavers’ quarter of Croix-Rousse under fire, 1834. Painting of the 19th century"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

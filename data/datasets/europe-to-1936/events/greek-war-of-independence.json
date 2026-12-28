@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:greek-war-of-independence",
+  "kind": "event.war",
+  "title": {
+    "de": "Griechenland kämpft sich frei",
+    "en": "Greece fights itself free"
+  },
+  "summary": {
+    "de": "Aufstand, Massaker auf beiden Seiten, Bürgerkrieg. Am Ende retten fremde Schiffe die Sache.",
+    "en": "Uprising, massacres on both sides, civil war. In the end foreign ships save the cause."
+  },
+  "time": {
+    "start": "1821-03-25",
+    "end": "1829-09-14"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q182062",
+    "wikipedia": {
+      "en": "Greek War of Independence",
+      "de": "Griechische Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence",
+      "title": "Wikipedia (en): Greek War of Independence",
+      "locator": "Introduction; The Ottoman reaction; Massacres; Philhellenism"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/byron-george-gordon",
+      "title": "Encyclopedia.com: Byron, George Gordon",
+      "locator": "Paragraph beginning “George Gordon, sixth baron Byron entered …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/greece",
+      "title": "Encyclopedia.com: Greece",
+      "locator": "Paragraph beginning “Notwithstanding nationalistic interpretations, prior to the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.379, 37.509],
+      "name": {
+        "de": "Peloponnes",
+        "en": "Peloponnese"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:greeks",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:ottoman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine geheime „Gesellschaft der Freunde“ bereitet den Aufstand gegen den Sultan vor. Im März 1821 bricht er auf der Peloponnes los. Aufständische töten muslimische und jüdische Zivilisten, osmanische Truppen töten griechische. In Istanbul lässt der Sultan den Patriarchen hängen, obwohl der den Aufstand verurteilt hat. Dann streiten die Griechen untereinander, und der Sultan holt Hilfe aus Ägypten. In ganz Europa sammeln Menschen Geld, der Dichter Lord Byron kommt selbst und stirbt am Fieber. 1827 greifen England, Frankreich und Russland ein. 1830 ist Griechenland ein unabhängiger Staat, 1832 bekommt es einen König aus Bayern.",
+        "en": "A secret “Society of Friends” prepares the rising against the sultan. In March 1821 it breaks out in the Peloponnese. Rebels kill Muslim and Jewish civilians; Ottoman troops kill Greek ones. In Istanbul the sultan has the patriarch hanged, although he condemned the revolt. Then the Greeks quarrel among themselves, and the sultan gets help from Egypt. All over Europe people collect money; the poet Lord Byron comes in person and dies of fever. In 1827 England, France and Russia step in. In 1830 Greece is an independent state; in 1832 it gets a king from Bavaria."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "\"Ο Κολοκοτρώνης ορκίζει τον γιο του\" - Διονύσιος Τσόκος.jpg",
+        "caption": {
+          "de": "Theodoros Kolokotronis lässt seinen Sohn schwören. Unvollendetes Gemälde von Dionysios Tsokos, 19. Jahrhundert",
+          "en": "Theodoros Kolokotronis has his son take the oath. Unfinished painting by Dionysios Tsokos, 19th century"
+        },
+        "credit": "Dionysios Tsokos",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

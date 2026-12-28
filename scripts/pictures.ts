@@ -324,6 +324,14 @@ const EUROPE_MODERN: Scene = {
   zoom: 3.7,
   paths: true,
 };
+/** The army that marched to Moscow on its way back, behind it the whole of Napoleon's Europe. */
+const EUROPE_NATIONS: Scene = {
+  t: fromCivil(1812, 11, 20),
+  span: 60,
+  center: [24, 52],
+  zoom: 3.7,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -415,6 +423,11 @@ const STORIES = {
     scene: EUROPE_MODERN,
     de: ['Europa von Luther bis 1789', '1517–1789'],
     en: ['Europe from Luther to 1789', '1517–1789'],
+  },
+  'europe-from-the-bastille-to-1936': {
+    scene: EUROPE_NATIONS,
+    de: ['Europa von 1789 bis 1936', 'Von der Bastille bis Spanien'],
+    en: ['Europe from 1789 to 1936', 'From the Bastille to Spain'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -656,6 +669,11 @@ function cards(): Map<string, Card> {
     scene: EUROPE_MODERN,
     title: l === 'de' ? 'Europa bis 1789' : 'Europe until 1789',
     line: l === 'de' ? 'Glaube, Kriege, Aufklärung' : 'Faith, wars, enlightenment',
+  }));
+  both('topic-europe-to-1936', (l) => ({
+    scene: EUROPE_NATIONS,
+    title: l === 'de' ? 'Europa bis 1936' : 'Europe until 1936',
+    line: l === 'de' ? 'Revolution, Fabriken, Weltkrieg' : 'Revolution, factories, world war',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

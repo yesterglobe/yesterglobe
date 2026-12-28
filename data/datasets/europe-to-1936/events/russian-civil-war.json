@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:russian-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Russische Bürgerkrieg",
+    "en": "The Russian Civil War"
+  },
+  "summary": {
+    "de": "Rote gegen Weiße, dazu Bauern und fremde Armeen. Millionen sterben, die meisten sind Zivilisten.",
+    "en": "Reds against Whites, and peasants and foreign armies as well. Millions die, most of them civilians."
+  },
+  "time": {
+    "start": "1917-11",
+    "end": "1922-10"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q79911",
+    "wikipedia": {
+      "en": "Russian Civil War",
+      "de": "Russischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_Civil_War",
+      "title": "Wikipedia (en): Russian Civil War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/civil-war-1917-1922",
+      "title": "Encyclopedia.com: Civil War of 1917–1922",
+      "locator": "Paragraphs beginning “Political opposition to the Bolsheviks became …”; “During the civil war the Bolsheviks …”; “Apart from their military encounters with …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.513, 48.708],
+      "name": {
+        "de": "Russland und seine Nachbarn",
+        "en": "Russia and its neighbours"
+      },
+      "radiusKm": 600
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ukrainian-peoples-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele wollen die Bolschewiki nicht: Offiziere des Zaren, andere Sozialisten, Bauern. Leo Trotzki baut die Rote Armee auf und holt dafür frühere Offiziere des Zaren. Ihre Gegner, die Weißen, sind nicht einig. Dreizehn fremde Staaten greifen gegen die Roten ein. Die Bolschewiki nehmen den Bauern mit Gewalt das Getreide und bringen sie gegen sich auf. Dann kommt der Hunger. Die Zahl der Opfer schätzt man auf 7 bis 12 Millionen, meist Zivilisten. Am Ende siegen die Roten. Das Land ist verwüstet.",
+        "en": "Many do not want the Bolsheviks: officers of the tsar, other socialists, peasants. Leon Trotsky builds the Red Army and brings in former tsarist officers. Its opponents, the Whites, are not united. Thirteen foreign states intervene against the Reds. The Bolsheviks take the peasants’ grain by force and turn them against themselves. Then comes famine. The number of victims is estimated at 7 to 12 million, mostly civilians. In the end the Reds win. The country is devastated."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 7000000,
+        "high": 12000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Opfer, meist Zivilisten",
+          "en": "Victims, mostly civilians"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kolchak1919troops.jpg",
+        "caption": {
+          "de": "Admiral Koltschak besichtigt seine Truppen, 1919",
+          "en": "Admiral Kolchak inspects his troops, 1919"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Klinom Krasnym Bej Belych.JPG",
+        "caption": {
+          "de": "„Schlagt die Weißen mit dem roten Keil!“ Plakat der Roten von El Lissitzky",
+          "en": "“Beat the Whites with the Red Wedge!” Poster of the Reds by El Lissitzky"
+        },
+        "credit": "El Lissitzky",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

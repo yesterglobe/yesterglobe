@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:austrian-civil-war-of-1934",
+  "kind": "event.war",
+  "title": {
+    "de": "Bürgerkrieg in Österreich",
+    "en": "Civil war in Austria"
+  },
+  "summary": {
+    "de": "Kanonen gegen Wohnhäuser: Der Kanzler zerschlägt die Sozialdemokraten.",
+    "en": "Cannon against blocks of flats: the chancellor crushes the Social Democrats."
+  },
+  "time": {
+    "start": "1934-02-12",
+    "end": "1934-02-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q306123",
+    "wikipedia": {
+      "en": "Austrian Civil War",
+      "de": "Februarkämpfe 1934"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Austrian_Civil_War",
+      "title": "Wikipedia (en): Austrian Civil War",
+      "locator": "Civil War"
+    },
+    {
+      "url": "https://www.wien.gv.at/en/education/history-february-1934",
+      "title": "Stadt Wien: February 1934 - History of Vienna - City of Vienna",
+      "locator": "Paragraphs beginning “On 12 February 1934 at 11.46 …”; “Chancellor Engelbert Dollfuss had formed a …”"
+    },
+    {
+      "url": "https://www.wien.info/en/art-culture/red-vienna/100-years-of-red-vienna-337622",
+      "title": "WienTourismus: 100 years of Red Vienna - vienna.info",
+      "locator": "Paragraph beginning “In 1934, one in ten Viennese …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.3625, 48.251],
+      "name": {
+        "de": "Karl-Marx-Hof, Wien",
+        "en": "Karl-Marx-Hof, Vienna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-austrian-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kanzler Engelbert Dollfuß hat 1933 das Parlament ausgeschaltet und regiert allein. Als die Polizei am 12. Februar 1934 in Linz ein Parteihaus der Sozialdemokraten nach Waffen durchsucht, fallen Schüsse. In Wien bleiben die Straßenbahnen stehen, das ist das Zeichen zum Aufstand. Dollfuß lässt das Militär auf den Karl-Marx-Hof schießen, in dem Familien wohnen. Nach wenigen Tagen ist es vorbei, mehr als 350 Menschen sind tot. Die Führer der Sozialdemokraten kommen ins Gefängnis. Österreich ist nun eine Diktatur.",
+        "en": "In 1933 Chancellor Engelbert Dollfuss eliminated parliament and rules alone. When the police search a Social Democratic party building in Linz for weapons on 12 February 1934, shots are fired. In Vienna the trams stop; that is the signal for the uprising. Dollfuss has the army fire on the Karl-Marx-Hof, where families live. After a few days it is over; more than 350 people are dead. The leaders of the Social Democrats go to prison. Austria is now a dictatorship."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 102-00805, Wien, Februarkämpfe, Bundesheer 2.jpg",
+        "caption": {
+          "de": "Soldaten vor der Wiener Staatsoper, Februar 1934",
+          "en": "Soldiers in front of the Vienna State Opera, February 1934"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:collectivisation-of-soviet-farms",
+  "kind": "event.politics",
+  "title": {
+    "de": "Stalin nimmt den Bauern das Land",
+    "en": "Stalin takes the land from the peasants"
+  },
+  "summary": {
+    "de": "Alle sollen auf große gemeinsame Höfe. Wer sich wehrt, gilt als „Kulak“.",
+    "en": "Everyone is to join big collective farms. Those who resist are called “kulaks”."
+  },
+  "time": {
+    "start": "1929-12-27",
+    "end": "1933"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q821122",
+    "wikipedia": {
+      "en": "Collectivization in the Soviet Union",
+      "de": "Zwangskollektivierung in der Sowjetunion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dekulakization",
+      "title": "Wikipedia (en): Dekulakization",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Collectivization_in_the_Soviet_Union",
+      "title": "Wikipedia (en): Collectivization in the Soviet Union",
+      "locator": "Introduction; Crisis of 1928"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1929/collectivization/",
+      "title": "Seventeen Moments in Soviet History: Liquidation of the Kulaks as a Class | Seventeen Moments in Soviet History",
+      "locator": "Paragraph beginning “Peasant resistance to collectivization took many …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.6173, 55.752],
+      "name": {
+        "de": "Moskau",
+        "en": "Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalin will das Land schnell mit Fabriken überziehen, dafür braucht er Getreide. Die Bauern sollen ihre Felder und Tiere abgeben und gemeinsam arbeiten. Ende Dezember 1929 kündigt er an, die „Kulaken“ zu beseitigen, angeblich reiche Bauern. Treffen kann es jeden. Mehr als zwei Millionen Menschen werden in den Norden und nach Sibirien verschleppt, Zehntausende erschossen. Viele Bauern schlachten lieber ihr Vieh, Frauen protestieren. In wenigen Monaten ist die Hälfte der Höfe erfasst. Dann kommt der Hunger.",
+        "en": "Stalin wants to cover the country with factories fast, and for that he needs grain. The peasants are to give up their fields and animals and work together. At the end of December 1929 he announces that the “kulaks” will be eliminated, supposedly rich peasants. It can hit anyone. More than two million people are deported to the north and to Siberia, tens of thousands are shot. Many peasants prefer to slaughter their livestock; women protest. Within a few months half of the farms are taken in. Then comes the famine."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 2100000,
+        "high": 2300000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verschleppte Menschen, 1930 bis 1933",
+          "en": "People deported, 1930 to 1933"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 79113 Seizing grain from kulaks.jpg",
+        "caption": {
+          "de": "Junge Kommunisten holen in der Ukraine verstecktes Getreide, November 1930. Propagandafoto von Max Alpert",
+          "en": "Young Communists seize hidden grain in Ukraine, November 1930. Propaganda photo by Max Alpert"
+        },
+        "credit": "Max Alpert / RIA Novosti",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

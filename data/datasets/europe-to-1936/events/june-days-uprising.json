@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:june-days-uprising",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Juniaufstand der Pariser Arbeiter",
+    "en": "The June Days of the Paris workers"
+  },
+  "summary": {
+    "de": "Die Republik schließt die Werkstätten für Arbeitslose. Vier Tage lang schießt sie auf ihre Bürger.",
+    "en": "The republic closes the workshops for the unemployed. For four days it fires on its citizens."
+  },
+  "time": {
+    "start": "1848-06-22",
+    "end": "1848-06-26"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q671542",
+    "wikipedia": {
+      "en": "June Days uprising"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/June_Days_uprising",
+      "title": "Wikipedia (en): June Days uprising",
+      "locator": "Introduction; Aftermath"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/revolutions-1848",
+      "title": "Encyclopedia.com: Revolutions Of 1848",
+      "locator": "Paragraph beginning “The central event of the counterrevolution …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.369, 48.853],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:french-second-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach der Februarrevolution hat die Republik Werkstätten eröffnet, damit Arbeitslose etwas verdienen. Im Juni sollen sie schließen. In den Arbeitervierteln von Paris wachsen Barrikaden. General Cavaignac soll den Aufstand niederschlagen. Mehr als 4.500 Menschen werden getötet oder verletzt, 4.000 Aufständische nach Algerien verbannt. Danach glauben viele Arbeiter nicht mehr an diese Republik. Im Dezember wählt das Land einen Präsidenten mit einem bekannten Namen: Louis-Napoleon Bonaparte.",
+        "en": "After the February Revolution the republic opened workshops so that the unemployed could earn something. In June they are to close. In the workers’ districts of Paris barricades rise. General Cavaignac is sent to put down the rising. More than 4,500 people are killed or injured; 4,000 insurgents are banished to Algeria. After that many workers no longer believe in this republic. In December the country elects a president with a famous name: Louis-Napoleon Bonaparte."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 4500,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verletzte, mehr als",
+          "en": "Killed and injured, more than"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Barricade in rue Saint-Maur-Popincourt after the attack by General Lamoricière's troops, Monday 26 June 1848.jpg",
+        "caption": {
+          "de": "Eine Barrikade nach dem Angriff der Truppen, 26. Juni 1848. Foto von Charles François Thibault",
+          "en": "A barricade after the attack of the troops, 26 June 1848. Photo by Charles François Thibault"
+        },
+        "credit": "Charles François Thibault",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Horace Vernet-Barricade rue Soufflot.jpg",
+        "caption": {
+          "de": "Der Kampf in der Rue Soufflot, gemalt von Horace Vernet, 1848 oder 1849",
+          "en": "The fighting in the Rue Soufflot, painted by Horace Vernet, 1848 or 1849"
+        },
+        "credit": "Horace Vernet",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

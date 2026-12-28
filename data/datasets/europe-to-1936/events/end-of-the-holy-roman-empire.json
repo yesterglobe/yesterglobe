@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:end-of-the-holy-roman-empire",
+  "kind": "event.politics",
+  "title": {
+    "de": "Das Heilige Römische Reich endet",
+    "en": "The Holy Roman Empire ends"
+  },
+  "summary": {
+    "de": "Ein Herold ruft es von einem Kirchenbalkon in Wien. Die Krone der Kaiser hat keinen Träger mehr.",
+    "en": "A herald calls it from a church balcony in Vienna. The crown of the emperors has no wearer any more."
+  },
+  "time": "1806-08-06",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire",
+      "title": "Wikipedia (en): Dissolution of the Holy Roman Empire",
+      "locator": "Abdication of Francis II; Introduction"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/declaration-of-his-majesty-the-emperor-francis-ii-whereby-he-abdicates-the-german-imperial-throne-and-the-imperial-government",
+      "title": "German History in Documents and Images: Declaration of His Majesty the Emperor Francis II, whereby he abdicates the German imperial throne and the imperial government. | German History in Documents and Images",
+      "locator": "Paragraph beginning “Given this complete conviction of the …”"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-founding-of-the-confederation-of-the-rhine-rheinbund-on-july-12-1806-1806",
+      "title": "German History in Documents and Images: The Founding of the Confederation of the Rhine [Rheinbund] on July 12, 1806 (1806) | German History in Documents and Images",
+      "locator": "Paragraph beginning “The Founding of the Confederation of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.3667, 48.2107],
+      "name": {
+        "de": "Wien",
+        "en": "Vienna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "victim"
+      },
+      {
+        "actor": "state:austrian-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Juli verlassen 16 deutsche Fürsten das Reich und gründen unter Napoleons Schutz den Rheinbund. Napoleon verlangt, dass auch der Kaiser geht. Am Vormittag des 6. August reitet ein Herold durch Wien. Vom Balkon einer Kirche liest er vor: Kaiser Franz II. legt die Krone nieder und entbindet alle von ihren Pflichten. So endet ein Reich, das sich sogar auf das alte Rom berief. Franz bleibt Kaiser, aber nur von Österreich. Den Titel hat er sich 1804 zugelegt, als auch Napoleon Kaiser wurde.",
+        "en": "In July 16 German princes leave the Empire and found the Confederation of the Rhine under Napoleon’s protection. Napoleon demands that the emperor go too. On the morning of 6 August a herald rides through Vienna. From the balcony of a church he reads out: Emperor Francis II lays down the crown and releases all from their duties. So ends an empire that traced itself even to ancient Rome. Francis remains emperor, but only of Austria. He took that title in 1804, when Napoleon became emperor too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pörträt Kaiser Franz I von Österreich.jpg",
+        "caption": {
+          "de": "Kaiser Franz, gemalt von Joseph Kreutzinger um 1806",
+          "en": "Emperor Francis, painted by Joseph Kreutzinger about 1806"
+        },
+        "credit": "Joseph Kreutzinger",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Printed version of the abdication of Francis II (1806).jpg",
+        "caption": {
+          "de": "Die gedruckte Erklärung, mit der Franz die Krone des Reiches niederlegt, 6. August 1806",
+          "en": "The printed declaration by which Francis lays down the crown of the empire, 6 August 1806"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

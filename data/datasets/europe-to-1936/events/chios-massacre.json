@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:chios-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Chios",
+    "en": "The Chios massacre"
+  },
+  "summary": {
+    "de": "Auf der reichen Insel leben Kaufleute und Bauern. Nach dem Frühjahr 1822 ist sie fast leer.",
+    "en": "Merchants and farmers live on the rich island. After the spring of 1822 it is almost empty."
+  },
+  "time": {
+    "start": "1822-04",
+    "end": "1822-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1144988",
+    "wikipedia": {
+      "en": "Chios massacre",
+      "de": "Massaker von Chios"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chios_massacre",
+      "title": "Wikipedia (en): Chios massacre",
+      "locator": "Introduction; Reaction and commemoration; Massacre"
+    },
+    {
+      "url": "https://books.openedition.org/irdeditions/6650?lang=en",
+      "title": "OpenEdition Books: Populations réfugiées - La mobilisation des philhellènes en faveur de la Grèce, 1821-1829 - IRD Éditions",
+      "locator": "Paragraph beginning “5Les voyages des Européens sont devenus …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.137, 38.368],
+      "name": {
+        "de": "Chios",
+        "en": "Chios"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ottoman-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:greeks",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Insel vor der Küste Kleinasiens hat sich aus dem Aufstand herausgehalten. Im März 1822 landen Griechen von der Nachbarinsel Samos und drängen zum Mitmachen. Die Antwort des Sultans trifft alle. Dabei wollten die meisten auf der Insel von einem Aufstand nichts wissen. Osmanische Truppen landen, plündern die Stadt und brennen sie nieder. Vier Monate lang töten und verschleppen sie Menschen. Vier Fünftel der Bewohner sind am Ende tot, versklavt oder geflohen. In Europa ist das Entsetzen groß. Der Maler Eugène Delacroix macht daraus ein berühmtes Bild.",
+        "en": "The island off the coast of Asia Minor has kept out of the uprising. In March 1822 Greeks from the neighbouring island of Samos land and press the people to join. The sultan’s answer strikes everyone. Yet most people on the island wanted nothing to do with a revolt. Ottoman troops land, loot the town and burn it down. For four months they kill people and carry them off. In the end four fifths of the inhabitants are dead, enslaved or fled. In Europe there is horror. The painter Eugène Delacroix turns it into a famous picture."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "high": 100000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Getötet oder versklavt, bis zu",
+          "en": "Killed or enslaved, up to"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Scène des massacres de Scio.jpg",
+        "caption": {
+          "de": "„Das Massaker von Chios“, gemalt von Eugène Delacroix, 1824",
+          "en": "“The Massacre at Chios”, painted by Eugène Delacroix, 1824"
+        },
+        "credit": "Eugène Delacroix",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "ΛΕΙΨΑΝΑ ΣΦΑΓΗΣ ΧΙΟΥ.jpg",
+        "caption": {
+          "de": "Überreste der Opfer im Kloster Nea Moni auf Chios, 2013",
+          "en": "Remains of the victims in the monastery of Nea Moni on Chios, 2013"
+        },
+        "credit": "FLIOUKAS",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

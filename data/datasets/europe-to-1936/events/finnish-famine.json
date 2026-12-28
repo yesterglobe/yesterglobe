@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:finnish-famine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Hungerjahre in Finnland",
+    "en": "The hunger years in Finland"
+  },
+  "summary": {
+    "de": "Erst Regen, dann ein endloser Winter. In drei Jahren kostet der Hunger etwa jeden zwölften Finnen das Leben.",
+    "en": "First rain, then an endless winter. In three years hunger costs about one Finn in twelve their life."
+  },
+  "time": {
+    "start": "1866",
+    "end": "1868"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1558846",
+    "wikipedia": {
+      "en": "Finnish famine of 1866–1868",
+      "de": "Hungersnot in Finnland 1866–1868"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Finnish_famine_of_1866–1868",
+      "title": "Wikipedia (en): Finnish famine of 1866–1868",
+      "locator": "Introduction; Causes"
+    },
+    {
+      "url": "https://www.environmentandsociety.org/tools/keywords/last-great-famine-northern-europe",
+      "title": "Environment & Society Portal: Last Great Famine in Northern Europe | Environment & Society Portal",
+      "locator": "Paragraph beginning “Extreme rainfall in the summer of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.761, 61.498],
+      "name": {
+        "de": "Westfinnland",
+        "en": "Western Finland"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "people:finns",
+        "role": "victim"
+      },
+      {
+        "actor": "state:grand-duchy-of-finland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Sommer 1866 regnet es ohne Ende, die Ernte verdirbt auf den Feldern. Als die Vorräte aufgebraucht sind, ziehen Tausende bettelnd über die Straßen. Der nächste Winter ist hart, der Frühling kommt spät, und im September 1867 vernichtet Frost die neue Ernte. Etwa 270.000 Menschen sterben in drei Jahren, rund 150.000 mehr als in normalen Zeiten. Tausende Finnen und Schweden wandern nach Amerika aus. Es ist die letzte große Hungersnot in Nordeuropa.",
+        "en": "In the summer of 1866 it rains without end; the harvest spoils in the fields. When the stores are used up, thousands go begging along the roads. The next winter is hard, spring comes late, and in September 1867 frost destroys the new harvest. About 270,000 people die in three years, some 150,000 more than in normal times. Thousands of Finns and Swedes emigrate to America. It is the last great famine in northern Europe."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 150000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mehr Tote als in normalen Jahren, etwa",
+          "en": "Deaths above the normal number, about"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Akseli Gallen-Kallela - Girl Singing the Bark Bread Song (1890).jpg",
+        "caption": {
+          "de": "„Rindenbrot“, gemalt von Akseli Gallen-Kallela, 1890: Brot, in das man Baumrinde mischte",
+          "en": "“Bark bread”, painted by Akseli Gallen-Kallela, 1890: bread mixed with the bark of trees"
+        },
+        "credit": "Akseli Gallen-Kallela",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

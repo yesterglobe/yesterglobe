@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:last-voyage-of-the-lusitania",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die letzte Fahrt der Lusitania",
+    "en": "The last voyage of the Lusitania"
+  },
+  "summary": {
+    "de": "Sechs Tage lang verläuft die Überfahrt ruhig. Am siebten kommt die irische Küste in Sicht, und das U-Boot wartet.",
+    "en": "For six days the crossing is calm. On the seventh the Irish coast comes into sight, and the submarine is waiting."
+  },
+  "time": {
+    "start": "1915-05-01",
+    "end": "1915-05-07"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania",
+      "title": "Wikipedia (en): Sinking of RMS Lusitania",
+      "locator": "Departure; Submarine activity; Introduction"
+    },
+    {
+      "url": "https://www.rmg.co.uk/stories/maritime-history/sinking-lusitania",
+      "title": "Royal Museums Greenwich: The Sinking of the Lusitania | Royal Museums Greenwich",
+      "locator": "Paragraphs beginning “A second explosion followed which has …”; “The attack on an unarmed passenger …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1915-05-01",
+          "at": [-74.0, 40.7],
+          "place": "New York",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania",
+              "title": "Wikipedia (en): Sinking of RMS Lusitania",
+              "locator": "Departure; Submarine activity; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1915-05-02",
+          "at": [-66.0, 41.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-05-04",
+          "at": [-42.0, 46.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-05-06",
+          "at": [-28.0, 50.8],
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania",
+              "title": "Wikipedia (en): Sinking of RMS Lusitania",
+              "locator": "Departure; Submarine activity; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-05-07T08:00Z",
+          "at": [-11.5, 51.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1915-05-07T13:10Z",
+          "at": [-8.547, 51.417],
+          "place": "Vor der Landspitze Old Head of Kinsale",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_RMS_Lusitania",
+              "title": "Wikipedia (en): Sinking of RMS Lusitania",
+              "locator": "Departure; Submarine activity; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:sinking-of-the-lusitania"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:virginius-to-grosse-ile",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Virginius bringt Hungernde nach Kanada",
+    "en": "The Virginius takes the starving to Canada"
+  },
+  "summary": {
+    "de": "476 Menschen gehen in Liverpool an Bord. 158 sterben auf dem Meer, und als das Schiff ankommt, sind 106 krank.",
+    "en": "476 people go on board in Liverpool. 158 die at sea, and when the ship arrives 106 are ill."
+  },
+  "time": {
+    "start": "1847-05-28",
+    "end": "1847-07~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.irishcentral.com/roots/history/grosse-ile-irish-famine-immigrants",
+      "title": "IrishCentral: The Grosse Île Irish Famine immigrants of 1847",
+      "locator": "Paragraph beginning “The Virginius,\" from Liverpool on May …”"
+    },
+    {
+      "url": "https://parks.canada.ca/lhn-nhs/qc/grosseile/culture/histoire-history/1847",
+      "title": "Parks Canada: 1847: A tragic year at Grosse Île - Grosse Île and the Irish Memorial National Historic Site",
+      "locator": "Paragraph beginning “In 1847, 398 ships were inspected …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:irish",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1847-05-28",
+          "at": [-3.0, 53.41],
+          "place": "Liverpool",
+          "sources": [
+            {
+              "url": "https://www.irishcentral.com/roots/history/grosse-ile-irish-famine-immigrants",
+              "title": "IrishCentral: The Grosse Île Irish Famine immigrants of 1847",
+              "locator": "Paragraph beginning “The Virginius,\" from Liverpool on May …”"
+            }
+          ]
+        },
+        {
+          "t": "1847-05-31",
+          "at": [-6.5, 51.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1847-06-20",
+          "at": [-30.0, 51.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1847-07-12",
+          "at": [-52.5, 46.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1847-07-20",
+          "at": [-61.5, 48.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1847-07-28",
+          "at": [-70.67, 47.03],
+          "place": "Grosse Île",
+          "sources": [
+            {
+              "url": "https://www.irishcentral.com/roots/history/grosse-ile-irish-famine-immigrants",
+              "title": "IrishCentral: The Grosse Île Irish Famine immigrants of 1847",
+              "locator": "Paragraph beginning “The Virginius,\" from Liverpool on May …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:irish-famine"
+      }
+    ]
+  }
+}

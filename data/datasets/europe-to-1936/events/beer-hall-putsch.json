@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:beer-hall-putsch",
+  "kind": "event.politics",
+  "title": {
+    "de": "Hitlers Putsch in München",
+    "en": "Hitler’s putsch in Munich"
+  },
+  "summary": {
+    "de": "Er schießt im Bierkeller an die Decke. Am nächsten Tag sterben zwanzig Menschen.",
+    "en": "He fires at the ceiling of a beer hall. The next day twenty people die."
+  },
+  "time": {
+    "start": "1923-11-08",
+    "end": "1923-11-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q36749",
+    "wikipedia": {
+      "en": "Beer Hall Putsch",
+      "de": "Hitlerputsch"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beer_Hall_Putsch",
+      "title": "Wikipedia (en): Beer Hall Putsch",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/the-beer-hall-putsch-1923",
+      "title": "German History in Documents and Images: The Beer Hall Putsch (1923) | German History in Documents and Images",
+      "locator": "Paragraph beginning “This map shows the marching route …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.5775, 48.1417],
+      "name": {
+        "de": "Feldherrnhalle, München",
+        "en": "Feldherrnhalle, Munich"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:weimar-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Adolf Hitler führt eine Partei, die Juden und die Republik hasst. Am Abend des 8. November 1923 umstellen seine Leute einen Münchner Bierkeller. Er schießt in die Decke und ruft die „nationale Revolution“ aus. Am nächsten Tag marschiert er mit General Ludendorff und 2.000 Mann durch die Stadt. An der Feldherrnhalle stoppt sie die Polizei. Fünfzehn Nationalsozialisten, vier Polizisten und ein Passant sterben. Hitler bekommt fünf Jahre Haft und muss nur neun Monate bleiben. In dieser Zeit entsteht „Mein Kampf“.",
+        "en": "Adolf Hitler leads a party that hates Jews and the republic. On the evening of 8 November 1923 his men surround a Munich beer hall. He fires into the ceiling and proclaims the “national revolution”. The next day he marches through the city with General Ludendorff and 2,000 men. At the Feldherrnhalle the police stop them. Fifteen Nazis, four policemen and a bystander die. Hitler gets five years in prison and has to stay only nine months. In that time he dictates “Mein Kampf”."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 20,
+        "confidence": "documented",
+        "note": {
+          "de": "Tote am 8. und 9. November",
+          "en": "Dead on 8 and 9 November"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 119-1486, Hitler-Putsch, München, Marienplatz.jpg",
+        "caption": {
+          "de": "Der Marienplatz in München während des Putsches, 9. November 1923",
+          "en": "Marienplatz in Munich during the putsch, 9 November 1923"
+        },
+        "credit": "Unknown / Bundesarchiv",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

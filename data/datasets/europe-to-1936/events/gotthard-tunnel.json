@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:gotthard-tunnel",
+  "kind": "event.science.technology",
+  "title": {
+    "de": "Der Gotthardtunnel verbindet Nord und Süd",
+    "en": "The Gotthard Tunnel links north and south"
+  },
+  "summary": {
+    "de": "Fünfzehn Kilometer durch den Granit. Fast 200 Arbeiter bezahlen dafür mit dem Leben.",
+    "en": "Fifteen kilometres through granite. Almost 200 workers pay for it with their lives."
+  },
+  "time": {
+    "start": "1872",
+    "end": "1882"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q688618",
+    "wikipedia": {
+      "en": "Gotthard Tunnel",
+      "de": "Gotthardtunnel"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Gotthard_Tunnel",
+      "title": "Wikipedia (en): Gotthard Tunnel",
+      "locator": "Introduction; Construction"
+    },
+    {
+      "url": "https://blog.nationalmuseum.ch/2019/10/durchbruch-am-gotthard/",
+      "title": "Schweizerisches Nationalmuseum: Schweizer Geschichte - Durchbruch am Gotthard",
+      "locator": "Paragraphs beginning “1872 wurde der Bauvertrag unterzeichnet. Wenig …”; “Letztlich beschloss der Bund ,einzugreifen. Er …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.589, 46.667],
+      "name": {
+        "de": "Göschenen",
+        "en": "Göschenen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:switzerland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zwischen Deutschland und Italien stehen die Alpen im Weg. Der Schweizer Louis Favre übernimmt es, einen Tunnel durch den Gotthard zu treiben. Von beiden Seiten wird gesprengt. Als die Arbeiter 1875 streiken, schießt die Polizei, vier sterben. Favre selbst stirbt 1879 im Tunnel an Herzversagen. Ein Jahr später treffen sich die Stollen. 1882 wird die Strecke eröffnet. Die amtliche Liste nennt 194 Tote, wahrscheinlich waren es mehr. Damals ist es der längste Tunnel der Welt.",
+        "en": "Between Germany and Italy the Alps stand in the way. The Swiss engineer Louis Favre undertakes to drive a tunnel through the Gotthard. Workers blast from both sides. When they strike in 1875, the police fire; four die. Favre himself dies in the tunnel of heart failure in 1879. A year later the tunnels meet. In 1882 the line opens. The official list names 194 dead; there were probably more. At the time it is the longest tunnel in the world."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 194,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amtliche Zahl, vermutlich mehr",
+          "en": "Official figure, probably more"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gotthardtunnel Bauarbeiter.jpg",
+        "caption": {
+          "de": "Arbeiter am Südende des Tunnels in Airolo, 1880",
+          "en": "Workers at the southern end of the tunnel in Airolo, 1880"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "CompressedAirLocomotive Section1 AdolpheBraun1811to1877.jpg",
+        "caption": {
+          "de": "Eine Lokomotive, die mit Druckluft fuhr. Foto von Adolphe Braun, 1870er Jahre",
+          "en": "A locomotive driven by compressed air. Photo by Adolphe Braun, 1870s"
+        },
+        "credit": "Adolphe Braun",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

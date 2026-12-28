@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:first-ascent-of-the-matterhorn",
+  "kind": "event.culture",
+  "title": {
+    "de": "Das Matterhorn wird bestiegen, vier stürzen ab",
+    "en": "The Matterhorn is climbed, four men fall"
+  },
+  "summary": {
+    "de": "Sie jubeln auf dem Gipfel. Beim Abstieg reißt das Seil.",
+    "en": "They cheer on the summit. On the way down the rope breaks."
+  },
+  "time": "1865-07-14",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5454126",
+    "wikipedia": {
+      "en": "First ascent of the Matterhorn"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_ascent_of_the_Matterhorn",
+      "title": "Wikipedia (en): First ascent of the Matterhorn",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://blog.nationalmuseum.ch/2019/09/absturz-am-matterhorn/",
+      "title": "Schweizerisches Nationalmuseum: Schweizer Geschichte - der Absturz am Matterhorn",
+      "locator": "Paragraph beginning “Bevor sie tot waren, waren sie …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.6586, 45.9764],
+      "name": {
+        "de": "Matterhorn",
+        "en": "Matterhorn"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:switzerland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Engländer Edward Whymper hat es schon oft versucht. Am 14. Juli 1865 erreicht er mit sechs anderen von Zermatt aus den Gipfel des Matterhorns. Von der italienischen Seite ist eine zweite Gruppe fast oben, sie kehrt um. Beim Abstieg rutscht Douglas Hadow aus und reißt drei Männer mit in die Tiefe. Das Seil zu den anderen reißt. Whymper und die Bergführer Taugwalder, Vater und Sohn, überleben. Hat jemand das Seil durchgeschnitten? Eine Untersuchung findet dafür keinen Beweis.",
+        "en": "The Englishman Edward Whymper has tried many times. On 14 July 1865 he reaches the summit of the Matterhorn from Zermatt with six others. On the Italian side a second group is almost at the top; it turns back. On the way down Douglas Hadow slips and drags three men into the depths with him. The rope to the others breaks. Whymper and the guides Taugwalder, father and son, survive. Did someone cut the rope? An inquiry finds no evidence of it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 4,
+        "confidence": "documented",
+        "note": {
+          "de": "Bergsteiger",
+          "en": "Climbers"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Matterhorn disaster Dore.jpg",
+        "caption": {
+          "de": "Der Absturz beim Abstieg, gezeichnet von Gustave Doré, 1865",
+          "en": "The fall on the way down, drawn by Gustave Doré, 1865"
+        },
+        "credit": "Gustave Doré",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Matterhorn Museum Seil.JPG",
+        "caption": {
+          "de": "Das gerissene Seil im Museum von Zermatt, 2017",
+          "en": "The broken rope in the museum of Zermatt, 2017"
+        },
+        "credit": "Adrian Michael",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

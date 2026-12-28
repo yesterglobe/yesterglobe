@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kishinev-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Pogrom von Kischinjow",
+    "en": "The Kishinev pogrom"
+  },
+  "summary": {
+    "de": "Eine Zeitung verbreitet eine Lüge. An Ostern wird in der Stadt gemordet.",
+    "en": "A newspaper spreads a lie. At Easter there is murder in the city."
+  },
+  "time": {
+    "start": "1903-04-19",
+    "end": "1903-04-21"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1814439",
+    "wikipedia": {
+      "en": "Kishinev pogrom",
+      "de": "Pogrom von Kischinjow"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kishinev_pogrom",
+      "title": "Wikipedia (en): Kishinev pogrom",
+      "locator": "Introduction; Cultural references; History"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/pogroms",
+      "title": "Encyclopedia.com: Pogroms",
+      "locator": "Paragraph beginning “Mobilization against the Jews was further …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.86, 47.028],
+      "name": {
+        "de": "Kischinjow, heute Chișinău",
+        "en": "Kishinev, today Chișinău"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die meistgelesene Zeitung in Kischinjow hetzt ständig gegen Juden. Als ein Junge ermordet wird und ein Mädchen stirbt, behauptet sie, Juden hätten ihr Blut gebraucht. Diese Lüge gibt es seit dem Mittelalter. Am Ostersonntag 1903 fällt eine Menge über die jüdischen Einwohner her. 40 bis 49 Menschen werden ermordet, fast 600 verletzt, 1.500 Häuser beschädigt. Die Behörden sehen weg. In der ganzen Welt wird protestiert. Viele Juden wandern nach Amerika aus. Der Dichter Chaim Nachman Bialik schreibt über die Tage „In der Stadt des Tötens“.",
+        "en": "The most popular newspaper in Kishinev constantly agitates against Jews. When a boy is murdered and a girl dies, it claims that Jews needed their blood. This lie has existed since the Middle Ages. On Easter Day 1903 a mob falls upon the Jewish inhabitants. Between 40 and 49 people are murdered, almost 600 injured, 1,500 homes damaged. The authorities look away. There are protests all over the world. Many Jews emigrate to America. The poet Hayim Nahman Bialik writes “In the City of Slaughter” about these days."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 49,
+        "low": 40,
+        "high": 49,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ermordete, je nach Quelle ab 40",
+          "en": "Murdered, from 40 depending on the source"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "After Kishinyov pogrom.jpg",
+        "caption": {
+          "de": "Überlebende tragen zerstörte Thorarollen zu Grabe, 1903",
+          "en": "Survivors carry destroyed Torah scrolls to the grave, 1903"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Kishinev Martyrs.jpg",
+        "caption": {
+          "de": "Ephraim Moses Lilien zeichnete dieses Blatt für die Toten von Kischinew",
+          "en": "Ephraim Moses Lilien drew this sheet for the dead of Kishinev"
+        },
+        "credit": "Ephraim Moses Lilien",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

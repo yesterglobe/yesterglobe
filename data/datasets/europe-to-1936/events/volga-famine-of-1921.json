@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:volga-famine-of-1921",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hunger an der Wolga",
+    "en": "Famine on the Volga"
+  },
+  "summary": {
+    "de": "Etwa fünf Millionen Menschen sterben. Hilfe kommt sogar aus Amerika.",
+    "en": "About five million people die. Help comes even from America."
+  },
+  "time": {
+    "start": "1921",
+    "end": "1922"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2172846",
+    "wikipedia": {
+      "en": "Russian famine of 1921–1922",
+      "de": "Hungersnot in Sowjetrussland 1921–1922"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_famine_of_1921–1922",
+      "title": "Wikipedia (en): Russian famine of 1921–1922",
+      "locator": "Introduction; Relief effort"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/famine-1921-1922",
+      "title": "Encyclopedia.com: Famine of 1921–1922",
+      "locator": "Paragraphs beginning “Severe droughts in 1920 and especially …”; “By far most aid came from …”; “The Bolshevik government responded to the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [50.15, 53.2],
+      "name": {
+        "de": "Samara und das Wolgagebiet",
+        "en": "Samara and the Volga region"
+      },
+      "radiusKm": 400
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Weltkrieg, Revolution und Bürgerkrieg haben Russland ausgeplündert. Die Bolschewiki haben den Bauern das Getreide weggenommen. Dann bleibt zwei Jahre lang der Regen aus. An der Wolga und am Ural essen die Menschen Unkraut, manche werden zu Kannibalen. Etwa fünf Millionen sterben an Hunger, Cholera und Typhus. Der Polarforscher Fridtjof Nansen sammelt Hilfe in Europa, das meiste schicken die Amerikaner. Millionen werden gerettet.",
+        "en": "World war, revolution and civil war have stripped Russia bare. The Bolsheviks have taken the grain from the peasants. Then for two years the rain fails. On the Volga and in the Urals people eat weeds; some become cannibals. About five million die of hunger, cholera and typhus. The polar explorer Fridtjof Nansen gathers help in Europe; the Americans send the most. Millions are saved."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 5000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote durch Hunger und Seuchen",
+          "en": "Dead from hunger and disease"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Children during famine in Russia.png",
+        "caption": {
+          "de": "Hungernde Kinder vor einem Holzhaus, 1922",
+          "en": "Starving children in front of a wooden house, 1922"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

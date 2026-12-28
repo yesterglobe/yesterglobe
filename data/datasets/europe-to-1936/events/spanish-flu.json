@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:spanish-flu",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Spanische Grippe",
+    "en": "The Spanish flu"
+  },
+  "summary": {
+    "de": "Sie tötet vielleicht mehr Menschen als der Krieg. Nur im neutralen Spanien schreiben die Zeitungen frei.",
+    "en": "It kills perhaps more people than the war. Only in neutral Spain do the papers write freely."
+  },
+  "time": {
+    "start": "1918",
+    "end": "1920"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q178275",
+    "wikipedia": {
+      "en": "Spanish flu",
+      "de": "Spanische Grippe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+      "title": "Wikipedia (en): Spanish flu",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/spanische-grippe",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Erster Weltkrieg - Alltagsleben - Spanische Grippe",
+      "locator": "Paragraph beginning “Die Krankheitserscheinungen waren schwer, die Spanische …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.7038, 40.4168],
+      "name": {
+        "de": "Madrid",
+        "en": "Madrid"
+      },
+      "radiusKm": 600
+    },
+    "narrative": {
+      "body": {
+        "de": "Im Frühjahr 1918 werden in Europa viele Menschen krank. Die kriegführenden Länder verschweigen es. Im neutralen Spanien schreiben die Zeitungen offen darüber, daher der irreführende Name. In Mitteleuropa ist es im Oktober und November am schlimmsten. In Deutschland sterben mehr als 300.000, in Italien über 450.000, in Indien 10 bis 20 Millionen. Fast jeder Dritte auf der Welt steckt sich an. Weltweit schätzt man 17 bis 50 Millionen Tote, vielleicht noch mehr.",
+        "en": "In the spring of 1918 many fall ill in Europe. The countries at war suppress the bad news. In neutral Spain the newspapers write openly about it, hence the misleading name. In central Europe the worst comes in October and November. More than 300,000 die in Germany, over 450,000 in Italy, 10 to 20 million in India. Almost one in three people in the world is infected. Worldwide 17 to 50 million deaths are estimated, perhaps even more."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 17000000,
+        "high": 50000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote weltweit",
+          "en": "Deaths worldwide"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "El Sol 28 de mayo de 1918.jpg",
+        "caption": {
+          "de": "Eine Madrider Zeitung meldet am 28. Mai 1918 achtzigtausend Kranke, auch den König",
+          "en": "A Madrid newspaper reports eighty thousand sick on 28 May 1918, the king among them"
+        },
+        "credit": "El Sol, Madrid",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Edvard Munch - Self-Portrait with the Spanish Flu - NG.M.01867 - National Museum of Art, Architecture and Design.jpg",
+        "caption": {
+          "de": "„Selbstbildnis mit der Spanischen Grippe“ von Edvard Munch, 1919",
+          "en": "“Self-Portrait with the Spanish Flu” by Edvard Munch, 1919"
+        },
+        "credit": "Edvard Munch",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

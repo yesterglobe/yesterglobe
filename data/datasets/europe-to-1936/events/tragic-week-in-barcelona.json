@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:tragic-week-in-barcelona",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Tragische Woche in Barcelona",
+    "en": "The Tragic Week in Barcelona"
+  },
+  "summary": {
+    "de": "Väter sollen in den Krieg nach Marokko. Wer Geld hat, kauft sich frei. Dann brennt die Stadt.",
+    "en": "Fathers are to go to war in Morocco. Those with money buy themselves out. Then the city burns."
+  },
+  "time": {
+    "start": "1909-07-25",
+    "end": "1909-08-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1142553",
+    "wikipedia": {
+      "en": "Tragic Week (Spain)",
+      "de": "Tragische Woche"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tragic_Week_(Spain)",
+      "title": "Wikipedia (en): Tragic Week (Spain)",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://www.catalannews.com/in-depth/item/barcelona-setmana-tragica-rose-of-fire-1909",
+      "title": "Catalan News: Setmana Tràgica: The week Barcelona burned with revolution and became the 'Rose of Fire'",
+      "locator": "Paragraphs beginning “The conflict resulted in between 75 …”; “Among those executed was the well-known …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.1734, 41.3851],
+      "name": {
+        "de": "Barcelona",
+        "en": "Barcelona"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spain",
+        "role": "defender"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Spanien führt Krieg in Marokko und ruft Reservisten ein, viele ernähren allein ihre Familie. Wer reich ist, kann einen Ersatzmann bezahlen. Als im Juli 1909 Männer in Barcelona an Bord gehen, verteilen vornehme Damen fromme Medaillen. Zuschauer pfeifen und werfen sie ins Meer. Dann kommt der Generalstreik. Menschen bauen Barrikaden und zünden Kirchen und Klöster an, rund achtzig. Die Armee greift ein, 75 bis 100 Menschen sterben. Der Lehrer Francisco Ferrer wird hingerichtet. In vielen Ländern wird dagegen protestiert.",
+        "en": "Spain is waging war in Morocco and calls up reservists, many of whom are the only earners in their families. Whoever is rich can pay for a substitute. When men board ship in Barcelona in July 1909, elegant ladies hand out religious medals. Onlookers whistle and throw them into the sea. Then comes the general strike. People build barricades and set churches and convents on fire, about eighty. The army moves in; between 75 and 100 people die. The teacher Francisco Ferrer is executed. In many countries people protest against it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 75,
+        "high": 100,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote",
+          "en": "Deaths"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Semana Trágica en Barcelona.jpg",
+        "caption": {
+          "de": "Rauch über Barcelona, 28. Juli 1909. Foto von Enrique Castellá",
+          "en": "Smoke over Barcelona, 28 July 1909. Photo by Enrique Castellá"
+        },
+        "credit": "Enrique Castellá",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "TragicWeekroundup.jpg",
+        "caption": {
+          "de": "Die Guardia Civil führt Verhaftete ab, 1909",
+          "en": "The Guardia Civil lead away people they arrested, 1909"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

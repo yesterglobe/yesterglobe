@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:capture-of-rome",
+  "kind": "event.politics.annexation",
+  "title": {
+    "de": "Rom wird die Hauptstadt Italiens",
+    "en": "Rome becomes the capital of Italy"
+  },
+  "summary": {
+    "de": "Eine Lücke in der alten Mauer, dann ist der Kirchenstaat nach tausend Jahren zu Ende.",
+    "en": "A gap in the old wall, and after a thousand years the Papal States are over."
+  },
+  "time": "1870-09-20",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2604547",
+    "wikipedia": {
+      "en": "Capture of Rome"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capture_of_Rome",
+      "title": "Wikipedia (en): Capture of Rome",
+      "locator": "Introduction; The capture of Rome; Aftermath; Legacy; Background"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/italian-history/papal-states",
+      "title": "Encyclopedia.com: Papal States",
+      "locator": "Paragraph beginning “The states where the Catholic pope …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.501, 41.909],
+      "name": {
+        "de": "Porta Pia, Rom",
+        "en": "Porta Pia, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italy",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Italien ist seit 1861 ein Königreich, aber in Rom regiert der Papst, geschützt von französischen Soldaten. Als Frankreich gegen Preußen Krieg führt, ziehen sie ab. Am 20. September 1870 durchbricht die italienische Armee nahe der Porta Pia die antike Mauer. 68 Soldaten sterben, dann ist Rom italienisch. Eine Volksabstimmung billigt das, und die Stadt wird Hauptstadt. Pius IX. erkennt das nicht an und nennt sich Gefangener im Vatikan. Erst fast sechzig Jahre später schließen Staat und Kirche Frieden.",
+        "en": "Italy has been a kingdom since 1861, but in Rome the pope rules, protected by French soldiers. When France is at war with Prussia, they leave. On 20 September 1870 the Italian army breaks through the ancient wall near the Porta Pia. 68 soldiers die, then Rome is Italian. A plebiscite approves, and the city becomes the capital. Pius IX does not recognise this and calls himself a prisoner in the Vatican. Only almost sixty years later do state and church make peace."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 68,
+        "confidence": "documented",
+        "note": {
+          "de": "Beide Seiten",
+          "en": "Both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "BrecciaPortaPia.jpg",
+        "caption": {
+          "de": "Die Bresche neben der Porta Pia, fotografiert von Ludovico Tuminello, 1870",
+          "en": "The breach next to Porta Pia, photographed by Ludovico Tuminello, 1870"
+        },
+        "credit": "Ludovico Tuminello",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

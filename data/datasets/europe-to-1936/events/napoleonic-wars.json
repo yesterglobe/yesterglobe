@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:napoleonic-wars",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Napoleonischen Kriege",
+    "en": "The Napoleonic Wars"
+  },
+  "summary": {
+    "de": "Zwölf Jahre lang kämpft fast ganz Europa gegen oder für einen Mann.",
+    "en": "For twelve years almost all of Europe fights against one man or for him."
+  },
+  "time": {
+    "start": "1803-05-18",
+    "end": "1815"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q78994",
+    "wikipedia": {
+      "en": "Napoleonic Wars",
+      "de": "Napoleonische Kriege"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars",
+      "title": "Wikipedia (en): Napoleonic Wars",
+      "locator": "Introduction; Enlarged scope"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/french-history-biographies/napoleon-i",
+      "title": "Encyclopedia.com: Napoleon I",
+      "locator": "Paragraphs beginning “Imprisonment of Pius VII. Up to …”; “With France half-exsanguinated by its wars …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3376, 48.8606],
+      "name": {
+        "de": "Tuilerien, Paris",
+        "en": "Tuileries, Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:austrian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:spanish-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Mai 1803 erklärt Großbritannien Frankreich den Krieg. Immer neue Bündnisse kämpfen gegen Napoleon. Er schlägt Österreicher und Russen bei Austerlitz und die Preußen bei Jena. Nur auf dem Meer bleiben die Briten stärker. Napoleon will sie arm machen und verbietet Europa den Handel mit ihnen. Dafür marschiert er in Portugal ein und 1812 in Russland. Dort geht sein Heer unter. 1813 verliert er bei Leipzig, 1815 bei Waterloo. Allein in Frankreichs Armee werden etwa eine Million Soldaten getötet, verwundet oder dienstunfähig. Sein Gesetzbuch gilt in vielen Ländern weiter.",
+        "en": "In May 1803 Britain declares war on France. One alliance after another fights Napoleon. He beats Austrians and Russians at Austerlitz and the Prussians at Jena. Only at sea do the British remain stronger. Napoleon wants to make them poor and forbids Europe to trade with them. For this he invades Portugal and, in 1812, Russia. There his army perishes. In 1813 he loses at Leipzig, in 1815 at Waterloo. In France’s army alone about a million soldiers are killed, wounded or made unfit for service. His code of laws remains in force in many countries."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Antoine-Jean Gros - Napoleon on the Battlefield of Eylau - Google Art Project.jpg",
+        "caption": {
+          "de": "Napoleon auf dem Schlachtfeld von Eylau, gemalt von Antoine-Jean Gros um 1807",
+          "en": "Napoleon on the battlefield of Eylau, painted by Antoine-Jean Gros about 1807"
+        },
+        "credit": "Antoine-Jean Gros",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Entrée des Francaise dans Vienne le 13 Novembre 1805.jpg",
+        "caption": {
+          "de": "Französische Truppen ziehen im November 1805 in Wien ein. Druck aus dem 19. Jahrhundert",
+          "en": "French troops enter Vienna in November 1805. Print of the 19th century"
+        },
+        "credit": "Pigeot, after Le Compte",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

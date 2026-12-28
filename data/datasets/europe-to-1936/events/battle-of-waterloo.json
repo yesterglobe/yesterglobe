@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-waterloo",
+  "kind": "event.battle",
+  "title": {
+    "de": "Waterloo: Napoleons letzte Schlacht",
+    "en": "Waterloo: Napoleon’s last battle"
+  },
+  "summary": {
+    "de": "Bis zum Abend steht es auf der Kippe. Von Osten kommen die Preußen dazu.",
+    "en": "Until evening it hangs in the balance. From the east the Prussians join in."
+  },
+  "time": "1815-06-18",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q48314",
+    "wikipedia": {
+      "en": "Battle of Waterloo",
+      "de": "Schlacht bei Waterloo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+      "title": "Wikipedia (en): Battle of Waterloo",
+      "locator": "Introduction; Aftermath"
+    },
+    {
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-35-how-did-napoleon-manage-to-lose-the-battle-of-waterloo/",
+      "title": "Fondation Napoléon: Bullet Point #35 - How did Napoleon manage to lose the Battle of Waterloo? - napoleon.org",
+      "locator": "Paragraphs beginning “At the start pf the battle …”; “Early in the afternoon, Napoleon saw …”"
+    },
+    {
+      "url": "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/wiener-kongress/schlacht-bei-waterloo",
+      "title": "Deutsches Historisches Museum, LeMO: LeMO Zeitstrahl - Vormärz und Revolution - Wiener Kongress - Schlacht bei Waterloo",
+      "locator": "Paragraph beginning “Die verbündeten Staaten Europas hatten eine …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.4117, 50.68],
+      "name": {
+        "de": "Waterloo",
+        "en": "Waterloo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es hat die ganze Nacht geregnet, die Kanonen bleiben im Schlamm stecken. Napoleon wartet bis fast zum Mittag. Ihm gegenüber steht Wellington mit Briten, Niederländern und Deutschen. Angriff um Angriff scheitert. Am Nachmittag treffen nach und nach Blüchers Preußen ein. Am Abend schickt Napoleon seine Garde vor, sie wird zurückgeschlagen, das Heer löst sich auf. Mehr als 40.000 Menschen liegen tot oder verwundet auf den Feldern. Napoleon dankt ab und wird auf die Insel Sankt Helena im Atlantik gebracht. Dort stirbt er 1821. In Europa folgen Jahrzehnte, in denen die großen Mächte einigermaßen Frieden halten.",
+        "en": "It has rained all night; the cannons get stuck in the mud. Napoleon waits until almost midday. Facing him stands Wellington with British, Dutch and Germans. Attack after attack fails. In the afternoon Blücher’s Prussians arrive bit by bit. In the evening Napoleon sends in his Guard; it is thrown back and the army dissolves. More than 40,000 people lie dead or wounded on the fields. Napoleon abdicates and is taken to the island of Saint Helena in the Atlantic. He dies there in 1821. In Europe decades follow in which the great powers more or less keep the peace."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 10800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote am Tag der Schlacht, geschätzt",
+          "en": "Dead on the day of the battle, estimated"
+        }
+      },
+      {
+        "measure": "casualties",
+        "best": 48000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Verwundete beider Seiten, etwa",
+          "en": "Dead and wounded on both sides, about"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "De Slag bij Waterloo Rijksmuseum SK-A-1115.jpeg",
+        "caption": {
+          "de": "Wellington erfährt, dass preußische Hilfe naht. Jan Willem Pieneman, 1824",
+          "en": "Wellington learns that Prussian help is near. Jan Willem Pieneman, 1824"
+        },
+        "credit": "Jan Willem Pieneman",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Cuirass holed by a canonball at Waterloo Antoine Fauveau 18Juin 1815.jpg",
+        "caption": {
+          "de": "Der Brustpanzer des Reiters François-Antoine Fauveau, durchschlagen von einer Kanonenkugel. Fauveau starb mit 23 Jahren",
+          "en": "The breastplate of the horseman François-Antoine Fauveau, pierced by a cannonball. Fauveau died at the age of 23"
+        },
+        "credit": "World Imaging",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-austerlitz",
+  "kind": "event.battle",
+  "title": {
+    "de": "Austerlitz: die Schlacht der drei Kaiser",
+    "en": "Austerlitz: the battle of three emperors"
+  },
+  "summary": {
+    "de": "Napoleon stellt sich schwach und räumt den besten Hügel. Die Gegner gehen in die Falle.",
+    "en": "Napoleon plays weak and gives up the best hill. His opponents walk into the trap."
+  },
+  "time": "1805-12-02",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q134114",
+    "wikipedia": {
+      "en": "Battle of Austerlitz",
+      "de": "Schlacht bei Austerlitz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz",
+      "title": "Wikipedia (en): Battle of Austerlitz",
+      "locator": "Introduction; \"One sharp blow and the war is over\"; Military and political results; Preliminary moves"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/austerlitz",
+      "title": "Encyclopedia.com: Austerlitz",
+      "locator": "Paragraph beginning “The Battle of Austerlitz was fought …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.762, 49.128],
+      "name": {
+        "de": "Austerlitz, heute Slavkov u Brna",
+        "en": "Austerlitz, today Slavkov u Brna"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "state:austrian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Mähren stehen etwa 75.000 Franzosen gegen 89.000 Russen und Österreicher. Zar Alexander und Kaiser Franz sind selbst dabei. Napoleon lässt sie glauben, er wolle sich zurückziehen, und überlässt ihnen die Höhen von Pratzen. Als sie von dort herabsteigen, um seine rechte Seite zu schlagen, stürmen seine Truppen aus dem Nebel den leeren Hügel hinauf. In diesem Moment kommt die Sonne heraus. Die Verbündeten verlieren etwa 36.000 Mann. Österreich schließt noch im selben Monat Frieden und scheidet aus dem Krieg aus.",
+        "en": "In Moravia about 75,000 French face 89,000 Russians and Austrians. Tsar Alexander and Emperor Francis are there in person. Napoleon lets them believe he means to retreat and leaves them the Pratzen Heights. When they come down from there to strike his right side, his troops storm out of the fog up the empty hill. At that moment the sun comes out. The allies lose about 36,000 men. Austria makes peace within the month and drops out of the war."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 36000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Russen und Österreicher: getötet, verwundet oder gefangen",
+          "en": "Russians and Austrians: killed, wounded or captured"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "La bataille d'Austerlitz. 2 decembre 1805 (François Gérard).jpg",
+        "caption": {
+          "de": "Napoleon bei Austerlitz, gemalt von François Gérard um 1810",
+          "en": "Napoleon at Austerlitz, painted by François Gérard about 1810"
+        },
+        "credit": "François Gérard",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

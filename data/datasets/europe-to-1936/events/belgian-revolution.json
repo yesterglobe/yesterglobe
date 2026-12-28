@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:belgian-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Belgien trennt sich von den Niederlanden",
+    "en": "Belgium breaks from the Netherlands"
+  },
+  "summary": {
+    "de": "Nach einer Oper über einen Aufstand gehen die Zuschauer hinaus und machen selbst einen.",
+    "en": "After an opera about an uprising the audience goes out and starts one of its own."
+  },
+  "time": {
+    "start": "1830-08-25",
+    "end": "1830-10-04"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q223933",
+    "wikipedia": {
+      "en": "Belgian Revolution",
+      "de": "Belgische Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Belgian_Revolution",
+      "title": "Wikipedia (en): Belgian Revolution",
+      "locator": "Introduction; \"Night at the opera\""
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/belgium",
+      "title": "Encyclopedia.com: Belgium",
+      "locator": "Paragraph beginning “Belgium was united with the Netherlands …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.353, 50.85],
+      "name": {
+        "de": "Brüssel",
+        "en": "Brussels"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:belgium",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Wiener Kongress hat den katholischen Süden mit dem protestantischen Norden vereint. Im Süden sind viele arbeitslos, und König Wilhelm gilt als selbstherrlich. Am 25. August 1830 spielt die Brüsseler Oper „Die Stumme von Portici“. Danach mischt sich das Publikum unter die Menge, Läden werden geplündert, Maschinen zerschlagen. Im September vertreiben Bürger die königliche Armee nach vier Tagen Straßenkampf. Am 4. Oktober ist Belgien unabhängig, neun Monate später kommt König Leopold. Die Großmächte sichern dem Land zu, für immer neutral zu sein. 1914 wird Deutschland das brechen.",
+        "en": "The Congress of Vienna united the Catholic south with the Protestant north. In the south many are out of work, and King William is thought despotic. On 25 August 1830 the Brussels opera plays “The Mute Girl of Portici”. Afterwards the audience mixes with the crowd; shops are looted, machines smashed. In September citizens drive out the royal army after four days of street fighting. On 4 October Belgium is independent; nine months later King Leopold arrives. The great powers guarantee that the country will be neutral for ever. In 1914 Germany will break this."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Gustave Wappers - Épisode des Journées de septembre 1830 sur la place de l'Hôtel de Ville de Bruxelles.jpg",
+        "caption": {
+          "de": "Die Septembertage in Brüssel, gemalt von Gustaaf Wappers, 1835",
+          "en": "The September days in Brussels, painted by Gustaaf Wappers, 1835"
+        },
+        "credit": "Gustaaf Wappers",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

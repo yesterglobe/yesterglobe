@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:pogroms-in-the-russian-empire",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Pogrome gegen Juden im Zarenreich",
+    "en": "Pogroms against Jews in the tsar’s empire"
+  },
+  "summary": {
+    "de": "Mehr als 200 Überfälle in gut einem Jahr. Danach packen viele Familien die Koffer.",
+    "en": "More than 200 attacks in little more than a year. After that many families pack their bags."
+  },
+  "time": {
+    "start": "1881-04-27",
+    "end": "1882"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pogroms_in_the_Russian_Empire",
+      "title": "Wikipedia (en): Pogroms in the Russian Empire",
+      "locator": "Introduction; 1881–1882; Casualties; 1903–1906"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/pogroms",
+      "title": "Encyclopedia.com: Pogroms",
+      "locator": "Paragraph beginning “The hostility toward Jews was widespread …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.262, 48.508],
+      "name": {
+        "de": "Jelisawetgrad, heute Kropywnyzkyj",
+        "en": "Yelisavetgrad, today Kropyvnytskyi"
+      },
+      "radiusKm": 350
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Juden dürfen im Zarenreich nur in bestimmten Gebieten im Westen wohnen. Als der Zar ermordet wird, heißt es, sie seien schuld. Von April 1881 an ziehen Menschenmengen durch Städte und Dörfer der Ukraine und Polens. Sie plündern jüdische Häuser, schlagen und vergewaltigen, mindestens 40 Menschen werden im ersten Jahr getötet. Viele Juden verlieren das Vertrauen in den Staat und wandern aus, die meisten nach Amerika. Das russische Wort Pogrom geht um die Welt.",
+        "en": "In the tsar’s empire Jews may live only in certain areas in the west. When the tsar is murdered, it is said that they are to blame. From April 1881 mobs move through towns and villages of Ukraine and Poland. They loot Jewish homes, beat and rape; at least 40 people are killed in the first year. Many Jews lose their trust in the state and emigrate, most of them to America. The Russian word pogrom goes round the world."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 40,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis Ende 1881, mindestens",
+          "en": "By the end of 1881, at least"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jewish pogrom in Kiev (1881).jpg",
+        "caption": {
+          "de": "Männer misshandeln Juden in Kyjiw, Polizisten schauen zu. Zeitungsbild zum Pogrom von 1881",
+          "en": "Men attack Jews in Kyiv while policemen look on. Newspaper picture of the pogrom of 1881"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

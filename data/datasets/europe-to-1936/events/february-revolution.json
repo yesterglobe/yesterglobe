@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:february-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Der Zar wird gestürzt",
+    "en": "The tsar is overthrown"
+  },
+  "summary": {
+    "de": "Frauen verlangen Brot. Wenige Tage später laufen die Soldaten zu ihnen über.",
+    "en": "Women demand bread. Days later the soldiers go over to them."
+  },
+  "time": {
+    "start": "1917-02-23",
+    "end": "1917-03-02",
+    "calendar": "julian"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q101534",
+    "wikipedia": {
+      "en": "February Revolution",
+      "de": "Februarrevolution 1917"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/February_Revolution",
+      "title": "Wikipedia (en): February Revolution",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1917/february-revolution/",
+      "title": "Seventeen Moments in Soviet History: February Revolution (1917) | Seventeen Moments in Soviet History",
+      "locator": "Paragraph beginning “More than three centuries of Romanov …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.317, 59.94],
+      "name": {
+        "de": "Petrograd, heute Sankt Petersburg",
+        "en": "Petrograd, today Saint Petersburg"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:womens-movement",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Internationalen Frauentag gehen in Petrograd Arbeiterinnen auf die Straße. Das Brot ist knapp und teuer, der Krieg nimmt kein Ende. Immer mehr Menschen streiken. Die Soldaten sollen Ruhe schaffen, aber die meisten schließen sich den Menschen an. Zar Nikolaus sitzt in seinem Zug fest und dankt ab. Nach mehr als dreihundert Jahren endet die Herrschaft der Romanows. Eine vorläufige Regierung übernimmt, daneben gibt es einen Rat der Arbeiter und Soldaten, den Sowjet. Die Regierung führt den Krieg weiter.",
+        "en": "On International Women’s Day working women in Petrograd take to the streets. Bread is scarce and expensive, and the war does not end. More and more people strike. The soldiers are supposed to restore order, but most of them join the people. Tsar Nicholas is stranded on his train and abdicates. After more than three hundred years the rule of the Romanovs ends. A provisional government takes over; beside it there is a council of workers and soldiers, the soviet. The government continues the war."
+      },
+      "note": {
+        "de": "Nach dem heutigen Kalender vom 8. bis 15. März.",
+        "en": "8 to 15 March in today’s calendar."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "MultitudEnNevskyProspektEncabezadaPorSoldadosMarzo1917--russiainrevolut00jone.jpg",
+        "caption": {
+          "de": "Soldaten und Arbeiter auf dem Newski-Prospekt in Petrograd, März 1917",
+          "en": "Soldiers and workers on Nevsky Prospekt in Petrograd, March 1917"
+        },
+        "credit": "Stinton Jones",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "1Марта1917.jpg",
+        "caption": {
+          "de": "Offiziersschüler vor dem Taurischen Palais, 1. März 1917 nach altem Kalender",
+          "en": "Officer cadets in front of the Tauride Palace, 1 March 1917 in the old calendar"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

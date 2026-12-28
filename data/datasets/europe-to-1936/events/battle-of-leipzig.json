@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-leipzig",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Völkerschlacht bei Leipzig",
+    "en": "The Battle of the Nations at Leipzig"
+  },
+  "summary": {
+    "de": "Mehr als eine halbe Million Soldaten aus ganz Europa. So viele kämpfen an einem Ort erst 1914 wieder.",
+    "en": "More than half a million soldiers from all over Europe. So many fight in one place again only in 1914."
+  },
+  "time": {
+    "start": "1813-10-16",
+    "end": "1813-10-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151005",
+    "wikipedia": {
+      "en": "Battle of Leipzig",
+      "de": "Völkerschlacht bei Leipzig"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
+      "title": "Wikipedia (en): Battle of Leipzig",
+      "locator": "Introduction; French Withdrawal; Background"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-battle-of-nations-in-leipzig-on-october-19-1813-after-1813",
+      "title": "German History in Documents and Images: The Battle of Nations in Leipzig on October 19, 1813 (after 1813) | German History in Documents and Images",
+      "locator": "Paragraph beginning “The French emperor’s defeat by Prussian …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.413, 51.3124],
+      "name": {
+        "de": "Leipzig",
+        "en": "Leipzig"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:austrian-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:first-french-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Untergang in Russland hebt Napoleon ein neues Heer aus. Gegen ihn stehen Russland, Preußen, Österreich und Schweden. Um Leipzig kämpfen 560.000 Menschen, vier Tage lang. Auf Napoleons Seite sind auch Polen, Italiener und Deutsche. Schon vorher laufen sächsische Einheiten über. Für den Rückzug gibt es nur eine einzige Brücke über die Elster, und die wird zu früh gesprengt. 133.000 Menschen sind tot, verwundet oder vermisst. Napoleon geht über den Rhein zurück, der Rheinbund zerfällt. Ein halbes Jahr später muss er abdanken.",
+        "en": "After the disaster in Russia Napoleon raises a new army. Against him stand Russia, Prussia, Austria and Sweden. Around Leipzig 560,000 people fight for four days. On Napoleon’s side are also Poles, Italians and Germans. Saxon units have gone over even before. For the retreat there is only a single bridge over the Elster, and it is blown up too early. 133,000 people are dead, wounded or missing. Napoleon goes back across the Rhine; the Confederation of the Rhine falls apart. Half a year later he has to abdicate."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 133000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Beide Seiten",
+          "en": "Both sides"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "MoshkovVI SrazhLeypcigomGRM.jpg",
+        "caption": {
+          "de": "Die Schlacht bei Leipzig, gemalt von Wladimir Moschkow, 1815",
+          "en": "The Battle of Leipzig, painted by Vladimir Moshkov, 1815"
+        },
+        "credit": "Vladimir Moshkov",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Poniatowski’s Last Charge at Leipzig.jpg",
+        "caption": {
+          "de": "Der letzte Angriff von Marschall Poniatowski, gemalt von Richard Caton Woodville, 1912",
+          "en": "The last charge of Marshal Poniatowski, painted by Richard Caton Woodville, 1912"
+        },
+        "credit": "Richard Caton Woodville Jr",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

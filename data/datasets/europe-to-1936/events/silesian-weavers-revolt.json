@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:silesian-weavers-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand der schlesischen Weber",
+    "en": "The revolt of the Silesian weavers"
+  },
+  "summary": {
+    "de": "Maschinen drücken den Preis, die Händler drücken den Lohn. Dann ziehen Weber vor die Villen.",
+    "en": "Machines push down the price, merchants push down the pay. Then weavers march on the villas."
+  },
+  "time": {
+    "start": "1844-06-04",
+    "end": "1844-06-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1686004",
+    "wikipedia": {
+      "en": "Silesian weavers' uprising",
+      "de": "Weberaufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Silesian_weavers'_uprising",
+      "title": "Wikipedia (en): Silesian weavers' uprising",
+      "locator": "The uprising; Introduction"
+    },
+    {
+      "url": "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/the-weavers-misery-c-1850",
+      "title": "German History in Documents and Images: The Weavers’ Misery (c. 1850) | German History in Documents and Images",
+      "locator": "Paragraph beginning “The year 1844 saw the famous …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.62, 50.69],
+      "name": {
+        "de": "Langenbielau, heute Bielawa",
+        "en": "Langenbielau, today Bielawa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:workers-movement",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-prussia",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Weber im Eulengebirge arbeiten zu Hause und verkaufen an Händler. Englische Maschinen machen Stoff immer billiger, Russland sperrt die Grenze, und die Händler zahlen immer weniger. In manchen Orten stirbt das Handwerk ganz aus. Im Juni 1844 ziehen Weber in Peterswaldau und Langenbielau vor die Häuser der Unternehmer, zerschlagen Maschinen und plündern. Preußische Soldaten schießen, elf Weber sterben. In ganz Deutschland reden die Leute darüber. Heinrich Heine schreibt ein Gedicht, später macht Gerhart Hauptmann ein Theaterstück daraus.",
+        "en": "The weavers in the Owl Mountains work at home and sell to merchants. English machines make cloth cheaper and cheaper, Russia closes its border, and the merchants pay less and less. In some towns the trade dies out altogether. In June 1844 weavers in Peterswaldau and Langenbielau march on the houses of the contractors and smash machines and loot. Prussian soldiers fire; eleven weavers die. All over Germany people talk about it. Heinrich Heine writes a poem; later Gerhart Hauptmann makes a play of it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 11,
+        "confidence": "documented",
+        "note": {
+          "de": "Weber",
+          "en": "Weavers"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Carl Wilhelm Hübner - The Silesian Weavers - Google Art Project.jpg",
+        "caption": {
+          "de": "„Die schlesischen Weber“, gemalt von Carl Wilhelm Hübner im Jahr des Aufstands, 1844",
+          "en": "“The Silesian Weavers”, painted by Carl Wilhelm Hübner in the year of the revolt, 1844"
+        },
+        "credit": "Karl Hübner",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

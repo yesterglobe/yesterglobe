@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:napoleon-invades-russia",
+  "kind": "event.war",
+  "title": {
+    "de": "Napoleon zieht nach Moskau",
+    "en": "Napoleon marches on Moscow"
+  },
+  "summary": {
+    "de": "Hunderttausende aus halb Europa ziehen im Sommer nach Osten. Im Dezember kommt nur ein Rest zurück.",
+    "en": "Hundreds of thousands from half of Europe march east in summer. In December only a remnant comes back."
+  },
+  "time": {
+    "start": "1812-06-24",
+    "end": "1812-12-14"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q179250",
+    "wikipedia": {
+      "en": "French invasion of Russia",
+      "de": "Russlandfeldzug 1812"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+      "title": "Wikipedia (en): French invasion of Russia",
+      "locator": "Introduction; Battle of Borodino"
+    },
+    {
+      "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/russia-and-france-the-messy-break-up/",
+      "title": "Fondation Napoléon: Russia and France – the messy break-up... - napoleon.org",
+      "locator": "Paragraph beginning “Given the drama of the campaign …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/battle-borodino",
+      "title": "Encyclopedia.com: Battle Of Borodino",
+      "locator": "Paragraph beginning “Borodino was effectively a victory for …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/french-war-1812",
+      "title": "Encyclopedia.com: French War of 1812",
+      "locator": "Paragraph beginning “Frustrated by this continued retreating and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.6175, 55.752],
+      "name": {
+        "de": "Moskau",
+        "en": "Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:first-french-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russian-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Russland macht beim Handelsverbot gegen England nicht mehr mit. Am 24. Juni überschreiten Hunderttausende die Memel: Franzosen, Polen, Deutsche, Italiener. Die Russen weichen aus und lassen nichts Essbares zurück. Bei Borodino fallen oder verbluten an einem Tag Zehntausende. Moskau ist leer und brennt. Fünf Wochen wartet Napoleon auf ein Friedensangebot, dann kehrt er um. Hunger, Typhus, Kälte und Kosaken töten fast alle. An der Beresina sind noch 49.000 Soldaten und 40.000 Nachzügler übrig. Ungefähr eine Million Soldaten und Einwohner sterben in sechs Monaten.",
+        "en": "Russia no longer joins in the ban on trade with England. On 24 June hundreds of thousands cross the Neman: French, Poles, Germans, Italians. The Russians fall back and leave nothing to eat behind. At Borodino tens of thousands fall or bleed to death in one day. Moscow is empty and burns. For five weeks Napoleon waits for an offer of peace, then he turns back. Hunger, typhus, cold and Cossacks kill almost all of them. At the Berezina 49,000 soldiers and 40,000 stragglers are left. About a million soldiers and civilians die in six months."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten und Zivilisten beider Seiten, geschätzt",
+          "en": "Soldiers and civilians on both sides, estimated"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Minard.png",
+        "caption": {
+          "de": "Der Weg der Armee nach Moskau und zurück. Je schmaler das Band, desto weniger leben noch. Charles Minard, 1869",
+          "en": "The army’s way to Moscow and back. The narrower the band, the fewer are still alive. Charles Minard, 1869"
+        },
+        "credit": "Charles Minard",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Napoleons retreat from Moscow by Adolph Northen.jpg",
+        "caption": {
+          "de": "Der Rückzug aus Moskau, gemalt von Adolph Northen, 1851",
+          "en": "The retreat from Moscow, painted by Adolph Northen, 1851"
+        },
+        "credit": "Adolph Northen",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Biarezina. Бярэзіна (V. Adam, 1801-50).jpg",
+        "caption": {
+          "de": "Der Übergang über die Beresina, gezeichnet von Victor Adam im 19. Jahrhundert",
+          "en": "The crossing of the Berezina, drawn by Victor Adam in the 19th century"
+        },
+        "credit": "Victor Adam",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

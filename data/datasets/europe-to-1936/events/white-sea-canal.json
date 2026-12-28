@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:white-sea-canal",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Kanal der Gefangenen",
+    "en": "The prisoners’ canal"
+  },
+  "summary": {
+    "de": "Mehr als 100.000 Häftlinge graben mit Schaufeln bis zum Weißen Meer.",
+    "en": "More than 100,000 prisoners dig with shovels to the White Sea."
+  },
+  "time": {
+    "start": "1931-11",
+    "end": "1933-08-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q461457",
+    "wikipedia": {
+      "en": "White Sea–Baltic Canal",
+      "de": "Weißmeer-Ostsee-Kanal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/White_Sea–Baltic_Canal",
+      "title": "Wikipedia (en): White Sea–Baltic Canal",
+      "locator": "Introduction; The canal and Russian writers"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/white-sea-canal",
+      "title": "Encyclopedia.com: White Sea Canal",
+      "locator": "Paragraph beginning “The White Sea (Belomor) Canal in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.83, 62.85],
+      "name": {
+        "de": "Powenez, Karelien",
+        "en": "Povenets, Karelia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Stalin will eine Wasserstraße von der Ostsee zum Weißen Meer. Bauen müssen sie Gefangene aus den Lagern, mit Hacken, Schubkarren und Pferden. In zwanzig Monaten entstehen 227 Kilometer mit 19 Schleusen. Zwischen 12.000 und 25.000 Menschen sterben dabei. 1933 führt man 120 Schriftsteller über den Kanal, von den Toten erfahren sie wohl nichts. Für große Schiffe ist er zu flach. Heute fahren dort nur wenige Boote.",
+        "en": "Stalin wants a waterway from the Baltic to the White Sea. Prisoners from the camps have to build it, with pickaxes, wheelbarrows and horses. In twenty months 227 kilometres with 19 locks are made. Between 12,000 and 25,000 people die in the process. In 1933 a group of 120 writers is taken along the canal; they probably learn nothing of the dead. It is too shallow for big ships. Today only a few boats use it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 12000,
+        "high": 25000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote beim Bau",
+          "en": "Dead during construction"
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Canal Mer Blanche.jpg",
+        "caption": {
+          "de": "Gefangene bauen den Kanal mit einfachem Werkzeug, 1932",
+          "en": "Prisoners build the canal with simple tools, 1932"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Belomorkanal2.jpg",
+        "caption": {
+          "de": "Zwangsarbeit am Kanal, zwischen 1931 und 1933",
+          "en": "Forced labour at the canal, between 1931 and 1933"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
