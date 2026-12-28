@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sarin-tokyo",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Giftgas in der U-Bahn von Tokio",
+    "en": "Poison gas in the Tokyo subway"
+  },
+  "summary": {
+    "de": "Mitglieder der Sekte Aum lassen im Berufsverkehr das Nervengift Sarin frei. 14 Menschen sterben, Tausende werden verletzt.",
+    "en": "Members of the Aum cult release the nerve agent sarin in the rush hour. 14 people die and thousands are injured."
+  },
+  "time": "1995-03-20",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1146739",
+    "wikipedia": {
+      "en": "Tokyo subway sarin attack",
+      "de": "Giftgasanschlag in der Tokioter U-Bahn"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/articles/-/17310",
+      "title": "Nippon.com: Aum Shinrikyō: A Timeline",
+      "locator": "Paragraphs beginning “As the authorities’ net closes in …”; “More than two decades have passed …”"
+    },
+    {
+      "url": "https://www.nippon.com/en/japan-topics/g02493/",
+      "title": "Nippon.com: Looking Back on a Day of Terror: Reflections on the Subway Sarin Attacks",
+      "locator": "Paragraph beginning “On the morning of March 20 …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tokyo_subway_sarin_attack",
+      "title": "Wikipedia (en): Tokyo subway sarin attack",
+      "locator": "Introduction; Attack; Ikebukuro-bound; Chiyoda Line"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [139.75, 35.674],
+      "name": {
+        "de": "Kasumigaseki, Tokio",
+        "en": "Kasumigaseki, Tokyo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan-since-1947",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fünf Männer steigen in fünf Züge, die alle unter dem Regierungsviertel halten. Mit den Spitzen ihrer Schirme stechen sie Beutel auf und steigen aus. Fahrgäste brechen zusammen, können kaum sehen und atmen. Bahnpersonal räumt die Beutel weg und wischt den Boden, zwei von ihnen sterben daran. Die Sekte Aum Shinrikyo hatte schon vorher gemordet. Ihr Gründer Shoko Asahara wartet auf den Weltuntergang. 2018 richtet Japan ihn und zwölf Anhänger hin.",
+        "en": "Five men board five trains that all stop beneath the government district. With the tips of their umbrellas they pierce bags and get off. Passengers collapse and can hardly see or breathe. Station staff clear away the bags and mop the floor, and two of them die of it. The cult Aum Shinrikyo had murdered before. Its founder Shoko Asahara is waiting for the end of the world. In 2018 Japan executes him and twelve followers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Emergency personnel respond to the Tokyo subway sarin attack.png",
+        "caption": {
+          "de": "Rettungskräfte nach dem Anschlag, 20. März 1995",
+          "en": "Rescue workers after the attack, 20 March 1995"
+        },
+        "credit": "United States Public Health Service",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 14,
+        "note": {
+          "de": "Nippon.com nennt in älteren Berichten 13.",
+          "en": "Nippon.com gives 13 in older reports."
+        }
+      },
+      {
+        "measure": "casualties",
+        "best": 6000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Verletzte, ungefähr.",
+          "en": "Injured, roughly."
+        }
+      }
+    ]
+  }
+}

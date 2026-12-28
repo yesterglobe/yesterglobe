@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:osh-violence-2010",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Gewalt gegen Usbeken in Osch",
+    "en": "Violence against Uzbeks in Osh"
+  },
+  "summary": {
+    "de": "In Kirgisistan ist gerade ein Präsident gestürzt worden. Im Süden brennen die Viertel der Usbeken.",
+    "en": "In Kyrgyzstan a president has just been overthrown. In the south the Uzbek quarters burn."
+  },
+  "time": {
+    "start": "2010-06-10",
+    "end": "2010-06-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1516948",
+    "wikipedia": {
+      "en": "2010 South Kyrgyzstan ethnic clashes",
+      "de": "Unruhen in Südkirgisistan 2010"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2010/08/16/where-justice/interethnic-violence-southern-kyrgyzstan-and-its-aftermath",
+      "title": "Human Rights Watch: “Where is the Justice?”: Interethnic Violence in Southern Kyrgyzstan and its Aftermath",
+      "locator": "Paragraphs beginning “According to satellite images of the …”; “The attacks on Osh’s Uzbek neighborhoods …”"
+    },
+    {
+      "url": "https://www.rferl.org/a/kyrgyzstan_uzbekistan_violence_report_/24090205.html",
+      "title": "Radio Free Europe/Radio Liberty: Ethnic Uzbeks Suffered 'Disproportionately' In Kyrgyz Violence, Report Concludes",
+      "locator": "Paragraphs beginning “Eighty percent of prosecutions...in Kyrgyzstan have …”; “That is among the findings of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2010_South_Kyrgyzstan_ethnic_clashes",
+      "title": "Wikipedia (en): 2010 South Kyrgyzstan ethnic clashes",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [72.8, 40.53],
+      "name": {
+        "de": "Osch, Kirgisistan",
+        "en": "Osh, Kyrgyzstan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:uzbeks",
+        "role": "victim"
+      },
+      {
+        "actor": "people:kyrgyz",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kyrgyzstan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im fruchtbaren Ferghanatal leben Kirgisen und Usbeken seit langem nebeneinander. Im April 2010 stürzen Demonstranten den Präsidenten, und die neue Regierung ist schwach. In der Nacht zum 11. Juni beginnen in Osch Schlägereien. Dann ziehen bewaffnete Kirgisen in usbekische Viertel, auch mit Panzerwagen der Armee. Mehr als 400 Menschen sterben, drei von vier sind Usbeken. Tausende Häuser brennen, die allermeisten gehören Usbeken. Trotzdem stehen danach vor allem Usbeken vor Gericht. Eine internationale Kommission nennt das ungerecht.",
+        "en": "In the fertile Fergana Valley Kyrgyz and Uzbeks have long lived side by side. In April 2010 demonstrators topple the president, and the new government is weak. In the night before 11 June brawls begin in Osh. Then armed Kyrgyz move into Uzbek quarters, also with the army’s armoured vehicles. More than 400 people die; three out of four are Uzbeks. Thousands of houses burn, the vast majority of them belonging to Uzbeks. Even so, it is mostly Uzbeks who stand trial afterwards. An international commission calls this unfair."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Burned down builing in Osh, 2011.PNG",
+        "caption": {
+          "de": "Ausgebranntes Haus in Osch, ein Jahr danach",
+          "en": "Burnt-out house in Osh, a year later"
+        },
+        "credit": "Nataev",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 420,
+        "high": 470,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

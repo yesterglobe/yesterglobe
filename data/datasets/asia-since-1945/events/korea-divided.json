@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:korea-divided",
+  "kind": "event.politics",
+  "title": {
+    "de": "Ein Strich teilt Korea",
+    "en": "A line divides Korea"
+  },
+  "summary": {
+    "de": "Zwei US-Offiziere ziehen in aller Eile eine Grenze am 38. Breitengrad. Drei Jahre später gibt es zwei koreanische Staaten.",
+    "en": "Two US officers draw a border along the 38th parallel in great haste. Three years later there are two Korean states."
+  },
+  "time": {
+    "start": "1945-08-10",
+    "end": "1948-09-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q498735",
+    "wikipedia": {
+      "en": "Division of Korea",
+      "de": "Teilung Koreas"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/south-korea/9.htm",
+      "title": "Library of Congress, Country Studies: South Korea",
+      "locator": "Paragraph beginning “The National Assembly elected in May …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Division_of_Korea",
+      "title": "Wikipedia (en): Division of Korea",
+      "locator": "World War II; Liberation, confusion, and conflict"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.68, 38.0],
+      "name": {
+        "de": "38. Breitengrad",
+        "en": "38th parallel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Japan ist fast besiegt, und sowjetische Truppen rücken in Korea ein. In Washington bekommen zwei junge Offiziere den Auftrag, eine Zone für die USA festzulegen. Sie haben eine Landkarte von National Geographic und wählen den 38. Breitengrad. Kein Fachmann für Korea wird gefragt. Moskau stimmt zu. Aus der vorläufigen Linie wird eine Grenze. Im Süden wird am 15. August 1948 die Republik Korea ausgerufen, Präsident ist Syngman Rhee. Im Norden folgt im September der Staat von Kim Il-sung.",
+        "en": "Japan is almost defeated, and Soviet troops are moving into Korea. In Washington two young officers are told to define a zone for the USA. They have a National Geographic map and choose the 38th parallel. No expert on Korea is asked. Moscow agrees. The temporary line becomes a border. In the south the Republic of Korea is proclaimed on 15 August 1948 with Syngman Rhee as president. In the north the state of Kim Il-sung follows in September."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Japanese flag down US flag up (cropped).png",
+        "caption": {
+          "de": "Die japanische Fahne wird in Seoul eingeholt, die amerikanische gehisst, 9. September 1945",
+          "en": "The Japanese flag is lowered in Seoul and the American one raised, 9 September 1945"
+        },
+        "credit": "DEPARTMENT OF THE NAVY",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Korean Peninsula at night 20240124 132602 GMT Iss-070e080670.jpg",
+        "caption": {
+          "de": "Korea bei Nacht aus dem All, 2024. Zwischen den Lichtern des Südens und Chinas liegt der dunkle Norden",
+          "en": "Korea at night from space, 2024. Between the lights of the South and of China lies the dark North"
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

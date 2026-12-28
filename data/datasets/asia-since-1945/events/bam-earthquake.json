@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bam-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Bam",
+    "en": "The Bam earthquake"
+  },
+  "summary": {
+    "de": "In einer Oasenstadt aus Lehm bricht im Morgengrauen fast alles zusammen. Auch die berühmte Zitadelle zerfällt zu Staub.",
+    "en": "In an oasis town built of mud brick almost everything collapses at dawn. The famous citadel crumbles to dust as well."
+  },
+  "time": "2003-12-26",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1990627",
+    "wikipedia": {
+      "en": "2003 Bam earthquake",
+      "de": "Erdbeben von Bam 2003"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/1830531.html",
+      "title": "Radio Free Europe/Radio Liberty: Bam Earthquake: Three Years On",
+      "locator": "Paragraphs beginning “1 Residents of Bam visiting the …”; “4 A Bam resident and his …”; “5 A Polish rescue worker takes …”; “8 A view of the Bam …”; “13 Reconstruction work in Bam on …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2003_Bam_earthquake",
+      "title": "Wikipedia (en): 2003 Bam earthquake",
+      "locator": "Introduction; Damage and casualties"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [58.367, 29.117],
+      "name": {
+        "de": "Bam",
+        "en": "Bam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:islamic-republic-of-iran",
+        "role": "victim"
+      },
+      {
+        "actor": "people:iranians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ist 5.27 Uhr, die Menschen in Bam schlafen. Viele Häuser im Süden Irans sind aus Lehmziegeln gebaut, und viele Bauten halten die Vorschriften gegen Erdbeben nicht ein. Mehr als 26.000 Menschen sterben. Etwa 70 Prozent der neuen Stadt sind zerstört. Auch die Zitadelle fällt in sich zusammen, eine Festung aus Lehm, in deren Mauern früher rund 11.000 Menschen lebten. In den Jahren danach wird sie Stück für Stück wieder aufgebaut.",
+        "en": "It is 5.27 in the morning, and the people of Bam are asleep. Many houses in the south of Iran are built of mud brick, and many buildings do not follow the rules against earthquakes. More than 26,000 people die. About 70 per cent of the modern town is destroyed. The citadel collapses too, a fortress of mud brick within whose walls about 11,000 people once lived. In the years that follow it is rebuilt piece by piece."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "View of the Citadel of Bam, Iran, September 2003.jpg",
+        "caption": {
+          "de": "Die Zitadelle von Bam im September 2003, drei Monate vor dem Beben",
+          "en": "The citadel of Bam in September 2003, three months before the quake"
+        },
+        "credit": "Benutzer:The 194.231.230.60",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "زلزله بم، ۱۳۸۲ (06).jpg",
+        "caption": {
+          "de": "Bam nach dem Erdbeben",
+          "en": "Bam after the earthquake"
+        },
+        "credit": "Mojtaba Takin",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 26271,
+        "low": 26271,
+        "high": 34000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zahl des iranischen Statistikamts. Eine Behörde nannte 2020 rund 34.000.",
+          "en": "Figure of Iran’s statistical office. In 2020 another agency gave about 34,000."
+        }
+      }
+    ]
+  }
+}

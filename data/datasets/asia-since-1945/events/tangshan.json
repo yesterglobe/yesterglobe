@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tangshan",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Tangshan",
+    "en": "The Tangshan earthquake"
+  },
+  "summary": {
+    "de": "Eine Industriestadt wird in Sekunden ausgelöscht, kurz vor vier Uhr nachts. Mindestens 242.000 Menschen sterben.",
+    "en": "An industrial city is wiped out in seconds, shortly before four in the morning. At least 242,000 people die."
+  },
+  "time": "1976-07-28",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q462195",
+    "wikipedia": {
+      "en": "1976 Tangshan earthquake",
+      "de": "Erdbeben von Tangshan 1976"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/publications/tangshan-six-years-later",
+      "title": "U.S. Geological Survey: Tangshan, six years later",
+      "locator": "Paragraph beginning “At 3:42 a.m on July 28 …”"
+    },
+    {
+      "url": "https://countrystudies.us/china/28.htm",
+      "title": "Library of Congress, Country Studies: China",
+      "locator": "Paragraph beginning “The year 1976 saw the deaths …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1976_Tangshan_earthquake",
+      "title": "Wikipedia (en): 1976 Tangshan earthquake",
+      "locator": "Introduction; Early foreign estimates"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [118.18, 39.63],
+      "name": {
+        "de": "Tangshan",
+        "en": "Tangshan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 3:42 Uhr schlafen die meisten Menschen in Tangshan, unter Tage arbeiten rund 10.000 Bergleute. Dann bebt der Boden, und 85 Prozent der Gebäude stürzen ein. Strom und Wasser fallen aus. Viele Brücken sind zerstört. Die Führung verschweigt drei Jahre lang, wie viele starben. Offiziell sind es gut 242.000, Historiker rechnen mit mindestens 300.000. Sechs Wochen später stirbt Mao. Viele sehen in dem Beben ein Zeichen.",
+        "en": "At 3:42 most people in Tangshan are asleep, and about 10,000 miners are at work underground. Then the ground shakes, and 85 percent of the buildings collapse. Power and water fail. Many bridges are destroyed. The leadership keeps silent for three years about how many died. Officially it is just over 242,000, while historians reckon with at least 300,000. Six weeks later Mao dies. Many see the quake as a sign."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tangshan earthquake.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Tangshan, 1976",
+          "en": "Destroyed houses in Tangshan, 1976"
+        },
+        "credit": "the National Oceanic and Atmospheric Administration",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Tangshan Earthquake Memorial Park memorial wall.jpg",
+        "caption": {
+          "de": "Gedenkwand mit den Namen der Toten in Tangshan, 2024",
+          "en": "Memorial wall with the names of the dead in Tangshan, 2024"
+        },
+        "credit": "Zinderboff",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 242469,
+        "high": 655000,
+        "low": 242469,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich. Historiker rechnen mit mindestens 300.000.",
+          "en": "Official. Historians reckon with at least 300,000."
+        }
+      }
+    ]
+  }
+}

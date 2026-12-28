@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:thammasat",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker an der Thammasat-Universität",
+    "en": "The massacre at Thammasat University"
+  },
+  "summary": {
+    "de": "Polizei und Milizen stürmen einen Campus in Bangkok. Studenten werden erschossen, erhängt und verbrannt.",
+    "en": "Police and militias storm a campus in Bangkok. Students are shot, hanged and burned."
+  },
+  "time": "1976-10-06",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1907348",
+    "wikipedia": {
+      "en": "6 October 1976 massacre",
+      "de": "Massaker an der Thammasat-Universität"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.voanews.com/a/thailand-to-mark-40th-anniversary-of-1976-massacre/3537620.html",
+      "title": "Voice of America: Thailand to Mark 40th Anniversary of Bloody 1976 Massacre",
+      "locator": "Paragraph beginning “The brutality of the day has …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/6_October_1976_massacre",
+      "title": "Wikipedia (en): 6 October 1976 massacre",
+      "locator": "Introduction; Background; The trial"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [100.49, 13.757],
+      "name": {
+        "de": "Thammasat-Universität, Bangkok",
+        "en": "Thammasat University, Bangkok"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:thailand",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der gestürzte General Thanom kehrt zurück und wird Mönch. Studenten protestieren. Zwei Männer, die Plakate klebten, werden erschlagen und aufgehängt. Studenten stellen die Tat in einem Theaterstück nach. Eine Zeitung behauptet, der Erhängte sehe aus wie der Kronprinz. Am 6. Oktober 1976 schießen Polizisten in den Campus, Milizen erschlagen Studenten und hängen Tote an Bäume. Ein Foto zeigt, wie eine Menge dabei zusieht. Am selben Tag putscht die Armee. Offiziell starben 46 Menschen, nach anderen Berichten mehr als 100. Bestraft wurde für die Morde niemand, eine Amnestie schützt auch die Täter.",
+        "en": "The overthrown General Thanom comes back and becomes a monk. Students protest. Two men who had put up posters are beaten to death and hung up. Students act out the deed in a play. A newspaper claims the hanged man looks like the crown prince. On 6 October 1976 police fire into the campus, and militias beat students to death and hang bodies from trees. A photo shows a crowd watching. On the same day the army seizes power. Officially 46 people died, according to other reports more than 100. Nobody was punished for the murders, and an amnesty also protects the perpetrators."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "6 ตุลา อนุสรณ์สถานที่ธรรมศาสตร์ 2563 ครบรอบ 44 ปี 02.jpg",
+        "caption": {
+          "de": "Denkmal für den 6. Oktober an der Thammasat-Universität, 2020",
+          "en": "Memorial to 6 October at Thammasat University, 2020"
+        },
+        "credit": "Chainwit",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 46,
+        "high": 100,
+        "confidence": "disputed",
+        "note": {
+          "de": "Offiziell 46, inoffizielle Berichte nennen mehr als 100.",
+          "en": "46 officially, unofficial reports say more than 100."
+        }
+      }
+    ]
+  }
+}

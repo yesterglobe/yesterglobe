@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:fukushima",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Kernschmelze in Fukushima",
+    "en": "Meltdown at Fukushima"
+  },
+  "summary": {
+    "de": "Die Flut legt die Kühlung lahm. In drei Reaktoren schmilzt der Kern, mehr als 100.000 Menschen müssen fort.",
+    "en": "The wave knocks out the cooling. In three reactors the core melts, and more than 100,000 people have to leave."
+  },
+  "time": "2011-03-11",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q171178",
+    "wikipedia": {
+      "en": "Fukushima nuclear accident",
+      "de": "Nuklearkatastrophe von Fukushima"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/japan-data/h02705/",
+      "title": "Nippon.com: The State of Fukushima’s Recovery 15 Years after 3/11",
+      "locator": "Paragraph beginning “In July 2025, TEPCO announced that …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fukushima_nuclear_accident",
+      "title": "Wikipedia (en): Fukushima nuclear accident",
+      "locator": "Background; Materials; Introduction; Investigations"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [141.03, 37.42],
+      "name": {
+        "de": "Fukushima Daiichi",
+        "en": "Fukushima Daiichi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan-since-1947",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Reaktoren schalten sich beim Beben ab, wie geplant. Doch der Tsunami überspült die Mauer und die Notstromgeneratoren im Keller. Ohne Strom keine Kühlung. In drei Reaktoren schmilzt der Brennstoff, Wasserstoff sprengt die Dächer weg. Arbeiter pumpen Meerwasser hinein. Es ist der schwerste Unfall seit Tschernobyl. Ein Untersuchungsausschuss nennt ihn „von Menschen gemacht“: Die Gefahr war bekannt. Deutschland steigt danach schneller aus der Atomkraft aus. Der Rückbau soll bis 2051 dauern, wahrscheinlich länger.",
+        "en": "The reactors shut down during the quake, as planned. But the tsunami washes over the wall and the emergency generators in the basement. Without power there is no cooling. In three reactors the fuel melts, and hydrogen blows off the roofs. Workers pump in sea water. It is the worst accident since Chernobyl. An inquiry calls it “man-made”: the danger was known. Germany then speeds up its exit from nuclear power. Dismantling is to take until 2051, probably longer."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Appearance of Fukushima I Nuclear Power Plant Unit 3 after the explosion 20110315.jpg",
+        "caption": {
+          "de": "Block 3 nach der Explosion, 15. März 2011",
+          "en": "Unit 3 after the explosion, 15 March 2011"
+        },
+        "credit": "資源エネルギー庁",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Aus der Umgebung des Kraftwerks, mehr als 100.000.",
+          "en": "From the surroundings of the plant, more than 100,000."
+        }
+      }
+    ]
+  }
+}

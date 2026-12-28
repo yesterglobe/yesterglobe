@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:gujarat-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Pogrome in Gujarat",
+    "en": "Pogroms in Gujarat"
+  },
+  "summary": {
+    "de": "In einem brennenden Zug sterben Hindus. Danach jagen und töten Banden Muslime, und die Polizei hilft ihnen nicht.",
+    "en": "Hindus die in a burning train. Afterwards gangs hunt and kill Muslims, and the police do not help them."
+  },
+  "time": {
+    "start": "2002-02-27",
+    "end": "2002-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1747156",
+    "wikipedia": {
+      "en": "2002 Gujarat violence",
+      "de": "Ausschreitungen in Gujarat 2002"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2012/02/24/india-decade-gujarat-justice-incomplete",
+      "title": "Human Rights Watch: India: A Decade on, Gujarat Justice Incomplete",
+      "locator": "Paragraphs beginning “The violence in Gujarat started on …”; “(New York) – Authorities in India’s …”; “Strong evidence links the Modi administration …”"
+    },
+    {
+      "url": "https://www.hrw.org/reports/2002/india/India0402-02.htm",
+      "title": "Human Rights Watch: \"WE HAVE NO ORDERS TO SAVE YOU\"",
+      "locator": "Paragraphs beginning “WE HAVE NO ORDERS TO SAVE …”; “In the days that followed February …”; “Located just across the road from …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2002_Gujarat_violence",
+      "title": "Wikipedia (en): 2002 Gujarat violence",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [72.66, 23.066],
+      "name": {
+        "de": "Naroda Patiya, Ahmedabad",
+        "en": "Naroda Patiya, Ahmedabad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:india",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:indians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Godhra greift eine muslimische Menge einen Zug mit Hindu-Aktivisten an, Wagen brennen, 59 Menschen sterben. Am nächsten Tag ziehen Tausende gegen die Viertel der Muslime in Ahmedabad. Sie haben Schwerter, Gasflaschen und genaue Listen mit Namen und Geschäften. Menschen rufen die Polizei an und hören: „Wir haben keinen Befehl, euch zu retten.“ Amtlich sterben 1.044 Menschen, die meisten Muslime. Regierungschef von Gujarat ist Narendra Modi. Ermittler finden keine Beweise gegen ihn, Menschenrechtler machen seine Regierung verantwortlich.",
+        "en": "In Godhra a Muslim crowd attacks a train carrying Hindu activists, carriages burn, and 59 people die. The next day thousands move against the Muslim quarters of Ahmedabad. They have swords, gas cylinders and exact lists of names and businesses. People phone the police and are told: “We have no orders to save you.” Officially 1,044 people die, most of them Muslims. The head of government of Gujarat is Narendra Modi. Investigators find no evidence against him; human rights groups hold his government responsible."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ahmedabad riots1.jpg",
+        "caption": {
+          "de": "Rauch über Ahmedabad, 2002",
+          "en": "Smoke over Ahmedabad, 2002"
+        },
+        "credit": "Aksi great",
+        "license": "CC BY 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1044,
+        "high": 2000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich 1.044, Menschenrechtler nennen fast 2.000.",
+          "en": "Officially 1,044; human rights groups give almost 2,000."
+        }
+      }
+    ]
+  }
+}

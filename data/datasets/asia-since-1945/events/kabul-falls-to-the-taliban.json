@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kabul-falls-to-the-taliban",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Taliban sind zurück in Kabul",
+    "en": "The Taliban are back in Kabul"
+  },
+  "summary": {
+    "de": "Die USA ziehen nach zwanzig Jahren ab. Noch bevor sie weg sind, fällt die Hauptstadt, und am Flughafen drängen sich Verzweifelte.",
+    "en": "After twenty years the USA pulls out. Before they have gone the capital falls, and desperate people crowd the airport."
+  },
+  "time": {
+    "start": "2021-08-15",
+    "end": "2021-08-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q108102583",
+    "wikipedia": {
+      "en": "Fall of Kabul (2021)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/world/last-troops-exit-afghanistan-ending-americas-longest-war",
+      "title": "PBS: Last troops exit Afghanistan, ending America's longest war",
+      "locator": "Paragraphs beginning “By the evacuation's conclusion, well over …”; “The speed with which the Taliban …”; “In announcing the completion of the …”; “The Taliban then pushed an offensive …”; “When Donald Trump entered the White …”"
+    },
+    {
+      "url": "https://www.cfr.org/articles/us-war-afghanistan",
+      "title": "Council on Foreign Relations: The U.S. War in Afghanistan",
+      "locator": "Paragraph beginning “After more than two months of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Kabul_(2021)",
+      "title": "Wikipedia (en): Fall of Kabul (2021)",
+      "locator": "Introduction; Flight of President Ghani"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2021_Kabul_airlift",
+      "title": "Wikipedia (en): 2021 Kabul airlift",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [69.212, 34.566],
+      "name": {
+        "de": "Flughafen Kabul",
+        "en": "Kabul airport"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:taliban-afghanistan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:republic-of-afghanistan",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "people:afghans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die USA haben 2020 mit den Taliban ihren Abzug vereinbart. Im Sommer 2021 fallen die Städte in wenigen Wochen, viele Soldaten geben kampflos auf. Am 15. August flieht Präsident Ghani, am Abend sitzen Taliban in seinem Palast. Tausende rennen zum Flughafen, manche klammern sich an eine rollende Maschine und sterben. Am 26. August sprengt sich ein Attentäter des „Islamischen Staats“ am Tor in die Luft, etwa 180 Menschen sterben. Mehr als 120.000 werden ausgeflogen. Eine Minute vor Mitternacht am 30. August hebt das letzte Flugzeug ab.",
+        "en": "In 2020 the USA agreed its withdrawal with the Taliban. In the summer of 2021 the cities fall within weeks, and many soldiers give up without a fight. On 15 August President Ghani flees, and in the evening Taliban sit in his palace. Thousands run to the airport, and some cling to a rolling aircraft and die. On 26 August an attacker of the “Islamic State” blows himself up at the gate, and about 180 people die. More than 120,000 are flown out. One minute before midnight on 30 August the last aircraft takes off."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Taliban Humvee in Kabul, August 2021 (cropped).png",
+        "caption": {
+          "de": "Kämpfer der Taliban in einem erbeuteten Fahrzeug, Kabul, 17. August 2021",
+          "en": "Taliban fighters in a captured vehicle, Kabul, 17 August 2021"
+        },
+        "credit": "Voice of America News",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Evacuation at Hamid Karzai International Airport; Image 1 of 3.jpg",
+        "caption": {
+          "de": "Menschen steigen am Flughafen von Kabul in ein Flugzeug, 18. August 2021",
+          "en": "People board an aircraft at Kabul airport, 18 August 2021"
+        },
+        "credit": "U.S. Marine Corps photo by Staff Sgt. Victor Mancilla/U.S. Central Command Public Affairs",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

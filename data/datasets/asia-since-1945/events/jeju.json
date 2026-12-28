@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:jeju",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Morden auf Jeju",
+    "en": "The killings on Jeju"
+  },
+  "summary": {
+    "de": "Auf Koreas größter Insel beginnt ein Aufstand. Armee und Milizen töten danach bis zu jeden zehnten Bewohner.",
+    "en": "An uprising begins on Korea’s largest island. The army and militias then kill up to one in ten of its people."
+  },
+  "time": {
+    "start": "1948-04-03",
+    "end": "1949-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q483458",
+    "wikipedia": {
+      "en": "Jeju uprising",
+      "de": "Jeju-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/south-korea/9.htm",
+      "title": "Library of Congress, Country Studies: South Korea",
+      "locator": "Paragraph beginning “In this atmosphere, the United States …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jeju_uprising",
+      "title": "Wikipedia (en): Jeju uprising",
+      "locator": "Introduction; Sam-il demonstrations; WPSK's 1949 New Year offensive and the ROK's eradication campaign"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.53, 33.36],
+      "name": {
+        "de": "Jeju, Südkorea",
+        "en": "Jeju, South Korea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      },
+      {
+        "actor": "state:south-korea",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1947 schießt die Polizei auf Jeju in eine Menge und tötet sechs Menschen. Am 3. April 1948 greifen kommunistische Kämpfer Polizeiwachen an. Sie wollen auch eine Wahl verhindern, die das Land endgültig teilen würde. Die Regierung und rechte Milizen antworten mit wahlloser Gewalt gegen die Bevölkerung, Dörfer brennen. 14.000 bis 30.000 Menschen sterben, 40.000 fliehen nach Japan. Wer in Südkorea davon sprach, riskierte jahrzehntelang Haft. 2003 legte der Staat einen Bericht vor, 2019 baten Polizei und Armee um Verzeihung.",
+        "en": "In 1947 the police on Jeju fire into a crowd and kill six people. On 3 April 1948 communist fighters attack police stations. They also want to prevent an election that would divide the country for good. The government and right-wing militias respond with indiscriminate violence against the population, and villages burn. 14,000 to 30,000 people die, and 40,000 flee to Japan. For decades anyone in South Korea who spoke of it risked prison. In 2003 the state presented a report, and in 2019 the police and the army apologised."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Darangshi cave in Jeju.jpg",
+        "caption": {
+          "de": "Die Höhle Darangshi auf Jeju, in der Schutzsuchende getötet wurden, 2010",
+          "en": "Darangshi cave on Jeju, where people seeking shelter were killed, 2010"
+        },
+        "credit": "지구벌레",
+        "license": "CC BY 2.0 kr"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 14000,
+        "high": 30000,
+        "confidence": "disputed",
+        "note": {
+          "de": "10 Prozent der Bevölkerung.",
+          "en": "10 percent of the population."
+        }
+      }
+    ]
+  }
+}

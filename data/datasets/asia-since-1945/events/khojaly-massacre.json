@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:khojaly-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Chodschali",
+    "en": "The Khojaly massacre"
+  },
+  "summary": {
+    "de": "Bewohner fliehen nachts aus einer Stadt in Karabach. Armenische Kämpfer schießen auf sie.",
+    "en": "Inhabitants flee from a town in Karabakh at night. Armenian fighters shoot at them."
+  },
+  "time": "1992-02-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q218446",
+    "wikipedia": {
+      "en": "Khojaly massacre",
+      "de": "Massaker von Chodschali"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/1997/03/23/response-armenian-government-letter-town-khojaly-nagorno-karabakh",
+      "title": "Human Rights Watch: Response to Armenian Government Letter on the town of Khojaly, Nagorno-Karabakh",
+      "locator": "Paragraphs beginning “Yet we place direct responsibility for …”; “Our report indeed found that many …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Khojaly_massacre",
+      "title": "Wikipedia (en): Khojaly massacre",
+      "locator": "Introduction; Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [46.79, 39.911],
+      "name": {
+        "de": "Chodschali, Bergkarabach",
+        "en": "Khojaly, Nagorno-Karabakh"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:azerbaijanis",
+        "role": "victim"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Chodschali ist eine aserbaidschanische Stadt mitten in Karabach. Von hier beschießt die Armee die Armenier in Stepanakert, und armenische Kämpfer beschießen monatelang die Stadt. In der Nacht zum 26. Februar 1992 stürmen sie Chodschali, Soldaten eines russischen Regiments helfen. Die Menschen fliehen zu Fuß, auch Bewaffnete sind unter ihnen. Da werden sie beschossen. Aserbaidschan zählt 613 Tote, darunter 106 Frauen und 63 Kinder, Human Rights Watch mindestens 200. Die Organisation macht die armenischen Truppen direkt verantwortlich.",
+        "en": "Khojaly is an Azerbaijani town in the middle of Karabakh. From here the army shells the Armenians in Stepanakert, and Armenian fighters shell the town for months. In the night before 26 February 1992 they storm Khojaly, helped by soldiers of a Russian regiment. The people flee on foot, and armed men are among them. Then they come under fire. Azerbaijan counts 613 dead, among them 106 women and 63 children; Human Rights Watch at least 200. The organization holds the Armenian troops directly responsible."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Azerbaijani refugees after the Khojaly massacre in train.jpg",
+        "caption": {
+          "de": "Überlebende aus Chodschali in einem Zug, Februar 1992",
+          "en": "Survivors from Khojaly on a train, February 1992"
+        },
+        "credit": "Ilgar Jafarov",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200,
+        "high": 613,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

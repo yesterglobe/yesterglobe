@@ -1,0 +1,151 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:un-troops-to-the-yalu",
+  "kind": "operation.movement",
+  "title": {
+    "de": "UN-Truppen landen in Incheon und ziehen bis zum Yalu",
+    "en": "UN troops land at Incheon and advance to the Yalu"
+  },
+  "summary": {
+    "de": "Eine Landung im Rücken des Gegners wendet den Krieg. Im Oktober stehen UN-Truppen nahe der Grenze zu China. Dann greift China ein, und Seoul fällt ein zweites Mal.",
+    "en": "A landing behind the enemy turns the war. In October UN troops stand near the border with China. Then China steps in, and Seoul falls a second time."
+  },
+  "time": {
+    "start": "1950-09-15",
+    "end": "1951-01-04"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Korean_War",
+      "title": "Wikipedia (en): Korean War",
+      "locator": "Introduction; UN forces invade North Korea (September–October 1950); China intervenes (October–December 1950); Fighting around the 38th parallel (January–June 1951)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+      "title": "Wikipedia (en): Battle of Inchon",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://countrystudies.us/north-korea/15.htm",
+      "title": "Library of Congress, Country Studies: North Korea",
+      "locator": "Paragraphs beginning “Beginning on June 25, 1950, North …”; “By the time the armistice was …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "army",
+      "path": [
+        {
+          "t": "1950-09-15",
+          "at": [126.62, 37.47],
+          "place": "Incheon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+              "title": "Wikipedia (en): Battle of Inchon",
+              "locator": "Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1950-09-28",
+          "at": [126.98, 37.57],
+          "place": "Seoul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Inchon",
+              "title": "Wikipedia (en): Battle of Inchon",
+              "locator": "Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1950-10-09",
+          "at": [126.6, 38.0],
+          "place": "38. Breitengrad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Korean_War",
+              "title": "Wikipedia (en): Korean War",
+              "locator": "Introduction; UN forces invade North Korea (September–October 1950); China intervenes (October–December 1950); Fighting around the 38th parallel (January–June 1951)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1950-10-19",
+          "at": [125.75, 39.03],
+          "place": "Pjöngjang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Korean_War",
+              "title": "Wikipedia (en): Korean War",
+              "locator": "Introduction; UN forces invade North Korea (September–October 1950); China intervenes (October–December 1950); Fighting around the 38th parallel (January–June 1951)"
+            }
+          ]
+        },
+        {
+          "t": "1950-10-25",
+          "at": [125.3, 40.1],
+          "place": "Nahe der chinesischen Grenze",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Korean_War",
+              "title": "Wikipedia (en): Korean War",
+              "locator": "Introduction; UN forces invade North Korea (September–October 1950); China intervenes (October–December 1950); Fighting around the 38th parallel (January–June 1951)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1950-12-05",
+          "at": [125.75, 39.03],
+          "place": "Pjöngjang",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1951-01-04",
+          "at": [127.0, 37.3],
+          "place": "Südlich von Seoul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Korean_War",
+              "title": "Wikipedia (en): Korean War",
+              "locator": "Introduction; UN forces invade North Korea (September–October 1950); China intervenes (October–December 1950); Fighting around the 38th parallel (January–June 1951)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:korean-war"
+      }
+    ]
+  }
+}

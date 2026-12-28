@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bhola-cyclone",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Flut in der Nacht",
+    "en": "The flood in the night"
+  },
+  "summary": {
+    "de": "Ein Wirbelsturm drückt das Meer über die flachen Inseln vor Ostpakistan. Kein anderer Sturm hat je so viele Menschen getötet.",
+    "en": "A cyclone pushes the sea over the flat islands off East Pakistan. No other storm has ever killed so many people."
+  },
+  "time": {
+    "start": "1970-11-12",
+    "end": "1970-11-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q245551",
+    "wikipedia": {
+      "en": "1970 Bhola cyclone",
+      "de": "Zyklon in Ostpakistan 1970"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/bangladesh/16.htm",
+      "title": "Library of Congress, Country Studies: Bangladesh",
+      "locator": "Paragraphs beginning “Ayub suffered a number of setbacks …”; “Yahya announced plans for a national …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_Bhola_cyclone",
+      "title": "Wikipedia (en): 1970 Bhola cyclone",
+      "locator": "Introduction; Bangladesh; Preparations"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [90.71, 22.3],
+      "name": {
+        "de": "Bhola, heute Bangladesch",
+        "en": "Bhola, today Bangladesh"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:pakistan",
+        "role": "participant"
+      },
+      {
+        "actor": "people:bengalis",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 12. November 1970 trifft ein Zyklon auf das Delta des Ganges. Eine bis zu zehn Meter hohe Flut läuft über die flachen Inseln und spült ganze Dörfer weg. Im Bezirk Tazumuddin stirbt fast jeder Zweite. Es hatte Warnungen gegeben, doch die Menschen verstanden sie nicht. Insgesamt kommen 300.000 bis 500.000 um. Die Regierung im fernen Westpakistan hilft langsam. Einen Monat später wählt der Osten eine Partei, die mehr Selbstständigkeit will. Bald darauf ist Krieg.",
+        "en": "On the evening of 12 November 1970 a cyclone hits the delta of the Ganges. A flood up to ten metres high runs over the flat islands and washes whole villages away. In the district of Tazumuddin almost every second person dies. There had been warnings, but people did not understand them. In all, 300,000 to 500,000 people perish. The government in distant West Pakistan is slow to help. A month later the east votes for a party that wants more autonomy. Soon afterwards there is war."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300000,
+        "high": 500000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

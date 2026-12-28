@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:lebanon-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Bürgerkrieg im Libanon",
+    "en": "Civil war in Lebanon"
+  },
+  "summary": {
+    "de": "Christen, Muslime, Palästinenser, Syrer und Israelis kämpfen 15 Jahre lang. Beirut wird eine geteilte Stadt.",
+    "en": "Christians, Muslims, Palestinians, Syrians and Israelis fight for 15 years. Beirut becomes a divided city."
+  },
+  "time": {
+    "start": "1975-04-13",
+    "end": "1990-10-13"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208484",
+    "wikipedia": {
+      "en": "Lebanese Civil War",
+      "de": "Libanesischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2017/08/30/still-no-justice-thousands-disappeared-lebanons-civil-war",
+      "title": "Human Rights Watch: Still No Justice for Thousands ‘Disappeared’ in Lebanon’s Civil War",
+      "locator": "Paragraphs beginning “An estimated 17,000 Lebanese were kidnapped …”; “The Committee of the Families of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lebanese_Civil_War",
+      "title": "Wikipedia (en): Lebanese Civil War",
+      "locator": "Sectarian violence and massacres; Introduction; Uneasy quiet; Infighting in East Beirut"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.505, 33.885],
+      "name": {
+        "de": "Grüne Linie, Beirut",
+        "en": "Green Line, Beirut"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:lebanese",
+        "role": "participant"
+      },
+      {
+        "actor": "state:lebanon",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:palestine-liberation-organization",
+        "role": "participant"
+      },
+      {
+        "actor": "state:syria",
+        "role": "participant"
+      },
+      {
+        "actor": "state:israel",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 13. April 1975 schießen Unbekannte in Beirut auf eine Kirche und töten vier Menschen. Christliche Milizen rächen sich am selben Tag an einem Bus voller Palästinenser. Bald stehen Männer mit Gewehren an den Straßen und lesen in den Ausweisen die Religion; wer die falsche hat, wird getötet. Quer durch Beirut verläuft die Grüne Linie. Syrien und Israel marschieren ein. 120.000 Menschen sterben, fast eine Million flieht. Rund 17.000 sind verschwunden, und ihre Familien wissen bis heute nicht, wohin.",
+        "en": "On 13 April 1975 unknown gunmen in Beirut fire at a church and kill four people. The same day Christian militias take revenge on a bus full of Palestinians. Soon men with rifles stand at the roads and read the religion in people’s papers; those who have the wrong one are killed. The Green Line runs right through Beirut. Syria and Israel march in. 120,000 people die, and almost a million flee. About 17,000 have disappeared, and to this day their families do not know where they are."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Green Line, Beirut 1982.jpg",
+        "caption": {
+          "de": "Die Grüne Linie zwischen Ost- und West-Beirut, 1982",
+          "en": "The Green Line between East and West Beirut, 1982"
+        },
+        "credit": "James Case from Philadelphia, Mississippi, U.S.A",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 120000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

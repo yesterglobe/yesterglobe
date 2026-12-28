@@ -292,6 +292,14 @@ const ASIA_COLONIAL: Scene = {
   zoom: 2.35,
   paths: true,
 };
+/** The Dalai Lama on his way to India, between states that were colonies a few years before. */
+const ASIA_FREE: Scene = {
+  t: fromCivil(1959, 3, 28),
+  span: 12,
+  center: [92, 27],
+  zoom: 2.35,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -363,6 +371,11 @@ const STORIES = {
     scene: ASIA_COLONIAL,
     de: ['Asien von 1800 bis 1945', '1803–1945'],
     en: ['Asia from 1800 to 1945', '1803–1945'],
+  },
+  'asia-from-1945-to-today': {
+    scene: ASIA_FREE,
+    de: ['Asien von 1945 bis heute', '1945–2026'],
+    en: ['Asia from 1945 to today', '1945–2026'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -584,6 +597,11 @@ function cards(): Map<string, Card> {
     scene: ASIA_COLONIAL,
     title: l === 'de' ? 'Asien 1800 bis 1945' : 'Asia 1800 to 1945',
     line: l === 'de' ? 'Kolonien, Aufstände, Aufbruch' : 'Colonies, revolts, new beginnings',
+  }));
+  both('topic-asia-since-1945', (l) => ({
+    scene: ASIA_FREE,
+    title: l === 'de' ? 'Asien seit 1945' : 'Asia since 1945',
+    line: l === 'de' ? 'Freiheit, Kriege, Aufstieg' : 'Freedom, wars, growth',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

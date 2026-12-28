@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tbilisi-massacre-1989",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Mit Feldspaten gegen Demonstranten",
+    "en": "Spades against demonstrators"
+  },
+  "summary": {
+    "de": "In Tiflis sitzen Georgier nachts auf der Straße und singen. Sowjetische Soldaten gehen mit Spaten und Gas auf sie los.",
+    "en": "In Tbilisi Georgians sit in the street at night and sing. Soviet soldiers attack them with spades and gas."
+  },
+  "time": "1989-04-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1194400",
+    "wikipedia": {
+      "en": "Massacre of Tbilisi",
+      "de": "Niederschlagung der Demonstration vom 9. April 1989 in Tbilissi"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/georgia-soviet-demonstrations/25324233.html",
+      "title": "Radio Free Europe/Radio Liberty: April 9, 1989: Soviet Crackdown In Tbilisi",
+      "locator": "Paragraph beginning “In the spring of 1989, Georgians …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_of_Tbilisi",
+      "title": "Wikipedia (en): Massacre of Tbilisi",
+      "locator": "Introduction; The demonstrations; Prelude; Victims"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Declaration_of_State_Sovereignty_of_Georgia",
+      "title": "Wikipedia (en): Declaration of State Sovereignty of Georgia",
+      "locator": "Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.7985, 41.6967],
+      "name": {
+        "de": "Rustaweli-Boulevard, Tiflis",
+        "en": "Rustaveli Avenue, Tbilisi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:georgians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Tagen verlangen Zehntausende in Tiflis, dass Georgien unabhängig wird. Einige sind im Hungerstreik. Am frühen Morgen des 9. April 1989 rücken Soldaten auf dem Rustaweli-Boulevard vor. Sie schlagen mit Feldspaten zu und versprühen Gas. 21 Menschen sterben, 17 davon sind Frauen. Hunderte werden verletzt. Moskau versucht zunächst, die Schuld den Demonstranten zu geben. Danach will in Georgien kaum noch jemand zur Sowjetunion gehören. Auf den Tag genau zwei Jahre später erklärt es seine Unabhängigkeit.",
+        "en": "For days tens of thousands in Tbilisi have been demanding that Georgia become independent. Some are on hunger strike. In the early morning of 9 April 1989 soldiers advance along Rustaveli Avenue. They strike with spades and spray gas. 21 people die, 17 of them women. Hundreds are injured. At first Moscow tries to blame the demonstrators. After that hardly anyone in Georgia wants to belong to the Soviet Union. Two years later to the day it declares its independence."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "April 9 tragedy memorial (Georgia Parliament).jpg",
+        "caption": {
+          "de": "Denkmal für die Toten vor dem Parlament in Tiflis",
+          "en": "Memorial to the dead in front of parliament in Tbilisi"
+        },
+        "credit": "Wodgester",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 21,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

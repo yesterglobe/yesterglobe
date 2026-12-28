@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:black-july",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Schwarzer Juli in Colombo",
+    "en": "Black July in Colombo"
+  },
+  "summary": {
+    "de": "Mit Wählerlisten in der Hand suchen Banden nach Tamilen, verbrennen Läden und Menschen. Danach beginnt der Bürgerkrieg.",
+    "en": "With voter lists in their hands gangs look for Tamils and burn shops and people. Then the civil war begins."
+  },
+  "time": {
+    "start": "1983-07-24",
+    "end": "1983-07-30"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2640918",
+    "wikipedia": {
+      "en": "Black July",
+      "de": "Schwarzer Juli"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/sri-lanka/72.htm",
+      "title": "Library of Congress, Country Studies: Sri Lanka",
+      "locator": "Paragraphs beginning “The year 1983 can be regarded …”; “There was ample evidence, reported in …”; “The authorities, seemingly paralyzed during the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war",
+      "title": "Wikipedia (en): Sri Lankan civil war",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_July",
+      "title": "Wikipedia (en): Black July",
+      "locator": "Introduction; Monday, 25 July; Casualty estimates"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [79.865, 6.92],
+      "name": {
+        "de": "Colombo",
+        "en": "Colombo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sri-lanka",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:tamils",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Jahren verlangen viele Tamilen im Norden Sri Lankas gleiche Rechte, manche kämpfen für einen eigenen Staat. Am 23. Juli 1983 töten die Tamil Tigers dreizehn Soldaten. In Colombo brechen darauf Angriffe auf tamilische Familien los, die damit nichts zu tun haben. Die Täter wissen, wo sie wohnen. Polizei und Soldaten greifen kaum ein, auch Politiker der Regierungspartei mischen mit. Je nach Quelle sterben 400 bis 3.000 Menschen, 150.000 verlieren ihr Zuhause. Hunderttausende verlassen das Land. Der Krieg dauert 26 Jahre.",
+        "en": "For years many Tamils in the north of Sri Lanka have demanded equal rights, and some fight for a state of their own. On 23 July 1983 the Tamil Tigers kill thirteen soldiers. In Colombo attacks then break out on Tamil families who had nothing to do with it. The perpetrators know where they live. Police and soldiers hardly step in, and politicians of the ruling party are involved too. Depending on the source, 400 to 3,000 people die, and 150,000 lose their homes. Hundreds of thousands leave the country. The war lasts 26 years."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 400,
+        "high": 3000,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

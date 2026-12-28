@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kobe-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Kobe",
+    "en": "The Kobe earthquake"
+  },
+  "summary": {
+    "de": "Zwanzig Sekunden zerstören eine moderne Großstadt. Mehr als 6.400 Menschen sterben, eine Million Freiwillige helfen.",
+    "en": "Twenty seconds destroy a modern city. More than 6,400 people die, and a million volunteers help."
+  },
+  "time": "1995-01-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q214866",
+    "wikipedia": {
+      "en": "Kobe earthquake",
+      "de": "Erdbeben von Kōbe 1995"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/japan-data/h00629/25-years-after-disaster-looking-back-on-the-great-hanshin-awaji-earthquake.html",
+      "title": "Nippon.com: 25 Years after Disaster: Looking Back on the Great Hanshin-Awaji Earthquake",
+      "locator": "Paragraphs beginning “The Great Hanshin-Awaji Earthquake struck at …”; “Public response to the victims of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kobe_earthquake",
+      "title": "Wikipedia (en): Kobe earthquake",
+      "locator": "Introduction; Damage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [135.18, 34.69],
+      "name": {
+        "de": "Kobe",
+        "en": "Kobe"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan-since-1947",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 5:46 Uhr am Morgen, die meisten schlafen noch. Alte Holzhäuser mit schweren Dächern stürzen ein, Feuer breiten sich aus, eine Autobahn auf Stelzen kippt zur Seite. Viele hatten sie für ziemlich sicher gehalten. 6.434 Menschen sterben, 640.000 Häuser sind beschädigt. Der Staat reagiert langsam. Dafür kommen Freiwillige, im ersten Jahr mehr als eine Million. In Japan gilt 1995 seither als das Jahr, in dem das Ehrenamt begann. Danach werden die Bauregeln strenger.",
+        "en": "It is 5:46 in the morning, and most people are still asleep. Old wooden houses with heavy roofs collapse, fires spread, and a motorway on stilts tips over. Many had thought it fairly safe. 6,434 people die, and 640,000 houses are damaged. The state reacts slowly. Instead volunteers come, more than a million in the first year. In Japan 1995 has since counted as the year in which volunteering began. Afterwards building rules become stricter."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hanshin-Awaji earthquake 1995 343.jpg",
+        "caption": {
+          "de": "Kobe nach dem Beben, Januar 1995",
+          "en": "Kobe after the quake, January 1995"
+        },
+        "credit": "Akiyoshi Matsuoka ( 松岡明芳 )",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 6434
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:cyprus-1974",
+  "kind": "event.war",
+  "title": {
+    "de": "Zypern wird geteilt",
+    "en": "Cyprus is divided"
+  },
+  "summary": {
+    "de": "Griechische Offiziere putschen, die Türkei marschiert ein. Ein Drittel der griechischen Zyprer verliert die Heimat.",
+    "en": "Greek officers stage a coup, Turkey invades. A third of the Greek Cypriots lose their homes."
+  },
+  "time": {
+    "start": "1974-07-20",
+    "end": "1974-08-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1050999",
+    "wikipedia": {
+      "en": "Turkish invasion of Cyprus",
+      "de": "Türkische Invasion Zyperns"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/188336/teilung-zyperns-ein-nicht-endender-konflikt/",
+      "title": "Bundeszentrale für politische Bildung: Teilung Zyperns: Ein nicht endender Konflikt? | Hintergrund aktuell | bpb.de",
+      "locator": "Paragraphs beginning “Seit der Unabhängigkeit Zyperns von Großbritannien …”; “Die Republik Zypern ist seit dem …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+      "title": "Wikipedia (en): Turkish invasion of Cyprus",
+      "locator": "Introduction; 1963–1974; Second Turkish invasion, 14–16 August 1974"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [33.3642, 35.1753],
+      "name": {
+        "de": "Nikosia",
+        "en": "Nicosia"
+      },
+      "radiusKm": 70
+    },
+    "parties": [
+      {
+        "actor": "state:turkey",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:cyprus",
+        "role": "defender"
+      },
+      {
+        "actor": "people:greek-cypriots",
+        "role": "victim"
+      },
+      {
+        "actor": "people:turkish-cypriots",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1960 ist Zypern unabhängig, aber Griechen und Türken auf der Insel trauen einander nicht. In den sechziger Jahren wurden Hunderte getötet und Tausende türkische Zyprer aus ihren Dörfern vertrieben. Am 15. Juli 1974 stürzen Soldaten auf Befehl aus Athen den Präsidenten. Fünf Tage später landet die türkische Armee und besetzt am Ende 36 Prozent der Insel. Rund 150.000 Griechen fliehen nach Süden, 60.000 Türken ziehen nach Norden. Durch die Hauptstadt Nikosia läuft bis heute eine Grenze, bewacht von der UNO.",
+        "en": "Cyprus has been independent since 1960, but Greeks and Turks on the island do not trust each other. In the 1960s hundreds were killed and thousands of Turkish Cypriots driven from their villages. On 15 July 1974 soldiers topple the president on orders from Athens. Five days later the Turkish army lands and in the end occupies 36 per cent of the island. About 150,000 Greeks flee to the south, and 60,000 Turks move to the north. To this day a border guarded by the UN runs through the capital, Nicosia."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lefkosia-green-line-b.jpg",
+        "caption": {
+          "de": "Die Grüne Linie, die Nikosia bis heute teilt, 2021",
+          "en": "The Green Line that still divides Nicosia, 2021"
+        },
+        "credit": "Mboesch",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 210000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Rund 150.000 griechische und 60.000 türkische Zyprer.",
+          "en": "About 150,000 Greek and 60,000 Turkish Cypriots."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:izmit-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von İzmit",
+    "en": "The İzmit earthquake"
+  },
+  "summary": {
+    "de": "Um drei Uhr nachts bebt die Erde 37 Sekunden lang. Tausende Häuser fallen, weil an ihnen gespart wurde.",
+    "en": "At three in the morning the ground shakes for 37 seconds. Thousands of houses fall because money was saved on them."
+  },
+  "time": "1999-08-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q367449",
+    "wikipedia": {
+      "en": "1999 İzmit earthquake",
+      "de": "Erdbeben von Gölcük 1999"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/publications/intra-basinal-water-movements-induced-faulting-august-17-1999-golcuk-izmit-bay",
+      "title": "U.S. Geological Survey: Intra-basinal water movements induced by faulting: The August 17, 1999, Golcuk (Izmit Bay) earthquake (M(W) = 7.4)",
+      "locator": "Paragraph beginning “Intra-basinal water movements induced by faulting …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes",
+      "title": "Wikipedia (en): 2023 Turkey–Syria earthquakes",
+      "locator": "Geological effects"
+    },
+    {
+      "url": "https://reliefweb.int/report/turkey/turkey-earthquake-fact-sheet-19",
+      "title": "ReliefWeb: Turkey - Earthquake Fact Sheet # 19 - Türkiye | ReliefWeb",
+      "locator": "Paragraph beginning “The Turkish Reconstruction Minister estimates that …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1999_İzmit_earthquake",
+      "title": "Wikipedia (en): 1999 İzmit earthquake",
+      "locator": "Introduction; Earthquake damage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.97, 40.74],
+      "name": {
+        "de": "İzmit",
+        "en": "İzmit"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:turks",
+        "role": "victim"
+      },
+      {
+        "actor": "state:turkey",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 17. August 1999 um 3:01 Uhr reißt die Erde am östlichen Marmarameer auf. In einer Hafenstadt werden bis zu vier von fünf Häusern beschädigt oder zerstört. Die Behörden zählen 17.127 Tote, viele halten die wahre Zahl für mehr als doppelt so hoch. Baufirmen haben billiges Material verwendet, und die Ämter haben weggesehen. Nur wenige werden verurteilt. Danach führt der Staat strengere Regeln und eine Erdbebensteuer ein. 2023 bebt die Erde im Süden, und wieder fallen Tausende Häuser.",
+        "en": "On 17 August 1999 at 3:01 a.m. the ground tears open at the eastern Sea of Marmara. In one port up to four in five buildings are damaged or destroyed. The authorities count 17,127 dead; many think the true number is more than twice as high. Building companies have used cheap materials, and the authorities have looked away. Only a few are convicted. Afterwards the state introduces stricter rules and an earthquake tax. In 2023 the ground shakes in the south, and again thousands of buildings fall."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "F6-18.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser bei Izmit, August 1999",
+          "en": "Destroyed buildings near Izmit, August 1999"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 17127,
+        "high": 45000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich 17.127, andere Schätzungen gehen bis 45.000.",
+          "en": "Officially 17,127; other estimates go up to 45,000."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:vietnam-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Vietnamkrieg",
+    "en": "The Vietnam War"
+  },
+  "summary": {
+    "de": "Die stärkste Armee der Welt kämpft zehn Jahre gegen Bauern und Soldaten im Dschungel. Eine Million Vietnamesen sterben, vielleicht drei.",
+    "en": "The strongest army in the world fights farmers and soldiers in the jungle for ten years. A million Vietnamese die, perhaps three."
+  },
+  "time": {
+    "start": "1955",
+    "end": "1975-04-30"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q8740",
+    "wikipedia": {
+      "en": "Vietnam War",
+      "de": "Vietnamkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/vietnam/26.htm",
+      "title": "Library of Congress, Country Studies: Vietnam",
+      "locator": "Paragraph beginning “By 1959 some of the 90,000 …”"
+    },
+    {
+      "url": "https://countrystudies.us/vietnam/28.htm",
+      "title": "Library of Congress, Country Studies: Vietnam",
+      "locator": "Paragraphs beginning “The Johnson administration remained hesitant to …”; “United States support for South Vietnam …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/southeast-asia-history/vietnam-war",
+      "title": "Encyclopedia.com: Vietnam War",
+      "locator": "Paragraphs beginning “U.S. troop deployment reaches highest point …”; “Most U.S./South Vietnam military activity after …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War",
+      "title": "Wikipedia (en): Laotian Civil War",
+      "locator": "Unexploded bombs"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+      "title": "Wikipedia (en): Vietnam War",
+      "locator": "Transition period; Introduction; Ousting and assassination of Diệm"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.7, 10.78],
+      "name": {
+        "de": "Südvietnam",
+        "en": "South Vietnam"
+      },
+      "radiusKm": 500
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:south-vietnam",
+        "role": "participant"
+      },
+      {
+        "actor": "state:north-vietnam",
+        "role": "participant"
+      },
+      {
+        "actor": "people:vietnamese",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Süden regiert Diem hart, und Aufständische, von ihm „Viet Cong“ genannt, greifen Beamte an. Der Norden hilft ihnen über geheime Pfade durch Laos. Die USA fürchten, dass ein Land nach dem anderen kommunistisch wird. 1964 melden sie Angriffe auf ihre Schiffe im Golf von Tonkin, und der Kongress gibt Präsident Johnson freie Hand. Bald stehen über 500.000 US-Soldaten im Land, und Flugzeuge werfen Bomben in nie gekannter Menge ab. In den USA gehen immer mehr Menschen gegen den Krieg auf die Straße. 1973 ziehen die Amerikaner ab, zwei Jahre später siegt der Norden.",
+        "en": "In the south Diem rules harshly, and insurgents, whom he calls “Viet Cong”, attack officials. The North helps them along secret trails through Laos. The USA fears that one country after another will turn communist. In 1964 it reports attacks on its ships in the Gulf of Tonkin, and Congress gives President Johnson a free hand. Soon more than 500,000 US soldiers are in the country, and planes drop bombs in unheard-of numbers. In the USA more and more people take to the streets against the war. In 1973 the Americans withdraw, and two years later the North wins."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bombing in Vietnam (rotated).jpg",
+        "caption": {
+          "de": "US-Flugzeuge werfen Bomben über Nordvietnam ab, 1966",
+          "en": "US planes drop bombs over North Vietnam, 1966"
+        },
+        "credit": "Lt.Col. Cecil J. Poss, USAF, in a McDonnell RF-101C Voodoo of the 20th Tactical Reconnaiss",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "A female demonstrator offers a flower to military police on guard at the Pentagon during an anti-Vietnam demonstration. Arlington, Virginia, USA.jpg",
+        "caption": {
+          "de": "Eine Demonstrantin reicht einem Militärpolizisten vor dem Pentagon eine Blume, 21. Oktober 1967",
+          "en": "A demonstrator offers a flower to a military policeman outside the Pentagon, 21 October 1967"
+        },
+        "credit": "By S.Sgt. Albert R. Simpson. Department of Defense. Department of the Army. Office of the ",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 970000,
+        "high": 3000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Vietnamesische Soldaten und Zivilisten. Dazu 275.000 bis 310.000 Menschen in Kambodscha, 20.000 bis 62.000 in Laos und 58.220 US-Soldaten.",
+          "en": "Vietnamese soldiers and civilians. In addition 275,000 to 310,000 people in Cambodia, 20,000 to 62,000 in Laos and 58,220 US soldiers."
+        }
+      }
+    ]
+  }
+}

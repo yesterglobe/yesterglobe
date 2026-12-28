@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:fall-of-aleppo",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Schlacht um Aleppo",
+    "en": "The battle of Aleppo"
+  },
+  "summary": {
+    "de": "Vier Jahre lang teilt eine Front die größte Stadt Syriens. Russische und syrische Bomben zwingen den Osten in die Knie.",
+    "en": "For four years a front line divides Syria’s largest city. Russian and Syrian bombs bring the east to its knees."
+  },
+  "time": {
+    "start": "2012-07-19",
+    "end": "2016-12-22"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1842866",
+    "wikipedia": {
+      "en": "Battle of Aleppo (2012–2016)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2016/12/01/russia/syria-war-crimes-month-bombing-aleppo",
+      "title": "Human Rights Watch: Russia/Syria: War Crimes in Month of Bombing Aleppo",
+      "locator": "Paragraphs beginning “The Violations Documentation Center, a Syrian …”; “The bombardment significantly affected several hospitals …”; “(New York) – The Russian-Syrian coalition …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aleppo_(2012–2016)",
+      "title": "Wikipedia (en): Battle of Aleppo (2012–2016)",
+      "locator": "Introduction; Aftermath; 2015: War of attrition; 2016: Supply lines cut, surrender, and evacuation"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.162, 36.199],
+      "name": {
+        "de": "Altstadt von Aleppo",
+        "en": "Old city of Aleppo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syria",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:russia",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:syrians",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 19. Juli 2012 dringen Rebellen in Aleppo ein. Der Osten gehört nun ihnen, der Westen Assad. Hubschrauber werfen Fässer voll Sprengstoff ab. Im Herbst 2016 bombardieren russische und syrische Flugzeuge den Osten einen Monat lang jeden Tag. Mehr als 440 Zivilisten sterben allein dabei, darunter über 90 Kinder. Auch Krankenhäuser werden getroffen. Im Dezember bringen Busse die letzten Bewohner und Kämpfer fort. Mehr als 31.000 Menschen hat die Schlacht getötet. Kirchen, Moscheen und alte Märkte liegen in Trümmern.",
+        "en": "On 19 July 2012 rebels enter Aleppo. Now the east is theirs and the west is Assad’s. Helicopters drop barrels full of explosives. In the autumn of 2016 Russian and Syrian aircraft bomb the east every day for a month. More than 440 civilians die in this alone, among them over 90 children. Hospitals are hit as well. In December buses take the last inhabitants and fighters away. The battle has killed more than 31,000 people. Churches, mosques and old markets lie in ruins."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aleppo burnt buses.jpg",
+        "caption": {
+          "de": "Ausgebrannte Busse, die Menschen aus belagerten Orten holen sollten, Dezember 2016",
+          "en": "Burnt-out buses that were meant to fetch people from besieged places, December 2016"
+        },
+        "credit": "VOA News",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Aleppo 2017 (18).jpg",
+        "caption": {
+          "de": "Die Altstadt von Aleppo, 13. Januar 2017",
+          "en": "The old town of Aleppo, 13 January 2017"
+        },
+        "credit": "VOA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 31000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In der Stadt und der Provinz.",
+          "en": "In the city and the province."
+        }
+      }
+    ]
+  }
+}

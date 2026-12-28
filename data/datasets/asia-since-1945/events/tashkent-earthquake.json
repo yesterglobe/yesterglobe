@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tashkent-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Taschkent",
+    "en": "The Tashkent earthquake"
+  },
+  "summary": {
+    "de": "Ein Stoß am frühen Morgen zerstört die Häuser aus Lehmziegeln. Arbeiter aus der ganzen Sowjetunion bauen neue.",
+    "en": "A shock in the early morning destroys the houses of clay bricks. Workers from all over the Soviet Union build new ones."
+  },
+  "time": "1966-04-26",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4120993",
+    "wikipedia": {
+      "en": "1966 Tashkent earthquake",
+      "de": "Erdbeben von Taschkent 1966"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://globalvoices.org/2019/12/31/a-journey-through-uzbek-national-identity-on-the-tashkent-metro/",
+      "title": "Global Voices: A journey through Uzbek national identity on the Tashkent metro",
+      "locator": "Paragraphs beginning “The people of Tashkent had to …”; “Inspired by the success of the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_Tashkent_earthquake",
+      "title": "Wikipedia (en): 1966 Tashkent earthquake",
+      "locator": "Earthquake; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [69.24, 41.311],
+      "name": {
+        "de": "Taschkent",
+        "en": "Tashkent"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:uzbeks",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 26. April 1966 um 5:23 Uhr bebt die Erde genau unter dem Zentrum von Taschkent. Über 80 Prozent der Stadt werden zerstört, auch 600 Jahre alte Moscheen. 200.000 bis 300.000 Menschen verlieren ihr Zuhause. Amtlich sterben 15, vermutlich waren es viel mehr. Parteichef Breschnew fliegt sofort hin. Dann schicken die anderen Sowjetrepubliken Bauarbeiter. Taschkent bekommt breite Straßen und große Wohnblocks, so wie viele Städte der Sowjetunion. 1977 fährt hier auch die erste U-Bahn Zentralasiens.",
+        "en": "On 26 April 1966 at 5:23 a.m. the ground shakes exactly beneath the centre of Tashkent. Over 80 per cent of the city is destroyed, including mosques 600 years old. Between 200,000 and 300,000 people lose their homes. Officially 15 die; it was probably many more. Leader Brezhnev flies there at once. Then the other Soviet republics send builders. Tashkent gets wide streets and large blocks of flats, like many cities of the Soviet Union. In 1977 the first metro in Central Asia runs here too."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 15,
+        "high": 200,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich 15, andere Schätzungen nennen 200 oder mehr.",
+          "en": "Officially 15; other estimates give 200 or more."
+        }
+      }
+    ]
+  }
+}

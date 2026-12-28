@@ -1,0 +1,112 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tsunami-2004",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Der Tsunami im Indischen Ozean",
+    "en": "The Indian Ocean tsunami"
+  },
+  "summary": {
+    "de": "Am zweiten Weihnachtstag bebt der Meeresboden vor Sumatra. Die Wellen töten rund 230.000 Menschen in 14 Ländern.",
+    "en": "On the day after Christmas the sea floor off Sumatra shakes. The waves kill about 230,000 people in 14 countries."
+  },
+  "time": "2004-12-26",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q130754",
+    "wikipedia": {
+      "en": "2004 Indian Ocean earthquake and tsunami",
+      "de": "Erdbeben im Indischen Ozean 2004"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2024/10/1155616",
+      "title": "UN News: Twenty years on: Indonesia ‘better prepared’ following tsunami",
+      "locator": "Paragraphs beginning “Despite being the closest inhabited island …”; “This was due to the local …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2011/10/390622-indian-ocean-tsunami-be-re-enacted-test-un-backed-warning-system",
+      "title": "UN News: Indian Ocean tsunami to be re-enacted for test of UN-backed warning system",
+      "locator": "Paragraph beginning “Indian Ocean tsunami to be re-enacted …”"
+    },
+    {
+      "url": "https://www.voanews.com/a/prayers-and-tears-mark-20-years-since-indian-ocean-tsunami-that-killed-some-230-000-people-/7914550.html",
+      "title": "Voice of America: Prayers and tears mark 20 years since Indian Ocean tsunami that killed some 230,000 people",
+      "locator": "Paragraph beginning “Prayers and tears mark 20 years …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2004_Indian_Ocean_earthquake_and_tsunami",
+      "title": "Wikipedia (en): 2004 Indian Ocean earthquake and tsunami",
+      "locator": "Introduction; Sri Lanka"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [95.98, 3.3],
+      "name": {
+        "de": "Vor Sumatra",
+        "en": "Off Sumatra"
+      },
+      "radiusKm": 1200
+    },
+    "parties": [
+      {
+        "actor": "state:indonesia",
+        "role": "victim"
+      },
+      {
+        "actor": "state:thailand",
+        "role": "victim"
+      },
+      {
+        "actor": "state:sri-lanka",
+        "role": "victim"
+      },
+      {
+        "actor": "state:india",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 7:58 Uhr reißt der Meeresboden auf. In Aceh sind die Wellen bis zu dreißig Meter hoch. In Thailand treffen sie Urlauber, in Sri Lanka einen vollen Zug. Ein Warnsystem gibt es nicht. Auf der Insel Simeulue, dem Beben am nächsten, sterben nur sechs Menschen: Ein altes Lied sagt schon den Kindern, dass sie nach oben laufen sollen, wenn die Erde bebt und eine Welle droht. Seitdem haben die Länder am Ozean zusammen ein Warnsystem aufgebaut.",
+        "en": "At 7:58 in the morning the sea floor tears open. In Aceh the waves are up to thirty metres high. In Thailand they hit holidaymakers, in Sri Lanka a crowded train. There is no warning system. On the island of Simeulue, closest to the quake, only six people die: an old song tells even the children to go to higher ground when the earth shakes and a wave threatens. Since then the countries around the ocean have built a warning system together."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "2004-tsunami balanced.jpg",
+        "caption": {
+          "de": "Die Welle erreicht Ao Nang in Thailand, 26. Dezember 2004",
+          "en": "The wave reaches Ao Nang in Thailand, 26 December 2004"
+        },
+        "credit": "David Rydevik, Wilfredor",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Aceh 2004 tsunami standing mosque USGS.jpg",
+        "caption": {
+          "de": "Eine Moschee in Aceh blieb stehen, Januar 2005",
+          "en": "A mosque in Aceh was left standing, January 2005"
+        },
+        "credit": "USGS",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 227898,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung für 14 Länder, die meisten in Aceh.",
+          "en": "Estimate for 14 countries, most of them in Aceh."
+        }
+      }
+    ]
+  }
+}

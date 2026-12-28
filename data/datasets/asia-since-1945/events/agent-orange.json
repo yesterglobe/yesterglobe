@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:agent-orange",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Agent Orange",
+    "en": "Agent Orange"
+  },
+  "summary": {
+    "de": "Flugzeuge der USA besprühen Vietnams Wälder mit Gift. Noch heute kommen Kinder krank zur Welt.",
+    "en": "US planes spray Vietnam’s forests with poison. Even today children are born ill."
+  },
+  "time": {
+    "start": "1962",
+    "end": "1971"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q485875",
+    "wikipedia": {
+      "en": "Operation Ranch Hand",
+      "de": "Operation Ranch Hand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/show/agent-orange-puts-new-generation-risk-vietnam",
+      "title": "PBS: Agent Orange puts a new generation at risk in Vietnam",
+      "locator": "Paragraph beginning “Most American tourists passing through Da …”"
+    },
+    {
+      "url": "https://www.voanews.com/a/east-asia-pacific_agent-orange-still-major-concern-vietnam/6178820.html",
+      "title": "Voice of America: Agent Orange Still a Major Concern for Vietnam",
+      "locator": "Paragraph beginning “FILE - A Vietnamese soldier stands …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ranch_Hand",
+      "title": "Wikipedia (en): Operation Ranch Hand",
+      "locator": "Introduction; Defoliants; Human impact; Operations"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.85, 11.0],
+      "name": {
+        "de": "Bei Bien Hoa, Südvietnam",
+        "en": "Near Bien Hoa, South Vietnam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:vietnamese",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Wald verstecken sich Kämpfer, also soll der Wald verschwinden. Neun Jahre lang versprühen Flugzeuge rund 70 Millionen Liter Gift gegen Pflanzen, auch über Feldern. Im häufigsten Mittel, Agent Orange, steckt Dioxin, das Krebs erregt. Menschen in Vietnam und auch US-Soldaten werden krank, Kinder kommen mit Behinderungen zur Welt. Das Rote Kreuz in Vietnam schätzt, dass bis zu eine Million Menschen darunter leiden. Veteranen in den USA haben Anspruch auf Hilfe. An alten Stützpunkten ist der Boden noch heute vergiftet. Seit einigen Jahren helfen die USA, ihn zu reinigen.",
+        "en": "Fighters hide in the forest, so the forest is to disappear. For nine years planes spray about 70 million litres of poison against plants, over fields too. The most common substance, Agent Orange, contains dioxin, which causes cancer. People in Vietnam and US soldiers too fall ill, and children are born with disabilities. The Red Cross in Vietnam estimates that up to a million people suffer from it. Veterans in the USA are entitled to help. At old bases the soil is still poisoned today. For some years the USA has been helping to clean it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "'Ranch Hand' run.jpg",
+        "caption": {
+          "de": "Vier Flugzeuge der US-Luftwaffe versprühen Entlaubungsmittel über Vietnam",
+          "en": "Four aircraft of the US Air Force spray defoliant over Vietnam"
+        },
+        "credit": "USAF",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "high": 400000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Vietnam spricht von 400.000 Toten und Verstümmelten, die USA halten die Zahl für unzuverlässig.",
+          "en": "Vietnam speaks of 400,000 killed or maimed, and the USA calls the figure unreliable."
+        }
+      }
+    ]
+  }
+}

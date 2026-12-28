@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:white-paper",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Protest mit leeren Blättern",
+    "en": "Protest with blank sheets"
+  },
+  "summary": {
+    "de": "Nach drei Jahren Lockdown sterben Menschen bei einem Brand. In vielen Städten halten Junge weißes Papier hoch.",
+    "en": "After three years of lockdowns people die in a fire. In many cities young people hold up white paper."
+  },
+  "time": {
+    "start": "2022-11-24",
+    "end": "2022-12-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q115468992",
+    "wikipedia": {
+      "en": "2022 COVID-19 protests in China",
+      "de": "COVID-19-Proteste in China 2022"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.amnesty.org/en/latest/campaigns/2023/11/chinas-white-paper-movement-one-year-on-six-protesters-share-their-stories/",
+      "title": "Amnesty International: China’s White Paper Movement: One year on, six protesters share their stories",
+      "locator": "Paragraphs beginning “The tragedy sparked an outpouring of …”; “On 24 November 2022, at least …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2023/11/19/china-allow-commemorations-white-paper-protests",
+      "title": "Human Rights Watch: China: Allow Commemorations of ‘White Paper’ Protests",
+      "locator": "Paragraphs beginning “In late November 2022, thousands of …”; “A few days after the broad-based …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2022_COVID-19_protests_in_China",
+      "title": "Wikipedia (en): 2022 COVID-19 protests in China",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [121.44, 31.21],
+      "name": {
+        "de": "Ürümqi-Straße, Shanghai",
+        "en": "Urumqi Road, Shanghai"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "participant"
+      },
+      {
+        "actor": "people:uyghurs",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "China will jede Ansteckung verhindern und schließt ganze Städte wochenlang ein. Am 24. November 2022 brennt in Ürümqi ein Wohnhaus, das unter Lockdown steht. Mindestens zehn Menschen sterben. Viele glauben, dass die Sperren sie an der Flucht hinderten. In Shanghai, Peking, Chengdu und Wuhan kommen Tausende mit leeren Blättern. Das heißt: Was wir sagen wollen, ist verboten. Einige rufen „Nieder mit der Kommunistischen Partei“. Dutzende werden festgenommen oder bedrängt, viele davon Frauen. Wenige Tage danach hebt die Regierung die meisten Regeln plötzlich auf.",
+        "en": "China wants to prevent every infection and locks down whole cities for weeks. On 24 November 2022 a block of flats under lockdown burns in Ürümqi. At least ten people die. Many believe that the barriers kept them from escaping. In Shanghai, Beijing, Chengdu and Wuhan thousands come with blank sheets. That means: what we want to say is forbidden. Some shout “Down with the Communist Party”. Dozens are detained or harassed, many of them women. A few days later the government suddenly lifts most of the rules."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "西南交通大学学生悼念乌鲁木齐火灾逝者 01.jpg",
+        "caption": {
+          "de": "Studierende in Chengdu gedenken der Toten von Ürümqi, 27. November 2022",
+          "en": "Students in Chengdu remember the dead of Ürümqi, 27 November 2022"
+        },
+        "credit": "Date20221127",
+        "license": "CC0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 10,
+        "low": 10,
+        "confidence": "disputed",
+        "note": {
+          "de": "Beim Brand in Ürümqi, nach amtlichen Angaben.",
+          "en": "In the fire in Ürümqi, by official count."
+        }
+      }
+    ]
+  }
+}

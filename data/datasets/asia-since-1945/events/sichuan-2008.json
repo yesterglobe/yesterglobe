@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sichuan-2008",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Sichuan",
+    "en": "The Sichuan earthquake"
+  },
+  "summary": {
+    "de": "Schulen stürzen ein, während Häuser daneben stehen bleiben. Eltern fragen warum und werden verhaftet.",
+    "en": "Schools collapse while houses next to them stay standing. Parents ask why and are arrested."
+  },
+  "time": "2008-05-12",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q152033",
+    "wikipedia": {
+      "en": "2008 Sichuan earthquake",
+      "de": "Erdbeben in Sichuan 2008"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2010/04/14/china-how-not-respond-earthquake",
+      "title": "Human Rights Watch: China: How Not To Respond to an Earthquake",
+      "locator": "Paragraphs beginning “Some of those best poised to …”; “Many of the buildings that collapsed …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2008_Sichuan_earthquake",
+      "title": "Wikipedia (en): 2008 Sichuan earthquake",
+      "locator": "Introduction; Immediate aftermath; Casualties"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [103.36, 31.0],
+      "name": {
+        "de": "Wenchuan, Sichuan",
+        "en": "Wenchuan, Sichuan"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ist 14:28 Uhr, die Kinder sitzen im Unterricht. In Dujiangyan begräbt eine Schule 900 Schüler. Mehr als 69.000 Menschen sterben, rund 18.000 bleiben vermisst, Millionen verlieren ihr Zuhause. Soldaten und Freiwillige helfen, das ganze Land spendet. Eltern vermuten, dass Beamte am Beton gespart haben, und verlangen eine Untersuchung. Man bietet ihnen Geld fürs Schweigen. Männer, die Namen der toten Kinder sammeln, kommen ins Gefängnis. Auch der Künstler Ai Weiwei hat an der Liste mitgearbeitet.",
+        "en": "It is 14:28, and the children are in class. In Dujiangyan a school buries 900 pupils. More than 69,000 people die, around 18,000 remain missing, and millions lose their homes. Soldiers and volunteers help, and the whole country donates. Parents suspect that officials saved money on the concrete and demand an investigation. They are offered money for their silence. Men who collect the names of the dead children go to prison. The artist Ai Weiwei worked on such a list too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ADBC Branch in BeiChuan after earthquake.jpg",
+        "caption": {
+          "de": "Beichuan nach dem Beben, 16. Mai 2008",
+          "en": "Beichuan after the quake, 16 May 2008"
+        },
+        "credit": "人神之间",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 69196,
+        "note": {
+          "de": "Weitere 18.379 gelten als vermisst.",
+          "en": "Another 18,379 are counted as missing."
+        }
+      }
+    ]
+  }
+}

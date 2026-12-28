@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:iraqi-jews-flown-to-israel",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Iraks Juden werden ausgeflogen",
+    "en": "Iraq’s Jews are flown out"
+  },
+  "summary": {
+    "de": "Über Zypern bringen Flugzeuge 120.000 bis 130.000 Menschen nach Israel. Später fliegen sie direkt von Bagdad.",
+    "en": "By way of Cyprus planes take 120,000 to 130,000 people to Israel. Later they fly straight from Baghdad."
+  },
+  "time": {
+    "start": "1951-05",
+    "end": "1952"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Ezra_and_Nehemiah",
+      "title": "Wikipedia (en): Operation Ezra and Nehemiah",
+      "locator": "Airlift"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ezra-and-nehemiah-operations",
+      "title": "Encyclopedia.com: Ezra and Nehemiah Operations",
+      "locator": "Paragraphs beginning “The mass emigration, invoking names of …”; “The number of emigrants far exceeded …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:jews",
+      "means": "air",
+      "path": [
+        {
+          "t": "1951-05-15T06:00Z",
+          "at": [44.4, 33.31],
+          "place": "Bagdad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ezra_and_Nehemiah",
+              "title": "Wikipedia (en): Operation Ezra and Nehemiah",
+              "locator": "Airlift"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1951-05-15T10:00Z",
+          "at": [33.28, 35.15],
+          "place": "Nikosia",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ezra_and_Nehemiah",
+              "title": "Wikipedia (en): Operation Ezra and Nehemiah",
+              "locator": "Airlift"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1951-05-15T13:00Z",
+          "at": [34.89, 31.99],
+          "place": "Lod",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Ezra_and_Nehemiah",
+              "title": "Wikipedia (en): Operation Ezra and Nehemiah",
+              "locator": "Airlift"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:iraqi-jews-leave"
+      }
+    ]
+  }
+}

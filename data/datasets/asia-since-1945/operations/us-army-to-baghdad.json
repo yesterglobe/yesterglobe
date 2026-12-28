@@ -1,0 +1,137 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:us-army-to-baghdad",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die US-Armee fährt nach Bagdad",
+    "en": "The US army drives to Baghdad"
+  },
+  "summary": {
+    "de": "Von Kuwait geht es durch die Wüste und am Euphrat entlang nach Norden. Nach drei Wochen fällt die Hauptstadt.",
+    "en": "From Kuwait it goes through the desert and along the Euphrates to the north. After three weeks the capital falls."
+  },
+  "time": {
+    "start": "2003-03-20",
+    "end": "2003-04-15"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Iraq_War",
+      "title": "Wikipedia (en): Iraq War",
+      "locator": "2003 - Invasion"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/a-timeline-of-the-iraq-war",
+      "title": "PBS: A timeline of the Iraq War",
+      "locator": "Paragraphs beginning “The Bush administration concedes its prewar …”; “In the years since, there have …”; “U.S., British, and other coalition forces …”; “In March 2003, U.S. forces invaded …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "armour",
+      "path": [
+        {
+          "t": "2003-03-20",
+          "at": [47.7, 30.1],
+          "place": "Grenze zu Kuwait",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2003-03-23",
+          "at": [46.26, 31.05],
+          "place": "Nasirija",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2003-03-26",
+          "at": [44.34, 32.0],
+          "place": "Nadschaf",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2003-04-02",
+          "at": [43.95, 32.62],
+          "place": "Kerbela",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2003-04-09",
+          "at": [44.37, 33.31],
+          "place": "Bagdad",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ]
+        },
+        {
+          "t": "2003-04-15",
+          "at": [43.68, 34.6],
+          "place": "Tikrit",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Iraq_War",
+              "title": "Wikipedia (en): Iraq War",
+              "locator": "2003 - Invasion"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:iraq-war"
+      }
+    ]
+  }
+}

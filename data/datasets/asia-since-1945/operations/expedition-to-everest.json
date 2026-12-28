@@ -1,0 +1,109 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:expedition-to-everest",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Zu Fuß zum Mount Everest",
+    "en": "On foot to Mount Everest"
+  },
+  "summary": {
+    "de": "Mit 350 Trägern geht die Expedition von Kathmandu los. Nach elf Wochen stehen Tenzing Norgay und Edmund Hillary auf dem Gipfel.",
+    "en": "With 350 porters the expedition sets out from Kathmandu. After eleven weeks Tenzing Norgay and Edmund Hillary stand on the summit."
+  },
+  "time": {
+    "start": "1953-03-10",
+    "end": "1953-05-29"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
+      "title": "Wikipedia (en): 1953 British Mount Everest expedition",
+      "locator": "Expedition; Base camp; Assault on the summit"
+    },
+    {
+      "url": "https://www.pbs.org/wgbh/nova/everest/history/norgay.html",
+      "title": "PBS: NOVA Online | Everest | Tiger of the Snows: Tenzing Norgay",
+      "locator": "Paragraphs beginning “No one knew if the top …”; “It has been a long road...From …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1953-03-10",
+          "at": [85.32, 27.71],
+          "place": "Kathmandu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
+              "title": "Wikipedia (en): 1953 British Mount Everest expedition",
+              "locator": "Expedition; Base camp; Assault on the summit"
+            }
+          ]
+        },
+        {
+          "t": "1953-03-19",
+          "at": [86.3, 27.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1953-03-27",
+          "at": [86.72, 27.81],
+          "place": "Khumbu",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1953-04-12",
+          "at": [86.852, 28.002],
+          "place": "Basislager",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
+              "title": "Wikipedia (en): 1953 British Mount Everest expedition",
+              "locator": "Expedition; Base camp; Assault on the summit"
+            }
+          ]
+        },
+        {
+          "t": "1953-05-26",
+          "at": [86.93, 27.973],
+          "place": "Südsattel",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1953-05-29",
+          "at": [86.925, 27.988],
+          "place": "Gipfel",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1953_British_Mount_Everest_expedition",
+              "title": "Wikipedia (en): 1953 British Mount Everest expedition",
+              "locator": "Expedition; Base camp; Assault on the summit"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:first-ascent-of-everest"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:khmer-rouge",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord der Roten Khmer",
+    "en": "The genocide of the Khmer Rouge"
+  },
+  "summary": {
+    "de": "Pol Pot lässt die Städte räumen und macht das Land zum Arbeitslager. In knapp vier Jahren stirbt ein Viertel der Kambodschaner.",
+    "en": "Pol Pot empties the cities and turns the country into a labour camp. In less than four years a quarter of the Cambodians die."
+  },
+  "time": {
+    "start": "1975-04-17",
+    "end": "1979-01-07"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2885072",
+    "wikipedia": {
+      "en": "Cambodian genocide",
+      "de": "Genozid in Kambodscha"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/cambodia/28.htm",
+      "title": "Library of Congress, Country Studies: Cambodia",
+      "locator": "Paragraph beginning “Cambodia - Revolutionary Terror …”"
+    },
+    {
+      "url": "https://countrystudies.us/cambodia/29.htm",
+      "title": "Library of Congress, Country Studies: Cambodia",
+      "locator": "Paragraph beginning “Cambodia - Society under the Angkar …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/southeast-asia-history/khmer-rouge",
+      "title": "Encyclopedia.com: Khmer Rouge",
+      "locator": "Paragraph beginning “Cambodia's Prince Norodom Sihanouk coined the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cambodian_genocide",
+      "title": "Wikipedia (en): Cambodian genocide",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tuol_Sleng_Genocide_Museum",
+      "title": "Wikipedia (en): Tuol Sleng Genocide Museum",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [104.902, 11.484],
+      "name": {
+        "de": "Choeung Ek bei Phnom Penh",
+        "en": "Choeung Ek near Phnom Penh"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:democratic-kampuchea",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:khmer",
+        "role": "victim"
+      },
+      {
+        "actor": "people:cham",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 17. April 1975 ziehen junge Kämpfer in Phnom Penh ein, viele fast noch Kinder. Sofort treiben sie rund zwei Millionen Menschen aus den Städten aufs Land. Geld, Schulen und Klöster werden abgeschafft, Familien getrennt. Alle arbeiten auf den Feldern, viele hungern. Lehrer, Ärzte und Mönche werden ermordet, ebenso Vietnamesen und die muslimischen Cham. Im Gefängnis S-21, einer früheren Schule, werden rund 20.000 Menschen gequält und danach getötet. 1,5 bis 2 Millionen Menschen sterben.",
+        "en": "On 17 April 1975 young fighters march into Phnom Penh, many of them almost still children. At once they drive some two million people out of the cities to the countryside. Money, schools and monasteries are abolished, and families are separated. Everyone works in the fields, and many go hungry. Teachers, doctors and monks are murdered, as are Vietnamese and the Muslim Cham. In the prison S-21, a former school, about 20,000 people are tortured and then killed. Between 1.5 and 2 million people die."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "S21 Tuol Sleng photos of victims.jpg",
+        "caption": {
+          "de": "Bilder von Gefangenen des Gefängnisses S-21, die ermordet wurden. Gedenkstätte in Phnom Penh",
+          "en": "Pictures of prisoners of the prison S-21 who were murdered. Memorial in Phnom Penh"
+        },
+        "credit": "Sgroey",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "S-21 cellules.JPG",
+        "caption": {
+          "de": "Zellen im Gefängnis S-21, vorher eine Schule",
+          "en": "Cells in the prison S-21, a school before"
+        },
+        "credit": "jean-christophe windland",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1500000,
+        "high": 2000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "1,5 bis 2 Millionen Menschen, etwa ein Viertel der Bevölkerung.",
+          "en": "1.5 to 2 million people, about a quarter of the population."
+        }
+      }
+    ]
+  }
+}

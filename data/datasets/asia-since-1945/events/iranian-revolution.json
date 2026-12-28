@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:iranian-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Die Revolution im Iran",
+    "en": "The Iranian Revolution"
+  },
+  "summary": {
+    "de": "Millionen vertreiben den Schah, der nur noch mit Gewalt regiert. An seine Stelle tritt ein Staat der Geistlichen.",
+    "en": "Millions drive out the Shah, who can only rule by force. A state run by clerics takes his place."
+  },
+  "time": {
+    "start": "1978-01-09",
+    "end": "1979-02-11"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q126065",
+    "wikipedia": {
+      "en": "Iranian Revolution",
+      "de": "Islamische Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/khomeini-tehran-iran/29739627.html",
+      "title": "Radio Free Europe/Radio Liberty: February 1979: Ayatollah Khomeini Returns To Iran From Exile",
+      "locator": "Paragraphs beginning “3 Khomeini talks briefly with reporters …”; “10 A crowd listens to Khomeini …”"
+    },
+    {
+      "url": "https://www.rferl.org/a/iran-politics-revolution/29752729.html",
+      "title": "Radio Free Europe/Radio Liberty: In Pictures: Iran's 1979 Islamic Revolution",
+      "locator": "Paragraph beginning “1 Tehran was crippled by strikes …”"
+    },
+    {
+      "url": "https://countrystudies.us/iran/21.htm",
+      "title": "Library of Congress, Country Studies: Iran",
+      "locator": "Paragraph beginning “In December 1978, the shah finally …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iranian_Revolution",
+      "title": "Wikipedia (en): Iranian Revolution",
+      "locator": "Ideology of the Iranian Revolution; Armed battles and collapse of the monarchy (February, 1979); Introduction; Iranian coup d'état and US influence; Casualties"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [51.338, 35.7],
+      "name": {
+        "de": "Teheran",
+        "en": "Tehran"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:iran",
+        "role": "defender"
+      },
+      {
+        "actor": "state:islamic-republic-of-iran",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:iranians",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Schah lebt im Luxus, seine Geheimpolizei verfolgt Gegner. Auf Kassetten hören die Iraner die Reden des verbannten Ajatollah Khomeini. 1978 demonstrieren immer mehr Menschen, und Soldaten schießen auf sie. Streiks und Massenproteste legen Teheran lahm. Am 16. Januar 1979 verlässt der Schah das Land. Am 1. Februar landet Khomeini nach 14 Jahren im Exil, Millionen empfangen ihn. Am 11. Februar erklärt sich die Armee für neutral, das ist das Ende der Monarchie. Im März stimmen nach amtlichen Angaben 98 Prozent für eine Islamische Republik. Khomeini wird ihr mächtigster Mann.",
+        "en": "The Shah lives in luxury, and his secret police hunts his opponents. On cassettes Iranians listen to the speeches of the exiled Ayatollah Khomeini. In 1978 more and more people demonstrate, and soldiers fire at them. Strikes and mass protests cripple Tehran. On 16 January 1979 the Shah leaves the country. On 1 February Khomeini lands after 14 years in exile, and millions welcome him. On 11 February the army declares itself neutral, and that is the end of the monarchy. In March, according to official figures, 98 per cent vote for an Islamic republic. Khomeini becomes its most powerful man."
+      },
+      "significance": {
+        "de": "Zum ersten Mal in unserer Zeit übernehmen Geistliche durch eine Volksrevolution einen großen Staat.",
+        "en": "For the first time in our age clerics take over a large state through a popular revolution."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Demonstration (17 Shahrivar).jpg",
+        "caption": {
+          "de": "Demonstration in Teheran am „Schwarzen Freitag“, 8. September 1978",
+          "en": "Demonstration in Tehran on “Black Friday”, 8 September 1978"
+        },
+        "credit": "Islamic Revolution Document Center",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2781,
+        "confidence": "disputed",
+        "note": {
+          "de": "Zählung eines Forschers der staatlichen Märtyrerstiftung. Khomeini nannte 60.000.",
+          "en": "Count by a researcher of the state’s Martyrs Foundation. Khomeini said 60,000."
+        }
+      }
+    ]
+  }
+}

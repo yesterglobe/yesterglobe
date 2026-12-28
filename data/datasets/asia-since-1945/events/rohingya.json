@@ -1,0 +1,122 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:rohingya",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord an den Rohingya",
+    "en": "The genocide of the Rohingya"
+  },
+  "summary": {
+    "de": "Myanmars Armee brennt Hunderte Dörfer nieder. Mehr als 700.000 Menschen fliehen in wenigen Wochen nach Bangladesch.",
+    "en": "Myanmar’s army burns down hundreds of villages. More than 700,000 people flee to Bangladesh within weeks."
+  },
+  "time": {
+    "start": "2017-08-25",
+    "end": "2018-09"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q28136551",
+    "wikipedia": {
+      "en": "Rohingya genocide",
+      "de": "Völkermord an den Rohingya"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2017/09/25/crimes-against-humanity-burmese-security-forces-against-rohingya-muslim-population",
+      "title": "Human Rights Watch: Crimes against Humanity by Burmese Security Forces Against the Rohingya Muslim Population in Northern Rakhine State since August 25, 2017",
+      "locator": "Paragraphs beginning “Maps of the damage seen in …”; “Crimes against Humanity by Burmese Security …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2022/03/21/myanmar-us-recognizes-genocide-against-rohingya",
+      "title": "Human Rights Watch: Myanmar: US Recognizes Genocide Against Rohingya",
+      "locator": "Paragraph beginning “The ICC prosecutor is presently investigating …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2026/11/1168836",
+      "title": "UN News: World’s top court finds Myanmar guilty of genocide against Rohingya",
+      "locator": "Paragraphs beginning “The International Court of Justice, the …”; “The ICJ ruling came after studying …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide",
+      "title": "Human Rights Watch: World Court Finds Myanmar Committed Rohingya Genocide",
+      "locator": "Paragraphs beginning “(The Hague) – The International Court …”; “In the case brought by Gambia …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rohingya_genocide",
+      "title": "Wikipedia (en): Rohingya genocide",
+      "locator": "Introduction; Background; International courts"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [92.36, 20.85],
+      "name": {
+        "de": "Maungdaw, Rakhaing",
+        "en": "Maungdaw, Rakhine State"
+      },
+      "radiusKm": 100
+    },
+    "parties": [
+      {
+        "actor": "state:myanmar",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:rohingya",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Rohingya sind Muslime und leben seit Generationen in Rakhaing. Seit 1982 gelten sie nicht als Bürger. Am 25. August 2017 greifen Aufständische Polizeiposten an. Die Armee rächt sich an allen: Soldaten schießen auf Fliehende, vergewaltigen Frauen und zünden Hunderte Dörfer an. Im ersten Monat sterben nach einer Schätzung mindestens 6.700 Menschen. In Bangladesch entsteht das größte Flüchtlingslager der Welt. Gambia bringt das vor den Internationalen Gerichtshof. Am 19. November 2026 urteilt er: Es war Völkermord. Noch nie zuvor hat er einen Staat dafür schuldig gesprochen.",
+        "en": "The Rohingya are Muslims and have lived in Rakhine for generations. Since 1982 they have not counted as citizens. On 25 August 2017 insurgents attack police posts. The army takes revenge on everyone: soldiers fire at people who flee, rape women and set fire to hundreds of villages. In the first month at least 6,700 people die according to one estimate. In Bangladesh the largest refugee camp in the world grows up. The Gambia takes this to the International Court of Justice. On 19 November 2026 it rules: it was genocide. Never before has it found a state guilty of that."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kutupalong Refugee Camp (John Owens-VOA).jpg",
+        "caption": {
+          "de": "Das Lager Kutupalong in Bangladesch, 2017",
+          "en": "The camp of Kutupalong in Bangladesh, 2017"
+        },
+        "credit": "John Owens ( VOA )",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Aerial view of a burned Rohingya village in Rakhine state, Myanmar - September 2017.JPG",
+        "caption": {
+          "de": "Ein verbranntes Dorf der Rohingya in Rakhine, September 2017",
+          "en": "A burnt Rohingya village in Rakhine, September 2017"
+        },
+        "credit": "Zlatica Hoke ( VOA )",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 6700,
+        "high": 25000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Mindestens 6.700 im ersten Monat, eine andere Studie schätzt 25.000.",
+          "en": "At least 6,700 in the first month, another study estimates 25,000."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 740000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Nach Bangladesch, 2017.",
+          "en": "To Bangladesh, 2017."
+        }
+      }
+    ]
+  }
+}

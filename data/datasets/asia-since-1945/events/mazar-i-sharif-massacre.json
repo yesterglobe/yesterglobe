@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:mazar-i-sharif-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Taliban morden in Masar-e Scharif",
+    "en": "The Taliban murder in Mazar-i-Sharif"
+  },
+  "summary": {
+    "de": "Von Haus zu Haus suchen die Kämpfer nach Männern vom Volk der Hazara. Mindestens 2.000 Menschen werden getötet.",
+    "en": "From house to house the fighters search for men of the Hazara people. At least 2,000 people are killed."
+  },
+  "time": {
+    "start": "1998-08-08",
+    "end": "1998-08-14"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/1998/11/01/survivors-describe-taliban",
+      "title": "Human Rights Watch: Survivors Describe Taliban",
+      "locator": "Paragraphs beginning “In a very brutal war, this …”; “The massacre began when Taliban troops …”; “During these days of terror in …”; “Taliban troops detained thousands of men …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [67.11, 36.709],
+      "name": {
+        "de": "Masar-e Scharif",
+        "en": "Mazar-i-Sharif"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:taliban-afghanistan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:hazara",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Hazara sind Schiiten, die Taliban folgen einer strengen Form des sunnitischen Islams. Am 8. August 1998 erobern sie die Stadt Masar-e Scharif im Norden und schießen auf alles, was sich bewegt. In den Tagen danach durchsuchen sie die Häuser und töten Männer und Jungen. Wer sich retten will, soll ein sunnitisches Gebet aufsagen. Gefangene werden in Container auf Lastwagen gesperrt, in zweien ersticken fast alle. Der neue Gouverneur hetzt in Reden gegen die Hazara. Zeugen, denen die Flucht nach Pakistan gelang, haben das alles erzählt.",
+        "en": "The Hazara are Shiites, and the Taliban follow a strict form of Sunni Islam. On 8 August 1998 they capture the city of Mazar-i-Sharif in the north and shoot at anything that moves. In the days that follow they search the houses and kill men and boys. Those who want to save themselves are told to recite a Sunni prayer. Prisoners are locked in containers on lorries, and in two of them almost all suffocate. In speeches the new governor incites people against the Hazara. Witnesses who managed to escape to Pakistan have told all this."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

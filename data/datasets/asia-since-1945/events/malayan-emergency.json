@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:malayan-emergency",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg im Kautschukwald",
+    "en": "War in the rubber forest"
+  },
+  "summary": {
+    "de": "In Malaya kämpfen Kommunisten gegen die Briten. Die sperren Hunderttausende Dorfbewohner hinter Stacheldraht.",
+    "en": "In Malaya communists fight the British, who lock hundreds of thousands of villagers behind barbed wire."
+  },
+  "time": {
+    "start": "1948-06",
+    "end": "1960-07-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2354629",
+    "wikipedia": {
+      "en": "Malayan Emergency",
+      "de": "Malayan Emergency"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nam.ac.uk/explore/malayan-emergency",
+      "title": "National Army Museum: Malayan Emergency | National Army Museum",
+      "locator": "Paragraphs beginning “The insurgency was described as an …”; “On the whole, the Army's jungle …”; “A jungle patrol in Malaya, 1957 …”"
+    },
+    {
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-15-issue-3-oct-dec-2019-civilians-in-crossfire/",
+      "title": "BiblioAsia: Civilians in the Crossfire: The Malayan Emergency Crossfire | BiblioAsia",
+      "locator": "Paragraphs beginning “Most villagers were caught unawares and …”; “Since the villagers were not forthcoming …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Malayan_Emergency",
+      "title": "Wikipedia (en): Malayan Emergency",
+      "locator": "Sungai Siput incident (1948); Introduction; British and Commonwealth strategies; Nature of warfare; Baling Talks and their consequences"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [101.66, 3.45],
+      "name": {
+        "de": "Batang Kali, Malaya",
+        "en": "Batang Kali, Malaya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:federation-of-malaya",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chinese-of-malaysia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Gegen die Japaner hatten sie noch zusammen gekämpft. 1948 töten Kommunisten Plantagenleiter, Großbritannien ruft den Notstand aus. Krieg nennt man es nicht, sonst zahlen die Versicherungen nicht. Die Kämpfer leben im Wald und bekommen Essen aus Siedlungen armer Chinesen. Also siedeln die Briten Hunderttausende um, in „Neue Dörfer“ mit Zaun und Ausgangssperre. In Batang Kali erschießen Soldaten 24 unbewaffnete Dorfbewohner. 1957 wird Malaya unabhängig, das nimmt den Kämpfern ihren Grund. 1960 endet der Notstand.",
+        "en": "They had fought together against the Japanese. In 1948 communists kill plantation managers, and Britain declares an emergency. It is not called a war, otherwise the insurance would not pay. The fighters live in the forest and get food from settlements of poor Chinese. So the British resettle hundreds of thousands of people in “New Villages” with fences and curfews. In Batang Kali soldiers shoot 24 unarmed villagers. In 1957 Malaya becomes independent, which takes away the fighters’ cause. In 1960 the emergency ends."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Briggs' Plan civilians - IWM GOV 3821.png",
+        "caption": {
+          "de": "Umgesiedelte Dorfbewohner in Malaya, 1950. Bild der Kolonialverwaltung",
+          "en": "Resettled villagers in Malaya, 1950. Picture by the colonial administration"
+        },
+        "credit": "Malayan Department of Information official photographer",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 400000,
+        "high": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In „Neue Dörfer“ umgesiedelt.",
+          "en": "Resettled in “New Villages”."
+        }
+      }
+    ]
+  }
+}

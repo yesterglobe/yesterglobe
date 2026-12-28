@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:turkey-2016",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Ein Putsch scheitert in einer Nacht",
+    "en": "A coup fails in one night"
+  },
+  "summary": {
+    "de": "Soldaten sperren die Brücken von Istanbul. Erdoğan ruft per Handy sein Volk auf die Straße und bleibt.",
+    "en": "Soldiers block the bridges of Istanbul. By mobile phone Erdoğan calls his people onto the streets, and he stays."
+  },
+  "time": {
+    "start": "2016-07-15",
+    "end": "2016-07-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q25906338",
+    "wikipedia": {
+      "en": "2016 Turkish coup d'état attempt",
+      "de": "Putschversuch in der Türkei 2016"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2016/08/03/government-response-turkeys-coup-affront-democracy",
+      "title": "Human Rights Watch: The Government Response to Turkey’s Coup Is an Affront to Democracy",
+      "locator": "Paragraph beginning “The circumstances of the coup attempt …”"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/fethullah-gulen-turkish-spiritual-leader-who-self-exiled-in-the-u-s-has-died",
+      "title": "PBS: Fethullah Gülen, Turkish spiritual leader who self-exiled in the U.S., has died",
+      "locator": "Paragraphs beginning “Heeding a call from the president …”; “Gülen adamantly denied involvement, and his …”; “In Turkey, Gülen's movement — sometimes …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2016_Turkish_coup_d'état_attempt",
+      "title": "Wikipedia (en): 2016 Turkish coup d'état attempt",
+      "locator": "Government response and conflict; Introduction; Attempted takeover"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.034, 41.0455],
+      "name": {
+        "de": "Bosporus-Brücke, Istanbul",
+        "en": "Bosphorus Bridge, Istanbul"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:turkey",
+        "role": "defender"
+      },
+      {
+        "actor": "people:turks",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 15. Juli 2016 rollen Panzer durch Istanbul und Ankara, Kampfflugzeuge fliegen tief. Präsident Erdoğan meldet sich nachts per Handy in einer Fernsehsendung: Geht auf die Plätze. Tausende stellen sich den Soldaten entgegen. Etwa 250 Menschen sterben, am Morgen ist der Putsch vorbei. Erdoğan macht den Prediger Fethullah Gülen verantwortlich, der in den USA lebt und alles bestreitet. Dann räumt er auf: Mehr als 130.000 Beamte und Lehrer verlieren ihre Arbeit, Zehntausende kommen in Haft.",
+        "en": "On the evening of 15 July 2016 tanks roll through Istanbul and Ankara, and fighter jets fly low. At night President Erdoğan calls in to a television programme by mobile phone: go to the squares. Thousands stand up to the soldiers. About 250 people die, and by morning the coup is over. Erdoğan blames the preacher Fethullah Gülen, who lives in the USA and denies everything. Then he cleans up: more than 130,000 civil servants and teachers lose their jobs, and tens of thousands are imprisoned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "After coup nightly demonstartion of president Erdogan supporters. Istanbul, Turkey, Eastern Europe and Western Asia. 22 July,2016.jpg",
+        "caption": {
+          "de": "Anhänger Erdogans in Istanbul nach dem Putschversuch, Juli 2016",
+          "en": "Supporters of Erdoğan in Istanbul after the coup attempt, July 2016"
+        },
+        "credit": "Mstyslav Chernov",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 251,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ohne die Putschisten; mit ihnen über 300.",
+          "en": "Without the plotters; with them over 300."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:cyclone-nargis",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Zyklon Nargis",
+    "en": "Cyclone Nargis"
+  },
+  "summary": {
+    "de": "Eine Sturmflut überrollt Burmas Reisfelder und tötet fast 140.000 Menschen. Die Junta lässt Helfer nicht ins Land.",
+    "en": "A storm surge rolls over Burma’s rice fields and kills almost 140,000 people. The junta keeps helpers out of the country."
+  },
+  "time": "2008-05-02",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q152314",
+    "wikipedia": {
+      "en": "Cyclone Nargis",
+      "de": "Zyklon Nargis"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2010/04/28/i-want-help-my-own-people/state-control-and-civil-society-burma-after-cyclone",
+      "title": "Human Rights Watch: “I Want to Help My Own People”: State Control and Civil Society in Burma after Cyclone Nargis",
+      "locator": "Paragraphs beginning “The cyclone ripped through the Irrawaddy …”; “The military government blocked large-scale international …”; “—Comedian and activist Zargana prior to …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2008/07/266892-efforts-help-myanmar-cyclone-victims-still-relief-phase-says-top-un-official",
+      "title": "UN News: Efforts to help Myanmar cyclone victims still in relief phase, says top UN official",
+      "locator": "Paragraph beginning “As of late June, the official …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cyclone_Nargis",
+      "title": "Wikipedia (en): Cyclone Nargis",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [95.0, 16.1],
+      "name": {
+        "de": "Irawadi-Delta, Burma",
+        "en": "Irrawaddy delta, Burma"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:myanmar",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:bamar",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im flachen Delta des Irawadi leben Millionen Menschen kaum über dem Meer. In der Nacht zum 3. Mai 2008 drückt der Sturm das Wasser 40 Kilometer weit ins Land. In wenigen Stunden sterben fast 140.000 Menschen. Helfer aus dem Ausland warten, doch die Generäle vergeben wochenlang kaum Visa und lassen fremde Hubschrauber nicht ins Land. Lieber halten sie eine Volksabstimmung über ihre Verfassung ab. Bürger, die selbst Hilfe ins Delta bringen, werden verhaftet, unter ihnen der Komiker Zargana.",
+        "en": "In the flat delta of the Irrawaddy millions of people live hardly above the sea. In the night before 3 May 2008 the storm pushes the water 40 kilometres inland. In a few hours almost 140,000 people die. Helpers from abroad wait, but for weeks the generals issue hardly any visas and do not let foreign helicopters in. They prefer to hold a referendum on their constitution. Citizens who bring help to the delta themselves are arrested, among them the comedian Zargana."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nargis 2008-05-02 0645Z.jpg",
+        "caption": {
+          "de": "Der Zyklon Nargis vor der Küste Burmas, 2. Mai 2008",
+          "en": "Cyclone Nargis off the coast of Burma, 2 May 2008"
+        },
+        "credit": "NASA",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Cyclone Nargis flooding before-and-after.jpg",
+        "caption": {
+          "de": "Das Delta des Irawadi vor und nach der Flut, aufgenommen von einem Satelliten",
+          "en": "The Irrawaddy delta before and after the flood, seen from a satellite"
+        },
+        "credit": "MODIS Rapid Response Project at NASA/GSFC",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 138373,
+        "confidence": "approximate",
+        "note": {
+          "de": "84.537 Tote und 53.836 Vermisste. Die wahre Zahl kann höher sein.",
+          "en": "84,537 dead and 53,836 missing. The true number may be higher."
+        }
+      }
+    ]
+  }
+}

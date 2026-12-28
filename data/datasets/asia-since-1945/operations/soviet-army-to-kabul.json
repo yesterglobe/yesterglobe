@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:soviet-army-to-kabul",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Sowjetarmee rückt in Afghanistan ein",
+    "en": "The Soviet army moves into Afghanistan"
+  },
+  "summary": {
+    "de": "Von Termes am Amudarja führt die Straße über den Hindukusch nach Kabul. Neun Jahre später kehren die letzten Soldaten zurück.",
+    "en": "From Termez on the Amu Darya the road leads over the Hindu Kush to Kabul. Nine years later the last soldiers return."
+  },
+  "time": {
+    "start": "1979-12-25",
+    "end": "1980-01"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+      "title": "Wikipedia (en): Soviet–Afghan War",
+      "locator": "Soviet military operations against Afghan guerrillas; Soviet invasion and palace coup; Introduction"
+    },
+    {
+      "url": "https://www.rferl.org/a/poisonings-assassination-and-a-coup-the-secret-soviet-invasion-of-afghanistan/30347141.html",
+      "title": "Radio Free Europe/Radio Liberty: Poisonings, Assassination, And A Coup: The Secret Soviet Invasion Of Afghanistan",
+      "locator": "Paragraphs beginning “A KGB agent who had infiltrated …”; “A few hours later, the Afghan …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:soviet-union",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1979-12-25",
+          "at": [67.28, 37.22],
+          "place": "Termes",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+              "title": "Wikipedia (en): Soviet–Afghan War",
+              "locator": "Soviet military operations against Afghan guerrillas; Soviet invasion and palace coup; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1979-12-27",
+          "at": [68.05, 36.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1979-12-29",
+          "at": [69.04, 35.31],
+          "place": "Salang-Pass",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1980-01",
+          "at": [69.17, 34.53],
+          "place": "Kabul",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+              "title": "Wikipedia (en): Soviet–Afghan War",
+              "locator": "Soviet military operations against Afghan guerrillas; Soviet invasion and palace coup; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:soviet-war-in-afghanistan"
+      }
+    ]
+  }
+}

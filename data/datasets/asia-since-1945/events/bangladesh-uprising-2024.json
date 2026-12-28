@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bangladesh-uprising-2024",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Studenten stürzen Bangladeschs Regierung",
+    "en": "Students topple the government of Bangladesh"
+  },
+  "summary": {
+    "de": "Aus Streit um Jobs beim Staat wird ein Aufstand. Die Polizei erschießt Hunderte, dann flieht die Premierministerin.",
+    "en": "A quarrel about state jobs becomes an uprising. The police shoot hundreds dead, then the prime minister flees."
+  },
+  "time": {
+    "start": "2024-07-01",
+    "end": "2024-08-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q130255015",
+    "wikipedia": {
+      "en": "July Uprising",
+      "de": "Proteste in Bangladesch 2024"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/world/un-estimates-up-to-1400-killed-in-bangladesh-during-crackdown-on-protests-last-year",
+      "title": "PBS: UN estimates up to 1,400 killed in Bangladesh during crackdown on protests last year",
+      "locator": "Paragraphs beginning “GENEVA (AP) — The U.N. human …”; “Citing \"various credible sources,\" the rights …”"
+    },
+    {
+      "url": "https://www.hrw.org/report/2025/01/27/after-monsoon-revolution/roadmap-lasting-security-sector-reform-bangladesh",
+      "title": "Human Rights Watch: After the Monsoon Revolution: A Roadmap to Lasting Security Sector Reform in Bangladesh",
+      "locator": "Paragraphs beginning “A July 16 video spread rapidly …”; “Violence first erupted on July 15 …”; “Following a massive protest movement in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/July_Uprising",
+      "title": "Wikipedia (en): July Uprising",
+      "locator": "Introduction; Background; Non-cooperation movement"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [90.396, 23.7275],
+      "name": {
+        "de": "Universität Dhaka",
+        "en": "University of Dhaka"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:bangladesh",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:bengalis",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "30 Prozent der Stellen beim Staat sind für Nachkommen der Freiheitskämpfer von 1971 reserviert. Studenten halten das für ungerecht und für politisch gewollt. Scheich Hasina regiert seit fünfzehn Jahren, ihre letzten Wahlen halten viele für gefälscht. Am 16. Juli 2024 stellt sich der Student Abu Sayed mit ausgebreiteten Armen vor Polizisten. Sie schießen auf ihn, ein Video davon geht durchs ganze Land. Bis zu 1.400 Menschen sterben in drei Wochen. Am 5. August marschieren Massen auf Dhaka, Hasina flieht nach Indien. Muhammad Yunus führt eine Übergangsregierung.",
+        "en": "Thirty per cent of state jobs are reserved for descendants of the freedom fighters of 1971. Students consider this unfair and politically motivated. Sheikh Hasina has ruled for fifteen years, and many believe her last elections were rigged. On 16 July 2024 the student Abu Sayed stands before police officers with outstretched arms. They shoot at him, and a video of it spreads through the whole country. Up to 1,400 people die in three weeks. On 5 August masses march on Dhaka, and Hasina flees to India. Muhammad Yunus leads an interim government."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "One point movement of Bangladesh in Shantinagar 124.jpg",
+        "caption": {
+          "de": "Demonstration in Dhaka, 4. August 2024",
+          "en": "Demonstration in Dhaka, 4 August 2024"
+        },
+        "credit": "Wasiul Bahar",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "high": 1400,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis zu 1.400 nach Schätzung der Vereinten Nationen.",
+          "en": "Up to 1,400 by an estimate of the United Nations."
+        }
+      }
+    ]
+  }
+}

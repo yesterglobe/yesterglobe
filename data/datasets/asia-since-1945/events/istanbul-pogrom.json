@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:istanbul-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Pogrom von Istanbul",
+    "en": "The Istanbul pogrom"
+  },
+  "summary": {
+    "de": "Nach einer falschen Nachricht zerstört ein Mob die Läden und Kirchen der Griechen. Die Regierung hatte ihn angestachelt.",
+    "en": "After a false report a mob destroys the shops and churches of the Greeks. The government had stirred it up."
+  },
+  "time": {
+    "start": "1955-09-06",
+    "end": "1955-09-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q934470",
+    "wikipedia": {
+      "en": "Istanbul pogrom",
+      "de": "Pogrom von Istanbul"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.bpb.de/themen/europa/tuerkei/181868/der-pogrom-von-istanbul/",
+      "title": "Bundeszentrale für politische Bildung: Der Pogrom von Istanbul | Türkei | bpb.de",
+      "locator": "Paragraphs beginning “Mit Eisenstangen, Hacken und Knüppeln bewaffnet …”; “zerstörten ihr Eigentum, quälten und drangsalierten …”; “Der Pogrom gegen die Nichtmuslime Istanbuls …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Istanbul_pogrom",
+      "title": "Wikipedia (en): Istanbul pogrom",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.9775, 41.034],
+      "name": {
+        "de": "Istiklal-Straße, Istanbul",
+        "en": "Istiklal Street, Istanbul"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:greeks",
+        "role": "victim"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:turkey",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Türken und Griechen streiten um Zypern. Am 6. September 1955 heißt es, Griechen hätten eine Bombe am Geburtshaus Atatürks in Thessaloniki gezündet. In Wahrheit hat ein Türke sie gelegt, der dort im Konsulat arbeitet. In Istanbul zieht ein Mob mit Eisenstangen los. Er zerschlägt Geschäfte, Wohnungen, Kirchen und Synagogen, prügelt Menschen und vergewaltigt Frauen. Mehr als ein Dutzend sterben. Auch Armenier und Juden sind Ziele. Viele Griechen verlassen die Stadt, in der ihre Familien seit Jahrhunderten leben. 1978 sind im ganzen Land noch etwa 7.000 übrig.",
+        "en": "Turks and Greeks are in conflict over Cyprus. On 6 September 1955 word spreads that Greeks have set off a bomb at the house in Thessaloniki where Atatürk was born. In truth a Turk who works in the consulate there planted it. In Istanbul a mob sets off with iron bars. It smashes shops, homes, churches and synagogues, beats people and rapes women. More than a dozen die. Armenians and Jews are targets too. Many Greeks leave the city where their families have lived for centuries. By 1978 about 7,000 are left in the whole country."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Anti-Greek demonstrator attacks shop window during Istanbul pogrom.jpg",
+        "caption": {
+          "de": "Ein Mann zerschlägt das Schaufenster eines griechischen Ladens in Istanbul, September 1955",
+          "en": "A man smashes the window of a Greek shop in Istanbul, September 1955"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 13,
+        "high": 37,
+        "confidence": "disputed",
+        "note": {
+          "de": "„Mehr als ein Dutzend“; andere Zählungen nennen bis zu 37.",
+          "en": "“Over a dozen”; other counts give up to 37."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:deir-yassin",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Deir Jassin",
+    "en": "The Deir Yassin massacre"
+  },
+  "summary": {
+    "de": "Zwei jüdische Untergrundgruppen überfallen ein Dorf bei Jerusalem. Die Nachricht davon treibt viele Palästinenser zur Flucht.",
+    "en": "Two Jewish underground groups attack a village near Jerusalem. The news of it drives many Palestinians to flee."
+  },
+  "time": "1948-04-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1126268",
+    "wikipedia": {
+      "en": "Deir Yassin massacre",
+      "de": "Massaker von Deir Yasin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.merip.org/1998/06/dayr-yasin-remembered/",
+      "title": "MERIP: Dayr Yasin Remembered - MERIP",
+      "locator": "Paragraph beginning “Fifty years after the massacre at …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Deir_Yassin_massacre",
+      "title": "Wikipedia (en): Deir Yassin massacre",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.178, 31.786],
+      "name": {
+        "de": "Deir Jassin bei Jerusalem",
+        "en": "Deir Yassin near Jerusalem"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:palestinians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 9. April 1948 dringen Kämpfer der Irgun und der Lechi in das arabische Dorf Deir Jassin ein. Die größere jüdische Miliz, die Hagana, unterstützt sie. Sie töten mindestens 107 Menschen, auch Frauen und Kinder. Einige Gefangene führen sie durch die Straßen von West-Jerusalem, bevor sie sie erschießen. Die Hagana verurteilt die Tat öffentlich. Lange hieß es, 254 Menschen seien tot, und die Angst davor ging von Dorf zu Dorf. In den Häusern von Deir Jassin entsteht später eine israelische Klinik.",
+        "en": "On the morning of 9 April 1948 fighters of the Irgun and the Lehi enter the Arab village of Deir Yassin. The larger Jewish militia, the Haganah, supports them. They kill at least 107 people, women and children among them. They parade some captives through the streets of West Jerusalem before shooting them. The Haganah publicly condemns the deed. For a long time 254 people were said to be dead, and the fear of it went from village to village. Later an Israeli hospital is set up in the houses of Deir Yassin."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Orphaned girls from Deir Yassin after the 1948 massacre.png",
+        "caption": {
+          "de": "Mädchen aus Deir Yassin, die ihre Eltern verloren haben, April 1948",
+          "en": "Girls from Deir Yassin who lost their parents, April 1948"
+        },
+        "credit": "IDF archive",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 107,
+        "high": 120,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die ältere Zahl 254 gilt als überhöht.",
+          "en": "The older figure of 254 is considered too high."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:un-partition-plan",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die UNO will Palästina teilen",
+    "en": "The UN wants to divide Palestine"
+  },
+  "summary": {
+    "de": "Ein jüdischer und ein arabischer Staat sollen entstehen. Die einen feiern die ganze Nacht, die anderen sagen Nein.",
+    "en": "A Jewish and an Arab state are to be created. One side celebrates all night, the other says no."
+  },
+  "time": "1947-11-29",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q846795",
+    "wikipedia": {
+      "en": "United Nations Partition Plan for Palestine",
+      "de": "UN-Teilungsplan für Palästina"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://history.state.gov/milestones/1945-1952/creation-israel",
+      "title": "Office of the Historian, U.S. Department of State: Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+      "locator": "Paragraph beginning “Soon after President Truman took office …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Partition_Plan_for_Palestine",
+      "title": "Wikipedia (en): United Nations Partition Plan for Palestine",
+      "locator": "Final vote; Introduction; Jews"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War",
+      "title": "Wikipedia (en): 1948 Arab–Israeli War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.2137, 31.7683],
+      "name": {
+        "de": "Jerusalem",
+        "en": "Jerusalem"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "participant"
+      },
+      {
+        "actor": "people:palestinians",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Großbritannien will Palästina verlassen und übergibt die Frage der UNO. Am 29. November 1947 stimmen 33 Staaten dafür, das Land zu teilen, 13 dagegen, zehn enthalten sich. Der jüdische Staat soll 56 Prozent der Fläche bekommen, der arabische 43, und Jerusalem soll keinem gehören. Zwei Drittel der Einwohner sind aber Araber. Ihre Führer lehnen die Teilung ab. Juden feiern in Tel Aviv und Jerusalem die ganze Nacht. Dann beginnt ein Bürgerkrieg.",
+        "en": "Britain wants to leave Palestine and hands the question to the UN. On 29 November 1947, 33 states vote to divide the country, 13 vote against and ten abstain. The Jewish state is to receive 56 per cent of the land, the Arab state 43, and Jerusalem is to belong to neither. But two thirds of the inhabitants are Arabs. Their leaders reject the partition. Jews in Tel Aviv and Jerusalem celebrate all night. Then a civil war begins."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "UN Palestine Partition Versions 1947.jpg",
+        "caption": {
+          "de": "Der Teilungsplan von 1947 auf einer Karte der UN von 1956. Grün die Grenze eines früheren Vorschlags",
+          "en": "The partition plan of 1947 on a UN map of 1956. The green line is the border of an earlier proposal"
+        },
+        "credit": "Zero0000 A/RES/181(II)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:turkey-2023",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben in der Türkei und in Syrien",
+    "en": "The earthquake in Turkey and Syria"
+  },
+  "summary": {
+    "de": "In einer Februarnacht stürzen Tausende Häuser auf Schlafende. Fast 60.000 Menschen sterben.",
+    "en": "On a February night thousands of buildings fall on sleeping people. Almost 60,000 people die."
+  },
+  "time": "2023-02-06",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q116691303",
+    "wikipedia": {
+      "en": "2023 Turkey–Syria earthquakes",
+      "de": "Erdbeben in der Türkei und Syrien 2023"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2024/02/1146262",
+      "title": "UN News: One year on, for survivors of Türkiye-Syria quakes the suffering is far from over",
+      "locator": "Paragraphs beginning “In the early hours of 6 …”; “In Syria, the earthquake hit communities …”; “In both countries, entire communities were …”"
+    },
+    {
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science/frequently-asked-questions-about-2023-earthquakes-turkiye",
+      "title": "U.S. Geological Survey: Frequently Asked Questions about 2023 Earthquakes in Türkiye",
+      "locator": "Paragraphs beginning “On February 06, 2023, at 1:17 …”; “The M7.8 earthquake caused shifting along …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2023_Turkey–Syria_earthquakes",
+      "title": "Wikipedia (en): 2023 Turkey–Syria earthquakes",
+      "locator": "Introduction; In Turkey"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.165, 36.2],
+      "name": {
+        "de": "Antakya",
+        "en": "Antakya"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "people:turks",
+        "role": "victim"
+      },
+      {
+        "actor": "people:kurds",
+        "role": "victim"
+      },
+      {
+        "actor": "people:syrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 6. Februar 2023 um 4:17 Uhr bebt die Erde mit der Stärke 7,8, neun Stunden später noch einmal fast so stark. Ein Riss von 350 Kilometern zieht sich durch das Land. In der alten Stadt Antakya stürzen sieben von zehn Wohnhäusern ein. In der Türkei sterben mehr als 53.000 Menschen, in Syrien mindestens 5.900. Dort trifft es ein Land, das der Krieg schon schwer beschädigt hat. Auch Schulen, Kliniken, Moscheen und Kirchen fallen in sich zusammen. 1,5 Millionen Menschen in der Türkei verlieren mitten im Winter ihr Dach.",
+        "en": "On 6 February 2023 at 4:17 a.m. the ground shakes with a magnitude of 7.8, and nine hours later almost as strongly again. A rupture of 350 kilometres runs through the country. In the old city of Antakya seven out of ten homes collapse. In Turkey more than 53,000 people die, in Syria at least 5,900. There it hits a country that war has already badly damaged. Schools, clinics, mosques and churches collapse too. 1.5 million people in Turkey lose the roof over their heads in the middle of winter."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aerial View of Islahiye after the 7.8 magnitude earthquake in Turkey.jpg",
+        "caption": {
+          "de": "Islahiye nach dem Beben, Februar 2023",
+          "en": "Islahiye after the quake, February 2023"
+        },
+        "credit": "Orhan Erkılıç (VOA)",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Aleppo after the 7.8 magnitude earthquake centered in Türkiye 3.jpg",
+        "caption": {
+          "de": "Aleppo in Syrien nach dem Beben, Februar 2023",
+          "en": "Aleppo in Syria after the quake, February 2023"
+        },
+        "credit": "Salem Mohammadi",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 59488,
+        "high": 62013,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

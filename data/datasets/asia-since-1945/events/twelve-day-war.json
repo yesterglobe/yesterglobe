@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:twelve-day-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Zwölf Tage Krieg zwischen Israel und Iran",
+    "en": "Twelve days of war between Israel and Iran"
+  },
+  "summary": {
+    "de": "Israel und die USA bombardieren die Atomanlagen des Iran. Das Abkommen von 2015, das genau das verhindern sollte, ist tot.",
+    "en": "Israel and the USA bomb Iran’s nuclear sites. The deal of 2015 that was meant to prevent exactly this is dead."
+  },
+  "time": {
+    "start": "2025-06-13",
+    "end": "2025-06-24"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q134900605",
+    "wikipedia": {
+      "en": "Twelve-Day War",
+      "de": "Israelisch-iranischer Krieg 2025"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2025/06/1164901",
+      "title": "UN News: UN urges renewed diplomacy on Iran nuclear deal, hails Tehran-Tel Aviv ceasefire as ‘significant achievement’",
+      "locator": "Paragraph beginning “By Vibhu Mishra 24 June 2025 …”"
+    },
+    {
+      "url": "https://www.cfr.org/backgrounders/what-iran-nuclear-deal",
+      "title": "Council on Foreign Relations: What Is the Iran Nuclear Deal?",
+      "locator": "Paragraphs beginning “The Iran nuclear agreement, formally known …”; “President Trump withdrew the United States …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2025/08/14/iran-israeli-attack-on-evin-prison-an-apparent-war-crime",
+      "title": "Human Rights Watch: Iran: Israeli Attack on Evin Prison an Apparent War Crime",
+      "locator": "Paragraph beginning “(Beirut) – Israeli airstrikes on Iran’s …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twelve-Day_War",
+      "title": "Wikipedia (en): Twelve-Day War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [50.996, 34.885],
+      "name": {
+        "de": "Atomanlage Fordo bei Ghom",
+        "en": "Fordow nuclear site near Qom"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:israel",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:islamic-republic-of-iran",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "2015 verspricht der Iran, sein Atomprogramm stark zu begrenzen, dafür fallen Strafen weg. 2018 steigen die USA unter Donald Trump aus. Am 13. Juni 2025 greift Israel überraschend an, tötet Generäle und Atomforscher und bombardiert Anlagen. Der Iran schießt Hunderte Raketen auf israelische Städte. Dann werfen auch die USA Bomben. Israel trifft am 23. Juni das Evin-Gefängnis und tötet mindestens 80 Menschen, auch Gefangene und ihre Besucher. Am Tag darauf schweigen die Waffen. Im Iran sind mehr als tausend Menschen tot.",
+        "en": "In 2015 Iran promises to limit its nuclear programme strongly, and in return sanctions are lifted. In 2018 the USA under Donald Trump walks out. On 13 June 2025 Israel attacks by surprise, kills generals and nuclear scientists and bombs sites. Iran fires hundreds of missiles at Israeli cities. Then the USA drops bombs as well. On 23 June Israel hits Evin prison and kills at least 80 people, including prisoners and their visitors. The next day the guns fall silent. In Iran more than a thousand people are dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Attack on residential building in Narmak 5 Tasnim.jpg",
+        "caption": {
+          "de": "Zerstörtes Wohnhaus im Stadtteil Narmak in Teheran, Juni 2025",
+          "en": "Destroyed residential building in the Narmak district of Tehran, June 2025"
+        },
+        "credit": "Meghdad Madadi",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1060,
+        "high": 1190,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote im Iran. In Israel sterben mindestens 28 Menschen.",
+          "en": "Deaths in Iran. In Israel at least 28 people die."
+        }
+      }
+    ]
+  }
+}

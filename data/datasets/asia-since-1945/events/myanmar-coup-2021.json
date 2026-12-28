@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:myanmar-coup-2021",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Myanmars Generäle putschen wieder",
+    "en": "Myanmar’s generals seize power again"
+  },
+  "summary": {
+    "de": "Kurz bevor das neue Parlament zusammentritt, verhaftet die Armee die Sieger der Wahl. Ein Bürgerkrieg beginnt.",
+    "en": "Just before the new parliament meets, the army arrests the winners of the election. A civil war begins."
+  },
+  "time": "2021-02-01",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q105180889",
+    "wikipedia": {
+      "en": "2021 Myanmar coup d'état",
+      "de": "Militärputsch in Myanmar 2021"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2024/09/1154436",
+      "title": "UN News: Over 5,000 civilians killed since Myanmar military coup",
+      "locator": "Paragraph beginning “At least 5,350 civilians have been …”"
+    },
+    {
+      "url": "https://www.cfr.org/backgrounders/myanmar-history-coup-military-rule-ethnic-conflict-rohingya",
+      "title": "Council on Foreign Relations: Myanmar’s Troubled History: Coups, Military Rule, and Ethnic Conflict",
+      "locator": "Paragraphs beginning “Massive protests erupted nationwide in the …”; “Myanmar has now entered a violent …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2022/01/28/myanmar-year-brutality-coups-wake",
+      "title": "Human Rights Watch: Myanmar: Year of Brutality in Coup’s Wake",
+      "locator": "Paragraph beginning “(Bangkok) – Since the military coup …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2021_Myanmar_coup_d'état",
+      "title": "Wikipedia (en): 2021 Myanmar coup d'état",
+      "locator": "Protests; Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [96.12, 19.75],
+      "name": {
+        "de": "Naypyidaw",
+        "en": "Naypyidaw"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:myanmar",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zehn Jahre lang durfte Myanmar etwas Freiheit atmen. Dann gewinnt Aung San Suu Kyis Partei wieder die Wahl, und General Min Aung Hlaing erkennt das Ergebnis nicht an. Am 1. Februar 2021 kommen die Soldaten. Abend für Abend schlagen Menschen auf Töpfe, im ganzen Land gehen sie auf die Straße und heben drei Finger. Die Armee schießt. Viele Bürger greifen zu den Waffen und kämpfen neben den Aufständischen der kleineren Völker. Bis Herbst 2024 zählt die UN mehr als 5.000 getötete Zivilisten und über drei Millionen Vertriebene.",
+        "en": "For ten years Myanmar was allowed to breathe a little freedom. Then Aung San Suu Kyi’s party wins the election again, and General Min Aung Hlaing does not accept the result. On 1 February 2021 the soldiers come. Evening after evening people bang on pots, and all over the country they take to the streets and raise three fingers. The army opens fire. Many citizens take up arms and fight beside the insurgents of the smaller peoples. By autumn 2024 the UN counts more than 5,000 civilians killed and over three million displaced."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Protest in Myanmar against Military Coup 14-Feb-2021 20.jpg",
+        "caption": {
+          "de": "Protest gegen den Putsch, 14. Februar 2021",
+          "en": "Protest against the coup, 14 February 2021"
+        },
+        "credit": "MgHla (aka) Htin Linn Aye",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 5350,
+        "confidence": "approximate",
+        "note": {
+          "de": "Zivilisten, bis September 2024.",
+          "en": "Civilians, until September 2024."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 3300000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bis September 2024.",
+          "en": "Until September 2024."
+        }
+      }
+    ]
+  }
+}

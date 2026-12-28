@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:haiyan",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Supertaifun Haiyan",
+    "en": "Super Typhoon Haiyan"
+  },
+  "summary": {
+    "de": "Einer der stärksten Stürme, die je gemessen wurden, trifft Tacloban. Eine Flutwelle reißt die Stadt fort.",
+    "en": "One of the strongest storms ever measured hits Tacloban. A surge sweeps the city away."
+  },
+  "time": "2013-11-08",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15136651",
+    "wikipedia": {
+      "en": "Typhoon Haiyan",
+      "de": "Taifun Haiyan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2014/02/462782",
+      "title": "UN News: Shelter, livelihoods remain priorities in typhoon-hit Philippines – top UN relief official",
+      "locator": "Paragraphs beginning “Around 100 days have passed since …”; “A million farmers in the Eastern …”"
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/super-typhoon-haiyan-surges-across-the-philippines-82348/",
+      "title": "NASA: Super Typhoon Haiyan Surges Across the Philippines",
+      "locator": "Paragraph beginning “Super Typhoon Haiyan Surges Across the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Typhoon_Haiyan",
+      "title": "Wikipedia (en): Typhoon Haiyan",
+      "locator": "Introduction; Palau; Philippines"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [125.0, 11.24],
+      "name": {
+        "de": "Tacloban, Leyte",
+        "en": "Tacloban, Leyte"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:philippines-since-1946",
+        "role": "victim"
+      },
+      {
+        "actor": "people:visayans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 8. November 2013 rast der Wind mit über 300 Stundenkilometern heran. Er drückt das Meer meterhoch durch die Straßen von Tacloban und schiebt Schiffe zwischen die Häuser. Mehr als 6.000 Menschen sterben, fast 14 Millionen sind betroffen. 33 Millionen Kokospalmen sind zerstört, davon lebten eine Million Bauern. Die Welt schickt Hilfe. Viele Familien fangen bei null wieder an. Und jedes Jahr ziehen neue Stürme über die Inseln.",
+        "en": "On the morning of 8 November 2013 the wind races in at over 300 kilometres an hour. It pushes the sea through the streets of Tacloban, metres high, and shoves ships between the houses. More than 6,000 people die, and close to 14 million are affected. 33 million coconut palms are destroyed, and a million farmers lived from them. The world sends help. Many families begin again from nothing. And every year new storms cross the islands."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Basey after Yolanda.JPG",
+        "caption": {
+          "de": "Basey auf der Insel Samar nach dem Taifun, 17. November 2013",
+          "en": "Basey on the island of Samar after the typhoon, 17 November 2013"
+        },
+        "credit": "Lawrence Ruiz",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Haiyan 2013-11-07 1345Z (alternate, borderless).png",
+        "caption": {
+          "de": "Der Taifun Haiyan kurz vor seiner größten Stärke, 7. November 2013",
+          "en": "Typhoon Haiyan shortly before its greatest strength, 7 November 2013"
+        },
+        "credit": "NASA, LAADS Web, HDF File processed by Supportstorm",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 6300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mindestens 6.300.",
+          "en": "At least 6,300."
+        }
+      },
+      {
+        "measure": "victims",
+        "best": 14000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Menschen, die der Sturm traf.",
+          "en": "People affected by the storm."
+        }
+      }
+    ]
+  }
+}

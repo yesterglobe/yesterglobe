@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:north-vietnam-takes-the-south",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Nordvietnams Armee nimmt den Süden ein",
+    "en": "North Vietnam’s army takes the South"
+  },
+  "summary": {
+    "de": "Es beginnt mit einer Stadt im Hochland. Sieben Wochen später rollen Panzer in Saigon ein.",
+    "en": "It begins with a town in the highlands. Seven weeks later tanks roll into Saigon."
+  },
+  "time": {
+    "start": "1975-03-10",
+    "end": "1975-04-30"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+      "title": "Wikipedia (en): Fall of Saigon",
+      "locator": "North Vietnamese advance; Introduction"
+    },
+    {
+      "url": "https://countrystudies.us/vietnam/31.htm",
+      "title": "Library of Congress, Country Studies: Vietnam",
+      "locator": "Paragraph beginning “Although the terms of the peace …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:north-vietnam",
+      "means": "armour",
+      "path": [
+        {
+          "t": "1975-03-10",
+          "at": [108.04, 12.67],
+          "place": "Buon Ma Thuot",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1975-03-25",
+          "at": [107.59, 16.46],
+          "place": "Hue",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1975-03-28",
+          "at": [108.22, 16.05],
+          "place": "Da Nang",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1975-04-03",
+          "at": [109.2, 12.25],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1975-04-09",
+          "at": [107.25, 10.93],
+          "place": "Xuan Loc",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1975-04-20",
+          "at": [107.25, 10.93],
+          "place": "Xuan Loc",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1975-04-30",
+          "at": [106.695, 10.777],
+          "place": "Saigon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fall_of_Saigon",
+              "title": "Wikipedia (en): Fall of Saigon",
+              "locator": "North Vietnamese advance; Introduction"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:fall-of-saigon"
+      }
+    ]
+  }
+}

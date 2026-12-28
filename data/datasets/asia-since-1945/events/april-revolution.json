@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:april-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Schüler stürzen Syngman Rhee",
+    "en": "Students topple Syngman Rhee"
+  },
+  "summary": {
+    "de": "Eine gefälschte Wahl und der Tod eines Schülers treiben die Menschen auf die Straße. Nach zwei Wochen tritt der Präsident ab.",
+    "en": "A rigged election and the death of a schoolboy bring people onto the streets. After two weeks the president goes."
+  },
+  "time": {
+    "start": "1960-04-11",
+    "end": "1960-04-26"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q489416",
+    "wikipedia": {
+      "en": "April Revolution",
+      "de": "April-Revolution"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/south-korea/11.htm",
+      "title": "Library of Congress, Country Studies: South Korea",
+      "locator": "Paragraph beginning “In March 1960, the Liberal Party …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/April_Revolution",
+      "title": "Wikipedia (en): April Revolution",
+      "locator": "Background; Introduction; Seoul protests; Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.977, 37.575],
+      "name": {
+        "de": "Seoul",
+        "en": "Seoul"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:koreans",
+        "role": "participant"
+      },
+      {
+        "actor": "state:south-korea",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit zwölf Jahren regiert Syngman Rhee, immer härter. Im März 1960 lässt er eine Wahl fälschen. Vier Wochen später findet ein Fischer im Hafen von Masan die Leiche des Schülers Kim Ju-yul, eine Tränengasgranate steckt in seinem Schädel. Nun demonstrieren im ganzen Land Schüler und Studenten. Am 19. April schießt die Polizei in Seoul in die Menge. Als auch die Professoren auf die Straße gehen und Soldaten nicht mehr eingreifen, gibt Rhee am 26. April auf. Er stirbt im Exil auf Hawaii.",
+        "en": "Syngman Rhee has ruled for twelve years, ever more harshly. In March 1960 he has an election rigged. Four weeks later a fisherman finds the body of the schoolboy Kim Ju-yul in the harbour of Masan, a tear gas grenade in his skull. Now pupils and students demonstrate all over the country. On 19 April the police in Seoul fire into the crowd. When the professors take to the streets too and soldiers no longer step in, Rhee gives up on 26 April. He dies in exile in Hawaii."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rhee Syng-Man in 1948.jpg",
+        "caption": {
+          "de": "Präsident Rhee Syng-man, 1948",
+          "en": "President Syngman Rhee, 1948"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 186,
+        "note": {
+          "de": "In zwei Wochen. Eine andere Quelle zählt 142 von der Polizei getötete Studenten.",
+          "en": "In two weeks. Another source counts 142 students killed by the police."
+        }
+      }
+    ]
+  }
+}

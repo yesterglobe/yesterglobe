@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tajik-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Bürgerkrieg in Tadschikistan",
+    "en": "The civil war in Tajikistan"
+  },
+  "summary": {
+    "de": "Kaum ist das Land unabhängig, zerbricht es. Clans, Kommunisten und Islamisten bekämpfen sich.",
+    "en": "Hardly is the country independent when it breaks apart. Clans, communists and Islamists fight each other."
+  },
+  "time": {
+    "start": "1992-05-05",
+    "end": "1997-06-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1122110",
+    "wikipedia": {
+      "en": "Tajikistani Civil War",
+      "de": "Tadschikischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/anniversary-of-the-end-of-tajikistan-s-bloody-civil-war/31330072.html",
+      "title": "Radio Free Europe/Radio Liberty: The Peace Deal That Ended Tajikistan's Bloody Civil War",
+      "locator": "Paragraphs beginning “The peace accord included a political …”; “This year, the Tajik government did …”; “Tajik President Emomali Rahmon has been …”"
+    },
+    {
+      "url": "https://countrystudies.us/tajikistan/11.htm",
+      "title": "Library of Congress, Country Studies: Tajikistan",
+      "locator": "Paragraph beginning “Rasulov's successor, Rahmon Nabiyev, was a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tajikistani_Civil_War",
+      "title": "Wikipedia (en): Tajikistani Civil War",
+      "locator": "Conflict (1992–1993); Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [68.78, 38.56],
+      "name": {
+        "de": "Duschanbe",
+        "en": "Dushanbe"
+      },
+      "radiusKm": 120
+    },
+    "parties": [
+      {
+        "actor": "state:tajikistan",
+        "role": "participant"
+      },
+      {
+        "actor": "people:tajiks",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Frühjahr 1992 stehen sich in Duschanbe zwei Lager gegenüber. Die alte Führung stützt sich auf den Norden und die Stadt Kulob, die Opposition auf Demokraten, Islamisten und die Täler im Osten. Am 5. Mai beginnen die Kämpfe. Russische Truppen helfen der Regierung. 20.000 bis 150.000 Menschen sterben, mehr als jeder Zehnte flieht, viele nach Afghanistan. 1997 vermittelt die UNO einen Frieden und verspricht der Opposition ein Drittel der Posten. Emomali Rahmon regiert seit 1992 und hat sie längst verboten.",
+        "en": "In the spring of 1992 two camps face each other in Dushanbe. The old leadership relies on the north and the city of Kulob, the opposition on democrats, Islamists and the valleys in the east. On 5 May the fighting begins. Russian troops help the government. Between 20,000 and 150,000 people die, and more than one in ten flee, many to Afghanistan. In 1997 the UN brokers a peace and promises the opposition a third of the posts. Emomali Rahmon has ruled since 1992 and has long since banned it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destroyed turret of a T-72 in Tajikistan.jpg",
+        "caption": {
+          "de": "Turm eines zerstörten Panzers in Tadschikistan, 1997",
+          "en": "Turret of a destroyed tank in Tajikistan, 1997"
+        },
+        "credit": "Brian Harrington Spier from Shanghai, China",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 20000,
+        "high": 150000,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

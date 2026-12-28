@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:spitak-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Spitak",
+    "en": "The Spitak earthquake"
+  },
+  "summary": {
+    "de": "Zwanzig Sekunden lang bebt in Armenien die Erde. Schulen und Wohnblocks aus schlechtem Beton begraben Tausende.",
+    "en": "For twenty seconds the ground shakes in Armenia. Schools and blocks of flats made of bad concrete bury thousands."
+  },
+  "time": "1988-12-07",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815567",
+    "wikipedia": {
+      "en": "1988 Armenian earthquake",
+      "de": "Erdbeben von Spitak 1988"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/armenias-catastrophic-earthquake-of-1988/29634413.html",
+      "title": "Radio Free Europe/Radio Liberty: Still Recovering: Armenia's Catastrophic Earthquake, 30 Years Later",
+      "locator": "Paragraphs beginning “On December 7, 1988, an earthquake …”; “11 Soviet soldiers working to clear …”; “2 A clock in Gyumri, frozen …”; “3 A man holds the body …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1988_Armenian_earthquake",
+      "title": "Wikipedia (en): 1988 Armenian earthquake",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.267, 40.837],
+      "name": {
+        "de": "Spitak, Armenien",
+        "en": "Spitak, Armenia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ist ein kalter Mittwoch, die Kinder sitzen im Unterricht. Am 7. Dezember 1988 zerstört ein Beben den Norden Armeniens. 25.000 bis 50.000 Menschen sterben, die Stadt Spitak liegt in Trümmern. Michail Gorbatschow bricht seine Reise nach New York ab. Er fragt, warum in den Betonplatten so viel Sand ist und so wenig Zement. Zum ersten Mal seit den vierziger Jahren bittet Moskau die USA um Hilfe, und Hilfe kommt aus 113 Ländern. Noch Jahrzehnte später leben Familien in Containern.",
+        "en": "It is a cold Wednesday, and the children are in class. On 7 December 1988 an earthquake destroys the north of Armenia. Between 25,000 and 50,000 people die, and the town of Spitak lies in ruins. Mikhail Gorbachev breaks off his trip to New York. He asks why there is so much sand and so little cement in the concrete panels. For the first time since the 1940s Moscow asks the USA for help, and aid comes from 113 countries. Decades later families still live in containers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 8968 Rescue squad.jpg",
+        "caption": {
+          "de": "Helfer suchen nach Verschütteten, Dezember 1988",
+          "en": "Rescuers search for people under the rubble, December 1988"
+        },
+        "credit": "Alexander Makarov / Александр Макаров",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 25000,
+        "high": 50000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

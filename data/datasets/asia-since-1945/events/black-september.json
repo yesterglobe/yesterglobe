@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:black-september",
+  "kind": "event.war",
+  "title": {
+    "de": "Schwarzer September in Jordanien",
+    "en": "Black September in Jordan"
+  },
+  "summary": {
+    "de": "Palästinensische Kämpfer entführen Flugzeuge und beherrschen Teile Ammans. König Hussein schickt die Armee.",
+    "en": "Palestinian fighters hijack aircraft and control parts of Amman. King Hussein sends in the army."
+  },
+  "time": {
+    "start": "1970-09-16",
+    "end": "1971-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q154288",
+    "wikipedia": {
+      "en": "Black September",
+      "de": "Jordanischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/politics/dictionaries-thesauruses-pictures-and-press-releases/black-september-1970",
+      "title": "Encyclopedia.com: Black September 1970",
+      "locator": "Paragraph beginning “In 1970, during the war of …”"
+    },
+    {
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/hijacked-1970-hijackings/",
+      "title": "PBS: 1970 Hijackings | American Experience | Official Site",
+      "locator": "Paragraphs beginning “The P.F.L.P. guerrillas evacuate the remaining …”; “At 6:45pm local time, the first …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_September",
+      "title": "Wikipedia (en): Black September",
+      "locator": "Introduction; Casualties; Seven-point agreement"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.93, 31.95],
+      "name": {
+        "de": "Amman",
+        "en": "Amman"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:jordan",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:palestine-liberation-organization",
+        "role": "defender"
+      },
+      {
+        "actor": "people:palestinians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:syria",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit 1967 kämpft die PLO von Jordanien aus gegen Israel und wird dort zum Staat im Staat. Am 6. September 1970 entführen Palästinenser mehrere Flugzeuge in die jordanische Wüste und sprengen später drei von ihnen. Am 17. September greift die Armee an, auch in den Lagern der Flüchtlinge. Syrien schickt Truppen und zieht sie wieder zurück. Etwa 2.000 bis 3.400 Palästinenser sterben. Im Juli 1971 sind die letzten Kämpfer vertrieben. Sie gehen in den Libanon, und mit ihnen der Konflikt.",
+        "en": "Since 1967 the PLO has fought Israel from Jordan and has become a state within the state there. On 6 September 1970 Palestinians hijack several aircraft to the Jordanian desert and later blow up three of them. On 17 September the army attacks, also in the refugee camps. Syria sends troops and withdraws them again. About 2,000 to 3,400 Palestinians die. In July 1971 the last fighters are driven out. They go to Lebanon, and the conflict goes with them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jordanian army escorts freed family in Black September 1970.png",
+        "caption": {
+          "de": "Jordanische Soldaten begleiten eine befreite Familie, September 1970",
+          "en": "Jordanian soldiers escort a freed family, September 1970"
+        },
+        "credit": "Keystone pictures",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2000,
+        "high": 3400,
+        "confidence": "disputed",
+        "note": {
+          "de": "Palästinenser. Arafat sprach von 25.000.",
+          "en": "Palestinians. Arafat spoke of 25,000."
+        }
+      }
+    ]
+  }
+}
