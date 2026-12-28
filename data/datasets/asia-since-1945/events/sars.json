@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sars",
+  "kind": "event.disaster",
+  "title": {
+    "de": "SARS: eine Warnung aus Guangdong",
+    "en": "SARS: a warning from Guangdong"
+  },
+  "summary": {
+    "de": "Eine neue Lungenkrankheit springt in Hotels und Flugzeuge. China schweigt zu lange, die Welt kommt noch einmal davon.",
+    "en": "A new lung disease jumps into hotels and planes. China stays silent for too long, and the world has a narrow escape."
+  },
+  "time": {
+    "start": "2002-11-16",
+    "end": "2003-07-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q834456",
+    "wikipedia": {
+      "en": "2002–2004 SARS outbreak",
+      "de": "SARS-Pandemie 2002/2003"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
+      "title": "World Health Organization: SARS outbreak contained worldwide",
+      "locator": "Paragraph beginning “From the Guangdong province in China …”"
+    },
+    {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2003_07_04-en",
+      "title": "World Health Organization: Update 95 - SARS: Chronology of a serial killer",
+      "locator": "Paragraphs beginning “– First known case of atypical …”; “– A 48-year-old Chinese-American businessman is …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2002–2004_SARS_outbreak",
+      "title": "Wikipedia (en): 2002–2004 SARS outbreak",
+      "locator": "Hong Kong; Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [113.12, 23.02],
+      "name": {
+        "de": "Foshan, Guangdong",
+        "en": "Foshan, Guangdong"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im November 2002 erkrankt in Foshan ein Mensch an einer schweren Lungenentzündung. Die Behörden melden es monatelang nicht weiter. Im Februar reist ein Arzt aus Guangdong nach Hongkong und steckt in seinem Hotel Gäste an. Mit ihnen fliegt das Virus um die Welt. In 30 Ländern und Gebieten erkranken über 8.000 Menschen, viele davon Pflegende. Mit Isolierung und Quarantäne gelingt es, die Seuche bis Juli 2003 zu stoppen. Ein Verwandter dieses Virus taucht Ende 2019 in Wuhan auf.",
+        "en": "In November 2002 someone in Foshan falls ill with severe pneumonia. For months the authorities do not report it. In February a doctor from Guangdong travels to Hong Kong and infects guests in a hotel. With them the virus flies around the world. In 30 countries and areas more than 8,000 people fall ill, many of them nurses and doctors. With isolation and quarantine the epidemic is stopped by July 2003. A relative of this virus appears in Wuhan at the end of 2019."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 774,
+        "note": {
+          "de": "Bestätigte Todesfälle weltweit.",
+          "en": "Confirmed deaths worldwide."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:indonesia-1965-killings",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Morden in Indonesien 1965",
+    "en": "The killings in Indonesia in 1965"
+  },
+  "summary": {
+    "de": "Nach einem Putschversuch lässt die Armee Kommunisten töten. In wenigen Monaten sterben Hunderttausende, die Welt sieht weg.",
+    "en": "After an attempted coup the army has communists killed. Within months hundreds of thousands die, and the world looks away."
+  },
+  "time": {
+    "start": "1965-10",
+    "end": "1966-03"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q799299",
+    "wikipedia": {
+      "en": "Indonesian mass killings of 1965–66",
+      "de": "Massaker in Indonesien 1965–1966"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2017/10/18/indonesia-us-documents-released-1965-66-massacres",
+      "title": "Human Rights Watch: Indonesia: US Documents Released on 1965-66 Massacres",
+      "locator": "Paragraph beginning “(New York) – Newly released US …”"
+    },
+    {
+      "url": "https://nsarchive.gwu.edu/briefing-book/indonesia/2017-10-17/indonesia-mass-murder-1965-us-embassy-files",
+      "title": "National Security Archive: U.S. Embassy Tracked Indonesia Mass Murder 1965",
+      "locator": "Paragraph beginning “Newly Declassified U.S. Embassy Jakarta Files …”"
+    },
+    {
+      "url": "https://countrystudies.us/indonesia/21.htm",
+      "title": "Library of Congress, Country Studies: Indonesia",
+      "locator": "Paragraphs beginning “The circumstances surrounding the abortive coup …”; “In the wake of the September …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Indonesian_mass_killings_of_1965–66",
+      "title": "Wikipedia (en): Indonesian mass killings of 1965–66",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [112.75, -7.25],
+      "name": {
+        "de": "Ostjava",
+        "en": "East Java"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:indonesia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:javanese",
+        "role": "victim"
+      },
+      {
+        "actor": "people:balinese",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 1. Oktober 1965 ermorden Offiziere mehrere Generäle. General Suharto schlägt den Putsch nieder und gibt der Kommunistischen Partei die Schuld. Nun beginnt die Jagd: auf Mitglieder, Bauern, Gewerkschafter, Frauengruppen, Chinesen. Die Armee treibt sie an, Milizen töten mit. Am schlimmsten ist das Morden auf Java und Bali. Die USA wissen davon und liefern Listen mit Namen. Suharto regiert danach 32 Jahre. Überlebende schweigen lange. Bestraft wurde niemand.",
+        "en": "In the night before 1 October 1965 officers murder several generals. General Suharto crushes the coup and blames the Communist Party. Now the hunt begins: for members, farmers, trade unionists, women’s groups, Chinese. The army drives it on, and militias kill too. The killing is worst on Java and Bali. The USA knows about it and supplies lists of names. Afterwards Suharto rules for 32 years. Survivors keep silent for a long time. Nobody has been punished."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Armed Forces Victory Parade Supersemar 02.jpg",
+        "caption": {
+          "de": "Parade der Armee in Jakarta, 12. März 1966, am Tag, nachdem Suharto die Macht bekam",
+          "en": "Parade of the army in Jakarta, 12 March 1966, the day after Suharto was given power"
+        },
+        "credit": "Yayasan Kesejahteraan Jayakarta - Kodam V Jaya; Badan Penerbit Almanak RI/B.P. Alda",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 500000,
+        "high": 1000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzungen reichen von 78.000 bis 3 Millionen, am häufigsten genannt werden 500.000 bis 1 Million.",
+          "en": "Estimates range from 78,000 to 3 million, most often 500,000 to 1 million are given."
+        }
+      }
+    ]
+  }
+}

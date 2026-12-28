@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:gaza-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg in Gaza",
+    "en": "The war in Gaza"
+  },
+  "summary": {
+    "de": "Israel will nach dem 7. Oktober die Hamas vernichten. Mehr als 70.000 Palästinenser sterben, der Gazastreifen wird zerstört.",
+    "en": "After 7 October Israel wants to destroy Hamas. More than 70,000 Palestinians die, and the Gaza Strip is destroyed."
+  },
+  "time": {
+    "start": "2023-10-07",
+    "end": "2025-10-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q122962941",
+    "wikipedia": {
+      "en": "Gaza war",
+      "de": "Krieg in Israel und Gaza seit 2023"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-in-gaza-tops-73000-officials-say-as-israel-strikes-despite-ceasefire",
+      "title": "PBS: Palestinian death toll in Gaza tops 73,000, officials say, as Israel strikes despite ceasefire",
+      "locator": "Paragraphs beginning “The number of deaths since the …”; “The health ministry, part of the …”; “The U.S.-brokered ceasefire deal reached in …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2025/09/1165856",
+      "title": "UN News: Gaza: Top independent rights probe alleges Israel committed genocide",
+      "locator": "Paragraphs beginning “The Commission finds that Israel is …”; “Israel's Ambassador to the UN in …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2024/12/19/israels-crime-extermination-acts-genocide-gaza",
+      "title": "Human Rights Watch: Israel’s Crime of Extermination, Acts of Genocide in Gaza",
+      "locator": "Paragraph beginning “(Jerusalem) – Israeli authorities have intentionally …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2026/08/1168088",
+      "title": "UN News: Gaza: 300 children killed in 300 days of Israeli-Hamas ‘ceasefire’",
+      "locator": "Paragraph beginning “Gaza: 300 children killed in 300 …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gaza_war",
+      "title": "Wikipedia (en): Gaza war",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.45, 31.5],
+      "name": {
+        "de": "Gaza-Stadt",
+        "en": "Gaza City"
+      },
+      "radiusKm": 20
+    },
+    "parties": [
+      {
+        "actor": "state:israel",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:hamas",
+        "role": "defender"
+      },
+      {
+        "actor": "people:palestinians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Israel bombardiert den Gazastreifen und schickt dann Panzer. Fast alle der gut zwei Millionen Bewohner müssen fliehen, viele mehrmals. Israel lässt zeitweise kaum Wasser und Essen hinein, eine Hungersnot beginnt. Bis Juni 2026 zählen die Behörden in Gaza 73.000 Tote, etwa die Hälfte Frauen und Kinder. Im September 2025 kommt eine Kommission der UNO zu dem Schluss, dass Israel Völkermord begeht. Israel weist das zurück. Seit dem 10. Oktober 2025 gilt eine Waffenruhe, die letzten lebenden Geiseln kommen frei. Menschen sterben weiter.",
+        "en": "Israel bombs the Gaza Strip and then sends tanks. Almost all of the more than two million inhabitants have to flee, many several times. At times Israel lets hardly any water and food in, and a famine begins. By June 2026 the authorities in Gaza count 73,000 dead, about half of them women and children. In September 2025 a UN commission concludes that Israel is committing genocide. Israel rejects this. Since 10 October 2025 there has been a ceasefire, and the last living hostages are freed. People go on dying."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "An aerial view showing destruction in Rafah after Israeli forces withdrawal and as the ceasefire took hold, Gaza Strip.jpg",
+        "caption": {
+          "de": "Zerstörte Häuser in Rafah, 21. Januar 2025",
+          "en": "Destroyed houses in Rafah, 21 January 2025"
+        },
+        "credit": "Ashraf Amra",
+        "license": "CC BY-SA 3.0 igo"
+      },
+      {
+        "type": "image",
+        "commons": "Displaced Palestinians receive food from charitable Tekiya during Ramadan in Deir el-Balah, Gaza Strip.jpg",
+        "caption": {
+          "de": "Vertriebene bekommen Essen von einer Armenküche, Deir al-Balah, März",
+          "en": "Displaced people receive food from a charity kitchen, Deir al-Balah, March"
+        },
+        "credit": "Ashraf Amra",
+        "license": "CC BY-SA 3.0 igo"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 73000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Palästinenser bis Juni 2026 nach dem Gesundheitsministerium in Gaza, das Zivilisten und Kämpfer nicht trennt.",
+          "en": "Palestinians by June 2026 according to the health ministry in Gaza, which does not separate civilians and fighters."
+        }
+      }
+    ]
+  }
+}

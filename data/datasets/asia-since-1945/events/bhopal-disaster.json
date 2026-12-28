@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:bhopal-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Giftgas über Bhopal",
+    "en": "Poison gas over Bhopal"
+  },
+  "summary": {
+    "de": "Nachts entweicht aus einer Fabrik des US-Konzerns Union Carbide eine tödliche Wolke. Es ist das schlimmste Chemieunglück der Geschichte.",
+    "en": "At night a deadly cloud escapes from a factory of the US company Union Carbide. It is the worst chemical disaster in history."
+  },
+  "time": {
+    "start": "1984-12-02",
+    "end": "1984-12-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q129029",
+    "wikipedia": {
+      "en": "Bhopal disaster",
+      "de": "Katastrophe von Bhopal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.amnesty.org/en/latest/news/2024/12/bhopal-gas-tragedy-40-years-of-injustice/",
+      "title": "Amnesty International: Bhopal Gas Tragedy: 40 years of Injustice",
+      "locator": "Paragraphs beginning “Shortly before midnight on December 2 …”; “The immediate consequences of the mass …”; “As well as those who succumbed …”; “In 1989, without consulting Bhopal Gas …”; “Meanwhile, to this day, thousands of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bhopal_disaster",
+      "title": "Wikipedia (en): Bhopal disaster",
+      "locator": "Introduction; Gas leak; Acute effects"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [77.41, 23.28],
+      "name": {
+        "de": "Bhopal",
+        "en": "Bhopal"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:india",
+        "role": "victim"
+      },
+      {
+        "actor": "people:indians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurz vor Mitternacht am 2. Dezember 1984 tritt in einer Fabrik für Pflanzenschutzmittel Gas aus. Dreißig Tonnen Methylisocyanat ziehen über die Hütten der Armen. Es brennt in Augen und Lunge, die Menschen husten und bekommen keine Luft mehr. Tausende sterben in den ersten Tagen, nach Schätzung von Amnesty bis zu 10.000, später noch viel mehr. Über eine halbe Million Menschen atmen das Gift ein. Der Konzern zahlt 470 Millionen Dollar, ohne dass jemand die Opfer gefragt hat. Bis heute liegt Giftmüll im Boden.",
+        "en": "Shortly before midnight on 2 December 1984 gas escapes from a pesticide factory. Thirty tonnes of methyl isocyanate drift over the huts of the poor. It burns in the eyes and lungs, and people cough and cannot breathe any more. Thousands die in the first days, up to 10,000 by Amnesty’s estimate, and many more later. More than half a million people breathe in the poison. The company pays 470 million dollars without anyone having asked the victims. To this day toxic waste lies in the ground."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2259,
+        "high": 22000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich starben 2.259 sofort. Amnesty nennt über 22.000 Tote bis heute.",
+          "en": "Officially 2,259 died at once. Amnesty gives more than 22,000 dead to date."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ruth Waterman Memorial Statue of the Bhopal disaster in 1985.jpg",
+        "caption": {
+          "de": "Denkmal für die Opfer in Bhopal",
+          "en": "Memorial to the victims in Bhopal"
+        },
+        "credit": "Bhopal Medical Appeal",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

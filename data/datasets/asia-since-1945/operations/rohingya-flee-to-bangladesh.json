@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:rohingya-flee-to-bangladesh",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Rohingya fliehen nach Bangladesch",
+    "en": "The Rohingya flee to Bangladesh"
+  },
+  "summary": {
+    "de": "Dörfer brennen, Soldaten schießen. Hunderttausende gehen über Felder und durch den Fluss Naf nach Bangladesch.",
+    "en": "Villages burn and soldiers shoot. Hundreds of thousands go across fields and the river Naf to Bangladesh."
+  },
+  "time": {
+    "start": "2017-08-25",
+    "end": "2017-09-24"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rohingya_genocide",
+      "title": "Wikipedia (en): Rohingya genocide",
+      "locator": "Introduction; Persecution and crackdown"
+    },
+    {
+      "url": "https://www.hrw.org/news/2017/09/25/crimes-against-humanity-burmese-security-forces-against-rohingya-muslim-population",
+      "title": "Human Rights Watch: Crimes against Humanity by Burmese Security Forces Against the Rohingya Muslim Population in Northern Rakhine State since August 25, 2017",
+      "locator": "Paragraphs beginning “Maps of the damage seen in …”; “Crimes against Humanity by Burmese Security …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:rohingya",
+      "means": "person",
+      "path": [
+        {
+          "t": "2017-08-25",
+          "at": [92.42, 20.85],
+          "place": "Dörfer in Rakhaing",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rohingya_genocide",
+              "title": "Wikipedia (en): Rohingya genocide",
+              "locator": "Introduction; Persecution and crackdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2017-09-02",
+          "at": [92.33, 20.9],
+          "place": "Fluss Naf",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rohingya_genocide",
+              "title": "Wikipedia (en): Rohingya genocide",
+              "locator": "Introduction; Persecution and crackdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2017-09-24",
+          "at": [92.15, 21.21],
+          "place": "Lager bei Cox’s Bazar",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rohingya_genocide",
+              "title": "Wikipedia (en): Rohingya genocide",
+              "locator": "Introduction; Persecution and crackdown"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:rohingya"
+      }
+    ]
+  }
+}

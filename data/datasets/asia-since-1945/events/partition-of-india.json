@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:partition-of-india",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Teilung Indiens",
+    "en": "The partition of India"
+  },
+  "summary": {
+    "de": "Eine Linie trennt Indien und Pakistan. Zwölf Millionen Menschen oder mehr verlieren ihre Heimat, Hunderttausende werden getötet.",
+    "en": "A line separates India and Pakistan. Twelve million people or more lose their homes, and hundreds of thousands are killed."
+  },
+  "time": {
+    "start": "1947-08",
+    "end": "1948"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q129053",
+    "wikipedia": {
+      "en": "Partition of India",
+      "de": "Teilung Indiens"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/pakistan/14.htm",
+      "title": "Library of Congress, Country Studies: Pakistan",
+      "locator": "Paragraph beginning “Above all other concerns were the …”"
+    },
+    {
+      "url": "https://countrystudies.us/india/22.htm",
+      "title": "Library of Congress, Country Studies: India",
+      "locator": "Paragraph beginning “The euphoria of independence was short-lived …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partition_of_India",
+      "title": "Wikipedia (en): Partition of India",
+      "locator": "Introduction; Mountbatten Plan; Rehabilitation of women; Radcliffe Line; Alwar and Bharatpur"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [74.573, 31.604],
+      "name": {
+        "de": "Wagah, zwischen Lahore und Amritsar",
+        "en": "Wagah, between Lahore and Amritsar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:indians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:sikhs",
+        "role": "victim"
+      },
+      {
+        "actor": "people:bengalis",
+        "role": "victim"
+      },
+      {
+        "actor": "state:india",
+        "role": "participant"
+      },
+      {
+        "actor": "state:pakistan",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Londoner Anwalt, Cyril Radcliffe, zieht die Grenze mitten durch den Punjab und durch Bengalen. Hindus und Sikhs fliehen nach Indien, Muslime nach Pakistan. Menschen verschiedenen Glaubens fallen übereinander her. Dörfer werden zerstört, Flüchtende ermordet, sehr viele Frauen werden entführt und vergewaltigt. Niemand hat die Toten gezählt, Schätzungen reichen von 200.000 bis zwei Millionen. Es ist eine der größten Fluchtbewegungen der Geschichte. Viele Familien haben ihre alten Häuser nie wieder gesehen.",
+        "en": "A London lawyer, Cyril Radcliffe, draws the border right through the Punjab and through Bengal. Hindus and Sikhs flee to India, Muslims to Pakistan. People of different faiths attack each other. Villages are destroyed, people in flight are murdered, and a great many women are abducted and raped. Nobody counted the dead, and estimates range from 200,000 to two million. It is one of the largest movements of refugees in history. Many families never saw their old houses again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A refugee special train at Ambala Station during partition of India.jpg",
+        "caption": {
+          "de": "Ein Sonderzug mit Geflüchteten im Bahnhof von Ambala",
+          "en": "A special train with refugees at Ambala station"
+        },
+        "credit": "Photo Division, Government of India",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Hindus and Sikh on train to India.jpg",
+        "caption": {
+          "de": "Hindus und Sikhs auf einem Zug nach Indien, 1947",
+          "en": "Hindus and Sikhs on a train to India, 1947"
+        },
+        "credit": "Technark-1",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 2000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Schätzungen gehen weit auseinander.",
+          "en": "Estimates differ widely."
+        }
+      },
+      {
+        "measure": "displaced",
+        "low": 12000000,
+        "high": 20000000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

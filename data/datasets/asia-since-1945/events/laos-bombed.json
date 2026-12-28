@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:laos-bombed",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der geheime Krieg in Laos",
+    "en": "The secret war in Laos"
+  },
+  "summary": {
+    "de": "Neun Jahre lang werfen die USA Bomben auf ein kleines Land. Blindgänger töten bis heute.",
+    "en": "For nine years the USA drops bombs on a small country. Unexploded bombs still kill today."
+  },
+  "time": {
+    "start": "1964",
+    "end": "1973"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q877450",
+    "wikipedia": {
+      "en": "Laotian Civil War",
+      "de": "Laotischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/show/decades-millions-unexploded-american-bombs-still-kill-maim-laos",
+      "title": "PBS: Decades on, millions of unexploded American bombs left behind still kill and maim in Laos",
+      "locator": "Paragraphs beginning “The U.S. Defense Department estimates as …”; “According to the Defense Department's estimates …”; “Channapha Khamvongsa is a Laos American …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War",
+      "title": "Wikipedia (en): Laotian Civil War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plain_of_Jars",
+      "title": "Wikipedia (en): Plain of Jars",
+      "locator": "Present day"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [103.18, 19.45],
+      "name": {
+        "de": "Ebene der Tonkrüge, Laos",
+        "en": "Plain of Jars, Laos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:laos",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Durch Laos führt der Nachschub der Nordvietnamesen, und im Land kämpfen Kommunisten gegen den König. Die CIA bewaffnet Kämpfer der Hmong. US-Flugzeuge werfen bis zu zwei Millionen Tonnen Bomben ab. Viele nennen es den „geheimen Krieg“. 20 bis 30 Prozent der Bomben explodierten nicht. Mehr als 20.000 Menschen wurden seit Kriegsende getötet oder verletzt, Bauern auf dem Feld und spielende Kinder. Nach dem Sieg der Kommunisten fliehen Hunderttausende, viele Hmong bis nach Amerika.",
+        "en": "The North Vietnamese supply line runs through Laos, and in the country communists fight against the king. The CIA arms fighters of the Hmong. US planes drop up to two million tons of bombs. Many call it the “secret war”. 20 to 30 percent of the bombs did not explode. More than 20,000 people have been killed or maimed since the end of the war, farmers in their fields and children at play. After the victory of the communists hundreds of thousands flee, many Hmong as far as America."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "BLU-26 cluster sub-munition.JPG",
+        "caption": {
+          "de": "Eine kleine Bombe, die nicht explodiert ist, in Laos, 2012",
+          "en": "A small bomb that did not explode, in Laos, 2012"
+        },
+        "credit": "Seabifar",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "casualties",
+        "best": 20000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Durch Blindgänger seit Kriegsende getötet oder verletzt, mehr als 20.000.",
+          "en": "Killed or maimed by unexploded bombs since the end of the war, more than 20,000."
+        }
+      }
+    ]
+  }
+}

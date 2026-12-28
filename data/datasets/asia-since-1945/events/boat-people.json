@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:boat-people",
+  "kind": "event.society",
+  "title": {
+    "de": "Mit dem Boot übers Meer",
+    "en": "By boat across the sea"
+  },
+  "summary": {
+    "de": "Hunderttausende fliehen in überladenen Kähnen aus Vietnam. Viele ertrinken oder fallen Piraten in die Hände.",
+    "en": "Hundreds of thousands flee Vietnam in overcrowded boats. Many drown or fall into the hands of pirates."
+  },
+  "time": {
+    "start": "1975",
+    "end": "1995"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6449297",
+    "wikipedia": {
+      "en": "Vietnamese boat people",
+      "de": "Boatpeople"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/southeast-asia-history/boat-people",
+      "title": "Encyclopedia.com: Boat People",
+      "locator": "Paragraph beginning “With the images of Vietnam still …”"
+    },
+    {
+      "url": "https://countrystudies.us/vietnam/37.htm",
+      "title": "Library of Congress, Country Studies: Vietnam",
+      "locator": "Paragraph beginning “The Hoa, or ethnic Chinese, are …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vietnamese_boat_people",
+      "title": "Wikipedia (en): Vietnamese boat people",
+      "locator": "Introduction; Exodus in 1978–1979"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [107.08, 10.34],
+      "name": {
+        "de": "Vung Tau, Vietnam",
+        "en": "Vung Tau, Vietnam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:vietnamese",
+        "role": "victim"
+      },
+      {
+        "actor": "state:vietnam",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zuerst gehen Menschen, die für den Süden gearbeitet haben. Dann nimmt der Staat Händlern ihren Besitz, vor allem Familien chinesischer Herkunft, und China und Vietnam verfeinden sich. 1978 und 1979 wagen sich immer mehr in kleinen Booten hinaus. Nachbarländer schleppen manche wieder aufs Meer. Fast 800.000 Menschen erreichen einen Hafen. Nach Schätzung der UN starben 200.000 bis 250.000 auf See. Die meisten finden in den USA, Kanada, Australien, Frankreich, Italien, Deutschland oder Großbritannien ein neues Zuhause.",
+        "en": "First those go who worked for the South. Then the state takes the property of traders, above all of families of Chinese origin, and China and Vietnam become enemies. In 1978 and 1979 more and more people venture out in small boats. Some neighbouring countries push them back to sea. Almost 800,000 people reach a port. The UN refugee agency estimates that 200,000 to 250,000 died at sea. Most find a new home in the USA, Canada, Australia, France, Italy, Germany or Britain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "35 Vietnamese boat people 2.JPEG",
+        "caption": {
+          "de": "35 Flüchtlinge aus Vietnam warten darauf, dass ein Schiff der US-Marine sie aufnimmt, 1984",
+          "en": "35 refugees from Vietnam wait to be taken aboard a US Navy ship, 1984"
+        },
+        "credit": "PH2 Phil Eggman",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200000,
+        "high": 250000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzung des UN-Flüchtlingswerks, andere halten sie für zu hoch.",
+          "en": "Estimate of the UN refugee agency, others consider it too high."
+        }
+      }
+    ]
+  }
+}

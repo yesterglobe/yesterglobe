@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:iran-green-movement",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Wo ist meine Stimme?",
+    "en": "Where is my vote?"
+  },
+  "summary": {
+    "de": "Nach einer umstrittenen Wahl strömen Hunderttausende auf die Straßen von Teheran. Ein Handyvideo einer Sterbenden geht um die Welt.",
+    "en": "After a disputed election hundreds of thousands pour onto the streets of Tehran. A phone video of a dying woman goes around the world."
+  },
+  "time": {
+    "start": "2009-06-13",
+    "end": "2010-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q854206",
+    "wikipedia": {
+      "en": "2009 Iranian presidential election protests",
+      "de": "Proteste nach der iranischen Präsidentschaftswahl 2009"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/wgbh/pages/frontline/tehranbureau/2010/10/iran-primer-the-green-movement.html",
+      "title": "PBS: Iran Primer: The Green Movement - Tehran Bureau | FRONTLINE",
+      "locator": "Paragraphs beginning “The day after the June 12 …”; “On June 18, Khamenei delivered a …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2009/06/23/iran-violent-crackdown-protesters-widens",
+      "title": "Human Rights Watch: Iran: Violent Crackdown on Protesters Widens",
+      "locator": "Paragraph beginning “At least 10 people died in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2009_Iranian_presidential_election_protests",
+      "title": "Wikipedia (en): 2009 Iranian presidential election protests",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [51.338, 35.7],
+      "name": {
+        "de": "Asadi-Platz, Teheran",
+        "en": "Azadi Square, Tehran"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:iranians",
+        "role": "participant"
+      },
+      {
+        "actor": "state:islamic-republic-of-iran",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 12. Juni 2009 wählt der Iran einen Präsidenten. Schon am nächsten Tag protestieren Hunderttausende, weil sie das Ergebnis für gefälscht halten. Ihre Farbe ist Grün. Der Oberste Führer Ali Khamenei erklärt die Wahl für gültig. Milizen prügeln auf die Menge ein, Scharfschützen schießen, Tausende werden festgenommen. Am 20. Juni trifft eine Kugel Neda Agha-Soltan, 26 Jahre alt. Ihr Tod wird gefilmt und auf YouTube gezeigt. Nach Monaten hat der Staat die Bewegung erstickt.",
+        "en": "On 12 June 2009 Iran elects a president. The very next day hundreds of thousands protest because they believe the result is rigged. Their colour is green. The Supreme Leader Ali Khamenei declares the election valid. Militias beat the crowds, snipers shoot, and thousands are arrested. On 20 June a bullet hits Neda Agha-Soltan, aged 26. Her death is filmed and shown on YouTube. After months the state has smothered the movement."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "3rd Day - The Green Protest Rally.jpg",
+        "caption": {
+          "de": "Demonstration in Teheran, 15. Juni 2009",
+          "en": "Demonstration in Tehran, 15 June 2009"
+        },
+        "credit": "Hamed Saber",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 36,
+        "high": 72,
+        "confidence": "disputed",
+        "note": {
+          "de": "Der Staat bestätigt 36 Tote, die Opposition nennt mindestens 72.",
+          "en": "The state confirms 36 dead; the opposition gives at least 72."
+        }
+      }
+    ]
+  }
+}

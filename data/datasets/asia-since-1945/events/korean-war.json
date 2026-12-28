@@ -1,0 +1,120 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:korean-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Koreakrieg",
+    "en": "The Korean War"
+  },
+  "summary": {
+    "de": "Nordkorea greift den Süden an, dann greifen die USA und China ein. Millionen sterben, und am Ende steht die Front fast am alten Platz.",
+    "en": "North Korea attacks the South, then the USA and China intervene. Millions die, and in the end the front is almost where it began."
+  },
+  "time": {
+    "start": "1950-06-25",
+    "end": "1953-07-27"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q8663",
+    "wikipedia": {
+      "en": "Korean War",
+      "de": "Koreakrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/north-korea/15.htm",
+      "title": "Library of Congress, Country Studies: North Korea",
+      "locator": "Paragraphs beginning “Beginning on June 25, 1950, North …”; “By the time the armistice was …”"
+    },
+    {
+      "url": "https://countrystudies.us/south-korea/10.htm",
+      "title": "Library of Congress, Country Studies: South Korea",
+      "locator": "Paragraph beginning “The only unforeseen event complicating North …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/korean-history/korean-war",
+      "title": "Encyclopedia.com: Korean War",
+      "locator": "Paragraph beginning “After MacArthur's dismissal, Ridgway took his …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Korean_War",
+      "title": "Wikipedia (en): Korean War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.98, 37.57],
+      "name": {
+        "de": "Seoul",
+        "en": "Seoul"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:north-korea",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "state:south-korea",
+        "role": "defender"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 25. Juni 1950 rücken nordkoreanische Truppen über den 38. Breitengrad vor. Drei Tage später sind sie in Seoul. Die UN rufen zur Hilfe auf, die USA führen die Truppen an. Sie drängen den Norden fast bis an die chinesische Grenze zurück, da schickt China Hunderttausende Soldaten. Seoul wechselt viermal den Besitzer. Amerikanische Bomber lassen im Norden kaum ein modernes Gebäude stehen. Etwa eine Million Soldaten und 1,5 bis 3 Millionen Zivilisten sterben. Einen Friedensvertrag gibt es bis heute nicht.",
+        "en": "On the morning of 25 June 1950 North Korean troops advance across the 38th parallel. Three days later they are in Seoul. The UN calls for help, and the USA leads the troops. They push the North back almost to the Chinese border, and then China sends hundreds of thousands of soldiers. Seoul changes hands four times. American bombers leave hardly a modern building standing in the North. About a million soldiers and 1.5 to 3 million civilians die. To this day there is no peace treaty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Korean War bombing Wonsan.jpg",
+        "caption": {
+          "de": "Bomben der US-Luftwaffe auf den Hafen von Wonsan, um 1951",
+          "en": "Bombs of the US Air Force on the port of Wonsan, around 1951"
+        },
+        "credit": "USAF (photo 306-PS-51(10303))",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Chosin.jpg",
+        "caption": {
+          "de": "US-Soldaten auf dem Rückzug vom Changjin-Stausee, Winter 1950",
+          "en": "US soldiers on the retreat from the Chosin Reservoir, winter 1950"
+        },
+        "credit": "Photo by Corporal Peter McDonald, USMC",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2500000,
+        "high": 4000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 1 Million Soldaten und 1,5 bis 3 Millionen Zivilisten.",
+          "en": "About 1 million soldiers and 1.5 to 3 million civilians."
+        }
+      }
+    ]
+  }
+}

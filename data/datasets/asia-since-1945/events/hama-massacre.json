@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:hama-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Hama",
+    "en": "The Hama massacre"
+  },
+  "summary": {
+    "de": "In einer syrischen Stadt gibt es einen Aufstand. Hafiz al-Assad lässt sie wochenlang beschießen und ganze Viertel einebnen.",
+    "en": "There is an uprising in a Syrian city. Hafez al-Assad has it shelled for weeks and whole quarters flattened."
+  },
+  "time": {
+    "start": "1982-02-02",
+    "end": "1982-02-28"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q730878",
+    "wikipedia": {
+      "en": "1982 Hama massacre",
+      "de": "Massaker von Hama"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.amnesty.org/en/latest/news/2012/02/syria-years-hama-survivors-recount-horror/",
+      "title": "Amnesty International: Syria: 30 years on, Hama survivors recount the horror",
+      "locator": "Paragraph beginning “The Syrian military assault on Homs …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1982_Hama_massacre",
+      "title": "Wikipedia (en): 1982 Hama massacre",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.75, 35.13],
+      "name": {
+        "de": "Hama",
+        "en": "Hama"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syria",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:syrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Jahren kämpft die Muslimbruderschaft mit Anschlägen gegen Präsident Hafiz al-Assad. In der Nacht des 2. Februar 1982 überfällt sie in Hama Soldaten. Assad schickt Tausende Mann, sein Bruder Rifaat führt sie. Panzer walzen ein ganzes Viertel der Altstadt nieder. Danach gehen Trupps zwei Wochen lang von Haus zu Haus. In einer Moschee töten sie etwa 60 Männer. Mindestens 10.000 Menschen sterben, vielleicht 40.000. Auch danach leben die Überlebenden in Angst.",
+        "en": "For years the Muslim Brotherhood has fought President Hafez al-Assad with attacks. On the night of 2 February 1982 it ambushes soldiers in Hama. Assad sends thousands of men, led by his brother Rifaat. Tanks flatten a whole quarter of the old town. Then squads go from house to house for two weeks. In one mosque they kill some 60 men. At least 10,000 people die, perhaps 40,000. Even afterwards the survivors live in fear."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hafez Assad rifaat Assad.jpg.webp",
+        "caption": {
+          "de": "Hafiz al-Assad und sein Bruder Rifaat, 1984",
+          "en": "Hafez al-Assad and his brother Rifaat, 1984"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 10000,
+        "high": 40000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

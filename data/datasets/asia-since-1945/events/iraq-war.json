@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:iraq-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg wegen Waffen, die es nicht gab",
+    "en": "A war over weapons that did not exist"
+  },
+  "summary": {
+    "de": "Die USA und Großbritannien marschieren in den Irak ein. Sie stürzen einen Diktator und lösen Jahre des Tötens aus.",
+    "en": "The USA and Britain invade Iraq. They topple a dictator and set off years of killing."
+  },
+  "time": {
+    "start": "2003-03-20",
+    "end": "2011-12-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q545449",
+    "wikipedia": {
+      "en": "Iraq War",
+      "de": "Irakkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/world/a-timeline-of-the-iraq-war",
+      "title": "PBS: A timeline of the Iraq War",
+      "locator": "Paragraphs beginning “The Bush administration concedes its prewar …”; “In the years since, there have …”; “U.S., British, and other coalition forces …”; “In March 2003, U.S. forces invaded …”"
+    },
+    {
+      "url": "https://www.cfr.org/articles/iraq-war-2",
+      "title": "Council on Foreign Relations: The Iraq War",
+      "locator": "Paragraph beginning “Al-Qaeda in Iraq (AQI) mounts a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iraq_War",
+      "title": "Wikipedia (en): Iraq War",
+      "locator": "2003 - Invasion; Introduction; 2011: US withdrawal; Criticism"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.412, 33.314],
+      "name": {
+        "de": "Firdos-Platz, Bagdad",
+        "en": "Firdos Square, Baghdad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:iraq-republic",
+        "role": "defender"
+      },
+      {
+        "actor": "people:iraqis",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Regierung der USA behauptet, Saddam Hussein habe Massenvernichtungswaffen. Am 20. März 2003 beginnt der Einmarsch, nach drei Wochen stürzt in Bagdad die Statue des Diktators. Die Waffen findet niemand. „Wir lagen fast alle falsch“, sagt der Chef der Suche. Die Besatzer haben den Frieden schlecht geplant. Aufständische zünden Bomben, Sunniten und Schiiten töten einander. Saddam Hussein wird 2006 gehängt. Ende 2011 ziehen die letzten amerikanischen Truppen ab. Mehr als 100.000 Zivilisten sind tot.",
+        "en": "The US government claims that Saddam Hussein has weapons of mass destruction. On 20 March 2003 the invasion begins, and after three weeks the dictator’s statue falls in Baghdad. Nobody finds the weapons. “We were almost all wrong,” says the head of the search. The occupiers have planned badly for the peace. Insurgents set off bombs, and Sunnis and Shiites kill each other. Saddam Hussein is hanged in 2006. At the end of 2011 the last American troops leave. More than 100,000 civilians are dead."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Car bomb in Iraq.jpg",
+        "caption": {
+          "de": "Nach einer Autobombe im Irak, April 2005",
+          "en": "After a car bomb in Iraq, April 2005"
+        },
+        "credit": "SPC Ronald Shaw Jr., U.S. Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Gate closing Iraq-Kuwait border.jpg",
+        "caption": {
+          "de": "Soldaten schließen das Grenztor hinter der letzten US-Kolonne, 18. Dezember 2011",
+          "en": "Soldiers close the border gate behind the last US convoy, 18 December 2011"
+        },
+        "credit": "Corporal Jordan Johnson, United States Army",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 150000,
+        "high": 1000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Alle Toten. Die Studien gehen sehr weit auseinander.",
+          "en": "All deaths. The studies differ very widely."
+        }
+      }
+    ]
+  }
+}

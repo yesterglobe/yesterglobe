@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:exodus-from-karabakh",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Alle Armenier verlassen Bergkarabach",
+    "en": "All Armenians leave Nagorno-Karabakh"
+  },
+  "summary": {
+    "de": "Neun Monate lang sperrt Aserbaidschan die einzige Straße. Nach einem Angriff fliehen in einer Woche 100.000 Menschen.",
+    "en": "For nine months Azerbaijan blocks the only road. After an attack 100,000 people flee within a week."
+  },
+  "time": {
+    "start": "2023-09-19",
+    "end": "2023-10-03"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q122839698",
+    "wikipedia": {
+      "en": "Expulsion of Nagorno-Karabakh Armenians"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2023/10/17/driven-fear-nagorno-karabakh",
+      "title": "Human Rights Watch: Driven by Fear from Nagorno-Karabakh",
+      "locator": "Paragraphs beginning “In September this year, Azerbaijan regained …”; “Agnessa and her 18-year-old sister, Amanda …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2023/10/1141782",
+      "title": "UN News: UN Karabakh mission told ‘sudden’ exodus means as few as 50 ethnic Armenians may remain",
+      "locator": "Paragraph beginning “As few as 50 to 1,000 …”"
+    },
+    {
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+      "title": "Council on Foreign Relations: Tensions Between Armenia and Azerbaijan | Global Conflict Tracker",
+      "locator": "Paragraph beginning “Azerbaijan’s September 2023 offensive ended the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+      "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+      "locator": "Introduction; Blockade and capture of the region by Azerbaijan; Timeline"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [46.3, 39.6],
+      "name": {
+        "de": "Latschin-Korridor",
+        "en": "Lachin corridor"
+      },
+      "radiusKm": 70
+    },
+    "parties": [
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:azerbaijan",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Dezember 2022 kommt kaum noch etwas nach Bergkarabach. Medizin und Benzin gehen aus, Brot gibt es nur noch eines am Tag für jede Familie. Am 19. September 2023 greift Aserbaidschan an, nach einem Tag geben die Armenier auf. Als die Straße sich öffnet, packen fast alle ihre Sachen: 100.400 Menschen, 99 von hundert. Die Autos stauen sich tagelang bis Armenien. Manche sterben unterwegs. Einer UNO-Mission sagt man danach, es seien nur noch 50 bis 1.000 Armenier da. 2025 unterschreiben beide Staaten den Entwurf für einen Friedensvertrag.",
+        "en": "Since December 2022 hardly anything has reached Nagorno-Karabakh. Medicine and petrol run out, and there is only one loaf of bread a day for each family. On 19 September 2023 Azerbaijan attacks, and after a day the Armenians give up. When the road opens, almost everyone packs: 100,400 people, 99 out of a hundred. The cars queue for days all the way to Armenia. Some die on the way. A UN mission is told afterwards that only 50 to 1,000 Armenians are left. In 2025 the two states initial a draft peace treaty."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ethnic Armenians of Nagorno-Karabakh seeking refuge due to attacks by Azerbaijani armed forces.png",
+        "caption": {
+          "de": "Menschen aus Bergkarabach suchen Schutz bei russischen Soldaten, 20. September 2023. Bild des russischen Verteidigungsministeriums",
+          "en": "People from Nagorno-Karabakh seek refuge with Russian soldiers, 20 September 2023. Picture by Russia’s defence ministry"
+        },
+        "credit": "Ministry of Defence of the Russian Federation",
+        "license": "CC BY 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 100400,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

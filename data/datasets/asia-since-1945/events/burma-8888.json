@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:burma-8888",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand vom 8.8.88",
+    "en": "The uprising of 8/8/88"
+  },
+  "summary": {
+    "de": "In ganz Burma gehen Studenten, Mönche und Beamte auf die Straße. Die Armee schießt auf sie und tötet Tausende.",
+    "en": "All over Burma students, monks and civil servants take to the streets. The army fires on them and kills thousands."
+  },
+  "time": {
+    "start": "1988-08-08",
+    "end": "1988-09-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q274365",
+    "wikipedia": {
+      "en": "8888 Uprising",
+      "de": "8888 Uprising"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2013/08/06/burma-justice-1988-massacres",
+      "title": "Human Rights Watch: Burma: Justice for 1988 Massacres",
+      "locator": "Paragraphs beginning “On August 10, soldiers deliberately fired …”; “The military launched a coup on …”; “The 1988 protests and crackdown were …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/southeast-asia-history-biographies/aung-san-suu-kyi",
+      "title": "Encyclopedia.com: Aung San Suu Kyi",
+      "locator": "Paragraph beginning “After her mother suffered a stroke …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/8888_Uprising",
+      "title": "Wikipedia (en): 8888 Uprising",
+      "locator": "Early democracy protests; Introduction; 13–31 August; SLORC coup and crackdown; 1985 and 1987 demonetisation crises"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [96.159, 16.774],
+      "name": {
+        "de": "Rangun",
+        "en": "Rangoon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:myanmar",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:bamar",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es beginnt im März mit einem Streit in einem Teehaus, die Polizei tötet einen Studenten. Viele Geldscheine sind über Nacht wertlos geworden, der Zorn wächst. Am 8. August 1988 streikt das ganze Land. Soldaten schießen, sogar auf Ärzte und Schwestern vor dem Krankenhaus. Ende August spricht Aung San Suu Kyi vor Hunderttausenden. Sie war eigentlich nur gekommen, um ihre kranke Mutter zu pflegen. Am 18. September übernimmt eine neue Junta die Macht und lässt wieder schießen. Tausende sterben, Studenten fliehen in den Dschungel.",
+        "en": "It begins in March with a quarrel in a tea shop, and the police kill a student. Many banknotes have become worthless overnight, and the anger grows. On 8 August 1988 the whole country goes on strike. Soldiers fire, even at doctors and nurses in front of the hospital. At the end of August Aung San Suu Kyi speaks to hundreds of thousands. She had really only come to nurse her sick mother. On 18 September a new junta takes power and orders the shooting to begin again. Thousands die, and students flee into the jungle."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 350,
+        "high": 10000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Behörden nannten rund 350 Tote, andere Schätzungen reichen von 3.000 bis 10.000.",
+          "en": "The authorities gave about 350 dead, other estimates range from 3,000 to 10,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "8888s-Strike.JPG",
+        "caption": {
+          "de": "Demonstration zum 19. Jahrestag des Aufstands",
+          "en": "Demonstration on the 19th anniversary of the uprising"
+        },
+        "credit": "Kwantonge",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

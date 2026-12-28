@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:three-gorges",
+  "kind": "event.culture.building",
+  "title": {
+    "de": "Der Drei-Schluchten-Damm",
+    "en": "The Three Gorges Dam"
+  },
+  "summary": {
+    "de": "Das größte Kraftwerk der Welt staut den Jangtse. Mehr als eine Million Menschen verlieren ihre Heimat im Wasser.",
+    "en": "The largest power station in the world dams the Yangtze. More than a million people lose their homes to the water."
+  },
+  "time": "2006",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12514",
+    "wikipedia": {
+      "en": "Three Gorges Dam",
+      "de": "Drei-Schluchten-Talsperre"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/three-gorges-dam-china-38879/",
+      "title": "NASA: Three Gorges Dam, China",
+      "locator": "Paragraph beginning “A new reservoir is filling in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+      "title": "Wikipedia (en): Three Gorges Dam",
+      "locator": "History; Floods, agriculture, industry; Introduction; Wildlife"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [111.003, 30.823],
+      "name": {
+        "de": "Sandouping, Hubei",
+        "en": "Sandouping, Hubei"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Jangtse hat immer wieder Zehntausende ertränkt. Eine Mauer von 185 Metern Höhe und über zwei Kilometern Breite soll ihn zähmen und Strom liefern, so viel wie kein anderes Kraftwerk. 2006 steht sie. Dahinter füllt sich ein See von über 600 Kilometern Länge. 1,13 bis 1,4 Millionen Menschen müssen umziehen, Städte und Tempel versinken. Hänge rutschen ab, Fische verlieren ihren Weg. Der Damm spart viel Kohle. Der Plan war umstritten: 1992 stimmte ein Drittel des Volkskongresses nicht zu.",
+        "en": "Again and again the Yangtze has drowned tens of thousands. A wall 185 metres high and more than two kilometres wide is to tame it and supply more electricity than any other power station. In 2006 it stands. Behind it fills a lake more than 600 kilometres long. 1.13 to 1.4 million people have to move, and towns and temples sink. Slopes slide, and fish lose their way. The dam saves a lot of coal. The plan was disputed: in 1992 a third of the People’s Congress did not vote for it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ThreeGorgesDam-China2009.jpg",
+        "caption": {
+          "de": "Der Drei-Schluchten-Damm, 2009",
+          "en": "The Three Gorges Dam, 2009"
+        },
+        "credit": "Source file : Le Grand Portage Derivative work: Rehman",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 1130000,
+        "high": 1400000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Umgesiedelt.",
+          "en": "Resettled."
+        }
+      }
+    ]
+  }
+}

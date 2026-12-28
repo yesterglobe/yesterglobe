@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:minamata",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Krankheit von Minamata",
+    "en": "The disease of Minamata"
+  },
+  "summary": {
+    "de": "Eine Fabrik leitet Quecksilber ins Meer. Wer den Fisch isst, wird krank. Das Werk weiß es und schweigt.",
+    "en": "A factory discharges mercury into the sea. Those who eat the fish fall ill. The plant knows and keeps silent."
+  },
+  "time": "1956-05-01",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q338857",
+    "wikipedia": {
+      "en": "Minamata disease",
+      "de": "Minamata-Krankheit"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/images/i00051/minamata-homage-to-w-eugene-smith.html",
+      "title": "Nippon.com: Minamata: Homage to W. Eugene Smith",
+      "locator": "Paragraphs beginning “Minamata disease was first identified in …”; “Just over 2,000 (Chisso) Minamata disease …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Minamata_disease",
+      "title": "Wikipedia (en): Minamata disease",
+      "locator": "1956–1959; Introduction; See also"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [130.4, 32.21],
+      "name": {
+        "de": "Minamata, Kyushu",
+        "en": "Minamata, Kyushu"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:japan-since-1947",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zuerst torkeln die Katzen. Dann können Kinder nicht mehr gehen und sprechen. Am 1. Mai 1956 meldet ein Krankenhaus eine unbekannte Krankheit der Nerven. Die Ursache ist Quecksilber aus dem Chemiewerk Chisso, es steckt in Fischen und Muscheln. Forscher der Firma finden das heraus, doch sie vertuscht es und leitet weiter ein. Erst 1968 erkennt der Staat ihre Schuld an. Mehr als 17.000 Menschen beantragten die Anerkennung als Opfer, gut 2.000 bekamen sie. Ein Abkommen der UN gegen Quecksilber trägt heute den Namen der Stadt.",
+        "en": "First the cats stagger. Then children can no longer walk or speak. On 1 May 1956 a hospital reports an unknown disease of the nerves. The cause is mercury from the Chisso chemical plant, and it is in fish and shellfish. Researchers of the company find this out, but it covers it up and goes on discharging. Only in 1968 does the state acknowledge its guilt. More than 17,000 people applied to be recognised as victims, and just over 2,000 were. A UN convention against mercury now bears the name of the city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Minamata memorial (1).jpg",
+        "caption": {
+          "de": "Denkmal für die Kranken und Toten in Minamata",
+          "en": "Memorial to the sick and the dead in Minamata"
+        },
+        "credit": "Bobo12345 at English Wikipedia",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2000,
+        "high": 17000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Gut 2.000 anerkannt, mehr als 17.000 Anträge.",
+          "en": "Just over 2,000 recognised, more than 17,000 applications."
+        }
+      }
+    ]
+  }
+}

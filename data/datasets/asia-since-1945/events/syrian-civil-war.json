@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:syrian-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Syrien zerbricht",
+    "en": "Syria falls apart"
+  },
+  "summary": {
+    "de": "Jugendliche schreiben einen Satz an eine Schulwand. Weil der Staat sie foltert, beginnt ein Aufstand und dann ein Krieg.",
+    "en": "Teenagers write a sentence on a school wall. Because the state tortures them, an uprising begins and then a war."
+  },
+  "time": {
+    "start": "2011-03-15",
+    "end": "2024-12-08"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q178810",
+    "wikipedia": {
+      "en": "Syrian civil war",
+      "de": "Syrischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2011/06/01/weve-never-seen-such-horror/crimes-against-humanity-syrian-security-forces",
+      "title": "Human Rights Watch: “We’ve Never Seen Such Horror”: Crimes against Humanity by Syrian Security Forces",
+      "locator": "Paragraph beginning “The Daraa protests, which eventually spread …”"
+    },
+    {
+      "url": "https://www.cfr.org/articles/syrias-civil-war",
+      "title": "Council on Foreign Relations: Syria’s Civil War: The Descent Into Horror",
+      "locator": "Paragraphs beginning “The country’s protracted civil war saw …”; “Islamic State militants pose for a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Syrian_civil_war",
+      "title": "Wikipedia (en): Syrian civil war",
+      "locator": "Casualties"
+    },
+    {
+      "url": "https://news.un.org/en/story/2021/09/1101162",
+      "title": "UN News: Syria: 10 years of war has left at least 350,000 dead",
+      "locator": "Paragraph beginning “A decade of war in Syria …”"
+    },
+    {
+      "url": "https://www.pbs.org/wgbh/frontline/article/syrian-uprising-war-assad-fall-aftermath-15-years/",
+      "title": "PBS: 15 Years Later: Syria’s Uprising, War and Aftermath | FRONTLINE | PBS | Official Site | Documentary Series",
+      "locator": "Paragraph beginning “Fifteen years ago, pro-democracy uprisings were …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.106, 32.625],
+      "name": {
+        "de": "Omari-Moschee, Daraa",
+        "en": "Omari Mosque, Daraa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syria",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:syrians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:islamic-republic-of-iran",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Daraa nimmt die Polizei 15 Jungen fest, die Parolen gegen Baschar al-Assad an eine Wand geschrieben haben sollen. Sie werden gefoltert. Am 18. März 2011 verlangen Tausende ihre Freilassung, Soldaten schießen. Der Protest erfasst das ganze Land, dann greifen auch Gegner zu den Waffen. Der Iran, Russland, die Türkei und die USA mischen sich ein, und der „Islamische Staat“ erobert den Osten. Fast 14 Millionen Menschen müssen fliehen, mehr als die Hälfte des Landes. Hunderttausende sterben.",
+        "en": "In Daraa the police arrest 15 boys who are said to have written slogans against Bashar al-Assad on a wall. They are tortured. On 18 March 2011 thousands demand their release, and soldiers shoot. The protest spreads to the whole country, and then opponents take up arms too. Iran, Russia, Turkey and the USA interfere, and the “Islamic State” conquers the east. Nearly 14 million people have to flee, more than half of the country. Hundreds of thousands die."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 350209,
+        "high": 656000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die UNO kennt 350.209 Tote mit Namen bis 2021 und hält das für zu wenig. Andere zählen über 600.000.",
+          "en": "The UN has the names of 350,209 dead up to 2021 and considers this too low. Others count more than 600,000."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 14000000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bab Dreeb Demonstration, Homs.jpg",
+        "caption": {
+          "de": "Demonstration gegen die Regierung in Homs, Februar 2012",
+          "en": "Protest against the government in Homs, February 2012"
+        },
+        "credit": "Bo yaser",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Destroyed neighborhood in Raqqa.png",
+        "caption": {
+          "de": "Zerstörte Häuser in Raqqa, August 2017",
+          "en": "Destroyed houses in Raqqa, August 2017"
+        },
+        "credit": "Mahmoud Bali (VOA)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

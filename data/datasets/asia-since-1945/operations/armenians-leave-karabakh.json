@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:armenians-leave-karabakh",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Armenier verlassen Bergkarabach",
+    "en": "The Armenians leave Nagorno-Karabakh"
+  },
+  "summary": {
+    "de": "Auf der einzigen Straße nach Armenien stauen sich Autos, Lastwagen und Busse. In wenigen Tagen ist das Land fast leer.",
+    "en": "On the only road to Armenia cars, trucks and buses are jammed. In a few days the land is almost empty."
+  },
+  "time": {
+    "start": "2023-09-24",
+    "end": "2023-09-30"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+      "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+      "locator": "Timeline; Armenian support"
+    },
+    {
+      "url": "https://www.hrw.org/news/2023/10/17/driven-fear-nagorno-karabakh",
+      "title": "Human Rights Watch: Driven by Fear from Nagorno-Karabakh",
+      "locator": "Paragraphs beginning “In September this year, Azerbaijan regained …”; “Agnessa and her 18-year-old sister, Amanda …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:armenians",
+      "means": "person",
+      "path": [
+        {
+          "t": "2023-09-24",
+          "at": [46.75, 39.82],
+          "place": "Stepanakert",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+              "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+              "locator": "Timeline; Armenian support"
+            }
+          ]
+        },
+        {
+          "t": "2023-09-26",
+          "at": [46.55, 39.64],
+          "place": "Latschin-Korridor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+              "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+              "locator": "Timeline; Armenian support"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2023-09-27",
+          "at": [46.5, 39.56],
+          "place": "Kornidsor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+              "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+              "locator": "Timeline; Armenian support"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2023-09-28",
+          "at": [46.34, 39.51],
+          "place": "Goris",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Expulsion_of_Nagorno-Karabakh_Armenians",
+              "title": "Wikipedia (en): Expulsion of Nagorno-Karabakh Armenians",
+              "locator": "Timeline; Armenian support"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:exodus-from-karabakh"
+      }
+    ]
+  }
+}

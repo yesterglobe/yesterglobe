@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:korean-air-007",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ein Jäger schießt ein Passagierflugzeug ab",
+    "en": "A fighter shoots down an airliner"
+  },
+  "summary": {
+    "de": "Eine koreanische Maschine kommt vom Kurs ab und fliegt über Sachalin. Die Sowjets halten sie für einen Spion.",
+    "en": "A Korean plane strays off course and flies over Sakhalin. The Soviets take it for a spy."
+  },
+  "time": "1983-09-01",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q18180",
+    "wikipedia": {
+      "en": "Korean Air Lines Flight 007",
+      "de": "Korean-Air-Lines-Flug 007"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d84",
+      "title": "Office of the Historian, U.S. Department of State: Historical Documents - Office of the Historian",
+      "locator": "Paragraph beginning “On September 1, 1983, a Soviet …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Korean_Air_Lines_Flight_007",
+      "title": "Wikipedia (en): Korean Air Lines Flight 007",
+      "locator": "Introduction; Flight deviation from assigned route; Shoot-down"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [141.4, 46.45],
+      "name": {
+        "de": "Bei der Insel Moneron, Sachalin",
+        "en": "Near Moneron Island, Sakhalin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:south-korea",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Flug 007 ist auf dem Weg von New York nach Seoul. Wohl weil der Autopilot falsch eingestellt ist, fliegt die Boeing immer weiter nach Westen, über Kamtschatka und Sachalin, ohne dass die Besatzung es merkt. Die sowjetische Luftabwehr glaubt an ein Spionageflugzeug. Am 1. September 1983 schießt ein Jäger zwei Raketen ab. Alle 269 Menschen sterben. Moskau leugnet zuerst und hält die Flugschreiber bis 1992 geheim. Präsident Reagan verspricht darauf, dass bald alle Welt das Navigationssystem GPS nutzen darf.",
+        "en": "Flight 007 is on its way from New York to Seoul. Probably because the autopilot is set wrongly, the Boeing flies farther and farther west, over Kamchatka and Sakhalin, without the crew noticing. The Soviet air defence believes it is a spy plane. On 1 September 1983 a fighter fires two missiles. All 269 people die. Moscow denies it at first and keeps the flight recorders secret until 1992. President Reagan then promises that the whole world will soon be allowed to use the navigation system GPS."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KAL 007 protests.jpg",
+        "caption": {
+          "de": "Protest in der Nähe des Weißen Hauses, 2. September 1983",
+          "en": "Protest near the White House, 2 September 1983"
+        },
+        "credit": "unknown author",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "KAL Monument.jpg",
+        "caption": {
+          "de": "Denkmal für die Toten",
+          "en": "Memorial to the dead"
+        },
+        "credit": "shirokazan",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 269,
+        "confidence": "documented"
+      }
+    ]
+  }
+}

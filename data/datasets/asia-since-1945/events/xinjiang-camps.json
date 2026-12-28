@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:xinjiang-camps",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Lager in Xinjiang",
+    "en": "The camps in Xinjiang"
+  },
+  "summary": {
+    "de": "China sperrt eine Million Uiguren und andere Muslime ohne Urteil ein. Die UN sprechen von möglichen Verbrechen gegen die Menschlichkeit.",
+    "en": "China locks up a million Uyghurs and other Muslims without trial. The UN speaks of possible crimes against humanity."
+  },
+  "time": "2017",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q55506436",
+    "wikipedia": {
+      "en": "Xinjiang re-education camps",
+      "de": "Umerziehungslager in Xinjiang"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2022/08/1125932",
+      "title": "UN News: China responsible for ‘serious human rights violations’ in Xinjiang province: UN human rights report",
+      "locator": "Paragraphs beginning “The report published on Wednesday in …”; “In a strongly-worded assessment at the …”"
+    },
+    {
+      "url": "https://origins.osu.edu/read/xinjiang-autonomy-dystopia",
+      "title": "Origins, Ohio State University: Xinjiang: From Autonomy to Dystopia",
+      "locator": "Paragraphs beginning “By 2019, when the campaign had …”; “In the fall of 2016, the …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2023/08/31/china-unrelenting-crimes-against-humanity-targeting-uyghurs",
+      "title": "Human Rights Watch: China: Unrelenting Crimes Against Humanity Targeting Uyghurs",
+      "locator": "Paragraph beginning “Since the 2022 UN report, Beijing …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Persecution_of_Uyghurs_in_China",
+      "title": "Wikipedia (en): Persecution of Uyghurs in China",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Xinjiang_re-education_camps",
+      "title": "Wikipedia (en): Xinjiang re-education camps",
+      "locator": "Introduction; ICIJ leak"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [75.99, 39.47],
+      "name": {
+        "de": "Kaschgar, Xinjiang",
+        "en": "Kashgar, Xinjiang"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:uyghurs",
+        "role": "victim"
+      },
+      {
+        "actor": "people:kazakhs",
+        "role": "victim"
+      },
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "2014 sterben bei Anschlägen in Ürümqi Dutzende Menschen. Die Regierung antwortet mit einem „harten Schlag“ gegen ein ganzes Volk. Ab 2017 verschwinden Menschen in Lagern hinter Stacheldraht: weil sie beten, einen Bart tragen oder Verwandte im Ausland haben. Entlassene berichten von Folter und Umerziehung. Kameras überwachen die Städte, die Zahl der Geburten bricht ein. Peking spricht von „Berufsschulen“, die 2019 geschlossen worden seien. Viele Menschen kamen danach ins Gefängnis. Mehrere Parlamente nennen es Völkermord, China bestreitet alle Vorwürfe.",
+        "en": "In 2014 dozens of people die in attacks in Ürümqi. The government answers with a “strike hard” campaign against a whole people. From 2017 people disappear into camps behind barbed wire: because they pray, wear a beard or have relatives abroad. Those released report torture and re-education. Cameras watch the cities, and the number of births collapses. Beijing speaks of “vocational schools” that it says were closed in 2019. Many people went to prison afterwards. Several parliaments call it genocide, and China denies all accusations."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mihrigul Tursun.jpg",
+        "caption": {
+          "de": "Mihrigul Tursun, die in einem der Lager war, 4. Dezember 2018",
+          "en": "Mihrigul Tursun, who was held in one of the camps, 4 December 2018"
+        },
+        "credit": "D.A. Peterson/U.S. State dep",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 1000000,
+        "high": 1800000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Ohne Urteil Eingesperrte. Die Schätzungen reichen bis 1,8 Millionen.",
+          "en": "People locked up without trial. Estimates go up to 1.8 million."
+        }
+      }
+    ]
+  }
+}

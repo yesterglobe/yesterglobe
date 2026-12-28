@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:second-intifada",
+  "kind": "event.war",
+  "title": {
+    "de": "Die zweite Intifada",
+    "en": "The Second Intifada"
+  },
+  "summary": {
+    "de": "Der Frieden ist gescheitert. Selbstmordattentäter töten in Bussen und Cafés, Israels Armee rückt in die Städte ein.",
+    "en": "The peace has failed. Suicide bombers kill in buses and cafés, and Israel’s army moves into the cities."
+  },
+  "time": {
+    "start": "2000-09-28",
+    "end": "2005-02-08"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q49106",
+    "wikipedia": {
+      "en": "Second Intifada",
+      "de": "Zweite Intifada"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2002/10/15/erased-moment/suicide-bombing-attacks-against-israeli-civilians",
+      "title": "Human Rights Watch: Erased In A Moment: Suicide Bombing Attacks Against Israeli Civilians",
+      "locator": "Paragraphs beginning “More than 415 Israeli and other …”; “They have become the type of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Intifada",
+      "title": "Wikipedia (en): Second Intifada",
+      "locator": "Introduction; 2002"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.2354, 31.778],
+      "name": {
+        "de": "Tempelberg, Jerusalem",
+        "en": "Temple Mount, Jerusalem"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:palestinians",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:hamas",
+        "role": "participant"
+      },
+      {
+        "actor": "state:israel",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im September 2000 besucht der Politiker Ariel Scharon den Tempelberg, der auch den Muslimen heilig ist. Danach brechen Unruhen aus, die Polizei schießt. Hamas und andere schicken Attentäter in Busse, Cafés und eine Diskothek. An einem Abend im März 2002 sterben 30 Menschen beim Pessachmahl in einem Hotel in Netanja. Israel besetzt darauf die Städte im Westjordanland neu. Bis Anfang 2005 werden etwa 3.000 Palästinenser und 1.000 Israelis getötet, die meisten Israelis sind Zivilisten.",
+        "en": "In September 2000 the politician Ariel Sharon visits the Temple Mount, which is sacred to Muslims too. Riots break out afterwards, and the police shoot. Hamas and others send bombers into buses, cafés and a discotheque. One evening in March 2002, 30 people die at the Passover meal in a hotel in Netanya. Israel then reoccupies the cities of the West Bank. By early 2005 about 3,000 Palestinians and 1,000 Israelis have been killed; most of the Israelis are civilians."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Autobus v Haifě.jpg",
+        "caption": {
+          "de": "Helfer an einem gesprengten Bus in Haifa, 5. März 2003",
+          "en": "Rescuers at a blown-up bus in Haifa, 5 March 2003"
+        },
+        "credit": "B. Železník",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Residents run away during a home demolition in Gaza during the second intifada.jpg",
+        "caption": {
+          "de": "Menschen fliehen, während in Gaza ein Haus zerstört wird, 2001",
+          "en": "People run away while a house is demolished in Gaza, 2001"
+        },
+        "credit": "Khalil Hamra",
+        "license": "CC BY-SA 3.0 igo"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 4000,
+        "high": 4100,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 3.000 Palästinenser, 1.000 Israelis und 64 Ausländer.",
+          "en": "About 3,000 Palestinians, 1,000 Israelis and 64 foreigners."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:beirut-2020",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Explosion im Hafen von Beirut",
+    "en": "The explosion in the port of Beirut"
+  },
+  "summary": {
+    "de": "2.750 Tonnen Chemikalien liegen jahrelang in einer Halle, und viele wissen davon. Dann bricht Feuer aus.",
+    "en": "2,750 tonnes of chemicals lie in a hall for years, and many know about it. Then a fire breaks out."
+  },
+  "time": "2020-08-04",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q98073118",
+    "wikipedia": {
+      "en": "2020 Beirut explosion",
+      "de": "Explosionskatastrophe in Beirut 2020"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast",
+      "title": "Human Rights Watch: “They Killed Us from the Inside”: An Investigation into the August 4 Beirut Blast",
+      "locator": "Paragraphs beginning “Following decades of government mismanagement and …”; “The Beirut port explosion killed 218 …”"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/3-years-after-beirut-port-blast-political-intrigue-foils-prosecutions-and-even-the-death-toll-is-disputed",
+      "title": "PBS: 3 years after Beirut port blast, political intrigue foils prosecutions and even the death toll is disputed",
+      "locator": "Paragraph beginning “BEIRUT (AP) — Three years after …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2020_Beirut_explosion",
+      "title": "Wikipedia (en): 2020 Beirut explosion",
+      "locator": "Introduction; MV Rhosus"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.519, 33.9013],
+      "name": {
+        "de": "Hafen von Beirut",
+        "en": "Port of Beirut"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:lebanese",
+        "role": "victim"
+      },
+      {
+        "actor": "state:lebanon",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "2013 strandet das Schiff „Rhosus“ in Beirut, an Bord 2.750 Tonnen Ammoniumnitrat, ein Stoff für Dünger und Sprengstoff. Man lagert ihn in Halle 12. Zollbeamte bitten in Briefen, ihn fortzuschaffen. Am 4. August 2020 brennt es dort. Die Explosion gehört zu den stärksten der Geschichte ohne Atombombe, man hört sie bis Zypern. 218 Menschen sterben, 7.000 werden verletzt, 300.000 verlieren ihre Wohnung. Die Regierung tritt zurück. Verurteilt ist auch nach Jahren niemand, Politiker behindern die Ermittler.",
+        "en": "In 2013 the ship “Rhosus” is stranded in Beirut with 2,750 tonnes of ammonium nitrate on board, a substance for fertilizer and explosives. It is stored in hall 12. Customs officers write letters asking for it to be taken away. On 4 August 2020 a fire breaks out there. The explosion is one of the largest in history without a nuclear bomb, and it is heard as far away as Cyprus. 218 people die, 7,000 are injured, and 300,000 lose their homes. The government resigns. Even years later nobody has been convicted, and politicians obstruct the investigators."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 218,
+        "confidence": "approximate",
+        "note": {
+          "de": "Eine Gruppe der Angehörigen zählt 236.",
+          "en": "A group of relatives counts 236."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Port of Beirut 15-8-2020 (cropped).jpg",
+        "caption": {
+          "de": "Der Hafen von Beirut elf Tage nach der Explosion",
+          "en": "The port of Beirut eleven days after the explosion"
+        },
+        "credit": "HJP11",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

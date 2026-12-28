@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sabra",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Sabra und Schatila",
+    "en": "The Sabra and Shatila massacre"
+  },
+  "summary": {
+    "de": "Christliche Milizen töten in den Lagern der Palästinenser. Israels Armee hat sie hineingelassen und erhellt die Nacht.",
+    "en": "Christian militias kill in the camps of the Palestinians. Israel’s army has let them in and lights up the night."
+  },
+  "time": {
+    "start": "1982-09-16",
+    "end": "1982-09-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208199",
+    "wikipedia": {
+      "en": "Sabra and Shatila massacre",
+      "de": "Massaker von Sabra und Schatila"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sabra-and-shatila-massacres",
+      "title": "Encyclopedia.com: Sabra and Shatila Massacres",
+      "locator": "Paragraph beginning “Shortly after Israel invaded Lebanon on …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/kahan-commission-1983",
+      "title": "Encyclopedia.com: Kahan Commission (1983)",
+      "locator": "Paragraphs beginning “The Israeli government established the Commission …”; “The commission issued its report on …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sabra_and_Shatila_massacre",
+      "title": "Wikipedia (en): Sabra and Shatila massacre",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.498, 33.862],
+      "name": {
+        "de": "Lager Schatila, Beirut",
+        "en": "Shatila camp, Beirut"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:palestinians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:lebanese",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:israel",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Juni 1982 marschiert Israel im Libanon ein, um die PLO zu vertreiben. Deren Kämpfer ziehen aus Beirut ab, die Familien bleiben zurück. Dann wird der christliche Präsident Baschir Gemayel ermordet. Israels Armee umstellt die Lager Sabra und Schatila und lässt christliche Milizen hinein. Sie töten zwei Tage lang, meist Frauen, Kinder und Alte. Israelische Soldaten schießen Leuchtkugeln in den Himmel. 1.300 bis 3.500 Menschen sterben. 400.000 Israelis demonstrieren. Eine Kommission gibt Minister Ariel Scharon eine persönliche Schuld, er verliert sein Amt.",
+        "en": "In June 1982 Israel invades Lebanon to drive out the PLO. Its fighters leave Beirut, and their families stay behind. Then the Christian president Bashir Gemayel is murdered. Israel’s army surrounds the camps of Sabra and Shatila and lets Christian militias in. They kill for two days, mostly women, children and old men. Israeli soldiers fire flares into the sky. Between 1,300 and 3,500 people die. 400,000 Israelis demonstrate. A commission finds that Minister Ariel Sharon bears personal responsibility, and he loses his post."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "SabraShatilaMemorial.jpg",
+        "caption": {
+          "de": "Gedenkort für die Ermordeten in Sabra, Beirut, 2009",
+          "en": "Memorial to the murdered in Sabra, Beirut, 2009"
+        },
+        "credit": "Bertramz",
+        "license": "CC BY 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1300,
+        "high": 3500,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

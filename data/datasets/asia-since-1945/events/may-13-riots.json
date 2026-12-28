@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:may-13-riots",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der 13. Mai in Kuala Lumpur",
+    "en": "13 May in Kuala Lumpur"
+  },
+  "summary": {
+    "de": "Nach einer Wahl töten sich Malaien und Chinesen in den Straßen. Danach ändert Malaysia seine Regeln.",
+    "en": "After an election Malays and Chinese kill each other in the streets. Afterwards Malaysia changes its rules."
+  },
+  "time": "1969-05-13",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q25077",
+    "wikipedia": {
+      "en": "13 May incident"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/13_May_incident",
+      "title": "Wikipedia (en): 13 May incident",
+      "locator": "Introduction; Post-election celebrations"
+    },
+    {
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/malaysian-chinese",
+      "title": "Encyclopedia.com: Malaysian Chinese",
+      "locator": "Paragraph beginning “Initially the Chinese came to Malaya …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [101.7, 3.165],
+      "name": {
+        "de": "Kuala Lumpur",
+        "en": "Kuala Lumpur"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:malaysia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chinese-of-malaysia",
+        "role": "victim"
+      },
+      {
+        "actor": "people:malays",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bei der Wahl im Mai 1969 gewinnen Parteien der Opposition viele Stimmen. Ihre Anhänger ziehen feiernd durch die Straßen und verhöhnen Malaien. Auch die Regierungspartei ruft zu einem Umzug auf. Am Abend des 13. Mai greifen Menschen einander an, Häuser brennen. Die Regierung zählt 196 Tote, andere schätzen 600 und mehr, die meisten Chinesen. Der König ruft den Notstand aus, das Parlament ruht. Danach fördert der Staat Malaien, die im Durchschnitt ärmer sind, bei Arbeit und Besitz. Darüber streitet Malaysia bis heute.",
+        "en": "In the election of May 1969 opposition parties win many votes. Their supporters march through the streets celebrating and taunt Malays. The ruling party calls for a procession too. On the evening of 13 May people attack each other, and houses burn. The government counts 196 dead, others estimate 600 and more, most of them Chinese. The king declares an emergency, and parliament is suspended. Afterwards the state favours Malays, who are poorer on average, in work and property. Malaysia argues about this to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Jalan Pasar, Pudu - KL under curfew after the 13 May riot.jpg",
+        "caption": {
+          "de": "Leere Straße in Kuala Lumpur während der Ausgangssperre, 15. Mai 1969",
+          "en": "Empty street in Kuala Lumpur during the curfew, 15 May 1969"
+        },
+        "credit": "HRH Sultan Ismail Nasiruddin Shah",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 196,
+        "high": 1000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Offiziell 196, andere Quellen nennen fast 600 bis über 1.000.",
+          "en": "196 officially, other sources give almost 600 to over 1,000."
+        }
+      }
+    ]
+  }
+}

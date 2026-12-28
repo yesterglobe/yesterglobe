@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:iran-coup-1953",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Zwei Geheimdienste stürzen Irans Regierung",
+    "en": "Two secret services topple Iran’s government"
+  },
+  "summary": {
+    "de": "Premierminister Mossadegh hat das Öl verstaatlicht. London und Washington lassen ihn stürzen, und der Schah wird allmächtig.",
+    "en": "Prime Minister Mosaddegh has nationalized the oil. London and Washington have him overthrown, and the Shah becomes all-powerful."
+  },
+  "time": "1953-08-19",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q593774",
+    "wikipedia": {
+      "en": "1953 Iranian coup d'état",
+      "de": "Operation Ajax"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/",
+      "title": "National Security Archive: CIA Confirms Role in 1953 Iran Coup",
+      "locator": "Paragraphs beginning “The house of ousted Prime Minister …”; “Kermit Roosevelt, chief of CIA's Near …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1953_Iranian_coup_d'état",
+      "title": "Wikipedia (en): 1953 Iranian coup d'état",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [51.401, 35.7],
+      "name": {
+        "de": "Haus Mossadeghs, Teheran",
+        "en": "Mosaddegh’s house, Tehran"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:iran",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1951 verstaatlicht Iran sein Erdöl, das bisher eine britische Firma fördert. Großbritannien sorgt dafür, dass kaum jemand iranisches Öl kauft. Dann planen der britische und der amerikanische Geheimdienst einen Putsch gegen Premierminister Mohammad Mossadegh. Der erste Versuch scheitert, und der Schah flieht nach Italien. Am 19. August 1953 schicken die Verschwörer bezahlte Schläger auf die Straßen, und Panzer beschießen das Haus Mossadeghs. 200 bis 300 Menschen sterben. Der Schah kehrt zurück. Mossadegh sitzt drei Jahre im Gefängnis und bleibt danach bis zu seinem Tod 1967 unter Hausarrest.",
+        "en": "In 1951 Iran nationalizes its oil, which until then a British company has produced. Britain sees to it that hardly anyone buys Iranian oil. Then the British and the American secret services plan a coup against Prime Minister Mohammad Mosaddegh. The first attempt fails, and the Shah flees to Italy. On 19 August 1953 the plotters send paid thugs onto the streets, and tanks fire at Mosaddegh’s house. Between 200 and 300 people die. The Shah returns. Mosaddegh spends three years in prison and afterwards remains under house arrest until his death in 1967."
+      },
+      "significance": {
+        "de": "2013 geben die USA zu, dass ihr Geheimdienst den Putsch mit geplant und ausgeführt hat.",
+        "en": "In 2013 the USA admits that its secret service helped to plan and carry out the coup."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "1953 Iranian coup d'état - Pro-shah sympathisers (1).jpg",
+        "caption": {
+          "de": "Anhänger des Schahs in Teheran, 19. August 1953",
+          "en": "Supporters of the shah in Tehran, 19 August 1953"
+        },
+        "credit": "William Arthur Cram",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Mossadegh Trial 28 Amordad 1332.jpg",
+        "caption": {
+          "de": "Mohammad Mossadegh auf dem Weg in den Gerichtssaal, November 1953",
+          "en": "Mohammad Mossadegh on his way into court, November 1953"
+        },
+        "credit": "Associated Press",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 200,
+        "high": 300,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

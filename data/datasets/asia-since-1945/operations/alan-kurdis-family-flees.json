@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:alan-kurdis-family-flees",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Alan Kurdis Familie flieht",
+    "en": "Alan Kurdi’s family flees"
+  },
+  "summary": {
+    "de": "Aus Kobane in Syrien durch die Türkei bis Bodrum. Nach fünf Minuten auf dem Meer kentert das Boot nach Kos.",
+    "en": "From Kobani in Syria through Turkey to Bodrum. After five minutes at sea the boat to Kos capsizes."
+  },
+  "time": {
+    "start": "2015-06",
+    "end": "2015-09-04"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+      "title": "Wikipedia (en): Death of Alan Kurdi",
+      "locator": "Biography; Fatal accident and body recovery"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/photo-dead-syrian-refugee-boy-puts-face-crisis-rooted-numbers",
+      "title": "PBS: Why a photo of a dead Syrian boy touched a nerve on an enduring crisis",
+      "locator": "Paragraph beginning “If you've seen the photos, then …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "2015-06",
+          "at": [38.35, 36.89],
+          "place": "Kobane",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+              "title": "Wikipedia (en): Death of Alan Kurdi",
+              "locator": "Biography; Fatal accident and body recovery"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2015-07",
+          "at": [38.0, 37.1],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2015-09-01",
+          "at": [27.43, 37.03],
+          "place": "Bodrum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+              "title": "Wikipedia (en): Death of Alan Kurdi",
+              "locator": "Biography; Fatal accident and body recovery"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2015-09-02",
+          "at": [27.24, 36.98],
+          "place": "Vor Bodrum",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+              "title": "Wikipedia (en): Death of Alan Kurdi",
+              "locator": "Biography; Fatal accident and body recovery"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2015-09-04",
+          "at": [38.35, 36.89],
+          "place": "Kobane",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Death_of_Alan_Kurdi",
+              "title": "Wikipedia (en): Death of Alan Kurdi",
+              "locator": "Biography; Fatal accident and body recovery"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:alan-kurdi"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:north-korea-famine",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Hunger in Nordkorea",
+    "en": "The famine in North Korea"
+  },
+  "summary": {
+    "de": "Die Hilfe aus Moskau endet, Fluten zerstören die Felder, der Staat verteilt nichts mehr. Hunderttausende verhungern, vielleicht Millionen.",
+    "en": "Aid from Moscow ends, floods destroy the fields, and the state stops handing out food. Hundreds of thousands starve, perhaps millions."
+  },
+  "time": {
+    "start": "1994",
+    "end": "1998"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q698323",
+    "wikipedia": {
+      "en": "1990s North Korean famine",
+      "de": "Hungersnot in Nordkorea 1994–1998"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/2006/northkorea0506/3.htm",
+      "title": "Human Rights Watch: North Korea: A Matter of Survival: III. Past Problems of Famine and Hunger",
+      "locator": "Paragraphs beginning “By the mid-1990s, the amount of …”; “I personally know about fifteen people …”; “In 1995, North Korea took the …”; “North Korea’s famine and hunger were …”; “Accounts of this period are chilling …”"
+    },
+    {
+      "url": "https://www.wilsoncenter.org/article/how-did-the-north-korean-famine-happen",
+      "title": "Wilson Center: How Did the North Korean Famine Happen?",
+      "locator": "Paragraph beginning “All famines take place in a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1990s_North_Korean_famine",
+      "title": "Wikipedia (en): 1990s North Korean famine",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [127.54, 39.91],
+      "name": {
+        "de": "Hamhung, Nordkorea",
+        "en": "Hamhung, North Korea"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      },
+      {
+        "actor": "state:north-korea",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Staat teilt jedem sein Essen zu. Als die Sowjetunion zerfällt, fehlen Öl und Dünger, die Rationen schrumpfen. 1995 schwemmen Fluten Felder und Speicher weg. Die Führung bittet erst spät um Hilfe, die Armee wird weiter versorgt. „Wir gewöhnten uns daran, überall Tote zu sehen“, erzählt ein Flüchtling, „an Bahnhöfen, auf der Straße.“ Wie viele starben, weiß niemand genau. Wer überlebt, lernt zu handeln. So entstehen kleine Märkte, ohne die es heute nicht mehr geht.",
+        "en": "The state allots everyone their food. When the Soviet Union falls apart, oil and fertiliser are missing, and rations shrink. In 1995 floods wash away fields and stores. The leadership asks for help only late, and the army is still supplied. “We got used to seeing dead bodies everywhere,” a refugee says, “at train stations, on the streets.” Nobody knows exactly how many died. Those who survive learn to trade. This is how small markets appear, and today nothing works without them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "501 cows sent to North Korea.jpg",
+        "caption": {
+          "de": "501 Rinder werden aus dem Süden nach Nordkorea gebracht, 1998",
+          "en": "501 cattle are brought from the South to North Korea, 1998"
+        },
+        "credit": "TSGT RENEE` SITLER",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 240000,
+        "high": 3500000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die Schätzungen gehen weit auseinander, viele Fachleute rechnen mit rund einer Million.",
+          "en": "Estimates differ widely, and many experts reckon with about one million."
+        }
+      }
+    ]
+  }
+}

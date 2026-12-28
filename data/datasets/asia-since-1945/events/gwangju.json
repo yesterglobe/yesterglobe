@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:gwangju",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand von Gwangju",
+    "en": "The uprising of Gwangju"
+  },
+  "summary": {
+    "de": "Eine Stadt wehrt sich gegen die Putschisten. Fallschirmjäger töten Hunderte, doch Gwangju wird zum Vorbild der Demokratie.",
+    "en": "A city resists the generals who seized power. Paratroopers kill hundreds, but Gwangju becomes the model for democracy."
+  },
+  "time": {
+    "start": "1980-05-18",
+    "end": "1980-05-27"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q174990",
+    "wikipedia": {
+      "en": "Gwangju Uprising",
+      "de": "Gwangju-Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.wilsoncenter.org/blog-post/the-gwangju-uprising-battle-over-south-koreas-history",
+      "title": "Wilson Center: The Gwangju Uprising: A Battle over South Korea's History",
+      "locator": "Paragraphs beginning “What started small grew rapidly. Protesters …”; “For many years, Gwangju’s “May 18th …”"
+    },
+    {
+      "url": "https://origins.osu.edu/read/gwangju-isnt-over",
+      "title": "Origins, Ohio State University: Gwangju Isn’t Over",
+      "locator": "Paragraphs beginning “The next morning, small groups of …”; “In December 1979, shortly after the …”"
+    },
+    {
+      "url": "https://countrystudies.us/south-korea/21.htm",
+      "title": "Library of Congress, Country Studies: South Korea",
+      "locator": "Paragraph beginning “A number of conclusions can be …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gwangju_Uprising",
+      "title": "Wikipedia (en): Gwangju Uprising",
+      "locator": "Introduction; 18–21 May; Blockade of Gwangju; 27 May"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [126.92, 35.147],
+      "name": {
+        "de": "Gwangju",
+        "en": "Gwangju"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:koreans",
+        "role": "victim"
+      },
+      {
+        "actor": "state:south-korea",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Tod Parks hoffen viele auf Freiheit. Doch General Chun Doo-hwan greift nach der Macht, lässt Universitäten schließen und Studenten verhaften. In Gwangju prügeln Fallschirmjäger auf alle ein, die ihnen begegnen. Da ziehen Hunderte Taxis, Busse und Lastwagen zum Amtssitz der Provinz. Bürger bewaffnen sich und vertreiben die Soldaten. Fünf Tage lang ordnet die Stadt ihr Leben selbst. Am 27. Mai nimmt die Armee sie mit Gewalt zurück. Die Regierung nannte 165 Tote, Forscher schätzen viel mehr. Lange war der Aufstand ein verbotenes Wort.",
+        "en": "After Park’s death many hope for freedom. But General Chun Doo-hwan reaches for power, closes the universities and has students arrested. In Gwangju paratroopers beat everyone they meet. Then hundreds of taxis, buses and trucks drive to the Provincial Office in protest. Citizens take up arms and force the soldiers out. For five days the city runs its own life. On 27 May the army takes it back by force. The government spoke of 165 dead, and researchers estimate far more. For a long time the uprising was a forbidden word."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mangwol-dong-cemetery.JPG",
+        "caption": {
+          "de": "Der Friedhof Mangwol-dong in Gwangju, auf dem Opfer begraben wurden",
+          "en": "Mangwol-dong cemetery in Gwangju, where victims were buried"
+        },
+        "credit": "Rhythm",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 165,
+        "high": 2300,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtlich 165, Forscher schätzen 600 bis 2.300 Opfer.",
+          "en": "165 officially, researchers estimate 600 to 2,300 victims."
+        }
+      }
+    ]
+  }
+}

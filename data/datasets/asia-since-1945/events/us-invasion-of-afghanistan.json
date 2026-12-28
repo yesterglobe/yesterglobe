@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:us-invasion-of-afghanistan",
+  "kind": "event.war",
+  "title": {
+    "de": "Die USA stürzen die Taliban",
+    "en": "The USA topples the Taliban"
+  },
+  "summary": {
+    "de": "Nach dem 11. September suchen die USA Osama bin Laden. In zwei Monaten fällt Kabul, doch der Krieg dauert zwanzig Jahre.",
+    "en": "After 11 September the USA looks for Osama bin Laden. Kabul falls within two months, but the war lasts twenty years."
+  },
+  "time": {
+    "start": "2001-10-07",
+    "end": "2001-12-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q19646470",
+    "wikipedia": {
+      "en": "United States invasion of Afghanistan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cfr.org/articles/us-war-afghanistan",
+      "title": "Council on Foreign Relations: The U.S. War in Afghanistan",
+      "locator": "Paragraphs beginning “The U.S. military, with British support …”; “After tracking al-Qaeda leader bin Laden …”; “After the fall of Kabul in …”; “The Taliban regime unravels rapidly after …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/United_States_invasion_of_Afghanistan",
+      "title": "Wikipedia (en): United States invasion of Afghanistan",
+      "locator": "Introduction; Reactions and aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [69.17, 34.53],
+      "name": {
+        "de": "Kabul",
+        "en": "Kabul"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:taliban-afghanistan",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Taliban liefern Osama bin Laden nicht aus. Am 7. Oktober 2001 beginnen amerikanische und britische Flugzeuge zu bombardieren. Am Boden rücken Afghanen der Nordallianz vor. Am 13. November fällt Kabul, junge Männer rasieren sich die Bärte ab, Frauen legen die Burka ab. Bin Laden entkommt aus den Bergen von Tora Bora nach Pakistan. In Bonn einigen sich Afghanen auf Hamid Karzai als Regierungschef. Die Taliban sind nicht eingeladen. Viele von ihnen sind nur geflohen, und bald kämpfen sie wieder.",
+        "en": "The Taliban do not hand over Osama bin Laden. On 7 October 2001 American and British aircraft begin to bomb. On the ground Afghans of the Northern Alliance advance. On 13 November Kabul falls, young men shave off their beards, and women take off the burqa. Bin Laden escapes from the mountains of Tora Bora to Pakistan. In Bonn Afghans agree on Hamid Karzai as head of government. The Taliban are not invited. Many of them have only fled, and soon they fight again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hamid Karzai and US Special Forces.jpg",
+        "caption": {
+          "de": "Hamid Karsai mit Soldaten der US-Spezialkräfte, Oktober 2001",
+          "en": "Hamid Karzai with US special forces, October 2001"
+        },
+        "credit": "U.S. Military",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

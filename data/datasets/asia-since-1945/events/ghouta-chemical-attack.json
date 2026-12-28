@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:ghouta-chemical-attack",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Sarin auf die Vororte von Damaskus",
+    "en": "Sarin on the suburbs of Damascus"
+  },
+  "summary": {
+    "de": "Nachts schlagen Raketen ein, die kaum explodieren. In ihnen steckt Nervengift, und Hunderte Menschen ersticken.",
+    "en": "At night rockets hit that hardly explode. They carry nerve agent, and hundreds of people suffocate."
+  },
+  "time": "2013-08-21",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q14626794",
+    "wikipedia": {
+      "en": "Ghouta chemical attack",
+      "de": "Giftgasangriffe von Ghuta"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2013/09/449052-clear-and-convincing-evidence-chemical-weapons-use-syria-un-team-reports",
+      "title": "UN News: ‘Clear and convincing’ evidence of chemical weapons use in Syria, UN team reports",
+      "locator": "Paragraphs beginning “A United Nations team probing the …”; “The team, led by Swedish scientist …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2013/09/10/syria-government-likely-culprit-chemical-attack",
+      "title": "Human Rights Watch: Syria: Government Likely Culprit in Chemical Attack",
+      "locator": "Paragraphs beginning “Three doctors in Ghouta who treated …”; “The evidence concerning the type of …”; “(New York) – Available evidence strongly …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2018/08/21/victims-syrian-chemical-attacks-await-justice",
+      "title": "Human Rights Watch: Victims of Syrian Chemical Attacks Await Justice",
+      "locator": "Paragraph beginning “This chemical attack has been the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ghouta_chemical_attack",
+      "title": "Wikipedia (en): Ghouta chemical attack",
+      "locator": "Eastern Ghouta attack; Introduction; Evidence of the attack"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [36.387, 33.523],
+      "name": {
+        "de": "Samalka, Ost-Ghuta",
+        "en": "Zamalka, Eastern Ghouta"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syria",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:syrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rebellen halten die Vororte von Damaskus, die Regierung belagert sie. Am 21. August 2013, gegen halb drei in der Nacht, landen Raketen mit dem Nervengift Sarin. Die Menschen ringen nach Luft, ihre Muskeln zucken, viele Kinder sterben. Inspektoren der UNO finden eindeutige Beweise für Sarin. Die Raketen besitzt nach Erkenntnis von Human Rights Watch nur die Armee. Die USA drohen mit Luftangriffen, dann gibt Assad seine Chemiewaffen ab. Einen Teil behält er: Auch später setzt Syrien Giftgas ein.",
+        "en": "Rebels hold the suburbs of Damascus, and the government is besieging them. On 21 August 2013, at about half past two in the night, rockets with the nerve agent sarin land. People gasp for air, their muscles twitch, and many children die. UN inspectors find clear evidence of sarin. According to Human Rights Watch, only the army has such rockets. The USA threatens air strikes, and then Assad hands over his chemical weapons. He keeps some of them: Syria uses poison gas later, too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "2015-08-21 Gedenken am Ernst-August-Platz in Hannover an die Giftgas-Opfer von Ghouta in Syrien, (22).JPG",
+        "caption": {
+          "de": "Gedenken an die Opfer des Giftgasangriffs, Hannover, 21. August 2015",
+          "en": "Commemoration of the victims of the gas attack, Hanover, 21 August 2015"
+        },
+        "credit": "Foto: Bernd Schwabe",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 281,
+        "high": 1729,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

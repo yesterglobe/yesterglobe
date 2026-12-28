@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:abkhazia-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg in Abchasien",
+    "en": "War in Abkhazia"
+  },
+  "summary": {
+    "de": "Wo die Sowjetunion Badeurlaub machte, wird gekämpft. Danach dürfen 250.000 Georgier nicht mehr nach Hause.",
+    "en": "There is fighting where the Soviet Union went on seaside holidays. Afterwards 250,000 Georgians may not go home."
+  },
+  "time": {
+    "start": "1992-08-14",
+    "end": "1993-09-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1209169",
+    "wikipedia": {
+      "en": "War in Abkhazia (1992–1993)",
+      "de": "Georgisch-Abchasischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/1995/Georgia2.htm",
+      "title": "Human Rights Watch: Georgia2",
+      "locator": "Paragraphs beginning “The combination of indiscriminate attacks and …”; “Human Rights Watch takes no position …”"
+    },
+    {
+      "url": "https://www.rferl.org/a/twenty-five-years-on-from-the-start-of-the-abkhaz-war/28690617.html",
+      "title": "Radio Free Europe/Radio Liberty: The War For Abkhazia: 25 Years Later",
+      "locator": "Paragraphs beginning “In August 1992, simmering ethnic tensions …”; “5 Russian tourists fleeing Abkhazia's resorts …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/War_in_Abkhazia_(1992–1993)",
+      "title": "Wikipedia (en): War in Abkhazia (1992–1993)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [41.023, 43.003],
+      "name": {
+        "de": "Suchumi, Abchasien",
+        "en": "Sukhumi, Abkhazia"
+      },
+      "radiusKm": 70
+    },
+    "parties": [
+      {
+        "actor": "state:georgia",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:abkhaz",
+        "role": "defender"
+      },
+      {
+        "actor": "people:georgians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Abchasien am Schwarzen Meer gehört zu Georgien, doch die Abchasen wollen einen eigenen Staat. Im August 1992 marschieren georgische Truppen ein, plündern und morden. Badegäste aus Russland fliehen von den Stränden. Kämpfer aus dem Nordkaukasus und russische Soldaten helfen den Abchasen. Am 27. September 1993 erobern sie Suchumi zurück und töten nun ihrerseits Georgier. Rund 9.000 Menschen sterben oder verschwinden. 250.000 Georgier fliehen, viele lässt Abchasien nicht mehr zurück.",
+        "en": "Abkhazia on the Black Sea belongs to Georgia, but the Abkhaz want a state of their own. In August 1992 Georgian troops march in, loot and murder. Holidaymakers from Russia flee from the beaches. Fighters from the North Caucasus and Russian soldiers help the Abkhaz. On 27 September 1993 they retake Sukhumi and now kill Georgians in turn. About 9,000 people die or disappear. 250,000 Georgians flee, and Abkhazia does not let many of them return."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Parlament of Abkhazia.JPG",
+        "caption": {
+          "de": "Das zerschossene Parlament in Sochumi, Foto von 2007",
+          "en": "The parliament in Sukhumi, wrecked in the war, photographed in 2007"
+        },
+        "credit": "ru:User:Yufereff",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 9000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Tote und Vermisste beider Seiten.",
+          "en": "Dead and missing on both sides."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 250000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

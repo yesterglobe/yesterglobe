@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:philippine-drug-war",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Dutertes Krieg gegen Drogen",
+    "en": "Duterte’s war on drugs"
+  },
+  "summary": {
+    "de": "Der Präsident ruft zum Töten auf. Nacht für Nacht sterben Menschen in den Armenvierteln von Manila.",
+    "en": "The president calls for killing. Night after night people die in the poor districts of Manila."
+  },
+  "time": {
+    "start": "2016-06-30",
+    "end": "2022-06-30"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q25830856",
+    "wikipedia": {
+      "en": "Philippine drug war",
+      "de": "Drogenkrieg auf den Philippinen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2022/11/17/philippines-undercounts-recent-drug-war-deaths",
+      "title": "Human Rights Watch: Philippines Undercounts Recent ‘Drug War’ Deaths",
+      "locator": "Paragraph beginning “Over that period, the police have …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Philippine_drug_war",
+      "title": "Wikipedia (en): Philippine drug war",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [120.98, 14.65],
+      "name": {
+        "de": "Manila",
+        "en": "Manila"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:philippines-since-1946",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:filipinos",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rodrigo Duterte gewinnt die Wahl mit dem Versprechen, Süchtige und Händler umbringen zu lassen. Polizisten erschießen Menschen, und Unbekannte tun es auch. Fast alle Opfer sind arm, manche noch Kinder. Die Polizei gibt über 6.200 Tote zu, Menschenrechtler schätzen 12.000 bis 30.000. Familien der Toten fordern jahrelang Gerechtigkeit. Im März 2025 wird Duterte verhaftet und nach Den Haag gebracht. Dort wirft der Internationale Strafgerichtshof dem früheren Präsidenten Verbrechen gegen die Menschlichkeit vor.",
+        "en": "Rodrigo Duterte wins the election with a promise to have addicts and dealers killed. Police officers shoot people, and unknown men do too. Almost all the victims are poor, and some are still children. The police admit more than 6,200 deaths, while human rights groups estimate 12,000 to 30,000. Families of the dead call for justice for years. In March 2025 Duterte is arrested and taken to The Hague. There the International Criminal Court accuses the former president of crimes against humanity."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Rodrigo Duterte showing diagram of drug trade network 1 7.7.16.jpg",
+        "caption": {
+          "de": "Präsident Rodrigo Duterte zeigt ein Schaubild angeblicher Drogenhändler, 7. Juli 2016",
+          "en": "President Rodrigo Duterte shows a chart of alleged drug dealers, 7 July 2016"
+        },
+        "credit": "King Rodriguez",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 6252,
+        "high": 30000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Offiziell 6.252, Menschenrechtler schätzen 12.000 bis 30.000.",
+          "en": "6,252 officially, human rights groups estimate 12,000 to 30,000."
+        }
+      }
+    ]
+  }
+}

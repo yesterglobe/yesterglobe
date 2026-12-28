@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:karabakh-war-2020",
+  "kind": "event.war",
+  "title": {
+    "de": "44 Tage Krieg um Bergkarabach",
+    "en": "44 days of war over Nagorno-Karabakh"
+  },
+  "summary": {
+    "de": "Aserbaidschan holt sich mit Drohnen zurück, was es 1994 verloren hat. Armenien verliert fast 4.000 Soldaten.",
+    "en": "With drones Azerbaijan takes back what it lost in 1994. Armenia loses almost 4,000 soldiers."
+  },
+  "time": {
+    "start": "2020-09-27",
+    "end": "2020-11-10"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q99659280",
+    "wikipedia": {
+      "en": "Second Nagorno-Karabakh War",
+      "de": "Krieg um Bergkarabach 2020"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/technology-tactics-and-turkish-advice-lead-azerbaijan-to-victory-in-nagorno-karabakh/30949158.html",
+      "title": "Radio Free Europe/Radio Liberty: Technology, Tactics, And Turkish Advice Lead Azerbaijan To Victory In Nagorno-Karabakh",
+      "locator": "Paragraphs beginning “While Azerbaijan hasn’t released casualty figures …”; “The first lesson that the Azerbaijani-Armenian …”"
+    },
+    {
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+      "title": "Council on Foreign Relations: Tensions Between Armenia and Azerbaijan | Global Conflict Tracker",
+      "locator": "Paragraph beginning “Following a summer of cross-border attacks …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War",
+      "title": "Wikipedia (en): Second Nagorno-Karabakh War",
+      "locator": "Introduction; Military tactics; Casualties; Frozen conflict"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [46.752, 39.76],
+      "name": {
+        "de": "Schuscha, Bergkarabach",
+        "en": "Shusha, Nagorno-Karabakh"
+      },
+      "radiusKm": 80
+    },
+    "parties": [
+      {
+        "actor": "state:azerbaijan",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:armenia",
+        "role": "defender"
+      },
+      {
+        "actor": "state:turkey",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 27. September 2020 greift Aserbaidschan an. Das Ölgeld hat die Armee stark gemacht, die Türkei hilft. Drohnen aus der Türkei und aus Israel kreisen über den Stellungen und zerstören Panzer und Geschütze der Armenier. Anfang November fällt Schuscha, die Stadt, die beiden Völkern viel bedeutet. Russland vermittelt einen Waffenstillstand. Armenien verliert 3.825 Soldaten, Aserbaidschan 2.906. Der Krieg zeigt der ganzen Welt, wie leicht Drohnen eine Armee mit Panzern besiegen.",
+        "en": "On the morning of 27 September 2020 Azerbaijan attacks. Oil money has made its army strong, and Turkey helps. Drones from Turkey and Israel circle above the positions and destroy the Armenians’ tanks and guns. In early November Shusha falls, the town that means much to both peoples. Russia brokers a ceasefire. Armenia loses 3,825 soldiers, Azerbaijan 2,906. The war shows the whole world how easily drones defeat an army with tanks."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Damaged Ghazanchetsots Cathedral in Shushi.png",
+        "caption": {
+          "de": "Die beschossene Kathedrale von Schuschi, Oktober 2020",
+          "en": "The shelled cathedral of Shushi, October 2020"
+        },
+        "credit": "ԶԻՆՈՒԺ MEDIA",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 6731,
+        "high": 7200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Soldaten beider Seiten nach amtlichen Angaben, dazu Zivilisten.",
+          "en": "Soldiers of both sides by official figures, plus civilians."
+        }
+      }
+    ]
+  }
+}

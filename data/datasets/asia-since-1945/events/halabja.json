@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:halabja",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Giftgas auf Halabdscha",
+    "en": "Poison gas on Halabja"
+  },
+  "summary": {
+    "de": "Irakische Flugzeuge werfen Gas auf eine kurdische Stadt. Es riecht nach Äpfeln, und Tausende sterben binnen Stunden.",
+    "en": "Iraqi aircraft drop gas on a Kurdish town. It smells of apples, and thousands die within hours."
+  },
+  "time": "1988-03-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q579179",
+    "wikipedia": {
+      "en": "Halabja massacre",
+      "de": "Giftgasangriff auf Halabdscha"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/1993/iraqanfal/ANFAL3.htm",
+      "title": "Human Rights Watch: 3",
+      "locator": "Paragraphs beginning “Those outside in the streets could …”; “The attack appeared to be concentrated …”; “Not until July did the Iraqi …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Halabja_massacre",
+      "title": "Wikipedia (en): Halabja massacre",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.986, 35.178],
+      "name": {
+        "de": "Halabdscha",
+        "en": "Halabja"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:iraq-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:kurds",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kurdische Kämpfer und iranische Soldaten haben die Stadt gerade eingenommen. Am 16. März 1988 kommen Iraks Flugzeuge, die Menschen flüchten in ihre Schutzräume. Am Nachmittag riechen sie dort etwas Ungewohntes, viele erinnern sich später an süße Äpfel. In den Kellern bricht Panik aus. Draußen taumeln Menschen durch die Straßen und lachen wie von Sinnen, bevor sie zusammenbrechen. 3.200 bis 5.000 sterben. Es ist bis heute der schwerste Angriff mit Giftgas auf eine Stadt.",
+        "en": "Kurdish fighters and Iranian soldiers have just taken the town. On 16 March 1988 Iraq’s aircraft come, and people flee into their shelters. In the afternoon they notice an unusual smell there; many later remember sweet apples. Panic breaks out in the cellars. Outside, people stumble through the streets, laughing hysterically before they collapse. Between 3,200 and 5,000 die. To this day it is the worst poison gas attack on a town."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Children Play in Cemetery - Halabja - Kurdistan - Iraq.jpg",
+        "caption": {
+          "de": "Kinder auf dem Friedhof von Halabdscha, 2011",
+          "en": "Children in the cemetery of Halabja, 2011"
+        },
+        "credit": "Adam Jones, Ph.D",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Treatment of civilians wounded in Halabja chemical attacks.jpg",
+        "caption": {
+          "de": "Verletzte aus Halabdscha werden im Iran versorgt, April 1988",
+          "en": "Wounded people from Halabja are cared for in Iran, April 1988"
+        },
+        "credit": "Sasan Moayedi",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3200,
+        "high": 5000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

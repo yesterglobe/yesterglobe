@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:babri-mosque-is-destroyed",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Eine Menge reißt die Moschee ab",
+    "en": "A crowd tears down the mosque"
+  },
+  "summary": {
+    "de": "In Ayodhya zerstören Hindu-Nationalisten eine 460 Jahre alte Moschee. Danach sterben in ganz Indien etwa 2.000 Menschen.",
+    "en": "In Ayodhya Hindu nationalists destroy a mosque 460 years old. Afterwards about 2,000 people die all over India."
+  },
+  "time": "1992-12-06",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q657494",
+    "wikipedia": {
+      "en": "Demolition of the Babri Masjid"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.voanews.com/a/modi-unveils-grand-new-temple-on-site-of-destroyed-mosque/7449793.html",
+      "title": "Voice of America: Modi Unveils Grand New Temple on Site of Destroyed Mosque",
+      "locator": "Paragraph beginning “In December 1992, a huge mob …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Demolition_of_the_Babri_Masjid",
+      "title": "Wikipedia (en): Demolition of the Babri Masjid",
+      "locator": "Introduction; Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [82.194, 26.7956],
+      "name": {
+        "de": "Ayodhya",
+        "en": "Ayodhya"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:india",
+        "role": "participant"
+      },
+      {
+        "actor": "people:indians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Viele Hindus glauben, dass an dieser Stelle der Gott Rama geboren wurde. Hier stand früher ein Tempel, sagen sie, ob das stimmt, ist umstritten. Politiker der Partei BJP machen daraus eine große Bewegung. Am 6. Dezember 1992 kommen 150.000 Menschen nach Ayodhya. Mit Hämmern, Äxten und bloßen Händen reißen sie die Moschee in wenigen Stunden nieder. Unruhen in vielen Städten folgen, Hindus und Muslime greifen einander an. 2024 eröffnet Premierminister Modi auf dem Gelände einen großen Rama-Tempel.",
+        "en": "Many Hindus believe that the god Rama was born on this spot. A temple once stood here, they say; whether that is true is disputed. Politicians of the BJP party turn it into a great movement. On 6 December 1992 150,000 people come to Ayodhya. With hammers, axes and bare hands they tear down the mosque within hours. Riots in many cities follow, and Hindus and Muslims attack each other. In 2024 Prime Minister Modi opens a large temple of Rama on the site."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Babri Masjid (cropped).jpg",
+        "caption": {
+          "de": "Die Babri-Moschee in Ayodhya um 1863",
+          "en": "The Babri Mosque in Ayodhya around 1863"
+        },
+        "credit": "Samuel Bourne [1] [2] (1834–1912)",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 2000,
+        "low": 2000,
+        "high": 3000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In den Unruhen danach.",
+          "en": "In the riots that followed."
+        }
+      }
+    ]
+  }
+}

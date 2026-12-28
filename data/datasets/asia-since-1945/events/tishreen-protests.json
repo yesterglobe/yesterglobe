@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tishreen-protests",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Jugend des Irak will ein Land",
+    "en": "Iraq’s youth wants a country"
+  },
+  "summary": {
+    "de": "Hunderttausende protestieren gegen Diebstahl, Armut und fremde Mächte. Bewaffnete erschießen mehr als 500 von ihnen.",
+    "en": "Hundreds of thousands protest against theft, poverty and foreign powers. Armed men shoot more than 500 of them."
+  },
+  "time": {
+    "start": "2019-10-01",
+    "end": "2020-03"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q72367808",
+    "wikipedia": {
+      "en": "2019–2021 Iraqi protests",
+      "de": "Proteste im Irak 2019/2020"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2019/12/16/iraq-state-appears-complicit-massacre-protesters",
+      "title": "Human Rights Watch: Iraq: State Appears Complicit in Massacre of Protesters",
+      "locator": "Paragraph beginning “The killings come three months into …”"
+    },
+    {
+      "url": "https://www.hrw.org/report/2022/11/29/sleep-law/violence-against-protesters-and-unaccountable-perpetrators-iraq",
+      "title": "Human Rights Watch: To Sleep the Law: Violence Against Protesters and Unaccountable Perpetrators in Iraq",
+      "locator": "Paragraphs beginning “Iraq’s outgoing prime minister, Mustafa al-Kadhimi …”; “While legal accountability efforts have been …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2019–2021_Iraqi_protests",
+      "title": "Wikipedia (en): 2019–2021 Iraqi protests",
+      "locator": "Introduction; October"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.4137, 33.3406],
+      "name": {
+        "de": "Tahrir-Platz, Bagdad",
+        "en": "Tahrir Square, Baghdad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:iraqis",
+        "role": "participant"
+      },
+      {
+        "actor": "state:iraq-republic",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Oktober 2019 füllen junge Menschen die Plätze von Bagdad und des Südens. Es fehlen Arbeit und gute Schulen, Strom und Wasser, und Politiker bereichern sich. Die Menschen wollen das ganze System abschaffen, das nach dem Einmarsch von 2003 entstanden ist. Viele kommen in dreirädrigen Taxis, den Tuk-Tuks, manche nennen den Aufstand nach ihnen. Sicherheitskräfte und unbekannte Bewaffnete töten in den ersten drei Monaten 511 Menschen. Der Premierminister tritt zurück. Bestraft wird kaum jemand.",
+        "en": "In October 2019 young people fill the squares of Baghdad and the south. Jobs and good schools, electricity and water are lacking, and politicians enrich themselves. The people want to do away with the whole system that arose after the invasion of 2003. Many come in three-wheeled taxis, the tuk-tuks, and some name the uprising after them. Security forces and unknown gunmen kill 511 people in the first three months. The prime minister resigns. Hardly anyone is punished."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "المظاهرات العراقية.jpg",
+        "caption": {
+          "de": "Demonstration in Bagdad, 1. November 2019",
+          "en": "Demonstration in Baghdad, 1 November 2019"
+        },
+        "credit": "Mohmmd Abd",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 511,
+        "note": {
+          "de": "Bis Dezember 2019, Angabe des Gesundheitsministeriums.",
+          "en": "Until December 2019, figure of the health ministry."
+        }
+      }
+    ]
+  }
+}

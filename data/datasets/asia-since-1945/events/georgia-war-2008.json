@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:georgia-war-2008",
+  "kind": "event.war",
+  "title": {
+    "de": "Fünf Tage Krieg in Georgien",
+    "en": "Five days of war in Georgia"
+  },
+  "summary": {
+    "de": "Georgien greift eine abtrünnige Provinz an. Russland marschiert ein und bleibt.",
+    "en": "Georgia attacks a breakaway province. Russia marches in and stays."
+  },
+  "time": {
+    "start": "2008-08-07",
+    "end": "2008-08-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q620735",
+    "wikipedia": {
+      "en": "Russo-Georgian War",
+      "de": "Kaukasuskrieg 2008"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/report/2009/01/23/flames/humanitarian-law-violations-and-civilian-victims-conflict-over-south",
+      "title": "Human Rights Watch: Up In Flames: Humanitarian Law Violations and Civilian Victims in the Conflict over South Ossetia",
+      "locator": "Paragraphs beginning “South Ossetia is a breakaway region …”; “After Georgian forces withdrew from South …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Russo-Georgian_War",
+      "title": "Wikipedia (en): Russo-Georgian War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [43.97, 42.226],
+      "name": {
+        "de": "Zchinwali, Südossetien",
+        "en": "Tskhinvali, South Ossetia"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:georgia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:georgians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:ossetians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Südossetien hat sich in den neunziger Jahren von Georgien gelöst, Russland hilft ihm. Im Sommer 2008 schießen beide Seiten immer öfter. In der Nacht zum 8. August greift Georgien die Stadt Zchinwali an. Noch am selben Tag kommt Russland mit Panzern und Flugzeugen, bald auch bis Gori im Kernland. Nach fünf Tagen vermittelt Frankreich einen Waffenstillstand. Südossetische Kämpfer brennen georgische Dörfer nieder. 192.000 Menschen fliehen. Russland erkennt Südossetien und Abchasien als Staaten an und lässt Truppen dort.",
+        "en": "South Ossetia broke away from Georgia in the 1990s, with Russia’s help. In the summer of 2008 both sides shoot more and more often. In the night before 8 August Georgia attacks the town of Tskhinvali. The same day Russia comes with tanks and aircraft, soon as far as Gori in the heartland. After five days France brokers a ceasefire. South Ossetian fighters burn down Georgian villages. 192,000 people flee. Russia recognizes South Ossetia and Abkhazia as states and keeps troops there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "File-Georgia 2008 war 02.jpg",
+        "caption": {
+          "de": "Wohnhäuser in Gori nach einem russischen Luftangriff, September 2008",
+          "en": "Apartment houses in Gori after a Russian air raid, September 2008"
+        },
+        "credit": "Matti&Keti , and Beso Kalandadse",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 192000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

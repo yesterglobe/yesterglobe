@@ -1,0 +1,106 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:timor-votes",
+  "kind": "event.politics",
+  "title": {
+    "de": "Osttimor stimmt für die Freiheit",
+    "en": "East Timor votes for freedom"
+  },
+  "summary": {
+    "de": "Fast alle gehen zur Wahl, trotz der Drohungen. Milizen brennen das Land nieder, dann wird es das erste neue des Jahrtausends.",
+    "en": "Almost everyone votes despite the threats. Militias burn the country down, then it becomes the first new one of the millennium."
+  },
+  "time": {
+    "start": "1999-08-30",
+    "end": "2002-05-20"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2492380",
+    "wikipedia": {
+      "en": "1999 East Timorese independence referendum",
+      "de": "Unabhängigkeitsreferendum in Osttimor 1999"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2009/08/310842",
+      "title": "UN News: Timorese and the UN celebrate and commemorate, a decade after a momentous vote",
+      "locator": "Paragraphs beginning “Today marks the tenth anniversary of …”; “Despite violence and intimidation in the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Timor-Leste",
+      "title": "Wikipedia (en): Timor-Leste",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://news.un.org/en/story/2025/02/1159576",
+      "title": "UN News: After years of conflict, Timor-Leste turns peacemaker",
+      "locator": "Paragraph beginning “The United Nations Mission in East …”"
+    },
+    {
+      "url": "https://peacekeeping.un.org/sites/default/files/past/etimor/Untaetchrono.html",
+      "title": "United Nations Peacekeeping: Chronology",
+      "locator": "Paragraphs beginning “Constituent Assembly President Francisco Guterres signs …”; “The last Indonesian Armed Forces (TNI) …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1999_East_Timorese_independence_referendum",
+      "title": "Wikipedia (en): 1999 East Timorese independence referendum",
+      "locator": "Introduction; Reactions"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [125.573, -8.553],
+      "name": {
+        "de": "Dili, Osttimor",
+        "en": "Dili, East Timor"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:timorese",
+        "role": "participant"
+      },
+      {
+        "actor": "state:indonesia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:timor-leste",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach Suhartos Sturz lässt Indonesien die Menschen entscheiden. Am 30. August 1999 kommen sie in großer Zahl zur Abstimmung. Fast vier von fünf wollen die Unabhängigkeit. Milizen und Soldaten rächen sich, töten weit über tausend Menschen und zerstören die meisten Gebäude. Australien führt eine Friedenstruppe an, dann verwaltet die UN das Land. Am 20. Mai 2002 ist Osttimor frei. Sein erster Präsident ist der frühere Partisan Xanana Gusmão.",
+        "en": "After Suharto’s fall Indonesia lets the people decide. On 30 August 1999 they come to vote in huge numbers. Almost four out of five want independence. Militias and soldiers take revenge, kill more than a thousand people and destroy most buildings. Australia leads a peace force, then the UN administers the country. On 20 May 2002 East Timor is free. Its first president is the former guerrilla leader Xanana Gusmão."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "84a-Transporting the ballots.jpg",
+        "caption": {
+          "de": "Stimmzettel werden abtransportiert, 1999",
+          "en": "Ballots are taken away, 1999"
+        },
+        "credit": "Anna Voss, Watch Indonesia!",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000,
+        "high": 2000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Rund um die Abstimmung 1999.",
+          "en": "Around the vote in 1999."
+        }
+      }
+    ]
+  }
+}

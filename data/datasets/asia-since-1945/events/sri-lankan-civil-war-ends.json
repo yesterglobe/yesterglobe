@@ -1,0 +1,92 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sri-lankan-civil-war-ends",
+  "kind": "event.war",
+  "title": {
+    "de": "Das blutige Ende auf dem Strand",
+    "en": "The bloody end on the beach"
+  },
+  "summary": {
+    "de": "Sri Lankas Armee besiegt die Tamil Tigers. Hunderttausende Zivilisten sitzen auf einem schmalen Strand in der Falle.",
+    "en": "Sri Lanka’s army defeats the Tamil Tigers. Hundreds of thousands of civilians are trapped on a narrow beach."
+  },
+  "time": {
+    "start": "2009-01",
+    "end": "2009-05-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q213394",
+    "wikipedia": {
+      "en": "Sri Lankan civil war",
+      "de": "Bürgerkrieg in Sri Lanka"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2024/05/14/15-years-sri-lankas-conflict-ended-no-justice-war-crimes",
+      "title": "Human Rights Watch: 15 Years Since Sri Lanka’s Conflict Ended, No Justice for War Crimes",
+      "locator": "Paragraphs beginning “She had been sheltering in a …”; “Over 100,000 people died in the …”; “Successive governments have appointed a series …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2011/09/386332",
+      "title": "UN News: Ban forwards report on Sri Lanka war crimes to top UN human rights body",
+      "locator": "Paragraphs beginning “The credible allegations regarding the LTTE …”; “The panel found credible allegations of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war",
+      "title": "Wikipedia (en): Sri Lankan civil war",
+      "locator": "Introduction; 18 May: First claim of Prabhakaran's death"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [80.8, 9.33],
+      "name": {
+        "de": "Mullivaikkal, Nordost-Sri-Lanka",
+        "en": "Mullivaikkal, north-east Sri Lanka"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sri-lanka",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:tamils",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Tamil Tigers kämpfen für einen eigenen Staat, auch mit Selbstmordattentaten und Kindersoldaten. Anfang 2009 drängt die Armee sie an die Küste. Sie ruft eine „Zone ohne Beschuss“ aus und beschießt sie dann wochenlang. Fast jedes Krankenhaus der Region wird getroffen. Die Tigers benutzen Menschen als Schild und schießen auf Familien, die fliehen wollen. Im Mai ist ihr Anführer tot, der Krieg nach 26 Jahren zu Ende. Nach Angaben einer UN-Gruppe starben in diesen Monaten bis zu 40.000 Zivilisten. Mütter suchen bis heute nach ihren verschwundenen Kindern.",
+        "en": "The Tamil Tigers fight for a state of their own, also with suicide attacks and child soldiers. At the beginning of 2009 the army pushes them to the coast. It declares a “no fire zone” and then shells it for weeks. Almost every hospital in the region is hit. The Tigers use people as a shield and shoot at families who want to flee. In May their leader is dead and the war is over after 26 years. According to a UN panel up to 40,000 civilians died in these months. Mothers are still searching for their missing children today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tractors. Jan 2009 displacement in the Vanni.jpg",
+        "caption": {
+          "de": "Familien auf der Flucht in der Region Vanni, Januar 2009",
+          "en": "Families fleeing in the Vanni region, January 2009"
+        },
+        "credit": "trokilinochchi Mr K.Sathees from Vanni",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 80000,
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Im ganzen Krieg von 1983 bis 2009, nach Schätzung der Vereinten Nationen.",
+          "en": "In the whole war from 1983 to 2009, by an estimate of the United Nations."
+        }
+      }
+    ]
+  }
+}

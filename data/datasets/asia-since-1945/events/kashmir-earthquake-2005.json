@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kashmir-earthquake-2005",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Die Schulen stürzen ein",
+    "en": "The schools collapse"
+  },
+  "summary": {
+    "de": "An einem Samstagmorgen bebt in Kaschmir die Erde. Tausende Kinder sitzen gerade im Unterricht.",
+    "en": "On a Saturday morning the earth shakes in Kashmir. Thousands of children are sitting in their classrooms."
+  },
+  "time": "2005-10-08",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q210137",
+    "wikipedia": {
+      "en": "2005 Kashmir earthquake",
+      "de": "Erdbeben in Kaschmir 2005"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.usgs.gov/publications/landslides-triggered-october-8-2005-pakistan-earthquake-and-associated-landslide",
+      "title": "U.S. Geological Survey: Landslides triggered by the October 8, 2005, Pakistan earthquake and associated landslide-dammed reservoirs",
+      "locator": "Paragraph beginning “The October 8, 2005, Kashmir earthquake …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2005/11/159192",
+      "title": "UN News: Pakistan: UN and partners press on with relief efforts 1 month after earthquake",
+      "locator": "Paragraph beginning “The UN High Commissioner for Refugees …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2005_Kashmir_earthquake",
+      "title": "Wikipedia (en): 2005 Kashmir earthquake",
+      "locator": "Introduction; Pakistan; International"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [73.588, 34.539],
+      "name": {
+        "de": "Bei Muzaffarabad",
+        "en": "Near Muzaffarabad"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:pakistan",
+        "role": "victim"
+      },
+      {
+        "actor": "state:india",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 8 Uhr 50 am 8. Oktober 2005 rutschen ganze Berghänge ab, und schlecht gebaute Häuser fallen in sich zusammen. 17.000 Schulen sind zerstört oder schwer beschädigt, rund 19.000 Schüler und Lehrer sterben darin. Insgesamt kommen mehr als 87.000 Menschen um. Dreieinhalb Millionen sind ohne Dach, und der Winter steht vor der Tür. Viele Straßen sind verschüttet, Hubschrauber bringen Zelte und Decken. Sogar an der umkämpften Grenze zu Indien werden fünf Übergänge für Hilfe geöffnet.",
+        "en": "At 8.50 a.m. on 8 October 2005 whole mountainsides slide down, and badly built houses fall in on themselves. 17,000 schools are destroyed or badly damaged, and about 19,000 pupils and teachers die in them. In all, more than 87,000 people perish. Three and a half million are without a roof, and winter is coming. Many roads are buried, and helicopters bring tents and blankets. Even on the disputed border with India five crossings are opened for aid."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Muzaffarabad - 2005 Kashmir earthquake.jpg",
+        "caption": {
+          "de": "Muzaffarabad nach dem Beben, 13. Oktober 2005",
+          "en": "Muzaffarabad after the quake, 13 October 2005"
+        },
+        "credit": "Timothy Smith, U.S. Navy",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 88700,
+        "low": 73000,
+        "high": 100000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

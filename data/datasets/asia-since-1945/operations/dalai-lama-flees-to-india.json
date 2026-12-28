@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:dalai-lama-flees-to-india",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der Dalai Lama flieht nach Indien",
+    "en": "The Dalai Lama flees to India"
+  },
+  "summary": {
+    "de": "Er verlässt heimlich seinen Palast und geht zwei Wochen lang über die Berge. Seit 1960 lebt er in Dharamsala.",
+    "en": "He secretly leaves his palace and spends two weeks crossing the mountains. Since 1960 he has lived in Dharamsala."
+  },
+  "time": {
+    "start": "1959-03-17",
+    "end": "1960-05"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+      "title": "Wikipedia (en): 14th Dalai Lama",
+      "locator": "Exile to India; Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1959_Tibetan_uprising",
+      "title": "Wikipedia (en): 1959 Tibetan uprising",
+      "locator": "Lhasa uprising"
+    },
+    {
+      "url": "https://countrystudies.us/china/26.htm",
+      "title": "Library of Congress, Country Studies: China",
+      "locator": "Paragraph beginning “Chinese control over Xizang had been …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1959-03-17",
+          "at": [91.09, 29.65],
+          "place": "Lhasa",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1959_Tibetan_uprising",
+              "title": "Wikipedia (en): 1959 Tibetan uprising",
+              "locator": "Lhasa uprising"
+            }
+          ]
+        },
+        {
+          "t": "1959-03-22",
+          "at": [91.75, 29.1],
+          "place": "Lhoka",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1959_Tibetan_uprising",
+              "title": "Wikipedia (en): 1959 Tibetan uprising",
+              "locator": "Lhasa uprising"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1959-03-27",
+          "at": [92.4, 28.42],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1959-03-30",
+          "at": [91.75, 27.75],
+          "place": "Grenze zu Indien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+              "title": "Wikipedia (en): 14th Dalai Lama",
+              "locator": "Exile to India; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1959-04-18",
+          "at": [92.8, 26.63],
+          "place": "Tezpur",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+              "title": "Wikipedia (en): 14th Dalai Lama",
+              "locator": "Exile to India; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1959-04-29",
+          "at": [78.07, 30.45],
+          "place": "Mussoorie",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+              "title": "Wikipedia (en): 14th Dalai Lama",
+              "locator": "Exile to India; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1960-04-29",
+          "at": [78.07, 30.45],
+          "place": "Mussoorie",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+              "title": "Wikipedia (en): 14th Dalai Lama",
+              "locator": "Exile to India; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1960-05",
+          "at": [76.32, 32.22],
+          "place": "Dharamsala",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/14th_Dalai_Lama",
+              "title": "Wikipedia (en): 14th Dalai Lama",
+              "locator": "Exile to India; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "asia:tibet-1959"
+      }
+    ]
+  }
+}

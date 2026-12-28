@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:genocide-in-bangladesh",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Völkermord in Bangladesch",
+    "en": "The genocide in Bangladesh"
+  },
+  "summary": {
+    "de": "Pakistans Armee will den Willen der Bengalen brechen. Sie ermordet Studenten, Hindus und ganze Dörfer. Millionen fliehen.",
+    "en": "Pakistan’s army wants to break the will of the Bengalis. It murders students, Hindus and whole villages. Millions flee."
+  },
+  "time": {
+    "start": "1971-03-25",
+    "end": "1971-12-16"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2916113",
+    "wikipedia": {
+      "en": "Bangladesh genocide",
+      "de": "Genozid in Bangladesch"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://countrystudies.us/bangladesh/17.htm",
+      "title": "Library of Congress, Country Studies: Bangladesh",
+      "locator": "Paragraphs beginning “On March 25, the Pakistan Army …”; “After the tragic events of March …”; “To conceal what they were doing …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bangladesh_genocide",
+      "title": "Wikipedia (en): Bangladesh genocide",
+      "locator": "Introduction; Killing of Bengali intellectuals"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [90.395, 23.733],
+      "name": {
+        "de": "Dhaka",
+        "en": "Dhaka"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:pakistan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:bengalis",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Awami-Liga von Mujibur Rahman hat die Wahl gewonnen, doch Westpakistans Generäle geben die Macht nicht her. In der Nacht des 25. März 1971 greifen Soldaten in Dhaka die Universität und das Viertel der Hindus an. Sie haben Listen dabei. In den Monaten danach brennen Dörfer, und Soldaten und ihre Helfer vergewaltigen 200.000 bis 400.000 Frauen. Acht bis zehn Millionen Menschen fliehen nach Indien. Mit Absicht töten sie auch Professoren und andere, die das Land später führen könnten. Die Zahl der Toten ist umstritten: 300.000 bis drei Millionen.",
+        "en": "The Awami League of Mujibur Rahman has won the election, but West Pakistan’s generals do not hand over power. In the night of 25 March 1971 soldiers in Dhaka attack the university and the Hindu quarter. They carry lists. In the months that follow villages burn, and soldiers and their helpers rape between 200,000 and 400,000 women. Eight to ten million people flee to India. On purpose they also kill professors and others who could later lead the country. The number of dead is disputed: 300,000 to three million."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sculpture of Refugees from 1971 Genocide - Liberation War Museum - Dhaka - Bangladesh (12826707374).jpg",
+        "caption": {
+          "de": "Flüchtlinge von 1971. Skulptur im Museum des Befreiungskriegs in Dhaka",
+          "en": "Refugees of 1971. Sculpture in the Liberation War Museum in Dhaka"
+        },
+        "credit": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300000,
+        "high": 3000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Bangladesch nennt drei Millionen, unabhängige Schätzungen liegen meist darunter.",
+          "en": "Bangladesh gives three million; independent estimates are mostly lower."
+        }
+      },
+      {
+        "measure": "displaced",
+        "low": 8000000,
+        "high": 10000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Flüchtlinge in Indien.",
+          "en": "Refugees in India."
+        }
+      }
+    ]
+  }
+}

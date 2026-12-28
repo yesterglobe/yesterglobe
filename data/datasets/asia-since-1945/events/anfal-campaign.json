@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:anfal-campaign",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Anfal: Völkermord an den Kurden",
+    "en": "Anfal: genocide against the Kurds"
+  },
+  "summary": {
+    "de": "Saddam Husseins Armee vernichtet Tausende kurdische Dörfer. Männer, Frauen und Kinder werden in die Wüste gefahren und erschossen.",
+    "en": "Saddam Hussein’s army destroys thousands of Kurdish villages. Men, women and children are driven into the desert and shot."
+  },
+  "time": {
+    "start": "1988-02-23",
+    "end": "1988-09-06"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q529723",
+    "wikipedia": {
+      "en": "Anfal campaign",
+      "de": "Anfal-Operation"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/reports/1993/iraqanfal/ANFALINT.htm",
+      "title": "Human Rights Watch: Introduction : GENOCIDE IN IRAQ: The Anfal Campaign Against the Kurds (Human Rights Watch Report, 1993)",
+      "locator": "Paragraphs beginning “· the wholesale destruction of some …”; “· the wholesale destruction of civilian …”; “· mass summary executions and mass …”; “Anfal--\"the Spoils\"--is the name of the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Anfal_campaign",
+      "title": "Wikipedia (en): Anfal campaign",
+      "locator": "Campaign; Summary; Military operations and chemical attacks; Introduction; Death toll"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.0, 35.3],
+      "name": {
+        "de": "Germian, Kurdistan",
+        "en": "Germian, Kurdistan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:iraq-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:kurds",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Jahren kämpfen Kurden im Nordirak für Selbstbestimmung, zuletzt an der Seite des Iran. 1987 gibt Saddam Hussein seinem Cousin Ali Hassan al-Madschid alle Macht im Norden. 1988 nimmt die Armee in acht Feldzügen ein kurdisches Gebiet nach dem anderen ein und wirft Giftgas auf Dörfer. Rund 2.000 Dörfer werden niedergebrannt und gesprengt, samt Schulen, Moscheen und Brunnen. Zehntausende Menschen verschwinden in Lagern, dann in Massengräbern. Der Staat nennt das „Anfal“, nach einer Sure des Koran, in der es um Kriegsbeute geht.",
+        "en": "For years Kurds in northern Iraq have fought for self-rule, lately on Iran’s side. In 1987 Saddam Hussein gives his cousin Ali Hassan al-Majid all power in the north. In 1988, in eight campaigns, the army takes one Kurdish area after another and drops poison gas on villages. Some 2,000 villages are burned and blown up, with their schools, mosques and wells. Tens of thousands of people vanish into camps and then into mass graves. The state calls this “Anfal”, after a chapter of the Quran that deals with the spoils of war."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Exhumed Shoes of Child Victim of Anfal Genocide - 3rd International Conference on Mass Graves in Iraq - Erbil - Iraq.jpg",
+        "caption": {
+          "de": "Schuhe eines Kindes, das bei der Anfal-Kampagne ermordet wurde, gefunden in einem Massengrab",
+          "en": "Shoes of a child murdered in the Anfal campaign, found in a mass grave"
+        },
+        "credit": "Adam Jones, Ph.D",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 50000,
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Human Rights Watch nennt 50.000 bis 100.000, kurdische Stellen bis zu 182.000, eine reine Hochrechnung.",
+          "en": "Human Rights Watch gives 50,000 to 100,000, Kurdish authorities up to 182,000, a mere projection."
+        }
+      }
+    ]
+  }
+}

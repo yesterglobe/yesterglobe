@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:soviet-war-in-afghanistan",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Sowjetunion marschiert ein",
+    "en": "The Soviet Union marches in"
+  },
+  "summary": {
+    "de": "Weihnachten 1979 kommen sowjetische Soldaten nach Kabul. Neun Jahre später ziehen sie ab, über eine Million Afghanen ist tot.",
+    "en": "At Christmas 1979 Soviet soldiers come to Kabul. Nine years later they leave, and more than a million Afghans are dead."
+  },
+  "time": {
+    "start": "1979-12-25",
+    "end": "1989-02-15"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q83085",
+    "wikipedia": {
+      "en": "Soviet–Afghan War",
+      "de": "Krieg in Afghanistan (1979–1989)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/poisonings-assassination-and-a-coup-the-secret-soviet-invasion-of-afghanistan/30347141.html",
+      "title": "Radio Free Europe/Radio Liberty: Poisonings, Assassination, And A Coup: The Secret Soviet Invasion Of Afghanistan",
+      "locator": "Paragraphs beginning “A KGB agent who had infiltrated …”; “A few hours later, the Afghan …”"
+    },
+    {
+      "url": "https://origins.osu.edu/milestones/december-2014-what-they-left-behind-soviet-union-afghanistan",
+      "title": "Origins, Ohio State University: What They Left Behind: The Soviet Union in Afghanistan",
+      "locator": "Paragraphs beginning “The Soviet leadership’s initial plan for …”; “In late December 1979—thirty-five years ago …”"
+    },
+    {
+      "url": "https://countrystudies.us/afghanistan/96.htm",
+      "title": "Library of Congress, Country Studies: Afghanistan",
+      "locator": "Paragraph beginning “At the same time a sharp …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+      "title": "Wikipedia (en): Soviet–Afghan War",
+      "locator": "Introduction; Military aid"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [69.12, 34.46],
+      "name": {
+        "de": "Tajbeg-Palast, Kabul",
+        "en": "Tajbeg Palace, Kabul"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:democratic-republic-of-afghanistan",
+        "role": "participant"
+      },
+      {
+        "actor": "people:afghans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Moskau traut dem afghanischen Präsidenten Amin nicht mehr. Ein Koch vom Geheimdienst vergiftet sein Essen, am Abend des 27. Dezember 1979 stürmen Spezialkräfte den Palast und töten ihn. Geplant sind sechs Monate. Doch in den Bergen kämpfen Mudschahedin, mit Waffen aus den USA, Pakistan und Saudi-Arabien. Die Sowjets bombardieren Dörfer und streuen Minen. Millionen Menschen fliehen nach Pakistan und in den Iran. Mehr als 14.000 sowjetische Soldaten sterben. Am 15. Februar 1989 rollt die letzte Kolonne über die Brücke nach Hause.",
+        "en": "Moscow no longer trusts the Afghan president Amin. A cook from the secret service poisons his food, and on the evening of 27 December 1979 special forces storm the palace and kill him. Six months are planned. But mujahideen fight in the mountains, with weapons from the USA, Pakistan and Saudi Arabia. The Soviets bomb villages and scatter mines. Millions of people flee to Pakistan and Iran. More than 14,000 Soviet soldiers die. On 15 February 1989 the last column rolls across the bridge towards home."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Afgan30mmAutoMinomet.jpg",
+        "caption": {
+          "de": "Sowjetische Soldaten in Afghanistan, 1986",
+          "en": "Soviet soldiers in Afghanistan, 1986"
+        },
+        "credit": "Кувакин Е. (1986); scanned and processed by User:Vizu (2009); размещено согласно Permissio",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "August 1984 - captured field guns in Jaji, Paktia.jpg",
+        "caption": {
+          "de": "Mudschahedin mit erbeuteten Geschützen, 1984",
+          "en": "Mujahideen with captured guns, 1984"
+        },
+        "credit": "Erwin Lux",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000000,
+        "high": 3000000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Afghanische Tote.",
+          "en": "Afghan dead."
+        }
+      }
+    ]
+  }
+}

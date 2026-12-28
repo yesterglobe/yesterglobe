@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:yemen-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg im Jemen",
+    "en": "War in Yemen"
+  },
+  "summary": {
+    "de": "Die Huthi erobern die Hauptstadt, Saudi-Arabien bombardiert. Die meisten Opfer sterben an Hunger und Krankheiten.",
+    "en": "The Houthis take the capital, Saudi Arabia bombs. Most victims die of hunger and disease."
+  },
+  "time": "2014-09",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q19686631",
+    "wikipedia": {
+      "en": "Yemeni civil war (2014–present)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/world-report/2019/country-chapters/yemen",
+      "title": "Human Rights Watch: World Report 2019: Yemen",
+      "locator": "Paragraphs beginning “People are seen near a bus …”; “Parties to the conflict have exacerbated …”; “The armed conflict has taken a …”; “Since 2015, Human Rights Watch has …”"
+    },
+    {
+      "url": "https://www.cfr.org/backgrounders/yemen-crisis",
+      "title": "Council on Foreign Relations: Yemen’s Tragedy: War, Stalemate, and Suffering",
+      "locator": "Paragraphs beginning “Houthi takeover. The Houthis captured much …”; “Tensions eased and humanitarian conditions improved …”; “The situation has worsened under a …”"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/politics/who-are-the-houthis-and-why-hasnt-the-u-s-retaliated-for-their-attacks-on-ships-in-the-middle-east",
+      "title": "PBS: Who are the Houthis and why hasn't the U.S. retaliated for their attacks on ships in the Middle East?",
+      "locator": "Paragraph beginning “Houthi rebels swept down from their …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)",
+      "title": "Wikipedia (en): Yemeni civil war (2014–present)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.206, 15.355],
+      "name": {
+        "de": "Sanaa",
+        "en": "Sana’a"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "formation:houthis",
+        "role": "participant"
+      },
+      {
+        "actor": "state:yemen",
+        "role": "participant"
+      },
+      {
+        "actor": "state:saudi-arabia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-arab-emirates",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im September 2014 nimmt eine Miliz aus den Bergen im Norden Sanaa ein: die Huthi, denen der Iran hilft. Der Präsident flieht nach Saudi-Arabien. Seit März 2015 fliegt ein Bündnis unter saudischer Führung Angriffe, auch auf Märkte, Kliniken und einen Bus voller Kinder. Die Huthi legen Minen und schicken Kinder in den Kampf. Beide halten Hilfe auf. Die UNO spricht von der größten humanitären Katastrophe der Welt. Nach ihrer Schätzung sterben mehr als 370.000 Menschen, über die Hälfte an Hunger und Krankheiten. 2022 hält eine Waffenruhe, im Herbst 2026 bricht sie.",
+        "en": "In September 2014 a militia from the mountains of the north takes Sana’a: the Houthis, who are helped by Iran. The president flees to Saudi Arabia. Since March 2015 an alliance led by Saudi Arabia has carried out air strikes, also on markets, clinics and a bus full of children. The Houthis lay mines and send children to fight. Both hold up aid. The UN speaks of the largest humanitarian catastrophe in the world. By its estimate more than 370,000 people die, more than half of them of hunger and disease. In 2022 a truce holds, and in the autumn of 2026 it breaks down."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destroyed house in the south of Sanaa 12-6-2015-4.jpg",
+        "caption": {
+          "de": "Zerstörtes Haus in Sanaa, Juni 2015",
+          "en": "Destroyed house in Sanaa, June 2015"
+        },
+        "credit": "Ibrahem Qasim",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 370000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mit den Opfern von Hunger und Krankheiten, nach einer Schätzung der UNO.",
+          "en": "Including victims of hunger and disease, by a UN estimate."
+        }
+      }
+    ]
+  }
+}

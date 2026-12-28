@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:covid-wuhan",
+  "kind": "event.disaster",
+  "title": {
+    "de": "In Wuhan beginnt die Pandemie",
+    "en": "The pandemic begins in Wuhan"
+  },
+  "summary": {
+    "de": "Ein Arzt warnt Kollegen und wird von der Polizei verwarnt. Drei Wochen später steht eine Millionenstadt still.",
+    "en": "A doctor warns colleagues and is reprimanded by the police. Three weeks later a city of millions stands still."
+  },
+  "time": "2019-12",
+  "salience": 5,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.pbs.org/wgbh/frontline/article/a-timeline-of-chinas-response-in-the-first-days-of-covid-19/",
+      "title": "PBS: A Timeline of China's Response in the First Days of COVID-19 | FRONTLINE | PBS | Official Site | Documentary Series",
+      "locator": "Paragraphs beginning “January 1, 2020 Wuhan police reprimand …”; “January 23, 2020 There are now …”"
+    },
+    {
+      "url": "https://globalvoices.org/2020/02/07/coronavirus-death-of-whistleblower-li-wenliang-sets-chinese-social-media-on-fire/",
+      "title": "Global Voices: Coronavirus death of whistleblower Li Wenliang sets Chinese social media on fire",
+      "locator": "Paragraph beginning “Ophthalmologist Li Wenliang was one of …”"
+    },
+    {
+      "url": "https://www.who.int/news/item/27-04-2020-who-timeline---covid-19",
+      "title": "World Health Organization: Archived: WHO Timeline - COVID-19",
+      "locator": "Paragraph beginning “Wuhan Municipal Health Commission, China, reported …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+      "title": "Wikipedia (en): COVID-19 pandemic",
+      "locator": "Deaths; Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [114.26, 30.62],
+      "name": {
+        "de": "Wuhan",
+        "en": "Wuhan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:peoples-republic-of-china",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ende Dezember 2019 behandeln Ärzte in Wuhan rätselhafte Lungenentzündungen. Der Augenarzt Li Wenliang warnt Freunde im Chat. Kurz nach Neujahr wirft ihm die Polizei vor, Gerüchte zu verbreiten, und er muss eine Erklärung unterschreiben. Das Virus reist schon mit. Am 23. Januar riegelt China die Stadt ab. Li stirbt im Februar selbst an Covid-19, Millionen Chinesen trauern im Netz. Weltweit sterben in den nächsten Jahren gut 7 Millionen Menschen nach amtlicher Zählung, wahrscheinlich weit mehr. Woher das Virus kam, ist bis heute nicht geklärt.",
+        "en": "At the end of December 2019 doctors in Wuhan treat puzzling cases of pneumonia. The eye doctor Li Wenliang warns friends in a chat. In the first days of January he is accused of spreading rumours and has to sign a statement. The virus is already travelling. On 23 January China seals off the city. In February Li himself dies of Covid-19, and millions of Chinese mourn online. In the following years just over 7 million people die worldwide by official count, probably far more. Where the virus came from has not been settled to this day."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 7100000,
+        "high": 35200000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Weltweit: gut 7 Millionen gemeldet, 18,5 bis 35,2 Millionen geschätzt.",
+          "en": "Worldwide: just over 7 million reported, 18.5 to 35.2 million estimated."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Citizens of Wuhan lining up outside of a drug store to buy masks during the Wuhan coronavirus outbreak.jpg",
+        "caption": {
+          "de": "Schlange vor einer Apotheke in Wuhan, Januar 2020",
+          "en": "Queue outside a pharmacy in Wuhan, January 2020"
+        },
+        "credit": "Chinanews.com / China News Service",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

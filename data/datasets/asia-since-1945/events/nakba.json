@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:nakba",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Nakba, die Vertreibung der Palästinenser",
+    "en": "The Nakba, the expulsion of the Palestinians"
+  },
+  "summary": {
+    "de": "Rund 750.000 Menschen verlieren ihre Heimat, die Hälfte aller Palästinenser. Israel lässt sie nicht zurück.",
+    "en": "About 750,000 people lose their homes, half of all Palestinians. Israel does not let them return."
+  },
+  "time": {
+    "start": "1947-12",
+    "end": "1949"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3266633",
+    "wikipedia": {
+      "en": "Nakba",
+      "de": "Nakba"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.un.org/unispal/en/about-the-nakba",
+      "title": "United Nations: About the Nakba | The Question of Palestine",
+      "locator": "Paragraphs beginning “As early as December 1948, the …”; “The Nakba, which means \"catastrophe\" in …”; “In November 1947, the UN General …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2023/05/1136662",
+      "title": "UN News: UN marks 75 years since displacement of 700,000 Palestinians",
+      "locator": "Paragraph beginning “The UN on Monday commemorated for …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nakba",
+      "title": "Wikipedia (en): Nakba",
+      "locator": "Introduction; Nov 1947 – May 1948; May 1948 – Oct 1948; Oct 1948 – Jul 1949"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.89, 31.95],
+      "name": {
+        "de": "Lydda",
+        "en": "Lydda"
+      },
+      "radiusKm": 70
+    },
+    "parties": [
+      {
+        "actor": "people:palestinians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:israel",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Schon im Bürgerkrieg fliehen die ersten aus Palästina oder werden vertrieben, erst von jüdischen Milizen, dann von Israels Armee. Viele glauben, sie kämen bald zurück. In Lydda und Ramle müssen im Juli 1948 Zehntausende gehen. Es gibt Dutzende Massaker. Mehr als 500 Dörfer und Stadtviertel sind am Ende leer. Die UNO beschließt, dass die Flüchtlinge heimkehren dürfen, aber Israel lässt sie nicht. Viele kommen in Lager. Heute leben mehr als fünf Millionen Flüchtlinge und Nachkommen im Nahen Osten. Sie nennen es Nakba, die Katastrophe. Ihr Zeichen ist der alte Hausschlüssel.",
+        "en": "Already in the civil war the first people flee from Palestine or are driven out, at first by Jewish militias, then by Israel’s army. Many believe they will soon be back. In Lydda and Ramle tens of thousands have to leave in July 1948. There are dozens of massacres. In the end more than 500 villages and city quarters are empty. The UN decides that the refugees may return, but Israel does not let them. Many end up in camps. Today more than five million refugees and descendants live in the Middle East. They call it the Nakba, the catastrophe. Its symbol is the old house key."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Haifa 1948 expulsion.jpg",
+        "caption": {
+          "de": "Arabische Einwohner müssen Haifa verlassen, bewacht von Männern der Hagana, April 1948",
+          "en": "Arab residents have to leave Haifa, guarded by men of the Haganah, April 1948"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Nahr al-Bared refugee camp 1952.webp",
+        "caption": {
+          "de": "Palästinenser im Flüchtlingslager Nahr al-Bared im Libanon, 1952",
+          "en": "Palestinians in the refugee camp Nahr al-Bared in Lebanon, 1952"
+        },
+        "credit": "S. Madver",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 750000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die UNO nennt 700.000.",
+          "en": "The UN gives 700,000."
+        }
+      }
+    ]
+  }
+}

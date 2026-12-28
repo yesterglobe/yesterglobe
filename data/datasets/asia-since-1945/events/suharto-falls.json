@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:suharto-falls",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Suharto tritt ab",
+    "en": "Suharto steps down"
+  },
+  "summary": {
+    "de": "Studenten besetzen das Parlament, die Hauptstadt brennt. Nach 32 Jahren gibt Indonesiens Herrscher auf.",
+    "en": "Students occupy the parliament, and the capital burns. After 32 years Indonesia’s ruler gives up."
+  },
+  "time": {
+    "start": "1998-05-12",
+    "end": "1998-05-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q5432165",
+    "wikipedia": {
+      "en": "Fall of Suharto"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/legacy/reports98/indonesia2/Borneote-04.htm",
+      "title": "Human Rights Watch: Academic Freedom in Indonesia: The Soeharto Legacy on Campus",
+      "locator": "Paragraph beginning “President Soeharto resigned from office on …”"
+    },
+    {
+      "url": "https://globalvoices.org/2018/06/15/this-digital-novel-narrates-the-violence-against-ethnic-chinese-during-the-1998-riots-in-indonesia/",
+      "title": "Global Voices: This digital novel narrates the violence against ethnic Chinese during the 1998 riots in Indonesia",
+      "locator": "Paragraphs beginning “In May 1998, violent riots erupted …”; “After two decades, victims of the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fall_of_Suharto",
+      "title": "Wikipedia (en): Fall of Suharto",
+      "locator": "Introduction; Military involvement in the riots; Unrest, violence, and riots; Resignation of Suharto"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [106.8, -6.21],
+      "name": {
+        "de": "Jakarta",
+        "en": "Jakarta"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:indonesia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chinese-of-indonesia",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vieles ist unbezahlbar geworden, der Präsident und seine Vertrauten aber sind reich. Am 12. Mai 1998 werden vier Studenten der Universität Trisakti erschossen. Tagelang wird geplündert und gebrannt. Viele Angriffe treffen Chinesen, Läden gehen in Flammen auf, Frauen werden vergewaltigt. Mehr als tausend Menschen sterben, viele in brennenden Häusern. Studenten besetzen das Parlament und bleiben. Am 21. Mai tritt Suharto zurück. Seitdem wählt Indonesien frei. Viele Opfer warten noch immer auf Gerechtigkeit.",
+        "en": "Many things have become too expensive, while the president and those close to him are rich. On 12 May 1998 four students of Trisakti University are shot. For days there is looting and burning. Many attacks are aimed at Chinese people, shops go up in flames, and women are raped. More than a thousand people die, many in burning buildings. Students occupy the parliament and stay. On 21 May Suharto resigns. Since then Indonesia has been voting freely. Many victims are still waiting for justice."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mahasiswa di DPR-MPR (cropped).jpg",
+        "caption": {
+          "de": "Studierende am Parlament in Jakarta feiern Suhartos Rücktritt, Mai 1998",
+          "en": "Students at the parliament in Jakarta celebrate Suharto’s resignation, May 1998"
+        },
+        "credit": "Kaliper1",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mehr als 1.000.",
+          "en": "More than 1,000."
+        }
+      }
+    ]
+  }
+}

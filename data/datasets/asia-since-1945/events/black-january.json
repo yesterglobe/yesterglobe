@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:black-january",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Schwarzer Januar in Baku",
+    "en": "Black January in Baku"
+  },
+  "summary": {
+    "de": "Sowjetische Panzer rollen nachts in die Stadt und schießen. Danach ist Aserbaidschan für Moskau verloren.",
+    "en": "Soviet tanks roll into the city at night and shoot. After that Azerbaijan is lost to Moscow."
+  },
+  "time": {
+    "start": "1990-01-19",
+    "end": "1990-01-20"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q734004",
+    "wikipedia": {
+      "en": "Black January",
+      "de": "Schwarzer Januar"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/azerbaijanis-mark-30th-anniversary-of-bloody-black-january-crackdown/30383248.html",
+      "title": "Radio Free Europe/Radio Liberty: Azerbaijanis Mark 30th Anniversary Of Bloody 'Black January' Crackdown",
+      "locator": "Paragraphs beginning “1 Residents of Baku wave to …”; “4 Azerbaijanis surround a victim of …”; “13 Nearly 500,000 people attend a …”; “14 During a funeral on January …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_January",
+      "title": "Wikipedia (en): Black January",
+      "locator": "Introduction; Events"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [49.867, 40.409],
+      "name": {
+        "de": "Baku",
+        "en": "Baku"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:azerbaijanis",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mitte Januar 1990 machen Gruppen in Baku Jagd auf Armenier, 48 Menschen sterben, Tausende fliehen. Eine Woche später greift Moskau ein. Es will die Gewalt beenden, sagt es, und es fürchtet, dass Aserbaidschan sich löst. In der Nacht zum 20. Januar rücken 26.000 Soldaten ein. Sie schießen ohne Warnung in die Menge. Etwa 150 Menschen sterben, nach anderen Angaben mehr als 200. Zwei Tage später kommen fast 500.000 Menschen zur Beerdigung. Viele werfen dort ihr Parteibuch weg. Im Jahr darauf ist Aserbaidschan unabhängig.",
+        "en": "In mid-January 1990 groups in Baku hunt Armenians; 48 people die, and thousands flee. A week later Moscow steps in. It says it wants to stop the violence, and it fears that Azerbaijan will break away. In the night before 20 January 26,000 soldiers move in. They fire into the crowd without warning. About 150 people die; according to other figures more than 200. Two days later almost 500,000 people come to the funeral. Many throw away their party cards there. The year after, Azerbaijan is independent."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 130,
+        "high": 200,
+        "confidence": "approximate",
+        "note": {
+          "de": "Amtlich 147, andere Quellen sprechen von über 200.",
+          "en": "Officially 147; other sources speak of over 200."
+        }
+      }
+    ]
+  }
+}

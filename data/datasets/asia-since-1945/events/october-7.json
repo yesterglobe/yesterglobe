@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:october-7",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Überfall der Hamas am 7. Oktober",
+    "en": "The Hamas attack of 7 October"
+  },
+  "summary": {
+    "de": "An einem Feiertag ermorden Terroristen aus Gaza rund 1.200 Menschen in Israel. 251 verschleppen sie.",
+    "en": "On a holiday terrorists from Gaza murder about 1,200 people in Israel. They abduct 251."
+  },
+  "time": "2023-10-07",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q122976243",
+    "wikipedia": {
+      "en": "October 7 attacks",
+      "de": "Terrorangriff der Hamas auf Israel 2023"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2024/07/17/october-7-crimes-against-humanity-war-crimes-hamas-led-groups",
+      "title": "Human Rights Watch: October 7 Crimes Against Humanity, War Crimes by Hamas-led Groups",
+      "locator": "Paragraphs beginning “The 236-page report, “‘I Can’t Erase …”; “On the morning of October 7 …”; “Human Rights Watch research found that …”"
+    },
+    {
+      "url": "https://news.un.org/en/story/2024/06/1150946",
+      "title": "UN News: Gaza: Hamas, Israel committed war crimes, claims independent rights probe",
+      "locator": "Paragraph beginning “The Commission further noted that in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/October_7_attacks",
+      "title": "Wikipedia (en): October 7 attacks",
+      "locator": "Introduction; Incursions into southern Israel; Casualties; Sexual violence"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [34.4697, 31.3977],
+      "name": {
+        "de": "Gelände des Nova-Festivals bei Reʼim",
+        "en": "Nova festival site near Re’im"
+      },
+      "radiusKm": 25
+    },
+    "parties": [
+      {
+        "actor": "formation:hamas",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:israel",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 7. Oktober 2023 fliegen Tausende Raketen aus Gaza. Tausende Kämpfer durchbrechen den Zaun, auch mit Gleitschirmen. In den Kibbuzim gehen sie von Haus zu Haus, erschießen Familien und zünden Häuser an. Auf dem Nova-Festival töten sie 364 junge Leute, die getanzt haben. Es gibt Vergewaltigungen. Insgesamt sterben 1.195 Menschen, darunter 36 Kinder. 251 Menschen verschleppen sie nach Gaza. So viele Juden wurden seit dem Holocaust an keinem Tag ermordet. Human Rights Watch nennt es Verbrechen gegen die Menschlichkeit.",
+        "en": "On the morning of 7 October 2023 thousands of rockets are fired from Gaza. Thousands of fighters break through the fence, some with paragliders. In the kibbutzim they go from house to house, shoot families and set homes on fire. At the Nova festival they kill 364 young people who had been dancing. There are rapes. In all 1,195 people die, among them 36 children. They abduct 251 people to Gaza. On no day since the Holocaust have so many Jews been murdered. Human Rights Watch calls it crimes against humanity."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "120275 memorial site - reim forest PikiWiki Israel.jpg",
+        "caption": {
+          "de": "Bilder der Ermordeten am Ort des Festivals bei Re’im",
+          "en": "Pictures of the murdered at the site of the festival near Re’im"
+        },
+        "credit": "ליזי שאנן",
+        "license": "CC BY 2.5"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1195,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

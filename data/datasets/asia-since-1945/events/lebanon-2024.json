@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:lebanon-2024",
+  "kind": "event.war",
+  "title": {
+    "de": "Explodierende Pager im Libanon",
+    "en": "Exploding pagers in Lebanon"
+  },
+  "summary": {
+    "de": "Tausende Geräte der Hisbollah gehen im selben Moment hoch. Zehn Tage später tötet Israel ihren Anführer.",
+    "en": "Thousands of Hezbollah’s devices blow up at the same moment. Ten days later Israel kills its leader."
+  },
+  "time": {
+    "start": "2024-09-17",
+    "end": "2024-09-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.pbs.org/newshour/world/what-to-know-about-the-israel-hezbollah-conflict",
+      "title": "PBS: What to know about the Israel-Hezbollah conflict",
+      "locator": "Paragraphs beginning “That strike came after the shock …”; “Then, on Monday, Israel launched a …”"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/who-was-hassan-nasrallah-the-longtime-leader-of-hezbollah-assassinated-by-israel",
+      "title": "PBS: Who was Hassan Nasrallah, the longtime leader of Hezbollah assassinated by Israel?",
+      "locator": "Paragraphs beginning “Two days after its leader, 39-year-old …”; “Nasrallah, who spearheaded Hezbollah's war against …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.508, 33.855],
+      "name": {
+        "de": "Südliche Vororte von Beirut",
+        "en": "Southern suburbs of Beirut"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:israel",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:hezbollah",
+        "role": "defender"
+      },
+      {
+        "actor": "people:lebanese",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem Krieg in Gaza schießt die Hisbollah aus dem Libanon Raketen auf Israel, und Israel schießt zurück. Im September 2024 explodieren an zwei Tagen Tausende Pager und Funkgeräte der Hisbollah in vielen Orten des Libanon. Mindestens 37 Menschen sterben, darunter zwei Kinder, rund 3.000 werden verletzt. An einem einzigen Tag danach töten israelische Bomben mehr als 490 Libanesen. Dann trifft es Hassan Nasrallah, der die Miliz 32 Jahre lang geführt hat. Israels Luftwaffe zerstört dafür mehrere Wohnhäuser in Beirut.",
+        "en": "Since the war in Gaza began, Hezbollah has fired rockets from Lebanon at Israel, and Israel has fired back. In September 2024 thousands of Hezbollah’s pagers and walkie-talkies explode on two days in many places in Lebanon. At least 37 people die, two children among them, and about 3,000 are wounded. On a single day afterwards Israeli bombs kill more than 490 Lebanese. Then it is the turn of Hassan Nasrallah, who has led the militia for 32 years. To kill him, Israel’s air force destroys several apartment buildings in Beirut."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 700,
+        "high": 800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bei den Explosionen 37 bis 39, dann mehr als 700 in fünf Tagen.",
+          "en": "In the explosions 37 to 39, then more than 700 in five days."
+        }
+      }
+    ]
+  }
+}

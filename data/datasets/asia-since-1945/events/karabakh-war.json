@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:karabakh-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg um Bergkarabach",
+    "en": "The war over Nagorno-Karabakh"
+  },
+  "summary": {
+    "de": "Zwei Völker, die als Nachbarn lebten, vertreiben einander. Am Ende haben mehr als eine Million Menschen ihr Zuhause verloren.",
+    "en": "Two peoples who lived as neighbours drive each other out. In the end more than a million people have lost their homes."
+  },
+  "time": {
+    "start": "1988-02-20",
+    "end": "1994-05-12"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q381375",
+    "wikipedia": {
+      "en": "First Nagorno-Karabakh War",
+      "de": "Erster Krieg um Bergkarabach"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+      "title": "Council on Foreign Relations: Tensions Between Armenia and Azerbaijan | Global Conflict Tracker",
+      "locator": "Paragraph beginning “In 1923, the Soviet Union established …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War",
+      "title": "Wikipedia (en): First Nagorno-Karabakh War",
+      "locator": "Introduction; 1994 ceasefire; Stepanakert under siege"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [46.75, 39.82],
+      "name": {
+        "de": "Stepanakert, Bergkarabach",
+        "en": "Stepanakert, Nagorno-Karabakh"
+      },
+      "radiusKm": 80
+    },
+    "parties": [
+      {
+        "actor": "state:armenia",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:azerbaijan",
+        "role": "defender"
+      },
+      {
+        "actor": "people:armenians",
+        "role": "participant"
+      },
+      {
+        "actor": "people:azerbaijanis",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mit dem Ende der Sowjetunion wird aus dem Streit um Bergkarabach offener Krieg. Die Armenier dort erklären sich unabhängig, Aserbaidschan belagert ihre Hauptstadt Stepanakert. Dann siegen die Armenier. 1993 besetzen sie auch sieben Bezirke ringsum, in denen vor allem Aserbaidschaner leben. 724.000 Aserbaidschaner und 300.000 bis 500.000 Armenier verlieren in diesen Jahren ihre Heimat. Am 12. Mai 1994 schweigen die Waffen. Einen Friedensvertrag gibt es nicht. Fast dreißig Jahre lang bleibt Karabach ein Staat, den kein Land anerkennt.",
+        "en": "With the end of the Soviet Union the dispute over Nagorno-Karabakh becomes open war. The Armenians there declare independence, and Azerbaijan besieges their capital, Stepanakert. Then the Armenians win. In 1993 they also occupy seven surrounding districts where mostly Azerbaijanis live. In these years 724,000 Azerbaijanis and between 300,000 and 500,000 Armenians lose their homes. On 12 May 1994 the guns fall silent. There is no peace treaty. For almost thirty years Karabakh remains a state that no country recognizes."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Agdam-nagorno-karabakh-3.jpg",
+        "caption": {
+          "de": "Die zerstörte und verlassene Stadt Ağdam, 2008",
+          "en": "The destroyed and abandoned town of Aghdam, 2008"
+        },
+        "credit": "Joaoleitao",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 1024000,
+        "high": 1224000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Seit 1988, beide Seiten zusammen.",
+          "en": "Since 1988, both sides together."
+        }
+      }
+    ]
+  }
+}

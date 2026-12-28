@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:six-day-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Sechstagekrieg",
+    "en": "The Six-Day War"
+  },
+  "summary": {
+    "de": "Israel schlägt drei Nachbarn in sechs Tagen und besetzt ihr Land. Um diese Gebiete wird bis heute gestritten.",
+    "en": "Israel defeats three neighbours in six days and occupies their land. These territories are still in dispute today."
+  },
+  "time": {
+    "start": "1967-06-05",
+    "end": "1967-06-10"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q49077",
+    "wikipedia": {
+      "en": "Six-Day War",
+      "de": "Sechstagekrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967",
+      "title": "Office of the Historian, U.S. Department of State: Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+      "locator": "Paragraphs beginning “Between June 5 and June 10 …”; “The administration’s concept of “land-for-peace” solidified …”"
+    },
+    {
+      "url": "https://www.cfr.org/education/learn/timelines/israeli-palestinian-conflict-timeline",
+      "title": "Council on Foreign Relations: Israeli-Palestinian Conflict Timeline | CFR Education",
+      "locator": "Paragraph beginning “After Egyptian, Jordanian, and Syrian forces …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Six-Day_War",
+      "title": "Wikipedia (en): Six-Day War",
+      "locator": "Background; Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.2345, 31.7767],
+      "name": {
+        "de": "Altstadt von Jerusalem",
+        "en": "Old City of Jerusalem"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "state:israel",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:republic-of-egypt",
+        "role": "defender"
+      },
+      {
+        "actor": "state:jordan",
+        "role": "defender"
+      },
+      {
+        "actor": "state:syria",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Moskau meldet Ägypten fälschlich, Israel wolle Syrien angreifen. Präsident Nasser schickt Truppen in den Sinai und sperrt Israels Zugang zum Roten Meer. Am 5. Juni 1967 schlägt Israel zu: Seine Flugzeuge überraschen die ägyptischen auf ihren Flugplätzen. In sechs Tagen erobert es den Sinai, den Gazastreifen, das Westjordanland, Ost-Jerusalem und die Golanhöhen. Mehr als 15.000 Araber und weniger als 1.000 Israelis sterben. Rund 300.000 Palästinenser und 100.000 Syrer fliehen oder werden vertrieben. Bald entstehen die ersten israelischen Siedlungen.",
+        "en": "Moscow falsely tells Egypt that Israel is about to attack Syria. President Nasser sends troops into the Sinai and closes Israel’s access to the Red Sea. On 5 June 1967 Israel strikes: its aircraft surprise the Egyptian ones on their airfields. In six days it takes the Sinai, the Gaza Strip, the West Bank, East Jerusalem and the Golan Heights. More than 15,000 Arabs and fewer than 1,000 Israelis die. About 300,000 Palestinians and 100,000 Syrians flee or are driven out. Soon the first Israeli settlements arise."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "6 Day War-Amos.jpg",
+        "caption": {
+          "de": "Israelische Soldaten im Sinai, Juni 1967",
+          "en": "Israeli soldiers in the Sinai, June 1967"
+        },
+        "credit": "Rafi Rogel (רפי רוגל)",
+        "license": "Attribution"
+      },
+      {
+        "type": "image",
+        "commons": "Expulsion of Syrians from Golan Heights.jpg",
+        "caption": {
+          "de": "Syrische Bewohner müssen den Golan verlassen, 1967",
+          "en": "Syrian residents have to leave the Golan, 1967"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 15000,
+        "high": 16000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Mehr als 15.000 auf arabischer, weniger als 1.000 auf israelischer Seite.",
+          "en": "More than 15,000 on the Arab and fewer than 1,000 on the Israeli side."
+        }
+      },
+      {
+        "measure": "displaced",
+        "low": 380000,
+        "high": 425000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

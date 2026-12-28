@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:tohoku-tsunami",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Die Flut von Tohoku",
+    "en": "The wave of Tohoku"
+  },
+  "summary": {
+    "de": "Vor Japan bebt das Meer so stark wie nie gemessen. Eine Welle löscht ganze Orte aus, fast 20.000 Menschen sterben.",
+    "en": "Off Japan the sea floor shakes more strongly than ever measured there. A wave wipes out entire towns, and almost 20,000 people die."
+  },
+  "time": "2011-03-11",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q36204",
+    "wikipedia": {
+      "en": "2011 Tōhoku earthquake and tsunami",
+      "de": "Tōhoku-Erdbeben 2011"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.nippon.com/en/japan-data/h02705/",
+      "title": "Nippon.com: The State of Fukushima’s Recovery 15 Years after 3/11",
+      "locator": "Paragraphs beginning “According to Reconstruction Agency data, the …”; “The magnitude 9.0 quake struck on …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2011_Tōhoku_earthquake_and_tsunami",
+      "title": "Wikipedia (en): 2011 Tōhoku earthquake and tsunami",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [141.5, 38.43],
+      "name": {
+        "de": "Küste von Tohoku",
+        "en": "Coast of Tohoku"
+      },
+      "radiusKm": 200
+    },
+    "parties": [
+      {
+        "actor": "state:japan-since-1947",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Um 14:46 Uhr bebt die Erde sechs Minuten lang, mit einer Stärke von 9,0 bis 9,1. Auch in Tokio schwankt der Boden stark. Dann kommt das Meer. An manchen Stellen reicht das Wasser bis 40 Meter hoch, es überspült Deiche und reißt Häuser, Schiffe und Autos mit. Viele haben nur Minuten zur Flucht. Mit den Folgen sterben mehr als 19.700 Menschen, rund 2.500 bleiben vermisst. 470.000 müssen ihr Zuhause verlassen. Im Atomkraftwerk Fukushima fällt der Strom aus.",
+        "en": "At 14:46 the earth shakes for six minutes, with a magnitude of 9.0 to 9.1. In Tokyo too the ground shakes hard. Then comes the sea. In some places the water reaches up to 40 metres high, washes over the dykes and sweeps away houses, ships and cars. Many have only minutes to flee. Including those who died of the consequences, more than 19,700 people lose their lives, and around 2,500 remain missing. 470,000 have to leave their homes. At the Fukushima nuclear power plant the power fails."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Carried train in Ishinomaki Line.JPG",
+        "caption": {
+          "de": "Ein Zug, den die Welle fortgetragen hat, 30. März 2011",
+          "en": "A train carried away by the wave, 30 March 2011"
+        },
+        "credit": "ChiefHira",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "2011TsunamiFireVehicles.jpg",
+        "caption": {
+          "de": "Otsuchi nach dem Tsunami, März 2011",
+          "en": "Otsuchi after the tsunami, March 2011"
+        },
+        "credit": "Mass Communication Specialist 3rd Class Dylan McCord",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 19782,
+        "note": {
+          "de": "Mit den späteren Todesfällen durch die Folgen. 2.550 gelten als vermisst.",
+          "en": "Including later deaths from the consequences. 2,550 are counted as missing."
+        }
+      },
+      {
+        "measure": "displaced",
+        "best": 470000,
+        "confidence": "approximate",
+        "note": {
+          "de": "In den ersten Tagen.",
+          "en": "In the first days."
+        }
+      }
+    ]
+  }
+}

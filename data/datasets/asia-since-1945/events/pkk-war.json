@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:pkk-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg um die Kurden in der Türkei",
+    "en": "The war over the Kurds in Turkey"
+  },
+  "summary": {
+    "de": "Ihre Sprache ist verboten, sie heißen „Bergtürken“. Eine Kurdenpartei greift zu den Waffen, vierzig Jahre lang.",
+    "en": "Their language is banned, they are called “Mountain Turks”. A Kurdish party takes up arms, for forty years."
+  },
+  "time": {
+    "start": "1984",
+    "end": "2025-05"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6445763",
+    "wikipedia": {
+      "en": "Kurdish–Turkish conflict"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-turkey-and-armed-kurdish-groups",
+      "title": "Council on Foreign Relations: Conflict Between Turkey and Armed Kurdish Groups | Global Conflict Tracker",
+      "locator": "Paragraphs beginning “In response, Turkey launched a counterinsurgency …”; “Approximately thirty million Kurds live in …”; “In 2025, the Kurdistan Workers’ Party …”; “After visiting Öcalan in prison, a …”"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/imprisoned-kurdish-leader-urges-his-pkk-militant-group-to-disarm-to-make-peace-with-turkey",
+      "title": "PBS: Imprisoned Kurdish leader urges his PKK militant group to disarm to make peace with Turkey",
+      "locator": "Paragraph beginning “Founded by Ocalan in 1978, the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kurdish–Turkish_conflict",
+      "title": "Wikipedia (en): Kurdish–Turkish conflict",
+      "locator": "Government measures after 1937; Kurdistan Workers' Party insurgency (1978–2025)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [42.459, 37.519],
+      "name": {
+        "de": "Südosten der Türkei",
+        "en": "South-east of Turkey"
+      },
+      "radiusKm": 150
+    },
+    "parties": [
+      {
+        "actor": "formation:pkk",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:turkey",
+        "role": "defender"
+      },
+      {
+        "actor": "people:kurds",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange leugnet der türkische Staat, dass es Kurden gibt. Er streicht das Wort aus den Büchern und nennt sie „Bergtürken“. 1978 gründet Abdullah Öcalan die PKK, seit 1984 kämpft sie im Südosten. Die Türkei und der Westen stufen sie als Terrororganisation ein. Im Kampf gegen sie vertreibt die Armee Hunderttausende. Etwa 40.000 Menschen sterben. 1999 fassen Agenten Öcalan in Kenia. Im Februar 2025 ruft er aus dem Gefängnis dazu auf, die Waffen niederzulegen. Im Mai beschließt die PKK ihre Auflösung.",
+        "en": "For a long time the Turkish state denies that Kurds exist. It deletes the word from the books and calls them “Mountain Turks”. In 1978 Abdullah Öcalan founds the PKK, and from 1984 it fights in the south-east. Turkey and the West classify it as a terrorist organization. Fighting it, the army drives hundreds of thousands from their homes. About 40,000 people die. In 1999 agents seize Öcalan in Kenya. In February 2025 he calls from prison for the weapons to be laid down. In May the PKK decides to dissolve itself."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cizre çatışmaları, 2 Mart 2016.jpg",
+        "caption": {
+          "de": "Zerstörtes Viertel in Cizre, 2. März 2016",
+          "en": "Destroyed quarter in Cizre, 2 March 2016"
+        },
+        "credit": "Nedim Yılmaz",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 40000,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

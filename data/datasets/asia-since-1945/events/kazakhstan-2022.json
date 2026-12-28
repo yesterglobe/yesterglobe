@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:kazakhstan-2022",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Blutiger Januar in Kasachstan",
+    "en": "Bloody January in Kazakhstan"
+  },
+  "summary": {
+    "de": "Erst geht es um den Preis für Autogas, dann um die ganze alte Macht. Der Präsident lässt ohne Warnung schießen.",
+    "en": "First it is about the price of car fuel, then about the whole old order. The president gives orders to shoot without warning."
+  },
+  "time": {
+    "start": "2022-01-02",
+    "end": "2022-01-11"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q110413718",
+    "wikipedia": {
+      "en": "2022 Kazakh unrest",
+      "de": "Unruhen in Kasachstan 2022"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.hrw.org/news/2022/12/20/kazakhstan-no-justice-january-protest-abuses",
+      "title": "Human Rights Watch: Kazakhstan: No Justice for January Protest Abuses",
+      "locator": "Paragraphs beginning “According to official figures, 238 people …”; “Nearly a year after the January …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+      "title": "Wikipedia (en): 2022 Kazakh unrest",
+      "locator": "Introduction; 5 January; Zhanaozen strike"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [76.945, 43.238],
+      "name": {
+        "de": "Almaty",
+        "en": "Almaty"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kazakhstan",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:kazakhs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Zum neuen Jahr verdoppelt sich der Preis für Flüssiggas, mit dem viele fahren. Am 2. Januar 2022 gehen in der Ölstadt Schangaösen die ersten auf die Straße, nach Tagen das ganze Land. „Alter, geh weg!“, rufen sie und meinen Nursultan Nasarbajew, der noch immer die Fäden zieht. In Almaty brennen Amtsgebäude, Plünderer ziehen umher. Präsident Tokajew befiehlt, ohne Warnung zu schießen, und holt russische Truppen. 238 Menschen sterben. Viele Verhaftete werden gefoltert. Nasarbajew verliert seine Ämter.",
+        "en": "At the new year the price of the liquefied gas many people drive with doubles. On 2 January 2022 the first take to the streets in the oil town of Zhanaozen, and within days the whole country. “Old man, leave!” they shout, meaning Nursultan Nazarbayev, who still pulls the strings. In Almaty government buildings burn, and looters roam. President Tokayev orders troops to shoot without warning and brings in Russian forces. 238 people die. Many of those arrested are tortured. Nazarbayev loses his posts."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "2022 Kazakhstan protests — Aqtobe, January 4 (01).jpg",
+        "caption": {
+          "de": "Protest in Aqtöbe, 4. Januar 2022",
+          "en": "Protest in Aktobe, 4 January 2022"
+        },
+        "credit": "Esetok",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 238,
+        "confidence": "approximate"
+      }
+    ]
+  }
+}

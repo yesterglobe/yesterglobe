@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:sumgait-pogrom",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Der Pogrom von Sumqayıt",
+    "en": "The Sumgait pogrom"
+  },
+  "summary": {
+    "de": "Die Armenier in Karabach wollen nicht mehr zu Aserbaidschan gehören. In einer Industriestadt jagt ein Mob ihre Landsleute.",
+    "en": "The Armenians of Karabakh no longer want to belong to Azerbaijan. In an industrial town a mob hunts their fellow Armenians."
+  },
+  "time": {
+    "start": "1988-02-27",
+    "end": "1988-02-29"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1144602",
+    "wikipedia": {
+      "en": "Sumgait pogrom",
+      "de": "Pogrom in Sumgait"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.rferl.org/a/1088062.html",
+      "title": "Radio Free Europe/Radio Liberty: Azerbaijan: Armenians and Azerbaijanis Remember Suffering",
+      "locator": "Paragraph beginning “Sumgait, Azerbaijan; 2 March 1998 (RFE/RL) …”"
+    },
+    {
+      "url": "https://globalvoices.org/2012/02/29/armenia-sumgait-pogrom-anniversary/",
+      "title": "Global Voices: Armenia: Sumgait Pogrom Anniversary",
+      "locator": "Paragraph beginning “The Armenian Observer posts the harrowing …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sumgait_pogrom",
+      "title": "Wikipedia (en): Sumgait pogrom",
+      "locator": "Introduction; Pogrom and atrocities"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War",
+      "title": "Wikipedia (en): First Nagorno-Karabakh War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [49.67, 40.59],
+      "name": {
+        "de": "Sumqayıt, Aserbaidschan",
+        "en": "Sumgait, Azerbaijan"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:armenians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:azerbaijanis",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bergkarabach liegt in Aserbaidschan, aber die meisten Bewohner sind Armenier. Am 20. Februar 1988 stimmt ihr Parlament dafür, zu Armenien zu gehören. Eine Woche später ziehen in Sumqayıt Männer von Haus zu Haus, suchen Armenier und erschlagen sie. Die Polizei sieht zu. Manche Aserbaidschaner verstecken ihre Nachbarn und riskieren dabei das eigene Leben. Nach drei Tagen sind 26 Armenier tot, auch sechs Aserbaidschaner. Viele glauben, es waren mehr. Danach fliehen in beiden Republiken Hunderttausende vor den Nachbarn.",
+        "en": "Nagorno-Karabakh lies in Azerbaijan, but most of its inhabitants are Armenians. On 20 February 1988 their parliament votes to belong to Armenia. A week later men go from house to house in Sumgait, look for Armenians and beat them to death. The police look on. Some Azerbaijanis hide their neighbours and risk their own lives by doing so. After three days 26 Armenians are dead, and six Azerbaijanis as well. Many believe there were more. After that hundreds of thousands in both republics flee from their neighbours."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sumgait pogrom memorial Stepanakert.jpg",
+        "caption": {
+          "de": "Denkmal für die Opfer in Stepanakert, 2015",
+          "en": "Memorial to the victims in Stepanakert, 2015"
+        },
+        "credit": "Yerevantsi",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 32,
+        "high": 200,
+        "confidence": "disputed",
+        "note": {
+          "de": "Amtliche Zahl: 26 Armenier und 6 Aserbaidschaner. Armenische Schätzungen liegen weit höher.",
+          "en": "Official figure: 26 Armenians and 6 Azerbaijanis. Armenian estimates are far higher."
+        }
+      }
+    ]
+  }
+}

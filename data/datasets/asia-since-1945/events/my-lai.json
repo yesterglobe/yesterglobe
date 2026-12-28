@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "asia:my-lai",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von My Lai",
+    "en": "The My Lai massacre"
+  },
+  "summary": {
+    "de": "US-Soldaten ermorden an einem Vormittag Hunderte Dorfbewohner. Ein Hubschrauberpilot stellt sich ihnen in den Weg.",
+    "en": "In one morning US soldiers murder hundreds of villagers. A helicopter pilot stands in their way."
+  },
+  "time": "1968-03-16",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q183421",
+    "wikipedia": {
+      "en": "My Lai massacre",
+      "de": "Massaker von Mỹ Lai"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/asia-and-africa/southeast-asia-history/my-lai-incident",
+      "title": "Encyclopedia.com: My Lai Incident",
+      "locator": "Paragraphs beginning “On March 16, 1968, in the …”; “The environment of guerrilla warfare, a …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/My_Lai_massacre",
+      "title": "Wikipedia (en): My Lai massacre",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [108.87, 15.18],
+      "name": {
+        "de": "My Lai, Südvietnam",
+        "en": "My Lai, South Vietnam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-states",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:vietnamese",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Soldaten erwarten Gegner und finden Frauen, Kinder und Alte beim Frühstück. Niemand schießt auf sie. Trotzdem treiben sie die Menschen in einen Graben und töten sie, Frauen werden vergewaltigt. Der Pilot Hugh Thompson landet zwischen Soldaten und Dorfbewohnern und droht, auf die eigenen Leute zu schießen. So rettet er einige. Die Armee meldet einen Sieg. Erst nach anderthalb Jahren deckt ein Reporter das Verbrechen auf. Nur Leutnant William Calley wird verurteilt, er sitzt dreieinhalb Jahre im Hausarrest.",
+        "en": "The soldiers expect enemies and find women, children and old people at breakfast. Nobody fires at them. Even so they herd the people into a ditch and kill them, and women are raped. The pilot Hugh Thompson lands between soldiers and villagers and threatens to fire at his own side. In this way he saves some. The army reports a victory. Only after a year and a half does a reporter reveal the crime. Only Lieutenant William Calley is convicted, and he serves three and a half years under house arrest."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Monument of the My Lai Massacre (2).jpg",
+        "caption": {
+          "de": "Denkmal in My Lai",
+          "en": "Memorial in My Lai"
+        },
+        "credit": "-JvL- from Netherlands",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Burningdwelling2.jpg",
+        "caption": {
+          "de": "Ein US-Soldat setzt ein Haus in My Lai in Brand, 16. März 1968. Foto des Armeefotografen Ronald Haeberle",
+          "en": "A US soldier sets fire to a house in My Lai, 16 March 1968. Photo by the army photographer Ronald Haeberle"
+        },
+        "credit": "Ronald L. Haeberle",
+        "license": "Public domain"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 347,
+        "high": 504,
+        "confidence": "disputed",
+        "note": {
+          "de": "Die US-Armee zählte 347, Vietnam nennt 504 Tote.",
+          "en": "The US Army counted 347 dead, Vietnam gives 504."
+        }
+      }
+    ]
+  }
+}
