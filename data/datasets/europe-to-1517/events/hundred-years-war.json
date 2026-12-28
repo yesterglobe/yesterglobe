@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hundred-years-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Zwei Könige wollen eine Krone",
+    "en": "Two kings want one crown"
+  },
+  "summary": {
+    "de": "Eduard III. von England ist über seine Mutter der nächste Erbe Frankreichs. Die Franzosen wählen einen anderen.",
+    "en": "Edward III of England is the nearest heir to France through his mother. The French choose another."
+  },
+  "time": {
+    "start": "1337-05",
+    "end": "1453-10-19"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q12551",
+    "wikipedia": {
+      "en": "Hundred Years' War",
+      "de": "Hundertjähriger Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hundred_Years'_War",
+      "title": "Wikipedia (en): Hundred Years' War",
+      "locator": "Introduction; Origins"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/hundred-years-war",
+      "title": "Encyclopedia.com: Hundred Years War",
+      "locator": "Paragraph beginning “Hundred Years War. This term for …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/edward-iii",
+      "title": "Encyclopedia.com: Edward Iii",
+      "locator": "Paragraph beginning “Edward III (1312–77), king of England …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3522, 48.8566],
+      "name": {
+        "de": "Frankreich, hier Paris",
+        "en": "France, here Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "defender"
+      },
+      {
+        "actor": "state:burgundian-state",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1328 stirbt der letzte Sohn Philipps des Schönen ohne Erben. Seine Schwester Isabella fordert den Thron für ihren Sohn Eduard. Doch in Paris heißt es, eine Frau könne kein Recht weitergeben, das sie selbst nicht hat. Dazu kommt Streit um die Gascogne, wo der englische König Vasall des französischen ist. 1337 nimmt Philipp VI. ihm das Land weg. Der Krieg dauert mit langen Pausen 116 Jahre. Gekämpft wird fast nur in Frankreich. Söldner ohne Sold ziehen plündernd umher. Am Ende fühlen sich beide Länder mehr als Nationen denn je.",
+        "en": "In 1328 the last son of Philip the Fair dies without an heir. His sister Isabella claims the throne for her son Edward. But in Paris it is said that a woman cannot pass on a right she does not have herself. On top of that comes a quarrel over Gascony, where the English king is a vassal of the French one. In 1337 Philip VI takes the land from him. The war lasts 116 years, with long pauses. It is fought almost only in France. Mercenaries without pay roam and plunder. In the end both countries feel more like nations than ever."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hommage d Édouard Ier à Philippe le Bel.jpg",
+        "caption": {
+          "de": "Der König von England kniet als Vasall vor dem König von Frankreich. Gemalt von Jean Fouquet um 1455",
+          "en": "The king of England kneels as a vassal before the king of France. Painted by Jean Fouquet about 1455"
+        },
+        "credit": "Jean Fouquet",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

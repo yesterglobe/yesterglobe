@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:porete-burned",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Eine Frau wird für ihr Buch verbrannt",
+    "en": "A woman is burned for her book"
+  },
+  "summary": {
+    "de": "Marguerite Porete schreibt über die Liebe zu Gott, auf Französisch. Sie schweigt vor dem Inquisitor.",
+    "en": "Marguerite Porete writes about the love of God, in French. Before the inquisitor she keeps silent."
+  },
+  "time": "1310-06-01",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q255132",
+    "wikipedia": {
+      "en": "Marguerite Porete",
+      "de": "Marguerite Porete"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marguerite_Porete",
+      "title": "Wikipedia (en): Marguerite Porete",
+      "locator": "Introduction; Trial and death; Legacy"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Beguines_and_Beghards",
+      "title": "Wikipedia (en): Beguines and Beghards",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/02389c.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Beguines, Beghards",
+      "locator": "Paragraph beginning “The Beguine could hardly be called …”"
+    },
+    {
+      "url": "https://www.medievalists.net/2025/11/beguines-medieval-paris/",
+      "title": "Medievalists.net: Work, Prayer and Service: The Beguines of Medieval Paris",
+      "locator": "Paragraph beginning “Work, Prayer and Service: The Beguines …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3515, 48.857],
+      "name": {
+        "de": "Place de Grève, Paris",
+        "en": "Place de Grève, Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:beguines",
+        "role": "victim"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Porete ist eine Begine. So heißen Frauen, die fromm zusammenleben, ohne Nonnen zu werden. Sie legen kein Gelübde ab, behalten ihr Eigentum und verdienen ihr Brot selbst. In ihrem „Spiegel der einfachen Seelen“ schreibt sie: Eine Seele, die ganz liebt, braucht keine Regeln und keine Priester mehr. Ein Bischof verbrennt das Buch, sie verbreitet es weiter. Eineinhalb Jahre sitzt sie in Haft und verweigert jede Antwort. 21 Theologen verurteilen sie. Das Buch wird heimlich weiter abgeschrieben, ohne ihren Namen. Erst 1946 weiß man wieder, wem es gehört.",
+        "en": "Porete is a Beguine. That is the name for women who live together piously without becoming nuns. They take no vows, keep their property and earn their own bread. In her “Mirror of Simple Souls” she writes that a soul that loves completely needs no more rules and priests. A bishop burns the book; she goes on spreading it. For a year and a half she is in prison and refuses to answer. Twenty-one theologians condemn her. The book goes on being copied in secret, without her name. Only in 1946 do people know again whose it is."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marguerite Porete, Mirouer des simples âmes, Chantilly BDC MS0157, 042 f.37v-38r.jpg",
+        "caption": {
+          "de": "Ihr Buch, ohne ihren Namen abgeschrieben um 1500",
+          "en": "Her book, copied without her name about 1500"
+        },
+        "credit": "Unknown French copyist copying Marguerite Porete ( Romana Guarnieri established the author",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "De baghine Des dodes dantz Lubeck 1489.jpg",
+        "caption": {
+          "de": "Eine Begine. Druck aus Lübeck, 1489",
+          "en": "A beguine. Print from Lübeck, 1489"
+        },
+        "credit": "Unknow (printer : Matthäus Brandis )",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

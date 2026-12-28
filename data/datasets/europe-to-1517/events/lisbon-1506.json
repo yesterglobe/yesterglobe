@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lisbon-1506",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Drei Tage Mord in Lissabon",
+    "en": "Three days of murder in Lisbon"
+  },
+  "summary": {
+    "de": "Mönche hetzen eine Menge gegen getaufte Juden auf. Bis zu 4.000 Menschen sterben.",
+    "en": "Friars whip up a crowd against baptised Jews. Up to 4,000 people die."
+  },
+  "time": {
+    "start": "1506-04-19",
+    "end": "1506-04-21"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/10021-lisbon",
+      "title": "Jewish Encyclopedia: LISBON",
+      "locator": "Paragraphs beginning “This uprising was the forerunner of …”; “The king, who was far from …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/4373-chronology",
+      "title": "Jewish Encyclopedia: CHRONOLOGY",
+      "locator": "Paragraph beginning “1506. Jews settle in Pinsk and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-9.1387, 38.7149],
+      "name": {
+        "de": "Kirche São Domingos, Lissabon",
+        "en": "São Domingos church, Lisbon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-portugal",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Lissabon herrscht die Pest. Beim Gebet leuchtet ein Kruzifix, und die Leute halten es für ein Wunder. Ein Mann, dessen Familie jüdisch war, zweifelt laut. Man erschlägt ihn und verbrennt ihn auf dem Platz. Zwei Dominikaner laufen mit einem Kruzifix durch die Straßen und rufen zum Mord auf. Seeleute aus Deutschland, Holland und Frankreich machen mit. Am ersten Tag sterben über 500 Menschen, am zweiten wird es noch schlimmer, auch Säuglinge werden getötet. König Manuel lässt die Anführer hängen und die beiden Mönche hinrichten.",
+        "en": "Plague rages in Lisbon. During prayer a crucifix shines, and people take it for a miracle. A man whose family was Jewish doubts it aloud. He is killed and burned on the square. Two Dominicans run through the streets with a crucifix and call for murder. Sailors from Germany, Holland and France join in. On the first day more than 500 people die, on the second it gets even worse, and babies are killed too. King Manuel has the ringleaders hanged and the two friars executed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 2000,
+        "high": 4000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Die Zahlen reichen von 2.000 bis 4.000.",
+          "en": "The figures range from 2,000 to 4,000."
+        }
+      }
+    ]
+  }
+}

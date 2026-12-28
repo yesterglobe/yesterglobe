@@ -1,0 +1,111 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:alhambra-decree",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Spanien vertreibt die Juden",
+    "en": "Spain expels the Jews"
+  },
+  "summary": {
+    "de": "Wer sich nicht taufen lässt, hat vier Monate Zeit. Gold und Silber müssen dableiben.",
+    "en": "Whoever will not be baptised has four months. Gold and silver must stay behind."
+  },
+  "time": {
+    "start": "1492-03-31",
+    "end": "1492-07-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1061030",
+    "wikipedia": {
+      "en": "Alhambra Decree",
+      "de": "Alhambra-Edikt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Alhambra_Decree",
+      "title": "Wikipedia (en): Alhambra Decree",
+      "locator": "Introduction; Decree; Dispersal"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+      "title": "Wikipedia (en): Spanish Inquisition",
+      "locator": "Expulsion of Jews and Jewish conversos"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/spanish-and-portuguese-history-biographies/isabella-i",
+      "title": "Encyclopedia.com: Isabella I",
+      "locator": "Paragraph beginning “Earlier, in 1492-the same year in …”"
+    },
+    {
+      "url": "https://www.jewishencyclopedia.com/articles/4373-chronology",
+      "title": "Jewish Encyclopedia: CHRONOLOGY",
+      "locator": "Paragraph beginning “1492. (Aug. 2) Expulsion of the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.589, 37.1772],
+      "name": {
+        "de": "Alhambra, Granada",
+        "en": "Alhambra, Granada"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:castile",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:crown-of-aragon",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit mehr als tausend Jahren leben Juden in Spanien. Nun sagt ein Erlass, sie verführten Getaufte zum alten Glauben. Gold, Silber und Münzen dürfen sie nicht mitnehmen. Zehntausende ziehen nach Portugal, Nordafrika, Italien und ins Osmanische Reich, andere lassen sich taufen, um bleiben zu können. Wie viele gehen, weiß niemand genau: Schätzungen reichen von 40.000 bis 100.000. Man nennt sie Sephardim. 1968 hebt Spanien den Erlass förmlich auf, 2015 bietet es den Nachkommen den Pass an.",
+        "en": "For more than a thousand years Jews have lived in Spain. Now an edict says that they tempt the baptised back to the old faith. They may not take gold, silver or coins with them. Tens of thousands go to Portugal, North Africa, Italy and the Ottoman Empire; others are baptised so that they can stay. How many leave no one knows exactly: estimates run from 40,000 to 100,000. They are called Sephardim. In 1968 Spain formally revokes the edict, and in 2015 it offers the descendants a passport."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 40000,
+        "high": 100000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzungen der Forschung. Alte Berichte nennen bis zu 300.000.",
+          "en": "Estimates of researchers. Old reports give up to 300,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Alhambra Decree.jpg",
+        "caption": {
+          "de": "Abschrift des Erlasses",
+          "en": "Copy of the decree"
+        },
+        "credit": "The original uploader was Goodoldpolonius2 at English Wikipedia",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Expulsión de los judíos.jpg",
+        "caption": {
+          "de": "Der Großinquisitor Torquemada vor dem Königspaar, gemalt von Emilio Sala 1889",
+          "en": "The Grand Inquisitor Torquemada before the royal couple, painted by Emilio Sala in 1889"
+        },
+        "credit": "Emilio Sala",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

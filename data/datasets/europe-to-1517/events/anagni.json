@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:anagni",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der König lässt den Papst überfallen",
+    "en": "The king has the pope attacked"
+  },
+  "summary": {
+    "de": "Bonifatius VIII. erklärt sich zum Herrn über alle Könige. Philipp von Frankreich schickt Bewaffnete.",
+    "en": "Boniface VIII declares himself lord over all kings. Philip of France sends armed men."
+  },
+  "time": {
+    "start": "1303-09-07",
+    "end": "1303-10-11"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII",
+      "title": "Wikipedia (en): Pope Boniface VIII",
+      "locator": "Introduction; Conflicts in Sicily and Italy; Abduction and death"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/02662a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Pope Boniface VIII",
+      "locator": "Paragraph beginning “In the first half of 1301 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/philosophy-and-religion/roman-catholic-popes-and-antipopes/boniface-viii",
+      "title": "Encyclopedia.com: Boniface Viii",
+      "locator": "Paragraph beginning “Hence evolved the extraordinary chain of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.1561, 41.7436],
+      "name": {
+        "de": "Anagni",
+        "en": "Anagni"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "König Philipp will Steuern von der Kirche. Der Papst verbietet es. Im Streit schreibt Bonifatius einen berühmten Satz: Jeder Mensch muss dem Papst gehorchen, wenn er gerettet werden will. Philipps Minister Nogaret nennt ihn einen Ketzer und dringt mit einer Truppe in seinen Palast in Anagni ein. Bonifatius wird drei Tage gefangen gehalten und wohl auch geschlagen. Dann befreien ihn die Bürger. Einen Monat später ist er tot. Der nächste Papst, der lange regiert, ist Franzose und zieht nicht mehr nach Rom.",
+        "en": "King Philip wants taxes from the Church. The pope forbids it. In the quarrel Boniface writes a famous sentence: every human being must obey the pope to be saved. Philip’s minister Nogaret calls him a heretic and forces his way with troops into his palace in Anagni. Boniface is held for three days and probably beaten too. Then the townspeople free him. A month later he is dead. The next pope to reign for long is a Frenchman and no longer moves to Rome."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Opera del duomo (FI), arnolfo di cambio, Bonifacio VIII , 1298 circa, 03.JPG",
+        "caption": {
+          "de": "Bonifatius VIII., Statue von Arnolfo di Cambio, um 1298",
+          "en": "Boniface VIII, statue by Arnolfo di Cambio, about 1298"
+        },
+        "credit": "sailko",
+        "license": "CC BY 2.5"
+      },
+      {
+        "type": "image",
+        "commons": "ColonnaSlappingBoniface.jpg",
+        "caption": {
+          "de": "Die Ohrfeige, wie man sie sich 1883 vorstellte. Zeichnung von Alphonse de Neuville",
+          "en": "The slap as people imagined it in 1883. Drawing by Alphonse de Neuville"
+        },
+        "credit": "Alphonse de Neuville",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

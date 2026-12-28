@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:edward-iii-from-normandy-to-calais",
+  "kind": "operation.movement",
+  "title": {
+    "de": "König Eduard zieht brennend durch Frankreich",
+    "en": "King Edward burns his way through France"
+  },
+  "summary": {
+    "de": "Sechs Wochen lang plündert sein Heer die reichste Gegend Frankreichs. An einer Furt entkommt es nur knapp.",
+    "en": "For six weeks his army plunders the richest part of France. At a ford it only just escapes."
+  },
+  "time": {
+    "start": "1346-07-12",
+    "end": "1346-09-04"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+      "title": "Wikipedia (en): Battle of Crécy",
+      "locator": "Prelude; Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-crecy",
+      "title": "Encyclopedia.com: Battle Of Crecy",
+      "locator": "Paragraphs beginning “Battle Of Crecy | Encyclopedia.com Skip …”; “Crécy, battle of, 1346. The first …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:england",
+      "means": "army",
+      "path": [
+        {
+          "t": "1346-07-12",
+          "at": [-1.26, 49.59],
+          "place": "Saint-Vaast-la-Hougue",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1346-07-26",
+          "at": [-0.36, 49.18],
+          "place": "Caen",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1346-08-07",
+          "at": [1.1, 49.27],
+          "place": "An der Seine",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1346-08-12",
+          "at": [2.04, 48.93],
+          "place": "Poissy",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1346-08-24",
+          "at": [1.73, 50.17],
+          "place": "Furt an der Somme",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1346-08-26",
+          "at": [1.89, 50.26],
+          "place": "Crécy",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ]
+        },
+        {
+          "t": "1346-09-04",
+          "at": [1.87, 50.93],
+          "place": "Calais",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Crécy",
+              "title": "Wikipedia (en): Battle of Crécy",
+              "locator": "Prelude; Introduction"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:crecy"
+      },
+      {
+        "type": "part-of",
+        "to": "europe:calais"
+      }
+    ]
+  }
+}

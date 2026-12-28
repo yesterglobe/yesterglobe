@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kentish-rebels-to-london",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Aufständischen ziehen nach London",
+    "en": "The rebels march on London"
+  },
+  "summary": {
+    "de": "In fünf Tagen von Maidstone vor die Tore der Hauptstadt. Der König ist vierzehn und reitet ihnen entgegen.",
+    "en": "From Maidstone to the gates of the capital in five days. The king is fourteen and rides out to meet them."
+  },
+  "time": {
+    "start": "1381-06-07",
+    "end": "1381-06-15"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+      "title": "Wikipedia (en): Peasants' Revolt",
+      "locator": "Essex and Kent; March on the capital; Overview"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/11/how-medieval-writers-responded-to-the-peasants-revolt/",
+      "title": "Medievalists.net: How Medieval Writers Responded to the Peasants' Revolt",
+      "locator": "Paragraph beginning “They were then transformed by God’s …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:english-commons",
+      "means": "person",
+      "path": [
+        {
+          "t": "1381-06-07",
+          "at": [0.52, 51.27],
+          "place": "Maidstone",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+              "title": "Wikipedia (en): Peasants' Revolt",
+              "locator": "Essex and Kent; March on the capital; Overview"
+            }
+          ]
+        },
+        {
+          "t": "1381-06-10",
+          "at": [1.08, 51.28],
+          "place": "Canterbury",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+              "title": "Wikipedia (en): Peasants' Revolt",
+              "locator": "Essex and Kent; March on the capital; Overview"
+            }
+          ]
+        },
+        {
+          "t": "1381-06-12",
+          "at": [0.01, 51.475],
+          "place": "Blackheath",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+              "title": "Wikipedia (en): Peasants' Revolt",
+              "locator": "Essex and Kent; March on the capital; Overview"
+            }
+          ]
+        },
+        {
+          "t": "1381-06-14",
+          "at": [-0.035, 51.525],
+          "place": "Mile End",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+              "title": "Wikipedia (en): Peasants' Revolt",
+              "locator": "Essex and Kent; March on the capital; Overview"
+            }
+          ]
+        },
+        {
+          "t": "1381-06-15",
+          "at": [-0.1, 51.519],
+          "place": "Smithfield",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Peasants'_Revolt",
+              "title": "Wikipedia (en): Peasants' Revolt",
+              "locator": "Essex and Kent; March on the capital; Overview"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:peasants-revolt"
+      }
+    ]
+  }
+}

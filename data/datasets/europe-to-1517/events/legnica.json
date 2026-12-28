@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:legnica",
+  "kind": "event.battle",
+  "title": {
+    "de": "Schlesiens Herzog stirbt gegen die Mongolen",
+    "en": "The duke of Silesia dies fighting the Mongols"
+  },
+  "summary": {
+    "de": "Ein Heer aus Polen, Deutschen und Mähren stellt sich den Reitern entgegen. Es ist nur ein Nebenschauplatz.",
+    "en": "An army of Poles, Germans and Moravians faces the horsemen. It is only a sideshow."
+  },
+  "time": "1241-04-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q159512",
+    "wikipedia": {
+      "en": "Battle of Legnica",
+      "de": "Schlacht bei Liegnitz (1241)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Legnica",
+      "title": "Wikipedia (en): Battle of Legnica",
+      "locator": "Introduction; Background; The battle; Conclusion"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/12181a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Poland",
+      "locator": "Paragraph beginning “The western part of the Sarmatian …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.2433, 51.1444],
+      "name": {
+        "de": "Legnickie Pole, Schlesien",
+        "en": "Legnickie Pole, Silesia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:mongol-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:poland-piast",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Mongolen haben Krakau niedergebrannt. Herzog Heinrich wartet auf den König von Böhmen, der nur einen Tag entfernt ist, und kämpft dann doch allein. Leichte Reiter locken seine Ritter fort, Rauch nimmt ihnen die Sicht. Heinrich wird geköpft, sein Kopf auf einem Speer vor die Stadt Legnica getragen.  Die Sieger ziehen weiter nach Ungarn, denn dort steht der Hauptgegner. Wie viele Krieger auf beiden Seiten standen, weiß niemand. Die alten Zahlen sind weit übertrieben.",
+        "en": "The Mongols have burned down Kraków. Duke Henry waits for the king of Bohemia, who is only a day away, and then fights alone after all. Light horsemen lure his knights away and smoke takes their sight. Henry is beheaded, and his head is carried on a spear before the town of Legnica.  The victors move on to Hungary, for that is where the main enemy stands. How many warriors stood on each side nobody knows. The old numbers are wildly exaggerated."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Battle of Legnica1241-From Legend of Saint Hedwig.jpg",
+        "caption": {
+          "de": "Die Schlacht in der Legende der heiligen Hedwig, 1353",
+          "en": "The battle in the legend of Saint Hedwig, 1353"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "HedwigManuscriptLiegnitz a.jpg",
+        "caption": {
+          "de": "Herzog Heinrich fällt. Handschrift von 1451",
+          "en": "Duke Henry falls. Manuscript of 1451"
+        },
+        "credit": "unknown / (of the reproduction) Wroclaw University Library / T. Zoltowska-Huszcza (sorry f",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:visby-stralsund",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Hanse besiegt einen König",
+    "en": "The Hanse defeats a king"
+  },
+  "summary": {
+    "de": "Dänemark plündert Visby. Da schließen sich die Kaufleute zusammen und rüsten eine Kriegsflotte aus.",
+    "en": "Denmark plunders Visby. So the merchants join together and fit out a war fleet."
+  },
+  "time": {
+    "start": "1361-07-27",
+    "end": "1370-05-24"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q624937",
+    "wikipedia": {
+      "en": "Battle of Visby",
+      "de": "Schlacht von Visby"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Visby",
+      "title": "Wikipedia (en): Battle of Visby",
+      "locator": "Introduction; Battle; Archaeological excavation"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)",
+      "title": "Wikipedia (en): Treaty of Stralsund (1370)",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confederation_of_Cologne",
+      "title": "Wikipedia (en): Confederation of Cologne",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://historiska.se/en/exhibitions/medieval-massacre/",
+      "title": "Swedish History Museum: Medieval Massacre - Historiska museet",
+      "locator": "Paragraphs beginning “The final battle was fought beneath …”; “After the battle, dead soldiers and …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/german-history/hanseatic-league",
+      "title": "Encyclopedia.com: Hanseatic League",
+      "locator": "Paragraph beginning “During the thirteenth century Lübeck gradually …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/scandinavian-history-biographies/waldemar-iv",
+      "title": "Encyclopedia.com: Waldemar Iv",
+      "locator": "Paragraph beginning “In 1360, Waldemar reconquered Scania, and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.2948, 57.6348],
+      "name": {
+        "de": "Visby auf Gotland",
+        "en": "Visby on Gotland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "defender"
+      },
+      {
+        "actor": "formation:hanseatic-league",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vor den Mauern von Visby sterben 1.800 Bauern, darunter Kinder und Alte. Die reichen Bürger sehen von oben zu und öffnen dann König Waldemar das Tor. In den Massengräbern liegen die Toten noch in ihren Kettenhemden. Die Hanse ist kein Staat, sondern ein Bund von bis zu siebzig Städten, die mit Hering, Pelz, Wachs, Tuch und Getreide handeln. 1367 verbünden sie sich in Köln gegen Waldemar und nehmen Kopenhagen ein. Im Frieden von Stralsund muss Dänemark ihre Kaufleute von Abgaben befreien. Mehr Macht hatte die Hanse nie.",
+        "en": "Before the walls of Visby 1,800 peasants die, among them children and old people. The rich burghers watch from above and then open the gate to King Valdemar. In the mass graves the dead still lie in their chain mail. The Hanse is not a state but a league of up to seventy towns that trade in herring, fur, wax, cloth and grain. In 1367 they ally in Cologne against Valdemar and take Copenhagen. In the peace of Stralsund Denmark has to free their merchants from taxes. The Hanse never had more power."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1800,
+        "confidence": "approximate",
+        "note": {
+          "de": "Bauern aus Gotland, gefallen vor den Mauern von Visby.",
+          "en": "Peasants of Gotland who fell before the walls of Visby."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fornsalen - Invasion 1361 - Schädel mit Kettenhaube 1.jpg",
+        "caption": {
+          "de": "Schädel eines Bauern in seinem Kettenhemd, aus einem Massengrab von 1361",
+          "en": "Skull of a peasant in his mail, from a mass grave of 1361"
+        },
+        "credit": "Wolfgang Sauber",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Visby Wall.jpg",
+        "caption": {
+          "de": "Die Stadtmauer von Visby",
+          "en": "The town wall of Visby"
+        },
+        "credit": "Benranton at English Wikipedia",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:black-death",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Schwarze Tod",
+    "en": "The Black Death"
+  },
+  "summary": {
+    "de": "Die Pest tötet in sechs Jahren etwa jeden Dritten bis jeden Zweiten in Europa.",
+    "en": "In six years the plague kills between a third and more than half of the people of Europe."
+  },
+  "time": {
+    "start": "1347-10",
+    "end": "1353"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q42005",
+    "wikipedia": {
+      "en": "Black Death",
+      "de": "Schwarzer Tod"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_Death",
+      "title": "Wikipedia (en): Black Death",
+      "locator": "Introduction; Europe; Origin; Early theory; Deaths; Economic"
+    },
+    {
+      "url": "https://www.medievalists.net/2026/11/labour-conditions-in-medieval-florence-revealed-in-new-study/",
+      "title": "Medievalists.net: Labour Conditions in Medieval Florence Revealed in New Study",
+      "locator": "Paragraph beginning “The findings offer a more complicated …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.554, 38.1938],
+      "name": {
+        "de": "Ganz Europa, zuerst Messina",
+        "en": "All of Europe, first Messina"
+      },
+      "radiusKm": 1400
+    },
+    "parties": [
+      {
+        "actor": "state:kingdom-of-sicily",
+        "role": "victim"
+      },
+      {
+        "actor": "state:kingdom-of-france",
+        "role": "victim"
+      },
+      {
+        "actor": "state:england",
+        "role": "victim"
+      },
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "victim"
+      },
+      {
+        "actor": "state:florence",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Herbst 1347 laufen Schiffe aus Kaffa in Messina ein, mit Toten und Sterbenden an Bord. Flöhe und Ratten tragen das Bakterium weiter, später springt es wohl auch von Mensch zu Mensch. In drei Jahren kommt es bis nach Norwegen. Beulen an Hals und Leiste, Fieber, nach wenigen Tagen der Tod. Niemand kennt die Ursache. Ärzte reden von schlechter Luft und den Sternen. In Siena schreibt ein Mann: Der Vater verlässt das Kind, die Frau den Mann. Danach fehlen überall Hände, und die Überlebenden fordern höhere Löhne. Die Pest kehrt über 300 Jahre lang immer wieder.",
+        "en": "In the autumn of 1347 ships from Kaffa put in at Messina with dead and dying people on board. Fleas and rats carry the bacterium on; later it probably also jumps from person to person. In three years it reaches Norway. Swellings on neck and groin, fever, and after a few days death. Nobody knows the cause. Doctors speak of bad air and the stars. In Siena a man writes: father abandoned child, wife husband. Afterwards hands are lacking everywhere, and the survivors demand higher wages. The plague keeps coming back for more than 300 years."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 25000000,
+        "high": 50000000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Schätzung für ganz Europa: 30 bis 60 Prozent der Menschen, bis zu 50 Millionen.",
+          "en": "Estimate for all of Europe: 30 to 60 per cent of the people, up to 50 million."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Doutielt3.jpg",
+        "caption": {
+          "de": "Die Menschen von Tournai begraben ihre Toten. Handschrift, um 1353",
+          "en": "The people of Tournai bury their dead. Manuscript, about 1353"
+        },
+        "credit": "Pierart dou Tielt (fl. 1340-1360)",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "The Triumph of Death by Pieter Bruegel the Elder.jpg",
+        "caption": {
+          "de": "„Der Triumph des Todes“ von Pieter Bruegel dem Älteren, um 1562. Die Pest kam da noch immer wieder",
+          "en": "“The Triumph of Death” by Pieter Bruegel the Elder, about 1562. The plague still kept coming back"
+        },
+        "credit": "Pieter Bruegel the Elder",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

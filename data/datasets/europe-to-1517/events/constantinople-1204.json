@@ -1,0 +1,114 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:constantinople-1204",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Kreuzfahrer plündern Konstantinopel",
+    "en": "Crusaders sack Constantinople"
+  },
+  "summary": {
+    "de": "Der Vierte Kreuzzug erreicht Jerusalem nie. Er zerstört die größte christliche Stadt der Welt.",
+    "en": "The Fourth Crusade never reaches Jerusalem. It destroys the greatest Christian city in the world."
+  },
+  "time": {
+    "start": "1204-04-12",
+    "end": "1204-04-15"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1750892",
+    "wikipedia": {
+      "en": "Sack of Constantinople",
+      "de": "Eroberung von Konstantinopel (1204)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sack_of_Constantinople",
+      "title": "Wikipedia (en): Sack of Constantinople",
+      "locator": "Introduction; Sack of Constantinople; Apology"
+    },
+    {
+      "url": "https://www.medievalists.net/2020/11/fourth-crusade-robert-clari/",
+      "title": "Medievalists.net: The Fourth Crusade, as told by Robert de Clari",
+      "locator": "Paragraph beginning “The Fourth Crusade is best known …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/ancient-greece-and-rome/ancient-history-late-roman-and-byzantine/latin-empire-constantinople",
+      "title": "Encyclopedia.com: Latin Empire Of Constantinople",
+      "locator": "Paragraph beginning “Latin Empire of Constantinople is the …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/04301a.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Constantinople",
+      "locator": "Paragraph beginning “After the division of the Roman …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.9784, 41.0082],
+      "name": {
+        "de": "Konstantinopel",
+        "en": "Constantinople"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:crusaders",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:venice",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:byzantine-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein byzantinischer Prinz hat den Kreuzfahrern viel Geld versprochen, wenn sie ihn auf den Thron setzen. Sie tun es, doch er kann nicht zahlen und wird ermordet. Da nehmen sie sich die Stadt. Drei Tage lang rauben und morden sie, auch in Kirchen und Klöstern. Antike Statuen werden zu Münzen eingeschmolzen, Reliquien verteilen sich über ganz Europa. Die vier Pferde aus Bronze stehen bis heute in Venedig. Ein Graf aus Flandern wird Kaiser. Erst 1261 holen sich die Griechen die Stadt zurück. So stark wie früher wird Byzanz nie wieder.",
+        "en": "A Byzantine prince promised the crusaders a great deal of money if they put him on the throne. They do, but he cannot pay and is murdered. So they take the city for themselves. For three days they rob and murder, even in churches and convents. Ancient statues are melted down for coins, and relics are scattered all over Europe. The four bronze horses still stand in Venice today. A count from Flanders becomes emperor. Only in 1261 do the Greeks win the city back. Byzantium will never again be as strong as before."
+      },
+      "significance": {
+        "de": "Der Hass zwischen Orthodoxen und Katholiken wird tief. 2001 drückt Papst Johannes Paul II. sein Bedauern über die Tat aus.",
+        "en": "The hatred between Orthodox and Catholics becomes deep. In 2001 Pope John Paul II expresses regret for the deed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 2000,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung für die Bewohner der Stadt.",
+          "en": "Estimate for the inhabitants of the city."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Horses of Basilica San Marco.jpg",
+        "caption": {
+          "de": "Die Pferde aus Konstantinopel, heute im Markusdom in Venedig",
+          "en": "The horses from Constantinople, today in St Mark’s in Venice"
+        },
+        "credit": "Tteske",
+        "license": "CC BY 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "PriseDeConstantinople1204PalmaLeJeune.JPG",
+        "caption": {
+          "de": "Die Eroberung, vier Jahrhunderte später gemalt von Palma dem Jüngeren",
+          "en": "The conquest, painted four centuries later by Palma the Younger"
+        },
+        "credit": "Palma Le Jeune (1544–1620)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

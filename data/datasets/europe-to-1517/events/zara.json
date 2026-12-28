@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:zara",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Kreuzzug beginnt mit Verrat",
+    "en": "The crusade begins with betrayal"
+  },
+  "summary": {
+    "de": "Kreuzfahrer können ihre Schiffe nicht bezahlen. Venedig verlangt dafür eine christliche Stadt.",
+    "en": "Crusaders cannot pay for their ships. In return Venice demands a Christian city."
+  },
+  "time": {
+    "start": "1202-11-10",
+    "end": "1202-11-24"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q604739",
+    "wikipedia": {
+      "en": "Siege of Zara",
+      "de": "Belagerung von Zara (1202)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Zara",
+      "title": "Wikipedia (en): Siege of Zara",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fourth_Crusade",
+      "title": "Wikipedia (en): Fourth Crusade",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/philosophy-and-religion/roman-catholic-popes-and-antipopes/innocent-iii",
+      "title": "Encyclopedia.com: Innocent Iii",
+      "locator": "Paragraph beginning “The most powerful of the medieval …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.2242, 44.1158],
+      "name": {
+        "de": "Zara, heute Zadar",
+        "en": "Zara, today Zadar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:crusaders",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:venice",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-hungary",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Venedig hat ein Jahr lang eine Flotte für den Vierten Kreuzzug gebaut. Doch es kommen viel weniger Kämpfer als gedacht, und die Schulden sind riesig. Der alte, blinde Doge Enrico Dandolo macht einen Vorschlag: Die Ritter sollen zuerst Zara erobern, eine Stadt, die sich Ungarn angeschlossen hat. Der Papst verbietet es und droht mit dem Bann. Die Bewohner hängen Kreuze an die Mauern. Es hilft nichts. Manche Ritter weigern sich und gehen. Die anderen überwintern in der geplünderten Stadt und lassen sich dort auf einen noch größeren Plan ein.",
+        "en": "For a year Venice has been building a fleet for the Fourth Crusade. But far fewer fighters come than expected, and the debts are huge. The old, blind doge Enrico Dandolo makes a proposal: the knights should first take Zara, a city that has joined Hungary. The pope forbids it and threatens excommunication. The inhabitants hang crosses on the walls. It does not help. Some knights refuse and leave. The others spend the winter in the plundered city and agree there to an even bigger plan."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Siege of Zadar.jpg",
+        "caption": {
+          "de": "Venedig greift Zara an, gemalt von Andrea Vicentino im 16. Jahrhundert",
+          "en": "Venice attacks Zara, painted by Andrea Vicentino in the 16th century"
+        },
+        "credit": "Andrea Vicentino",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

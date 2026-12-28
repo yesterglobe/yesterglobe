@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:basel-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Basel stürzt ein",
+    "en": "Basel collapses"
+  },
+  "summary": {
+    "de": "Am Lukastag bebt die Erde. Was stehen bleibt, verbrennt.",
+    "en": "On St Luke’s Day the earth shakes. What is left standing burns."
+  },
+  "time": "1356-10-18",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q672705",
+    "wikipedia": {
+      "en": "1356 Basel earthquake",
+      "de": "Basler Erdbeben 1356"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1356_Basel_earthquake",
+      "title": "Wikipedia (en): 1356 Basel earthquake",
+      "locator": "Introduction; Earthquake"
+    },
+    {
+      "url": "https://www.medievalists.net/2015/12/the-1356-basel-earthquake-an-interdisciplinary-revision/",
+      "title": "Medievalists.net: The 1356 Basel earthquake: an interdisciplinary revision",
+      "locator": "Paragraph beginning “The 1356 Basel earthquake: an interdisciplinary …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.5886, 47.5596],
+      "name": {
+        "de": "Basel",
+        "en": "Basel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend gibt es ein erstes Beben, viele laufen aus der Stadt aufs Feld. Das rettet ihnen das Leben. Später am Abend kommt der Hauptstoß. Kerzen und Fackeln fallen um, die hölzernen Häuser brennen tagelang. Etwa 300 Menschen sterben in Basel. Im Umkreis von dreißig Kilometern sind Kirchen und Burgen zerstört. Es ist das stärkste Beben, das aus Mitteleuropa überliefert ist, mit einer Stärke zwischen 6 und 7. Ein Jahr lang zittert die Erde immer wieder. Aus den Schäden an Burgen schätzen Forscher heute, wie stark es war.",
+        "en": "In the evening there is a first shock, and many run out of the town into the fields. That saves their lives. Later in the evening comes the main shock. Candles and torches fall over, and the wooden houses burn for days. About 300 people die in Basel. Within thirty kilometres churches and castles are destroyed. It is the strongest earthquake recorded in central Europe, with a magnitude between 6 and 7. For a year the earth keeps trembling. From the damage to castles researchers today estimate how strong it was."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Schätzung für die Stadt Basel.",
+          "en": "Estimate for the town of Basel."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Erdbeben Basel Jauslin.JPG",
+        "caption": {
+          "de": "Das Erdbeben, wie es sich der Maler Karl Jauslin im 19. Jahrhundert vorstellte",
+          "en": "The earthquake as the painter Karl Jauslin imagined it in the 19th century"
+        },
+        "credit": "Karl Jauslin",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

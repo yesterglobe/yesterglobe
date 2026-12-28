@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:luebeck",
+  "kind": "event.society",
+  "title": {
+    "de": "Lübeck, das Tor zur Ostsee",
+    "en": "Lübeck, gateway to the Baltic"
+  },
+  "summary": {
+    "de": "Eine neue Stadt zwischen zwei Flüssen wird zum Treffpunkt der Händler. Aus ihrem Netz entsteht die Hanse.",
+    "en": "A new town between two rivers becomes the meeting place of merchants. From their network grows the Hanse."
+  },
+  "time": {
+    "start": "1143",
+    "end": "1159"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lübeck",
+      "title": "Wikipedia (en): Lübeck",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://www.hanse.org/en/the-medieval-hanseatic-league/the-origins",
+      "title": "Hanseatic League of today: The origins",
+      "locator": "Paragraph beginning “As early as the 12th century …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/german-history/hanseatic-league",
+      "title": "Encyclopedia.com: Hanseatic League",
+      "locator": "Paragraph beginning “German and Scandinavian merchants established the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.6866, 53.8655],
+      "name": {
+        "de": "Lübeck",
+        "en": "Lübeck"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:hanseatic-league",
+        "role": "participant"
+      },
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hier siedelten vorher Slawen, ihr Ort hieß Liubice. Graf Adolf gründet 1143 auf einem Hügel zwischen Trave und Wakenitz eine deutsche Stadt. Sein Herr, Heinrich der Löwe, will sie für sich und bekommt sie nach langem Streit und einem Brand. 1159 lässt er sie neu bauen und lädt die Fürsten des Nordens ein, dort frei zu handeln. Von Lübeck fahren Schiffe nach Gotland, Riga und Nowgorod. Aus Fahrgemeinschaften von Kaufleuten wächst langsam ein Bund von Städten, der den Handel im Norden dreihundert Jahre lang bestimmt.",
+        "en": "Slavs lived here before; their settlement was called Liubice. In 1143 Count Adolf founds a German town on a hill between the Trave and the Wakenitz. His lord, Henry the Lion, wants it for himself and gets it after a long quarrel and a fire. In 1159 he has it rebuilt and invites the princes of the north to trade there freely. From Lübeck ships sail to Gotland, Riga and Novgorod. Travelling companies of merchants slowly grow into a league of cities that shapes the trade of the north for three hundred years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aerial image of Lübeck (view from the southwest).jpg",
+        "caption": {
+          "de": "Die Altstadt von Lübeck zwischen ihren Flüssen, 2024",
+          "en": "The old town of Lübeck between its rivers, 2024"
+        },
+        "credit": "Carsten Steger",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Haupthandelsroute Hanse.png",
+        "caption": {
+          "de": "Die wichtigsten Wege der Hanse",
+          "en": "The main routes of the Hanseatic League"
+        },
+        "credit": "Flo Beck",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

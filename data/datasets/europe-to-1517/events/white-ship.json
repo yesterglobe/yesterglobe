@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:white-ship",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Weiße Schiff sinkt",
+    "en": "The White Ship sinks"
+  },
+  "summary": {
+    "de": "Fast 300 Menschen ertrinken im Ärmelkanal, darunter der Thronfolger Englands. Nur ein Metzger überlebt.",
+    "en": "Almost 300 people drown in the Channel, among them the heir to the English throne. Only a butcher survives."
+  },
+  "time": "1120-11-25",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q756846",
+    "wikipedia": {
+      "en": "White Ship disaster",
+      "de": "Weißes Schiff"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/White_Ship_disaster",
+      "title": "Wikipedia (en): White Ship disaster",
+      "locator": "Introduction; Shipwreck"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Anarchy",
+      "title": "Wikipedia (en): The Anarchy",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.medievalists.net/2019/12/white-ship-disaster/",
+      "title": "Medievalists.net: The White Ship Disaster",
+      "locator": "Paragraphs beginning “The disaster which naturally provoked much …”; “Orderic Vitalis suggest the disaster was …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.263, 49.703],
+      "name": {
+        "de": "Vor Barfleur, Normandie",
+        "en": "Off Barfleur, Normandy"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "victim"
+      },
+      {
+        "actor": "state:normandy",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "König Heinrich ist mit seinem Schiff schon voraus. Sein Sohn Wilhelm feiert noch, und auch die Ruderer bekommen reichlich Wein. In der Dunkelheit rammt das Schiff einen Felsen kurz hinter dem Hafen. Ein Chronist erzählt, Wilhelm sei schon in einem Boot gewesen und wegen seiner Halbschwester umgekehrt. Der Metzger Berold aus Rouen hält sich am Mast fest. Der König hat nun keinen Sohn mehr, der erben kann. Er bestimmt seine Tochter Matilda, doch nach seinem Tod greift ihr Vetter Stephan zu. Es folgen fünfzehn Jahre Bürgerkrieg.",
+        "en": "King Henry is already ahead with his ship. His son William is still celebrating, and the rowers too get plenty of wine. In the dark the ship hits a rock just outside the harbour. A chronicler tells that William was already in a boat and turned back for his half-sister. The butcher Berold from Rouen clings to the mast. The king now has no son left who can inherit. He names his daughter Matilda, but after his death her cousin Stephen seizes the crown. Fifteen years of civil war follow."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300,
+        "confidence": "approximate",
+        "note": {
+          "de": "Etwa 300 Menschen waren an Bord, einer überlebte.",
+          "en": "About 300 people were aboard, one survived."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "BL Royal 20 A. ii, f. 6v. Henry I & White Ship.jpg",
+        "caption": {
+          "de": "König Heinrich trauert über dem sinkenden Schiff. Englische Handschrift",
+          "en": "King Henry mourns above the sinking ship. English manuscript"
+        },
+        "credit": "Unknown Medieval artist, date 1307-1327",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

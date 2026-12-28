@@ -308,6 +308,14 @@ const EUROPE_EARLY: Scene = {
   zoom: 3.5,
   paths: true,
 };
+/** The plague has reached Paris and Venice, half a year after the ships from Kaffa. */
+const EUROPE_LATE: Scene = {
+  t: fromCivil(1348, 8, 20),
+  span: 60,
+  center: [6, 45],
+  zoom: 3.5,
+  paths: true,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -389,6 +397,11 @@ const STORIES = {
     scene: EUROPE_EARLY,
     de: ['Europa vom Ende Roms bis 1100', '449–1100'],
     en: ['Europe from the end of Rome to 1100', '449–1100'],
+  },
+  'europe-from-1100-to-luther': {
+    scene: EUROPE_LATE,
+    de: ['Europa von 1100 bis Luther', '1100–1517'],
+    en: ['Europe from 1100 to Luther', '1100–1517'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -620,6 +633,11 @@ function cards(): Map<string, Card> {
     scene: EUROPE_EARLY,
     title: l === 'de' ? 'Europa bis 1100' : 'Europe until 1100',
     line: l === 'de' ? 'Könige, Mönche, Wikinger' : 'Kings, monks, Vikings',
+  }));
+  both('topic-europe-to-1517', (l) => ({
+    scene: EUROPE_LATE,
+    title: l === 'de' ? 'Europa bis 1517' : 'Europe until 1517',
+    line: l === 'de' ? 'Kathedralen, Pest, Luther' : 'Cathedrals, plague, Luther',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:st-peters",
+  "kind": "event.culture.building",
+  "title": {
+    "de": "Ein Papst reißt den Petersdom ab",
+    "en": "A pope pulls down St Peter’s"
+  },
+  "summary": {
+    "de": "Julius II. will eine neue Peterskirche. Bezahlen sollen sie auch Gläubige in Deutschland.",
+    "en": "Julius II wants a new church of St Peter. Believers in Germany are to help pay for it."
+  },
+  "time": {
+    "start": "1506-04-18",
+    "end": "1626-11-18"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
+      "title": "Wikipedia (en): St. Peter's Basilica",
+      "locator": "Introduction; Financing with indulgences"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Swiss_Guard",
+      "title": "Wikipedia (en): Swiss Guard",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/philosophy-and-religion/roman-catholic-popes-and-antipopes/julius-ii",
+      "title": "Encyclopedia.com: Julius Ii",
+      "locator": "Paragraphs beginning “During his pontificate Julius hired the …”; “En route to the Romagna, Julius …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4534, 41.9022],
+      "name": {
+        "de": "Petersdom, Rom",
+        "en": "St Peter’s, Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:papacy",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die alte Peterskirche hat Kaiser Konstantin gebaut, nach fast 1.200 Jahren ist sie brüchig. Viele protestieren, doch Julius lässt sie abreißen und beginnt einen neuen Bau nach dem Plan von Bramante. Er ist ein Papst, der selbst mit in den Krieg zieht. Im selben Jahr nimmt er Perugia und Bologna ein, und die Schweizergarde kommt nach Rom. Einen Teil des Geldes bringen Ablässe: Wer spendet, dem werden Strafen für seine Sünden erlassen. In Deutschland macht das 1517 einen Mönch wütend. Geweiht wird der Dom erst nach 120 Jahren.",
+        "en": "The old church of St Peter was built by Emperor Constantine; after almost 1,200 years it is crumbling. Many protest, but Julius has it pulled down and begins a new building to a plan by Bramante. He is a pope who goes to war himself. In the same year he takes Perugia and Bologna, and the Swiss Guard comes to Rome. Indulgences bring in part of the money: whoever gives is let off punishment for their sins. In Germany this makes a friar angry in 1517. The church is consecrated only after 120 years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Caradosso Foppa, View of Saint Peter's (reverse), 1506, NGA 44669.jpg",
+        "caption": {
+          "de": "So sollte der Petersdom aussehen: Medaille von 1506",
+          "en": "What St Peter’s was meant to look like: medal of 1506"
+        },
+        "credit": "Caradosso Foppa",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "Maarten van Heemskerck - Santa Maria della Febbre, Vatican Obelisk, Saint Peter's Basilica in construction (1532).jpg",
+        "caption": {
+          "de": "Die Baustelle um 1532, gezeichnet von Maarten van Heemskerck",
+          "en": "The building site about 1532, drawn by Maarten van Heemskerck"
+        },
+        "credit": "Maarten van Heemskerck",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

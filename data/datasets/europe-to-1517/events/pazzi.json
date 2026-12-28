@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:pazzi",
+  "kind": "event.politics",
+  "title": {
+    "de": "Mord im Dom von Florenz",
+    "en": "Murder in the cathedral of Florence"
+  },
+  "summary": {
+    "de": "Beim Hochamt stechen die Pazzi auf die Brüder Medici ein. Der Papst weiß Bescheid.",
+    "en": "During High Mass the Pazzi stab the Medici brothers. The pope knows about it."
+  },
+  "time": "1478-04-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q772874",
+    "wikipedia": {
+      "en": "Pazzi conspiracy",
+      "de": "Pazzi-Verschwörung"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pazzi_conspiracy",
+      "title": "Wikipedia (en): Pazzi conspiracy",
+      "locator": "Introduction; Attack; Conspiracy"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/italian-history/pazzi-conspiracy",
+      "title": "Encyclopedia.com: Pazzi Conspiracy",
+      "locator": "Paragraphs beginning “At a time when the Medici …”; “With the pope's connivance, the Pazzi …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/italian-history-biographies/lorenzo-de-medici",
+      "title": "Encyclopedia.com: Lorenzo De Medici",
+      "locator": "Paragraph beginning “The Pope, enraged, excommunicated Lorenzo and …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.2574, 43.7733],
+      "name": {
+        "de": "Dom von Florenz",
+        "en": "Florence Cathedral"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:florence",
+        "role": "participant"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Pazzi sind Bankiers wie die Medici und wollen an ihre Stelle. Papst Sixtus braucht Land für seinen Neffen, und Lorenzo steht im Weg. Am Sonntag im Dom stechen sie Giuliano nieder. Lorenzo entkommt verletzt in die Sakristei. Die Verschwörer hoffen, dass sich das Volk erhebt. Doch die Menge hält zu den Medici und lyncht, wen sie fasst. Der Erzbischof von Pisa hängt am Fenster des Rathauses. Über achtzig Menschen werden getötet. Lorenzo fährt allein nach Neapel und handelt Frieden aus. Nun ist er mächtiger als zuvor.",
+        "en": "The Pazzi are bankers like the Medici and want to take their place. Pope Sixtus needs land for his nephew, and Lorenzo is in the way. On Sunday in the cathedral they stab Giuliano to death. Lorenzo escapes injured into the sacristy. The plotters hope that the people will rise. But the crowd stands by the Medici and lynches whoever it catches. The archbishop of Pisa hangs from a window of the town hall. More than eighty people are killed. Lorenzo travels alone to Naples and negotiates peace. Now he is more powerful than before."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Leonardo da Vinci - Hanging of Bernardo Baroncelli 1479.jpg",
+        "caption": {
+          "de": "Einer der Mörder, 1479 gehängt. Zeichnung von Leonardo da Vinci",
+          "en": "One of the murderers, hanged in 1479. Drawing by Leonardo da Vinci"
+        },
+        "credit": "Leonardo da Vinci",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bertoldo di giovanni, medaglia della congiura dei pazzi (lorenzo), 1478.JPG",
+        "caption": {
+          "de": "Medaille zum Attentat von Bertoldo di Giovanni",
+          "en": "Medal about the attack by Bertoldo di Giovanni"
+        },
+        "credit": "sailko",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

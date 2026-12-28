@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:maimonides-flees",
+  "kind": "event.culture.religion",
+  "title": {
+    "de": "Maimonides muss Córdoba verlassen",
+    "en": "Maimonides must leave Córdoba"
+  },
+  "summary": {
+    "de": "Die Almohaden dulden weder Juden noch Christen. Der größte jüdische Denker des Mittelalters flieht als Kind.",
+    "en": "The Almohads tolerate neither Jews nor Christians. The greatest Jewish thinker of the Middle Ages flees as a child."
+  },
+  "time": "1148",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maimonides",
+      "title": "Wikipedia (en): Maimonides",
+      "locator": "Introduction; Exile from Spain; Philosophical and theological commentary"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/09540b.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Teaching of Moses Maimonides",
+      "locator": "Paragraph beginning “Moses ben Maimun (Arabic, Abu Amran …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/modern-europe/spanish-and-portuguese-history/almohads",
+      "title": "Encyclopedia.com: Almohads",
+      "locator": "Paragraph beginning “In regard to Almohad policies toward …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-4.7793, 37.8789],
+      "name": {
+        "de": "Córdoba",
+        "en": "Córdoba"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      },
+      {
+        "actor": "state:almohads",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Almohaden kommen aus dem Atlasgebirge und wollen den Glauben reinigen. In den eroberten Städten müssen Juden und Christen wählen: übertreten, auswandern oder sterben. Die Familie von Mose ben Maimon, etwa zehn oder zwölf Jahre alt, zieht jahrelang umher. In Ägypten wird er Arzt am Hof des Sultans und Oberhaupt der jüdischen Gemeinde. Er ordnet das gesamte jüdische Recht und schreibt auf Arabisch den „Führer der Unschlüssigen“, der Glauben und Vernunft verbindet. Christliche Denker wie Thomas von Aquin lesen ihn später mit Bewunderung.",
+        "en": "The Almohads come from the Atlas mountains and want to purify the faith. In the conquered cities Jews and Christians have to choose: convert, emigrate or die. The family of Moses ben Maimon, about ten or twelve years old, wanders for years. In Egypt he becomes a physician at the sultan’s court and head of the Jewish community. He puts the whole of Jewish law in order and writes in Arabic the “Guide for the Perplexed”, which joins faith and reason. Christian thinkers like Thomas Aquinas later read him with admiration."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Commentary on the Mishnah Torah (52050395658).jpg",
+        "caption": {
+          "de": "Die Handschrift des Maimonides, gefunden in Kairo",
+          "en": "The handwriting of Maimonides, found in Cairo"
+        },
+        "credit": "Herman Pijpers",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Ben Maimónides. Córdoba, España-eue.jpg",
+        "caption": {
+          "de": "Denkmal in seiner Geburtsstadt Córdoba",
+          "en": "Statue in his native city of Córdoba"
+        },
+        "credit": "Lmbuga (Luis Miguel Bugallo Sánchez)",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:crusaders-from-dijon-to-nicopolis",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Burgunds Ritter ziehen die Donau hinab",
+    "en": "Burgundy’s knights move down the Danube"
+  },
+  "summary": {
+    "de": "Ein Zug mit Festen, seidenen Zelten und viel Gepäck. Von seinen Rittern kehren nur wenige zurück.",
+    "en": "A march with feasts, silk tents and much baggage. Only few of its knights return."
+  },
+  "time": {
+    "start": "1396-04-30",
+    "end": "1396-09-25"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+      "title": "Wikipedia (en): Battle of Nicopolis",
+      "locator": "To Buda; Buda to Nicopolis"
+    },
+    {
+      "url": "https://www.medievalists.net/2022/02/battle-nicopolis-1396/",
+      "title": "Medievalists.net: The Battle of Nicopolis (1396)",
+      "locator": "Paragraph beginning “The Battle of Nicopolis (1396) - …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:burgundian-state",
+      "means": "army",
+      "path": [
+        {
+          "t": "1396-04-30",
+          "at": [5.04, 47.32],
+          "place": "Dijon",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda; Buda to Nicopolis"
+            }
+          ]
+        },
+        {
+          "t": "1396-05-12",
+          "at": [7.75, 48.58],
+          "place": "Straßburg",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1396-06-24",
+          "at": [16.37, 48.21],
+          "place": "Wien",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda; Buda to Nicopolis"
+            }
+          ]
+        },
+        {
+          "t": "1396-07-20",
+          "at": [19.04, 47.5],
+          "place": "Ofen, heute Budapest",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda; Buda to Nicopolis"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1396-08-28",
+          "at": [22.88, 43.99],
+          "place": "Widin",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda; Buda to Nicopolis"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1396-09-12",
+          "at": [24.893, 43.705],
+          "place": "Nikopolis",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Nicopolis",
+              "title": "Wikipedia (en): Battle of Nicopolis",
+              "locator": "To Buda; Buda to Nicopolis"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:nicopolis"
+      }
+    ]
+  }
+}

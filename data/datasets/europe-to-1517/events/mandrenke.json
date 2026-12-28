@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:mandrenke",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Nordsee holt sich Rungholt",
+    "en": "The North Sea takes Rungholt"
+  },
+  "summary": {
+    "de": "In einer Januarnacht verschwinden Dörfer und Inseln. Aus festem Land wird Watt.",
+    "en": "In a January night villages and islands disappear. Solid land becomes tidal flat."
+  },
+  "time": "1362-01-16",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q6752",
+    "wikipedia": {
+      "en": "Saint Marcellus's flood",
+      "de": "Zweite Marcellusflut"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Saint_Marcellus's_flood",
+      "title": "Wikipedia (en): Saint Marcellus's flood",
+      "locator": "Introduction; Impact"
+    },
+    {
+      "url": "https://www.medievalists.net/2024/11/uncovering-rungholt-secrets-of-a-lost-medieval-town-in-the-north-sea/",
+      "title": "Medievalists.net: Uncovering Rungholt: Secrets of a Lost Medieval Town in the North Sea",
+      "locator": "Paragraphs beginning “Beneath the tidal flats of the …”; “Teams from institutions including Kiel University …”; “The settlements’ layout reflects the ingenuity …”; “The team’s work also revealed a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.72, 54.52],
+      "name": {
+        "de": "Rungholt, Nordfriesland",
+        "en": "Rungholt, North Frisia"
+      },
+      "radiusKm": 250
+    },
+    "parties": [
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "victim"
+      },
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Tagen stürmt es, am Tag des heiligen Marcellus brechen die Deiche. Das Wasser läuft über Land, aus dem die Menschen lange Torf gestochen haben und das deshalb zu tief liegt. Mindestens 25.000 Menschen sterben zwischen England und Dänemark. Der Handelsort Rungholt geht unter. Später erzählt man, seine Bewohner seien zu reich und zu gottlos gewesen und bei stillem Wetter höre man die Glocken. Seit einigen Jahren finden Forscher im Schlick die Spuren: Warften, einen Hafen und die Mauern einer großen Kirche.",
+        "en": "It has been storming for days, and on St Marcellus’ Day the dykes break. The water runs over land from which people have long cut peat and which therefore lies too low. At least 25,000 people die between England and Denmark. The trading place Rungholt goes under. Later it is told that its people were too rich and too godless, and that in calm weather one can hear the bells. For some years now researchers have been finding the traces in the mud: dwelling mounds, a harbour and the walls of a large church."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 25000,
+        "high": 100000,
+        "confidence": "disputed",
+        "note": {
+          "de": "An allen Küsten der Nordsee. Manche Schätzungen gehen bis 100.000.",
+          "en": "On all coasts of the North Sea. Some estimates go up to 100,000."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "JBAM 068.JPG",
+        "caption": {
+          "de": "Nordfriesland 1651 und, wie man es sich für 1240 dachte. Karte von Johannes Mejer",
+          "en": "North Frisia in 1651 and as people thought it was in 1240. Map by Johannes Mejer"
+        },
+        "credit": "Johannes Mejer († 1674)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

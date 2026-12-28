@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:beziers",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Ein Kreuzzug mitten in Frankreich",
+    "en": "A crusade in the middle of France"
+  },
+  "summary": {
+    "de": "Der Papst ruft zum Krieg gegen die Katharer. In Béziers töten die Kreuzfahrer alle, die sie finden.",
+    "en": "The pope calls for war against the Cathars. In Béziers the crusaders kill everyone they find."
+  },
+  "time": "1209-07-22",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q941312",
+    "wikipedia": {
+      "en": "Massacre at Béziers"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Massacre_at_Béziers",
+      "title": "Wikipedia (en): Massacre at Béziers",
+      "locator": "Introduction; The sack of Béziers; \"Kill them all; God will know His own\""
+    },
+    {
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/arnaldus-amalrici",
+      "title": "Encyclopedia.com: Arnaldus Amalrici",
+      "locator": "Paragraph beginning “Called also Arnaud-Amaury, archbishop of Narbonne …”"
+    },
+    {
+      "url": "https://www.newadvent.org/cathen/01267e.htm",
+      "title": "Catholic Encyclopedia: CATHOLIC ENCYCLOPEDIA: Albigenses",
+      "locator": "Paragraph beginning “The contact of Christianity with the …”"
+    },
+    {
+      "url": "https://www.medievalists.net/2020/04/guide-cathars/",
+      "title": "Medievalists.net: A Five-Minute Guide to the Cathars",
+      "locator": "Paragraph beginning “A Five-Minute Guide to the Cathars …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.2158, 43.3442],
+      "name": {
+        "de": "Béziers, Languedoc",
+        "en": "Béziers, Languedoc"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:crusaders",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:cathars",
+        "role": "victim"
+      },
+      {
+        "actor": "state:papacy",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Katharer leben einfach, lehnen Reichtum ab und halten die Welt für das Werk eines bösen Gottes. Die Kirche nennt sie Ketzer. Der Bischof verlangt von Béziers die Namen von 222 Verdächtigen, die Bürger weigern sich. Bei einem Ausfall dringen Trossknechte in die Stadt ein. „Tötet sie alle, der Herr kennt die Seinen“, soll der Vertreter des Papstes gesagt haben. Der Satz steht erst bei einem späteren Mönch. Dem Papst aber meldet er stolz fast 20.000 Tote, ohne Rücksicht auf Alter oder Geschlecht. Forscher halten die Zahl für zu hoch.",
+        "en": "The Cathars live simply, reject wealth and take the world to be the work of an evil god. The Church calls them heretics. The bishop demands from Béziers the names of 222 suspects, and the citizens refuse. During a sortie camp followers force their way into the city. “Kill them all, the Lord knows his own”, the pope’s envoy is said to have declared. The sentence appears only in a later monk. But to the pope he proudly reports almost 20,000 dead, without regard to age or sex. Scholars think the number too high."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 5000,
+        "high": 20000,
+        "confidence": "disputed",
+        "note": {
+          "de": "Der Gesandte meldete fast 20.000 Tote. Forscher halten das für übertrieben.",
+          "en": "The envoy reported almost 20,000 dead. Scholars consider this exaggerated."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Cathars expelled.JPG",
+        "caption": {
+          "de": "Bewohner werden 1209 aus Carcassonne vertrieben. Miniatur um 1415",
+          "en": "People are driven out of Carcassonne in 1209. Miniature of about 1415"
+        },
+        "credit": "Workshop of Master of Boucicaut",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Església de la Magdalena (Besiers) - Vista general - 2.jpg",
+        "caption": {
+          "de": "Die Kirche der heiligen Magdalena in Béziers",
+          "en": "The church of Saint Mary Magdalene in Béziers"
+        },
+        "credit": "Albertvillanovadelmoral",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

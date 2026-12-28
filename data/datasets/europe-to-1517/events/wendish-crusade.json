@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:wendish-crusade",
+  "kind": "event.war",
+  "title": {
+    "de": "Ein Kreuzzug gegen die Nachbarn",
+    "en": "A crusade against the neighbours"
+  },
+  "summary": {
+    "de": "Statt nach Jerusalem ziehen sächsische Fürsten gegen die Slawen an der Ostsee. Der Papst gibt seinen Segen.",
+    "en": "Instead of going to Jerusalem, Saxon princes march against the Slavs on the Baltic. The pope gives his blessing."
+  },
+  "time": {
+    "start": "1147-07",
+    "end": "1147-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q683635",
+    "wikipedia": {
+      "en": "Wendish Crusade",
+      "de": "Wendenkreuzzug"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wendish_Crusade",
+      "title": "Wikipedia (en): Wendish Crusade",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://www.medievalists.net/2014/04/gesta-danorum-wendish-crusade/",
+      "title": "Medievalists.net: Gesta Danorum and the Wendish Crusade",
+      "locator": "Paragraph beginning “The Wendish Crusade from 1147 marks …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ostsiedlung",
+      "title": "Wikipedia (en): Ostsiedlung",
+      "locator": "Under Carolingian rule"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [11.45, 53.9],
+      "name": {
+        "de": "Dobin bei Schwerin",
+        "en": "Dobin near Schwerin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:holy-roman-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:kingdom-of-denmark",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:polabian-slavs",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Slawen östlich der Elbe glauben an eigene Götter und leben als Bauern, Händler und Seeleute. Bernhard von Clairvaux predigt, man solle nicht ruhen, bis ihr Glaube oder ihr Volk vernichtet sei. Die Heere belagern die Burgen Dobin und Demmin. Fürst Niklot verteidigt sich gut. Ein drittes Heer steht plötzlich vor Stettin, dessen Bewohner längst Christen sind, und löst sich auf. Am Ende erzwingen die Fürsten vor allem Abgaben. In den folgenden Jahrzehnten kommen deutsche Siedler, und die slawischen Sprachen verschwinden bis auf das Sorbische.",
+        "en": "The Slavs east of the Elbe believe in gods of their own and live as farmers, traders and seafarers. Bernard of Clairvaux preaches that there should be no rest until their religion or their nation is destroyed. The armies besiege the strongholds of Dobin and Demmin. Prince Niklot defends himself well. A third army suddenly stands before Szczecin, whose people have long been Christians, and breaks up. In the end the princes mainly force the Slavs to pay tribute. In the decades that follow German settlers arrive, and the Slavic languages disappear except for Sorbian."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sachsenspiegel-Ostsiedlung.jpg",
+        "caption": {
+          "de": "Siedler roden und bauen ein Dorf. Aus dem Sachsenspiegel, 14. Jahrhundert",
+          "en": "Settlers clear land and build a village. From the Sachsenspiegel, 14th century"
+        },
+        "credit": "Eike von Repgow",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Wojciech Gerson-Oplakane apostolstwo.jpg",
+        "caption": {
+          "de": "Trauer um ein zerstörtes Dorf der Slawen, gemalt von Wojciech Gerson 1866",
+          "en": "Mourning a destroyed Slavic village, painted by Wojciech Gerson in 1866"
+        },
+        "credit": "Wojciech Gerson",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
