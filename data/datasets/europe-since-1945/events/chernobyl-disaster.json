@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:chernobyl-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Tschernobyl",
+    "en": "Chernobyl"
+  },
+  "summary": {
+    "de": "Ein Test in der Nacht, eine Explosion, und der Wind trägt Gift über Europa.",
+    "en": "A test at night, an explosion, and the wind carries poison across Europe."
+  },
+  "time": "1986-04-26",
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q486",
+    "wikipedia": {
+      "en": "Chernobyl disaster",
+      "de": "Nuklearkatastrophe von Tschernobyl"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+      "title": "Wikipedia (en): Chernobyl disaster",
+      "locator": "Introduction; Test execution; Evacuation"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/577382/1986-reaktorkatastrophe-von-tschernobyl/",
+      "title": "Bundeszentrale für politische Bildung: 1986: Reaktorkatastrophe von Tschernobyl",
+      "locator": "Paragraphs beginning “Am 26. April 1986 kam es …”; “Durch die Gewalt zweier nachfolgender Explosionen …”; “Nichtregierungsorganisationen wie Externer Link: Greenpeace oder …”"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1985/meltdown-in-chernobyl/",
+      "title": "Seventeen Moments in Soviet History: The Chernobyl Nuclear Accident",
+      "locator": "Paragraph beginning “On April 26, 1986, a surge …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chernobyl",
+      "title": "Encyclopedia.com: Chernobyl",
+      "locator": "Paragraph beginning “The disaster at Chernobyl (Ukrainian spelling …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.0992, 51.3897],
+      "name": {
+        "de": "Atomkraftwerk Tschernobyl",
+        "en": "Chernobyl nuclear power plant"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:belarusians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 26. April 1986 testen Techniker im Atomkraftwerk Tschernobyl die Kühlung. Um 1.23 Uhr explodiert Block 4. Feuerwehrleute löschen, ohne dass man ihnen die Gefahr erklärt. 28 Helfer und Arbeiter sterben in den drei Monaten danach an der Strahlung. In der nahen Stadt Pripjat leben fast 50.000 Menschen. Erst nach 36 Stunden holt man sie ab, für drei Tage, heißt es. Sie kehren nie zurück. Moskau schweigt, bis man in Schweden Radioaktivität misst. Der Wind trägt sie weit über Europa. Rund 500.000 Menschen arbeiten an der Unglücksstelle. Wie viele an den Folgen sterben, ist umstritten: Schätzungen reichen von wenigen Tausend bis zu Hunderttausenden.",
+        "en": "In the night before 26 April 1986 technicians at the Chernobyl nuclear power plant test the cooling. At 1.23 a.m. unit 4 explodes. Firefighters put out the fire without anyone explaining the danger. 28 helpers and workers die of radiation in the following three months. Only after 36 hours are the almost 50,000 people of nearby Pripyat taken away, for three days, they are told. They never return. Moscow stays silent until radioactivity is measured in Sweden. The wind carries it across Europe. About 500,000 people work at the site. How many die of the effects is disputed: estimates range from a few thousand to hundreds of thousands."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 49000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "IAEA 02790015 (5613115146).jpg",
+        "caption": {
+          "de": "Der zerstörte Block 4 aus der Luft, 1986",
+          "en": "The destroyed reactor 4 from the air, 1986"
+        },
+        "credit": "IAEA Imagebank",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Chernobyl - power plant - reactor 4 02.jpg",
+        "caption": {
+          "de": "Der erste Schutzbau über Block 4, 2013",
+          "en": "The first shelter over reactor 4, 2013"
+        },
+        "credit": "Paweł 'pbm' Szubert",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

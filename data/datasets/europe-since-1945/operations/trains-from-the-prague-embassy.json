@@ -1,0 +1,105 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:trains-from-the-prague-embassy",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der erste Zug aus Prag kommt in Hof an",
+    "en": "The first train from Prague reaches Hof"
+  },
+  "summary": {
+    "de": "Die Fahrt in den Westen führt noch einmal durch die DDR. Entlang der Strecke stehen Menschen und winken.",
+    "en": "The way to the West leads once more through East Germany. People stand along the line and wave."
+  },
+  "time": {
+    "start": "1989-09-30",
+    "end": "1989-10-01"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.demokratiegeschichten.de/zuege-aus-prag-2-2/",
+      "title": "Demokratiegeschichten (Gegen Vergessen – Für Demokratie e. V.): Züge aus Prag (2/2) - Demokratiegeschichten",
+      "locator": "Paragraph beginning “Um 6:14 Uhr morgens haben die …”"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/297704/vor-30-jahren-ausreise-aus-der-prager-botschaft/",
+      "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Ausreise aus der Prager Botschaft",
+      "locator": "Paragraph beginning “Noch am Abend des 30. September …”"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/297704/vor-30-jahren-ausreise-aus-der-prager-botschaft/",
+      "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Ausreise aus der Prager Botschaft",
+      "locator": "Paragraphs beginning “Am 30. September 1989 verkündete Hans-Dietrich …”; “Wir sind zu Ihnen gekommen, um …”; “Noch am Abend des 30. September …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:east-germany",
+      "means": "person",
+      "path": [
+        {
+          "t": "1989-09-30T19:50Z",
+          "at": [14.49, 50.1],
+          "place": "Prag-Libeň",
+          "sources": [
+            {
+              "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/297704/vor-30-jahren-ausreise-aus-der-prager-botschaft/",
+              "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Ausreise aus der Prager Botschaft",
+              "locator": "Paragraph beginning “Noch am Abend des 30. September …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1989-09-30T23:30Z",
+          "at": [13.73, 51.04],
+          "place": "Dresden",
+          "sources": [
+            {
+              "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/297704/vor-30-jahren-ausreise-aus-der-prager-botschaft/",
+              "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Ausreise aus der Prager Botschaft",
+              "locator": "Paragraph beginning “Noch am Abend des 30. September …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1989-10-01T03:30Z",
+          "at": [12.13, 50.5],
+          "place": "Plauen",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1989-10-01T05:14Z",
+          "at": [11.92, 50.32],
+          "place": "Hof",
+          "sources": [
+            {
+              "url": "https://www.demokratiegeschichten.de/zuege-aus-prag-2-2/",
+              "title": "Demokratiegeschichten (Gegen Vergessen – Für Demokratie e. V.): Züge aus Prag (2/2) - Demokratiegeschichten",
+              "locator": "Paragraph beginning “Um 6:14 Uhr morgens haben die …”"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:prague-embassy-refugees"
+      }
+    ]
+  }
+}

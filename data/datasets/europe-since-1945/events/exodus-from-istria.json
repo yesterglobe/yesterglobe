@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:exodus-from-istria",
+  "kind": "event.society",
+  "title": {
+    "de": "Italiener verlassen Istrien",
+    "en": "Italians leave Istria"
+  },
+  "summary": {
+    "de": "Die Grenze wandert, und fast eine ganze Stadt packt ihre Sachen.",
+    "en": "The border moves, and almost a whole city packs its things."
+  },
+  "time": {
+    "start": "1945",
+    "end": "1954"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2714904",
+    "wikipedia": {
+      "en": "Istrian–Dalmatian exodus"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Istrian–Dalmatian_exodus",
+      "title": "Wikipedia (en): Istrian–Dalmatian exodus",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://pric.unive.it/projects/cbatrieste/digital-archive/pola-goodbye-1947",
+      "title": "CBA Trieste, Ca’ Foscari University of Venice: Pola, Goodbye (1947): CBA TRIESTE",
+      "locator": "Paragraph beginning “A short documentary that depicts the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.8483, 44.8683],
+      "name": {
+        "de": "Pula",
+        "en": "Pula"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-yugoslavia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "An der Adria lebten Italiener, Kroaten und Slowenen lange nebeneinander. Unter Mussolini durften Slawen ihre Sprache nicht mehr öffentlich sprechen, und Italien überfiel Jugoslawien. Nach dem Krieg rächen sich Partisanen, auch an Unschuldigen. 1947 kommt fast ganz Istrien zu Jugoslawien. In Pula graben manche sogar ihre Toten aus, um sie auf das Schiff mitzunehmen. 200.000 bis 350.000 gehen bis 1954 fort, die meisten sind Italiener, dazu kommen Slowenen und Kroaten. In Italien leben viele jahrelang in Lagern.",
+        "en": "On the Adriatic, Italians, Croats and Slovenes long lived side by side. Under Mussolini Slavs were no longer allowed to speak their language in public, and Italy attacked Yugoslavia. After the war partisans take revenge, also on innocent people. In 1947 almost all of Istria goes to Yugoslavia. In Pula some even dig up their dead to take them on board. 200,000 to 350,000 leave by 1954, most of them Italians, along with Slovenes and Croats. In Italy many live in camps for years."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 200000,
+        "high": 350000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Italians leave Pola.jpg",
+        "caption": {
+          "de": "Italiener verlassen Pola, 1947",
+          "en": "Italians leave Pola, 1947"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

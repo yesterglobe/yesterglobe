@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-kyiv-2022",
+  "kind": "event.battle",
+  "title": {
+    "de": "Kyjiw hält stand",
+    "en": "Kyiv holds out"
+  },
+  "summary": {
+    "de": "Moskau rechnet mit wenigen Tagen. Nach fünf Wochen ziehen die Russen ab.",
+    "en": "Moscow counts on a few days. After five weeks the Russians withdraw."
+  },
+  "time": {
+    "start": "2022-02-24",
+    "end": "2022-04-02"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q111015252",
+    "wikipedia": {
+      "en": "Battle of Kyiv (2022)",
+      "de": "Schlacht um Kiew (2022)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kyiv_(2022)",
+      "title": "Wikipedia (en): Battle of Kyiv (2022)",
+      "locator": "First Russian attack (2427 February 2022); Introduction; Escalation"
+    },
+    {
+      "url": "https://kyivindependent.com/russias-war-against-ukraine-timeline/",
+      "title": "The Kyiv Independent: When did the war in Ukraine start?",
+      "locator": "Paragraph beginning “The Kyiv Independent has compiled a …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.192, 50.603],
+      "name": {
+        "de": "Hostomel",
+        "en": "Hostomel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ukraine",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Schon in den ersten Stunden landen russische Fallschirmjäger auf dem Flugplatz Hostomel vor Kyjiw. Von dort soll die Hauptstadt fallen. Die Ukrainer verteidigen den Flugplatz und stoppen den Vormarsch in den Vororten. Eine Kolonne aus Panzern und Lastwagen, 64 Kilometer lang, kommt auf der Straße kaum voran. Ende März zieht Russland seine Truppen aus dem Norden ab. Danach sieht man, was sie in den Vororten getan haben.",
+        "en": "In the very first hours Russian airborne troops land at Hostomel airfield outside Kyiv. From there the capital is to be taken. The Ukrainians defend the airfield and stop the advance in the suburbs. A column of tanks and lorries, 64 kilometres long, makes hardly any progress on the road. At the end of March Russia withdraws its troops from the north. Afterwards people see what they did in the suburbs."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "People on a metro station during Russian invasion, Kyiv, 2022.jpg",
+        "caption": {
+          "de": "Eine Metrostation in Kyjiw als Luftschutzkeller, 26. Februar 2022",
+          "en": "A metro station in Kyiv as an air raid shelter, 26 February 2022"
+        },
+        "credit": "Kyiv City Council",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Russian T-72 destroyed near Kyiv, 2022.jpg",
+        "caption": {
+          "de": "Ein zerstörter russischer Panzer bei Kyjiw",
+          "en": "A destroyed Russian tank near Kyiv"
+        },
+        "credit": "АрміяInform & General Staff of the Armed Forces of Ukraine",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

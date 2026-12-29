@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:first-chechen-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der erste Krieg gegen Tschetschenien",
+    "en": "The first war against Chechnya"
+  },
+  "summary": {
+    "de": "Russland zerbombt eine eigene Großstadt und verliert trotzdem.",
+    "en": "Russia bombs one of its own cities to rubble and still loses."
+  },
+  "time": {
+    "start": "1994-12-11",
+    "end": "1996-08-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q29269",
+    "wikipedia": {
+      "en": "First Chechen War",
+      "de": "Erster Tschetschenienkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Chechen_War",
+      "title": "Wikipedia (en): First Chechen War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/557340/11-dezember-1994-beginn-des-ersten-tschetschenienkrieges/",
+      "title": "Bundeszentrale für politische Bildung: 11. Dezember 1994: Beginn des Ersten Tschetschenienkrieges",
+      "locator": "Paragraphs beginning “Am 11. Dezember 1994 rückten russische …”; “Während des Zweiten Weltkriegs beschuldigte der …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chechnya",
+      "title": "Encyclopedia.com: Chechnya",
+      "locator": "Paragraph beginning “Post-Soviet Russia has fought two wars …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [45.6986, 43.318],
+      "name": {
+        "de": "Grosny",
+        "en": "Grozny"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chechens",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Unter Stalin wurden 1944 alle Tschetschenen verschleppt, erst 1957 durften sie heim. 1991 erklärt Dschochar Dudajew das kleine Land im Kaukasus für unabhängig. Am 11. Dezember 1994 schickt Präsident Jelzin die Armee. Ein schneller Sieg gelingt nicht. Flugzeuge und Artillerie zerstören Grosny. Zehntausende Zivilisten sterben. Im August 1996 erobern die Tschetschenen ihre Hauptstadt zurück, und Moskau zieht ab. Der Frieden hält drei Jahre.",
+        "en": "Under Stalin all Chechens were deported in 1944, and only in 1957 were they allowed home. In 1991 Dzhokhar Dudayev declares the small country in the Caucasus independent. On 11 December 1994 President Yeltsin sends in the army. It does not win quickly. Aircraft and artillery destroy Grozny. Tens of thousands of civilians die. In August 1996 the Chechens retake their capital, and Moscow withdraws. The peace lasts three years."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 30000,
+        "high": 100000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Evstafiev-chechnya-women-pray.jpg",
+        "caption": {
+          "de": "Tschetschenische Frauen flehen die Soldaten an, nicht nach Grosny zu gehen, Dezember 1994",
+          "en": "Chechen women plead with the soldiers not to advance on Grozny, December 1994"
+        },
+        "credit": "Photo: Mikhail Evstafiev",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Ruins of Grozny in May 1995.jpg",
+        "caption": {
+          "de": "Grosny, Mai 1995",
+          "en": "Grozny, May 1995"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:herald-of-free-enterprise",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Fähre mit der offenen Tür",
+    "en": "The ferry with the open door"
+  },
+  "summary": {
+    "de": "In 90 Sekunden kippt das Schiff vor Zeebrugge auf die Seite.",
+    "en": "Within 90 seconds the ship rolls onto her side off Zeebrugge."
+  },
+  "time": "1987-03-06",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1607814",
+    "wikipedia": {
+      "en": "Herald of Free Enterprise",
+      "de": "Herald of Free Enterprise"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Herald_of_Free_Enterprise",
+      "title": "Wikipedia (en): Herald of Free Enterprise",
+      "locator": "Introduction; Investigation and inquiry"
+    },
+    {
+      "url": "https://www.imo.org/en/ourwork/safety/pages/ro-roferries.aspx",
+      "title": "International Maritime Organization: Safety of ro-ro ferries",
+      "locator": "Paragraph beginning “In March 1987 the roll-on/roll-off passenger …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.1906, 51.3746],
+      "name": {
+        "de": "Vor Zeebrugge",
+        "en": "Off Zeebrugge"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 6. März 1987 fährt die Fähre „Herald of Free Enterprise“ von Zeebrugge nach Dover los. Das große Bugtor steht offen. Der Mann, der es schließen soll, schläft in seiner Kabine, und niemand prüft es. Wasser schießt auf das Autodeck. Kurz darauf liegt das Schiff auf der Seite. 193 Menschen sterben im kalten Wasser. Die Untersuchung sagt: Nicht nur ein Mann hat Schuld, sondern die ganze Firma mit ihrer Schlamperei. Seitdem zeigt auf solchen Schiffen eine Lampe auf der Brücke, ob die Tore zu sind.",
+        "en": "On the evening of 6 March 1987 the ferry “Herald of Free Enterprise” leaves Zeebrugge for Dover. The large bow door stands open. The man who is supposed to close it is asleep in his cabin, and nobody checks. Water shoots onto the car deck. Shortly afterwards the ship lies on her side. 193 people die in the cold water. The inquiry says: it is not just one man who is to blame but the whole company and its careless ways. Since then lights on the bridge of such ships have shown whether the doors are closed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 193
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Herald of Free Enterprise (crop).jpg",
+        "caption": {
+          "de": "Die „Herald of Free Enterprise“ in Dover, 1984",
+          "en": "The “Herald of Free Enterprise” in Dover, 1984"
+        },
+        "credit": "Franz Golhen",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

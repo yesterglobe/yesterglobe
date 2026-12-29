@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:smolensk-air-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Polens Präsident stirbt bei Smolensk",
+    "en": "Poland’s president dies near Smolensk"
+  },
+  "summary": {
+    "de": "Er war mit 95 anderen auf dem Weg zu den Gräbern von Katyn.",
+    "en": "He was on his way to the graves of Katyn with 95 others."
+  },
+  "time": "2010-04-10",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q131311",
+    "wikipedia": {
+      "en": "Smolensk air disaster",
+      "de": "Flugunfall von Smolensk 2010"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Smolensk_air_disaster",
+      "title": "Wikipedia (en): Smolensk air disaster",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.rferl.org/a/poland-smolensk-plane-crash-11-anniversary-kaczynski-russia/31196658.html",
+      "title": "Radio Free Europe/Radio Liberty: Poland Marks 11th Anniversary Of Presidential Plane Crash In Russia",
+      "locator": "Paragraphs beginning “Poland has commemorated the 11th anniversary …”; “Ninety-six people died in the fatal …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [32.051, 54.825],
+      "name": {
+        "de": "Smolensk",
+        "en": "Smolensk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:republic-of-poland",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 10. April 2010 fliegt Präsident Lech Kaczyński nach Smolensk. Er will der polnischen Offiziere gedenken, die Stalins Geheimdienst 70 Jahre zuvor bei Katyn ermordet hat. Es herrscht dichter Nebel. Die Maschine sinkt zu tief, streift Bäume und zerschellt. Alle 96 Menschen an Bord sterben: der Präsident und seine Frau, hohe Offiziere, Beamte, Geistliche, Verwandte der Toten von Katyn. Untersuchungen nennen es einen Unfall. Der Bruder des Präsidenten und viele Anhänger glauben an ein Attentat.",
+        "en": "On 10 April 2010 President Lech Kaczyński flies to Smolensk. He wants to remember the Polish officers whom Stalin’s secret police murdered near Katyn 70 years before. There is thick fog. The plane comes in too low, hits trees and crashes. All 96 people on board die: the president and his wife, senior officers, officials, clergy, relatives of the dead of Katyn. Investigations call it an accident. The president’s brother and many of his supporters believe in a plot."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 96
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Warsaw National Tragedy 2010-04-10 (4).jpg",
+        "caption": {
+          "de": "Warschau trauert, 10. April 2010",
+          "en": "Warsaw mourns, 10 April 2010"
+        },
+        "credit": "Patryk Korzeniecki",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Tu-154-crash-in-smolensk-20100410-08.jpg",
+        "caption": {
+          "de": "Am Flugplatz von Smolensk werden nach dem Absturz Lampen erneuert",
+          "en": "At Smolensk airfield lamps are replaced after the crash"
+        },
+        "credit": "Serge Serebro , Vitebsk Popular News",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

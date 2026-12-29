@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:elbe-flood-of-2002",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Jahrhundertflut an der Elbe",
+    "en": "The flood of the century on the Elbe"
+  },
+  "summary": {
+    "de": "Prag und Dresden stehen unter Wasser. In Museen rettet man die Bilder.",
+    "en": "Prague and Dresden are under water. In the museums the pictures are saved."
+  },
+  "time": {
+    "start": "2002-08-11",
+    "end": "2002-08-20"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q86929",
+    "wikipedia": {
+      "en": "2002 European floods",
+      "de": "Hochwasser in Mitteleuropa 2002"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2002_European_floods",
+      "title": "Wikipedia (en): 2002 European floods",
+      "locator": "Introduction; Czech Republic; Germany"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/jahreschronik/2002.html",
+      "title": "LeMO, Haus der Geschichte: LeMO Jahreschronik 2002",
+      "locator": "Paragraph beginning “Die Jahrhundertflut erreicht die sächsische Landeshauptstadt …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.7373, 51.0504],
+      "name": {
+        "de": "Dresden",
+        "en": "Dresden"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:czech-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im August 2002 regnet es tagelang. In Prag läuft die U-Bahn voll, rund 40.000 Menschen müssen aus ihren Häusern. In Dresden steigt die Elbe auf 9,40 Meter, so hoch wie nie zuvor gemessen. Das Wasser läuft durch den Bahnhof und in den Zwinger mit seinen berühmten Gemälden. Die Bilder werden alle gerettet. In Europa sterben 232 Menschen. „Jahrhundertflut“ nennt man das.",
+        "en": "In August 2002 it rains for days. In Prague the underground fills with water, and about 40,000 people must leave their homes. In Dresden the Elbe rises to 9.4 metres, higher than ever measured before. The water runs through the railway station and into the Zwinger with its famous paintings. All the pictures are saved. In Europe 232 people die. People call it the “flood of the century”."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 232
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schillergarten Dresden August 2002.jpg",
+        "caption": {
+          "de": "Das Hochwasser in Dresden, August 2002",
+          "en": "The flood in Dresden, August 2002"
+        },
+        "credit": "Stefan Malsch",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

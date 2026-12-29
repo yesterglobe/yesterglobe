@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:siege-of-mariupol",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Mariupol",
+    "en": "Mariupol"
+  },
+  "summary": {
+    "de": "Vor dem Theater steht in riesigen Buchstaben „Kinder“. Es wird trotzdem bombardiert.",
+    "en": "In huge letters outside the theatre stands “children”. It is bombed all the same."
+  },
+  "time": {
+    "start": "2022-02-24",
+    "end": "2022-05-20"
+  },
+  "salience": 4,
+  "confidence": "disputed",
+  "links": {
+    "wikidata": "Q111017791",
+    "wikipedia": {
+      "en": "Siege of Mariupol",
+      "de": "Belagerung von Mariupol"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Mariupol",
+      "title": "Wikipedia (en): Siege of Mariupol",
+      "locator": "Introduction; Mariupol surrounded"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mariupol_theatre_airstrike",
+      "title": "Wikipedia (en): Mariupol theatre airstrike",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://www.rferl.org/a/russia-mariupol-theater-ukraine-bombing/33635456.html",
+      "title": "Radio Free Europe/Radio Liberty: Kremlin 'Reopens' Mariupol Theater It Destroyed, But No Shows Are Scheduled",
+      "locator": "Paragraph beginning “Now, Russian occupation authorities in Mariupol …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.549, 47.096],
+      "name": {
+        "de": "Mariupol",
+        "en": "Mariupol"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ukraine",
+        "role": "victim"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Hafenstadt Mariupol wird schon in den ersten Tagen eingekreist. Wochenlang gibt es weder Strom noch Wasser noch Heizung, die Menschen schmelzen Schnee. Hunderte suchen Schutz im Theater. Davor steht groß auf dem Boden „Kinder“. Am 16. März 2022 bombardiert Russland das Haus. Wie viele sterben, ist umstritten, es können bis zu 600 sein. Die letzten Verteidiger halten sich im Stahlwerk Asowstal bis zum 20. Mai. Die Ukraine schätzt die Toten in der Stadt auf rund 25.000. Russland hat das Theater inzwischen neu gebaut und feierlich eröffnet.",
+        "en": "The port city of Mariupol is surrounded within the first days. For weeks there is no electricity, water or heating, and people melt snow. Hundreds seek shelter in the theatre. Outside, “children” is written in large letters on the ground. On 16 March 2022 Russia bombs the building. How many die is disputed; it may be up to 600. The last defenders hold out in the Azovstal steelworks until 20 May. Ukraine estimates the dead in the city at about 25,000. Russia has since rebuilt the theatre and opened it with a ceremony."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 25000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mariupol Drama Theatre Destroyed 1.jpg",
+        "caption": {
+          "de": "Das zerbombte Theater, 16. März 2022",
+          "en": "The bombed theatre, 16 March 2022"
+        },
+        "credit": "Донецька обласна військова адміністрація",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Russian bombing of Mariupol (03).jpg",
+        "caption": {
+          "de": "Mariupol, 3. März 2022",
+          "en": "Mariupol, 3 March 2022"
+        },
+        "credit": "Ministry of Internal Affairs of Ukraine",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

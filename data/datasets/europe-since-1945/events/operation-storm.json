@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:operation-storm",
+  "kind": "event.war",
+  "title": {
+    "de": "Operation Sturm",
+    "en": "Operation Storm"
+  },
+  "summary": {
+    "de": "Für Kroatien ein Sieg, für 200.000 Serben die Flucht.",
+    "en": "A victory for Croatia, flight for up to 200,000 Serbs."
+  },
+  "time": {
+    "start": "1995-08-04",
+    "end": "1995-08-07"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q769377",
+    "wikipedia": {
+      "en": "Operation Storm",
+      "de": "Operation Oluja"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Storm",
+      "title": "Wikipedia (en): Operation Storm",
+      "locator": "Introduction; Order of battle; Commemoration"
+    },
+    {
+      "url": "https://www.hrw.org/report/1996/08/01/impunity-abuses-committed-during-operation-storm-and-denial-right-refugees-return",
+      "title": "Human Rights Watch: Croatia: Impunity for Abuses Committed during \"Operation Storm\"",
+      "locator": "Paragraph beginning “One year ago, on August 4 …”"
+    },
+    {
+      "url": "https://www.euronews.com/2024/08/05/croatia-marks-29-years-since-decisive-operation-storm-offensive",
+      "title": "Euronews: Croatia marks 29 years since decisive 'Operation Storm' offensive | Euronews",
+      "locator": "Paragraph beginning “In August 1995, the UN estimated …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.2, 44.04],
+      "name": {
+        "de": "Knin",
+        "en": "Knin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:croatia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:serbs",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vier Jahre lang haben kroatische Serben einen großen Teil Kroatiens besetzt und die Kroaten dort vertrieben. Am 4. August 1995 greift Kroatiens Armee an und erobert das Gebiet in wenigen Tagen zurück. Zwischen 150.000 und 200.000 Serben fliehen. Zurück bleiben vor allem alte Leute. In den Wochen danach ermorden kroatische Soldaten mindestens 150 von ihnen und stecken Dörfer in Brand. Zwei Generäle werden in Den Haag verurteilt und später freigesprochen. Kroatien feiert den 5. August als Tag des Sieges, Serbien trauert.",
+        "en": "For four years Croatian Serbs have occupied a large part of Croatia and driven out the Croats there. On 4 August 1995 Croatia’s army attacks and wins the area back within days. Between 150,000 and 200,000 Serbs flee. Mostly old people stay behind. In the weeks that follow Croatian soldiers murder at least 150 of them and set villages on fire. Two generals are convicted in The Hague and later acquitted. Croatia celebrates 5 August as Victory Day, Serbia mourns."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Oluja traktor.jpg",
+        "caption": {
+          "de": "Eine alte Frau flieht im Anhänger eines Traktors, August 1995",
+          "en": "An old woman flees in the trailer of a tractor, August 1995"
+        },
+        "credit": "Matija",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-the-bogside",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Nordirland: der Beginn der „Troubles“",
+    "en": "Northern Ireland: the Troubles begin"
+  },
+  "summary": {
+    "de": "In Derry fliegen Steine und Benzinbomben. Dann schickt London Soldaten.",
+    "en": "Stones and petrol bombs fly in Derry. Then London sends soldiers."
+  },
+  "time": {
+    "start": "1969-08-12",
+    "end": "1969-08-14"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815436",
+    "wikipedia": {
+      "en": "The Troubles",
+      "de": "Nordirlandkonflikt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Troubles",
+      "title": "Wikipedia (en): The Troubles",
+      "locator": "Late 1960s; Introduction; Political process; 1912–1922"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/294941/1969-battle-of-the-bogside-in-nordirland/",
+      "title": "Bundeszentrale für politische Bildung: 1969: \"Battle of the Bogside\" in Nordirland",
+      "locator": "Paragraph beginning “Seit 1968 gab es in Derry/Londonderry …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-7.3265, 54.997],
+      "name": {
+        "de": "Bogside, Derry",
+        "en": "Bogside, Derry"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "people:irish",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Nordirland haben Katholiken schlechtere Chancen auf Arbeit und Wohnung, und Wahlkreise sind so geschnitten, dass sie verlieren. 1968 geht eine Bürgerrechtsbewegung dagegen auf die Straße. Am 12. August 1969 marschieren Protestanten an ihrem Viertel in Derry vorbei. Drei Tage lang kämpfen Bewohner und Polizei mit Steinen, Benzinbomben und Tränengas. Dann rückt die britische Armee ein, zuerst begrüßt. Sie bleibt Jahrzehnte. Bis 1998 sterben mehr als 3500 Menschen, gut die Hälfte sind Zivilisten.",
+        "en": "In Northern Ireland Catholics have poorer chances of jobs and homes, and voting districts are drawn so that they lose. In 1968 a civil rights movement takes to the streets against it. On 12 August 1969 Protestants march past their quarter in Derry. For three days residents and police fight with stones, petrol bombs and tear gas. Then the British army moves in, welcomed at first. It stays for decades. By 1998 more than 3,500 people die, a good half of them civilians."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 3500
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Free Derry Corner - geograph.org.uk - 1317804.jpg",
+        "caption": {
+          "de": "„You are now entering Free Derry“ steht auf der Hauswand, hier 1984",
+          "en": "“You are now entering Free Derry,” says the gable wall, here in 1984"
+        },
+        "credit": "louise price",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Belfast peace line Cupar Way.jpg",
+        "caption": {
+          "de": "Eine „Friedensmauer“ trennt Nachbarn in Belfast, 2010",
+          "en": "A “peace wall” separates neighbours in Belfast, 2010"
+        },
+        "credit": "Duke Human Rights Center",
+        "license": "CC BY 2.0"
+      }
+    ]
+  }
+}

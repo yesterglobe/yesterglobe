@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:tempi-train-crash",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Zugunglück von Tempi",
+    "en": "The Tempi train crash"
+  },
+  "summary": {
+    "de": "Zwei Züge fahren zwölf Minuten lang auf demselben Gleis aufeinander zu.",
+    "en": "For twelve minutes two trains travel towards each other on the same track."
+  },
+  "time": "2023-02-28",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q116946502",
+    "wikipedia": {
+      "en": "Tempi train crash",
+      "de": "Eisenbahnunfall von Tembi"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tempi_train_crash",
+      "title": "Wikipedia (en): Tempi train crash",
+      "locator": "Introduction; Crash; Incident"
+    },
+    {
+      "url": "https://www.euronews.com/2026/03/23/tempi-train-tragedy-trial-adjourned-until-april-amid-chaos-in-courtroom-slammed-as-too-sma",
+      "title": "Euronews: Tempi train tragedy trial adjourned until April amid chaos in courtroom slammed as too small | Euronews",
+      "locator": "Paragraph beginning “Hundreds of people turned up for …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.525, 39.848],
+      "name": {
+        "de": "Tempi",
+        "en": "Tempi"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:hellenic-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht des 28. Februar 2023 stößt in Griechenland ein Zug voller Studenten mit einem Güterzug zusammen. Zwölf Minuten lang fuhren beide auf demselben Gleis aufeinander zu, und niemand merkte es. 57 Menschen sterben. Angeklagt ist nicht nur der Bahnhofsvorsteher, sondern auch, wer die Strecke nicht modernisiert hat. Im ganzen Land wird gestreikt und protestiert. 2026 beginnt der Prozess, in einem Saal, der viel zu klein ist.",
+        "en": "On the night of 28 February 2023 a train full of students collides with a goods train in Greece. For twelve minutes both had been travelling towards each other on the same track, and nobody noticed. 57 people die. Not only the stationmaster is charged, but also those who failed to modernise the line. There are strikes and protests all over the country. In 2026 the trial begins, in a courtroom that is far too small."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 57
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Protesters in Egnatia street.jpg",
+        "caption": {
+          "de": "Protest in Thessaloniki, 8. März 2023",
+          "en": "Protest in Thessaloniki, 8 March 2023"
+        },
+        "credit": "Nikosperakiss",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

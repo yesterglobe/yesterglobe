@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:destruction-of-the-kakhovka-dam",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Damm von Kachowka bricht",
+    "en": "The Kakhovka dam breaks"
+  },
+  "summary": {
+    "de": "In einer Nacht läuft ein Stausee aus und nimmt ganze Dörfer mit.",
+    "en": "In one night a reservoir empties and takes whole villages with it."
+  },
+  "time": "2023-06-06",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q119123254",
+    "wikipedia": {
+      "en": "Destruction of the Kakhovka Dam",
+      "de": "Zerstörung des Kachowka-Staudamms"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Destruction_of_the_Kakhovka_Dam",
+      "title": "Wikipedia (en): Destruction of the Kakhovka Dam",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://kyivindependent.com/zelensky-kakhovka-dam/",
+      "title": "The Kyiv Independent: Kakhovka dam destruction was one of Russia's 'most serious crimes against the environment and people,' Zelensky says",
+      "locator": "Paragraphs beginning “The floods caused by the breach …”; “Russia, in turn, claimed that 59 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [33.372, 46.778],
+      "name": {
+        "de": "Nowa Kachowka",
+        "en": "Nova Kakhovka"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:ukraine",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 6. Juni 2023 bricht der Staudamm von Kachowka am Dnipro, den russische Soldaten besetzt halten. Vieles spricht dafür, dass sie ihn gesprengt haben. Das Wasser überschwemmt Dörfer auf beiden Ufern. Auf der ukrainischen Seite sterben mindestens 32 Menschen. Auf der russisch besetzten Seite nennt Moskau 59 Tote, Reporter kommen allein in Oleschky auf Hunderte. Den Feldern im Süden fehlt seitdem das Wasser.",
+        "en": "In the night before 6 June 2023 the Kakhovka dam on the Dnipro breaks; Russian soldiers are occupying it. Much suggests that they blew it up. The water floods villages on both banks. On the Ukrainian side at least 32 people die. On the side occupied by Russia, Moscow speaks of 59 dead, but reporters find hundreds in Oleshky alone. Since then the fields in the south have lacked water."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 91
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Flooding in Kherson after the destruction of the Kakhovka Dam 2023.jpg",
+        "caption": {
+          "de": "Überflutete Orte am Dnipro, 6. Juni 2023",
+          "en": "Flooded places on the Dnipro, 6 June 2023"
+        },
+        "credit": "АрміяInform",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Kakhovka Reservoir Drys Up (MODIS).jpg",
+        "caption": {
+          "de": "Der leere Stausee am 6. August 2023, vom Satelliten aus",
+          "en": "The empty reservoir on 6 August 2023, seen by satellite"
+        },
+        "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

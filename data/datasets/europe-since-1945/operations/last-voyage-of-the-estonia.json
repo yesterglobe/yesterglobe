@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:last-voyage-of-the-estonia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die letzte Fahrt der Estonia",
+    "en": "The last voyage of the Estonia"
+  },
+  "summary": {
+    "de": "Am Abend legt die Fähre in Tallinn ab. Gegen zwei Uhr nachts verschwindet sie vom Radar.",
+    "en": "In the evening the ferry leaves Tallinn. Around two in the morning she vanishes from the radar."
+  },
+  "time": {
+    "start": "1994-09-27",
+    "end": "1994-09-28"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_MS_Estonia",
+      "title": "Wikipedia (en): Sinking of MS Estonia",
+      "locator": "Final voyage; Sinking"
+    },
+    {
+      "url": "https://news.err.ee/1610150551/gallery-estonia-marks-32-years-from-the-estonia-ferry-disaster",
+      "title": "ERR News: Gallery: Estonia marks 32 years from the Estonia ferry disaster | News | ERR",
+      "locator": "Paragraph beginning “The Estonia ferry sank on September …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:estonians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1994-09-27T17:15Z",
+          "at": [24.77, 59.45],
+          "place": "Tallinn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_MS_Estonia",
+              "title": "Wikipedia (en): Sinking of MS Estonia",
+              "locator": "Final voyage; Sinking"
+            }
+          ]
+        },
+        {
+          "t": "1994-09-27T21:00Z",
+          "at": [22.6, 59.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1994-09-27T23:50Z",
+          "at": [21.68, 59.383],
+          "place": "Untergangsstelle südlich von Utö",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sinking_of_MS_Estonia",
+              "title": "Wikipedia (en): Sinking of MS Estonia",
+              "locator": "Final voyage; Sinking"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:sinking-of-the-estonia"
+      }
+    ]
+  }
+}

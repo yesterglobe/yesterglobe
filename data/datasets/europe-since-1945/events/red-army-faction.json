@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:red-army-faction",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Rote Armee Fraktion",
+    "en": "The Red Army Faction"
+  },
+  "summary": {
+    "de": "Aus Protest wird Mord: Eine kleine Gruppe erklärt dem Staat den Krieg.",
+    "en": "Protest turns into murder: a small group declares war on the state."
+  },
+  "time": {
+    "start": "1970-05-14",
+    "end": "1998-04-20"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q102734",
+    "wikipedia": {
+      "en": "Red Army Faction",
+      "de": "Rote Armee Fraktion"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Red_Army_Faction",
+      "title": "Wikipedia (en): Red Army Faction",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/linksterrorismus-rote-armee-fraktion/angriff-auf-den-rechtsstaat.html",
+      "title": "LeMO, Haus der Geschichte: Angriff auf den Rechtsstaat",
+      "locator": "Paragraph beginning “Während einer Ausführung aus dem Gefängnis …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.308, 52.459],
+      "name": {
+        "de": "West-Berlin",
+        "en": "West Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:red-army-faction",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:west-germany",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 14. Mai 1970 befreien Bewaffnete den Häftling Andreas Baader, ein Mann wird schwer verletzt. Die Journalistin Ulrike Meinhof ist dabei und geht in den Untergrund. Die Gruppe nennt sich Rote Armee Fraktion. Sie will Kapitalismus und Vietnamkrieg mit Bomben bekämpfen. In fast dreißig Jahren tötet sie 34 Menschen: Richter, Manager, Fahrer, Polizisten, US-Soldaten. Die DDR gibt später zehn Aussteigern neue Namen und eine Wohnung. 1998 löst sich die Gruppe auf.",
+        "en": "On 14 May 1970 armed people free the prisoner Andreas Baader, and a man is badly wounded. The journalist Ulrike Meinhof takes part and goes underground. The group calls itself the Red Army Faction. It wants to fight capitalism and the Vietnam War with bombs. In almost thirty years it kills 34 people: judges, managers, drivers, police officers, US soldiers. East Germany later gives ten who left it new names and a home. In 1998 the group dissolves."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 34
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "RAF-Bombenanschlag in Ramstein, 1981.jpg",
+        "caption": {
+          "de": "Nach einem Anschlag der RAF in Ramstein, 1981",
+          "en": "After a Red Army Faction bombing at Ramstein, 1981"
+        },
+        "credit": "U.S. Air Force photo",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "JustizvollzugsanstaltStammheim.jpg",
+        "caption": {
+          "de": "Das Gefängnis in Stuttgart-Stammheim",
+          "en": "The prison in Stuttgart-Stammheim"
+        },
+        "credit": "Mussklprozz",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:ovcara-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Morde von Ovčara",
+    "en": "The murders at Ovčara"
+  },
+  "summary": {
+    "de": "Aus dem Krankenhaus geholt, auf einem Hof vor der Stadt erschossen.",
+    "en": "Taken from the hospital and shot at a farm outside the town."
+  },
+  "time": "1991-11-20",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q520741",
+    "wikipedia": {
+      "en": "Vukovar massacre",
+      "de": "Massaker von Vukovar"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vukovar_massacre",
+      "title": "Wikipedia (en): Vukovar massacre",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.icty.org/en/press/mrk%C5%A1i%C4%87-found-guilty-aiding-and-abetting-murders-ov%C4%8Dara-and-%C5%A1ljivan%C4%8Danin-guilty-mistreatment",
+      "title": "ICTY: Mrkšić found guilty of aiding and abetting murders at Ovčara, and Šljivančanin guilty of mistreatment, Radić acquitted",
+      "locator": "Paragraphs beginning “Mrkšić was found guilty of aiding …”; “The Trial Chamber established that the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.0592, 45.2956],
+      "name": {
+        "de": "Ovčara bei Vukovar",
+        "en": "Ovčara near Vukovar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-yugoslavia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:croats",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Für die Kranken und Verletzten von Vukovar ist eine sichere Ausreise vereinbart. Doch die jugoslawische Armee lässt das Rote Kreuz nicht ins Krankenhaus. Am 20. November 1991 holen Soldaten etwa 300 Menschen heraus und übergeben sie serbischen Milizen. Auf dem Hof von Ovčara werden die Gefangenen stundenlang geschlagen und dann in Gruppen erschossen. Mindestens 200 sterben. 194 Tote aus einem Massengrab erhalten später ihre Namen zurück. Zwei Offiziere werden in Den Haag verurteilt.",
+        "en": "A safe departure has been agreed for the sick and wounded of Vukovar. But the Yugoslav army does not let the Red Cross into the hospital. On 20 November 1991 soldiers take about 300 people out and hand them over to Serb militias. At the farm of Ovčara the prisoners are beaten for hours and then shot in groups. At least 200 die. 194 dead from a mass grave later get their names back. Two officers are convicted in The Hague."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 200,
+        "high": 264
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ovcara building.JPG",
+        "caption": {
+          "de": "In dieser Halle wurden die Gefangenen misshandelt",
+          "en": "The prisoners were beaten in this hangar"
+        },
+        "credit": "Perun",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

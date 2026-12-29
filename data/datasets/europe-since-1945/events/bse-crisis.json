@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:bse-crisis",
+  "kind": "event.science.medicine",
+  "title": {
+    "de": "Rinderwahn",
+    "en": "Mad cow disease"
+  },
+  "summary": {
+    "de": "Zehn Jahre lang hieß es: Britisches Rindfleisch ist sicher.",
+    "en": "For ten years the message was: British beef is safe."
+  },
+  "time": {
+    "start": "1996-03-20",
+    "end": "1999-08-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q85812092",
+    "wikipedia": {
+      "en": "United Kingdom BSE outbreak"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
+      "title": "Wikipedia (en): United Kingdom BSE outbreak",
+      "locator": "1990–1994: Spread to other animals; Introduction; British agriculture in the late twentieth century"
+    },
+    {
+      "url": "https://www.encyclopedia.com/science/medical-magazines/bse-inquiry-report-executive-summary-key-conclusions",
+      "title": "Encyclopedia.com: BSE Inquiry: The Report, Executive Summary, Key Conclusions",
+      "locator": "Paragraphs beginning “1. In December 1986 a new …”; “Source: Committee of the BSE Inquiry …”"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/chronology-of-mad-cow-crisis/",
+      "title": "CBS News: Chronology Of 'Mad Cow' Crisis - CBS News",
+      "locator": "Paragraph beginning “March 27, 1996 — European Union …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1257, 51.4995],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kühe fressen Gras. In Großbritannien bekommen sie aber auch Mehl aus toten Tieren, damit sie mehr Milch geben. 1986 entdecken Tierärzte eine neue, tödliche Krankheit im Gehirn der Rinder. 1990 lässt der Agrarminister vor Kameras seine kleine Tochter in einen Burger beißen. Am 20. März 1996 gibt die Regierung zu, dass junge Menschen an der Krankheit gestorben sind, wohl durch Fleisch. Die EU verbietet britisches Rind. 4,4 Millionen Tiere werden getötet. 178 Menschen sterben.",
+        "en": "Cows eat grass. But in Britain they are also given meal made from dead animals, so that they give more milk. In 1986 vets discover a new, deadly disease in the brains of the cattle. In 1990 the agriculture minister encourages his small daughter to bite into a burger in front of the cameras. On 20 March 1996 the government admits that young people have died of the disease, probably through meat. The EU bans British beef. 4.4 million animals are killed. 178 people die."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 178
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bse-cattle-250 (cropped).jpg",
+        "caption": {
+          "de": "Eine Kuh mit BSE: Sie ist abgemagert und steht seltsam da",
+          "en": "A cow with BSE: it has lost weight and stands oddly"
+        },
+        "credit": "Dr. Art Davis",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

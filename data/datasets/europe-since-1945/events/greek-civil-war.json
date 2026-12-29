@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:greek-civil-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Bürgerkrieg in Griechenland",
+    "en": "Civil war in Greece"
+  },
+  "summary": {
+    "de": "Kaum ist der Weltkrieg vorbei, kämpfen Griechen gegen Griechen.",
+    "en": "The world war is hardly over when Greeks fight Greeks."
+  },
+  "time": {
+    "start": "1946-03-30",
+    "end": "1949-10-16"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q188972",
+    "wikipedia": {
+      "en": "Greek Civil War",
+      "de": "Griechischer Bürgerkrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greek_Civil_War",
+      "title": "Wikipedia (en): Greek Civil War",
+      "locator": "Introduction; Postwar division and reconciliation"
+    },
+    {
+      "url": "https://origins.osu.edu/milestones/march-2016-greek-civil-war-1946-1949",
+      "title": "Origins, Ohio State University: The Greek Civil War, 1946–1949",
+      "locator": "Paragraphs beginning “This change in tactics proved a …”; “Greek public opinion tilted against the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.87, 40.36],
+      "name": {
+        "de": "Grammos-Gebirge",
+        "en": "Grammos mountains"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:greece",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Weltkrieg haben sich die Widerstandsgruppen der Linken und der Rechten zerstritten. Im März 1946 überfallen linke Partisanen die Polizei in einem Dorf, ein Krieg beginnt. Jugoslawien und Albanien helfen den Kommunisten, Großbritannien und die USA der Regierung. Rund 28.000 Kinder kommen aus den Bergen in Länder des Ostblocks. Die einen nennen es Rettung, die anderen Raub. 1949 siegt die Regierung. Mindestens 80.000 Menschen sind tot, und die Gräben bleiben über Jahrzehnte.",
+        "en": "In the world war the resistance groups of left and right fell out with each other. In March 1946 left-wing partisans attack the police in a village, and a war begins. Yugoslavia and Albania help the Communists, Britain and the USA the government. About 28,000 children are taken from the mountains to countries of the Eastern Bloc. Some call it rescue, others abduction. In 1949 the government wins. At least 80,000 people are dead, and the rift remains for decades."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 80000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "NS024206 - USS Franklin D. Roosevelt at anchor at Piraeus, Greece in September 1946.jpg",
+        "caption": {
+          "de": "Die USA zeigen, auf wessen Seite sie stehen: ein Flugzeugträger vor Piräus, September 1946",
+          "en": "The USA shows whose side it is on: an aircraft carrier off Piraeus, September 1946"
+        },
+        "credit": "Official U.S. Navy Photograph 80-G-703134",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Greek refugee children plaque (Budapest-04 Viola u 2-4).jpg",
+        "caption": {
+          "de": "Eine Tafel in Budapest erinnert an Kinder aus Griechenland, die ab 1948 in diesem Haus lebten",
+          "en": "A plaque in Budapest recalls children from Greece who lived in this building from 1948"
+        },
+        "credit": "Fekist",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

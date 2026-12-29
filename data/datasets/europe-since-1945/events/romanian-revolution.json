@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:romanian-revolution",
+  "kind": "event.politics.revolution",
+  "title": {
+    "de": "Rumänien stürzt Ceaușescu",
+    "en": "Romania topples Ceaușescu"
+  },
+  "summary": {
+    "de": "Mitten in seiner Rede beginnt die Menge zu rufen. Das Fernsehen überträgt es.",
+    "en": "In the middle of his speech the crowd begins to shout. Television broadcasts it."
+  },
+  "time": {
+    "start": "1989-12-16",
+    "end": "1989-12-25"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q204213",
+    "wikipedia": {
+      "en": "Romanian revolution",
+      "de": "Rumänische Revolution 1989"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Romanian_revolution",
+      "title": "Wikipedia (en): Romanian revolution",
+      "locator": "Introduction; Trial and execution; Casualties"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/301988/vor-30-jahren-revolution-in-rumaenien/",
+      "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Revolution in Rumänien",
+      "locator": "Paragraph beginning “Während im Sommer und Herbst 1989 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.0972, 44.4393],
+      "name": {
+        "de": "Bukarest",
+        "en": "Bucharest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-republic-of-romania",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Temeswar will der Staat den ungarischen Pfarrer László Tőkés aus seiner Wohnung werfen. Nachbarn stellen sich davor, daraus wird ein Aufstand. Soldaten schießen auf die Menge. Am 21. Dezember 1989 lässt Diktator Nicolae Ceaușescu in Bukarest eine Jubelfeier abhalten. Die Leute buhen, sein Gesicht erstarrt vor Millionen Zuschauern. Am nächsten Tag flieht er mit dem Hubschrauber vom Dach. Am 25. Dezember werden er und seine Frau Elena nach einem kurzen Prozess erschossen. Mehr als tausend Menschen sterben, die meisten erst nach der Flucht des Diktators. Wer da schoss, ist bis heute nicht ganz geklärt.",
+        "en": "In Timișoara the state wants to evict the Hungarian pastor László Tőkés. Neighbours stand in the way, and it turns into an uprising. Soldiers fire at the crowd. On 21 December 1989 the dictator Nicolae Ceaușescu holds a rally in his own honour in Bucharest. People boo, and his face freezes before millions of viewers. The next day he flees by helicopter from the roof. On 25 December he and his wife Elena are shot after a short trial. More than a thousand people die, most of them only after the dictator’s flight. Who was shooting is still not fully clear."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 689,
+        "high": 1290
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Revolutia Bucuresti 1989 000.JPG",
+        "caption": {
+          "de": "Panzer auf einem Boulevard in Bukarest, Dezember 1989",
+          "en": "Tanks on a boulevard in Bucharest, December 1989"
+        },
+        "credit": "Not credited",
+        "license": "Attribution"
+      },
+      {
+        "type": "image",
+        "commons": "Burnt out buildings on nothern edge of Revolution Square, Bucharest.jpg",
+        "caption": {
+          "de": "Zerschossene Häuser am Platz der Revolution, 1990",
+          "en": "Shot-up buildings on Revolution Square, 1990"
+        },
+        "credit": "Lklundin",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:skopje-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Skopje",
+    "en": "The Skopje earthquake"
+  },
+  "summary": {
+    "de": "Um 5.17 Uhr bleibt die Bahnhofsuhr stehen. Ost und West helfen gemeinsam.",
+    "en": "At 5.17 a.m. the station clock stops. East and West help together."
+  },
+  "time": "1963-07-26",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q578179",
+    "wikipedia": {
+      "en": "1963 Skopje earthquake",
+      "de": "Erdbeben von Skopje 1963"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1963_Skopje_earthquake",
+      "title": "Wikipedia (en): 1963 Skopje earthquake",
+      "locator": "Introduction; Facts"
+    },
+    {
+      "url": "https://news.un.org/en/story/2003/07/75482",
+      "title": "UN News: 40 years after Skopje earthquake, Annan recalls global solidarity in reconstructing city",
+      "locator": "Paragraph beginning “In the days after the earthquake …”"
+    },
+    {
+      "url": "https://post.moma.org/curating-the-yugoslav-identity-the-reconstruction-of-skopje/",
+      "title": "post, MoMA: Curating the Yugoslav Identity: The Reconstruction of Skopje - post",
+      "locator": "Paragraph beginning “The history of the reconstruction of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.432, 41.996],
+      "name": {
+        "de": "Skopje",
+        "en": "Skopje"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-yugoslavia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Morgen des 26. Juli 1963 bebt in Skopje die Erde. Vier von fünf Häusern sind danach zerstört oder beschädigt, mehr als 1000 Menschen tot, 200.000 obdachlos. Mitten im Kalten Krieg kommen amerikanische und sowjetische Soldaten als Helfer und geben sich die Hand. 35 Länder rufen die Vereinten Nationen um Hilfe für die Stadt an. Der Japaner Kenzō Tange plant ein neues Zentrum aus Beton. Die Uhr am alten Bahnhof zeigt noch immer 5.17 Uhr.",
+        "en": "On the morning of 26 July 1963 the earth shakes in Skopje. Four out of five buildings are then destroyed or damaged, more than 1,000 people dead, 200,000 homeless. In the middle of the Cold War American and Soviet soldiers come as helpers and shake hands. 35 countries call on the United Nations to help the city. The Japanese architect Kenzō Tange plans a new centre of concrete. The clock at the old station still shows 5.17."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1000,
+        "high": 1070
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Plostad Sloboda po zemjotresot vo Skopje.jpg",
+        "caption": {
+          "de": "Skopje nach dem Erdbeben, 1963",
+          "en": "Skopje after the earthquake, 1963"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Skopje earthquake 1963 new settlements.JPG",
+        "caption": {
+          "de": "Eine Tafel zeigt, welche Länder Häuser geschenkt haben",
+          "en": "A panel shows which countries donated houses"
+        },
+        "credit": "Furmum",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

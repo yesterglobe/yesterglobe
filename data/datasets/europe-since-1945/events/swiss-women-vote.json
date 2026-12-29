@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:swiss-women-vote",
+  "kind": "event.politics",
+  "title": {
+    "de": "Schweizer Frauen dürfen wählen",
+    "en": "Swiss women may vote"
+  },
+  "summary": {
+    "de": "Sie mussten die Männer fragen. Die sagen erst 1971 Ja.",
+    "en": "They had to ask the men. The men only say yes in 1971."
+  },
+  "time": {
+    "start": "1971-02-07",
+    "end": "1990-11-27"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q665778",
+    "wikipedia": {
+      "en": "Women's suffrage in Switzerland",
+      "de": "Frauenstimmrecht in der Schweiz"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Women's_suffrage_in_Switzerland",
+      "title": "Wikipedia (en): Women's suffrage in Switzerland",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://houseofswitzerland.org/swiss-stories-archives/swiss-women-polls",
+      "title": "House of Switzerland: Swiss women at the polls! | House of Switzerland",
+      "locator": "Paragraph beginning “In Switzerland, it was a somewhat …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.4442, 46.9466],
+      "name": {
+        "de": "Bern",
+        "en": "Bern"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:switzerland",
+        "role": "participant"
+      },
+      {
+        "actor": "people:womens-movement",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Schweiz gilt als alte Demokratie, aber die Hälfte der Menschen darf nicht mitreden. Weil jede Änderung eine Abstimmung braucht, müssen die Männer zustimmen. 1959 sagen zwei von drei Nein. Zwölf Jahre später, am 7. Februar 1971, sagen zwei von drei Ja. Im Herbst ziehen zehn Frauen in den Nationalrat ein. Der kleine Kanton Appenzell Innerrhoden bleibt stur: Dort stimmen Männer weiter allein ab. Erst 1990 zwingt ihn das höchste Gericht des Landes.",
+        "en": "Switzerland counts as an old democracy, but half of its people have no say. As every change needs a vote, the men must agree. In 1959 two out of three say no. Twelve years later, on 7 February 1971, two out of three say yes. In the autumn ten women enter the National Council. The small canton of Appenzell Innerrhoden stays stubborn: there the men go on voting alone. Only in 1990 does the country’s highest court force it."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "ETH-BIB-Frauenstimmrechtskampagne-Com L19-0681-0003-0001.tif",
+        "caption": {
+          "de": "Wahlkampf für das Frauenstimmrecht, November 1970",
+          "en": "Campaigning for votes for women, November 1970"
+        },
+        "credit": "Hans Gerber, Comet Photo AG (Zürich)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "ETH-BIB-Tilo Frey-Com L20-0941-0002.tif",
+        "caption": {
+          "de": "Tilo Frey, eine der ersten Nationalrätinnen, Dezember 1971",
+          "en": "Tilo Frey, one of the first women in the National Council, December 1971"
+        },
+        "credit": "Comet Photo AG (Zürich)",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

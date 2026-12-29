@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:beslan-school-siege",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Geiselnahme in der Schule von Beslan",
+    "en": "The Beslan school siege"
+  },
+  "summary": {
+    "de": "Am ersten Schultag werden 1100 Menschen in einer Turnhalle eingesperrt.",
+    "en": "On the first day of school 1,100 people are locked into a gym."
+  },
+  "time": {
+    "start": "2004-09-01",
+    "end": "2004-09-03"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q193733",
+    "wikipedia": {
+      "en": "Beslan school siege",
+      "de": "Geiselnahme von Beslan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beslan_school_siege",
+      "title": "Wikipedia (en): Beslan school siege",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.rferl.org/a/beslan-european-court-rules-russia-failed-to-protect-victims/28427351.html",
+      "title": "Radio Free Europe/Radio Liberty: European Court Says Russia Failed To Protect Beslan Victims",
+      "locator": "Paragraphs beginning “The court said the special forces …”; “Some of the survivors, victims' relatives …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [44.551, 43.187],
+      "name": {
+        "de": "Beslan, Nordossetien",
+        "en": "Beslan, North Ossetia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chechens",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 1. September 2004 feiern Kinder in Beslan den ersten Schultag. Bewaffnete, geschickt vom tschetschenischen Terroristen Schamil Bassajew, treiben mehr als 1100 Menschen in die Turnhalle, darunter 777 Kinder. Sie bekommen kein Essen und kein Wasser. Am dritten Tag explodieren Bomben. Die Armee schießt mit Panzern und Flammenwerfern auf das Gebäude, in dem noch Geiseln sind. 334 Menschen sterben, 186 davon Kinder. 2017 urteilt der Europäische Gerichtshof für Menschenrechte, dass Russland sie nicht geschützt hat. Kein Beamter ist je bestraft worden.",
+        "en": "On 1 September 2004 children in Beslan celebrate the first day of school. Armed men, sent by the Chechen terrorist Shamil Basayev, drive more than 1,100 people into the gym, 777 children among them. They get no food and no water. On the third day bombs explode. The army fires at the building with tank guns and flamethrowers while hostages are still inside. 334 people die, 186 of them children. In 2017 the European Court of Human Rights rules that Russia failed to protect them. No official has ever been punished."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 334
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Beslan foto pogibshih.jpg",
+        "caption": {
+          "de": "Bilder der Getöteten in der Turnhalle der Schule",
+          "en": "Pictures of the dead in the school gym"
+        },
+        "credit": "Leon",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Beslan zdanie shkoly 1.JPG",
+        "caption": {
+          "de": "Die Schule Nummer 1 in Beslan, 2008",
+          "en": "School No. 1 in Beslan, 2008"
+        },
+        "credit": "Leon",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

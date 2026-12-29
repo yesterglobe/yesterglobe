@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:prague-embassy-refugees",
+  "kind": "event.politics",
+  "title": {
+    "de": "Genscher auf dem Balkon von Prag",
+    "en": "Genscher on the balcony in Prague"
+  },
+  "summary": {
+    "de": "Der Satz geht im Jubel unter: Ihre Ausreise ist möglich.",
+    "en": "His sentence is drowned in cheers: they may leave for the West."
+  },
+  "time": "1989-09-30",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/297704/vor-30-jahren-ausreise-aus-der-prager-botschaft/",
+      "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Ausreise aus der Prager Botschaft",
+      "locator": "Paragraphs beginning “Am 30. September 1989 verkündete Hans-Dietrich …”; “Wir sind zu Ihnen gekommen, um …”; “Noch am Abend des 30. September …”"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/deutsche-einheit/wandel-im-osten/massenflucht.html",
+      "title": "LeMO, Haus der Geschichte: Massenflucht",
+      "locator": "Paragraph beginning “Tausende Ostdeutsche fliehen zwischen August und …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.3983, 50.086],
+      "name": {
+        "de": "Deutsche Botschaft, Prag",
+        "en": "West German embassy, Prague"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:east-germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:west-germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:czechoslovakia-since-1945",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Sommer 1989 klettern Menschen aus der DDR in Prag über den Zaun der westdeutschen Botschaft. Ende September leben dort rund 4000, im Garten, in Zelten, im Schlamm. Am Abend des 30. September tritt Außenminister Hans-Dietrich Genscher auf den Balkon und beginnt: Er sei gekommen, um ihnen mitzuteilen, dass ihre Ausreise … Den Rest hört niemand mehr. In der Nacht fahren die ersten Züge, auf Wunsch der DDR durch ihr eigenes Land. In Dresden versuchen Menschen, auf die Züge zu springen. Die DDR schließt danach auch diese Grenze, und der Druck im Land steigt.",
+        "en": "In the summer of 1989 people from East Germany climb over the fence of the West German embassy in Prague. By the end of September about 4,000 live there, in the garden, in tents, in the mud. On the evening of 30 September Foreign Minister Hans-Dietrich Genscher steps onto the balcony and begins: he has come to tell them that their departure … Nobody hears the rest. That night the first trains leave, at East Germany’s wish through its own country. In Dresden people try to get onto the trains. Afterwards East Germany closes this border too, and the pressure in the country rises."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "German Embassy, Prague, back side with garden-6587.jpg",
+        "caption": {
+          "de": "Die Botschaft und ihr Garten, 2015",
+          "en": "The embassy and its garden, 2015"
+        },
+        "credit": "Raimond Spekking",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Trabbi prague.jpeg",
+        "caption": {
+          "de": "Ein Trabant auf Beinen von David Černý im Garten der Botschaft, 2010",
+          "en": "A Trabant on legs by David Černý in the garden of the embassy, 2010"
+        },
+        "credit": "Wegmann",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

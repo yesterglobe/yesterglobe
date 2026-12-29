@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:downing-of-flight-mh17",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Abschuss von Flug MH17",
+    "en": "The downing of flight MH17"
+  },
+  "summary": {
+    "de": "298 Menschen sind auf dem Weg von Amsterdam nach Kuala Lumpur. Eine Rakete trifft sie.",
+    "en": "298 people are on their way from Amsterdam to Kuala Lumpur. A missile hits them."
+  },
+  "time": "2014-07-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q17374096",
+    "wikipedia": {
+      "en": "Malaysia Airlines Flight 17",
+      "de": "Malaysia-Airlines-Flug 17"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+      "title": "Wikipedia (en): Malaysia Airlines Flight 17",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2022/11/17/three-men-given-life-sentences-for-shooting-down-flight-mh17-over-ukraine-in-2014",
+      "title": "Euronews: Three men given life sentences for shooting down flight MH17 over Ukraine in 2014 | Euronews",
+      "locator": "Paragraph beginning “Two Russians and a Ukrainian were …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [38.639, 48.138],
+      "name": {
+        "de": "Hrabowe",
+        "en": "Hrabove"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "victim"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ukraine",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 17. Juli 2014 fliegt ein Flugzeug aus Amsterdam über den Osten der Ukraine. Eine russische Rakete vom Typ Buk trifft es. Alle 298 Menschen an Bord sterben, die meisten kommen aus den Niederlanden. Ermittler zeigen, dass die Rakete zu einer russischen Brigade gehörte und von einem Feld der Separatisten abgeschossen wurde. Russland streitet alles ab. 2022 verurteilt ein Gericht in Den Haag drei Männer zu lebenslanger Haft. Sie sind nicht da, Russland liefert sie nicht aus.",
+        "en": "On 17 July 2014 an aircraft from Amsterdam is flying over the east of Ukraine. A Russian missile of the type Buk hits it. All 298 people on board die, most of them from the Netherlands. Investigators show that the missile belonged to a Russian brigade and was fired from a field held by separatists. Russia denies everything. In 2022 a court in The Hague sentences three men to life in prison. They are not there; Russia does not hand them over."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 298
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Arrival of corpses from MH17 at Eindhoven Airport.jpg",
+        "caption": {
+          "de": "Die ersten Toten kommen in Eindhoven an, 23. Juli 2014",
+          "en": "The first of the dead arrive in Eindhoven, 23 July 2014"
+        },
+        "credit": "Ministerie van Defensie",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

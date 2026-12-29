@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:siege-of-sarajevo",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Die Belagerung von Sarajevo",
+    "en": "The siege of Sarajevo"
+  },
+  "summary": {
+    "de": "1425 Tage lang ist es lebensgefährlich, Wasser zu holen.",
+    "en": "For 1,425 days fetching water can cost you your life."
+  },
+  "time": {
+    "start": "1992-04-05",
+    "end": "1996-02-29"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q175653",
+    "wikipedia": {
+      "en": "Siege of Sarajevo",
+      "de": "Belagerung von Sarajevo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Sarajevo",
+      "title": "Wikipedia (en): Siege of Sarajevo",
+      "locator": "Introduction; Humanitarian airlift; Atrocities"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/222161/vor-20-jahren-ende-der-belagerung-von-sarajevo/",
+      "title": "Bundeszentrale für politische Bildung: Vor 20 Jahren: Ende der Belagerung von Sarajevo",
+      "locator": "Paragraph beginning “11.541 leere Stühle erinnern an die …”"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/506976/vor-30-jahren-beginn-des-bosnienkriegs/",
+      "title": "Bundeszentrale für politische Bildung: Vor 30 Jahren: Beginn des Bosnienkriegs",
+      "locator": "Paragraph beginning “Anfang April 1992 begann der Bosnienkrieg …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [18.4131, 43.8563],
+      "name": {
+        "de": "Sarajevo",
+        "en": "Sarajevo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:serbs",
+        "role": "participant"
+      },
+      {
+        "actor": "state:bosnia-and-herzegovina",
+        "role": "participant"
+      },
+      {
+        "actor": "people:bosniaks",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bosnien ist die Heimat von Muslimen, Serben und Kroaten. Als es im Frühjahr 1992 unabhängig wird, schießen bosnische Serben von den Bergen auf Sarajevo. 1425 Tage lang ist die Stadt eingeschlossen, länger als Leningrad im Zweiten Weltkrieg. Es gibt kaum Strom, Wasser und Essen. Scharfschützen zielen auf Menschen, die über die Straße laufen, auch auf Kinder. Die Nationalbibliothek brennt mit 1,5 Millionen Büchern. Unter dem Flughafen graben die Eingeschlossenen einen Tunnel. Rund 11.500 Bewohner sterben. 2012 stellt die Stadt für sie 11.541 leere rote Stühle auf.",
+        "en": "Bosnia is home to Muslims, Serbs and Croats. When it becomes independent in the spring of 1992, Bosnian Serbs fire at Sarajevo from the hills. For 1,425 days the city is surrounded, longer than Leningrad in the Second World War. There is hardly any electricity, water or food. Snipers aim at people crossing the street, at children too. The National Library burns with 1.5 million books. Under the airport the besieged dig a tunnel. About 11,500 inhabitants die. In 2012 the city puts out 11,541 empty red chairs for them."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 11541,
+        "high": 13952
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Evstafiev-bosnia-cello.jpg",
+        "caption": {
+          "de": "Vedran Smailović spielt in der zerstörten Nationalbibliothek, 1992",
+          "en": "Vedran Smailović plays in the ruined National Library, 1992"
+        },
+        "credit": "Mikhail Evstafiev",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Evstafiev-bosnia-sarajevo-water-line.jpg",
+        "caption": {
+          "de": "Schlange stehen für Wasser, 1992",
+          "en": "Queuing for water, 1992"
+        },
+        "credit": "Photo: Mikhail Evstafiev",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

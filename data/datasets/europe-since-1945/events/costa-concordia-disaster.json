@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:costa-concordia-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Havarie der „Costa Concordia“",
+    "en": "The wreck of the Costa Concordia"
+  },
+  "summary": {
+    "de": "Der Kapitän will die Insel grüßen und verlässt das Schiff vor den Gästen.",
+    "en": "The captain wants to salute the island, and leaves the ship before his guests."
+  },
+  "time": "2012-01-13",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1245004",
+    "wikipedia": {
+      "en": "Costa Concordia disaster",
+      "de": "Havarie der Costa Concordia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Costa_Concordia_disaster",
+      "title": "Wikipedia (en): Costa Concordia disaster",
+      "locator": "Introduction; Impact; Evacuation"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-10-years-costa-concordia-disaster.html",
+      "title": "Wanted in Rome: Costa Concordia: Italy marks 14 years since disaster",
+      "locator": "Paragraph beginning “Italy on Tuesday marks 14 years …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.9215, 42.3653],
+      "name": {
+        "de": "Isola del Giglio",
+        "en": "Isola del Giglio"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 13. Januar 2012 steuert Kapitän Francesco Schettino das Kreuzfahrtschiff „Costa Concordia“ dicht an die Insel Giglio, als Gruß. An Bord sind mehr als 4200 Menschen. Ein Felsen reißt den Rumpf 35 Meter weit auf. Das Schiff legt sich vor der Insel auf die Seite. Schettino geht von Bord, während noch rund 300 Menschen darauf sind. „Gehen Sie an Bord!“, ruft ein Offizier der Küstenwache fluchend ins Telefon. 32 Menschen sterben. Schettino bekommt 16 Jahre Haft.",
+        "en": "On the evening of 13 January 2012 Captain Francesco Schettino steers the cruise ship “Costa Concordia” close to the island of Giglio as a salute. More than 4,200 people are on board. A rock tears the hull open for 35 metres. The ship rolls onto her side off the island. Schettino leaves her while about 300 people are still on board. “Get on board!” an officer of the coastguard shouts down the phone, swearing. 32 people die. Schettino is sentenced to 16 years in prison."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 32
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Collision of Costa Concordia 11.jpg",
+        "caption": {
+          "de": "Das Schiff liegt vor der Insel Giglio auf der Seite, 14. Januar 2012",
+          "en": "The ship lies on its side off the island of Giglio, 14 January 2012"
+        },
+        "credit": "Rvongher",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

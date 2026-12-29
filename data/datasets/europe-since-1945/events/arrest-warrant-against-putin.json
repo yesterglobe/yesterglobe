@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:arrest-warrant-against-putin",
+  "kind": "event.politics",
+  "title": {
+    "de": "Haftbefehl gegen Putin",
+    "en": "Arrest warrant for Putin"
+  },
+  "summary": {
+    "de": "Russland bringt ukrainische Kinder fort und gibt ihnen neue Pässe.",
+    "en": "Russia takes Ukrainian children away and gives them new passports."
+  },
+  "time": "2023-03-17",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q117195141",
+    "wikipedia": {
+      "en": "ICC arrest warrants for Russian leaders",
+      "de": "Haftbefehl gegen Wladimir Putin"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Child_abductions_in_the_Russo-Ukrainian_war",
+      "title": "Wikipedia (en): Child abductions in the Russo-Ukrainian war",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ICC_arrest_warrants_for_Russian_leaders",
+      "title": "Wikipedia (en): ICC arrest warrants for Russian leaders",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and",
+      "title": "International Criminal Court: Situation in Ukraine: ICC judges issue arrest warrants against Vladimir Vladimirovich Putin and Maria Alekseyevna Lvova-Belova | International Criminal Court",
+      "locator": "Paragraph beginning “Mr Vladimir Vladimirovich Putin, born on …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.318, 52.105],
+      "name": {
+        "de": "Den Haag",
+        "en": "The Hague"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Aus den besetzten Gebieten bringt Russland fast 20.000 ukrainische Kinder fort, aus Heimen, aus Ferienlagern, manche nach der Verhaftung ihrer Eltern. Sie bekommen russische Pässe und neue Familien. Am 17. März 2023 erlässt der Internationale Strafgerichtshof deshalb Haftbefehl gegen Wladimir Putin und seine Beauftragte für Kinder, Maria Lwowa-Belowa. Er ist der erste Chef einer der fünf Vetomächte, dem das geschieht. In 125 Ländern müsste man ihn nun festnehmen.",
+        "en": "From the occupied territories Russia takes away almost 20,000 Ukrainian children, from homes, from holiday camps, some after their parents have been arrested. They are given Russian passports and new families. On 17 March 2023 the International Criminal Court therefore issues an arrest warrant against Vladimir Putin and his commissioner for children, Maria Lvova-Belova. He is the first leader of one of the five veto powers to whom this has happened. In 125 countries he would now have to be arrested."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Встреча с Уполномоченным по правам ребёнка Марией Львовой-Беловой 03.jpg",
+        "caption": {
+          "de": "Putin trifft die Kinderrechtsbeauftragte Maria Lwowa-Belowa, 9. März 2022. Auch gegen sie gibt es einen Haftbefehl",
+          "en": "Putin meets the children’s rights commissioner Maria Lvova-Belova, 9 March 2022. There is a warrant against her too"
+        },
+        "credit": "Президент России",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "International Criminal Court building (2016) in The Hague.png",
+        "caption": {
+          "de": "Der Internationale Strafgerichtshof in Den Haag",
+          "en": "The International Criminal Court in The Hague"
+        },
+        "credit": "OSeveno",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

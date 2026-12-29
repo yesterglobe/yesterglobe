@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:moscow-theatre-siege",
+  "kind": "event.society",
+  "title": {
+    "de": "Geiselnahme im Moskauer Musical",
+    "en": "Hostages at a Moscow musical"
+  },
+  "summary": {
+    "de": "Das Gas soll die Täter betäuben. Es tötet mehr als hundert Geiseln.",
+    "en": "The gas is meant to stun the attackers. It kills more than a hundred hostages."
+  },
+  "time": {
+    "start": "2002-10-23",
+    "end": "2002-10-26"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4670",
+    "wikipedia": {
+      "en": "Moscow theater hostage crisis",
+      "de": "Geiselnahme im Moskauer Dubrowka-Theater"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moscow_theater_hostage_crisis",
+      "title": "Wikipedia (en): Moscow theater hostage crisis",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.rferl.org/a/european_court_says_russia_botched_dubrovka_rescue/24428445.html",
+      "title": "Radio Free Europe/Radio Liberty: European Court Finds Russia Botched Theater-Siege Rescue",
+      "locator": "Paragraph beginning “The European Court of Human Rights …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.672, 55.726],
+      "name": {
+        "de": "Dubrowka-Theater, Moskau",
+        "en": "Dubrovka Theatre, Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chechens",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 23. Oktober 2002 stürmen tschetschenische Terroristen ein Theater, in dem ein Musical läuft. Sie halten 912 Menschen fest und wollen das Ende des Krieges erzwingen. Nach drei Tagen leiten Spezialeinheiten ein Betäubungsgas in den Saal und töten alle 40 Täter. Doch um die Geiseln kümmert man sich danach zu wenig, und niemand sagt, welches Gas es war. 132 Geiseln sterben, die meisten daran. Der Europäische Gerichtshof für Menschenrechte urteilt später: Die Rettung war schlecht geplant.",
+        "en": "On 23 October 2002 Chechen terrorists storm a theatre during a musical. They hold 912 people and want to force an end to the war. After three days special forces pump a sleeping gas into the hall and kill all 40 attackers. But the hostages get too little care afterwards, and nobody says which gas it was. 132 hostages die, most of them because of it. The European Court of Human Rights later rules that the rescue was badly planned."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vladimir Putin with victims of Nord-Ost terrorism.jpg",
+        "caption": {
+          "de": "Putin besucht befreite Geiseln im Krankenhaus, 26. Oktober 2002",
+          "en": "Putin visits freed hostages in hospital, 26 October 2002"
+        },
+        "credit": "Presidential Press and Information Office",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

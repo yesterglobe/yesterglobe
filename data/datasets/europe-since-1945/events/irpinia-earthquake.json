@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:irpinia-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Neunzig Sekunden in Süditalien",
+    "en": "Ninety seconds in southern Italy"
+  },
+  "summary": {
+    "de": "Das Beben tötet Tausende. Dann verschwindet das Geld für den Aufbau.",
+    "en": "The quake kills thousands. Then the money for rebuilding disappears."
+  },
+  "time": "1980-11-23",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1348884",
+    "wikipedia": {
+      "en": "1980 Irpinia earthquake",
+      "de": "Erdbeben in der Irpinia 1980"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1980_Irpinia_earthquake",
+      "title": "Wikipedia (en): 1980 Irpinia earthquake",
+      "locator": "Introduction; Impact; Rebuilding"
+    },
+    {
+      "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/irpinia-earthquake/",
+      "title": "Dipartimento della Protezione Civile: The Irpinia earthquake | Dipartimento della Protezione Civile",
+      "locator": "Paragraphs beginning “On November 23, 1980, an earthquake …”; “On November 26, President Pertini addressed …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.3, 40.8],
+      "name": {
+        "de": "Irpinien",
+        "en": "Irpinia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Sonntagabend des 23. November 1980 bebt östlich von Neapel die Erde. In Balvano stürzt eine Kirche während der Messe ein. In Sant’Angelo dei Lombardi sterben 27 Kinder in einem Waisenhaus. Insgesamt verlieren mehr als 2500 Menschen das Leben, 250.000 ihr Zuhause. Hilfe kommt spät und durcheinander. Präsident Sandro Pertini beschwert sich öffentlich darüber. Milliarden fließen in den Aufbau, doch ein großer Teil landet bei der Camorra und bei bestechlichen Politikern. Italien lernt daraus und baut einen richtigen Katastrophenschutz auf.",
+        "en": "On the Sunday evening of 23 November 1980 the earth shakes east of Naples. In Balvano a church collapses during Mass. In Sant’Angelo dei Lombardi 27 children die in an orphanage. In all about 2,500 people or more lose their lives, and 250,000 their homes. Help comes late and in disorder. President Sandro Pertini complains about it in public. Billions flow into reconstruction, but a large part ends up with the Camorra and corrupt politicians. Italy learns from this and builds a proper civil protection service."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2483,
+        "high": 2734
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Destruction à Conza della Campania suite au Séisme d'Irpinia du 23 novembre 1980.png",
+        "caption": {
+          "de": "Das zerstörte Conza della Campania",
+          "en": "The ruined town of Conza della Campania"
+        },
+        "credit": "Pro Loco Compsa",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

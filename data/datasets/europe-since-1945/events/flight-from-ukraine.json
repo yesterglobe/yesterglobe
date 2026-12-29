@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:flight-from-ukraine",
+  "kind": "event.society",
+  "title": {
+    "de": "Millionen fliehen aus der Ukraine",
+    "en": "Millions flee Ukraine"
+  },
+  "summary": {
+    "de": "Mütter steigen mit Kindern in Züge. Die Väter bleiben am Bahnsteig zurück.",
+    "en": "Mothers board trains with their children. The fathers stay behind."
+  },
+  "time": "2022-02-24",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q111030832",
+    "wikipedia": {
+      "en": "Ukrainian refugee crisis",
+      "de": "Flucht vor dem russischen Überfall auf die Ukraine"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ukrainian_refugee_crisis",
+      "title": "Wikipedia (en): Ukrainian refugee crisis",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/575678/vier-jahre-russische-vollinvasion-in-der-ukraine/",
+      "title": "Bundeszentrale für politische Bildung: Vier Jahre russische Vollinvasion in der Ukraine",
+      "locator": "Paragraph beginning “Vier Jahre nach Russlands Invasion in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [24.005, 49.8397],
+      "name": {
+        "de": "Lwiw",
+        "en": "Lviv"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:ukrainians",
+        "role": "participant"
+      },
+      {
+        "actor": "state:republic-of-poland",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den ersten Wochen des Kriegs fliehen Millionen Menschen, die meisten zuerst in die Nachbarländer. Es ist die größte Flucht in Europa seit dem Zweiten Weltkrieg. Neun von zehn sind Frauen und Kinder, denn Männer zwischen 18 und 60 dürfen das Land nicht verlassen. Die EU lässt die Geflüchteten sofort arbeiten und lernen, ohne Asylverfahren. Mehr als fünf Millionen leben noch immer im Ausland.",
+        "en": "In the first weeks of the war millions of people flee, most of them first to the neighbouring countries. It is the largest flight in Europe since the Second World War. Nine out of ten are women and children, because men between 18 and 60 are not allowed to leave the country. The EU lets the refugees work and study at once, without an asylum procedure. More than five million still live abroad."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "02022 1199 Refugees from Ukraine in Kraków.jpg",
+        "caption": {
+          "de": "Geflüchtete aus der Ukraine in Krakau, 6. März 2022",
+          "en": "Refugees from Ukraine in Kraków, 6 March 2022"
+        },
+        "credit": "Silar",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Aid for refugees at Berlin main station 2022-03-05 21.jpg",
+        "caption": {
+          "de": "Freiwillige helfen am Hauptbahnhof in Berlin, 5. März 2022",
+          "en": "Volunteers help at the main station in Berlin, 5 March 2022"
+        },
+        "credit": "Leonhard Lenz",
+        "license": "CC0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:vajont-dam-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Welle von Vajont",
+    "en": "The wave of Vajont"
+  },
+  "summary": {
+    "de": "Ein Berg rutscht in einen Stausee. Die Mauer hält, die Dörfer nicht.",
+    "en": "A mountain slides into a reservoir. The dam holds, the villages do not."
+  },
+  "time": "1963-10-09",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q22335",
+    "wikipedia": {
+      "en": "Vajont Dam",
+      "de": "Vajont-Staumauer"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vajont_Dam",
+      "title": "Wikipedia (en): Vajont Dam",
+      "locator": "Landslide and wave; Early signs of disaster"
+    },
+    {
+      "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam",
+      "title": "Environment & Society Portal: Expecting Disaster: The 1963 Landslide of the Vajont Dam | Environment & Society Portal",
+      "locator": "Paragraph beginning “On October 9, 1963, at 10:39 …”"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-marks-60-years-since-vajont-dam-disaster.html",
+      "title": "Wanted in Rome: Italy remembers the Vajont Dam disaster",
+      "locator": "Paragraph beginning “Italy remembers the Vajont Dam disaster …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.329, 46.267],
+      "name": {
+        "de": "Vajont-Staumauer, Longarone",
+        "en": "Vajont Dam, Longarone"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In den Alpen nördlich von Venedig steht eine der höchsten Staumauern der Welt. Der Hang darüber bewegt sich seit Jahren. Bewohner und einige Journalisten warnen, doch die Betreiber beschwichtigen, und der Staat verklagt die Presse. Am 9. Oktober 1963 um 22.39 Uhr stürzen 260 Millionen Kubikmeter Fels in den See. Eine Welle springt über die Mauer und löscht Longarone und andere Dörfer aus. Rund 2000 Menschen sterben. Die Mauer steht noch heute, fast unbeschädigt, vor einem Tal voller Geröll.",
+        "en": "In the Alps north of Venice stands one of the highest dams in the world. The slope above it has been moving for years. Residents and some journalists give warnings, but the operators play them down, and the state sues the press. On 9 October 1963 at 10.39 p.m. 260 million cubic metres of rock fall into the lake. A wave leaps over the dam and wipes out Longarone and other villages. About 2,000 people die. The dam still stands today, almost undamaged, in front of a valley full of rubble."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 1900,
+        "high": 2600,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vajont1963usarmy.jpg",
+        "caption": {
+          "de": "Wo Longarone stand, Oktober 1963",
+          "en": "Where Longarone stood, October 1963"
+        },
+        "credit": "US Army",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "VajontDiga.jpg",
+        "caption": {
+          "de": "Die Mauer steht noch immer, 2002",
+          "en": "The dam still stands, 2002"
+        },
+        "credit": "Sebi1",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

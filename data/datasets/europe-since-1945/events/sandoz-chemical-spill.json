@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sandoz-chemical-spill",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Rhein färbt sich rot",
+    "en": "The Rhine turns red"
+  },
+  "summary": {
+    "de": "Ein Lagerhaus brennt bei Basel, und im Fluss sterben die Aale.",
+    "en": "A warehouse burns near Basel, and the eels in the river die."
+  },
+  "time": "1986-11-01",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q356551",
+    "wikipedia": {
+      "en": "Sandoz chemical spill",
+      "de": "Grossbrand von Schweizerhalle"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sandoz_chemical_spill",
+      "title": "Wikipedia (en): Sandoz chemical spill",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.environmentandsociety.org/tools/keywords/sandoz-chemical-disaster",
+      "title": "Environment & Society Portal: Sandoz Chemical Disaster | Environment & Society Portal",
+      "locator": "Paragraph beginning “On November 1, 1986, a fire …”"
+    },
+    {
+      "url": "https://www.iksr.org/en/press/press-releases/press-releases-individual-presentation/international-and-national-water-protection-along-the-rhine-30-years-after-sandoz-where-are-we-today-and-what-remains-to-be-done",
+      "title": "International Commission for the Protection of the Rhine: International and national water protection along the Rhine “30 years after Sandoz” Where are we today and what remains to be done?",
+      "locator": "Paragraph beginning “The implementation of the EU Directives …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.6708, 47.5322],
+      "name": {
+        "de": "Schweizerhalle bei Basel",
+        "en": "Schweizerhalle near Basel"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:switzerland",
+        "role": "participant"
+      },
+      {
+        "actor": "state:west-germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      },
+      {
+        "actor": "state:netherlands",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 1. November 1986, kurz nach Mitternacht, wird es bei Basel hell. In einer Halle der Chemiefirma Sandoz brennt Gift gegen Insekten und Pilze. Mit dem Löschwasser fließt es in den Rhein und färbt ihn rot. Auf 180 Kilometern stirbt fast alles, was im Wasser lebt, vor allem Aale. Ein halbes Jahr nach Tschernobyl reicht es vielen. Schon 1987 einigen sich die Länder am Rhein auf strenge Regeln, damit der Fluss wieder lebt. Heute schwimmen sogar wieder Lachse bis über Straßburg hinaus.",
+        "en": "On 1 November 1986, shortly after midnight, the sky near Basel lights up. In a warehouse of the chemical company Sandoz poison against insects and fungi is burning. It flows into the Rhine with the water used to fight the fire and turns it red. Along 180 kilometres almost everything that lives in the water dies, above all eels. Half a year after Chernobyl many have had enough. As early as 1987 the countries along the Rhine agree on strict rules so that the river can live again. Today even salmon swim up beyond Strasbourg again."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Schweizerhalle Aufraeumarbeiten 1.jpg",
+        "caption": {
+          "de": "Aufräumen nach dem Brand, November 1986",
+          "en": "Clearing up after the fire, November 1986"
+        },
+        "credit": "Comet Photo AG (Zürich)",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

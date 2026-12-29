@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:wagner-marches-on-moscow",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Wagner-Söldner fahren in Richtung Moskau",
+    "en": "Wagner mercenaries drive towards Moscow"
+  },
+  "summary": {
+    "de": "An einem einzigen Tag kommen sie Hunderte Kilometer weit. Dann ruft Prigoschin sie zurück.",
+    "en": "In a single day they get hundreds of kilometres. Then Prigozhin calls them back."
+  },
+  "time": {
+    "start": "2023-06-24",
+    "end": "2023-06-24"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
+      "title": "Wikipedia (en): Wagner Group rebellion",
+      "locator": "Capture of Rostov-on-Don; Advance towards Moscow"
+    },
+    {
+      "url": "https://meduza.io/en/feature/2023/06/24/prigozhin-s-aborted-rebellion",
+      "title": "Meduza: Prigozhin’s aborted rebellion Meduza’s interactive map shows how far Wagner Group got during its advance on Moscow — Meduza",
+      "locator": "Paragraphs beginning “Around noon local time, Russian air …”; “On June 24, Wagner convoys reached …”"
+    },
+    {
+      "url": "https://www.rferl.org/a/wagner-prigozhin-mercenaries-occupying-russia/32473532.html",
+      "title": "Radio Free Europe/Radio Liberty: Russian Authorities Confirm Death Of Wagner Leader Prigozhin",
+      "locator": "Paragraphs beginning “The committee said on August 27 …”; “Kremlin spokesman Dmitry Peskov said on …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:russia",
+      "means": "armour",
+      "path": [
+        {
+          "t": "2023-06-24T01:00Z",
+          "at": [39.72, 47.23],
+          "place": "Rostow am Don",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
+              "title": "Wikipedia (en): Wagner Group rebellion",
+              "locator": "Capture of Rostov-on-Don; Advance towards Moscow"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2023-06-24T04:00Z",
+          "at": [40.3, 48.95],
+          "place": "Millerowo",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
+              "title": "Wikipedia (en): Wagner Group rebellion",
+              "locator": "Advance towards Moscow"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2023-06-24T09:00Z",
+          "at": [39.2, 51.67],
+          "place": "Woronesch",
+          "sources": [
+            {
+              "url": "https://meduza.io/en/feature/2023/06/24/prigozhin-s-aborted-rebellion",
+              "title": "Meduza: Prigozhin’s aborted rebellion Meduza’s interactive map shows how far Wagner Group got during its advance on Moscow — Meduza",
+              "locator": "Paragraphs beginning “Around noon local time, Russian air …”; “On June 24, Wagner convoys reached …”"
+            }
+          ]
+        },
+        {
+          "t": "2023-06-24T14:30Z",
+          "at": [38.5, 52.62],
+          "place": "Jelez",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
+              "title": "Wikipedia (en): Wagner Group rebellion",
+              "locator": "Advance towards Moscow"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2023-06-24T16:30Z",
+          "at": [38.8, 52.85],
+          "place": "Krasnoje",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Wagner_Group_rebellion",
+              "title": "Wikipedia (en): Wagner Group rebellion",
+              "locator": "Capture of Rostov-on-Don; Advance towards Moscow"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2023-06-24T23:00Z",
+          "at": [39.2, 51.67],
+          "place": "Woronesch",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:wagner-mutiny"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:floods-of-july-2021",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Flut im Ahrtal",
+    "en": "The flood in the Ahr valley"
+  },
+  "summary": {
+    "de": "In einer Sommernacht wird ein Bach zum Strom. 243 Menschen sterben in Europa.",
+    "en": "On a summer night a stream becomes a torrent. 243 people die in Europe."
+  },
+  "time": {
+    "start": "2021-07-14",
+    "end": "2021-07-15"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q107529288",
+    "wikipedia": {
+      "en": "2021 European floods",
+      "de": "Hochwasser in West- und Mitteleuropa 2021"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2021_European_floods",
+      "title": "Wikipedia (en): 2021 European floods",
+      "locator": "Introduction; Weather events"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/522893/nach-der-flut-an-der-ahr-2021/",
+      "title": "Bundeszentrale für politische Bildung: Nach der Flut an der Ahr 2021",
+      "locator": "Paragraphs beginning “Bei der Flut starben über 180 …”; “Im Ahrtal wurden über 9.000 Gebäude …”; “Auf politischer Ebene wurde sowohl in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.99, 50.517],
+      "name": {
+        "de": "Ahrtal",
+        "en": "Ahr valley"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 14. Juli 2021 regnet es im Westen Deutschlands und in Belgien so viel wie nie zuvor gemessen. In der Nacht wird die kleine Ahr zum reißenden Strom. Mehr als 9000 Häuser und 100 Brücken im Tal werden zerstört oder schwer beschädigt. 135 Menschen sterben dort, wahrscheinlich hat man sie zu spät gewarnt. In Belgien sterben 39, insgesamt 243. Forscher sagen: Durch den Klimawandel gibt es solches Wetter öfter.",
+        "en": "On 14 July 2021 more rain falls in western Germany and Belgium than ever measured before. During the night the small river Ahr turns into a torrent. More than 9,000 buildings and 100 bridges in the valley are destroyed or badly damaged. 135 people die there; they were probably warned too late. In Belgium 39 die, and 243 in all. Researchers say that climate change makes such extreme weather more frequent."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 243
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hochwasser in Altenahr Altenburg.jpg",
+        "caption": {
+          "de": "Altenahr am Morgen nach der Flut, 15. Juli 2021",
+          "en": "Altenahr on the morning after the flood, 15 July 2021"
+        },
+        "credit": "Martin Seifert ( CnndrBrbr at German Wikipedia )",
+        "license": "CC0"
+      },
+      {
+        "type": "image",
+        "commons": "Floods 16 July 2021, Belgium, Tilff 1.jpg",
+        "caption": {
+          "de": "Die Ourthe bei Tilff in Belgien, 16. Juli 2021",
+          "en": "The Ourthe at Tilff in Belgium, 16 July 2021"
+        },
+        "credit": "Régine Fabri",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

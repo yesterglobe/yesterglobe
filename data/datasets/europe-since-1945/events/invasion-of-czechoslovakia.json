@@ -1,0 +1,113 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:invasion-of-czechoslovakia",
+  "kind": "event.battle",
+  "title": {
+    "de": "Panzer rollen nach Prag",
+    "en": "Tanks roll into Prague"
+  },
+  "summary": {
+    "de": "Eine halbe Million Soldaten gegen Menschen, die mit ihnen reden wollen.",
+    "en": "Half a million soldiers against people who want to talk to them."
+  },
+  "time": {
+    "start": "1968-08-20",
+    "end": "1968-08-21"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1773668",
+    "wikipedia": {
+      "en": "Warsaw Pact invasion of Czechoslovakia",
+      "de": "Einmarsch der Warschauer-Pakt-Staaten in die ČSSR"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Pact_invasion_of_Czechoslovakia",
+      "title": "Wikipedia (en): Warsaw Pact invasion of Czechoslovakia",
+      "locator": "Introduction; Reactions in Czechoslovakia"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/167238/50-jahre-prager-fruehling/",
+      "title": "Bundeszentrale für politische Bildung: 50 Jahre Prager Frühling",
+      "locator": "Paragraph beginning “Demokratisch, sozial gerecht, modern – so …”"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung/internationale-entwicklungen/prager-fruehling.html",
+      "title": "LeMO, Haus der Geschichte: Prager Frühling",
+      "locator": "Paragraph beginning “In der Nacht vom 20. auf …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.439, 50.0835],
+      "name": {
+        "de": "Rundfunkgebäude und Wenzelsplatz, Prag",
+        "en": "Radio building and Wenceslas Square, Prague"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:polish-peoples-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:hungarian-peoples-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:peoples-republic-of-bulgaria",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:czechoslovakia-since-1945",
+        "role": "victim"
+      },
+      {
+        "actor": "formation:warsaw-pact",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 21. August 1968 überfallen die Sowjetunion, Polen, Ungarn und Bulgarien ihren eigenen Verbündeten. Die Regierung in Prag bittet die Menschen, nicht zu kämpfen. Sie stellen sich vor die Panzer und reden auf die Soldaten ein. Sie nehmen Straßenschilder ab, damit sich die Armee verirrt. Radiosender rufen zum friedlichen Widerstand auf. 137 Menschen sterben. Dubček wird nach Moskau gebracht und muss nachgeben. Danach herrscht zwanzig Jahre lang wieder Stille. Rumänien und Albanien machen nicht mit.",
+        "en": "In the night before 21 August 1968 the Soviet Union, Poland, Hungary and Bulgaria attack their own ally. The government in Prague asks people not to fight. They stand in front of the tanks and argue with the soldiers. They take down street signs so that the army gets lost. Radio stations call for peaceful resistance. 137 people die. Dubček is taken to Moscow and has to give in. Then there is silence again for twenty years. Romania and Albania do not take part."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 137,
+        "high": 150
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Helsinki demonstration against the invasion of Czechoslovakia in 1968.jpg",
+        "caption": {
+          "de": "Protest gegen den Einmarsch in Helsinki, August 1968",
+          "en": "Protest against the invasion in Helsinki, August 1968"
+        },
+        "credit": "Szilas",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Adunare Piaţa Palatului August 1968.jpg",
+        "caption": {
+          "de": "Rumäniens Führung verurteilt den Einmarsch vor einer großen Menge in Bukarest, 21. August 1968",
+          "en": "Romania’s leaders condemn the invasion before a large crowd in Bucharest, 21 August 1968"
+        },
+        "credit": "image from the Romanian National Archives",
+        "license": "Attribution"
+      }
+    ]
+  }
+}

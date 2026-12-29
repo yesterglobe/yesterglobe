@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:brexit-day",
+  "kind": "event.politics",
+  "title": {
+    "de": "Großbritannien verlässt die EU",
+    "en": "Britain leaves the EU"
+  },
+  "summary": {
+    "de": "Nach 47 Jahren geht zum ersten Mal ein Land aus der Union.",
+    "en": "After 47 years a country leaves the Union for the first time."
+  },
+  "time": {
+    "start": "2020-01-31",
+    "end": "2020-12-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7888194",
+    "wikipedia": {
+      "en": "Brexit",
+      "de": "EU-Austritt des Vereinigten Königreichs"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Brexit",
+      "title": "Wikipedia (en): Brexit",
+      "locator": "Introduction; Article 50 extensions and Johnson's agreement; Negotiations for membership reform"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/558735/31-januar-2020-brexit-grossbritannien-verlaesst-die-eu/",
+      "title": "Bundeszentrale für politische Bildung: 31. Januar 2020: Brexit - Großbritannien verlässt die EU",
+      "locator": "Paragraph beginning “31. Januar 2020: Brexit - Großbritannien …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1276, 51.5034],
+      "name": {
+        "de": "Downing Street, London",
+        "en": "Downing Street, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mehr als drei Jahre lang streitet Großbritannien, wie es gehen soll. Premierministerin May scheitert am Parlament, ihr Nachfolger Boris Johnson setzt den Vertrag durch. Am 31. Januar 2020 um 23 Uhr ist das Land draußen. Es ist das erste, das je austritt. Am schwersten ist die Frage nach Irland: Zwischen Nord und Süd soll es keine Grenze mit Kontrollen geben. Darum wird nun im Meer kontrolliert, zwischen Nordirland und dem Rest des Königreichs.",
+        "en": "For more than three years Britain argues about how to go. Prime Minister May fails in parliament; her successor Boris Johnson pushes the treaty through. On 31 January 2020 at 11 p.m. the country is out. It is the first ever to leave. The hardest question is Ireland: between north and south there is to be no border with checks. So goods are now checked at sea, between Northern Ireland and the rest of the kingdom."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Westminster (49470617471).jpg",
+        "caption": {
+          "de": "Westminster am Abend des Austritts, 31. Januar 2020",
+          "en": "Westminster on the evening of the exit, 31 January 2020"
+        },
+        "credit": "David Howard from Kingsbury, England",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "The Border on Killeen School Road - geograph.org.uk - 446719.jpg",
+        "caption": {
+          "de": "Die Grenze zwischen Irland und Nordirland ist nur an der Straße zu erkennen, 2007",
+          "en": "The border between Ireland and Northern Ireland can only be told from the road, 2007"
+        },
+        "credit": "Oliver Dixon",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

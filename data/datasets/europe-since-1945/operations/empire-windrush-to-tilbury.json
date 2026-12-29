@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:empire-windrush-to-tilbury",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Empire Windrush fährt nach England",
+    "en": "The Empire Windrush sails to England"
+  },
+  "summary": {
+    "de": "Von Trinidad über Jamaika, Mexiko, Kuba und Bermuda geht es über den Atlantik. Ein Monat vergeht bis zur Themse.",
+    "en": "From Trinidad by way of Jamaica, Mexico, Cuba and Bermuda it crosses the Atlantic. The trip to the Thames takes a month."
+  },
+  "time": {
+    "start": "1948-05-20",
+    "end": "1948-06-21"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+      "title": "Wikipedia (en): HMT Empire Windrush",
+      "locator": "West Indian migrants; Arrival"
+    },
+    {
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/postwar-caribbean-migration/",
+      "title": "The National Archives (UK): Postwar Caribbean migration - The National Archives",
+      "locator": "Paragraph beginning “It lists the names of the …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-kingdom",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1948-05-20",
+          "at": [-61.52, 10.65],
+          "place": "Port of Spain",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1948-05-25",
+          "at": [-76.8, 17.95],
+          "place": "Kingston",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Reihenfolge der Häfen ist belegt, der Tag ist geschätzt.",
+            "en": "The order of the ports is known, the day is estimated."
+          }
+        },
+        {
+          "t": "1948-05-31",
+          "at": [-97.8, 22.25],
+          "place": "Tampico",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Reihenfolge der Häfen ist belegt, der Tag ist geschätzt.",
+            "en": "The order of the ports is known, the day is estimated."
+          }
+        },
+        {
+          "t": "1948-06-03",
+          "at": [-82.35, 23.15],
+          "place": "Havanna",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Reihenfolge der Häfen ist belegt, der Tag ist geschätzt.",
+            "en": "The order of the ports is known, the day is estimated."
+          }
+        },
+        {
+          "t": "1948-06-10",
+          "at": [-64.75, 32.35],
+          "place": "Bermuda",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Die Reihenfolge der Häfen ist belegt, der Tag ist geschätzt.",
+            "en": "The order of the ports is known, the day is estimated."
+          }
+        },
+        {
+          "t": "1948-06-16",
+          "at": [-35.0, 43.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1948-06-20",
+          "at": [-4.5, 49.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1948-06-21",
+          "at": [0.36, 51.45],
+          "place": "Tilbury",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HMT_Empire_Windrush",
+              "title": "Wikipedia (en): HMT Empire Windrush",
+              "locator": "West Indian migrants; Arrival"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:empire-windrush"
+      }
+    ]
+  }
+}

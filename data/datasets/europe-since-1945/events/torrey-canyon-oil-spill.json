@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:torrey-canyon-oil-spill",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Torrey Canyon",
+    "en": "The Torrey Canyon"
+  },
+  "summary": {
+    "de": "Ein riesiger Öltanker läuft auf Grund. Die Luftwaffe wirft Bomben darauf.",
+    "en": "A giant oil tanker runs aground. The air force drops bombs on it."
+  },
+  "time": {
+    "start": "1967-03-18",
+    "end": "1967-03-30"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q7827087",
+    "wikipedia": {
+      "en": "Torrey Canyon oil spill"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Torrey_Canyon_oil_spill",
+      "title": "Wikipedia (en): Torrey Canyon oil spill",
+      "locator": "Accident; Environmental impact"
+    },
+    {
+      "url": "https://www.imo.org/en/ourwork/legal/pages/liabilityandcompensation.aspx",
+      "title": "International Maritime Organization: Liability and compensation",
+      "locator": "Paragraph beginning “The Torrey Canyon disaster of 1967 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-6.1288, 50.0417],
+      "name": {
+        "de": "Vor Cornwall",
+        "en": "Off Cornwall"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 18. März 1967 fährt der Tanker Torrey Canyon zwischen Cornwall und den Scilly-Inseln hindurch und rammt ein Riff. Das Rohöl treibt an die Küsten von England und Frankreich. So etwas hat noch niemand erlebt. Man schüttet riesige Mengen Reinigungsmittel ins Meer. Dann lässt die Regierung das Wrack bombardieren, auch mit Napalm, damit das Öl verbrennt. Tausende Seevögel sterben. Danach vereinbaren die Staaten erste Regeln, wer für Ölunfälle zahlt.",
+        "en": "On 18 March 1967 the tanker Torrey Canyon passes between Cornwall and the Isles of Scilly and hits a reef. The crude oil drifts to the coasts of England and France. Nobody has seen anything like it. Huge amounts of detergent are poured into the sea. Then the government has the wreck bombed, also with napalm, to burn the oil. Thousands of seabirds die. Afterwards the countries agree on the first rules about who pays for oil spills."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Seven stones reef location.png",
+        "caption": {
+          "de": "Das Riff liegt zwischen den Scilly-Inseln und Cornwall",
+          "en": "The reef lies between the Isles of Scilly and Cornwall"
+        },
+        "credit": "Mikenorton",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:operation-vistula-trains",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Güterzüge bringen Ukrainer in den Norden Polens",
+    "en": "Trains take Ukrainians to the north of Poland"
+  },
+  "summary": {
+    "de": "Aus den Bergen im Südosten geht es über Oświęcim in fremde Dörfer. Die Fahrt kann zwei Wochen dauern.",
+    "en": "From the mountains in the south-east the way leads through Oświęcim to unknown villages. The trip can take two weeks."
+  },
+  "time": {
+    "start": "1947-04-28",
+    "end": "1947-05-12~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Vistula",
+      "title": "Wikipedia (en): Operation Vistula",
+      "locator": "Introduction; Process of deportation; Conditions upon resettlement"
+    },
+    {
+      "url": "https://enrs.eu/article/the-operation-vistula",
+      "title": "European Network Remembrance and Solidarity: The Operation 'Vistula' | ENRS",
+      "locator": "Paragraphs beginning “Relocations within the operation \"Vistula\" followed …”; “The resettlement of almost 150 thousand …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:ukrainians",
+      "means": "person",
+      "path": [
+        {
+          "t": "1947-04-28",
+          "at": [22.2, 49.56],
+          "place": "Sanok",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vistula",
+              "title": "Wikipedia (en): Operation Vistula",
+              "locator": "Situation of Lemkos in Poland"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1947-05-03",
+          "at": [19.22, 50.03],
+          "place": "Oświęcim",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vistula",
+              "title": "Wikipedia (en): Operation Vistula",
+              "locator": "Introduction; Process of deportation; Conditions upon resettlement"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1947-05-12",
+          "at": [20.48, 53.78],
+          "place": "Olsztyn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Operation_Vistula",
+              "title": "Wikipedia (en): Operation Vistula",
+              "locator": "Introduction; Process of deportation; Conditions upon resettlement"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:operation-vistula"
+      }
+    ]
+  }
+}

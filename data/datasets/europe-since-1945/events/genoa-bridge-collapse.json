@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:genoa-bridge-collapse",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Brücke von Genua",
+    "en": "The Genoa bridge"
+  },
+  "summary": {
+    "de": "Es regnet, viele fahren in den Urlaub. Dann bricht die Autobahn weg.",
+    "en": "It is raining, and many are driving off on holiday. Then the motorway gives way."
+  },
+  "time": "2018-08-14",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3907993",
+    "wikipedia": {
+      "en": "Ponte Morandi",
+      "de": "Polcevera-Viadukt"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ponte_Morandi",
+      "title": "Wikipedia (en): Ponte Morandi",
+      "locator": "Introduction; Maintenance and strengthening"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-marks-5-years-since-ponte-morandi-disaster-in-genoa.html",
+      "title": "Wanted in Rome: Italy marks 7 years since Ponte Morandi bridge disaster in Genoa",
+      "locator": "Paragraphs beginning “During a heavy rainstorm on the …”; “The new high-tech bridge was designed …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.8888, 44.4258],
+      "name": {
+        "de": "Genua",
+        "en": "Genoa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Morandi-Brücke in Genua ist seit 1967 in Betrieb. Am 14. August 2018, einen Tag vor dem großen Sommerfeiertag, regnet es stark. Am Vormittag bricht ein Stück von 210 Metern ab. Dutzende Autos stürzen 45 Meter tief. 43 Menschen sterben. Stahl im Beton war verrostet, und man hatte gewusst, dass die Brücke repariert werden muss. Zwei Jahre später steht eine neue Brücke da, entworfen von Renzo Piano, einem Sohn der Stadt.",
+        "en": "The Morandi Bridge in Genoa has been in use since 1967. On 14 August 2018, the day before Italy’s big summer holiday, it is raining hard. Late in the morning a section of 210 metres breaks away. Dozens of vehicles fall 45 metres. 43 people die. Steel inside the concrete had corroded, and it was known that the bridge needed repairs. Two years later a new bridge stands there, designed by Renzo Piano, a son of the city."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 43
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Saragat all'inaugurazione del Viadotto Polcevera 1967.png",
+        "caption": {
+          "de": "Die Brücke wird eingeweiht, 1967",
+          "en": "The bridge is inaugurated, 1967"
+        },
+        "credit": "Tel A.P",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Ponte Morandi collapse.jpg",
+        "caption": {
+          "de": "Der eingestürzte Teil ist rot markiert",
+          "en": "The part that collapsed is marked in red"
+        },
+        "credit": "Phoenix7777",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

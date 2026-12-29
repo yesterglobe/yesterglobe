@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sinking-of-the-estonia",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Untergang der „Estonia“",
+    "en": "The sinking of the Estonia"
+  },
+  "summary": {
+    "de": "Eine Fähre verliert im Sturm ihre Bugklappe. 852 Menschen sterben in der Ostsee.",
+    "en": "A ferry loses its bow visor in a storm. 852 people die in the Baltic Sea."
+  },
+  "time": "1994-09-28",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q3360074",
+    "wikipedia": {
+      "en": "Sinking of MS Estonia",
+      "de": "Untergang der Estonia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sinking_of_MS_Estonia",
+      "title": "Wikipedia (en): Sinking of MS Estonia",
+      "locator": "Introduction; Victims"
+    },
+    {
+      "url": "https://news.err.ee/1610150551/gallery-estonia-marks-32-years-from-the-estonia-ferry-disaster",
+      "title": "ERR News: Gallery: Estonia marks 32 years from the Estonia ferry disaster | News | ERR",
+      "locator": "Paragraph beginning “The Estonia ferry sank on September …”"
+    },
+    {
+      "url": "https://news.err.ee/1609886623/official-investigation-finds-no-new-causes-in-1994-estonia-ferry-sinking",
+      "title": "ERR News: Official investigation finds no new causes in 1994 Estonia ferry sinking | News | ERR",
+      "locator": "Paragraph beginning “The examination of the bow ramp …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.6833, 59.3833],
+      "name": {
+        "de": "Ostsee vor Finnland",
+        "en": "Baltic Sea off Finland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:estonia-since-1991",
+        "role": "participant"
+      },
+      {
+        "actor": "state:kingdom-of-sweden",
+        "role": "participant"
+      },
+      {
+        "actor": "people:estonians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 28. September 1994 fährt die „Estonia“ mit 989 Menschen von Tallinn nach Stockholm. Es ist Sturm. Kurz nach ein Uhr reißt vorn die Bugklappe ab, Wasser flutet das Autodeck. Das Schiff kippt so schnell, dass viele nicht mehr hinauskommen. Das Wasser ist zehn Grad kalt. 137 Menschen überleben, die meisten sind junge Männer. 852 sterben. Viele Familien haben nie geglaubt, dass es nur ein Unfall war. Eine neue Untersuchung bestätigt das jedoch: Der Bug hielt den Wellen nicht stand.",
+        "en": "In the night before 28 September 1994 the “Estonia” is on her way from Tallinn to Stockholm with 989 people. There is a storm. Shortly after one o’clock the bow visor tears off, and water floods the car deck. The ship tips over so quickly that many cannot get out. The water is ten degrees cold. 137 people survive, most of them young men. 852 die. Many families have never believed that it was only an accident. But a new investigation confirms it: the bow did not withstand the waves."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 852
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Estonia ferry2.jpg",
+        "caption": {
+          "de": "Eine Rettungsinsel der „Estonia“",
+          "en": "A life raft from the “Estonia”"
+        },
+        "credit": "Accident Investigation Board Finland",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Estonias bogvisir på Muskö.jpg",
+        "caption": {
+          "de": "Das abgerissene Bugvisier, 2014",
+          "en": "The torn-off bow visor, 2014"
+        },
+        "credit": "Anneli Karlsson",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

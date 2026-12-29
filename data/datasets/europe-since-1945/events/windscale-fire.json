@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:windscale-fire",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Feuer im Atomreaktor von Windscale",
+    "en": "Fire in the Windscale reactor"
+  },
+  "summary": {
+    "de": "Drei Tage brennt es, dann schütten die Leute Wasser hinein und hoffen.",
+    "en": "It burns for three days, then the crew pour in water and hope."
+  },
+  "time": {
+    "start": "1957-10-10",
+    "end": "1957-10-12"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q649682",
+    "wikipedia": {
+      "en": "Windscale fire",
+      "de": "Windscale-Brand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Windscale_fire",
+      "title": "Wikipedia (en): Windscale fire",
+      "locator": "Introduction; Windscale Piles; Radioactive release"
+    },
+    {
+      "url": "https://nda.blog.gov.uk/sixty-two-years-on/",
+      "title": "Nuclear Decommissioning Authority: Sixty-two years on – Cleaning up our nuclear past: faster, safer and sooner",
+      "locator": "Paragraph beginning “The filter galleries proved their value …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-3.4982, 54.4243],
+      "name": {
+        "de": "Windscale, heute Sellafield",
+        "en": "Windscale, now Sellafield"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Großbritannien will schnell eine eigene Atombombe und baut dafür in Nordengland zwei einfache Reaktoren. Am 10. Oktober 1957 merkt die Mannschaft, dass einer brennt. Als nichts hilft, leitet sie Wasser hinein. Das hätte eine Explosion auslösen können, doch das Feuer geht aus. Oben auf den Schornsteinen sitzen Filter, über die man vorher gespottet hat. Sie halten viel Gift zurück. Die Milch aus der Gegend wird einen Monat lang weggeschüttet. Die Regierung spielt den Unfall herunter.",
+        "en": "Britain wants its own atomic bomb fast and builds two simple reactors for it in northern England. On 10 October 1957 the crew notices that one is on fire. When nothing helps, they pour in water. That could have caused an explosion, but the fire goes out. On top of the chimneys sit filters that people had mocked before. They hold back much of the poison. Milk from the area is poured away for a month. The government plays the accident down."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Storm Clouds over Sellafield - geograph.org.uk - 330062.jpg",
+        "caption": {
+          "de": "Windscale heißt heute Sellafield, hier 1985",
+          "en": "Windscale is now called Sellafield, here in 1985"
+        },
+        "credit": "Chris Eaton",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

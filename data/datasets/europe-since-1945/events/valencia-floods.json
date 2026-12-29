@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:valencia-floods",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Flut von Valencia",
+    "en": "The Valencia floods"
+  },
+  "summary": {
+    "de": "Der Alarm auf dem Handy kommt, als die Straßen schon Flüsse sind.",
+    "en": "The alarm on people’s phones comes when the streets are already rivers."
+  },
+  "time": "2024-10-29",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q130731262",
+    "wikipedia": {
+      "en": "2024 Spanish floods",
+      "de": "Flutkatastrophe in Spanien 2024"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2024_Spanish_floods",
+      "title": "Wikipedia (en): 2024 Spanish floods",
+      "locator": "Introduction; In the Valencian Community"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/victim-body-found-year-after-floods-spain/",
+      "title": "CBS News: Victim's body found 1 year after being swept away by floods that killed over 230 people in Spain - CBS News",
+      "locator": "Paragraph beginning “Victim's body found 1 year after …”"
+    },
+    {
+      "url": "https://www.euronews.com/2025/10/28/valencia-flood-survivors-still-seeking-justice-a-year-after-disaster-struck-the-region",
+      "title": "Euronews: Valencia flood survivors still seeking justice a year after disaster struck the region | Euronews",
+      "locator": "Paragraph beginning “I told her no, that if …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.41, 39.43],
+      "name": {
+        "de": "Valencia",
+        "en": "Valencia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 29. Oktober 2024 fällt in der Region Valencia an einem Tag so viel Regen wie sonst in einem Jahr. Wasser und Schlamm schießen durch die Vororte. Schon um halb acht am Morgen gilt die höchste Warnstufe. Der Alarm auf den Handys kommt erst nach 20 Uhr. Da sitzen viele schon in ihren Autos und Garagen in der Falle. Mehr als 230 Menschen sterben. Tausende Freiwillige kommen zum Aufräumen. Ein Jahr später tritt der Regionalpräsident Carlos Mazón zurück.",
+        "en": "On 29 October 2024 as much rain falls in the region of Valencia in one day as usually in a year. Water and mud shoot through the suburbs. The highest warning level has been in force since half past seven in the morning. The alarm on people’s phones comes only after 8 p.m. By then many are trapped in their cars and garages. More than 230 people die. Thousands of volunteers come to clean up. A year later the regional president, Carlos Mazón, resigns."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 231
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "2024-10-30 Inundacions Octubre de 2024 a l'Horta Sud 05.jpg",
+        "caption": {
+          "de": "Südlich von Valencia am Morgen danach, 30. Oktober 2024",
+          "en": "South of Valencia on the morning after, 30 October 2024"
+        },
+        "credit": "Pacopac",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "2024-11-02 Cues immenses de voluntaris per netejar.jpg",
+        "caption": {
+          "de": "Freiwillige stehen Schlange, um beim Putzen zu helfen, 2. November 2024",
+          "en": "Volunteers queue to help with the cleaning, 2 November 2024"
+        },
+        "credit": "Pacopac",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

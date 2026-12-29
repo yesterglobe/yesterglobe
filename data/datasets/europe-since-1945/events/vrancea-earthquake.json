@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:vrancea-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von Bukarest",
+    "en": "The Bucharest earthquake"
+  },
+  "summary": {
+    "de": "In weniger als einer Minute stürzen Wohnhäuser ein. Es ist Freitagabend.",
+    "en": "Blocks of flats collapse in less than a minute. It is Friday evening."
+  },
+  "time": "1977-03-04",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q751139",
+    "wikipedia": {
+      "en": "1977 Vrancea earthquake",
+      "de": "Erdbeben von Vrancea 1977"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1977_Vrancea_earthquake",
+      "title": "Wikipedia (en): 1977 Vrancea earthquake",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/romanian-history-biographies/nicolae-ceausescu",
+      "title": "Encyclopedia.com: Nicolae Ceausescu",
+      "locator": "Paragraph beginning “Ceasescu's first years of authority were …”"
+    },
+    {
+      "url": "https://www.euronews.com/2021/04/16/residents-of-bucharest-s-crumbling-buildings-live-in-fear-of-earthquake-threat",
+      "title": "Euronews: Residents of Bucharest’s crumbling buildings live in fear of earthquake threat | Euronews",
+      "locator": "Paragraph beginning “This is the oldest building with …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.76, 45.77],
+      "name": {
+        "de": "Vrancea, Rumänien",
+        "en": "Vrancea, Romania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-republic-of-romania",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 4. März 1977 bebt es tief unter den Karpaten, hundert Kilometer weiter in Bukarest stürzen mehr als dreißig hohe Häuser ein. Etwa 1578 Menschen sterben in Rumänien, die allermeisten in der Hauptstadt. Nach dem Beben lässt Diktator Ceaușescu ganze alte Viertel mit ihren Kirchen abreißen und baut dort später einen riesigen Palast. Das Volk hungert und friert derweil. In manchen brüchigen Häusern wohnen bis heute Menschen, die Angst vor dem nächsten Beben haben.",
+        "en": "On the evening of 4 March 1977 the earth shakes deep beneath the Carpathians, and in distant Bucharest more than thirty tall buildings collapse. About 1,578 people die in Romania, by far the most of them in the capital. After the quake the dictator Ceaușescu has whole old quarters torn down with their churches and later builds a huge palace there. Meanwhile the people go hungry and cold. In some fragile buildings people still live today and fear the next earthquake."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1578
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Computer Center Bucharest after 1977 earthquake.jpg",
+        "caption": {
+          "de": "Ein eingestürztes Haus in Bukarest, März 1977",
+          "en": "A collapsed building in Bucharest, March 1977"
+        },
+        "credit": "Uncredited photograph, National Bureau of Standards",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

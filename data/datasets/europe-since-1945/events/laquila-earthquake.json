@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:laquila-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Das Erdbeben von L’Aquila",
+    "en": "The L’Aquila earthquake"
+  },
+  "summary": {
+    "de": "Kurz zuvor hatten Fachleute beruhigt. Dann sterben mehr als 300 Menschen.",
+    "en": "Shortly before, experts had been reassuring. Then more than 300 people die."
+  },
+  "time": "2009-04-06",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q207918",
+    "wikipedia": {
+      "en": "2009 L'Aquila earthquake",
+      "de": "Erdbeben von L’Aquila 2009"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2009_L'Aquila_earthquake",
+      "title": "Wikipedia (en): 2009 L'Aquila earthquake",
+      "locator": "Introduction; Effects"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-remembers-victims-laquila-earthquake.html",
+      "title": "Wanted in Rome: Italy marks 17 years since earthquake devastated L'Aquila",
+      "locator": "Paragraphs beginning “At 03.32, church bells rang out …”; “Italy on Monday marks the 17th …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3995, 42.3498],
+      "name": {
+        "de": "L’Aquila",
+        "en": "L’Aquila"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Monaten bebt es leicht in den Abruzzen. Fachleute sehen keine große Gefahr. Am 6. April 2009 um 3.32 Uhr stürzen in L’Aquila die Häuser ein, auch ein Wohnheim der Universität. 309 Menschen sterben. Rund 66.000 verlieren ihr Zuhause. Sechs Forscher werden verurteilt, weil sie die Gefahr kleingeredet haben, und später freigesprochen. Jedes Jahr läuten in der Nacht die Glocken 309 Mal.",
+        "en": "For months the ground has been trembling slightly in the Abruzzi. Experts see no great danger. On 6 April 2009 at 3.32 a.m. houses collapse in L’Aquila, a university dormitory too. 309 people die. About 66,000 lose their homes. Six scientists are convicted because they played the risk down, and later acquitted. Every year the bells ring 309 times that night."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 308,
+        "high": 309
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "L'Aquila eathquake prefettura.jpg",
+        "caption": {
+          "de": "Das zerstörte Haus der Präfektur in L’Aquila, Mai 2009",
+          "en": "The ruined prefecture in L’Aquila, May 2009"
+        },
+        "credit": "Original uploader was TheWiz83 at it.wikipedia",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "L'Aquila state funeral.jpg",
+        "caption": {
+          "de": "Die Trauerfeier für die Opfer, 10. April 2009",
+          "en": "The funeral service for the victims, 10 April 2009"
+        },
+        "credit": "Unknown",
+        "license": "Attribution"
+      }
+    ]
+  }
+}

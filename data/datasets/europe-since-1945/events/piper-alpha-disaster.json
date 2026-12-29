@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:piper-alpha-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Piper Alpha",
+    "en": "Piper Alpha"
+  },
+  "summary": {
+    "de": "Eine Ölplattform in der Nordsee brennt. 167 Männer sterben.",
+    "en": "An oil platform in the North Sea is burning. 167 men are killed."
+  },
+  "time": "1988-07-06",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1569137",
+    "wikipedia": {
+      "en": "Piper Alpha",
+      "de": "Piper Alpha"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Piper_Alpha",
+      "title": "Wikipedia (en): Piper Alpha",
+      "locator": "Preliminary events; Introduction"
+    },
+    {
+      "url": "https://www.parliament.scot/chamber-and-committees/votes-and-motions/S6M-09644",
+      "title": "The Scottish Parliament: S6M-09644 | Scottish Parliament Website",
+      "locator": "Paragraph beginning “That the Parliament remembers those who …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [0.26, 58.4669],
+      "name": {
+        "de": "Nordsee vor Aberdeen",
+        "en": "North Sea off Aberdeen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Piper Alpha ist eine der größten Ölplattformen in der Nordsee. Am 6. Juli 1988 wird dort eine Pumpe eingeschaltet, an der ein Ventil fehlt. Der Zettel, der davor warnt, war nicht zu finden. Gas strömt aus und explodiert. 167 Männer sterben, zwei davon sind Retter. 61 überleben. Es ist das schlimmste Unglück auf einer Ölplattform überhaupt. Danach gelten in der Nordsee viel strengere Regeln.",
+        "en": "Piper Alpha is one of the largest oil platforms in the North Sea. On 6 July 1988 a pump is switched on there although a valve is missing. The slip of paper warning of this could not be found. Gas escapes and explodes. 167 men die, two of them rescuers. 61 survive. It is the worst accident on an oil platform ever. After that much stricter safety rules apply in the North Sea."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 167
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Piper Alpha memorial.jpg",
+        "caption": {
+          "de": "Das Denkmal in Aberdeen",
+          "en": "The memorial in Aberdeen"
+        },
+        "credit": "see below",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

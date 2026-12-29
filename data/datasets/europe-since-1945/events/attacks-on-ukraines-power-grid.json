@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:attacks-on-ukraines-power-grid",
+  "kind": "event.bombing",
+  "title": {
+    "de": "Kyjiw im Dunkeln",
+    "en": "Kyiv in the dark"
+  },
+  "summary": {
+    "de": "Bei minus 14 Grad fällt die Heizung aus. Russland zielt auf Kraftwerke.",
+    "en": "At minus 14 degrees the heating fails. Russia is aiming at power plants."
+  },
+  "time": {
+    "start": "2022-10-10",
+    "end": null
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q115429985",
+    "wikipedia": {
+      "en": "Russian strikes against Ukrainian infrastructure"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure",
+      "title": "Wikipedia (en): Russian strikes against Ukrainian infrastructure",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2026/01/20/almost-half-of-kyiv-without-heat-and-power-as-russia-batters-ukraines-energy-grid",
+      "title": "Euronews: Almost half of Kyiv without heat and power as Russia batters Ukraine's energy grid | Euronews",
+      "locator": "Paragraphs beginning “An overnight Russian bombardment left thousands …”; “That strike, at dawn on 9 …”"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/575678/vier-jahre-russische-vollinvasion-in-der-ukraine/",
+      "title": "Bundeszentrale für politische Bildung: Vier Jahre russische Vollinvasion in der Ukraine",
+      "locator": "Paragraph beginning “Januar 2026, Kyjiw: Ein vom ukrainischen …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.647, 50.392],
+      "name": {
+        "de": "Kyjiw",
+        "en": "Kyiv"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ukraine",
+        "role": "victim"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit dem 10. Oktober 2022 beschießt Russland Kraftwerke, Leitungen und Heizwerke in der ganzen Ukraine. Das gilt als Kriegsverbrechen. Mitte 2024 hat das Land nur noch ein Drittel seiner Kraftwerke. Der Winter 2025/26 ist hart: Im Januar ist die halbe Hauptstadt ohne Heizung, draußen sind es bis zu minus 14 Grad. In Zelten können sich die Menschen aufwärmen. Der Internationale Strafgerichtshof hat vier hohe Russen angeklagt.",
+        "en": "Since 10 October 2022 Russia has been bombarding power stations, lines and heating plants all over Ukraine. This is regarded as a war crime. By mid-2024 the country has only a third of its power stations left. The winter of 2025/26 is hard: in January half the capital is without heating, and outside it is as cold as minus 14 degrees. In tents people can warm up. The International Criminal Court has charged four senior Russians."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Darnytska Combined Heat and Power Plant in Kyiv after Russian attack on 2026-02-03 (15).jpg",
+        "caption": {
+          "de": "Das zerschossene Heizkraftwerk Darnyzja in Kyjiw, Februar 2026",
+          "en": "The shelled Darnytsia heat and power plant in Kyiv, February 2026"
+        },
+        "credit": "Ministry of Energy of Ukraine",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Ukraine at night from space (November 24, 2022).jpg",
+        "caption": {
+          "de": "Die Ukraine bei Nacht aus dem All, einen Tag nach einem großen Angriff, 24. November 2022",
+          "en": "Ukraine at night from space, one day after a major attack, 24 November 2022"
+        },
+        "credit": "vityok 11:23, 25 November 2022 (UTC)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

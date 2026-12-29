@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:novocherkassk-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Toten von Nowotscherkassk",
+    "en": "The dead of Novocherkassk"
+  },
+  "summary": {
+    "de": "Arbeiter protestieren gegen teures Fleisch. Soldaten schießen in die Menge.",
+    "en": "Workers protest against dear meat. Soldiers fire into the crowd."
+  },
+  "time": "1962-06-02",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q571354",
+    "wikipedia": {
+      "en": "Novocherkassk massacre",
+      "de": "Aufstand in Nowotscherkassk"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Novocherkassk_massacre",
+      "title": "Wikipedia (en): Novocherkassk massacre",
+      "locator": "Introduction; Strike begins (1 June)"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1961/novocherkassk-massacre/",
+      "title": "Seventeen Moments in Soviet History: Novocherkassk Massacre (1962)",
+      "locator": "Paragraph beginning “Novocherkassk Massacre (1962) | Seventeen Moments …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [40.093, 47.41],
+      "name": {
+        "de": "Nowotscherkassk",
+        "en": "Novocherkassk"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am selben Tag werden Fleisch und Butter teurer und die Löhne in der Lokomotivfabrik gekürzt. Was sollen wir essen, fragen die Arbeiter. Der Direktor soll geantwortet haben: Kuchen mit Leber. Am 2. Juni 1962 ziehen Tausende mit roten Fahnen und Bildern Lenins in die Stadt. Soldaten schießen, mindestens 26 Menschen sterben. Nachts bringt man die Leichen heimlich auf ferne Friedhöfe. Sieben Männer werden hingerichtet. Wer etwas gesehen hat, muss Schweigen geloben. Erst dreißig Jahre später erfahren die Familien, wo ihre Toten liegen.",
+        "en": "On the same day meat and butter become dearer and wages at the locomotive factory are cut. What are we to eat, the workers ask. The director is said to have replied: pies with liver. On 2 June 1962 thousands march into the city with red flags and pictures of Lenin. Soldiers fire, and at least 26 people die. At night the bodies are taken secretly to distant cemeteries. Seven men are executed. Those who saw something must vow silence. Only thirty years later do the families learn where their dead lie."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 23,
+        "high": 26
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Novocherkassk demonstrators, 1 June 1962.jpg",
+        "caption": {
+          "de": "Streikende am 1. Juni 1962, fotografiert vom Geheimdienst",
+          "en": "Strikers on 1 June 1962, photographed by the secret police"
+        },
+        "credit": "KGB",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

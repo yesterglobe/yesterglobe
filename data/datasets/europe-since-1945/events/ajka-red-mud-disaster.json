@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:ajka-red-mud-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Roter Schlamm in Ungarn",
+    "en": "Red mud in Hungary"
+  },
+  "summary": {
+    "de": "Ein Damm bricht. Der Schlamm verätzt die Haut und vergiftet die Flüsse.",
+    "en": "A dam breaks. The mud burns the skin and poisons the rivers."
+  },
+  "time": "2010-10-04",
+  "salience": 1,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q386799",
+    "wikipedia": {
+      "en": "Ajka alumina plant accident",
+      "de": "Kolontár-Dammbruch"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ajka_alumina_plant_accident",
+      "title": "Wikipedia (en): Ajka alumina plant accident",
+      "locator": "Introduction; Effects; Origin of the mud"
+    },
+    {
+      "url": "https://www.euronews.com/2019/02/04/court-convicts-10-after-2010-hungarian-alumina-plant-toxic-sludge-leak",
+      "title": "Euronews: Court convicts 10 after 2010 Hungarian alumina plant toxic sludge leak | Euronews",
+      "locator": "Paragraphs beginning “The criminal negligence case relating to …”; “Dozens of homes in the western …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [17.492, 47.088],
+      "name": {
+        "de": "Kolontár und Devecser",
+        "en": "Kolontár and Devecser"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:hungary-since-1989",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Bei Ajka in Ungarn stellt eine Fabrik Aluminiumoxid her. Übrig bleibt roter Schlamm, so scharf wie Lauge. Am 4. Oktober 2010 bricht der Damm eines Beckens. Eine Welle, bis zu zwei Meter hoch, rollt durch die Dörfer Kolontár und Devecser. Zehn Menschen sterben, das jüngste Opfer ist 14 Monate alt. 150 werden verletzt, viele verätzt. Im Fluss Marcal gehen die Tiere in Massen ein. 2019 werden zehn Leute verurteilt.",
+        "en": "At Ajka in Hungary a factory makes aluminium oxide. What is left over is red mud, as caustic as lye. On 4 October 2010 the dam of a reservoir breaks. A wave one to two metres high rolls through the villages of Kolontár and Devecser. Ten people die, the youngest victim 14 months old. 150 are injured, many of them burned. In the river Marcal the animals die in masses. In 2019 ten people are convicted."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 10
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kolontar vedogat2.jpg",
+        "caption": {
+          "de": "Ein neuer Damm soll Kolontár vor dem roten Schlamm schützen",
+          "en": "A new dam is to protect Kolontár from the red mud"
+        },
+        "credit": "Civertan",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

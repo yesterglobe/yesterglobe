@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:friuli-earthquake",
+  "kind": "event.disaster.earthquake",
+  "title": {
+    "de": "Erdbeben in Friaul",
+    "en": "Earthquake in Friuli"
+  },
+  "summary": {
+    "de": "Gemona fällt in einer Minute zusammen. Aufgebaut werden zuerst die Fabriken.",
+    "en": "Gemona collapses in a minute. The factories are rebuilt first."
+  },
+  "time": "1976-05-06",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q587127",
+    "wikipedia": {
+      "en": "1976 Friuli earthquake",
+      "de": "Erdbeben im Friaul 1976"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1976_Friuli_earthquake",
+      "title": "Wikipedia (en): 1976 Friuli earthquake",
+      "locator": "Introduction; Damage"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-marks-50-years-since-deadly-friuli-earthquake.html",
+      "title": "Wanted in Rome: Italy marks 50 years since deadly Friuli earthquake",
+      "locator": "Paragraphs beginning “The earthquake claimed a total of …”; “This prompted authorities to invert the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.138, 46.279],
+      "name": {
+        "de": "Gemona del Friuli",
+        "en": "Gemona del Friuli"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Abend des 6. Mai 1976 bebt in Friaul die Erde. Kleine Städte stürzen ein, am schlimmsten trifft es Gemona. Mehr als 900 Menschen sterben, allein in Gemona rund 400. Mehr als 150.000 haben kein Dach mehr über dem Kopf. Viele leben lange in Fertighütten und sogar in Güterwagen. Dann bauen die Menschen anders als sonst auf: zuerst die Fabriken, damit alle Arbeit haben, danach die Häuser. Viele Orte sehen am Ende wieder aus wie vorher.",
+        "en": "On the evening of 6 May 1976 the earth shakes in Friuli. Small towns collapse, and Gemona is hit worst. More than 900 people die, about 400 of them in Gemona alone. More than 150,000 no longer have a roof over their heads. Many live for a long time in prefabricated huts and even in freight cars. Then the people rebuild in an unusual order: first the factories, so that everyone has work, and then the houses. In the end many towns look as they did before."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 965,
+        "high": 990
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Chiesa Nives - Osoppo 1976.jpg",
+        "caption": {
+          "de": "Die zerstörte Kirche von Osoppo, Mai 1976",
+          "en": "The ruined church of Osoppo, May 1976"
+        },
+        "credit": "Zomptetipoo",
+        "license": "CC0"
+      }
+    ]
+  }
+}

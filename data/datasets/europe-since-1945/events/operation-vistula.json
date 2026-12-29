@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:operation-vistula",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Aktion Weichsel",
+    "en": "Operation Vistula"
+  },
+  "summary": {
+    "de": "Polen vertreibt seine letzten Ukrainer aus der Heimat und verstreut sie im Land.",
+    "en": "Poland drives its last Ukrainians from their homes and scatters them across the country."
+  },
+  "time": {
+    "start": "1947-04-28",
+    "end": "1947-07-31"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q422493",
+    "wikipedia": {
+      "en": "Operation Vistula",
+      "de": "Aktion Weichsel"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Vistula",
+      "title": "Wikipedia (en): Operation Vistula",
+      "locator": "Introduction; Legacy"
+    },
+    {
+      "url": "https://kyivindependent.com/operation-vistula-expulsion-of-ukrainians-from-post-war-poland-2/",
+      "title": "The Kyiv Independent: Operation Vistula — how Ukrainians were forced from Poland after WW2",
+      "locator": "Paragraphs beginning “Following World War II and the …”; “The expulsions, carried out between 1944 …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.33, 49.47],
+      "name": {
+        "de": "Sanok und Bieszczady",
+        "en": "Sanok and the Bieszczady"
+      },
+      "radiusKm": 60
+    },
+    "parties": [
+      {
+        "actor": "state:polish-peoples-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Nach dem Krieg liegt die Grenze zur Sowjetunion neu. Hunderttausende Ukrainer mussten Polen schon verlassen. In den Bergen im Südosten kämpft noch die Ukrainische Aufständische Armee. Am 28. April 1947 beginnt Polens kommunistische Regierung, die ganze Bevölkerung wegzuschaffen: 140.000 bis 150.000 Ukrainer, Lemken und Bojken. Man bringt sie in den Westen, wo vorher Deutsche lebten, und verteilt sie auf viele Orte, damit sie nicht zusammenbleiben. Alte Dörfer verschwinden. Der polnische Senat verurteilte die Aktion 1990.",
+        "en": "After the war the border with the Soviet Union has moved. Hundreds of thousands of Ukrainians have already had to leave Poland. In the mountains of the south-east the Ukrainian Insurgent Army is still fighting. On 28 April 1947 Poland’s communist government begins to remove the whole population: 140,000 to 150,000 Ukrainians, Lemkos and Boykos. They are taken to the west, where Germans used to live, and spread over many places so that they do not stay together. Old villages disappear. The Polish Senate condemned the operation in 1990."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 140000,
+        "high": 150000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Operation Wisła. 1947.jpg",
+        "caption": {
+          "de": "Ukrainer werden verschleppt, 1947",
+          "en": "Ukrainians are deported, 1947"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

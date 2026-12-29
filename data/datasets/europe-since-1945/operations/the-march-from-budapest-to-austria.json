@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:the-march-from-budapest-to-austria",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Flüchtlinge gehen zu Fuß in Richtung Wien",
+    "en": "Refugees set out for Vienna on foot"
+  },
+  "summary": {
+    "de": "In Budapest fahren für sie keine Züge. Also gehen sie auf der Autobahn los, manche mit Kindern auf dem Arm.",
+    "en": "In Budapest no trains run for them. So they set out along the motorway, some with children in their arms."
+  },
+  "time": {
+    "start": "2015-09-04",
+    "end": "2015-09-05"
+  },
+  "salience": 4,
+  "sources": [
+    {
+      "url": "https://www.euronews.com/2015/09/04/day-of-chaos-hits-hungary-as-migrants-march-to-austria",
+      "title": "Euronews: Day of chaos hits Hungary as migrants march to Austria | Euronews",
+      "locator": "Paragraph beginning “Amid chaotic scenes at Keleti station …”"
+    },
+    {
+      "url": "https://www.hrw.org/news/2015/09/05/dispatches-refugees-march-out-hungary",
+      "title": "Human Rights Watch: Dispatches: Refugees March out of Hungary",
+      "locator": "Paragraph beginning “Late last night, while some refugees …”"
+    },
+    {
+      "url": "https://www.euronews.com/2015/09/05/relieved-migrants-cross-hungary-austria-border",
+      "title": "Euronews: Relieved migrants cross Hungary-Austria border | Euronews",
+      "locator": "Paragraph beginning “Austria’s Red Cross said it expected …”"
+    },
+    {
+      "url": "https://www.cbsnews.com/pictures/europe-struggles-with-migrant-refugee-crisis/",
+      "title": "CBS News: Migrant crisis",
+      "locator": "Caption: arrival at the main railway station in Munich on September 5, 2015"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:syrians",
+      "means": "person",
+      "path": [
+        {
+          "t": "2015-09-04T11:00Z",
+          "at": [19.084, 47.5],
+          "place": "Budapest, Bahnhof Keleti",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2015/09/04/day-of-chaos-hits-hungary-as-migrants-march-to-austria",
+              "title": "Euronews: Day of chaos hits Hungary as migrants march to Austria | Euronews",
+              "locator": "Paragraph beginning “Amid chaotic scenes at Keleti station …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2015-09-04T20:00Z",
+          "at": [18.75, 47.46],
+          "place": "Autobahn M1",
+          "sources": [
+            {
+              "url": "https://www.hrw.org/news/2015/09/05/dispatches-refugees-march-out-hungary",
+              "title": "Human Rights Watch: Dispatches: Refugees March out of Hungary",
+              "locator": "Paragraph beginning “Late last night, while some refugees …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2015-09-05T02:00Z",
+          "at": [17.07, 47.94],
+          "place": "Nickelsdorf",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2015/09/05/relieved-migrants-cross-hungary-austria-border",
+              "title": "Euronews: Relieved migrants cross Hungary-Austria border | Euronews",
+              "locator": "Paragraph beginning “Austria’s Red Cross said it expected …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2015-09-05T08:00Z",
+          "at": [16.37, 48.18],
+          "place": "Wien",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2015-09-05T12:00Z",
+          "at": [11.56, 48.14],
+          "place": "München",
+          "sources": [
+            {
+              "url": "https://www.cbsnews.com/pictures/europe-struggles-with-migrant-refugee-crisis/",
+              "title": "CBS News: Migrant crisis",
+              "locator": "Caption: arrival at the main railway station in Munich on September 5, 2015"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:refugee-movement-of-2015"
+      }
+    ]
+  }
+}
