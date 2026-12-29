@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:sicilian-expedition",
+  "kind": "event.war",
+  "title": {
+    "de": "Athens Flotte fährt nach Sizilien",
+    "en": "Athens’ fleet sails to Sicily"
+  },
+  "summary": {
+    "de": "Das teuerste Heer aller Zeiten bricht auf, um Syrakus zu erobern. Fast keiner kehrt heim.",
+    "en": "The most expensive army ever sets out to conquer Syracuse. Hardly anyone returns home."
+  },
+  "time": {
+    "start": "-0414",
+    "end": "-0412"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q844289",
+    "wikipedia": {
+      "en": "Sicilian Expedition",
+      "de": "Sizilienexpedition"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#6.1",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "6.1, 6.31–6.32, 6.43, 7.50, 7.84–7.87"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/peloponnesian-war/sicilian-expedition",
+      "title": "Livius: Sicilian Expedition – Livius.org",
+      "locator": "Paragraph beginning “When it arrived on Sicily and …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sicilian_Expedition",
+      "title": "Wikipedia (en): Sicilian Expedition",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.29, 37.06],
+      "name": {
+        "de": "Syrakus",
+        "en": "Syracuse"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:syracuse",
+        "role": "defender"
+      },
+      {
+        "actor": "state:sparta",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Trompeten, Gebete, goldene Becher: Halb Athen steht am Hafen, als 134 Schiffe auslaufen. Sizilien ist reich, und die meisten wissen nicht einmal, wie groß die Insel ist. Vor Syrakus bauen sie eine Mauer um die Stadt, doch Sparta schickt Hilfe. Athen schickt noch einmal so viele. Dann sitzt die Flotte im Hafen in der Falle. Wegen einer Mondfinsternis wartet Feldherr Nikias 27 Tage zu lang. Auf dem Rückzug zu Land drängen sich Verdurstende in einem Fluss und trinken Wasser voller Blut. Dort endet das Heer.",
+        "en": "Trumpets, prayers, golden cups: half of Athens stands at the harbour when 134 ships set sail. Sicily is rich, and most do not even know how big the island is. Before Syracuse they build a wall around the city, but Sparta sends help. Athens sends as many again. Then the fleet is trapped in the harbour. Because of an eclipse of the moon general Nicias waits 27 days too long. On the retreat by land men dying of thirst crowd into a river and drink water full of blood. There the army ends."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Retreat of the Athenians from Syracuse (Litho).jpeg",
+        "caption": {
+          "de": "Der Rückzug der Athener, Zeichnung aus dem 19. Jahrhundert",
+          "en": "The retreat of the Athenians, drawing from the 19th century"
+        },
+        "credit": "William Heysham Overend",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

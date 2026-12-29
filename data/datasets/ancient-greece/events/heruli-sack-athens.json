@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:heruli-sack-athens",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Heruler brennen Athen nieder",
+    "en": "The Heruli burn Athens"
+  },
+  "summary": {
+    "de": "Krieger vom Schwarzen Meer kommen mit Schiffen. Danach liegt der Markt von Athen in Trümmern.",
+    "en": "Warriors from the Black Sea come with ships. Afterwards the market of Athens lies in ruins."
+  },
+  "time": "0267",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://bmcr.brynmawr.edu/2023/2023.01.16/",
+      "title": "Bryn Mawr Classical Review: The destruction of cities in the ancient Greek world: integrating the archaeological and literary evidence – Bryn Mawr Classical Review",
+      "locator": "Paragraph beginning “In Athens, the consequences of the …”"
+    },
+    {
+      "url": "https://ancient-greece.org/history/the-agora-of-athens-history/",
+      "title": "Ancient-Greece.org: Agora of Athens History – Ancient-Greece.org",
+      "locator": "Paragraph beginning “As a result of its destruction …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7232, 37.9756],
+      "name": {
+        "de": "Agora, Athen",
+        "en": "Agora, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:heruli",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:athens",
+        "role": "defender"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Das Römische Reich hat gerade andere Sorgen. Die Heruler kommen vom Schwarzen Meer und plündern griechische Städte. In Athen verbrennen Hallen der Agora, auf der Sokrates seine Fragen stellte. Lange ist der alte Markt kein Platz für alle mehr. Werkstätten ziehen in die Ruinen, die Mitte der Stadt rückt nach Osten. Doch die Athener bleiben. Forscher halten die Schäden heute für lange überschätzt: Bald entstehen wieder Bäder, und die Stadt erholt sich.",
+        "en": "The Roman Empire has other worries just now. The Heruli come from the Black Sea region and plunder Greek cities. In Athens halls of the Agora burn, where Socrates asked his questions. For a long time the old market is no longer a place for everyone. Workshops move into the ruins, the centre shifts to the east. But the Athenians stay. Researchers today think that the damage was long overestimated: before long new baths are built, and the city recovers."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Athens Agora Post-Herulian wall 01.jpg",
+        "caption": {
+          "de": "Danach baut Athen eine neue Mauer, auch aus den Trümmern alter Bauten",
+          "en": "Afterwards Athens builds a new wall, partly from the ruins of old buildings"
+        },
+        "credit": "Mark Landon",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

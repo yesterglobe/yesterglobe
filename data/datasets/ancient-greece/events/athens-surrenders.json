@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:athens-surrenders",
+  "kind": "event.war",
+  "title": {
+    "de": "Athen gibt auf",
+    "en": "Athens surrenders"
+  },
+  "summary": {
+    "de": "Nach einem Winter des Hungers fallen die Mauern, und Flötenspielerinnen machen Musik dazu.",
+    "en": "After a winter of hunger the walls come down, and women play flutes to it."
+  },
+  "time": "-0403-04~",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/96#2.2.10",
+      "title": "Xenophon, Hellenika (ToposText)",
+      "locator": "2.2.10–2.2.23"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/peloponnesian-war/aftermath",
+      "title": "Livius: Aftermath – Livius.org",
+      "locator": "Paragraph beginning “After the Peloponnesian War, the Spartans …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aegospotami",
+      "title": "Wikipedia (en): Battle of Aegospotami",
+      "locator": "Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.69, 37.955],
+      "name": {
+        "de": "Lange Mauern, Athen",
+        "en": "Long Walls, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sparta",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:corinth",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:thebes",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:athens",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Kein Schiff kommt mehr durch. Menschen verhungern auf den Straßen. Korinth und Theben wollen Athen ganz vernichten, so wie Athen es mit Melos tat. Sparta lehnt ab: Diese Stadt habe Griechenland in der größten Gefahr gerettet. Die Bedingungen sind hart genug. Zwölf Schiffe darf Athen behalten, das Reich ist weg, die Mauern zum Hafen müssen fallen. Die Sieger reißen sie zu Flötenmusik ein und glauben, von diesem Tag an sei Griechenland frei. Bald schickt Sparta selbst Truppen in die Städte.",
+        "en": "No ship gets through any more. People starve in the streets. Corinth and Thebes want to destroy Athens completely, as Athens did to Melos. Sparta refuses: this city saved Greece in its greatest danger. The terms are hard enough. Athens may keep twelve ships, the empire is gone, the walls to the harbour must fall. The victors tear them down to the music of flutes and believe that from this day Greece is free. Soon Sparta itself sends troops into the cities."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lysander has the walls of Athens demolished.jpg",
+        "caption": {
+          "de": "Lysander lässt die Mauern einreißen, Zeichnung aus einem Buch von 1881",
+          "en": "Lysander has the walls torn down, drawing from a book of 1881"
+        },
+        "credit": "Ward",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

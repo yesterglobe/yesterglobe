@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:athens-burned",
+  "kind": "event.war",
+  "title": {
+    "de": "Die Perser verbrennen Athen",
+    "en": "The Persians burn Athens"
+  },
+  "summary": {
+    "de": "Die Einwohner sind auf Schiffen geflohen. Auf der Akropolis bleiben ein paar Arme und die Priester.",
+    "en": "The people have fled on ships. A few poor people and the priests stay on the Acropolis."
+  },
+  "time": "-0479-09~",
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#8.41",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "8.41, 8.50–8.55, 9.13"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Achaemenid_destruction_of_Athens",
+      "title": "Wikipedia (en): Achaemenid destruction of Athens",
+      "locator": "First phase: Xerxes I (480 BCE); Perserschutt"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7261, 37.9717],
+      "name": {
+        "de": "Akropolis, Athen",
+        "en": "Acropolis, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:athens",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rettet eure Kinder, so gut ihr könnt, rufen die Boten. Familien fahren nach Troizen, Aigina und Salamis. Xerxes findet eine leere Stadt. Nur auf der Akropolis haben sich einige hinter Brettern verschanzt. Die Perser schießen brennende Pfeile und klettern an einer steilen Stelle hinauf. Sie töten alle, plündern den Tempel und zünden die Burg an. Das sei die Rache für Sardes, sagen sie. Im nächsten Jahr zerstören sie den Rest. Die Athener vergraben die zerschlagenen Statuen. Dort liegen sie, bis man sie im 19. Jahrhundert findet.",
+        "en": "Save your children as best you can, the heralds call. Families sail to Troezen, Aegina and Salamis. Xerxes finds an empty city. Only on the Acropolis have some people barricaded themselves behind boards. The Persians shoot burning arrows and climb up at a steep place. They kill everyone, plunder the temple and set fire to the citadel. It is revenge for Sardis, they say. The next year they destroy the rest. The Athenians bury the smashed statues. There they lie until they are found in the 19th century."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Acropolis North wall Older Partenon columns.jpg",
+        "caption": {
+          "de": "Säulentrommeln eines unfertigen Tempels, den die Perser zerstörten, in der Nordmauer der Akropolis",
+          "en": "Column drums of an unfinished temple that the Persians destroyed, in the north wall of the Acropolis"
+        },
+        "credit": "Seligmanwaite",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Acropolis excavation pit where remains of Archaic statues were found.jpg",
+        "caption": {
+          "de": "In dieser Grube auf der Akropolis fand man zerschlagene Statuen",
+          "en": "In this pit on the Acropolis broken statues were found"
+        },
+        "credit": "Martin Luther D’Ooge",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

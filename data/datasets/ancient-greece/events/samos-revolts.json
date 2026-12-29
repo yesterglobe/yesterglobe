@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:samos-revolts",
+  "kind": "event.war",
+  "title": {
+    "de": "Athen bestraft Samos",
+    "en": "Athens punishes Samos"
+  },
+  "summary": {
+    "de": "Ein Verbündeter will nicht gehorchen. Nach neun Monaten Belagerung verliert er Mauern und Schiffe.",
+    "en": "An ally does not want to obey. After nine months of siege it loses its walls and ships."
+  },
+  "time": {
+    "start": "-0439",
+    "end": "-0438"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q926514",
+    "wikipedia": {
+      "en": "Samian War",
+      "de": "Samischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#1.115",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "1.115–1.117"
+    },
+    {
+      "url": "https://topostext.org/work/160#28.1",
+      "title": "Plutarch, Life of Pericles (ToposText)",
+      "locator": "28.1–28.3"
+    },
+    {
+      "url": "https://www.livius.org/articles/place/samos",
+      "title": "Livius: Samos – Livius.org",
+      "locator": "Paragraph beginning “431-421 Supports Athens in the Archidamian …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Samian_War",
+      "title": "Wikipedia (en): Samian War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.943, 37.69],
+      "name": {
+        "de": "Samos",
+        "en": "Samos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:samos",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Samos streitet mit Milet um eine Stadt. Athen befiehlt, damit aufzuhören. Die Samier lehnen ab, da setzt Athen ihre Regierung ab und nimmt Geiseln. Reiche Samier holen sich die Macht zurück, und Perikles kommt mit über hundert Schiffen. Neun Monate dauert die Belagerung. Danach muss die Insel ihre Mauern abreißen, die Flotte abgeben und die Kosten bezahlen. Ein Samier behauptet später, Gefangene seien gekreuzigt worden. Plutarch glaubt ihm nicht. Klar ist nun: Dieses Bündnis verlässt man nicht.",
+        "en": "Samos quarrels with Miletus over a town. Athens orders it to stop. The Samians refuse, so Athens removes their government and takes hostages. Rich Samians win back power, and Pericles comes with more than a hundred ships. The siege lasts nine months. Afterwards the island must pull down its walls, hand over its fleet and pay the costs. A Samian later claims that prisoners were crucified. Plutarch does not believe him. Now it is clear: this alliance is not one you leave."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "HeraionSamos.jpg",
+        "caption": {
+          "de": "Vom großen Tempel der Hera auf Samos steht noch eine Säule",
+          "en": "One column of the great temple of Hera on Samos still stands"
+        },
+        "credit": "Kramer96",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

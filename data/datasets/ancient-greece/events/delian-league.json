@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:delian-league",
+  "kind": "event.politics.treaty",
+  "title": {
+    "de": "Athens Bündnis wird ein Reich",
+    "en": "Athens’ alliance becomes an empire"
+  },
+  "summary": {
+    "de": "Städte zahlen für den Schutz vor den Persern. Wer austreten will, wird belagert.",
+    "en": "Cities pay for protection from the Persians. Those who want to leave are besieged."
+  },
+  "time": "-0477",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q193235",
+    "wikipedia": {
+      "en": "Delian League",
+      "de": "Attischer Seebund"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#1.96",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "1.96–1.99"
+    },
+    {
+      "url": "https://topostext.org/work/99#23",
+      "title": "Aristotle, Constitution of Athens (ToposText)",
+      "locator": "23"
+    },
+    {
+      "url": "https://www.atticinscriptions.com/inscription/OR/119a",
+      "title": "Attic Inscriptions Online: IGI3 259 Athenian Tribute List, 454/3 BC",
+      "locator": "Paragraph beginning “IGI3 259 Athenian Tribute List, 454/3 …”"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/delian-league",
+      "title": "Livius: Delian League – Livius.org",
+      "locator": "Paragraph beginning “In any case, the Ionian card …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delian_League",
+      "title": "Wikipedia (en): Delian League",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.2683, 37.3967],
+      "name": {
+        "de": "Delos",
+        "en": "Delos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:delian-league",
+        "role": "participant"
+      },
+      {
+        "actor": "people:ionians",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf der heiligen Insel Delos schwören Athen und viele Inseln, einander zu helfen. Zum Zeichen versenken sie Eisen im Meer: Der Eid gilt, bis es wieder auftaucht. Wer keine Schiffe stellt, zahlt. Das sind zuerst 460 Talente im Jahr. Doch dann will Naxos gehen, und Athen zwingt es mit Gewalt zurück. Anderen nimmt es Mauern und Schiffe. Aus Verbündeten werden Untertanen. 454 wandert die Kasse nach Athen. Dort meißelt man in hohe Steine, wer wie viel für die Göttin abgibt.",
+        "en": "On the holy island of Delos Athens and many islands swear to help each other. As a sign they sink iron in the sea: the oath holds until it comes up again. Those who do not provide ships pay. At first that is 460 talents a year. But then Naxos wants to leave, and Athens forces it back. From others it takes walls and ships. Allies become subjects. In 454 the treasury moves to Athens. There they carve into tall stones who gives how much to the goddess."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Fragment of the Athenian Tribute List, 425-424 BCE.jpg",
+        "caption": {
+          "de": "Bruchstück der Liste, was die Verbündeten 425/424 v. Chr. zahlen sollten",
+          "en": "Fragment of the list of what the allies were to pay in 425/424 BCE"
+        },
+        "credit": "Marco Prins",
+        "license": "CC0"
+      }
+    ]
+  }
+}

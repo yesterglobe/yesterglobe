@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:peloponnesian-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Krieg zwischen Athen und Sparta",
+    "en": "The war between Athens and Sparta"
+  },
+  "summary": {
+    "de": "27 Jahre lang kämpfen Griechen gegen Griechen. Am Ende sind alle ärmer.",
+    "en": "For 27 years Greeks fight against Greeks. In the end all are poorer."
+  },
+  "time": {
+    "start": "-0430",
+    "end": "-0403"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q33745",
+    "wikipedia": {
+      "en": "Peloponnesian War",
+      "de": "Peloponnesischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#1.23",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "1.23, 2.12, 2.17, 5.26"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/peloponnesian-war",
+      "title": "Livius: Peloponnesian War – Livius.org",
+      "locator": "Paragraph beginning “Peloponnesian War: name of the conflict …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Peloponnesian_War",
+      "title": "Wikipedia (en): Peloponnesian War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7275, 37.975],
+      "name": {
+        "de": "Griechenland",
+        "en": "Greece"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "participant"
+      },
+      {
+        "actor": "state:sparta",
+        "role": "participant"
+      },
+      {
+        "actor": "state:corinth",
+        "role": "participant"
+      },
+      {
+        "actor": "state:thebes",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Athen beherrscht das Meer, Sparta das Land. Die Spartaner fürchten, dass Athen zu mächtig wird. Dies ist der Beginn großen Unglücks für die Griechen, sagt ihr letzter Bote an der Grenze. Jeden Sommer verwüsten sie nun die Felder um Athen. Die Bauern ziehen in die Stadt, hinter die Mauern, viele schlafen in Tempeln und Hütten. Niemals, schreibt Thukydides, wurden so viele Städte zerstört und so viele Menschen vertrieben. Er kämpft selbst mit und schreibt von Anfang an alles auf.",
+        "en": "Athens rules the sea, Sparta the land. The Spartans fear that Athens is growing too powerful. This day is the beginning of great misfortune for the Greeks, says their last messenger at the border. Every summer they now lay waste the fields around Athens. The farmers move into the city, behind the walls, many sleep in temples and huts. Never, writes Thucydides, were so many cities destroyed and so many people driven out. He fights in it himself and writes everything down from the start."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Piraeus and the Long Walls of Athens.jpg",
+        "caption": {
+          "de": "Der Hafen von Athen und die langen Mauern zur Stadt, wie man sie sich um 1900 vorstellte",
+          "en": "The harbour of Athens and the long walls to the city, as people imagined them around 1900"
+        },
+        "credit": "John Steeple Davis",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:polybius-taken-to-rome",
+  "kind": "event.science",
+  "title": {
+    "de": "Eine Geisel schreibt Roms Geschichte",
+    "en": "A hostage writes the history of Rome"
+  },
+  "summary": {
+    "de": "Rom verschleppt tausend Griechen. Polybios nutzt die Jahre in Italien, um den Sieger zu verstehen.",
+    "en": "Rome carries off a thousand Greeks. Polybius uses his years in Italy to understand the victor."
+  },
+  "time": {
+    "start": "-0166",
+    "end": "-0150~"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/129#1.1.3",
+      "title": "Polybius, Histories (ToposText)",
+      "locator": "1.1.3–1.2.1, 31.24.1–31.24.12"
+    },
+    {
+      "url": "https://topostext.org/work/213#7.10.11",
+      "title": "Pausanias, Description of Greece (ToposText)",
+      "locator": "7.10.11–7.10.12"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/polybius",
+      "title": "Livius: Polybius – Livius.org",
+      "locator": "Paragraphs beginning “In 172, matters escalated. The Macedonian …”; “In 151, the Carthaginians paid the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polybius",
+      "title": "Wikipedia (en): Polybius",
+      "locator": "Early life"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.13, 37.4],
+      "name": {
+        "de": "Megalopolis",
+        "en": "Megalopolis"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:achaean-league",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Angeklagt werden sie nie. Tausend angesehene Männer aus dem Achäischen Bund müssen nach Italien, weil sie nicht begeistert genug für Rom waren. Polybios darf in der Hauptstadt bleiben und wird Lehrer und Freund des jungen Scipio. Er fragt sich: Wie konnten sie in knapp 53 Jahren fast die ganze bewohnte Welt erobern? Seine Antwort ist nüchtern: gute Ordnung, Geduld und Glück. Als sie nach sechzehn Jahren heim dürfen, leben noch dreihundert. Neben Scipio sieht er zu, wie Karthago brennt.",
+        "en": "They are never put on trial. A thousand respected men from the Achaean League have to go to Italy because they were not keen enough on Rome. Polybius may stay in the capital and becomes teacher and friend of the young Scipio. He asks himself: how could they conquer almost the whole inhabited world in barely 53 years? His answer is sober: good order, patience and luck. When they may go home after sixteen years, three hundred are still alive. Beside Scipio he watches Carthage burn."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Scipion Emilien et Polybe devant les ruines de Carthage après la destruction de la ville.jpg",
+        "caption": {
+          "de": "Scipio und Polybios vor den Trümmern von Karthago, Stich von 1797",
+          "en": "Scipio and Polybius before the ruins of Carthage, engraving of 1797"
+        },
+        "credit": "Jacobus Buys",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:thebes-destroyed",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Alexander zerstört Theben",
+    "en": "Alexander destroys Thebes"
+  },
+  "summary": {
+    "de": "Eine der ältesten Städte Griechenlands verschwindet in wenigen Tagen. Es soll eine Warnung sein.",
+    "en": "One of the oldest cities of Greece disappears within days. It is meant as a warning."
+  },
+  "time": "-0334",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2237798",
+    "wikipedia": {
+      "en": "Battle of Thebes",
+      "de": "Schlacht von Theben"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#17.8.2",
+      "title": "Diodorus Siculus, Library 8-40 (ToposText)",
+      "locator": "17.8.2–17.14.4"
+    },
+    {
+      "url": "https://topostext.org/work/205#1.7.2",
+      "title": "Arrian, Anabasis of Alexander (ToposText)",
+      "locator": "1.7.2, 1.9.3"
+    },
+    {
+      "url": "https://topostext.org/work/172#12.1",
+      "title": "Plutarch, Life of Alexander (ToposText)",
+      "locator": "12.1"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Thebes",
+      "title": "Wikipedia (en): Battle of Thebes",
+      "locator": "Destruction of Thebes"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.319, 38.322],
+      "name": {
+        "de": "Theben",
+        "en": "Thebes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:macedon",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:thebes",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein Gerücht sagt, Alexander sei tot, und Theben erhebt sich. In knapp zwei Wochen steht er vor der Stadt. Sechstausend Menschen werden getötet, auch in den Tempeln, dreißigtausend verkauft. Dann lässt er alle Häuser abreißen, nur das des Dichters Pindar nicht. Beschlossen haben das Griechen, Nachbarn, die Theben hassten. Eine Frau, Timokleia, war von einem Offizier vergewaltigt worden. Sie lockte ihn an einen Brunnen, stieß ihn hinein und warf Steine nach. Alexander ließ sie frei.",
+        "en": "A rumour says that Alexander is dead, and Thebes rises. In less than two weeks he stands before the city. Six thousand people are killed, even in the temples, thirty thousand sold. Then he has all houses torn down, except that of the poet Pindar. The decision was made by Greeks, neighbours who hated Thebes. A woman, Timocleia, had been raped by an officer. She lured him to a well, pushed him in and threw stones after him. Alexander let her go free."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Thebes-1.jpg",
+        "caption": {
+          "de": "Mauerreste im heutigen Theben",
+          "en": "Remains of walls in today’s Thebes"
+        },
+        "credit": "J. Matthew Harrington",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:naucratis",
+  "kind": "event",
+  "title": {
+    "de": "Griechen handeln in Ägypten",
+    "en": "Greeks trade in Egypt"
+  },
+  "summary": {
+    "de": "Der Pharao gibt ihnen eine Stadt am Nil. Nur hier dürfen ihre Schiffe ausladen.",
+    "en": "The pharaoh gives them a town on the Nile. Only here may their ships unload."
+  },
+  "time": "-0624~",
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q137721",
+    "wikipedia": {
+      "en": "Naucratis",
+      "de": "Naukratis"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#2.178",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "2.178–2.179"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Naucratis",
+      "title": "Wikipedia (en): Naucratis",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.5925, 30.9011],
+      "name": {
+        "de": "Naukratis, Ägypten",
+        "en": "Naucratis, Egypt"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:greeks",
+        "role": "participant"
+      },
+      {
+        "actor": "state:ancient-egypt",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Griechen kommen als Söldner und Händler nach Ägypten. Der Pharao Amasis überlässt ihnen Naukratis an einem Arm des Nils. Lange ist es der einzige Hafen, in dem fremde Schiffe handeln dürfen. Wer in eine andere Mündung gerät, muss schwören, dass es nicht mit Absicht war. Neun Städte bauen sich gemeinsam ein Heiligtum. Griechen bringen Silber, Wein und Öl und nehmen Getreide mit. Und sie sehen Tempel und Statuen aus Stein, die älter sind als alles, was sie kennen.",
+        "en": "Greeks come to Egypt as mercenaries and traders. Pharaoh Amasis leaves Naucratis on an arm of the Nile to them. For a long time it is the only port where foreign ships may trade. Whoever ends up in another mouth has to swear that it was not on purpose. Nine cities build a sanctuary together. Greeks bring silver, wine and oil and take grain back. And they see temples and statues of stone that are older than anything they know."
+      },
+      "note": {
+        "de": "Nach den Funden lebten schon vor Amasis Griechen in der Stadt.",
+        "en": "According to the finds Greeks lived in the town before Amasis."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Greco-Egyptian - Aryballos - Walters 482863 - Three Quarter.jpg",
+        "caption": {
+          "de": "Ein Salbgefäß als Igel, 6. Jahrhundert v. Chr.",
+          "en": "An ointment jar in the shape of a hedgehog, 6th century BCE"
+        },
+        "credit": "Walters Art Museum",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Plate sphinx BM GR1965.9-30.705.jpg",
+        "caption": {
+          "de": "Ein Teller mit einer Sphinx, gefunden in Naukratis",
+          "en": "A plate with a sphinx, found in Naucratis"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

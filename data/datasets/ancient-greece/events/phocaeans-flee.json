@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:phocaeans-flee",
+  "kind": "event",
+  "title": {
+    "de": "Eine ganze Stadt fährt davon",
+    "en": "A whole city sails away"
+  },
+  "summary": {
+    "de": "Lieber ohne Heimat als unter den Persern: Die Leute von Phokaia laden alles auf ihre Schiffe.",
+    "en": "Rather without a home than under the Persians: the people of Phocaea load everything onto their ships."
+  },
+  "time": {
+    "start": "-0545~",
+    "end": "-0539~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q764673",
+    "wikipedia": {
+      "en": "Battle of Alalia",
+      "de": "Schlacht von Alalia"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#1.163",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "1.163–1.167"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Alalia",
+      "title": "Wikipedia (en): Battle of Alalia",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.756, 38.667],
+      "name": {
+        "de": "Phokaia, heute Foça",
+        "en": "Phocaea, today Foça"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:phocaeans",
+        "role": "participant"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:etruscans",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:carthage",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein persisches Heer steht vor Phokaia. Die Bürger bitten um einen Tag Bedenkzeit. In dieser Zeit tragen sie Kinder, Frauen, Hausrat und Götterbilder auf die Schiffe und fahren los. Die Perser nehmen eine leere Stadt ein. Sie schwören, nie zurückzukehren, doch mehr als die Hälfte hält das Heimweh nicht aus. Die anderen siedeln auf Korsika und leben auch von Raub. Etrusker und Karthager greifen sie an. Mit den letzten Schiffen gründen sie Elea in Süditalien.",
+        "en": "A Persian army stands before Phocaea. The citizens ask for a day to think it over. In that time they carry children, women, goods and images of the gods onto the ships and set off. The Persians take an empty city. They swear never to return, but more than half cannot bear the homesickness. The others settle on Corsica and live partly by raiding. Etruscans and Carthaginians attack them. With their last ships they found Elea in southern Italy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Velia - Scorcio panoramico dalla torre angioina.jpg",
+        "caption": {
+          "de": "Elea in Süditalien. Hier fanden die Geflohenen am Ende eine Heimat",
+          "en": "Elea in southern Italy. Here those who had fled finally found a home"
+        },
+        "credit": "Lucamato",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

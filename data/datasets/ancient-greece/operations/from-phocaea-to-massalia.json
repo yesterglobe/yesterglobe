@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:from-phocaea-to-massalia",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Seefahrer aus Phokaia gründen Marseille",
+    "en": "Seafarers from Phocaea found Marseille"
+  },
+  "summary": {
+    "de": "Mit Fünfzigruderern fahren sie durch das ganze Mittelmeer. Der Sage nach heiratet einer von ihnen dort eine Königstochter.",
+    "en": "In fifty-oared ships they cross the whole Mediterranean. Legend says that one of them marries a king’s daughter there."
+  },
+  "time": {
+    "start": "-0599~",
+    "end": "-0598~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/226#43.3",
+      "title": "Justin, History of the World (ToposText)",
+      "locator": "43.3–43.4"
+    },
+    {
+      "url": "https://topostext.org/work/22#1.163",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "1.163"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:phocaeans",
+      "means": "naval",
+      "path": [
+        {
+          "t": "-0599-04",
+          "at": [26.755, 38.668],
+          "place": "Phokaia",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/226#43.3",
+              "title": "Justin, History of the World (ToposText)",
+              "locator": "43.3–43.4"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt, die Zeit dazwischen ist geschätzt.",
+            "en": "The year is known only roughly, the time in between is estimated."
+          }
+        },
+        {
+          "t": "-0599-05",
+          "at": [23.0, 36.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0599-06",
+          "at": [15.64, 38.11],
+          "place": "Straße von Messina",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0599-06-20",
+          "at": [12.3, 41.7],
+          "place": "Tibermündung",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0599-08",
+          "at": [5.37, 43.295],
+          "place": "Massalia, heute Marseille",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/226#43.3",
+              "title": "Justin, History of the World (ToposText)",
+              "locator": "43.3–43.4"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt, die Zeit dazwischen ist geschätzt.",
+            "en": "The year is known only roughly, the time in between is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "greece:massalia-founded"
+      }
+    ]
+  }
+}

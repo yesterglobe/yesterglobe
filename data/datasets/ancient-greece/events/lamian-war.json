@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:lamian-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Athens letzter Aufstand",
+    "en": "Athens’ last revolt"
+  },
+  "summary": {
+    "de": "Alexander ist tot. Athen kämpft noch einmal für die Freiheit und verliert die Demokratie.",
+    "en": "Alexander is dead. Athens fights for freedom once more and loses its democracy."
+  },
+  "time": {
+    "start": "-0322",
+    "end": "-0321"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q28365",
+    "wikipedia": {
+      "en": "Lamian War",
+      "de": "Lamischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#18.12.4",
+      "title": "Diodorus Siculus, Library 8-40 (ToposText)",
+      "locator": "18.12.4–18.18.6"
+    },
+    {
+      "url": "https://topostext.org/work/176#29.1",
+      "title": "Plutarch, Life of Demosthenes (ToposText)",
+      "locator": "29.1–29.6"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lamian_War",
+      "title": "Wikipedia (en): Lamian War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.434, 38.898],
+      "name": {
+        "de": "Lamia",
+        "en": "Lamia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "formation:aetolian-league",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:macedon",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ein halbes Jahr sitzt der makedonische Statthalter in Lamia fest. Dann kommt Verstärkung aus Asien, und Athens Flotte wird versenkt. Der Sieger lässt nur noch abstimmen, wer mindestens zweitausend Drachmen besitzt. Mehr als zwölftausend Arme verlieren ihre Rechte, viele müssen gehen. Demosthenes flieht in einen Tempel auf der Insel Poros. Er wolle nur noch einen Brief schreiben, sagt er den Soldaten und beißt auf seine Feder. Darin war Gift. Er schleppt sich hinaus, damit er den Tempel nicht entweiht.",
+        "en": "For half a year the Macedonian governor is trapped in Lamia. Then reinforcements come from Asia, and Athens’ fleet is sunk. The victor lets only those vote who own at least two thousand drachmas. More than twelve thousand poor people lose their rights, many have to leave. Demosthenes flees into a temple on the island of Poros. He only wants to write a letter, he tells the soldiers, and bites on his pen. There was poison in it. He drags himself outside so as not to defile the temple."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Demosthenes orator Louvre.jpg",
+        "caption": {
+          "de": "Demosthenes, römische Büste nach einem griechischen Vorbild",
+          "en": "Demosthenes, Roman bust after a Greek original"
+        },
+        "credit": "Eric Gaba",
+        "license": "CC BY-SA 2.5"
+      }
+    ]
+  }
+}

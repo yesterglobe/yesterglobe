@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:people-for-sale",
+  "kind": "event.society",
+  "title": {
+    "de": "Vier Menschen, vier Preise",
+    "en": "Four people, four prices"
+  },
+  "summary": {
+    "de": "Athen versteigert den Besitz von Verurteilten. Auf der Liste stehen Töpfe, Betten und Menschen.",
+    "en": "Athens auctions the property of condemned men. On the list are pots, beds and people."
+  },
+  "time": "-0413",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.atticinscriptions.com/inscription/ML/79a",
+      "title": "Attic Inscriptions Online: IGI3 421 Sale of property confiscated from those condemned for mutilating the Herms and profaning the Mysteries (A)",
+      "locator": "Paragraphs beginning “165 dr. 135 dr. 170 dr …”; “Thracian woman Thracian woman Thracian man …”; “[1] AIO follows OR in initially …”"
+    },
+    {
+      "url": "https://www.atticinscriptions.com/inscription/IGI3/476",
+      "title": "Attic Inscriptions Online: IGI3 476 Erechtheion building accounts, 408/7 BC",
+      "locator": "Paragraph beginning “[1] the one …”"
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/population-and-economy-in-classical-athens/population-size-2-noncitizens/5B4418529EDF6E9DC300F43190ECDF6E",
+      "title": "Cambridge University Press: Population Size 2: Non-Citizens (Chapter 4) - Population and Economy in Classical Athens",
+      "locator": "Paragraph beginning “The number of non-citizens – metics …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece",
+      "title": "Wikipedia (en): Slavery in ancient Greece",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7232, 37.9756],
+      "name": {
+        "de": "Agora, Athen",
+        "en": "Agora, Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:enslaved-people-in-greece",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine Frau aus Thrakien, 165 Drachmen. Ein Mann aus Syrien, 301. Ein Kind aus Karien, 174. Ein kleines Kind aus Karien, 72. So steht es auf einem Stein, zwischen Kupferkesseln und Ernten auf dem Halm. Verkauft wird, was denen gehörte, die im Skandal um die Hermen verurteilt wurden. Namen haben die meisten Menschen auf der Liste nicht. Ein Handwerker verdient etwa eine Drachme am Tag. In Athen leben Zehntausende Versklavte: in Küchen, Werkstätten, auf Feldern und in den Bergwerken. Kaum ein Haus kommt ohne sie aus.",
+        "en": "A woman from Thrace, 165 drachmas. A man from Syria, 301. A child from Caria, 174. A little child from Caria, 72. So it stands on a stone, between copper pots and crops in the field. What is being sold belonged to those condemned in the scandal over the herms. Most of the people on the list have no names. A craftsman earns about one drachma a day. In Athens tens of thousands of enslaved people live: in kitchens, workshops, on the fields and in the mines. Hardly a house does without them."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "NAMA Cheval & esclave éthiopien.jpg",
+        "caption": {
+          "de": "Ein junger Stallknecht bändigt ein Pferd. Er war wohl versklavt",
+          "en": "A young groom calms a horse. He was probably enslaved"
+        },
+        "credit": "Unknown",
+        "license": "CC BY 2.5"
+      },
+      {
+        "type": "image",
+        "commons": "Mines 1.jpg",
+        "caption": {
+          "de": "Menschen graben in einer Grube, Tontafel aus Korinth",
+          "en": "People digging in a pit, clay plaque from Corinth"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

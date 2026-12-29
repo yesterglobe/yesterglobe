@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:ionian-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Ionier erheben sich",
+    "en": "The Ionians rise up"
+  },
+  "summary": {
+    "de": "Griechische Städte in Kleinasien wollen die Perser loswerden. Athen schickt zwanzig Schiffe.",
+    "en": "Greek cities in Asia Minor want to be rid of the Persians. Athens sends twenty ships."
+  },
+  "time": {
+    "start": "-0498",
+    "end": "-0492"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q208261",
+    "wikipedia": {
+      "en": "Ionian Revolt",
+      "de": "Ionischer Aufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#5.97",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "5.97–5.105"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ionian_Revolt",
+      "title": "Wikipedia (en): Ionian Revolt",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.0403, 38.4883],
+      "name": {
+        "de": "Sardes",
+        "en": "Sardis"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:ionians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit fünfzig Jahren gehören die Städte an der Küste zum Perserreich. Milet jagt nun seinen Tyrannen fort, andere folgen. Zusammen mit Athenern ziehen die Ionier nach Sardes, wo der Statthalter sitzt. Ein Soldat zündet ein Haus mit Schilfdach an, und die ganze Stadt brennt, auch ein Tempel. Dann fahren die Athener heim und helfen nicht mehr. Herodot nennt ihre Schiffe den Anfang des Unglücks. König Dareios soll sich nun jeden Tag dreimal sagen lassen: Herr, denk an die Athener.",
+        "en": "For fifty years the cities on the coast have belonged to the Persian empire. Now Miletus drives out its tyrant, and others follow. Together with Athenians the Ionians march to Sardis, seat of the governor. A soldier sets a house with a reed roof on fire, and the whole city burns, a temple too. Then the Athenians sail home and help no more. Herodotus calls their ships the beginning of evils. King Darius is said to have himself told three times a day from now on: Master, remember the Athenians."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sardis acropolis.jpg",
+        "caption": {
+          "de": "Der Burgberg von Sardes. Ihn konnten die Griechen nicht nehmen",
+          "en": "The castle hill of Sardis. The Greeks could not take it"
+        },
+        "credit": "Klaus-Peter Simon",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:siege-of-tyre",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Ein Damm zur Insel Tyros",
+    "en": "A causeway to the island of Tyre"
+  },
+  "summary": {
+    "de": "Die Stadt liegt im Meer. Alexander baut sieben Monate lang eine Straße zu ihr und bestraft sie furchtbar.",
+    "en": "The city lies in the sea. For seven months Alexander builds a road to it, and punishes it terribly."
+  },
+  "time": {
+    "start": "-0331-01~",
+    "end": "-0331-07~"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q815233",
+    "wikipedia": {
+      "en": "Siege of Tyre (332 BC)",
+      "de": "Belagerung von Tyros (332 v. Chr.)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#17.40.4",
+      "title": "Diodorus Siculus, Library 8-40 (ToposText)",
+      "locator": "17.40.4–17.46.4"
+    },
+    {
+      "url": "https://topostext.org/work/205#2.18.1",
+      "title": "Arrian, Anabasis of Alexander (ToposText)",
+      "locator": "2.18.1–2.24.1"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
+      "title": "Wikipedia (en): Siege of Tyre (332 BC)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [35.194, 33.27],
+      "name": {
+        "de": "Tyros, heute Sur im Libanon",
+        "en": "Tyre, today Sur in Lebanon"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:macedon",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "defender"
+      },
+      {
+        "actor": "people:tyrians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Ob du stärker sein willst als Poseidon, rufen die Tyrer vom Schiff aus. Alexander lässt die alte Stadt am Ufer abreißen und die Steine ins Meer werfen. Tausende aus den Dörfern müssen schleppen. Ein Brandschiff zerstört die Türme, er baut neue. Nach sieben Monaten brechen Rammen auf Schiffen die Mauer. Rund siebentausend Menschen sterben beim Kampf in den Gassen, zweitausend Männer lässt er am Strand kreuzigen, die übrigen verkaufen. Der Damm liegt heute noch da, und Tyros ist keine Insel mehr.",
+        "en": "Do you want to be stronger than Poseidon, the Tyrians call from their ships. Alexander has the old city on the shore torn down and the stones thrown into the sea. Thousands from the villages must carry. A fire ship destroys the towers, he builds new ones. After seven months rams on ships break the wall. About seven thousand people die fighting in the lanes, two thousand men he has crucified on the beach, the rest sold. The causeway is still there today, and Tyre is no longer an island."
+      },
+      "note": {
+        "de": "Zahlen nach Diodor. Arrian nennt etwa 8000 Tote und 30.000 Verkaufte.",
+        "en": "Figures from Diodorus. Arrian gives about 8,000 dead and 30,000 sold."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tyre-aerial-photo-by-France-Military-1934.jpg",
+        "caption": {
+          "de": "Tyros aus der Luft, vor 1934. Am Damm hat das Meer Sand angeschwemmt",
+          "en": "Tyre from the air, before 1934. The sea has washed up sand along the causeway"
+        },
+        "credit": "French Air Force",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

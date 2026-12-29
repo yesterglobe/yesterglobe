@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:siege-of-rhodes",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Rhodos hält ein Jahr lang stand",
+    "en": "Rhodes holds out for a year"
+  },
+  "summary": {
+    "de": "Demetrios greift mit einem rollenden Turm an. Die Stadt bewaffnet ihre Sklaven und verspricht Freiheit.",
+    "en": "Demetrius attacks with a rolling tower. The city arms its slaves and promises them freedom."
+  },
+  "time": {
+    "start": "-0304",
+    "end": "-0303"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q648993",
+    "wikipedia": {
+      "en": "Siege of Rhodes (305–304 BC)",
+      "de": "Belagerung von Rhodos (305–304 v. Chr.)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#20.84.1",
+      "title": "Diodorus Siculus, Library 8-40 (ToposText)",
+      "locator": "20.84.1–20.84.4, 20.91.1–20.91.8, 20.96.1, 20.100.1"
+    },
+    {
+      "url": "https://topostext.org/work/177#21.1",
+      "title": "Plutarch, Life of Demetrius (ToposText)",
+      "locator": "21.1–22.4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305–304_BC)",
+      "title": "Wikipedia (en): Siege of Rhodes (305–304 BC)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.228, 36.445],
+      "name": {
+        "de": "Rhodos",
+        "en": "Rhodes"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:rhodes",
+        "role": "defender"
+      },
+      {
+        "actor": "state:ptolemaic-kingdom",
+        "role": "defender"
+      },
+      {
+        "actor": "state:macedon",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rhodos lebt vom Handel und will mit allen Freund sein. Das duldet Demetrios nicht, der Städtebelagerer. Er baut einen Turm auf Rädern, hoch wie ein Haus mit neun Stockwerken, aus jedem fliegen Geschosse. Die Rhodier bitten vergeblich um Frieden, dann rücken sie zusammen. Reiche geben Geld, tapferen Sklaven versprechen sie Freiheit und Bürgerrecht. Aus Ägypten kommt Korn. Nach einem Jahr zieht Demetrios ab. Aus dem Verkauf seiner Maschinen bezahlt die Stadt eine Statue: den Koloss.",
+        "en": "Rhodes lives from trade and wants to be friends with everyone. Demetrius, the besieger of cities, will not have it. He builds a tower on wheels, as high as a house of nine storeys, from each of them missiles fly. The Rhodians ask for peace in vain, then they close ranks. The rich give money, brave slaves are promised freedom and citizenship. Grain comes from Egypt. After a year Demetrius withdraws. By selling his machines the city pays for a statue: the Colossus."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Attack of Rhodes.jpg",
+        "caption": {
+          "de": "Der rollende Turm vor Rhodos, wie man ihn sich im 19. Jahrhundert vorstellte",
+          "en": "The rolling tower outside Rhodes as people imagined it in the 19th century"
+        },
+        "credit": "Edmund Ollier",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:pheidippides-runs-to-sparta",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Pheidippides läuft von Athen nach Sparta",
+    "en": "Pheidippides runs from Athens to Sparta"
+  },
+  "summary": {
+    "de": "Rund 240 Kilometer in zwei Tagen, um Hilfe zu holen. Sparta sagt ja, aber erst nach dem Vollmond.",
+    "en": "About 240 kilometres in two days to fetch help. Sparta says yes, but only after the full moon."
+  },
+  "time": {
+    "start": "-0489-09~",
+    "end": "-0489-09~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#6.105",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "6.105–6.106"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pheidippides",
+      "title": "Wikipedia (en): Pheidippides",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:athens",
+      "means": "person",
+      "path": [
+        {
+          "t": "-0489-09-03T04:00Z",
+          "at": [23.725, 37.975],
+          "place": "Athen",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/22#6.105",
+              "title": "Herodotus, Histories (ToposText)",
+              "locator": "6.105–6.106"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0489-09-03T09:00Z",
+          "at": [22.993, 37.91],
+          "place": "Isthmos von Korinth",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0489-09-04T03:00Z",
+          "at": [22.53, 37.45],
+          "place": "Berg Parthenion",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/22#6.105",
+              "title": "Herodotus, Histories (ToposText)",
+              "locator": "6.105–6.106"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0489-09-04T07:00Z",
+          "at": [22.418, 37.455],
+          "place": "Tegea",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/22#6.105",
+              "title": "Herodotus, Histories (ToposText)",
+              "locator": "6.105–6.106"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0489-09-04T17:00Z",
+          "at": [22.424, 37.082],
+          "place": "Sparta",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/22#6.105",
+              "title": "Herodotus, Histories (ToposText)",
+              "locator": "6.105–6.106"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "greece:marathon"
+      }
+    ]
+  }
+}

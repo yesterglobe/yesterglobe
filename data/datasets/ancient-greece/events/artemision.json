@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:artemision",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Seeschlacht am Kap Artemision",
+    "en": "Sea battle off Cape Artemisium"
+  },
+  "summary": {
+    "de": "Drei Tage lang kämpfen Flotten, während der Pass fällt. Stürme versenken Hunderte persische Schiffe.",
+    "en": "For three days fleets fight while the pass falls. Storms sink hundreds of Persian ships."
+  },
+  "time": "-0479-08~",
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q747679",
+    "wikipedia": {
+      "en": "Battle of Artemisium",
+      "de": "Schlacht bei Artemision"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#8.15",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "8.15–8.22"
+    },
+    {
+      "url": "https://www.livius.org/articles/battle/artemisium",
+      "title": "Livius: Artemisium (480 BCE) – Livius.org",
+      "locator": "Paragraph beginning “The Greeks now attempted to stop …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Artemisium",
+      "title": "Wikipedia (en): Battle of Artemisium",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.24, 39.05],
+      "name": {
+        "de": "Kap Artemision, Euböa",
+        "en": "Cape Artemisium, Euboea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "defender"
+      },
+      {
+        "actor": "people:greeks",
+        "role": "defender"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Damit die Perser den Pass nicht vom Meer umgehen, liegt die griechische Flotte am Nordende von Euböa. Schon vorher hat ein Sturm viele persische Schiffe an die Felsen geworfen. Drei Tage lang rammen die Trieren einander, und keiner gewinnt. Dann kommt die Nachricht vom Ende des Leonidas, und die Griechen ziehen sich nach Süden zurück. Sie haben gelernt, dass sie es mit den Persern aufnehmen können. Unterwegs lässt Themistokles Botschaften in Felsen ritzen: Ionier, lauft zu uns über.",
+        "en": "So that the Persians do not get round the pass by sea, the Greek fleet lies at the northern end of Euboea. A storm has already thrown many Persian ships onto the rocks. For three days the triremes ram each other, and nobody wins. Then news comes of the end of Leonidas, and the Greeks withdraw to the south. They have learned that they can stand up to the Persians. On the way Themistocles has messages cut into the rocks: Ionians, come over to us."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Beach at Cape Artemisium. Magnesia in the distance.jpg",
+        "caption": {
+          "de": "Der Strand von Artemision, gegenüber die Küste, an der die persische Flotte lag",
+          "en": "The beach of Artemisium, with the coast opposite where the Persian fleet lay"
+        },
+        "credit": "Marco Prins",
+        "license": "CC0"
+      }
+    ]
+  }
+}

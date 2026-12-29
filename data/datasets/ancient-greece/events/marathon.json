@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:marathon",
+  "kind": "event.battle",
+  "title": {
+    "de": "Die Schlacht bei Marathon",
+    "en": "The Battle of Marathon"
+  },
+  "summary": {
+    "de": "Athen schlägt ein persisches Heer am Strand. Die Geschichte vom sterbenden Läufer kommt erst später dazu.",
+    "en": "Athens beats a Persian army on the beach. The story of the dying runner is only added later."
+  },
+  "time": "-0489-09~",
+  "salience": 5,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q31900",
+    "wikipedia": {
+      "en": "Battle of Marathon",
+      "de": "Schlacht bei Marathon"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#6.102",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "6.102–6.117"
+    },
+    {
+      "url": "https://www.livius.org/articles/battle/marathon-490-bce",
+      "title": "Livius: Marathon (490 BCE) – Livius.org",
+      "locator": "Paragraphs beginning “Immediately, the Athenians sent out a …”; “The well-known romantic story about the …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Marathon",
+      "title": "Wikipedia (en): Battle of Marathon",
+      "locator": "Marathon run"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.9786, 38.1183],
+      "name": {
+        "de": "Marathon, bei Athen",
+        "en": "Marathon, near Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:plataeans",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Perser landen mit Schiffen, um Athen zu bestrafen. Mit ihnen kommt der alte Tyrann Hippias, der wieder herrschen will. Der Läufer Pheidippides rennt bis Sparta, zwei Tage, doch die Spartaner feiern erst noch ein Fest. So stehen nur Athener und tausend Leute aus Plataiai da. Sie rennen auf die Feinde zu und schlagen sie an beiden Flügeln. 192 Athener sterben, ihr Grabhügel steht noch. Herodot zählt 6400 tote Perser. Dass ein Bote nach Athen lief und tot umfiel, erzählt er nicht. Der Marathonlauf stammt von 1896.",
+        "en": "The Persians land with ships to punish Athens. With them comes the old tyrant Hippias, who wants to rule again. The runner Pheidippides runs to Sparta, in two days, but the Spartans first have a festival to finish. So only Athenians and a thousand people from Plataea stand there. They run at the enemy and beat them on both wings. 192 Athenians die, and their burial mound still stands. Herodotus counts 6,400 dead Persians. That a messenger ran to Athens and fell down dead he does not tell. The marathon race dates from 1896."
+      },
+      "note": {
+        "de": "Nach dem Mondkalender war es August oder September 490 v. Chr.",
+        "en": "By the lunar calendar it was August or September 490 BCE."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Marathon Tomb of the Athenians 2.jpg",
+        "caption": {
+          "de": "Der Grabhügel der 192 Athener",
+          "en": "The burial mound of the 192 Athenians"
+        },
+        "credit": "Tomisti",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Plain of Marathon with Pine Forest and Wetlands, May 2015 - panoramio.jpg",
+        "caption": {
+          "de": "Die Ebene von Marathon heute",
+          "en": "The plain of Marathon today"
+        },
+        "credit": "annysuomo",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

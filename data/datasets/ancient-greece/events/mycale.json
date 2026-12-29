@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:mycale",
+  "kind": "event.battle",
+  "title": {
+    "de": "Der Sieg bei Mykale",
+    "en": "Victory at Mycale"
+  },
+  "summary": {
+    "de": "Auf der anderen Seite des Meeres verbrennen Griechen die persische Flotte. Die Städte Ioniens werden frei.",
+    "en": "On the other side of the sea Greeks burn the Persian fleet. The cities of Ionia become free."
+  },
+  "time": "-0478-08~",
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q503982",
+    "wikipedia": {
+      "en": "Battle of Mycale",
+      "de": "Schlacht von Mykale"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#9.96",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "9.96–9.106"
+    },
+    {
+      "url": "https://www.livius.org/articles/battle/mycale-479-bce",
+      "title": "Livius: Mycale (479 BCE) – Livius.org",
+      "locator": "Paragraph beginning “Mycale: promontory in western Turkey, famous …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Mycale",
+      "title": "Wikipedia (en): Battle of Mycale",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [27.14, 37.67],
+      "name": {
+        "de": "Mykale, bei Samos",
+        "en": "Mycale, near Samos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:sparta",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:ionians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:achaemenid-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die persischen Schiffe liegen am Strand unter dem Berg Mykale, geschützt von einem Zaun aus Holz und Schilden. Die Griechen landen und stürmen das Lager. Mitten im Kampf wechseln Ionier, die den Persern dienen müssen, die Seite. Am Abend brennen alle Schiffe. Es soll am selben Tag gewesen sein wie die Schlacht von Plataiai. Nun fragen sich die Sieger: Wer schützt die Städte hier, wenn wir heimfahren? Sparta will die Leute umsiedeln. Athen will bleiben. Daraus wird bald ein Bündnis und später ein Reich.",
+        "en": "The Persian ships lie on the beach below Mount Mycale, protected by a fence of wood and shields. The Greeks land and storm the camp. In the middle of the fight Ionians who have to serve the Persians change sides. By evening all the ships are burning. It is said to have been the same day as the battle of Plataea. Now the victors ask themselves: who will protect the cities here when we sail home? Sparta wants to resettle the people. Athens wants to stay. This soon becomes an alliance and later an empire."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Priene 3.jpg",
+        "caption": {
+          "de": "Die Ruinen von Priene am Hang der Mykale",
+          "en": "The ruins of Priene on the slope of Mycale"
+        },
+        "credit": "O.Mustafin",
+        "license": "CC0"
+      }
+    ]
+  }
+}

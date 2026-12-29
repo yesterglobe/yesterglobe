@@ -4,9 +4,10 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Ancient Greece, and Oceania**: for Europe before Rome there are only milestones and imported events, and for
-      Oceania it is the same in all times. Europe since the end of Rome is done, and so are the Americas, Africa and
-      Asia from the beginning until today
+- [ ] **Oceania**: there are only milestones and imported events, in all times. Ancient Greece is done, and so are Rome,
+      Europe since the end of Rome, the Americas, Africa and Asia from the beginning until today
+- [ ] **Europe before the Greeks and beside them**: Stonehenge is missing, and Celts and Etruscans appear only where Greeks
+      and Romans meet them
 - [ ] **Borders of Africa**: before 1884 most states have no borders on the map, because no free source has drawn them.
       Since then the days of independence are exact, but the source leaves gaps: the Congo from 1885 to 1889, Western
       Sahara since 1976, the Italian part of Somalia after 1950. Whoever knows a free map can help most here
@@ -20,7 +21,7 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Better sources for our own events**: since December 2026 all 4,140 name at least one source besides Wikipedia.
+- [ ] **Better sources for our own events**: since December 2026 all 4,307 name at least one source besides Wikipedia.
       Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 

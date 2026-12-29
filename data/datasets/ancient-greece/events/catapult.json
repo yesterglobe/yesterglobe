@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:catapult",
+  "kind": "event.science.technology",
+  "title": {
+    "de": "Das Katapult wird erfunden",
+    "en": "The catapult is invented"
+  },
+  "summary": {
+    "de": "Dionysios von Syrakus holt die besten Handwerker und setzt sich zu ihnen an den Tisch.",
+    "en": "Dionysius of Syracuse brings in the best craftsmen and sits down at the table with them."
+  },
+  "time": "-0398~",
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#14.18.4",
+      "title": "Diodorus Siculus, Library 8-40 (ToposText)",
+      "locator": "14.18.4–14.18.8, 14.42.1, 14.50.4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gastraphetes",
+      "title": "Wikipedia (en): Gastraphetes",
+      "locator": "Date"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.29, 37.06],
+      "name": {
+        "de": "Syrakus",
+        "en": "Syracuse"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syracuse",
+        "role": "participant"
+      },
+      {
+        "actor": "state:carthage",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Tyrann will Karthago von der Insel jagen. Er zahlt hohe Löhne, verteilt Preise und lädt die eifrigsten Arbeiter zum Essen ein. Sechzigtausend Mann ziehen in zwanzig Tagen eine Mauer hoch. In den Werkstätten entsteht etwas Neues: ein Bogen, den kein Mensch mehr spannen könnte, auf einem Gestell mit Winde. Als er zum ersten Mal Pfeile auf Schiffe schießt, erschrecken alle. Bald steht das Katapult vor jeder belagerten Stadt. Ein König von Sparta soll gerufen haben: Nun ist es aus mit der Tapferkeit.",
+        "en": "The tyrant wants to drive Carthage off the island. He pays high wages, hands out prizes and invites the keenest workers to dinner. Sixty thousand men raise a wall in twenty days. In the workshops something new is made: a bow that no human could draw any more, on a frame with a winch. When it shoots arrows at ships for the first time everyone is shocked. Soon the catapult stands before every city under siege. A king of Sparta is said to have cried: this is the end of courage."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "A reconstruction of a gastraphetes, Kotsanas Museum of Ancient Greek Technology, Athens.jpg",
+        "caption": {
+          "de": "Nachbau eines Gastraphetes, der ersten Armbrust der Griechen",
+          "en": "Reconstruction of a gastraphetes, the first crossbow of the Greeks"
+        },
+        "credit": "Denexeitelos",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

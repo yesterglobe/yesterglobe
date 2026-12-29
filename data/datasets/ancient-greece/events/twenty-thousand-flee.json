@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:twenty-thousand-flee",
+  "kind": "event.society",
+  "title": {
+    "de": "Zwanzigtausend Versklavte laufen davon",
+    "en": "Twenty thousand enslaved people run away"
+  },
+  "summary": {
+    "de": "Sparta besetzt eine Festung nahe Athen. Für die Menschen in Küchen und Bergwerken ist das eine Chance.",
+    "en": "Sparta occupies a fort near Athens. For the people in kitchens and mines it is a chance."
+  },
+  "time": {
+    "start": "-0412~",
+    "end": "-0403"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#7.18",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "7.18–7.28"
+    },
+    {
+      "url": "https://topostext.org/work/52#6.91",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "6.91"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/peloponnesian-war/decelean-war",
+      "title": "Livius: Decelean War – Livius.org",
+      "locator": "Paragraph beginning “Decelean War – Livius.org Skip to …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.783, 38.133],
+      "name": {
+        "de": "Dekeleia, bei Athen",
+        "en": "Decelea, near Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:enslaved-people-in-greece",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:sparta",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:athens",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Früher kamen die Spartaner nur im Sommer. Nun bleiben sie das ganze Jahr, zwanzig Kilometer vor der Stadt, auf Rat des übergelaufenen Alkibiades. Mehr als zwanzigtausend Versklavte fliehen, schreibt Thukydides, viele davon Handwerker. Ob sie frei werden, sagt er nicht. Wahrscheinlich verkauft man viele einfach weiter. In den Silberminen wird es still, und Athen muss Statuen einschmelzen, um Münzen zu haben. Es ist die größte Flucht, von der wir aus dem alten Griechenland wissen.",
+        "en": "Earlier the Spartans came only in summer. Now they stay all year, twenty kilometres from the city, on the advice of Alcibiades, who has changed sides. More than twenty thousand enslaved people flee, writes Thucydides, many of them craftsmen. Whether they become free he does not say. Probably many are simply sold on. In the silver mines it grows quiet, and Athens has to melt down statues to have coins. It is the largest escape that we know of from ancient Greece."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Το θέατρο του Θορικού στο Λαύριο.jpg",
+        "caption": {
+          "de": "Thorikos im Gebiet der Silberminen, aus denen viele flohen",
+          "en": "Thorikos in the area of the silver mines from which many fled"
+        },
+        "credit": "Kostas Vassis",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

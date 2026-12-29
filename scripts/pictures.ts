@@ -72,6 +72,13 @@ const SOHO: Scene = {
   pitch: 52,
   bearing: -28,
 };
+/** The first summer of the war between Athens and Sparta, 431 BCE. There is a year 0, so it is year -430. */
+const GREECE: Scene = {
+  t: fromCivil(-430, 7, 1),
+  span: 2000,
+  center: [23.9, 38.1],
+  zoom: 5.5,
+};
 const ROME: Scene = { t: fromCivil(117, 7, 1), center: [18, 34], zoom: 3.1 };
 const POLAND: Scene = {
   t: fromCivil(1939, 9, 14),
@@ -351,6 +358,11 @@ const BERLIN: Scene = {
 const WORLD: Scene = { t: fromCivil(117, 7, 1), center: [38, 30], zoom: 2.5 };
 
 const STORIES = {
+  'greece-ancient-greece': {
+    scene: GREECE,
+    de: ['Das antike Griechenland', 'Von den Palästen bis Platon'],
+    en: ['Ancient Greece', 'From the palaces to Plato'],
+  },
   'rome-rise-and-fall': {
     scene: ROME,
     de: ['Rom, vom Dorf zum Weltreich', '753 v. Chr. bis 476'],
@@ -595,6 +607,11 @@ function cards(): Map<string, Card> {
     scene: ROME,
     title: l === 'de' ? 'Erzählte Geschichte' : 'History told on a map',
     line: l === 'de' ? 'Zum Ansehen, Anhören und Lesen' : 'To watch, hear and read',
+  }));
+  both('topic-ancient-greece', (l) => ({
+    scene: GREECE,
+    title: l === 'de' ? 'Das antike Griechenland' : 'Ancient Greece',
+    line: l === 'de' ? 'Athen, Sparta, Alexander' : 'Athens, Sparta, Alexander',
   }));
   both('topic-rome', (l) => ({
     scene: ROME,

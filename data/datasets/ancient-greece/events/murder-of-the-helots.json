@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:murder-of-the-helots",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Sparta ermordet zweitausend Heloten",
+    "en": "Sparta murders two thousand helots"
+  },
+  "summary": {
+    "de": "Wer im Krieg tapfer war, soll frei werden. Es ist eine Falle.",
+    "en": "Whoever was brave in the war shall be free. It is a trap."
+  },
+  "time": "-0423~",
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#4.80",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "4.80"
+    },
+    {
+      "url": "https://topostext.org/work/157#28.4",
+      "title": "Plutarch, Life of Lycurgus (ToposText)",
+      "locator": "28.4"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/helot",
+      "title": "Livius: Helot – Livius.org",
+      "locator": "Paragraph beginning “Helots: class of unfree peasants in …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Helots",
+      "title": "Wikipedia (en): Helots",
+      "locator": "Relationship to Spartans"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.4237, 37.0821],
+      "name": {
+        "de": "Sparta",
+        "en": "Sparta"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sparta",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:helots",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sparta fordert seine Unfreien auf, die Besten zu nennen, zum Dank für ihren Einsatz im Krieg. Zweitausend werden ausgewählt. Sie setzen Kränze auf und ziehen glücklich um die Tempel, denn nun sind sie frei. Bald darauf sind sie verschwunden. Niemand hat je erfahren, wie jeder von ihnen starb, schreibt Thukydides. Die Herren hatten geprüft, wer genug Mut für einen Aufstand hat. Es ist ein Massenmord aus Angst: Auf jeden Spartaner kommen viele Heloten, und jedes Jahr erklärt die Stadt ihnen den Krieg.",
+        "en": "Sparta asks its unfree people to name the best among them, as thanks for their service in the war. Two thousand are chosen. They put on wreaths and walk happily around the temples, for now they are free. Soon afterwards they have disappeared. Nobody ever learned how each of them died, writes Thucydides. The masters had tested who had enough courage for a revolt. It is mass murder out of fear: for every Spartan there are many helots, and every year the city declares war on them."
+      },
+      "note": {
+        "de": "Nur Thukydides berichtet davon, ohne genaues Jahr. Einige Fachleute zweifeln, die meisten glauben ihm.",
+        "en": "Only Thucydides reports it, without an exact year. Some experts doubt it, most believe him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ancient Sparta theatre overview (3).jpg",
+        "caption": {
+          "de": "Vom alten Sparta ist wenig geblieben, hinten die heutige Stadt",
+          "en": "Little is left of ancient Sparta, the modern city behind it"
+        },
+        "credit": "Peulle",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}
