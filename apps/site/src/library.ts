@@ -33,6 +33,8 @@ export class Library {
   readonly manifest: Manifest;
   readonly borders: Borders | null;
   readonly entries = new Map<string, Entry>();
+  /** How many records each dataset has. Counted once, because it means reading all of them. */
+  readonly sizes = new Map<string, number>();
   /** Curated datasets by id, each in the order of time. */
   readonly topics = new Map<string, Entry[]>();
   /** What we tell ourselves about a year, the most important first. */
@@ -49,9 +51,11 @@ export class Library {
     const [sea, lakes] = [this.#rings('basemap-ocean-low'), this.#rings('basemap-lakes')];
     this.#maps = this.borders && sea ? new Cartographer(this.borders, sea, lakes ?? []) : null;
     for (const dataset of this.manifest.datasets) {
+      const documents = store.documents(dataset.id);
+      this.sizes.set(dataset.id, documents.length);
       if (dataset.origin !== 'curated') continue;
       const entries: Entry[] = [];
-      for (const { id } of store.documents(dataset.id)) {
+      for (const { id } of documents) {
         const detail = store.record(id);
         if (!detail) continue;
         const entry = { id, detail, path: pathOf(detail), thin: words(detail) < ENOUGH_WORDS };

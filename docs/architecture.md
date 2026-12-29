@@ -82,6 +82,11 @@ so a visitor's browser never contacts a third party. In production the same proc
 see [Hosting](hosting.md). Files that everybody asks for stay in memory, up to 64 MB, so a rush of visitors
 is no work for the disk.
 
+This one process does one thing at a time. A story with seventy maps or the sitemap with its thousands of
+pages would hold up everybody else, so such works are done in parts, and other requests come in between:
+`othersFirst` in [`apps/site/src/turns.ts`](../apps/site/src/turns.ts). Anything that takes longer than a few
+hundredths of a second on a page belongs there too.
+
 | Address                               | Answers     | What                                                     |
 | ------------------------------------- | ----------- | -------------------------------------------------------- |
 | `/`, `/de/…`, `/en/…`                 | `apps/site` | Start page, stories, events, years, topics, data, guides |

@@ -88,7 +88,7 @@ type Dataset = Library['manifest']['datasets'][number];
 /** What of a dataset can be downloaded, by its ending. */
 function downloads(library: Library, dataset: Dataset, locale: Locale) {
   const w = WORDS[locale];
-  if (library.store.documents(dataset.id).length > 0)
+  if ((library.sizes.get(dataset.id) ?? 0) > 0)
     return [
       { name: w.json, href: `/v1/datasets/${dataset.id}.json`, type: 'application/json' },
       { name: w.geojson, href: `/v1/datasets/${dataset.id}.geojson`, type: 'application/geo+json' },
@@ -144,7 +144,7 @@ export function datasetPage(library: Library, id: string, locale: Locale): Page 
   const t = TEXT[locale];
   const w = WORDS[locale];
   const title = tr(dataset.title, locale);
-  const count = library.store.documents(id).length;
+  const count = library.sizes.get(id) ?? 0;
   const files = downloads(library, dataset, locale);
   const facts: [string, string][] = [
     [w.period, formatSpan(parseSpan(dataset.scope.time as SpanInput), locale)],
@@ -200,7 +200,7 @@ export function dataPage(library: Library, locale: Locale): Page {
     datasets
       .filter((d) => d.origin === origin)
       .map((d) => {
-        const count = library.store.documents(d.id).length;
+        const count = library.sizes.get(d.id) ?? 0;
         const facts = [
           formatSpan(parseSpan(d.scope.time as SpanInput), locale),
           ...(count > 0 ? [w.records(count)] : []),

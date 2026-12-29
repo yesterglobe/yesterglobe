@@ -1,6 +1,15 @@
 import type { Instant, Locale } from '@atlas/chronology';
 import type { LonLat } from '@atlas/format';
 import type { Borders, Holding } from '@atlas/store';
+import {
+  angleFrom,
+  type Circle,
+  circleAround,
+  circleAroundAll,
+  EARTH_KM,
+  RAD,
+  roundFrom,
+} from './circle.ts';
 import { escapeHtml, slug } from './markdown.ts';
 
 /**
@@ -8,13 +17,22 @@ import { escapeHtml, slug } from './markdown.ts';
  * They are drawn in tenths of a pixel, so that all numbers are short and whole.
  */
 export const UNIT = 10;
-const EARTH_KM = 6371;
-const RAD = Math.PI / 180;
+/** Shapes are cut so many pixels outside of the sheet, where nobody sees the cut. */
+const MARGIN = 6;
 
 export type Point = [x: number, y: number];
 type Project = (lon: number, lat: number) => Point;
 /** A border on the sheet, by its number. A negative one runs backwards. */
 type Lines = (ref: number) => Point[];
+
+/** An outline of water, with everything about it that is the same on every map. */
+interface Shore {
+  ring: LonLat[];
+  circle: Circle;
+  /** The ring in short pieces. Most of them lie beside a sheet, and then nobody needs their points. */
+  pieces: { points: LonLat[]; circle: Circle }[];
+  dateLine: LonLat[][];
+}
 
 export interface MapExtras {
   /** What the map is about. */
@@ -32,6 +50,10 @@ interface Sheet {
   /** The point that this projection sends to infinity. */
   pole: LonLat | null;
   far: (lon: number, lat: number) => boolean;
+  /** Whether nothing in this circle can be on the sheet. Says no when in doubt. */
+  beside: (circle: Circle) => boolean;
+  /** The angle from the middle of the sheet. Beyond a right angle is the other side of the globe. */
+  angle: (circle: Circle) => number;
   labels: { size: number; large: number; most: number };
 }
 
@@ -53,13 +75,16 @@ export const MAP_STYLE = `
 
 export class Cartographer {
   readonly #borders: Borders;
-  readonly #sea: LonLat[][];
-  readonly #lakes: LonLat[][];
+  readonly #sea: Shore[];
+  readonly #lakes: Shore[];
+  /** Made when a map first needs them. Every later map leaves out more, and faster. */
+  readonly #arcCircles = new Map<number, Circle>();
+  readonly #partCircles = new Map<number, Circle>();
 
   constructor(borders: Borders, sea: LonLat[][], lakes: LonLat[][] = []) {
     this.#borders = borders;
-    this.#sea = sea.map(refine);
-    this.#lakes = lakes;
+    this.#sea = sea.map(refine).map(shore);
+    this.#lakes = lakes.map(shore);
   }
 
   world(t: Instant, locale: Locale, label: string): string {
@@ -76,6 +101,8 @@ export class Cartographer {
       },
       pole: null,
       far: () => false,
+      beside: () => false,
+      angle: () => 0,
       labels: { size: 11.5, large: 26, most: 70 },
     };
     return this.#draw(sheet, t, locale, label, {});
@@ -93,6 +120,8 @@ export class Cartographer {
     const [width, height] = [960, 540];
     const scale = width / 2 / reach;
     const project = stereographic(centre);
+    const angle = angleFrom(centre);
+    const round = roundFrom(centre);
     const sheet: Sheet = {
       width,
       height,
@@ -103,6 +132,19 @@ export class Cartographer {
       pole: [centre[0] > 0 ? centre[0] - 180 : centre[0] + 180, -centre[1]],
       // Behind the horizon everything turns inside out.
       far: (lon, lat) => cosDistance(centre, [lon, lat]) < 0,
+      beside: (circle) => {
+        const seen = round(circle);
+        if (!seen) return false;
+        const [x, y, radius] = seen.map((km) => km * scale) as [number, number, number];
+        const [left, top] = [width / 2 + x, height / 2 - y];
+        return (
+          left + radius < -MARGIN ||
+          left - radius > width + MARGIN ||
+          top + radius < -MARGIN ||
+          top - radius > height + MARGIN
+        );
+      },
+      angle,
       labels: { size: 14, large: 27, most: 24 },
     };
     return this.#draw(sheet, t, locale, label, extras);
@@ -112,14 +154,19 @@ export class Cartographer {
     const { width, height, project } = sheet;
     const id = `states-${slug(label)}-${Math.round(t)}`;
     const lines = this.#lines(sheet);
-    const visible = (points: readonly LonLat[]) => points.some(([x, y]) => !sheet.far(x, y));
+    const visible = ({ ring, circle }: Shore) => {
+      const [angle, reach] = [sheet.angle(circle), circle[3]];
+      if (angle + reach < Math.PI / 2) return true;
+      return angle - reach < Math.PI / 2 && ring.some(([x, y]) => !sheet.far(x, y));
+    };
 
     const held = this.#borders.at(t);
     const states: string[] = [];
     // Precise datasets lie on top of coarse ones.
     for (const state of held.toSorted((a, b) => a.entity.priority - b.entity.priority)) {
       const shape = state.parts
-        .filter((part) => visible([this.#borders.pole(part)]))
+        .filter((part) => !sheet.far(...this.#borders.pole(part)))
+        .filter((part) => !sheet.beside(this.#partCircle(part)))
         .flatMap((part) => this.#borders.rings(part))
         .map((refs) => path(clip([...refs].flatMap(lines), width, height)))
         .join('');
@@ -130,36 +177,35 @@ export class Cartographer {
       );
     }
 
-    const outline = (ring: LonLat[], fineness: number) =>
+    const outline = ({ pieces }: Shore) =>
       path(
         // Cut first: the sea is one long line around the world, and a sheet shows little of it.
         simplify(
           clip(
-            ring.map(([lon, lat]) => project(lon, lat)),
+            pieces.flatMap(({ points, circle }) =>
+              (sheet.beside(circle) ? ends(points) : points).map(([lon, lat]) => project(lon, lat)),
+            ),
             width,
             height,
           ),
-          fineness,
+          0.35,
         ),
       );
     const coasts = this.#sea.filter(visible);
-    const seas = coasts.map((ring) => outline(ring, 0.35)).join('');
-    const lakes = this.#lakes
-      .filter(visible)
-      .map((ring) => outline(ring, 0.35))
-      .join('');
+    const seas = coasts.map(outline).join('');
+    const lakes = this.#lakes.filter(visible).map(outline).join('');
     // On the map of the world these outlines enclose the sea. Seen from the middle of a region the
     // edge of the world disappears, and they enclose the land. The sheet as one more outline swaps
     // the two, unless the far pole lies behind a coast, which turns that one inside out.
     const { pole } = sheet;
-    const swaps = pole ? coasts.filter((ring) => contains(ring, pole)).length : 0;
+    const swaps = pole ? coasts.filter(({ ring }) => contains(ring, pole)).length : 0;
     const frame = `M${-UNIT} ${-UNIT}H${(width + 1) * UNIT}V${(height + 1) * UNIT}H${-UNIT}z`;
     const sea = `${swaps % 2 === 1 ? frame : ''}${seas}`;
     // The sea ends at the date line only on paper, so its outline is painted over there.
     const within = (values: number[], size: number) =>
       Math.max(...values) > 0 && Math.min(...values) < size;
     const seam = coasts
-      .flatMap((ring) => (pole ? alongTheDateLine(ring) : []))
+      .flatMap(({ dateLine }) => (pole ? dateLine : []))
       .map((run) => run.filter(([lon, lat]) => !sheet.far(lon, lat)))
       .map((run) => run.map(([lon, lat]) => project(lon, lat)))
       .filter(
@@ -199,20 +245,41 @@ export class Cartographer {
    * The borders as lines on this sheet. Neighbours share them, so each is made once. Of a line
    * that lies beside the sheet only the ends count, and most of the world lies beside it.
    */
-  #lines({ width, height, project }: Sheet): Lines {
+  #lines({ width, height, project, beside }: Sheet): Lines {
     const drawn = new Map<number, Point[]>();
     return (ref) => {
       const id = ref < 0 ? ~ref : ref;
       let points = drawn.get(id);
       if (!points) {
         const raw = this.#borders.arc(id);
+        const last = raw.length - 2;
+        const out = last > 0 && beside(this.#arcCircle(id));
         const all: Point[] = [];
-        for (let i = 0; i < raw.length; i += 2) all.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
-        points = isBeside(all, width, height) ? ends(all) : simplify(all, 0.45);
+        for (let i = 0; i <= last; i += out ? last : 2)
+          all.push(project(raw[i] ?? 0, raw[i + 1] ?? 0));
+        points = out || isBeside(all, width, height) ? ends(all) : simplify(all, 0.45);
         drawn.set(id, points);
       }
       return ref < 0 ? points.toReversed() : points;
     };
+  }
+
+  #arcCircle(ref: number): Circle {
+    return kept(this.#arcCircles, ref < 0 ? ~ref : ref, (id) => {
+      const raw = this.#borders.arc(id);
+      const points: LonLat[] = [];
+      for (let i = 0; i < raw.length; i += 2) points.push([raw[i] ?? 0, raw[i + 1] ?? 0]);
+      return circleAround(points);
+    });
+  }
+
+  /** Around the circles of its lines. That is a little more than needed, and quickly made. */
+  #partCircle(part: number): Circle {
+    return kept(this.#partCircles, part, () =>
+      circleAroundAll(
+        this.#borders.rings(part).flatMap((refs) => [...refs].map((ref) => this.#arcCircle(ref))),
+      ),
+    );
   }
 
   /** The outline of the whole world. Outside of it is nothing, not even sea. */
@@ -297,7 +364,8 @@ export class Cartographer {
   }
 
   /** The spot farthest from the borders and from the edges, among those on the sheet. */
-  #middle(part: number, { width, height }: Sheet, lines: Lines): Point | null {
+  #middle(part: number, { width, height, beside }: Sheet, lines: Lines): Point | null {
+    if (beside(this.#partCircle(part))) return null;
     const outline = [...(this.#borders.rings(part)[0] ?? [])].flatMap((ref) =>
       simplify(lines(ref), 3),
     );
@@ -305,10 +373,13 @@ export class Cartographer {
     if (ring.length < 3) return null;
     let [best, room]: [Point | null, number] = [null, 18];
     for (let x = 20; x < width; x += 20) {
+      const edge = Math.min(x, width - x) / 3;
+      const cuts = edge > room ? crossings(ring, x) : [];
+      if (cuts.length === 0) continue;
       for (let y = 20; y < height; y += 20) {
-        const beside = Math.min(x, width - x) / 3;
-        if (beside <= room) continue;
-        const space = Math.min(distanceInside(ring, x, y), beside);
+        // Whoever has crossed the outline an odd number of times is inside.
+        if (cuts.filter((at) => at < y).length % 2 === 0) continue;
+        const space = Math.min(distance(ring, x, y, room), edge);
         if (space > room) [best, room] = [[x, y], space];
       }
     }
@@ -373,6 +444,29 @@ function cosDistance([lon0, lat0]: LonLat, [lon, lat]: LonLat): number {
   );
 }
 
+function kept<K, V>(known: Map<K, V>, key: K, make: (key: K) => V): V {
+  const found = known.get(key);
+  if (found !== undefined) return found;
+  const made = make(key);
+  known.set(key, made);
+  return made;
+}
+
+/** So many points make one piece of a coast. */
+const PIECE = 48;
+
+function shore(ring: LonLat[]): Shore {
+  const pieces = Array.from({ length: Math.ceil(ring.length / PIECE) }, (_, i) =>
+    ring.slice(i * PIECE, (i + 1) * PIECE),
+  );
+  return {
+    ring,
+    circle: circleAround(ring),
+    pieces: pieces.map((points) => ({ points, circle: circleAround(points) })),
+    dateLine: alongTheDateLine(ring),
+  };
+}
+
 /** The edge of the world map is drawn with four corners, but it is round on most sheets. */
 function refine(ring: LonLat[]): LonLat[] {
   return ring.flatMap((p, i) => {
@@ -429,7 +523,7 @@ export function simplify(points: Point[], tolerance: number): Point[] {
 }
 
 /** Whether a line lies completely on one side of the sheet, so that no part of it can be seen. */
-export function isBeside(points: Point[], width: number, height: number, margin = 6): boolean {
+export function isBeside(points: Point[], width: number, height: number, margin = MARGIN): boolean {
   return (
     points.every(([x]) => x < -margin) ||
     points.every(([x]) => x > width + margin) ||
@@ -439,11 +533,10 @@ export function isBeside(points: Point[], width: number, height: number, margin 
 }
 
 /** First and last point, where other lines go on. */
-const ends = (points: Point[]): Point[] =>
-  points.filter((_, i) => i === 0 || i === points.length - 1);
+const ends = <T>(points: T[]): T[] => points.filter((_, i) => i === 0 || i === points.length - 1);
 
 /** Sutherland and Hodgman: cuts a ring at a frame that lies a little outside of the sheet. */
-export function clip(ring: Point[], width: number, height: number, margin = 6): Point[] {
+export function clip(ring: Point[], width: number, height: number, margin = MARGIN): Point[] {
   const sides: [axis: 0 | 1, limit: number, sign: 1 | -1][] = [
     [0, -margin, 1],
     [0, width + margin, -1],
@@ -453,6 +546,7 @@ export function clip(ring: Point[], width: number, height: number, margin = 6): 
   let points = ring;
   for (const [axis, limit, sign] of sides) {
     const inside = (p: Point) => (p[axis] - limit) * sign >= 0;
+    if (points.every(inside)) continue;
     const out: Point[] = [];
     points.forEach((p, i) => {
       const before = points[(i + points.length - 1) % points.length] as Point;
@@ -477,18 +571,29 @@ function contains(ring: LonLat[], [x, y]: LonLat): boolean {
   return inside;
 }
 
-/** How far a point is from the nearest line of a ring, or 0 outside of it. */
-function distanceInside(ring: Point[], x: number, y: number): number {
-  let inside = false;
+/** Where a line from north to south meets a ring. */
+function crossings(ring: Point[], x: number): number[] {
+  const found: number[] = [];
+  let [ax, ay] = ring.at(-1) ?? [0, 0];
+  for (const [bx, by] of ring) {
+    if (ax > x !== bx > x) found.push(((by - ay) * (x - ax)) / (bx - ax) + ay);
+    [ax, ay] = [bx, by];
+  }
+  return found;
+}
+
+/** How far a point is from the nearest line of a ring, or 0 as soon as it is closer than `least`. */
+function distance(ring: Point[], x: number, y: number, least: number): number {
   let nearest = Number.POSITIVE_INFINITY;
-  ring.forEach(([bx, by], i) => {
-    const [ax, ay] = ring[(i + ring.length - 1) % ring.length] as Point;
-    if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
+  let [ax, ay] = ring.at(-1) ?? [0, 0];
+  for (const [bx, by] of ring) {
     const [dx, dy] = [bx - ax, by - ay];
     const f = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)));
     nearest = Math.min(nearest, Math.hypot(x - ax - f * dx, y - ay - f * dy));
-  });
-  return inside ? nearest : 0;
+    if (nearest < least) return 0;
+    [ax, ay] = [bx, by];
+  }
+  return nearest;
 }
 
 /** Steps instead of positions: most of them have one or two digits. */
