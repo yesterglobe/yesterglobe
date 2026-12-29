@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fromCivil, fromGregorian, type Instant, parseDate, parseSpan } from '@atlas/chronology';
+import { fromCivil, type Instant, ONGOING, parseDate, parseSpan, toCivil } from '@atlas/chronology';
 import {
   type Dataset,
   encodePack,
@@ -285,6 +285,8 @@ export async function readStates(atlas: Atlas, dataset: string) {
 async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
   const rows: TerritoryRow[] = [];
   for (const dataset of atlas.datasets) {
+    const { end } = parseSpan(dataset.scope.time);
+    const last = end ? toCivil(end.earliest).year : Infinity;
     for (const content of dataset.contents) {
       if (content.type !== 'territories') continue;
       const file = content.download
@@ -301,7 +303,9 @@ async function readRows(atlas: Atlas): Promise<TerritoryRow[]> {
       >;
       const own = features.flatMap((feature): TerritoryRow[] => {
         const row =
-          content.adapter === 'cliopatria' ? fromCliopatria(feature, years) : fromAtlas(feature);
+          content.adapter === 'cliopatria'
+            ? fromCliopatria(feature, years, last)
+            : fromAtlas(feature);
         const polygons = row ? snap(feature.geometry) : [];
         return row && polygons.length > 0 ? [{ ...row, dataset: dataset.id, polygons }] : [];
       });
@@ -406,13 +410,19 @@ function fromAtlas(feature: GeoJSON.Feature): RowHead {
     ...(p.entity.startsWith('people:') ? { people: true } : {}),
     ...(p.wikidata ? { wikidata: p.wikidata } : {}),
     from: parseDate(p.from).earliest,
-    to: p.to ? parseDate(p.to).earliest : FUTURE,
+    to: p.to ? parseDate(p.to).earliest : ONGOING,
   };
 }
-const FUTURE = fromGregorian(2100);
 
-/** Years are inclusive and count 1 BCE as -1. Names in brackets are alliances, not territories. */
-export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): RowHead | null {
+/**
+ * Years are inclusive and count 1 BCE as -1. Names in brackets are alliances, not territories.
+ * What stands in the last year of the source did not end there. It stays until we know better.
+ */
+export function fromCliopatria(
+  feature: GeoJSON.Feature,
+  years: Years = {},
+  last = Infinity,
+): RowHead | null {
   const p = feature.properties as {
     Name: string;
     FromYear: number;
@@ -426,7 +436,7 @@ export function fromCliopatria(feature: GeoJSON.Feature, years: Years = {}): Row
   };
   const astronomical = (year: number) => (year < 0 ? year + 1 : year);
   const from = begin(astronomical(p.FromYear));
-  const to = begin(astronomical(p.ToYear) + 1);
+  const to = p.ToYear >= last ? ONGOING : begin(astronomical(p.ToYear) + 1);
   if (to <= from) return null;
   return {
     entity: p.Name.toLowerCase()
@@ -479,7 +489,7 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
   for (const better of [...datasets].sort((a, b) => a.priority - b.priority)) {
     const scope = parseSpan(better.scope.time);
     const start = scope.start.earliest;
-    const end = scope.end?.latest ?? FUTURE;
+    const end = scope.end?.latest ?? ONGOING;
     if (better.priority === 0 || !result.some((r) => r.dataset === better.id)) continue;
     const box = better.scope.bbox;
     const inScope = (p: LonLat) => {

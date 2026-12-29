@@ -1,4 +1,4 @@
-import { parseSpan } from '@atlas/chronology';
+import { fromCivil, ONGOING, parseSpan } from '@atlas/chronology';
 import { describe, expect, it } from 'vitest';
 import {
   formatSpan,
@@ -40,6 +40,11 @@ describe('time on pages', () => {
   it('writes spans of years across the turn of the era', () => {
     const { start, end } = span('-0752', '0476');
     expect(formatYears(start.earliest, end?.latest ?? 0, 'de')).toBe('753\u00a0v. Chr. bis 476');
+  });
+
+  it('names no last year for what goes on', () => {
+    expect(formatYears(fromCivil(2012), ONGOING, 'de')).toBe('seit 2012');
+    expect(formatYears(fromCivil(2012), ONGOING, 'en')).toBe('since 2012');
   });
 
   it('has an address for every year and finds the way back', () => {

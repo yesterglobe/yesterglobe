@@ -1,4 +1,4 @@
-import { fromCivil } from '@atlas/chronology';
+import { fromCivil, ONGOING } from '@atlas/chronology';
 import type { Dataset } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
 import type { Polygon } from '../geo/rings.ts';
@@ -29,6 +29,11 @@ describe('borders from a source that knows only years', () => {
       from: fromCivil(1936),
       to: fromCivil(1939),
     });
+  });
+
+  it('stay after the last year of the source, because no state ended there', () => {
+    expect(fromCliopatria(state(1991, 2023), {}, 2024)?.to).toBe(fromCivil(2024));
+    expect(fromCliopatria(state(1991, 2024), {}, 2024)?.to).toBe(ONGOING);
   });
 
   it('change on the day we name, for the old owner and the new one alike', () => {
