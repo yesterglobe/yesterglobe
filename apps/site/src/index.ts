@@ -25,6 +25,7 @@ import { type Pictures, previewOf } from './photo.ts';
 import { QUARTER_STYLE } from './quarter.ts';
 import { LOCALES } from './text.ts';
 import { readYear, slugToYear, yearToSlug } from './time.ts';
+import { othersFirst } from './turns.ts';
 import { yearsToFind } from './years.ts';
 
 const STYLE = MAP_STYLE + QUARTER_STYLE;
@@ -91,18 +92,24 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
   }
 
   /** A story draws a map for every part, and search engines ask for everything. */
-  const recent = new Memory<{ html: string; tag: string }>(20_000_000);
-  function written(c: Context, page: Page) {
+  const recent = new Memory<Written>(20_000_000);
+  /** Pages in the making. Whoever asks for one of them waits for the same writing. */
+  const making = new Map<string, Promise<Written>>();
+  function written(c: Context, page: Page): Written | Promise<Written> {
     const key = `${originOf(c)} ${page.path} ${page.title}`;
-    const known = recent.get(key);
+    const known = recent.get(key) ?? making.get(key);
     if (known) return known;
-    const html = renderPage(page, around(c));
-    const tag = `"${revision}-${createHash('sha256').update(html).digest('hex').slice(0, 16)}"`;
-    recent.set(key, { html, tag }, html.length);
-    return { html, tag };
+    const made = write(page, around(c), revision)
+      .then((text) => {
+        recent.set(key, text, text.html.length);
+        return text;
+      })
+      .finally(() => making.delete(key));
+    making.set(key, made);
+    return made;
   }
 
-  function send(c: Context, page: Page, status: 200 | 404 = 200) {
+  async function send(c: Context, page: Page, status: 200 | 404 = 200) {
     const common = {
       'Cache-Control': status === 200 ? SHORT : 'no-cache',
       Link: `<${originOf(c)}${markdownPath(page.path)}>; rel="alternate"; type="text/markdown"`,
@@ -110,7 +117,7 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
     // Whoever only asks whether a page exists gets no text, so no map is drawn for it.
     if (c.req.method === 'HEAD')
       return c.body(null, status, { ...common, 'Content-Type': 'text/html; charset=UTF-8' });
-    const { html, tag } = written(c, page);
+    const { html, tag } = await written(c, page);
     const headers = { ...common, ETag: tag };
     if (status === 200 && c.req.header('If-None-Match')?.replace(/^W\//, '') === tag)
       return c.body(null, 304, headers);
@@ -205,6 +212,24 @@ export function createSite(store: AtlasStore, options: SiteOptions): Hono {
 
   app.notFound((c) => send(c, missingPage(library, wantedLocale(c)), 404));
   return app;
+}
+
+interface Written {
+  html: string;
+  tag: string;
+}
+
+/** A long story takes a second, a map of it a hundredth. So others have a turn after each map. */
+export async function write(page: Page, around: Surroundings, revision: string): Promise<Written> {
+  const maps = new Map<string, () => string>();
+  for (const [src, draw] of page.maps ?? []) {
+    if (maps.size > 0) await othersFirst();
+    const svg = draw();
+    maps.set(src, () => svg);
+  }
+  const html = renderPage({ ...page, maps }, around);
+  const mark = createHash('sha256').update(html).digest('hex').slice(0, 16);
+  return { html, tag: `"${revision}-${mark}"` };
 }
 
 /** Everything that is worth finding, in the order in which one would explain the site. */

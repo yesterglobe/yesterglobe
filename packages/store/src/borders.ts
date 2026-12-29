@@ -91,8 +91,10 @@ export class Borders {
   at(t: Instant): Holding[] {
     const held: Holding[] = [];
     for (const row of this.#rows) {
+      // First what rules out most of them: there are thousands, and a page asks for many days.
+      if (t < row.from || t >= row.to) continue;
       const entity = this.#entities[row.entity];
-      if (!entity || entity.part || entity.people || t < row.from || t >= row.to) continue;
+      if (!entity || entity.part || entity.people) continue;
       const area = row.parts.reduce((sum, part) => sum + (this.#areas[part] ?? 0), 0);
       held.push({ entity, from: row.from, to: row.to, area, parts: row.parts });
     }

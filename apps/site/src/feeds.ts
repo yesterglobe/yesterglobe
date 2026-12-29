@@ -4,6 +4,7 @@ import { markdownPath } from './layout.ts';
 import { escapeHtml } from './markdown.ts';
 import { type Page, toMarkdown } from './page.ts';
 import { LOCALES, REPOSITORY } from './text.ts';
+import { othersFirst } from './turns.ts';
 
 const HOURS = 'public, max-age=3600';
 
@@ -11,12 +12,9 @@ const HOURS = 'public, max-age=3600';
 export function feeds(places: Place[], originOf: (c: Context) => string): Hono {
   const app = new Hono();
   // Written once and kept: the data only changes when the server starts anew.
-  let pages: Page[] | null = null;
+  let pages: Promise<Page[]> | null = null;
   const worthFinding = () => {
-    pages ??= places.flatMap((p) => {
-      const page = p.page();
-      return page && !page.thin ? [page] : [];
-    });
+    pages ??= collect(places);
     return pages;
   };
 
@@ -38,9 +36,9 @@ export function feeds(places: Place[], originOf: (c: Context) => string): Hono {
     ),
   );
 
-  app.get('/sitemap.xml', (c) => {
+  app.get('/sitemap.xml', async (c) => {
     const origin = originOf(c);
-    const urls = worthFinding().map((page) => {
+    const urls = (await worthFinding()).map((page) => {
       const twins = page.twin
         ? LOCALES.map((l) => [l, l === page.locale ? page.path : page.twin] as const)
         : [];
@@ -65,9 +63,9 @@ ${urls.join('\n')}
     });
   });
 
-  app.get('/llms.txt', (c) => {
+  app.get('/llms.txt', async (c) => {
     const origin = originOf(c);
-    const english = worthFinding().filter((p) => p.locale === 'en');
+    const english = (await worthFinding()).filter((p) => p.locale === 'en');
     const line = (p: Page) =>
       `- [${p.heading}](${origin}${markdownPath(p.path)}): ${p.description}`;
     const section = (title: string, own: Page[]) =>
@@ -102,9 +100,9 @@ ${urls.join('\n')}
     return c.text(`${text.filter(Boolean).join('\n\n')}\n`, 200, { 'Cache-Control': HOURS });
   });
 
-  app.get('/llms-full.txt', (c) => {
+  app.get('/llms-full.txt', async (c) => {
     const origin = originOf(c);
-    const text = worthFinding()
+    const text = (await worthFinding())
       .filter((p) => p.locale === 'en' && !p.path.includes('/decisions/'))
       .map((p) => `<!-- ${origin}${p.path} -->\n\n${toMarkdown(p, origin)}`)
       .join('\n---\n\n');
@@ -112,4 +110,15 @@ ${urls.join('\n')}
   });
 
   return app;
+}
+
+/** Thousands of pages take many seconds. Visitors are not to wait for that, so they come first. */
+async function collect(places: Place[]): Promise<Page[]> {
+  const found: Page[] = [];
+  for (const place of places) {
+    const page = place.page();
+    if (page && !page.thin) found.push(page);
+    await othersFirst();
+  }
+  return found;
 }
