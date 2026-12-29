@@ -48,7 +48,7 @@ export class Library {
     this.manifest = store.manifest();
     this.#shares = shares;
     this.borders = openBorders(store);
-    const [sea, lakes] = [this.#rings('basemap-ocean-low'), this.#rings('basemap-lakes')];
+    const [sea, lakes] = [this.#rings('basemap-ocean-whole'), this.#rings('basemap-lakes')];
     this.#maps = this.borders && sea ? new Cartographer(this.borders, sea, lakes ?? []) : null;
     for (const dataset of this.manifest.datasets) {
       const documents = store.documents(dataset.id);

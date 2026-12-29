@@ -1,7 +1,9 @@
 import type { LonLat } from '@atlas/format';
+import type { Borders } from '@atlas/store';
 import { describe, expect, it } from 'vitest';
 import {
   alongTheDateLine,
+  Cartographer,
   clip,
   equalEarth,
   isBeside,
@@ -10,6 +12,28 @@ import {
   standalone,
   stereographic,
 } from './map.ts';
+
+/** How many lines of a drawn outline lie to the right of a point. */
+function crossed(d: string, x: number, y: number): number {
+  let count = 0;
+  for (const [, x0, y0, steps = ''] of d.matchAll(/M(-?\d+) (-?\d+)l([^z]*)z/g)) {
+    const start: Point = [Number(x0), Number(y0)];
+    const numbers = [...steps.matchAll(/-?\d+/g)].map(Number);
+    const ring: Point[] = [start];
+    let [px, py] = start;
+    for (let i = 0; i < numbers.length; i += 2) {
+      px += numbers[i] ?? 0;
+      py += numbers[i + 1] ?? 0;
+      ring.push([px, py]);
+    }
+    let [ax, ay] = ring.at(-1) ?? start;
+    for (const [bx, by] of ring) {
+      if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) count++;
+      [ax, ay] = [bx, by];
+    }
+  }
+  return count;
+}
 
 describe('maps', () => {
   it('puts the centre of the view into the middle and keeps north up', () => {
@@ -113,6 +137,55 @@ describe('maps', () => {
         [-180, -5],
       ],
     ]);
+  });
+
+  it('keeps land and sea apart, whatever lies on the other side of the globe', () => {
+    const borders = { at: () => [] } as unknown as Borders;
+    const island = (lon: number, lat: number): LonLat[] => [
+      [lon - 5, lat - 5],
+      [lon - 5, lat + 5],
+      [lon + 5, lat + 5],
+      [lon + 5, lat - 5],
+      [lon - 5, lat - 5],
+    ];
+    // At the date line an island comes to the edge, as Fiji does, and there the corners lie close.
+    const world: LonLat[] = [
+      [-180, -90],
+      [180, -90],
+      [180, -16.79],
+      [180, -16.54],
+      [179, -16.54],
+      [179, -16.49],
+      [180, -16.49],
+      [180, 90],
+      [-180, 90],
+      [-180, -16.49],
+      [-180, -16.54],
+      [-180, -16.79],
+      [-180, -90],
+    ];
+    for (const [lon, lat, reach] of [
+      [0, 48.8, 300],
+      [0, 16.75, 2400],
+      [0, 48.8, 5200],
+      [-0.01, 60, 5200],
+      [0.3, 48.8, 2400],
+      // Exactly opposite runs the western coast of the second island.
+      [30, 20, 2400],
+      [-70, 20, 2400],
+      [174, -41, 1500],
+    ] as const) {
+      const maps = new Cartographer(borders, [world, island(lon, lat), island(-145, -20)]);
+      const isSea = (at: LonLat) => {
+        const svg = maps.around(at, reach, 0, 'en', 'A map');
+        const [, d = ''] = /<path class="sea" d="([^"]*)"/.exec(svg) ?? [];
+        // Whoever crosses an odd number of outlines on the way out is in the sea. The sheet is one, too.
+        const frame = d.startsWith('M-10 -10H') ? 1 : 0;
+        return (frame + crossed(d, 4811, 2707)) % 2 === 1;
+      };
+      expect(isSea([lon, lat]), `${lon} ${lat} up to ${reach}`).toBe(false);
+      expect(isSea([lon, lat - 30]), `${lon} ${lat - 30} up to ${reach}`).toBe(true);
+    }
   });
 
   it('carries its own style when it stands alone', () => {
