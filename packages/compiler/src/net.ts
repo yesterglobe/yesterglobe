@@ -37,16 +37,16 @@ export async function cached(key: string, load: () => Promise<string>): Promise<
   return text;
 }
 
+const running = new Map<string, Promise<void>>();
+
 /** Downloads once into .cache/downloads and verifies the checksum if there is one. */
 export async function download(url: string, sha256?: string): Promise<string> {
   const name = `${createHash('sha256').update(url).digest('hex').slice(0, 12)}-${path.basename(new URL(url).pathname)}`;
   const file = path.join(CACHE_DIR, 'downloads', name);
-  if (!existsSync(file)) {
-    const bytes = new Uint8Array(await (await request(url)).arrayBuffer());
-    await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(`${file}.part`, bytes);
-    await rename(`${file}.part`, file);
-  }
+  // Two layers of the map come from one file and ask for it at the same moment.
+  const load = running.get(file) ?? fetchInto(file, url).finally(() => running.delete(file));
+  running.set(file, load);
+  await load;
   if (sha256) {
     const actual = createHash('sha256')
       .update(await readFile(file))
@@ -56,4 +56,12 @@ export async function download(url: string, sha256?: string): Promise<string> {
     }
   }
   return file;
+}
+
+async function fetchInto(file: string, url: string): Promise<void> {
+  if (existsSync(file)) return;
+  const bytes = new Uint8Array(await (await request(url)).arrayBuffer());
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(`${file}.part`, bytes);
+  await rename(`${file}.part`, file);
 }
