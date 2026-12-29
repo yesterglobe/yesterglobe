@@ -24,11 +24,12 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 | Libyen, Ägypten, Tunesien, 1936 bis 1943 | auf den Tag  | Umrisse aus Cliopatria und OpenHistoricalMap, die Tage aus den Quellen im Datensatz    |
 | Welt, 3400 v. Chr. bis 2024              | auf das Jahr | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung |
 
-Drei Dinge solltest du wissen:
+Vier Dinge solltest du wissen:
 
 - **Alte Grenzen sind Rekonstruktionen.** Ein Reich der Bronzezeit hatte selten eine Linie, an der es endete. Die Karte zeigt, wie weit seine Macht ungefähr reichte.
 - **Leer heißt nicht unbewohnt.** Wo keine Fläche ist, kennt der Datensatz keinen Staat. Menschen lebten dort trotzdem.
 - **Kolonien sind zusammengefasst.** Cliopatria nennt zum Beispiel „Französisch-Afrika“ als eine Einheit.
+- **Seit 2025 steht die Karte still.** Cliopatria endet mit dem Jahr 2024. Danach zeigt der Atlas die letzten Grenzen, die er kennt.
 
 ## Wie Fronten entstehen
 

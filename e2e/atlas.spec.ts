@@ -77,8 +77,8 @@ test('a link restores time, place and record', async ({ page }) => {
 });
 
 test('an event that is not over says since when it lasts', async ({ page }) => {
-  await open(page, '#t=2023-01-01&s=30&at=48.00,31.00,4.00&r=wd:q110999040');
-  await expect(page.locator('.when')).toHaveText('seit 24. Februar 2022');
+  await open(page, '#t=2023-01-01&s=30&at=48.00,31.00,4.00&r=europe:russian-invasion-of-ukraine');
+  await expect(page.locator('.when')).toHaveText(/^seit 24\. Februar 2022/);
 });
 
 test('a record leads to its page and to the form for corrections', async ({ page }) => {
@@ -133,7 +133,7 @@ test('names on the map give way to the list of events', async ({ page }) => {
       });
       return (found ?? []).map((f) => `${f.properties.name}: ${f.state.covered === true}`);
     });
-  await expect.poll(names).toContain('Königreich Frankreich: true');
+  await expect.poll(names).toContain('Königreich England: true');
   await expect.poll(async () => (await names()).filter((n) => n.endsWith('false'))).toEqual([]);
 });
 

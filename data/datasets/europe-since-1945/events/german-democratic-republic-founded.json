@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:german-democratic-republic-founded",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die DDR wird gegründet",
+    "en": "East Germany is founded"
+  },
+  "summary": {
+    "de": "Im Osten Deutschlands entsteht ein zweiter Staat, ohne freie Wahl.",
+    "en": "A second state is born in the east of Germany, without a free election."
+  },
+  "time": "1949-10-07",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q16957",
+    "wikipedia": {
+      "en": "East Germany",
+      "de": "Deutsche Demokratische Republik"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/East_Germany",
+      "title": "Wikipedia (en): East Germany",
+      "locator": "Introduction; 1949 establishment"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/entstehung-der-ddr-provisorische-volkskammer.html",
+      "title": "LeMO, Haus der Geschichte: Entstehung der DDR: provisorische Volkskammer",
+      "locator": "Paragraph beginning “Der \"2. Deutsche Volksrat\" beschließt am …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.384, 52.509],
+      "name": {
+        "de": "Haus der Ministerien, Berlin",
+        "en": "House of Ministries, Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:east-germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Fünf Monate nach dem Grundgesetz antwortet der Osten. Am 7. Oktober 1949 erklärt sich ein „Volksrat“ in Berlin selbst zum Parlament und gründet die Deutsche Demokratische Republik. Gewählt hat ihn niemand frei. Die Macht hat die Partei SED, und hinter ihr steht die Sowjetunion. Wilhelm Pieck wird Präsident, doch der starke Mann ist Walter Ulbricht. In der Verfassung stehen schöne Rechte, auf die sich niemand verlassen kann. 41 Jahre lang gibt es nun zwei deutsche Staaten.",
+        "en": "Five months after the Basic Law the East responds. On 7 October 1949 a “People’s Council” in Berlin declares itself a parliament and founds the German Democratic Republic. Nobody has freely elected it. Power lies with the party, the SED, and behind it stands the Soviet Union. Wilhelm Pieck becomes president, but the strong man is Walter Ulbricht. The constitution lists fine rights on which nobody can rely. For 41 years there are now two German states."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-19000-3301, Berlin, DDR-Gründung, Wahl Pieck, Grotewohl.jpg",
+        "caption": {
+          "de": "Die Gründung der DDR in Berlin, 7. Oktober 1949",
+          "en": "The founding of the GDR in Berlin, 7 October 1949"
+        },
+        "credit": "Zühlsdorf",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 183-P0619-306, Trabant 601.jpg",
+        "caption": {
+          "de": "Auf einen Trabant warten die Menschen jahrelang, 1975",
+          "en": "People wait years for a Trabant, 1975"
+        },
+        "credit": "Jürgen Ludwig",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

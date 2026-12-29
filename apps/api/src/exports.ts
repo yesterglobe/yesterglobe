@@ -1,4 +1,4 @@
-import { type Instant, parseSpan, type SpanInput, toCivil } from '@atlas/chronology';
+import { type Instant, ONGOING, parseSpan, type SpanInput, toCivil } from '@atlas/chronology';
 import type { AtlasRecord } from '@atlas/format';
 import { type AtlasStore, type Borders, openBorders } from '@atlas/store';
 
@@ -123,9 +123,9 @@ export function bordersAt(store: AtlasStore, t: Instant): string | null {
         name_de: h.entity.name.de,
         wikidata: h.entity.wikidata ?? null,
         dataset: h.entity.dataset,
-        /** These borders were in force from the first day and until before the second. */
+        /** In force from the first day and until before the second. Without a second, until today. */
         from: day(h.from),
-        to: day(h.to),
+        to: h.to >= ONGOING ? null : day(h.to),
       },
       geometry: { type: 'MultiPolygon', coordinates: borders.shape(h) },
     })),

@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:lampedusa-shipwreck",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Unglück vor Lampedusa",
+    "en": "The shipwreck off Lampedusa"
+  },
+  "summary": {
+    "de": "Sie sind fast da. Um Hilfe zu holen, zünden sie eine Decke an.",
+    "en": "They are almost there. To call for help they set light to a blanket."
+  },
+  "time": "2013-10-03",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q15041902",
+    "wikipedia": {
+      "en": "2013 Lampedusa migrant shipwreck",
+      "de": "Bootsunglück vor Lampedusa 2013"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2013_Lampedusa_migrant_shipwreck",
+      "title": "Wikipedia (en): 2013 Lampedusa migrant shipwreck",
+      "locator": "Introduction; 3 October incident; Reaction"
+    },
+    {
+      "url": "https://www.euronews.com/2023/10/03/italy-remembers-hundreds-of-lives-lost-in-one-of-the-mediterraneans-deadliest-migrant-disa",
+      "title": "Euronews: Italy remembers hundreds of lives lost in one of the Mediterranean's deadliest migrant disasters | Euronews",
+      "locator": "Paragraph beginning “As Lampedusa commemorated the 10-year anniversary …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.6, 35.497],
+      "name": {
+        "de": "Vor Lampedusa",
+        "en": "Off Lampedusa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 3. Oktober 2013 treibt ein Fischkutter mit mehr als 500 Menschen vor Lampedusa, viele kommen aus Eritrea. Der Motor ist aus, die Küste ganz nah. Jemand zündet eine Decke an, damit man sie sieht. Das Feuer greift auf Benzin über, alle drängen auf eine Seite, das Schiff kentert. 155 werden gerettet, rund 368 sterben. Italien schickt nun seine Marine, um Menschen auf dem Meer zu retten.",
+        "en": "In the night before 3 October 2013 a fishing boat with more than 500 people, many of them from Eritrea, is drifting off Lampedusa. The engine has failed, and the coast is very close. Someone sets light to a blanket so that they will be seen. The fire spreads to petrol, everyone pushes to one side, and the boat capsizes. 155 are rescued, and about 368 die. Italy now sends its navy to save people at sea."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 359,
+        "high": 368
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "La cruz de Lampedusa - IMG 20200218 173133 594.jpg",
+        "caption": {
+          "de": "Ein Kreuz aus dem Holz gestrandeter Flüchtlingsboote",
+          "en": "A cross made of the wood of stranded refugee boats"
+        },
+        "credit": "El Pantera",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

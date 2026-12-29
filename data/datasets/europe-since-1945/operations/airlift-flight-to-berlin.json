@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:airlift-flight-to-berlin",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die ersten Flüge der Luftbrücke nach Berlin",
+    "en": "The first flights of the Berlin airlift"
+  },
+  "summary": {
+    "de": "Am ersten Tag starten 32 Maschinen mit Milch, Mehl und Medizin. Später landet alle zwei bis drei Minuten eine Maschine.",
+    "en": "On the first day 32 planes take off with milk, flour and medicine. Later a plane lands every two to three minutes."
+  },
+  "time": {
+    "start": "1948-06-26",
+    "end": "1948-06-26"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+      "title": "Wikipedia (en): Berlin Blockade",
+      "locator": "Phase 1 (26 June – September 1948); Growing Tensions (1945–1947)"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/berlin-blockade-1948.html",
+      "title": "LeMO, Haus der Geschichte: Berlin-Blockade 1948",
+      "locator": "Paragraphs beginning “Wenige Tage nach der Währungsreform in …”; “Die Westalliierten verteidigen ihre Rechte in …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:united-states",
+      "means": "air",
+      "path": [
+        {
+          "t": "1948-06-26T08:00Z",
+          "at": [8.325, 50.05],
+          "place": "Wiesbaden",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+              "title": "Wikipedia (en): Berlin Blockade",
+              "locator": "Phase 1 (26 June – September 1948); Growing Tensions (1945–1947)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1948-06-26T08:50Z",
+          "at": [10.5, 51.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1948-06-26T10:00Z",
+          "at": [13.402, 52.473],
+          "place": "Berlin-Tempelhof",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+              "title": "Wikipedia (en): Berlin Blockade",
+              "locator": "Phase 1 (26 June – September 1948); Growing Tensions (1945–1947)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:berlin-blockade"
+      }
+    ]
+  }
+}

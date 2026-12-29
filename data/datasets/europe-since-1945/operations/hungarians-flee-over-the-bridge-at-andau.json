@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hungarians-flee-over-the-bridge-at-andau",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Ungarn fliehen über die Brücke von Andau",
+    "en": "Hungarians flee over the bridge at Andau"
+  },
+  "summary": {
+    "de": "Mit dem Zug, auf Lastwagen und zu Fuß geht es zur Grenze. Am 21. November sprengen sowjetische Soldaten den Steg.",
+    "en": "By train, on lorries and on foot they reach the border. On 21 November Soviet soldiers blow up the footbridge."
+  },
+  "time": {
+    "start": "1956-11-04",
+    "end": "1956-11-21"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://de.wikipedia.org/wiki/Br%C3%BCcke_von_Andau",
+      "title": "Wikipedia (de): Brücke von Andau",
+      "locator": "Geschichte"
+    },
+    {
+      "url": "https://www.euronews.com/2016/10/23/shame-and-anger-as-hungary-forgets-its-own-refugee-crisis",
+      "title": "Euronews: Sixty years on: is Hungary forgetting its own refugee crisis? | Euronews",
+      "locator": "Paragraph beginning “Soviet tanks later moved in to …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "means": "person",
+      "path": [
+        {
+          "t": "1956-11-04",
+          "at": [19.05, 47.5],
+          "place": "Budapest",
+          "sources": [
+            {
+              "url": "https://www.euronews.com/2016/10/23/shame-and-anger-as-hungary-forgets-its-own-refugee-crisis",
+              "title": "Euronews: Sixty years on: is Hungary forgetting its own refugee crisis? | Euronews",
+              "locator": "Paragraph beginning “Soviet tanks later moved in to …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1956-11-08",
+          "at": [17.63, 47.69],
+          "place": "Győr",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1956-11-10",
+          "at": [17.06, 47.74],
+          "place": "Brücke von Andau",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Br%C3%BCcke_von_Andau",
+              "title": "Wikipedia (de): Brücke von Andau",
+              "locator": "Geschichte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1956-11-11",
+          "at": [17.03, 47.78],
+          "place": "Andau",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Br%C3%BCcke_von_Andau",
+              "title": "Wikipedia (de): Brücke von Andau",
+              "locator": "Geschichte"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1956-11-21",
+          "at": [17.03, 47.78],
+          "place": "Andau",
+          "sources": [
+            {
+              "url": "https://de.wikipedia.org/wiki/Br%C3%BCcke_von_Andau",
+              "title": "Wikipedia (de): Brücke von Andau",
+              "locator": "Geschichte"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:hungarian-revolution-of-1956"
+      }
+    ]
+  }
+}

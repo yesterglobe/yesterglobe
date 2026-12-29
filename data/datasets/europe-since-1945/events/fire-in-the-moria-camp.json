@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:fire-in-the-moria-camp",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Lager Moria brennt",
+    "en": "The Moria camp burns"
+  },
+  "summary": {
+    "de": "Für 3000 Menschen gebaut, mit 20.000 gefüllt. Dann verlieren alle ihr Dach.",
+    "en": "Built for 3,000 people, filled with up to 20,000. Then all lose their shelter."
+  },
+  "time": {
+    "start": "2020-09-08",
+    "end": "2020-09-10"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q30752848",
+    "wikipedia": {
+      "en": "Moria refugee camp",
+      "de": "Flüchtlingslager Moria"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Moria_refugee_camp",
+      "title": "Wikipedia (en): Moria refugee camp",
+      "locator": "History; Introduction"
+    },
+    {
+      "url": "https://news.un.org/en/story/2020/09/1072132",
+      "title": "UN News: New fires at Greek island refugee camp destroy last remaining shelters",
+      "locator": "Paragraph beginning “New fires at Greek island refugee …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.504, 39.135],
+      "name": {
+        "de": "Moria, Lesbos",
+        "en": "Moria, Lesbos"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:hellenic-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Moria auf der Insel Lesbos ist das größte Flüchtlingslager Europas. Es ist für rund 3000 Menschen gebaut, zeitweise leben dort 20.000, viele in Zelten zwischen Olivenbäumen. Sie warten auf Asyl. Als Corona kommt, wird das Lager abgeriegelt. In der Nacht zum 9. September 2020 brennt es, und in den nächsten Tagen noch einmal. Fast alles ist zerstört. Mehr als 12.000 Menschen verlieren ihr Dach über dem Kopf.",
+        "en": "Moria on the island of Lesbos is the largest refugee camp in Europe. It is built for about 3,000 people; at times 20,000 live there, many in tents among olive trees. They are waiting for asylum. When Covid arrives, the camp is sealed off. In the night before 9 September 2020 it burns, and again on the days that follow. Almost everything is destroyed. More than 12,000 people lose the roof over their heads."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Moria-Camp-Lesvos-After Fire-2022--Photo-James O'Leary.jpg",
+        "caption": {
+          "de": "Das verlassene Lager Moria, 2022",
+          "en": "The abandoned Moria camp, 2022"
+        },
+        "credit": "Interface-Architect",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

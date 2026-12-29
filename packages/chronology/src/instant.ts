@@ -85,6 +85,9 @@ export function toJulian(instant: Instant): CivilDateTime {
 
 const REFORM = fromGregorian(1582, 10, 15);
 
+/** What has not ended yet is stored as if it ended on this day. Never show it to anyone. */
+export const ONGOING = fromGregorian(2100);
+
 /**
  * Dates the way historians write them: Julian up to 4 October 1582, Gregorian from
  * 15 October 1582. Hastings was fought on 14 October 1066 in every book; on the

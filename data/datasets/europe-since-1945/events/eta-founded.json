@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:eta-founded",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die ETA entsteht",
+    "en": "ETA is born"
+  },
+  "summary": {
+    "de": "Junge Basken gründen unter Franco eine Gruppe. Sie wird 829 Menschen töten.",
+    "en": "Young Basques found a group under Franco. It will kill 829 people."
+  },
+  "time": {
+    "start": "1959-07-31",
+    "end": "2018-05-02"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q42814",
+    "wikipedia": {
+      "en": "ETA (separatist group)",
+      "de": "Euskadi Ta Askatasuna"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/ETA_(separatist_group)",
+      "title": "Wikipedia (en): ETA (separatist group)",
+      "locator": "Introduction; Under democracy"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/eta",
+      "title": "Encyclopedia.com: Eta",
+      "locator": "Paragraphs beginning “Euskadi Ta Askatasuna (ETA; Basque Homeland …”; “The government of Spain has taken …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.935, 43.263],
+      "name": {
+        "de": "Bilbao",
+        "en": "Bilbao"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:eta",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:spain",
+        "role": "participant"
+      },
+      {
+        "actor": "people:basques",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Unter dem Diktator Francisco Franco ist die baskische Sprache aus Schulen und Ämtern verbannt. 1959 gründen Studenten die ETA: „Baskenland und Freiheit“. 1968 tötet sie zum ersten Mal. Viele sehen in ihr zuerst den Widerstand gegen die Diktatur. Doch auch in der Demokratie mordet sie weiter: Polizisten, Politiker, Journalisten und Menschen im Supermarkt. 829 Menschen sterben, 340 davon sind keine Soldaten oder Polizisten. In den achtziger Jahren lässt der Staat selbst Basken heimlich ermorden. 2011 hört die ETA auf zu schießen, 2018 löst sie sich auf.",
+        "en": "Under the dictator Francisco Franco the Basque language is banned from schools and offices. In 1959 students found ETA: “Basque Homeland and Liberty”. In 1968 it kills for the first time. At first many see it as resistance to the dictatorship. But it goes on murdering in the democracy too: police officers, politicians, journalists and people in a supermarket. 829 people die, 340 of them neither soldiers nor police. In the 1980s the state itself has Basques secretly murdered. In 2011 ETA stops shooting, and in 2018 it dissolves."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 829
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Atentado de ETA en el aeropuerto de Madrid Barajas4.jpg",
+        "caption": {
+          "de": "Das Parkhaus am Flughafen Madrid nach einer Bombe der ETA vom 30. Dezember 2006",
+          "en": "The car park at Madrid airport after an ETA bomb of 30 December 2006"
+        },
+        "credit": "Sebastián García",
+        "license": "CC BY-SA 2.5"
+      }
+    ]
+  }
+}

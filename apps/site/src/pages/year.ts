@@ -9,7 +9,8 @@ import { ENOUGH, yearsToFind } from '../years.ts';
 import { mapCredit, wikipediaLink } from './event.ts';
 
 export const FIRST_YEAR = -3399;
-export const LAST_YEAR = 2024;
+/** The last year of which the atlas tells. Borders stay after the last year of their source. */
+export const LAST_YEAR = 2026;
 
 const WORDS = {
   de: {
@@ -29,7 +30,8 @@ const WORDS = {
       'Geordnet nach der Größe auf der Karte. Die Jahre sagen, wie lange genau diese Grenzen galten.',
     more: (n: number) => `und ${n} weitere`,
     events: 'Was in dieser Zeit geschah',
-    eventsText: (from: string, to: string) => `Ereignisse zwischen ${from} und ${to}.`,
+    eventsText: (from: string, to: string) =>
+      from === to ? `Ereignisse im Jahr ${from}.` : `Ereignisse zwischen ${from} und ${to}.`,
     imported: 'Aus Wikidata übernommen, nur mit Wikipedia verglichen',
     precise: 'Wie genau ist diese Karte?',
     preciseText: (l: string) =>
@@ -68,7 +70,8 @@ const WORDS = {
       'In the order of their size on the map. The years say how long exactly these borders lasted.',
     more: (n: number) => `and ${n} more`,
     events: 'What happened around that time',
-    eventsText: (from: string, to: string) => `Events between ${from} and ${to}.`,
+    eventsText: (from: string, to: string) =>
+      from === to ? `Events in ${from}.` : `Events between ${from} and ${to}.`,
     imported: 'Taken from Wikidata, compared with Wikipedia only',
     precise: 'How exact is this map?',
     preciseText: (l: string) =>
@@ -216,7 +219,7 @@ function eventLine(library: Library, e: RecordSummary, locale: Locale): string {
 }
 
 /** Widens the search until there is enough to tell. The further back, the less is known. */
-function eventsAround(library: Library, year: number) {
+export function eventsAround(library: Pick<Library, 'store'>, year: number) {
   let found: RecordSummary[] = [];
   let [from, to] = [year, year];
   for (const reach of [0, 2, 5, 10, 25, 50]) {

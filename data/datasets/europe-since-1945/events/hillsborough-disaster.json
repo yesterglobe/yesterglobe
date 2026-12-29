@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hillsborough-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hillsborough",
+    "en": "Hillsborough"
+  },
+  "summary": {
+    "de": "97 Fußballfans werden erdrückt. Dann lügt die Polizei.",
+    "en": "97 football fans are crushed. Then the police lie."
+  },
+  "time": "1989-04-15",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q234132",
+    "wikipedia": {
+      "en": "Hillsborough disaster",
+      "de": "Hillsborough-Katastrophe"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hillsborough_disaster",
+      "title": "Wikipedia (en): Hillsborough disaster",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2016/04/26/hillsborough-inquest-jury-says-96-liverpool-fans-were-unlawfully-killed",
+      "title": "Euronews: Hillsborough inquest jury says 96 Liverpool fans were unlawfully killed | Euronews",
+      "locator": "Paragraph beginning “Hillsborough inquest jury says 96 Liverpool …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.5016, 53.4115],
+      "name": {
+        "de": "Hillsborough-Stadion, Sheffield",
+        "en": "Hillsborough Stadium, Sheffield"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 15. April 1989 spielt Liverpool in Sheffield. Vor dem Eingang drängen sich die Fans. Ein Polizeichef lässt ein Tor öffnen, ohne den Weg in die vollen Stehplätze zu sperren. Dort werden Menschen an die Zäune gepresst. 97 sterben. Die Polizei verbreitet Lügen: Betrunkene Fans seien schuld. Zeitungen drucken das. Die Familien kämpfen 27 Jahre lang. 2016 stellt ein Gericht fest: Die Toten hatten keine Schuld, die Polizei hat versagt. In England bekommen große Stadien danach nur noch Sitzplätze.",
+        "en": "On 15 April 1989 Liverpool are playing in Sheffield. Fans crowd in front of the entrance. A police commander has a gate opened without closing off the way into the full standing area. There people are pressed against the fences. 97 die. The police spread lies: drunken fans are to blame. Newspapers print it. The families fight for 27 years. In 2016 a jury finds: the fans were not to blame, the police failed. Afterwards big stadiums in England have only seats."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 97
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Hillsborough Memorial, Anfield.jpg",
+        "caption": {
+          "de": "Das Denkmal am Stadion von Liverpool, 2010",
+          "en": "The memorial at Liverpool’s stadium, 2010"
+        },
+        "credit": "Vincent Teeuwen from Vianen, The Netherlands",
+        "license": "CC BY 2.0"
+      }
+    ]
+  }
+}

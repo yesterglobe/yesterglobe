@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kursk-submarine-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der Untergang der „Kursk“",
+    "en": "The sinking of the Kursk"
+  },
+  "summary": {
+    "de": "23 Männer überleben die Explosion und warten im Dunkeln auf Hilfe.",
+    "en": "23 men survive the explosion and wait in the dark for help."
+  },
+  "time": {
+    "start": "2000-08-12",
+    "end": "2000-08-21"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1136114",
+    "wikipedia": {
+      "en": "Kursk submarine disaster"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kursk_submarine_disaster",
+      "title": "Wikipedia (en): Kursk submarine disaster",
+      "locator": "Introduction; British and Norwegian help"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kursk-submarine-disaster",
+      "title": "Encyclopedia.com: Kursk Submarine Disaster",
+      "locator": "Paragraph beginning “On Saturday, August 12, 2000, the …”"
+    },
+    {
+      "url": "https://www.rferl.org/a/putin-anniversary-russia-authoritarian-history-milestones/33070208.html",
+      "title": "Radio Free Europe/Radio Liberty: Deadly Turning Points Over Vladimir Putin’s 25 Years In Power",
+      "locator": "Paragraph beginning “On August 12, 2000, the nuclear …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.583, 69.617],
+      "name": {
+        "de": "Barentssee",
+        "en": "Barents Sea"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:norway",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 12. August 2000 explodiert bei einer Übung in der Barentssee ein Torpedo in Russlands modernem Atom-U-Boot „Kursk“. Das Boot sinkt auf 108 Meter Tiefe. 23 Männer leben noch im hintersten Raum. Kapitänleutnant Dmitri Kolesnikow schreibt im Dunkeln ihre Namen auf. Die Marine redet das Unglück klein und kann nicht helfen. Präsident Putin bleibt im Urlaub. Erst nach fünf Tagen darf Hilfe aus Norwegen kommen, da sind alle 118 tot.",
+        "en": "On 12 August 2000, during an exercise in the Barents Sea, a torpedo explodes in Russia’s modern nuclear submarine “Kursk”. The boat sinks to a depth of 108 metres. 23 men are still alive in the rear compartment. Captain-Lieutenant Dmitri Kolesnikov writes down their names in the dark. The navy plays the accident down and cannot help. President Putin stays on holiday. Only after five days is help from Norway accepted, and by then all 118 are dead."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 118
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Vladimir Putin 22 August 2000-1.jpg",
+        "caption": {
+          "de": "Putin trifft Angehörige der Seeleute, 22. August 2000",
+          "en": "Putin meets relatives of the sailors, 22 August 2000"
+        },
+        "credit": "Presidential Press and Information Office",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

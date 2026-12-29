@@ -127,7 +127,7 @@ export function describeApi(origin: string) {
           ],
           responses: {
             200: answer(
-              'One feature for each state, with its name and for how long exactly these borders were in force.',
+              'One feature for each state, with its name and for how long exactly these borders were in force. `to` is null where they still are.',
               { type: 'object', description: 'GeoJSON FeatureCollection' },
               'application/geo+json',
             ),

@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:la-palma-eruption",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Der Vulkan auf La Palma",
+    "en": "The volcano on La Palma"
+  },
+  "summary": {
+    "de": "85 Tage lang fließt Lava durch Dörfer und Bananenfelder bis ins Meer.",
+    "en": "For 85 days lava flows through villages and banana fields to the sea."
+  },
+  "time": {
+    "start": "2021-09-19",
+    "end": "2021-12-13"
+  },
+  "salience": 1,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q108601121",
+    "wikipedia": {
+      "en": "2021 Cumbre Vieja volcanic eruption",
+      "de": "Vulkanausbruch auf La Palma 2021"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2021_Cumbre_Vieja_volcanic_eruption",
+      "title": "Wikipedia (en): 2021 Cumbre Vieja volcanic eruption",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2021/12/26/us-spain-volcano",
+      "title": "Euronews: La Palma volcano eruption declared over after three months of destruction | Euronews",
+      "locator": "Paragraph beginning “During the eruption, lava had poured …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-17.866, 28.612],
+      "name": {
+        "de": "La Palma",
+        "en": "La Palma"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:spain",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 19. September 2021 öffnet sich auf der Kanareninsel La Palma die Erde. Es ist der erste Ausbruch dort seit 50 Jahren und der längste, den man auf der Insel kennt. 85 Tage lang fließt Lava durch Dörfer und Bananenfelder bis ins Meer und baut neues Land an. Etwa 7000 Menschen müssen fliehen, rund 3000 Gebäude verschwinden. In der Lava stirbt niemand.",
+        "en": "On 19 September 2021 the earth opens on the Canary island of La Palma. It is the first eruption there for 50 years and the longest known on the island. For 85 days lava flows through villages and banana fields to the sea and builds new land. About 7,000 people have to flee, and about 3,000 buildings disappear. The lava kills no one."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "At La Palma 2021 0740.jpg",
+        "caption": {
+          "de": "Der Vulkan am 4. Dezember 2021",
+          "en": "The volcano on 4 December 2021"
+        },
+        "credit": "Photograph by Mike Peel ( www.mikepeel.net )",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "La Palma lava flows into the sea ESA23490653.jpeg",
+        "caption": {
+          "de": "Die Lava fließt ins Meer, Satellitenbild vom 30. September 2021",
+          "en": "The lava flows into the sea, satellite image of 30 September 2021"
+        },
+        "credit": "European Space Agency",
+        "license": "Attribution"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:kosovo-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Der Kosovokrieg",
+    "en": "The Kosovo War"
+  },
+  "summary": {
+    "de": "NATO-Flugzeuge bombardieren Jugoslawien, ohne Auftrag der UNO.",
+    "en": "NATO aircraft bomb Yugoslavia without a mandate from the UN."
+  },
+  "time": {
+    "start": "1998-02-28",
+    "end": "1999-06-11"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q190029",
+    "wikipedia": {
+      "en": "Kosovo War",
+      "de": "Kosovokrieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Kosovo_War",
+      "title": "Wikipedia (en): Kosovo War",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/NATO_bombing_of_Yugoslavia",
+      "title": "Wikipedia (en): NATO bombing of Yugoslavia",
+      "locator": "Introduction; Air combat"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/546700/1999-beginn-des-nato-einsatzes-im-kosovo/",
+      "title": "Bundeszentrale für politische Bildung: 1999: Beginn des NATO-Einsatzes im Kosovo",
+      "locator": "Paragraphs beginning “Am 24. März 1999 begann die …”; “Ende der 1990er Jahre eskalierte der …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kosovo",
+      "title": "Encyclopedia.com: Kosovo",
+      "locator": "Paragraph beginning “Kosovo lies between Albania, Macedonia, Serbia …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.1655, 42.6629],
+      "name": {
+        "de": "Priština, Kosovo",
+        "en": "Pristina, Kosovo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:serbia-and-montenegro",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:nato",
+        "role": "participant"
+      },
+      {
+        "actor": "people:albanians",
+        "role": "participant"
+      },
+      {
+        "actor": "people:serbs",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Milošević hat den Albanern im Kosovo die Selbstverwaltung genommen. Jahre des friedlichen Protests ändern nichts, dann greift die albanische UÇK Polizisten an. Serbische Einheiten brennen Dörfer nieder und vertreiben Hunderttausende. Am 24. März 1999 beginnt die NATO, Jugoslawien zu bombardieren. Einen Auftrag der UNO hat sie nicht, weil Russland dagegen ist. Zum ersten Mal seit dem Zweiten Weltkrieg sind deutsche Soldaten in einem Kampfeinsatz. Nun werden noch mehr Albaner vertrieben, am Ende rund 848.000. Bomben töten auch etwa 500 Zivilisten. Nach 78 Tagen zieht Milošević ab. Danach fliehen viele Serben und Roma.",
+        "en": "Milošević has taken self-government from the Albanians in Kosovo. Years of peaceful protest change nothing, then the Albanian KLA attacks police. Serb units burn down villages and drive out hundreds of thousands. On 24 March 1999 NATO begins to bomb Yugoslavia. It has no mandate from the UN, because Russia is against it. For the first time since the Second World War German soldiers are in combat. Now even more Albanians are driven out, about 848,000 in the end. Bombs also kill about 500 civilians. After 78 days Milošević withdraws. Afterwards many Serbs and Roma flee."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Eksodi 99 Kukes.JPG",
+        "caption": {
+          "de": "Vertriebene Albaner bei Kukës in Albanien, 1999",
+          "en": "Expelled Albanians near Kukës in Albania, 1999"
+        },
+        "credit": "Jonuz Kola",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Belgrade NATO bombardment damage1.JPG",
+        "caption": {
+          "de": "Nach einem Luftangriff der NATO in Belgrad",
+          "en": "After a NATO air raid in Belgrade"
+        },
+        "credit": "Unknown",
+        "license": "CC BY-SA 2.5"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:eschede-train-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Zugunglück von Eschede",
+    "en": "The Eschede train disaster"
+  },
+  "summary": {
+    "de": "Ein Radreifen bricht. Minuten später prallt der ICE gegen eine Brücke.",
+    "en": "A wheel rim breaks. Minutes later the express hits a bridge."
+  },
+  "time": "1998-06-03",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q313404",
+    "wikipedia": {
+      "en": "Eschede train disaster",
+      "de": "Eisenbahnunfall von Eschede"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Eschede_train_disaster",
+      "title": "Wikipedia (en): Eschede train disaster",
+      "locator": "Introduction; Wheel fracture"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/jahreschronik/1998.html",
+      "title": "LeMO, Haus der Geschichte: LeMO Jahreschronik 1998",
+      "locator": "Paragraph beginning “In Niedersachsen kommt es zur größten …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [10.206, 52.7347],
+      "name": {
+        "de": "Eschede",
+        "en": "Eschede"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:germany",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 3. Juni 1998 fährt ein ICE von München nach Hamburg. Am ersten Wagen bricht ein Stahlreifen vom Rad und bohrt sich durch den Boden ins Abteil. Ein Vater bringt seine Familie weg und sucht den Schaffner. Der will den Schaden erst selbst sehen und zieht keine Notbremse. An einer Weiche entgleist der Zug und reißt eine Brücke um, die auf die Wagen stürzt. 101 Menschen sterben. Ein Riss im Metall war niemandem aufgefallen.",
+        "en": "On 3 June 1998 a high-speed train is on its way from Munich to Hamburg. On the first coach a steel rim breaks off a wheel and drives through the floor into the compartment. A father takes his family to safety and looks for the conductor. The conductor first wants to see the damage for himself and does not pull the emergency brake. At a set of points the train derails and knocks over a bridge, which falls on the coaches. 101 people die. A crack in the metal had gone unnoticed."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 101
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ice eschede 1.jpg",
+        "caption": {
+          "de": "Zerstörte Wagen des ICE, 3. Juni 1998",
+          "en": "Wrecked carriages of the ICE train, 3 June 1998"
+        },
+        "credit": "Nils Fretwurst",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Gedenkst Eschede1.JPG",
+        "caption": {
+          "de": "Die Gedenkstätte in Eschede",
+          "en": "The memorial in Eschede"
+        },
+        "credit": "Silberchen",
+        "license": "CC BY 2.5"
+      }
+    ]
+  }
+}

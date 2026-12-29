@@ -6,6 +6,7 @@ import { cors } from 'hono/cors';
 import { z } from 'zod';
 import { atlasLink, type Library, tr } from './library.ts';
 import { type Page, toMarkdown } from './page.ts';
+import { LAST_YEAR } from './pages/year.ts';
 import { formatSpan, readYear, yearToSlug } from './time.ts';
 
 /**
@@ -334,13 +335,12 @@ function describeTools(library: Library, find: (path: string) => Page | null) {
 
   add('world_in_year', {
     title: 'The world in a year',
-    description:
-      'Which states and empires existed in a year from 3400 BCE to 2024, in the order of their size, and what happened around that time. For the shapes of the borders use the address of the GeoJSON at the end of the answer.',
+    description: `Which states and empires existed in a year from 3400 BCE to ${LAST_YEAR}, in the order of their size, and what happened around that time. For the shapes of the borders use the address of the GeoJSON at the end of the answer.`,
     input: z.object({ year: z.string().max(40).describe('Such as "1648" or "44 BCE".'), language }),
     run: (input, origin) => {
       const year = readYear(input.year);
       const page = year === null ? null : find(`/${input.language}/years/${yearToSlug(year)}`);
-      if (!page) throw new Problem('The atlas covers the years from 3400 BCE to 2024.');
+      if (!page) throw new Problem(`The atlas covers the years from 3400 BCE to ${LAST_YEAR}.`);
       return toMarkdown(page, origin);
     },
   });

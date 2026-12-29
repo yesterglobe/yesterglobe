@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:german-autumn",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der Deutsche Herbst",
+    "en": "The German Autumn"
+  },
+  "summary": {
+    "de": "44 Tage Angst: eine Entführung, ein gekapertes Flugzeug und viele Tote.",
+    "en": "44 days of fear: a kidnapping, a hijacked plane and many dead."
+  },
+  "time": {
+    "start": "1977-09-05",
+    "end": "1977-10-19"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q703378",
+    "wikipedia": {
+      "en": "German Autumn",
+      "de": "Deutscher Herbst"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/German_Autumn",
+      "title": "Wikipedia (en): German Autumn",
+      "locator": "Hanns Martin Schleyer kidnapping; Introduction; Lufthansa Landshut hijacking"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/514196/vor-45-jahren-entfuehrung-der-landshut/",
+      "title": "Bundeszentrale für politische Bildung: Vor 45 Jahren: Entführung der \"Landshut\"",
+      "locator": "Paragraph beginning “Dem Piloten Jürgen Schumann gelang es …”"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement/linksterrorismus-rote-armee-fraktion/angriff-auf-den-rechtsstaat.html",
+      "title": "LeMO, Haus der Geschichte: Angriff auf den Rechtsstaat",
+      "locator": "Paragraph beginning “Während einer Ausführung aus dem Gefängnis …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.883, 50.934],
+      "name": {
+        "de": "Köln",
+        "en": "Cologne"
+      }
+    },
+    "parties": [
+      {
+        "actor": "formation:red-army-faction",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:west-germany",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 5. September 1977 entführt die Rote Armee Fraktion in Köln den Arbeitgeberpräsidenten Hanns Martin Schleyer. Sein Fahrer und drei Polizisten werden erschossen. Die Terroristen wollen ihre gefangenen Anführer freipressen. Kanzler Helmut Schmidt gibt nicht nach. Im Oktober kapern Palästinenser die Lufthansa-Maschine „Landshut“ und ermorden den Kapitän Jürgen Schumann. In Mogadischu befreit eine Sondereinheit alle Geiseln. In derselben Nacht nehmen sich drei Anführer im Gefängnis das Leben. Am Tag danach findet man Schleyers Leiche. Er war in der NS-Zeit SS-Offizier.",
+        "en": "On 5 September 1977 the Red Army Faction kidnaps the employers’ president Hanns Martin Schleyer in Cologne. His driver and three police officers are shot dead. The terrorists want to force the release of their imprisoned leaders. Chancellor Helmut Schmidt does not give in. In October Palestinians hijack the Lufthansa plane “Landshut” and murder the captain, Jürgen Schumann. In Mogadishu a special unit frees all hostages. In the same night three leaders take their own lives in prison. A day later Schleyer’s body is found. He had been an SS officer in the Nazi era."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv B 145 Bild-F041440-0014, Hamburg, CDU-Bundesparteitag, Schleyer.jpg",
+        "caption": {
+          "de": "Hanns Martin Schleyer im Jahr 1973",
+          "en": "Hanns Martin Schleyer in 1973"
+        },
+        "credit": "Engelbert Reineke",
+        "license": "CC BY-SA 3.0 de"
+      }
+    ]
+  }
+}

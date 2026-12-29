@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:the-column-from-srebrenica-to-tuzla",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Männer aus Srebrenica fliehen durch den Wald",
+    "en": "Men from Srebrenica flee through the forest"
+  },
+  "summary": {
+    "de": "10.000 bis 15.000 Männer gehen los. Nur ein Teil kommt an, Tausende werden gefangen und ermordet.",
+    "en": "10,000 to 15,000 men set out. Only some of them arrive, thousands are captured and murdered."
+  },
+  "time": {
+    "start": "1995-07-11",
+    "end": "1995-07-16"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.icty.org/x/cases/krstic/tjug/en/krs-tj010802e-1.htm",
+      "title": "ICTY: Krstic - Judgement - Parts I and II",
+      "locator": "Paragraphs beginning “The column gathered near the villages …”; “At around midnight on 11 July …”; “The head of the column waited …”"
+    },
+    {
+      "url": "https://www.icty.org/en/outreach/documentaries/srebrenica-genocide-no-room-for-denial",
+      "title": "ICTY: Srebrenica Genocide: No Room For Denial",
+      "locator": "Paragraph beginning “In July 1995, forces of the …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:bosniaks",
+      "means": "person",
+      "path": [
+        {
+          "t": "1995-07-11T22:00Z",
+          "at": [19.24, 44.14],
+          "place": "Jaglići und Šušnjari",
+          "sources": [
+            {
+              "url": "https://www.icty.org/x/cases/krstic/tjug/en/krs-tj010802e-1.htm",
+              "title": "ICTY: Krstic - Judgement - Parts I and II",
+              "locator": "Paragraphs beginning “The column gathered near the villages …”; “At around midnight on 11 July …”; “The head of the column waited …”"
+            }
+          ]
+        },
+        {
+          "t": "1995-07-12T16:00Z",
+          "at": [19.12, 44.21],
+          "place": "Straße bei Konjević Polje",
+          "sources": [
+            {
+              "url": "https://www.icty.org/x/cases/krstic/tjug/en/krs-tj010802e-1.htm",
+              "title": "ICTY: Krstic - Judgement - Parts I and II",
+              "locator": "Paragraphs beginning “The column gathered near the villages …”; “At around midnight on 11 July …”; “The head of the column waited …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1995-07-15T06:00Z",
+          "at": [19.0, 44.45],
+          "place": "Vor der Front bei Baljkovica",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "1995-07-16T12:00Z",
+          "at": [18.92, 44.48],
+          "place": "Nezuk",
+          "sources": [
+            {
+              "url": "https://www.icty.org/x/cases/krstic/tjug/en/krs-tj010802e-1.htm",
+              "title": "ICTY: Krstic - Judgement - Parts I and II",
+              "locator": "Paragraphs beginning “The column gathered near the villages …”; “At around midnight on 11 July …”; “The head of the column waited …”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:srebrenica-genocide"
+      }
+    ]
+  }
+}

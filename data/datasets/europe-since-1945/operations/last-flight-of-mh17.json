@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:last-flight-of-mh17",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Der letzte Flug von MH17",
+    "en": "The last flight of MH17"
+  },
+  "summary": {
+    "de": "Ein Linienflug von Amsterdam nach Kuala Lumpur. Über dem Osten der Ukraine trifft ihn eine Rakete.",
+    "en": "A scheduled flight from Amsterdam to Kuala Lumpur. Over the east of Ukraine a missile hits it."
+  },
+  "time": {
+    "start": "2014-07-17",
+    "end": "2014-07-17"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+      "title": "Wikipedia (en): Malaysia Airlines Flight 17",
+      "locator": "Flight and shoot-down; Cruise; Flight data recordings"
+    },
+    {
+      "url": "https://www.euronews.com/2022/11/17/three-men-given-life-sentences-for-shooting-down-flight-mh17-over-ukraine-in-2014",
+      "title": "Euronews: Three men given life sentences for shooting down flight MH17 over Ukraine in 2014 | Euronews",
+      "locator": "Paragraph beginning “Two Russians and a Ukrainian were …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:netherlands",
+      "means": "air",
+      "path": [
+        {
+          "t": "2014-07-17T10:31Z",
+          "at": [4.76, 52.31],
+          "place": "Amsterdam-Schiphol",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+              "title": "Wikipedia (en): Malaysia Airlines Flight 17",
+              "locator": "Flight and shoot-down; Cruise; Flight data recordings"
+            }
+          ]
+        },
+        {
+          "t": "2014-07-17T11:45Z",
+          "at": [20.0, 51.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2014-07-17T12:53Z",
+          "at": [34.5, 48.6],
+          "place": "Bei Dnipro",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+              "title": "Wikipedia (en): Malaysia Airlines Flight 17",
+              "locator": "Flight and shoot-down; Cruise; Flight data recordings"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2014-07-17T13:20Z",
+          "at": [38.526, 48.127],
+          "place": "Bei Hrabowe",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+              "title": "Wikipedia (en): Malaysia Airlines Flight 17",
+              "locator": "Flight and shoot-down; Cruise; Flight data recordings"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:downing-of-flight-mh17"
+      }
+    ]
+  }
+}

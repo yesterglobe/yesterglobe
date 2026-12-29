@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-smog-of-london",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Der giftige Nebel von London",
+    "en": "The poisonous fog of London"
+  },
+  "summary": {
+    "de": "Fünf Tage lang sieht man die eigenen Füße nicht. Tausende ersticken.",
+    "en": "For five days people cannot see their own feet. Thousands suffocate."
+  },
+  "time": {
+    "start": "1952-12-05",
+    "end": "1952-12-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q913640",
+    "wikipedia": {
+      "en": "Great Smog of London",
+      "de": "Smog-Katastrophe in London 1952"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+      "title": "Wikipedia (en): Great Smog of London",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.nationalgeographic.com/history/article/great-smog-of-london-1952-coal-air-pollution-environmental-disaster",
+      "title": "National Geographic: How the Great Smog of London led to the passage of the Clean Air Act | National Geographic",
+      "locator": "Paragraphs beginning “How the Great Smog of London …”; “In 2012, researchers analyzed historic sources …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.1276, 51.5072],
+      "name": {
+        "de": "London",
+        "en": "London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Dezember 1952 ist es kalt und windstill. Millionen Londoner heizen mit billiger Kohle, dazu qualmen Kraftwerke und Fabriken. Der Rauch bleibt fünf Tage lang wie ein Deckel über der Stadt. Busse fahren nicht mehr, der Nebel dringt in die Häuser. Ärzte zählen zuerst 4000 Tote, neuere Schätzungen nennen 10.000 bis 12.000, vor allem Alte, Kinder und Kranke. 1956 verbietet ein Gesetz den dunklen Rauch in den Städten. Es gehört zu den ersten Gesetzen für saubere Luft.",
+        "en": "In December 1952 it is cold and windless. Millions of Londoners heat with cheap coal, and power stations and factories smoke as well. For five days the smoke lies over the city like a lid. Buses stop, and the fog creeps into houses. At first doctors count 4,000 dead; newer estimates speak of 10,000 to 12,000, above all old people, children and the sick. In 1956 a law bans dark smoke in towns. It is one of the first laws for clean air."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 4000,
+        "high": 12000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Nelson's Column during the Great Smog of 1952.jpg",
+        "caption": {
+          "de": "Die Nelson-Säule im Smog, Dezember 1952",
+          "en": "Nelson’s Column in the smog, December 1952"
+        },
+        "credit": "N T Stobbs",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Battersea Power Station, 1934 with only two chimneys (Our Generation, 1938).jpg",
+        "caption": {
+          "de": "Das Kohlekraftwerk Battersea mitten in London, dreißiger Jahre",
+          "en": "The coal-fired Battersea power station in the middle of London, 1930s"
+        },
+        "credit": "Andy Dingley (scanner)",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:soviet-famine-of-1946",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Hunger in der Sowjetunion",
+    "en": "Famine in the Soviet Union"
+  },
+  "summary": {
+    "de": "Das Land hat den Krieg gewonnen, und auf den Dörfern sterben Hunderttausende.",
+    "en": "The country has won the war, and in the villages hundreds of thousands die."
+  },
+  "time": {
+    "start": "1946-07",
+    "end": "1947-12"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q4027380",
+    "wikipedia": {
+      "en": "Soviet famine of 1946–1947",
+      "de": "Hungersnot in der Sowjetunion 1946–1947"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Soviet_famine_of_1946–1947",
+      "title": "Wikipedia (en): Soviet famine of 1946–1947",
+      "locator": "Introduction; Government policies"
+    },
+    {
+      "url": "https://soviethistory.msu.edu/1947/famine-of-1946-1947/",
+      "title": "Seventeen Moments in Soviet History: Famine of 1946-1947",
+      "locator": "Paragraphs beginning “Of the three major famines that …”; “Secondly, 1946 was a year of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [28.86, 47.01],
+      "name": {
+        "de": "Moldau und Ukraine",
+        "en": "Moldova and Ukraine"
+      },
+      "radiusKm": 300
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Krieg hat Pferde, Maschinen und Männer gekostet. 1946 kommt eine schwere Dürre dazu, vor allem in Moldau und der Ukraine. Trotzdem verlangt der Staat hohe Abgaben und verkauft Getreide ins Ausland. Auf den Dörfern bleibt zu wenig. Forscher schätzen die Zahl der Toten auf mehrere hunderttausend bis zwei Millionen, viele davon Kinder. In Moldau stirbt etwa jeder zwanzigste Mensch. Die Regierung schweigt darüber, deshalb weiß man über diesen Hunger lange sehr wenig.",
+        "en": "The war has cost horses, machines and men. In 1946 a severe drought is added, above all in Moldova and Ukraine. Even so the state demands high deliveries and sells grain abroad. Too little remains in the villages. Researchers put the number of dead at several hundred thousand to two million, many of them children. In Moldova about one person in twenty dies. The government keeps silent, so for a long time very little is known about this famine."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 300000,
+        "high": 2000000,
+        "confidence": "disputed"
+      }
+    ]
+  }
+}

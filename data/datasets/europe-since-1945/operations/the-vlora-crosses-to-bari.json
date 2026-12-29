@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:the-vlora-crosses-to-bari",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Vlora fährt von Durrës nach Bari",
+    "en": "The Vlora sails from Durrës to Bari"
+  },
+  "summary": {
+    "de": "Ohne Radar und mit Menschen bis in die Masten fährt das Schiff über die Adria. In Brindisi darf es nicht anlegen.",
+    "en": "Without radar and with people up its masts the ship crosses the Adriatic. It is not allowed to dock in Brindisi."
+  },
+  "time": {
+    "start": "1991-08-07",
+    "end": "1991-08-08"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Vlora_(ship)",
+      "title": "Wikipedia (en): Vlora (ship)",
+      "locator": "Boarding the ship (7 August); Crossing into Italy (8 August)"
+    },
+    {
+      "url": "https://it.euronews.com/2021/08/09/migrazioni-30-anni-fa-la-nave-vlora-carica-di-albanesi-in-fuga",
+      "title": "Euronews: Migrazioni: 30 anni fa la nave Vlora carica di albanesi in fuga | Euronews",
+      "locator": "Paragraph beginning “30 anni di migrazioni: dalla nave …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:albanians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1991-08-07T15:00Z",
+          "at": [19.45, 41.3],
+          "place": "Durrës",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Vlora_(ship)",
+              "title": "Wikipedia (en): Vlora (ship)",
+              "locator": "Boarding the ship (7 August); Crossing into Italy (8 August)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "1991-08-08T02:00Z",
+          "at": [18.02, 40.68],
+          "place": "Brindisi",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Vlora_(ship)",
+              "title": "Wikipedia (en): Vlora (ship)",
+              "locator": "Boarding the ship (7 August); Crossing into Italy (8 August)"
+            }
+          ]
+        },
+        {
+          "t": "1991-08-08T09:00Z",
+          "at": [16.86, 41.14],
+          "place": "Bari",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Vlora_(ship)",
+              "title": "Wikipedia (en): Vlora (ship)",
+              "locator": "Boarding the ship (7 August); Crossing into Italy (8 August)"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:voyage-of-the-vlora"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:grenfell-tower-fire",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Das Feuer im Grenfell Tower",
+    "en": "The Grenfell Tower fire"
+  },
+  "summary": {
+    "de": "Ein kaputter Kühlschrank, eine brennbare Fassade: 72 Menschen sterben.",
+    "en": "A faulty fridge, cladding that burns: 72 people die."
+  },
+  "time": "2017-06-14",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q30274958",
+    "wikipedia": {
+      "en": "Grenfell Tower fire",
+      "de": "Brand im Grenfell Tower"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Grenfell_Tower_fire",
+      "title": "Wikipedia (en): Grenfell Tower fire",
+      "locator": "Introduction; Building and construction; Renovation; Initial fire (00:50–01:15)"
+    },
+    {
+      "url": "https://www.thejournal.ie/grenfell-tower-fire-final-landmark-report-published-6478825-Sep2024/",
+      "title": "The Journal: Grenfell Tower report criticises 'decades of failure' by UK Government and takes aim at Kingspan",
+      "locator": "Paragraphs beginning “THE DEVASTATING GRENFELL Tower fire which …”; “Grenfell Tower report criticises 'decades of …”; “The report said Kingspan “embarked on …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.216, 51.5141],
+      "name": {
+        "de": "North Kensington, London",
+        "en": "North Kensington, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 14. Juni 2017 beginnt in einem Hochhaus in London ein Kühlschrank zu brennen. Bei der Renovierung hatte man das Haus mit billigen Platten verkleidet, die brennen. Die Flammen laufen außen bis zum 24. Stock hinauf. Die Feuerwehr sagt den Leuten lange, sie sollen in ihren Wohnungen bleiben. 72 Menschen sterben. Es ist ein Haus mit Sozialwohnungen. Eine Untersuchung spricht 2024 von Jahrzehnten des Versagens und von Firmen, die gelogen haben.",
+        "en": "In the night before 14 June 2017 a fridge starts to burn in a tower block in London. During renovation the building had been clad in cheap panels that burn. The flames run up the outside of its 24 storeys. For a long time the fire brigade tells people to stay in their flats. 72 people die. It is a block of social housing. In 2024 an inquiry speaks of decades of failure and of companies that lied."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 72
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Grenfell Tower fire.jpg",
+        "caption": {
+          "de": "Das Hochhaus um 4.43 Uhr, 14. Juni 2017",
+          "en": "The tower at 4.43 a.m., 14 June 2017"
+        },
+        "credit": "Natalie_Oxford on Twitter",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Grenfell Tower remains.jpg",
+        "caption": {
+          "de": "Das ausgebrannte Haus zwei Tage später",
+          "en": "The burnt-out building two days later"
+        },
+        "credit": "ChiralJon",
+        "license": "CC BY 2.0"
+      }
+    ]
+  }
+}

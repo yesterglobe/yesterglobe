@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:russian-apartment-bombings",
+  "kind": "event.society",
+  "title": {
+    "de": "Bomben in Russlands Wohnhäusern",
+    "en": "Bombs in Russia’s apartment blocks"
+  },
+  "summary": {
+    "de": "300 Menschen sterben im Schlaf. Ein unbekannter Premier wird zum starken Mann.",
+    "en": "300 people die in their sleep. An unknown prime minister becomes the strong man."
+  },
+  "time": {
+    "start": "1999-09-04",
+    "end": "1999-09-16"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q967844",
+    "wikipedia": {
+      "en": "1999 Russian apartment bombings",
+      "de": "Sprengstoffanschläge auf Wohnhäuser in Russland"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1999_Russian_apartment_bombings",
+      "title": "Wikipedia (en): 1999 Russian apartment bombings",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.rferl.org/a/putin-russia-president-1999-chechnya-apartment-bombings/30097551.html",
+      "title": "Radio Free Europe/Radio Liberty: Two Decades On, Smoldering Questions About The Russian President's Vault To Power",
+      "locator": "Paragraphs beginning “We will pursue them everywhere,” he …”; “In announcing he was elevating a …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/putin-vladimir",
+      "title": "Encyclopedia.com: Putin, Vladimir",
+      "locator": "Paragraph beginning “When Vladimir Putin was appointed prime …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.7, 55.656],
+      "name": {
+        "de": "Moskau",
+        "en": "Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:chechens",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im August 1999 macht der kranke Boris Jelzin den Chef des Geheimdienstes zum Premier: Wladimir Putin, den kaum jemand kennt. Im September explodieren nachts vier Wohnhäuser in Moskau und zwei anderen Städten. Mehr als 300 Menschen sterben. Putin gibt Tschetschenen die Schuld und schwört, sie überall zu jagen, notfalls auf der Toilette. In Rjasan werden Geheimdienstleute ertappt, die in einem Wohnhaus ein Gerät versteckt haben. Es war eine Übung, sagt der FSB, und nur Zucker. Fragen danach werden nie beantwortet. Putin wird sehr beliebt. Am letzten Tag des Jahres übernimmt er den Kreml.",
+        "en": "In August 1999 the ailing Boris Yeltsin makes the head of the secret service prime minister: Vladimir Putin, whom hardly anyone knows. In September four apartment blocks blow up in Moscow and two other cities. More than 300 people die. Putin blames Chechens and vows to hunt them everywhere, in the toilet if need be. In Ryazan secret service men are caught who have hidden a device in an apartment block. It was an exercise, says the FSB, and only sugar. Questions about it are never answered. Putin becomes very popular. On the last day of the year he takes over the Kremlin."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 300
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "RIAN archive 140276 Removing rubble at site of damaged apartment house on Kashira Highway.jpg",
+        "caption": {
+          "de": "Helfer räumen die Trümmer eines Hauses in Moskau, 14. September 1999",
+          "en": "Rescuers clear the rubble of a building in Moscow, 14 September 1999"
+        },
+        "credit": "Oleg Lastochkin / Олег Ласточкин",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

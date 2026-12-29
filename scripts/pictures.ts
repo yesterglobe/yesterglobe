@@ -332,6 +332,13 @@ const EUROPE_NATIONS: Scene = {
   zoom: 3.7,
   paths: true,
 };
+/** The spring after the Wall: the Iron Curtain has gone, the Soviet Union and Yugoslavia still stand. */
+const EUROPE_UNITED: Scene = {
+  t: fromCivil(1990, 3, 12),
+  span: 60,
+  center: [20, 51],
+  zoom: 3.7,
+};
 /** Berlin at twenty past midnight, with all crossings open. */
 const BERLIN: Scene = {
   t: fromCivil(1989, 11, 9) + 23.33 / 24,
@@ -428,6 +435,11 @@ const STORIES = {
     scene: EUROPE_NATIONS,
     de: ['Europa von 1789 bis 1936', 'Von der Bastille bis Spanien'],
     en: ['Europe from 1789 to 1936', 'From the Bastille to Spain'],
+  },
+  'europe-europe-since-1945': {
+    scene: EUROPE_UNITED,
+    de: ['Europa seit 1945', 'Mauer, Union, Ukraine'],
+    en: ['Europe since 1945', 'Wall, union, Ukraine'],
   },
   'ww2-how-the-war-began': {
     scene: POLAND,
@@ -674,6 +686,11 @@ function cards(): Map<string, Card> {
     scene: EUROPE_NATIONS,
     title: l === 'de' ? 'Europa bis 1936' : 'Europe until 1936',
     line: l === 'de' ? 'Revolution, Fabriken, Weltkrieg' : 'Revolution, factories, world war',
+  }));
+  both('topic-europe-since-1945', (l) => ({
+    scene: EUROPE_UNITED,
+    title: l === 'de' ? 'Europa seit 1945' : 'Europe since 1945',
+    line: l === 'de' ? 'Kalter Krieg, Mauerfall, Union' : 'Cold War, fall of the Wall, union',
   }));
   both('topic-milestones', (l) => ({
     scene: { t: fromCivil(1969, 7, 20), center: [-60, 28], zoom: 2.4 },

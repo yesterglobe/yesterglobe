@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:covid-19-in-europe",
+  "kind": "event.science.medicine",
+  "title": {
+    "de": "Corona in Europa",
+    "en": "Covid in Europe"
+  },
+  "summary": {
+    "de": "In Bergamo fahren Armeelaster die Särge weg. Ein ganzer Kontinent bleibt zu Hause.",
+    "en": "In Bergamo army lorries take the coffins away. A whole continent stays at home."
+  },
+  "time": {
+    "start": "2020-02-21",
+    "end": "2023-05-05"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Italy",
+      "title": "Wikipedia (en): COVID-19 pandemic in Italy",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Europe",
+      "title": "Wikipedia (en): COVID-19 pandemic in Europe",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2022/03/18/italy-marks-2nd-anniversary-of-haunting-covid-19-milestone",
+      "title": "Euronews: Italy marks 2nd anniversary of haunting COVID-19 milestone | Euronews",
+      "locator": "Paragraph beginning “Italy marked the second anniversary of …”"
+    },
+    {
+      "url": "https://www.who.int/europe/news/item/12-05-2022-two-million-confirmed-deaths-from-covid-19-in-the-european-region",
+      "title": "World Health Organization: Two million confirmed deaths from COVID-19 in the European Region",
+      "locator": "Paragraph beginning “Video – 2 million COVID deaths …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.6696, 45.6983],
+      "name": {
+        "de": "Bergamo",
+        "en": "Bergamo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "formation:european-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 21. Februar 2020 findet man in der Lombardei die ersten Menschen, die sich dort mit dem neuen Coronavirus angesteckt haben. Am 9. März verordnet Italien allen 60 Millionen Bürgern, zu Hause zu bleiben. Am 18. März rollen nachts Lastwagen der Armee durch Bergamo, die Krematorien der Stadt schaffen die Toten nicht mehr. Mitte März ist das Virus in jedem Land Europas. Auch als es Impfstoffe gibt, kommen neue Wellen. Bis Mai 2022 zählt die Weltgesundheitsorganisation in ihrer Region Europa zwei Millionen Tote.",
+        "en": "On 21 February 2020 the first people infected with the new coronavirus in Lombardy itself are found. On 9 March Italy orders all its 60 million citizens to stay at home. On 18 March army lorries roll through Bergamo; the city’s crematoria can no longer cope with the dead. By mid-March the virus is in every country of Europe. Even when there are vaccines, new waves come. By May 2022 the World Health Organization counts two million deaths in its European region."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Covid-19 San Salvatore 09.jpg",
+        "caption": {
+          "de": "Eine Schicht ist zu Ende: im Krankenhaus von Pesaro in Italien, 19. März 2020",
+          "en": "A shift is over: in the hospital of Pesaro in Italy, 19 March 2020"
+        },
+        "credit": "Alberto Giuliani",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Mascherine regalate dalla Grafica Veneta alla Regione Veneto.jpg",
+        "caption": {
+          "de": "Diese Masken hat eine Druckerei in Venetien verschenkt, März 2020",
+          "en": "These masks were given away by a printing firm in Veneto, March 2020"
+        },
+        "credit": "Holapaco77",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

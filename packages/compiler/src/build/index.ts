@@ -9,6 +9,7 @@ import {
   fromGregorian,
   type Instant,
   type Locale,
+  ONGOING,
   parseDate,
   parseSpan,
   type SpanInput,
@@ -46,7 +47,6 @@ interface AssetFile {
 }
 
 const compress = promisify(brotliCompress);
-const ONGOING = fromGregorian(2100);
 
 /** Compiles data/ into build/atlas: one database and a folder of immutable assets. */
 export async function build(): Promise<boolean> {

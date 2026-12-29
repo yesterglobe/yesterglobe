@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:transnistria-war",
+  "kind": "event.war",
+  "title": {
+    "de": "Krieg am Dnister",
+    "en": "War on the Dniester"
+  },
+  "summary": {
+    "de": "Ein Staat entsteht, den niemand anerkennt. Es gibt ihn bis heute.",
+    "en": "A state emerges that nobody recognises. It still exists today."
+  },
+  "time": {
+    "start": "1992-03-01",
+    "end": "1992-07-21"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q285280",
+    "wikipedia": {
+      "en": "Transnistrian War"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Transnistrian_War",
+      "title": "Wikipedia (en): Transnistrian War",
+      "locator": "Introduction; Political conflict"
+    },
+    {
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/trans-dniester-republic",
+      "title": "Encyclopedia.com: Trans-Dniester Republic",
+      "locator": "Paragraph beginning “Conflict peaked in the summer of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [29.4869, 46.8306],
+      "name": {
+        "de": "Bender am Dnister",
+        "en": "Bender on the Dniester"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:moldova",
+        "role": "participant"
+      },
+      {
+        "actor": "state:transnistria",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Moldau wird 1991 unabhängig. In einem schmalen Streifen östlich des Dnister leben viele Russen und Ukrainer. Sie fürchten, das Land könne sich mit Rumänien vereinen, und gründen einen eigenen Staat: Transnistrien. Ab März 1992 wird gekämpft, am schlimmsten im Juni in der Stadt Bender. Die russische 14. Armee greift auf der Seite der Abtrünnigen ein. 700 bis 1000 Menschen sterben. Seit dem 21. Juli 1992 schweigen die Waffen. Russische Soldaten sind geblieben. Kein Staat der Welt erkennt das Land an.",
+        "en": "Moldova becomes independent in 1991. In a narrow strip east of the Dniester many Russians and Ukrainians live. They fear that the country could unite with Romania, and they found a state of their own: Transnistria. From March 1992 there is fighting, worst in June in the town of Bender. The Russian 14th Army steps in on the side of the breakaway region. 700 to 1,000 people die. Since 21 July 1992 the guns have been silent. Russian soldiers have stayed. No state in the world recognises the country."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 700,
+        "high": 1000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bender 1992.jpg",
+        "caption": {
+          "de": "Bender im Sommer 1992",
+          "en": "Bender in the summer of 1992"
+        },
+        "credit": "Unknown",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "Building still showing damage from the brief fighting in Bendery during Transnistria's war for independence from Moldova (15419098223).jpg",
+        "caption": {
+          "de": "Einschüsse in Bender, noch 2014 zu sehen",
+          "en": "Bullet holes in Bender, still visible in 2014"
+        },
+        "credit": "Clay Gilliland",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

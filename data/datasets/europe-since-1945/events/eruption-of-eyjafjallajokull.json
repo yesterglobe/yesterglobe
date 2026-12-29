@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:eruption-of-eyjafjallajokull",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Ein Vulkan legt Europas Flugzeuge still",
+    "en": "A volcano grounds Europe’s aircraft"
+  },
+  "summary": {
+    "de": "Sechs Tage lang ist der Himmel leer. Zehn Millionen sitzen fest.",
+    "en": "For six days the sky is empty. Ten million people are stuck."
+  },
+  "time": {
+    "start": "2010-04-14",
+    "end": "2010-04-20"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q269442",
+    "wikipedia": {
+      "en": "2010 eruptions of Eyjafjallajökull",
+      "de": "Ausbruch des Eyjafjallajökull 2010"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallajökull",
+      "title": "Wikipedia (en): 2010 eruptions of Eyjafjallajökull",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.cbsnews.com/news/iceland-volcano-ash-grounds-european-air-travel/",
+      "title": "CBS News: Iceland Volcano Ash Grounds European Air Travel - CBS News",
+      "locator": "Paragraph beginning “Britain's air traffic service banned all …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-19.6133, 63.6314],
+      "name": {
+        "de": "Eyjafjallajökull",
+        "en": "Eyjafjallajökull"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:iceland",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 14. April 2010 bricht auf Island unter einem Gletscher der Vulkan Eyjafjallajökull aus. Er schleudert feine Asche hoch in die Luft. Der Wind trägt sie nach Europa. Asche kann Triebwerke zerstören, darum sperren rund 20 Länder ihren Himmel. Sechs Tage lang geht fast nichts. Zehn Millionen Reisende sitzen fest. Nie seit dem Zweiten Weltkrieg stand der Luftverkehr so still.",
+        "en": "On 14 April 2010 the volcano Eyjafjallajökull erupts in Iceland beneath a glacier. It throws fine ash high into the air. The wind carries it to Europe. Ash can destroy engines, so about 20 countries close their skies. For six days almost nothing moves. Ten million travellers are stuck. Air traffic had never stood so still since the Second World War."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Eyjafjallajokull-April-17.JPG",
+        "caption": {
+          "de": "Der Ausbruch am 17. April 2010",
+          "en": "The eruption on 17 April 2010"
+        },
+        "credit": "Árni Friðriksson",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Ash plume from Eyjafjallajokull Volcano over the North Atlantic, April 15, 2010 - A2010105.1330.250m.jpg",
+        "caption": {
+          "de": "Die Aschewolke über dem Nordatlantik, 15. April 2010",
+          "en": "The ash cloud over the North Atlantic, 15 April 2010"
+        },
+        "credit": "NASA / MODIS Rapid Response team",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

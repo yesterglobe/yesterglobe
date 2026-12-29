@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:bucha-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Das Massaker von Butscha",
+    "en": "The Bucha massacre"
+  },
+  "summary": {
+    "de": "Als die Russen fort sind, liegen die Toten auf der Straße.",
+    "en": "When the Russians have gone, the dead are lying in the street."
+  },
+  "time": {
+    "start": "2022-03-04",
+    "end": "2022-03-31"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q111467700",
+    "wikipedia": {
+      "en": "Bucha massacre",
+      "de": "Massaker von Butscha"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bucha_massacre",
+      "title": "Wikipedia (en): Bucha massacre",
+      "locator": "Introduction; Russian response and denial"
+    },
+    {
+      "url": "https://kyivindependent.com/uncovering-the-scope-of-the-bucha-massacre/",
+      "title": "The Kyiv Independent: Uncovering the scope of the Bucha massacre",
+      "locator": "Paragraph beginning “According to interviews with local officials …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [30.213, 50.543],
+      "name": {
+        "de": "Butscha",
+        "en": "Bucha"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:ukrainians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Einen Monat lang ist Butscha bei Kyjiw von russischen Soldaten besetzt. Sie erschießen Menschen in Häusern, Höfen und auf der Straße, vielen sind die Hände gebunden. Ein Mann liegt tot neben seinem Fahrrad. Anfang April 2022 gehen die Bilder um die Welt. 458 Tote werden gefunden, darunter neun Kinder. 419 von ihnen wurden mit Waffen getötet. Moskau behauptet, alles sei gestellt. Das ist widerlegt, auch durch Satellitenbilder aus dem März.",
+        "en": "For a month Bucha near Kyiv is occupied by Russian soldiers. They shoot people in houses, in yards and in the street, many with their hands tied. One man lies dead next to his bicycle. In early April 2022 the pictures go round the world. 458 dead are found, nine children among them. 419 of them were killed with weapons. Moscow claims that everything was staged. That has been disproved, also by satellite images from March."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "victims",
+        "best": 419
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bucha after Russian occupation (04).jpg",
+        "caption": {
+          "de": "Ermittler bergen in Butscha die Toten, 8. April 2022",
+          "en": "Investigators recover the dead in Bucha, 8 April 2022"
+        },
+        "credit": "National Police of Ukraine",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

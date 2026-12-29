@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:heysel-stadium-disaster",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Tod im Heysel-Stadion",
+    "en": "Death at the Heysel Stadium"
+  },
+  "summary": {
+    "de": "Vor dem Endspiel fliehen Fans vor Schlägern. Eine Mauer bricht.",
+    "en": "Before the final, fans flee from attackers. A wall gives way."
+  },
+  "time": "1985-05-29",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q323888",
+    "wikipedia": {
+      "en": "Heysel Stadium disaster",
+      "de": "Katastrophe von Heysel"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Heysel_Stadium_disaster",
+      "title": "Wikipedia (en): Heysel Stadium disaster",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2022/05/26/uk-soccer-champions-liv-mad-heysel",
+      "title": "Euronews: Soccer-Liverpool parade timing jars with Heysel victim's son | Euronews",
+      "locator": "Paragraph beginning “Sunday also marks the anniversary of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.3339, 50.895],
+      "name": {
+        "de": "Heysel-Stadion, Brüssel",
+        "en": "Heysel Stadium, Brussels"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      },
+      {
+        "actor": "state:italian-republic",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Brüssel soll am 29. Mai 1985 das Endspiel um den Europapokal beginnen: Juventus Turin gegen Liverpool. Das Stadion ist alt und bröckelt. Anhänger aus Liverpool stürmen den Nachbarblock. Dort stehen viele Italiener. Sie drängen zur Seite, eine Mauer stürzt um. 39 Menschen sterben, 600 werden verletzt. Trotzdem wird gespielt, aus Angst vor noch mehr Gewalt. Englische Vereine dürfen fünf Jahre lang nicht mehr in Europa spielen. 14 Liverpooler Fans werden später verurteilt.",
+        "en": "In Brussels the European Cup final is about to begin on 29 May 1985: Juventus against Liverpool. The stadium is old and crumbling. Fans from Liverpool storm the neighbouring section. Many Italians stand there. They push to the side, and a wall collapses. 39 people die, 600 are injured. The match is played all the same, for fear of even more violence. English clubs may not play in Europe for five years. 14 Liverpool fans are later convicted."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 39
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Heysel Stadium memorial, St John's Gardens.jpg",
+        "caption": {
+          "de": "Liverpool erinnert an die Toten von Heysel",
+          "en": "Liverpool remembers the dead of Heysel"
+        },
+        "credit": "Rodhullandemu",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

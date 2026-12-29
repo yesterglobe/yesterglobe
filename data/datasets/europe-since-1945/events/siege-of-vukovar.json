@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:siege-of-vukovar",
+  "kind": "event.battle.siege",
+  "title": {
+    "de": "Vukovar wird zerschossen",
+    "en": "Vukovar is shot to pieces"
+  },
+  "summary": {
+    "de": "87 Tage lang hält eine Kleinstadt gegen eine Armee stand.",
+    "en": "For 87 days a small town holds out against an army."
+  },
+  "time": {
+    "start": "1991-08-25",
+    "end": "1991-11-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q505939",
+    "wikipedia": {
+      "en": "Battle of Vukovar",
+      "de": "Schlacht um Vukovar"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vukovar",
+      "title": "Wikipedia (en): Battle of Vukovar",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.icty.org/en/press/mrk%C5%A1i%C4%87-found-guilty-aiding-and-abetting-murders-ov%C4%8Dara-and-%C5%A1ljivan%C4%8Danin-guilty-mistreatment",
+      "title": "ICTY: Mrkšić found guilty of aiding and abetting murders at Ovčara, and Šljivančanin guilty of mistreatment, Radić acquitted",
+      "locator": "Paragraph beginning “Mrkšić was found guilty of aiding …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.0083, 45.3469],
+      "name": {
+        "de": "Vukovar",
+        "en": "Vukovar"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:socialist-yugoslavia",
+        "role": "participant"
+      },
+      {
+        "actor": "state:croatia",
+        "role": "participant"
+      },
+      {
+        "actor": "people:croats",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In Kroatien wollen viele Serben nicht in einem kroatischen Staat leben. Belgrad und die Armee helfen ihnen mit Waffen. Ende August 1991 umzingeln sie Vukovar an der Donau. Rund 1800 Kroaten verteidigen die Stadt gegen bis zu 36.000 Mann. An manchen Tagen fallen 12.000 Granaten. Die Menschen leben in Kellern. Am 18. November fällt die Stadt, etwa 3000 Menschen sind tot. Mindestens 20.000 Einwohner werden vertrieben. Keine Stadt in Europa ist seit dem Zweiten Weltkrieg so zerstört worden.",
+        "en": "In Croatia many Serbs do not want to live in a Croatian state. Belgrade and the army help them with weapons. At the end of August 1991 they surround Vukovar on the Danube. About 1,800 Croats defend the town against up to 36,000 men. On some days 12,000 shells fall. People live in cellars. On 18 November the town falls, and about 3,000 people are dead. At least 20,000 inhabitants are driven out. No town in Europe has been destroyed like this since the Second World War."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 3000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Croatian War 1991 Vukovar street.jpg",
+        "caption": {
+          "de": "Vukovar, November 1991",
+          "en": "Vukovar, November 1991"
+        },
+        "credit": "Peter Denton",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "image",
+        "commons": "Croatian War 1991 Vukovar destroyed tank.jpg",
+        "caption": {
+          "de": "Ein zerstörter jugoslawischer Panzer in Vukovar",
+          "en": "A destroyed Yugoslav tank in Vukovar"
+        },
+        "credit": "Peter Denton",
+        "license": "CC BY-SA 2.0"
+      }
+    ]
+  }
+}

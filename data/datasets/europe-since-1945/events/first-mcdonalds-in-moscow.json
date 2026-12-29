@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:first-mcdonalds-in-moscow",
+  "kind": "event.society.daily-life",
+  "title": {
+    "de": "Hamburger in Moskau",
+    "en": "Hamburgers in Moscow"
+  },
+  "summary": {
+    "de": "Mehr als 30.000 Menschen stehen Schlange für einen Hamburger.",
+    "en": "More than 30,000 people queue for a hamburger on Pushkin Square."
+  },
+  "time": {
+    "start": "1990-01-31",
+    "end": "2022-05-16"
+  },
+  "salience": 1,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/McDonald's_in_Russia",
+      "title": "Wikipedia (en): McDonald's in Russia",
+      "locator": "Entry plans; Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2022/05/18/ukraine-crisis-mcdonald-s-corp",
+      "title": "Euronews: Russians line up for final Big Mac ahead of McDonald's exit | Euronews",
+      "locator": "Paragraph beginning “The company had already decided to …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [37.604, 55.7655],
+      "name": {
+        "de": "Puschkinplatz, Moskau",
+        "en": "Pushkin Square, Moscow"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 31. Januar 1990 öffnet am Puschkinplatz das erste McDonald’s der Sowjetunion. Mehr als 30.000 Menschen stehen stundenlang an, so viele wie noch nie bei einer Eröffnung der Kette. Jahrelang hat der Kanadier George Cohon darüber verhandelt. Für viele schmeckt so die neue Freiheit. 2022, nach dem russischen Überfall auf die Ukraine, verlässt die Kette das Land.",
+        "en": "On 31 January 1990 the first McDonald’s in the Soviet Union opens on Pushkin Square. More than 30,000 people queue for hours, more than at any opening of the chain before. The Canadian George Cohon had negotiated for years. For many people this is what the new freedom tastes like. In 2022, after Russia’s invasion of Ukraine, the chain leaves the country."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Макдо́налдс.png",
+        "caption": {
+          "de": "Ein McDonald’s in Moskau, Januar 2022",
+          "en": "A McDonald’s in Moscow, January 2022"
+        },
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}

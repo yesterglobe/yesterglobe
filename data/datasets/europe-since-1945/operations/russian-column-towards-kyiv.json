@@ -1,0 +1,130 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:russian-column-towards-kyiv",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Russische Truppen rücken auf Kyjiw vor",
+    "en": "Russian troops advance on Kyiv"
+  },
+  "summary": {
+    "de": "Von Belarus aus kommen sie bis in die Vororte. 64 Kilometer lang ist die Kolonne, dann bleibt sie stecken.",
+    "en": "From Belarus they get as far as the suburbs. The column is 64 kilometres long, then it gets stuck."
+  },
+  "time": {
+    "start": "2022-02-24",
+    "end": "2022-04-01"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Russian_Kyiv_convoy",
+      "title": "Wikipedia (en): Russian Kyiv convoy",
+      "locator": "Introduction; Movements"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bucha_massacre",
+      "title": "Wikipedia (en): Bucha massacre",
+      "locator": "Background"
+    },
+    {
+      "url": "https://kyivindependent.com/russias-war-against-ukraine-timeline/",
+      "title": "The Kyiv Independent: When did the war in Ukraine start?",
+      "locator": "Paragraph beginning “The Kyiv Independent has compiled a …”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:russia",
+      "means": "army",
+      "path": [
+        {
+          "t": "2022-02-24",
+          "at": [29.9, 51.45],
+          "place": "Grenze zu Belarus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_Kyiv_convoy",
+              "title": "Wikipedia (en): Russian Kyiv convoy",
+              "locator": "Introduction; Movements"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        },
+        {
+          "t": "2022-02-25",
+          "at": [29.9, 50.94],
+          "place": "Ivankiv",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Russian_Kyiv_convoy",
+              "title": "Wikipedia (en): Russian Kyiv convoy",
+              "locator": "Introduction; Movements"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2022-02-27",
+          "at": [30.22, 50.55],
+          "place": "Butscha",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bucha_massacre",
+              "title": "Wikipedia (en): Bucha massacre",
+              "locator": "Background"
+            }
+          ]
+        },
+        {
+          "t": "2022-03-30",
+          "at": [30.22, 50.55],
+          "place": "Butscha",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bucha_massacre",
+              "title": "Wikipedia (en): Bucha massacre",
+              "locator": "Background"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "2022-04-01",
+          "at": [29.9, 51.45],
+          "place": "Grenze zu Belarus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bucha_massacre",
+              "title": "Wikipedia (en): Bucha massacre",
+              "locator": "Background"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Punkt ist aus der Beschreibung geschätzt.",
+            "en": "The point is estimated from the description."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:battle-of-kyiv-2022"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:charlie-hebdo-attack",
+  "kind": "event.society",
+  "title": {
+    "de": "Der Anschlag auf „Charlie Hebdo“",
+    "en": "The attack on Charlie Hebdo"
+  },
+  "summary": {
+    "de": "Zwei Männer stürmen eine Redaktion und erschießen Frankreichs bekannteste Zeichner.",
+    "en": "Two men storm a magazine’s office and shoot France’s best-known cartoonists."
+  },
+  "time": {
+    "start": "2015-01-07",
+    "end": "2015-01-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q18718876",
+    "wikipedia": {
+      "en": "Charlie Hebdo shooting",
+      "de": "Anschlag auf Charlie Hebdo"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Charlie_Hebdo_shooting",
+      "title": "Wikipedia (en): Charlie Hebdo shooting",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.euronews.com/2020/09/01/charlie-hebdo-trial-how-the-terror-attacks-unfolded",
+      "title": "Euronews: Charlie Hebdo trial: How the terror attacks unfolded five years ago | Euronews",
+      "locator": "Paragraphs beginning “Among those who died at the …”; “France will reopen one of the …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [2.3705, 48.8592],
+      "name": {
+        "de": "Paris",
+        "en": "Paris"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Zeitschrift „Charlie Hebdo“ macht sich über alles lustig, auch über Religionen. Sie hat Karikaturen des Propheten Mohammed gedruckt. Am 7. Januar 2015 stürmen zwei Brüder die Redaktion in Paris und töten zwölf Menschen, darunter die Zeichner Charb, Cabu und Wolinski. Zwei Tage später nimmt ein Bekannter von ihnen Geiseln in einem jüdischen Supermarkt und ermordet vier. Millionen gehen auf die Straße. „Je suis Charlie“ steht auf ihren Schildern: Ich bin Charlie. Die nächste Ausgabe erscheint in fast acht Millionen Exemplaren.",
+        "en": "The magazine “Charlie Hebdo” makes fun of everything, religions too. It has printed cartoons of the Prophet Muhammad. On 7 January 2015 two brothers storm its office in Paris and kill twelve people, among them the cartoonists Charb, Cabu and Wolinski. Two days later an acquaintance of theirs takes hostages in a Jewish supermarket and murders four. Millions take to the streets. “Je suis Charlie” say their signs: I am Charlie. The next issue is printed in almost eight million copies."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 16
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "11 janvier 2015 - 16h23 Place de la Bastille.jpg",
+        "caption": {
+          "de": "An der Place de la Bastille in Paris kommt man nicht mehr vorwärts, 11. Januar 2015",
+          "en": "At the Place de la Bastille in Paris nobody can move forward, 11 January 2015"
+        },
+        "credit": "GodefroyParis",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "JeSuisCharlie Berlin 07.01.2015 19-43-49.jpg",
+        "caption": {
+          "de": "„Ich bin Charlie“: Trauernde in Berlin am Abend des Anschlags",
+          "en": "“I am Charlie”: mourners in Berlin on the evening of the attack"
+        },
+        "credit": "Dirk Ingo Franke",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

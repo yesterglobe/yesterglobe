@@ -1,0 +1,100 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:north-sea-flood-of-1953",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Sturmflut von 1953",
+    "en": "The North Sea flood of 1953"
+  },
+  "summary": {
+    "de": "In einer Winternacht brechen in den Niederlanden die Deiche.",
+    "en": "On a winter night the dykes break in the Netherlands."
+  },
+  "time": {
+    "start": "1953-01-31",
+    "end": "1953-02-01"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q504934",
+    "wikipedia": {
+      "en": "North Sea flood of 1953",
+      "de": "Flutkatastrophe von 1953"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+      "title": "Wikipedia (en): North Sea flood of 1953",
+      "locator": "Introduction; Flooding summary; Warnings"
+    },
+    {
+      "url": "https://www.canonvannederland.nl/en/watersnood",
+      "title": "Canon van Nederland: The great flood - Canon van Nederland",
+      "locator": "Paragraph beginning “The Delta Works are renowned across …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delta_Works",
+      "title": "Wikipedia (en): Delta Works",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [3.92, 51.65],
+      "name": {
+        "de": "Zeeland",
+        "en": "Zeeland"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:netherlands",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:belgium",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "In der Nacht zum 1. Februar 1953 drückt ein Orkan die Nordsee nach Süden, dazu ist Springflut. Das Radio schweigt nachts, darum warnt niemand. Gegen drei Uhr brechen in Zeeland die Deiche. Menschen sitzen auf Dächern und warten tagelang. 1836 sterben in den Niederlanden, 307 in England, andere in Belgien und auf See. Danach beschließen die Niederlande ein riesiges Bauwerk: Die Deltawerke riegeln die Flussmündungen ab. Das letzte große Tor wird 1997 fertig.",
+        "en": "In the night before 1 February 1953 a storm pushes the North Sea southwards at the time of a spring tide. The radio is silent at night, so nobody gives a warning. Around three o’clock the dykes in Zeeland break. People sit on roofs and wait for days. 1,836 die in the Netherlands, 307 in England, others in Belgium and at sea. Afterwards the Dutch decide on a huge work: the Delta Works close off the river mouths. The last great gate is finished in 1997."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Watersnoodramp 1953.jpg",
+        "caption": {
+          "de": "Überflutetes Land in den Niederlanden, aus einem Hubschrauber",
+          "en": "Flooded land in the Netherlands, from a helicopter"
+        },
+        "credit": "Agency for International Development",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Oosterscheldekering-pohled.jpg",
+        "caption": {
+          "de": "Seit der Flut gebaut: das Sperrwerk an der Oosterschelde",
+          "en": "Built since the flood: the barrier on the Oosterschelde"
+        },
+        "credit": "Vladimír Šiman (online)",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

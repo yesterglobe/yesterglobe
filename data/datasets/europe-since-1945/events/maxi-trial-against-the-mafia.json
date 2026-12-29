@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:maxi-trial-against-the-mafia",
+  "kind": "event.politics",
+  "title": {
+    "de": "Der Prozess gegen die Mafia",
+    "en": "The trial against the Mafia"
+  },
+  "summary": {
+    "de": "475 Angeklagte in einem Bunker. Zwei Richter bezahlen dafür mit dem Leben.",
+    "en": "475 defendants in a bunker. Two judges pay for it with their lives."
+  },
+  "time": {
+    "start": "1986-02-10",
+    "end": "1992-07-19"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q600131",
+    "wikipedia": {
+      "en": "Maxi Trial",
+      "de": "Maxi-Prozess"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maxi_Trial",
+      "title": "Wikipedia (en): Maxi Trial",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capaci_bombing",
+      "title": "Wikipedia (en): Capaci bombing",
+      "locator": "Introduction; Bombing"
+    },
+    {
+      "url": "https://www.wantedinrome.com/news/italy-marks-30-years-since-murder-of-anti-mafia-judge-falcone.html",
+      "title": "Wanted in Rome: Italy marks 34 years since murder of anti-mafia judge Giovanni Falcone",
+      "locator": "Paragraph beginning “The massive bomb, which consisted of …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3583, 38.1333],
+      "name": {
+        "de": "Palermo",
+        "en": "Palermo"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:italian-republic",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Lange gilt das Gesetz des Schweigens. Dann bricht der Boss Tommaso Buscetta das Schweigen und erzählt alles dem Richter Giovanni Falcone. Am 10. Februar 1986 beginnt in Palermo der größte Prozess der Mafia-Geschichte, in einem eigens gebauten Bunker. 475 Männer sind angeklagt, 338 werden verurteilt. Zum ersten Mal stellt ein Gericht fest, dass es die Cosa Nostra als feste Organisation gibt. Am 23. Mai 1992 rächt sich die Mafia: Eine halbe Tonne Sprengstoff unter der Autobahn tötet Falcone, seine Frau und drei Polizisten. 57 Tage später stirbt auch sein Kollege Paolo Borsellino. Das ganze Land trauert.",
+        "en": "For a long time the law of silence holds. Then the boss Tommaso Buscetta breaks the silence and tells everything to the judge Giovanni Falcone. On 10 February 1986 the biggest trial in the history of the Mafia begins in Palermo, in a bunker built for the purpose. 475 men are charged, and 338 are convicted. For the first time a court finds that Cosa Nostra exists as a fixed organisation. On 23 May 1992 the Mafia takes revenge: half a tonne of explosives under the motorway kills Falcone, his wife and three police officers. 57 days later his colleague Paolo Borsellino dies too. The whole country mourns."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 11
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "MaxiprocessoPalermo.jpg",
+        "caption": {
+          "de": "Der eigens gebaute Gerichtssaal in Palermo, 1986",
+          "en": "The specially built courtroom in Palermo, 1986"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

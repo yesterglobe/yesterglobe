@@ -1,0 +1,101 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hungarian-revolution-of-1956",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand in Ungarn",
+    "en": "The uprising in Hungary"
+  },
+  "summary": {
+    "de": "Zwölf Tage lang ist Ungarn frei. Dann kommen 2000 Panzer.",
+    "en": "For twelve days Hungary is free. Then 2,000 tanks arrive."
+  },
+  "time": {
+    "start": "1956-10-23",
+    "end": "1956-11-11"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q164348",
+    "wikipedia": {
+      "en": "Hungarian Revolution of 1956",
+      "de": "Ungarischer Volksaufstand"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
+      "title": "Wikipedia (en): Hungarian Revolution of 1956",
+      "locator": "Introduction; Initiating gunfire"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/342325/vor-65-jahren-ungarischer-volksaufstand/",
+      "title": "Bundeszentrale für politische Bildung: Vor 65 Jahren: Ungarischer Volksaufstand",
+      "locator": "Paragraph beginning “Ab dem 4. November rückten 15 …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/austria-and-hungary-history-biographies/imre-nagy",
+      "title": "Encyclopedia.com: Imre Nagy",
+      "locator": "Paragraph beginning “Imre Nagy (1896-1958), Hungarian politician, served …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [19.045, 47.507],
+      "name": {
+        "de": "Budapest",
+        "en": "Budapest"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:hungarian-peoples-republic",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 23. Oktober 1956 ziehen Studenten durch Budapest. Am Abend stürzt die Menge das acht Meter hohe Denkmal Stalins. Die Geheimpolizei schießt, das Volk greift zu Waffen. Der neue Regierungschef Imre Nagy verspricht freie Wahlen und will aus dem Warschauer Pakt austreten. Am 4. November greift die Sowjetarmee mit 2000 Panzern an. Der Westen hilft nicht. Rund 2500 Ungarn und 700 sowjetische Soldaten sterben, 200.000 Menschen fliehen. Nagy wird 1958 gehängt.",
+        "en": "On 23 October 1956 students march through Budapest. In the evening the crowd pulls down the eight-metre statue of Stalin. The secret police shoot, and people take up arms. The new head of government Imre Nagy promises free elections and wants to leave the Warsaw Pact. On 4 November the Soviet army attacks with 2,000 tanks. The West does not help. About 2,500 Hungarians and 700 Soviet soldiers die, and 200,000 people flee. Nagy is hanged in 1958."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 2700,
+        "confidence": "approximate"
+      },
+      {
+        "measure": "displaced",
+        "best": 200000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Kossuth Lajos utca a Ferenciek tere felől nézve. 1956. október 25-e délután, - Fortepan 24652.jpg",
+        "caption": {
+          "de": "Demonstration in Budapest, 25. Oktober 1956",
+          "en": "Demonstration in Budapest, 25 October 1956"
+        },
+        "credit": "FOTO:Fortepan — ID 24652 : Adományozó/Donor: Nagy Gyula. archive copy at the Wayback Machi",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "József körút a Corvin (Kisfaludy) köznél. Harcképtelenné tett ISU-152-es szovjet rohamlövegek, a háttérben egy T-34-85 harckocsi. Fortepan 24854.jpg",
+        "caption": {
+          "de": "Zerstörte sowjetische Panzer in Budapest, 1956",
+          "en": "Wrecked Soviet tanks in Budapest, 1956"
+        },
+        "credit": "FOTO:Fortepan — ID 24854 : Adományozó/Donor: Nagy Gyula. archive copy at the Wayback Machi",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

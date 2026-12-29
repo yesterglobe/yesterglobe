@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:berlin-blockade",
+  "kind": "event.politics",
+  "title": {
+    "de": "Blockade und Luftbrücke in Berlin",
+    "en": "Blockade and airlift in Berlin"
+  },
+  "summary": {
+    "de": "Der Westen der Stadt ist eingeschlossen. Alles kommt aus der Luft, sogar die Kohle.",
+    "en": "The west of the city is cut off. Everything comes by air, even the coal."
+  },
+  "time": {
+    "start": "1948-06-24",
+    "end": "1949-05-12"
+  },
+  "salience": 5,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q151349",
+    "wikipedia": {
+      "en": "Berlin Blockade",
+      "de": "Berlin-Blockade"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+      "title": "Wikipedia (en): Berlin Blockade",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/doppelte-staatsgruendung/berlin-blockade-1948.html",
+      "title": "LeMO, Haus der Geschichte: Berlin-Blockade 1948",
+      "locator": "Paragraphs beginning “Wenige Tage nach der Währungsreform in …”; “Die Westalliierten verteidigen ihre Rechte in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.4019, 52.4822],
+      "name": {
+        "de": "Flughafen Tempelhof, Berlin",
+        "en": "Tempelhof Airport, Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-states",
+        "role": "participant"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:france-since-1944",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Berlin liegt mitten in der sowjetischen Zone, aber den Westen der Stadt verwalten Amerikaner, Briten und Franzosen. Als sie dort die neue D-Mark einführen, sperrt die Sowjetunion am 24. Juni 1948 alle Straßen, Schienen und Kanäle. Doch durch die Luft kommt sie nicht dazwischen. Alle zwei bis drei Minuten landet ein Flugzeug mit Mehl, Milchpulver oder Kohle. „Rosinenbomber“ nennen die Berliner sie. Mehr als 270.000 Flüge bringen 2,1 Millionen Tonnen. Am 12. Mai 1949 gibt Stalin auf.",
+        "en": "Berlin lies in the middle of the Soviet zone, but the west of the city is run by Americans, British and French. When they introduce the new Deutsche Mark there, the Soviet Union closes all roads, railways and canals on 24 June 1948. But it cannot stop them in the air. Every two to three minutes an aircraft lands with flour, milk powder or coal. Berliners call them “raisin bombers”. More than 270,000 flights bring 2.1 million tonnes. On 12 May 1949 Stalin gives up."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "C-54 landing at Tempelhof.jpg",
+        "caption": {
+          "de": "Ein Transportflugzeug landet in Tempelhof, Kinder schauen zu, 1948",
+          "en": "A transport plane lands at Tempelhof while children watch, 1948"
+        },
+        "credit": "Henry Ries / USAF",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "C-54 dropping candy during Berlin Airlift c1949.jpg",
+        "caption": {
+          "de": "Ein Flugzeug wirft Süßigkeiten an kleinen Fallschirmen ab",
+          "en": "A plane drops sweets on little parachutes"
+        },
+        "credit": "USAF",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

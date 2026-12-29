@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:east-german-uprising-of-1953",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Der Aufstand vom 17. Juni",
+    "en": "The uprising of 17 June"
+  },
+  "summary": {
+    "de": "Bauarbeiter legen die Arbeit nieder. Am nächsten Tag streikt das ganze Land.",
+    "en": "Building workers down tools. The next day the whole country is on strike."
+  },
+  "time": {
+    "start": "1953-06-16",
+    "end": "1953-06-17"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q157682",
+    "wikipedia": {
+      "en": "East German uprising of 1953",
+      "de": "Aufstand vom 17. Juni 1953"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/East_German_uprising_of_1953",
+      "title": "Wikipedia (en): East German uprising of 1953",
+      "locator": "Introduction; Background"
+    },
+    {
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/521815/der-17-juni-1953-im-ueberblick/",
+      "title": "Bundeszentrale für politische Bildung: Der 17. Juni 1953 im Überblick",
+      "locator": "Paragraphs beginning “Der Aufstand fand sowohl in den …”; “Durch Quellen lassen sich Interner Link …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [13.3833, 52.5105],
+      "name": {
+        "de": "Leipziger Straße, Ost-Berlin",
+        "en": "Leipziger Strasse, East Berlin"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:east-germany",
+        "role": "participant"
+      },
+      {
+        "actor": "state:soviet-union",
+        "role": "participant"
+      },
+      {
+        "actor": "people:workers-movement",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die DDR will schnell sozialistisch werden. Lebensmittel sind knapp, viele fliehen. Dann sollen die Arbeiter für den gleichen Lohn zehn Prozent mehr leisten. Am 16. Juni 1953 ziehen Berliner Bauarbeiter durch die Stadt. Am 17. Juni streikt und demonstriert rund eine Million Menschen in 700 Orten. Bald fordern sie freie Wahlen und die Einheit. Sowjetische Panzer fahren auf. Mindestens 55 Menschen sterben. Der Westen schaut zu und macht den Tag zum Feiertag. Die DDR baut ihre Geheimpolizei aus.",
+        "en": "East Germany wants to become socialist quickly. Food is scarce, and many flee. Then the workers are told to do ten per cent more for the same pay. On 16 June 1953 building workers march through Berlin. On 17 June about a million people strike and demonstrate in 700 places. Soon they demand free elections and unity. Soviet tanks roll in. At least 55 people die. The West looks on and makes the day a public holiday. East Germany expands its secret police."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 55
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Bundesarchiv Bild 175-14676, Leipzig, Reichsgericht, russischer Panzer.jpg",
+        "caption": {
+          "de": "Ein sowjetischer Panzer in Leipzig, 17. Juni 1953",
+          "en": "A Soviet tank in Leipzig, 17 June 1953"
+        },
+        "credit": "Unknown Unknown",
+        "license": "CC BY-SA 3.0 de"
+      },
+      {
+        "type": "image",
+        "commons": "Dresden Denkmal Panzerkette Postplatz.JPG",
+        "caption": {
+          "de": "Eine Panzerkette in Dresden erinnert an den 17. Juni 1953",
+          "en": "A tank track in Dresden recalls 17 June 1953"
+        },
+        "credit": "X-Weinzar",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

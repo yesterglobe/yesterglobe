@@ -1,0 +1,88 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:polish-march-1968",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Polen vertreibt seine letzten Juden",
+    "en": "Poland drives out its last Jews"
+  },
+  "summary": {
+    "de": "Ein verbotenes Theaterstück, Proteste, und die Partei findet einen Sündenbock.",
+    "en": "A banned play, protests, and the Party finds a scapegoat."
+  },
+  "time": {
+    "start": "1968-01-30",
+    "end": "1971"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1405494",
+    "wikipedia": {
+      "en": "1968 Polish political crisis",
+      "de": "März-Unruhen 1968 in Polen"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1968_Polish_political_crisis",
+      "title": "Wikipedia (en): 1968 Polish political crisis",
+      "locator": "Introduction; Protest in Warsaw; Emigration of Polish citizens of Jewish origin; Consequences of the events of 1968"
+    },
+    {
+      "url": "https://enrs.eu/news/1968-march-events-in-poland",
+      "title": "European Network Remembrance and Solidarity: 1968 - March Events in Poland | ENRS",
+      "locator": "Paragraph beginning “1968 - March Events in Poland …”"
+    },
+    {
+      "url": "https://www.encyclopedia.com/people/history/polish-history-biographies/wladyslaw-gomulka",
+      "title": "Encyclopedia.com: Wladyslaw Gomulka",
+      "locator": "Paragraph beginning “In early 1968, intellectuals and students …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.0185, 52.24],
+      "name": {
+        "de": "Universität Warschau",
+        "en": "University of Warsaw"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:polish-peoples-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:jews",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Januar 1968 verbietet Polens Regierung ein altes Theaterstück, weil das Publikum bei Versen gegen Russland klatscht. Studenten protestieren, am 8. März prügeln Milizen sie in Warschau vom Hof der Universität. Die Partei braucht Schuldige und findet sie: „Zionisten“. Gemeint sind Juden, viele von ihnen Überlebende des Holocaust. Sie verlieren Arbeit und Wohnung. Rund 13.000 verlassen das Land bis 1972 und müssen ihren Pass abgeben. Zwanzig Jahre später entschuldigt sich das Regime.",
+        "en": "In January 1968 Poland’s government bans an old play because the audience claps at lines against Russia. Students protest, and on 8 March militias beat them from the courtyard of the university in Warsaw. The Party needs culprits and finds them: “Zionists”. It means Jews, many of them survivors of the Holocaust. They lose their jobs and homes. About 13,000 leave the country by 1972 and have to give up their passports. Twenty years later the regime apologises."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 13000,
+        "high": 20000,
+        "confidence": "approximate"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Warszawa Gdańska 1960 Zbyszko Siemaszko.jpg",
+        "caption": {
+          "de": "Vom Danziger Bahnhof in Warschau fuhren viele für immer fort, Aufnahme von 1960",
+          "en": "From the Gdańsk Station in Warsaw many left for ever, photographed in 1960"
+        },
+        "credit": "Zbyszko Siemaszko",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

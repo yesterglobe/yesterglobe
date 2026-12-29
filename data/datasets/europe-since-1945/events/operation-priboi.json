@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:operation-priboi",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Die Märzdeportation im Baltikum",
+    "en": "The March deportation in the Baltic states"
+  },
+  "summary": {
+    "de": "In vier Tagen verschleppt die Sowjetunion mehr als 90.000 Menschen, meist Frauen und Kinder.",
+    "en": "In four days the Soviet Union deports more than 90,000 people, mostly women and children."
+  },
+  "time": {
+    "start": "1949-03-25",
+    "end": "1949-03-28"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q653783",
+    "wikipedia": {
+      "en": "Operation Priboi",
+      "de": "Märzdeportationen 1949 im Baltikum"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operation_Priboi",
+      "title": "Wikipedia (en): Operation Priboi",
+      "locator": "Introduction; Aftermath"
+    },
+    {
+      "url": "https://www.rferl.org/a/undesirable-elements-how-stalin-deported-nearly-100-000-from-the-baltics-in-operation-priboi-/29841293.html",
+      "title": "Radio Free Europe/Radio Liberty: 'Undesirable Elements': How Stalin Deported Nearly 100,000 From The Baltics In Operation 'Priboi'",
+      "locator": "Paragraph beginning “On March 25, 1949, the Soviet …”"
+    },
+    {
+      "url": "https://communistcrimes.org/en/stalinism-period-heightened-deportations-and-inconceivable-cruelty",
+      "title": "Communist Crimes: Stalinism: A Period of Heightened Deportations and Inconceivable Cruelty | Communist Crimes",
+      "locator": "Paragraph beginning “The article is fully published in …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [26.72, 57.85],
+      "name": {
+        "de": "Estland, Lettland und Litauen",
+        "en": "Estonia, Latvia and Lithuania"
+      },
+      "radiusKm": 280
+    },
+    "parties": [
+      {
+        "actor": "state:soviet-union",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:estonians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:latvians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:lithuanians",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Estland, Lettland und Litauen gehören seit dem Krieg gegen ihren Willen zur Sowjetunion. Die Bauern sollen ihre Höfe in Kolchosen geben und wehren sich. Am 25. März 1949 fahren Lastwagen vor. Soldaten holen ganze Familien ab, mehr als 90.000 Menschen, und bringen sie in Güterwagen nach Sibirien. Sieben von zehn sind Frauen oder Kinder unter sechzehn. „Für ewig“, heißt es im Befehl. Danach geben die meisten Bauern auf. Erst nach Stalins Tod dürfen viele zurück.",
+        "en": "Since the war Estonia, Latvia and Lithuania have belonged to the Soviet Union against their will. The farmers are to give up their farms to collectives and resist. On 25 March 1949 lorries drive up. Soldiers take whole families, more than 90,000 people, and carry them to Siberia in goods wagons. Seven in ten are women or children under sixteen. “For eternity”, says the order. After that most farmers give in. Only after Stalin’s death may many return."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "displaced",
+        "low": 90000,
+        "high": 100000
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Lithuania. Vilnius. Naujoji Vilnia 005.JPG",
+        "caption": {
+          "de": "Ein Denkmal in Naujoji Vilnia erinnert an die Verschleppten Litauens",
+          "en": "A memorial in Naujoji Vilnia commemorates those deported from Lithuania"
+        },
+        "credit": "Albertyanks - Albert Jankowski",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

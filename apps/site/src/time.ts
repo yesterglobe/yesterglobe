@@ -5,6 +5,7 @@ import {
   type Instant,
   type Locale,
   monthName,
+  ONGOING,
   toCivil,
 } from '@atlas/chronology';
 
@@ -54,6 +55,7 @@ export function formatYears(start: Instant, end: Instant, locale: Locale): strin
   // The end is exclusive: what ends with a year must not reach into the next.
   const [first, last] = [toCivil(start).year, toCivil(end - 0.01).year];
   const [from, to] = [formatYear(first, locale), formatYear(last, locale)];
+  if (end >= ONGOING) return `${locale === 'de' ? 'seit' : 'since'} ${from}`;
   if (first === last) return from;
   return first > 0 ? `${from}–${to}` : `${from} ${locale === 'de' ? 'bis' : 'to'} ${to}`;
 }

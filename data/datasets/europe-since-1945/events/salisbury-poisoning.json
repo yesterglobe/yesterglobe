@@ -1,0 +1,81 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:salisbury-poisoning",
+  "kind": "event.society",
+  "title": {
+    "de": "Gift an der Türklinke",
+    "en": "Poison on the door handle"
+  },
+  "summary": {
+    "de": "Ein Kampfstoff mitten in England. Eine Frau findet das Fläschchen und stirbt.",
+    "en": "A nerve agent in the middle of England. A woman is given the bottle and dies."
+  },
+  "time": {
+    "start": "2018-03-04",
+    "end": "2018-07-08"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q50415393",
+    "wikipedia": {
+      "en": "Poisoning of Sergei and Yulia Skripal",
+      "de": "Fall Skripal"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisoning_of_Sergei_and_Yulia_Skripal",
+      "title": "Wikipedia (en): Poisoning of Sergei and Yulia Skripal",
+      "locator": "Introduction; Incident; Investigation"
+    },
+    {
+      "url": "https://www.euronews.com/2025/12/04/russias-president-morally-responsible-for-uk-novichok-death-inquiry-finds",
+      "title": "Euronews: Russia's president 'morally responsible' for UK Novichok death, inquiry finds | Euronews",
+      "locator": "Paragraphs beginning “Dawn Sturgess died after coming into …”; “Inquiry chair Lord Hughes of Ombersley …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-1.7945, 51.0688],
+      "name": {
+        "de": "Salisbury",
+        "en": "Salisbury"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      },
+      {
+        "actor": "state:russia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sergej Skripal war russischer Offizier und verriet Geheimnisse an die Briten. Am 4. März 2018 brechen er und seine Tochter Julija in Salisbury auf einer Parkbank zusammen. An ihrer Haustür klebt Nowitschok, ein Nervengift. Beide überleben. Im Sommer findet ein Mann ein weggeworfenes Parfümfläschchen und schenkt es seiner Freundin Dawn Sturgess. Darin ist das Gift, sie stirbt. 153 russische Diplomaten müssen ihre Gastländer verlassen. 2025 sagt eine Untersuchung: Putin selbst muss den Anschlag gebilligt haben. Russland bestreitet das.",
+        "en": "Sergei Skripal was a Russian officer who passed secrets to the British. On 4 March 2018 he and his daughter Yulia collapse on a park bench in Salisbury. On their front door is Novichok, a nerve agent. Both survive. That summer a man finds a discarded perfume bottle and gives it to his partner Dawn Sturgess. The poison is in it, and she dies. 153 Russian diplomats have to leave their host countries. In 2025 an inquiry says that Putin himself must have authorised the attack. Russia denies it."
+      }
+    },
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 1
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "commons": "Forensic tent at The Maltings, Salisbury (cropped).jpg",
+        "caption": {
+          "de": "Ein Zelt der Ermittler in Salisbury, 7. März 2018",
+          "en": "A forensic tent in Salisbury, 7 March 2018"
+        },
+        "credit": "Peter Curbishley",
+        "license": "CC BY 2.5"
+      }
+    ]
+  }
+}
