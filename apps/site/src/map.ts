@@ -110,7 +110,7 @@ export class Cartographer {
 
   /** The surroundings of a place, `reach` kilometres to either side. */
   around(
-    centre: LonLat,
+    place: LonLat,
     reach: number,
     t: Instant,
     locale: Locale,
@@ -118,6 +118,7 @@ export class Cartographer {
     extras: MapExtras = {},
   ): string {
     const [width, height] = [960, 540];
+    const centre = this.#clearView(place, reach);
     const scale = width / 2 / reach;
     const project = stereographic(centre);
     const angle = angleFrom(centre);
@@ -148,6 +149,24 @@ export class Cartographer {
       labels: { size: 14, large: 27, most: 24 },
     };
     return this.#draw(sheet, t, locale, label, extras);
+  }
+
+  /**
+   * This projection throws everything on the other side of the globe far out. But a coast or the date
+   * line exactly opposite comes back as a line across the sheet, with land and sea on the wrong
+   * sides. A step aside of a pixel or two keeps it away.
+   */
+  #clearView([lon, lat]: LonLat, reach: number): LonLat {
+    const step = reach / 40_000;
+    for (let i = 0; i < 16; i++) {
+      const far = step * Math.ceil(i / 4);
+      const centre: LonLat = [
+        lon + far * Math.round(Math.cos((i * Math.PI) / 2)),
+        lat + far * Math.round(Math.sin((i * Math.PI) / 2)),
+      ];
+      if (!this.#sea.some(({ ring }) => comesBack(ring, centre, reach * 1.3))) return centre;
+    }
+    return [lon, lat];
   }
 
   #draw(sheet: Sheet, t: Instant, locale: Locale, label: string, extras: MapExtras): string {
@@ -405,6 +424,19 @@ export class Cartographer {
 
 type Box = [left: number, top: number, right: number, bottom: number];
 
+/** Whether a line behind the globe would be drawn closer to the centre than so many kilometres. */
+function comesBack(ring: LonLat[], centre: LonLat, least: number): boolean {
+  const project = stereographic(centre);
+  const near = ([, lat]: LonLat) => Math.abs(lat + centre[1]) < 3;
+  const behind = ([x, y]: Point) => Math.hypot(x, y) > 2 * EARTH_KM;
+  return ring.some((b, i) => {
+    const a = ring[i - 1];
+    if (!a || (!near(a) && !near(b))) return false;
+    const line = [project(...a), project(...b)];
+    return line.every(behind) && distance(line, 0, 0, least) === 0;
+  });
+}
+
 /** A map as a file of its own brings its colours along. */
 export function standalone(svg: string, style: string): string {
   return svg
@@ -432,7 +464,8 @@ export function stereographic([lon0, lat0]: LonLat): Project {
     const [sin, cos] = [Math.sin(lat * RAD), Math.cos(lat * RAD)];
     const turn = (lon - lon0) * RAD;
     const c = sin0 * sin + cos0 * cos * Math.cos(turn);
-    const k = (2 * EARTH_KM) / Math.max(1 + c, 1e-3);
+    // Exactly opposite would be endless. A larger limit would pull the places around it back in.
+    const k = (2 * EARTH_KM) / Math.max(1 + c, 1e-9);
     return [k * cos * Math.sin(turn), k * (cos0 * sin - sin0 * cos * Math.cos(turn))];
   };
 }

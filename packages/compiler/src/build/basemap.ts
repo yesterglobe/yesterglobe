@@ -9,6 +9,7 @@ const BASE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.
 
 /** Only what does not change on a human time scale: seas, coasts, large rivers and lakes. */
 const LAYERS = [
+  { file: 'ne_50m_ocean', out: 'ocean-whole', digits: 2 },
   { file: 'ne_50m_ocean', out: 'ocean-low', digits: 2 },
   { file: 'ne_10m_ocean', out: 'ocean-high', digits: 3 },
   { file: 'ne_50m_coastline', out: 'coast-low', digits: 2 },
@@ -21,9 +22,11 @@ const LAYERS = [
 
 /**
  * The ocean is one polygon with thousands of islands. Cut at the edge of a map tile it gets lines that lie on each
- * other, and the browser then fills land with water. Small pieces do not have that problem.
+ * other, and the browser then fills land with water. Small pieces do not have that problem. The printed maps of the
+ * pages need it whole: they draw its outline, and with pieces there would be straight lines across the sea.
  */
 const PIECE = 500;
+const IN_PIECES: readonly string[] = ['ocean-low', 'ocean-high'];
 
 export async function buildBasemap(): Promise<{ id: string; bytes: Uint8Array }[]> {
   return Promise.all(
@@ -38,7 +41,7 @@ export async function buildBasemap(): Promise<{ id: string; bytes: Uint8Array }[
           return { type: 'Feature', properties, geometry: centre(feature.geometry) };
         }
         const geometry = trim(feature.geometry, digits);
-        const parts = out.startsWith('ocean') ? pieces(geometry) : [geometry];
+        const parts = IN_PIECES.includes(out) ? pieces(geometry) : [geometry];
         return parts.map((part) => ({ type: 'Feature', properties: { rank }, geometry: part }));
       });
       const bytes = new TextEncoder().encode(

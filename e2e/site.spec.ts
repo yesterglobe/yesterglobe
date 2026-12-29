@@ -280,3 +280,26 @@ test('a year with events of our own is listed, and its events lead there', async
   const tea = await (await request.get('/en/years/1773')).text();
   expect(tea).toMatch(/<meta name="description" content="[^"]*The Boston Tea Party/);
 });
+
+test('no straight line crosses the sea on a printed map', async ({ request }) => {
+  const svg = await (await request.get('/en/stories/greece/ancient-greece/5.svg')).text();
+  const [, outline = ''] = /<path class="sea" d="([^"]*)"/.exec(svg) ?? [];
+  const [, width = 0, height = 0] = (/viewBox="0 0 (\d+) (\d+)"/.exec(svg) ?? []).map(Number);
+  const long: string[] = [];
+  let lines = 0;
+  for (const [, x0, y0, steps = ''] of outline.matchAll(/M(-?\d+) (-?\d+)l([^z]*)z/g)) {
+    let [x, y] = [Number(x0), Number(y0)];
+    const numbers = [...steps.matchAll(/-?\d+/g)].map(Number);
+    for (let i = 0; i < numbers.length; i += 2) {
+      const [dx, dy] = [numbers[i] ?? 0, numbers[i + 1] ?? 0];
+      lines++;
+      // The outline also runs along the edge, a little outside of what can be seen.
+      const seen = Math.max(x, x + dx) > 0 && Math.min(x, x + dx) < width;
+      const inside = Math.max(y, y + dy) > 0 && Math.min(y, y + dy) < height;
+      if (seen && inside && Math.hypot(dx, dy) > width / 8) long.push(`${x} ${y} by ${dx} ${dy}`);
+      [x, y] = [x + dx, y + dy];
+    }
+  }
+  expect(lines).toBeGreaterThan(300);
+  expect(long).toEqual([]);
+});
