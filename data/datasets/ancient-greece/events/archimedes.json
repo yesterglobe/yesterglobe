@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:archimedes",
+  "kind": "event.science",
+  "title": {
+    "de": "Archimedes hält die Römer auf",
+    "en": "Archimedes holds up the Romans"
+  },
+  "summary": {
+    "de": "Ein Mathematiker verteidigt Syrakus mit Kränen und Schleudern. Dann stört ihn ein Soldat.",
+    "en": "A mathematician defends Syracuse with cranes and catapults. Then a soldier disturbs him."
+  },
+  "time": {
+    "start": "-0212",
+    "end": "-0211"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q533090",
+    "wikipedia": {
+      "en": "Siege of Syracuse (213–212 BC)",
+      "de": "Belagerung von Syrakus (214–212 v. Chr.)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/188#14.3",
+      "title": "Plutarch, Life of Marcellus (ToposText)",
+      "locator": "14.3–17.6, 19.4–19.6"
+    },
+    {
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "title": "MacTutor, University of St Andrews: Archimedes (287 BC - 212 BC) - Biography - MacTutor History of Mathematics",
+      "locator": "Paragraph beginning “Archimedes was the greatest mathematician of …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Syracuse_(213–212_BC)",
+      "title": "Wikipedia (en): Siege of Syracuse (213–212 BC)",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Archimedes",
+      "title": "Wikipedia (en): Archimedes",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [15.29, 37.06],
+      "name": {
+        "de": "Syrakus",
+        "en": "Syracuse"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:syracuse",
+        "role": "defender"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Balken schwenken über die Mauer, Eisenklauen packen Schiffe am Bug, heben sie hoch und lassen sie fallen. Die Römer erschrecken schon, wenn sie ein Seil sehen. Archimedes selbst hält seine Maschinen für Spielerei. Stolz ist er darauf, dass er Kugel und Zylinder berechnen kann und die Zahl Pi genauer kennt als jeder vor ihm. Nach langer Belagerung fällt Syrakus und wird geplündert. Er sitzt über einer Zeichnung. Erst will er die Aufgabe fertig lösen. Der Soldat ersticht ihn.",
+        "en": "Beams swing over the wall, iron claws grab ships by the bow, lift them up and let them fall. The Romans take fright as soon as they see a rope. Archimedes himself thinks of his machines as play. He is proud that he can calculate the sphere and the cylinder and knows the number pi more exactly than anyone before him. After a long siege Syracuse falls and is plundered. He is sitting over a drawing. First he wants to finish the problem. The soldier stabs him."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Archimedes Palimpsest.jpg",
+        "caption": {
+          "de": "Eine Schrift des Archimedes, im Mittelalter mit Gebeten überschrieben",
+          "en": "A work by Archimedes, written over with prayers in the Middle Ages"
+        },
+        "credit": "Matthew Kon",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Domenico-Fetti Archimedes 1620.jpg",
+        "caption": {
+          "de": "Archimedes, wie man ihn sich um 1620 vorstellte. Gemälde von Domenico Fetti",
+          "en": "Archimedes as people imagined him around 1620. Painting by Domenico Fetti"
+        },
+        "credit": "Domenico Fetti",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

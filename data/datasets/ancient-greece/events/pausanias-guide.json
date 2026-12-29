@@ -1,0 +1,75 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:pausanias-guide",
+  "kind": "event.exploration",
+  "title": {
+    "de": "Ein Reiseführer durch die alte Welt",
+    "en": "A travel guide to the old world"
+  },
+  "summary": {
+    "de": "Pausanias wandert durch Griechenland und schreibt auf, was noch steht. Archäologen graben später nach seinem Buch.",
+    "en": "Pausanias wanders through Greece and writes down what still stands. Archaeologists later dig by his book."
+  },
+  "time": {
+    "start": "0150~",
+    "end": "0180~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q192931",
+    "wikipedia": {
+      "en": "Pausanias (geographer)",
+      "de": "Pausanias"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/213#5.10.1",
+      "title": "Pausanias, Description of Greece (ToposText)",
+      "locator": "5.10.1–5.11.11"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pausanias_(geographer)",
+      "title": "Wikipedia (en): Pausanias (geographer)",
+      "locator": "Biography; Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.63, 37.6379],
+      "name": {
+        "de": "Olympia",
+        "en": "Olympia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "participant"
+      },
+      {
+        "actor": "people:greeks",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Er kommt aus Kleinasien und will alles sehen: Tempel, Gräber, heilige Quellen, Statuen. In Olympia beschreibt er den Thron des Zeus bis zur letzten Figur. Die Maße der Statue kennt er, doch Zahlen, findet er, werden dem Eindruck nicht gerecht. Er fragt die Führer vor Ort und erzählt die alten Geschichten weiter. Zehn Bücher schreibt er so. Ohne sie wüssten wir bei vielen Ruinen nicht, was sie einmal waren.",
+        "en": "He comes from Asia Minor and wants to see everything: temples, tombs, sacred springs, statues. In Olympia he describes the throne of Zeus down to the last figure. He knows the measurements of the statue, but numbers, he finds, do not do justice to the impression. He asks the guides on the spot and passes on the old stories. He writes ten books in this way. Without them we would not know of many ruins what they once were."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Pausanias, Florence, BML, Plut. 56.11.jpg",
+        "caption": {
+          "de": "Der Anfang des Buches in einer Handschrift von 1485",
+          "en": "The beginning of the book in a manuscript from 1485"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:corinth-destroyed",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Rom zerstört Korinth",
+    "en": "Rome destroys Corinth"
+  },
+  "summary": {
+    "de": "Die Männer werden getötet, Frauen und Kinder verkauft. Soldaten würfeln auf berühmten Bildern.",
+    "en": "The men are killed, women and children sold. Soldiers play dice on famous paintings."
+  },
+  "time": "-0145",
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q587983",
+    "wikipedia": {
+      "en": "Battle of Corinth (146 BC)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/213#7.15.7",
+      "title": "Pausanias, Description of Greece (ToposText)",
+      "locator": "7.15.7–7.16.10"
+    },
+    {
+      "url": "https://topostext.org/work/129#39.2.1",
+      "title": "Polybius, Histories (ToposText)",
+      "locator": "39.2.1–39.2.3"
+    },
+    {
+      "url": "https://www.livius.org/articles/place/corinth",
+      "title": "Livius: Corinth – Livius.org",
+      "locator": "Paragraph beginning “146 BCE: The Romans sack Corinth …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)",
+      "title": "Wikipedia (en): Battle of Corinth (146 BC)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [22.879, 37.906],
+      "name": {
+        "de": "Korinth",
+        "en": "Corinth"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:corinth",
+        "role": "victim"
+      },
+      {
+        "actor": "formation:achaean-league",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Der Achäische Bund hat Rom den Krieg erklärt, ohne Geld und ohne Aussicht. Er bewaffnet freigelassene Sklaven und verliert. Drei Tage nach der Schlacht zieht Feldherr Mummius in die offene Stadt und lässt sie anzünden. Auch die Freigelassenen werden wieder verkauft. Polybios kommt dazu und sieht Gemälde am Boden, auf denen Soldaten spielen. Statuen gehen schiffweise nach Rom. Im selben Jahr fällt Karthago. Von nun an wacht ein römischer Statthalter über Griechenland.",
+        "en": "The Achaean League has declared war on Rome, without money and without a chance. It arms freed slaves and loses. Three days after the battle general Mummius marches into the open city and has it set on fire. The freed slaves are sold again as well. Polybius arrives and sees paintings on the ground on which soldiers are playing. Statues go to Rome by the shipload. In the same year Carthage falls. From now on a Roman governor watches over Greece."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Destruction of Corinth by Thomas Allom.jpg",
+        "caption": {
+          "de": "Der Untergang Korinths, gemalt im 19. Jahrhundert von Thomas Allom",
+          "en": "The fall of Corinth, painted in the 19th century by Thomas Allom"
+        },
+        "credit": "Thomas Allom",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

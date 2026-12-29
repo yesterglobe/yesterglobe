@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:greeks-take-knossos",
+  "kind": "event.culture",
+  "title": {
+    "de": "Auf Kreta schreibt man nun Griechisch",
+    "en": "On Crete people now write Greek"
+  },
+  "summary": {
+    "de": "Krieger vom Festland herrschen in Knossos. Ihre Tontafeln sind die ältesten griechischen Texte.",
+    "en": "Warriors from the mainland rule at Knossos. Their clay tablets are the oldest Greek texts."
+  },
+  "time": {
+    "start": "-1449~",
+    "end": "-1374~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.encyclopedia.com/history/ancient-greece-and-rome/ancient-history-greece/knossos",
+      "title": "Encyclopedia.com: Knossos",
+      "locator": "Paragraph beginning “The collapse of the Minoan palace …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_B",
+      "title": "Wikipedia (en): Linear B",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://sites.dartmouth.edu/aegean-prehistory/lessons/lesson-18-narrative/",
+      "title": "Dartmouth College, Aegean Prehistoric Archaeology: Lesson 18: Narrative – Aegean Prehistoric Archaeology",
+      "locator": "Paragraph beginning “The \"Warrior Graves\" of the Knossos …”"
+    },
+    {
+      "url": "https://bmcr.brynmawr.edu/2015/2015.03.45/",
+      "title": "Bryn Mawr Classical Review: Women in Mycenaean Greece: The Linear B Tablets from Pylos and Knossos – Bryn Mawr Classical Review",
+      "locator": "Paragraph beginning “4. Olsen claims that Knossian women …”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [25.1631, 35.298],
+      "name": {
+        "de": "Knossos, Kreta",
+        "en": "Knossos, Crete"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:mycenaeans",
+        "role": "participant"
+      },
+      {
+        "actor": "people:minoans",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Auf ganz Kreta brennen die Paläste, nur der von Knossos arbeitet weiter. Dort schreiben die Beamten jetzt eine andere Sprache: Griechisch. Auf den Tafeln stehen keine Lieder, sondern Listen: Schafe, Wolle, Wagenräder, Rationen für arbeitende Frauen. Die neuen Gräber in der Gegend sind voller Waffen. Haben die Mykener die Insel erobert? Vieles spricht dafür, beweisen lässt es sich nicht. Als auch dieser Palast abbrennt, härtet das Feuer den Ton. Nur deshalb gibt es die Tafeln noch.",
+        "en": "All over Crete the palaces burn, only that of Knossos works on. There the officials now write another language: Greek. On the tablets there are no songs but lists: sheep, wool, chariot wheels, rations for working women. The new graves in the area are full of weapons. Have the Mycenaeans conquered the island? Much points to it, but it cannot be proved. When this palace burns too, the fire hardens the clay. Only for that reason do the tablets still exist."
+      },
+      "note": {
+        "de": "Wann der Palast von Knossos endgültig abbrannte, ist umstritten.",
+        "en": "When the palace of Knossos finally burned down is disputed."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Clay Tablet inscribed with Linear B script.jpg",
+        "caption": {
+          "de": "Eine Tafel aus Knossos in Linear B, der ältesten griechischen Schrift",
+          "en": "A tablet from Knossos in Linear B, the oldest Greek script"
+        },
+        "credit": "vintagedept",
+        "license": "CC BY 2.0"
+      }
+    ]
+  }
+}

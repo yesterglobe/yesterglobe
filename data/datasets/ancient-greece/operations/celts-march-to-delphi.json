@@ -1,0 +1,159 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:celts-march-to-delphi",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Kelten ziehen von der Donau nach Delphi",
+    "en": "The Celts march from the Danube to Delphi"
+  },
+  "summary": {
+    "de": "Sie wollen an die Schätze in den Tempeln. Schnee, Hunger und Überfälle auf dem Rückweg überleben nur wenige.",
+    "en": "They want the treasures in the temples. Few survive the snow, the hunger and the raids on the way back."
+  },
+  "time": {
+    "start": "-0278-06~",
+    "end": "-0278-12~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/213#10.19.7",
+      "title": "Pausanias, Description of Greece (ToposText)",
+      "locator": "10.19.7–10.23.12"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Celtic_settlement_of_Southeast_Europe",
+      "title": "Wikipedia (en): Celtic settlement of Southeast Europe",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:galatians",
+      "means": "person",
+      "path": [
+        {
+          "t": "-0278-06-01",
+          "at": [20.45, 44.8],
+          "place": "An der Donau",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0278-08-01",
+          "at": [22.3, 41.2],
+          "place": "Makedonien",
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0278-09-20",
+          "at": [22.42, 39.64],
+          "place": "Thessalien",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/213#10.19.7",
+              "title": "Pausanias, Description of Greece (ToposText)",
+              "locator": "10.19.7–10.23.12"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0278-10-10",
+          "at": [22.45, 38.82],
+          "place": "Am Spercheios",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/213#10.19.7",
+              "title": "Pausanias, Description of Greece (ToposText)",
+              "locator": "10.19.7–10.23.12"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0278-10-20",
+          "at": [22.537, 38.797],
+          "place": "Thermopylen",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/213#10.19.7",
+              "title": "Pausanias, Description of Greece (ToposText)",
+              "locator": "10.19.7–10.23.12"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0278-11-10",
+          "at": [22.501, 38.482],
+          "place": "Delphi",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/213#10.19.7",
+              "title": "Pausanias, Description of Greece (ToposText)",
+              "locator": "10.19.7–10.23.12"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0278-11-20",
+          "at": [22.44, 38.79],
+          "place": "Herakleia",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/213#10.19.7",
+              "title": "Pausanias, Description of Greece (ToposText)",
+              "locator": "10.19.7–10.23.12"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Zeitpunkt ist geschätzt.",
+            "en": "The time is estimated."
+          }
+        },
+        {
+          "t": "-0278-12-20",
+          "at": [22.0, 41.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "greece:galatians-at-delphi"
+      }
+    ]
+  }
+}

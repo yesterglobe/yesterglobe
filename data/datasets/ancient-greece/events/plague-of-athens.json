@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:plague-of-athens",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Die Seuche in Athen",
+    "en": "The plague of Athens"
+  },
+  "summary": {
+    "de": "Die Stadt ist voller Flüchtlinge, da bricht eine Krankheit aus. Vielleicht jeder Vierte stirbt.",
+    "en": "The city is full of refugees when a disease breaks out. Perhaps one in four dies."
+  },
+  "time": {
+    "start": "-0429",
+    "end": "-0425"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q758173",
+    "wikipedia": {
+      "en": "Plague of Athens",
+      "de": "Attische Seuche"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/52#2.47",
+      "title": "Thucydides, Peloponnesian War (ToposText)",
+      "locator": "2.47–2.54"
+    },
+    {
+      "url": "https://topostext.org/work/160#36.1",
+      "title": "Plutarch, Life of Pericles (ToposText)",
+      "locator": "36.1–36.4, 38.1–38.4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plague_of_Athens",
+      "title": "Wikipedia (en): Plague of Athens",
+      "locator": "Introduction; Background"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.7275, 37.975],
+      "name": {
+        "de": "Athen",
+        "en": "Athens"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:athens",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Erst brennt der Kopf, dann der Hals, dann der ganze Körper. In stickigen Hütten liegen Kranke übereinander, Durstige kriechen zu den Brunnen. Wer andere pflegt, steckt sich an. Viele geben jede Hoffnung auf und halten sich an kein Gesetz mehr. Auch Perikles stirbt, nach zweien seiner Söhne. Thukydides hatte die Krankheit selbst und beschreibt sie genau, damit man sie wiedererkennt. Welche es war, weiß man trotzdem nicht. In einem Massengrab fand man 1994 das Skelett eines Mädchens von etwa elf Jahren.",
+        "en": "First the head burns, then the throat, then the whole body. In stuffy huts the sick lie on top of each other, thirsty people crawl to the fountains. Those who nurse others catch it. Many give up all hope and no longer keep to any law. Pericles dies too, after two of his sons. Thucydides had the disease himself and describes it exactly so that it can be recognised again. What it was is still not known. In a mass grave the skeleton of a girl of about eleven was found in 1994."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Plague in an Ancient City LACMA AC1997.10.1 (1 of 2).jpg",
+        "caption": {
+          "de": "Eine Seuche in einer antiken Stadt, vermutlich Athen. Gemälde von Michiel Sweerts, um 1652",
+          "en": "A plague in an ancient city, presumably Athens. Painting by Michiel Sweerts, c. 1652"
+        },
+        "credit": "Michiel Sweerts",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

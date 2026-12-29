@@ -1,0 +1,84 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "greece:messenia-enslaved",
+  "kind": "event.war",
+  "title": {
+    "de": "Sparta unterwirft Messenien",
+    "en": "Sparta subdues Messenia"
+  },
+  "summary": {
+    "de": "Die Besiegten müssen die Hälfte ihrer Ernte abgeben. Aus freien Bauern werden Heloten.",
+    "en": "The defeated have to hand over half of their harvest. Free farmers become helots."
+  },
+  "time": {
+    "start": "-0742~",
+    "end": "-0723~"
+  },
+  "salience": 4,
+  "confidence": "approximate",
+  "links": {
+    "wikidata": "Q5555632",
+    "wikipedia": {
+      "en": "First Messenian War",
+      "de": "Messenische Kriege#1. Messenischer Krieg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/213#4.14.4",
+      "title": "Pausanias, Description of Greece (ToposText)",
+      "locator": "4.14.4–4.14.5"
+    },
+    {
+      "url": "https://www.livius.org/articles/concept/helot",
+      "title": "Livius: Helot – Livius.org",
+      "locator": "Paragraph beginning “None of this is unique, and …”"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Messenian_War",
+      "title": "Wikipedia (en): First Messenian War",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [21.925, 37.185],
+      "name": {
+        "de": "Berg Ithome, Messenien",
+        "en": "Mount Ithome, Messenia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:sparta",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:helots",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Westlich von Sparta liegt Messenien, ein fruchtbares Land. Nach zwanzig Jahren Krieg gehört es den Spartanern. Der Dichter Tyrtaios, der auf ihrer Seite steht, vergleicht die Besiegten mit Eseln unter schwerer Last: Die Hälfte aller Früchte bringen sie ihren Herren. Stirbt ein Herr, müssen sie und ihre Frauen um ihn trauern. Heloten heißen diese Menschen, sie gehören dem Staat. Zwei Generationen später stehen sie auf und verlieren wieder. Erst nach mehr als dreihundert Jahren werden sie frei.",
+        "en": "West of Sparta lies Messenia, a fertile country. After twenty years of war it belongs to the Spartans. The poet Tyrtaeus, who is on their side, compares the defeated to donkeys under a heavy load: they bring their masters half of all the fruits. When a master dies, they and their wives must mourn him. These people are called helots, and they belong to the state. Two generations later they rise and lose again. Only after more than three hundred years do they become free."
+      },
+      "note": {
+        "de": "Die Jahre stehen erst bei Pausanias, neunhundert Jahre später. Viele Fachleute setzen den Krieg später an.",
+        "en": "The years come from Pausanias, nine hundred years later. Many experts place the war later."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Ithome2.jpg",
+        "caption": {
+          "de": "Blick vom Berg Ithome auf die Ebene von Messenien",
+          "en": "View from Mount Ithome over the plain of Messenia"
+        },
+        "credit": "Stefan Artinger, München",
+        "license": "CC0"
+      }
+    ]
+  }
+}
