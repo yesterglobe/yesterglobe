@@ -1,0 +1,64 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "fire:london-bridge-burns-1633",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ein Feuer frisst die Häuser auf der London Bridge",
+    "en": "Fire eats the houses on London Bridge"
+  },
+  "summary": {
+    "de": "Heiße Asche steht unter einer Treppe. Am nächsten Tag fehlt der Brücke mehr als ein Drittel ihrer Häuser.",
+    "en": "Hot ashes stand under a staircase. The next day more than a third of the houses on the bridge are gone."
+  },
+  "time": {
+    "start": "1633-02-11",
+    "calendar": "julian"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/files/47475/47475-h/47475-h.htm",
+      "title": "Richard Thomson, Chronicles of London Bridge, 1827 (Project Gutenberg)",
+      "locator": "pp. 394–402, with the reports of Richard Bloome and Nehemiah Wallington"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/London_Bridge",
+      "title": "Wikipedia (en): London Bridge",
+      "locator": "History of the old bridge, on the gap of 1633 and the fire of 1666"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0878, 51.5081],
+      "name": {
+        "de": "London Bridge",
+        "en": "London Bridge"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Eine Magd stellt einen Kübel mit heißer Kohlenasche unter die Treppe. In der Nacht brennt das Haus des Nadelmachers Briggs. Er, seine Frau und ihr Kind entkommen im Hemd. Die Themse ist fast zugefroren, das Wasser steht niedrig, und alle drei Feuerspritzen gehen kaputt. Leitern brechen, viele Menschen sterben. Über 40 Häuser am Nordende der Brücke verschwinden. In den Kellern glüht es noch eine Woche lang. Ein Augenzeuge nennt den 11. Februar, eine spätere Chronik den 13. Die Lücke wird nur zum Teil wieder bebaut. 1666 kommt das große Feuer deshalb nicht über die Brücke nach Southwark.",
+        "en": "A maid puts a tub of hot coal ashes under the stairs. In the night the house of the needle-maker Briggs is on fire. He, his wife and their child escape in their shirts. The Thames is almost frozen over, the water is low, and all three fire engines break. Ladders snap, and many people die. More than 40 houses at the north end of the bridge disappear. In the cellars the embers glow for another week. An eyewitness gives 11 February, a later chronicle the 13th. The gap is only partly built up again. That is why the great fire of 1666 does not cross the bridge to Southwark."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Claude de Jongh - View of London Bridge - Google Art Project.jpg",
+        "caption": {
+          "de": "Die Brücke mit ihren Häusern. Gemälde von Claude de Jongh, um 1632, also kurz vor dem Brand",
+          "en": "The bridge with its houses. Painting by Claude de Jongh of about 1632, so shortly before the fire"
+        },
+        "credit": "Claude de Jongh",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
