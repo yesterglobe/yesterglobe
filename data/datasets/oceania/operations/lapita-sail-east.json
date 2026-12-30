@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:lapita-sail-east",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Lapita-Leute segeln nach Osten",
+    "en": "The Lapita people sail east"
+  },
+  "summary": {
+    "de": "Von den Inseln bei Neuguinea kommen sie in wenigen Jahrhunderten bis nach Fidschi und Tonga, Tausende Kilometer weit.",
+    "en": "From the islands near New Guinea they reach Fiji and Tonga within a few centuries, thousands of kilometres away."
+  },
+  "time": {
+    "start": "-1349~",
+    "end": "-0887~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://lapita.ihp.sinica.edu.tw/info.php?id=7",
+      "title": "Lapita Pottery Database (Academia Sinica): Talepakemalai (ECA)",
+      "locator": "Brief Description; C 14 Dates"
+    },
+    {
+      "url": "https://www.world-archaeology.com/more/migration-period-lapita-settlement-found-in-fiji.htm",
+      "title": "World Archaeology: Migration period Lapita settlement found in Fiji",
+      "locator": "Paragraphs 1 to 5"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nukuleka",
+      "title": "Wikipedia (en): Nukuleka",
+      "locator": "Archaeological importance"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:lapita",
+      "means": "naval",
+      "path": [
+        {
+          "t": "-1349",
+          "at": [149.63, -1.57],
+          "place": "Talepakemalai, Mussau",
+          "sources": [
+            {
+              "url": "https://lapita.ihp.sinica.edu.tw/info.php?id=7",
+              "title": "Lapita Pottery Database (Academia Sinica): Talepakemalai (ECA)",
+              "locator": "Brief Description; C 14 Dates"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-1249",
+          "at": [155.8, -5.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-1149",
+          "at": [163.0, -10.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-1129",
+          "at": [168.3, -17.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-1099",
+          "at": [177.3, -17.9],
+          "place": "Fidschi",
+          "sources": [
+            {
+              "url": "https://www.world-archaeology.com/more/migration-period-lapita-settlement-found-in-fiji.htm",
+              "title": "World Archaeology: Migration period Lapita settlement found in Fiji",
+              "locator": "Paragraphs 1 to 5"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-0899",
+          "at": [-179.0, -19.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0887",
+          "at": [-175.12, -21.15],
+          "place": "Nukuleka, Tongatapu",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Nukuleka",
+              "title": "Wikipedia (en): Nukuleka",
+              "locator": "Archaeological importance"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:lapita-voyagers"
+      },
+      {
+        "type": "part-of",
+        "to": "oceania:first-people-of-tonga"
+      }
+    ]
+  }
+}

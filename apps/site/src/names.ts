@@ -461,6 +461,8 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'greece:pithekoussai': ['de', 'en'],
   'greece:xenophanes': ['de', 'en'],
   'greece:zeno-and-the-stoics': ['de', 'en'],
+  // The bomb had this name, not what it did to the people of Rongelap.
+  'oceania:ash-on-rongelap': ['de', 'en'],
   'rome:assassination-of-caesar': ['de'],
   'rome:end-of-the-kings': ['de'],
   'rome:first-slave-war': ['de'],

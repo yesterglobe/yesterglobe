@@ -1,0 +1,79 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:magellan-at-guam",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Magellan lässt auf Guam Dörfer anzünden",
+    "en": "Magellan burns villages on Guam"
+  },
+  "summary": {
+    "de": "Chamorro bringen den hungernden Seeleuten Essen. Wegen eines Beiboots tötet Magellans Trupp sieben Menschen.",
+    "en": "Chamorro people bring food to the starving sailors. Over a ship’s boat, Magellan’s men kill seven people."
+  },
+  "time": {
+    "start": "1521-03-06",
+    "end": "1521-03-09"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.guampedia.com/ferdinand-magellan/",
+      "title": "Guampedia: Ferdinand Magellan",
+      "locator": "Expedition accounts and naming of Ladrones"
+    },
+    {
+      "url": "https://www.guampedia.com/the-matao-iron-trade-part-i-contact-and-commerce/",
+      "title": "Guampedia: The Matao Iron Trade Part 1: Contact and Commerce",
+      "locator": "Matao controlled trade"
+    },
+    {
+      "url": "https://www.guampedia.com/guam-and-its-three-empires/",
+      "title": "Guampedia: Guam and Its Three Empires",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [144.8, 13.5],
+      "name": {
+        "de": "Guam",
+        "en": "Guam"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:chamorro",
+        "role": "victim"
+      },
+      {
+        "actor": "state:spain",
+        "role": "perpetrator"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "best": 7
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Drei Schiffe nähern sich Guam. Die Männer an Bord sind halb verhungert und krank. Chamorro kommen in schnellen Auslegerbooten, bringen Kokosnüsse und Fisch und nehmen sich Dinge vom Schiff. Ein Offizier schlägt einen von ihnen, es kommt zum Kampf. Dann ist ein Beiboot weg. Magellan geht an Land, wo genau ist umstritten, und lässt Häuser anzünden, ein Bericht nennt 50. Seine Leute töten sieben Chamorro. Trotzdem kommen danach wieder Boote aus anderen Dörfern zum Tauschen. Magellan nennt die Inseln „Inseln der Diebe“. Es ist sein Wort, nicht das der Bewohner.",
+        "en": "Three ships approach Guam. The men on board are half starved and ill. Chamorro people come in fast outrigger canoes, bring coconuts and fish and take things from the ship. An officer hits one of them and a fight breaks out. Then a ship’s boat is gone. Magellan goes ashore, exactly where is disputed, and has houses set on fire, one account says 50. His men kill seven Chamorro. Even so, canoes from other villages come to trade again afterwards. Magellan calls the islands “Islands of Thieves”. It is his word, not that of the people who live there."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Reception of the Manila Galleon by the Chamorro in the Ladrones Islands, ca. 1590.jpg",
+        "caption": {
+          "de": "Chamorro empfangen in ihren Kanus ein spanisches Schiff, Bild aus dem Boxer Codex von etwa 1590",
+          "en": "Chamorro in their canoes receive a Spanish ship, picture from the Boxer Codex of about 1590"
+        },
+        "credit": "Boxer Codex",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:batavia-murders",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Nach dem Schiffbruch der Batavia beginnt das Morden",
+    "en": "After the Batavia is wrecked, the killing begins"
+  },
+  "summary": {
+    "de": "Schiffbrüchige warten auf winzigen Inseln vor Australien auf Hilfe. Jeronimus Cornelisz lässt mehr als hundert von ihnen töten.",
+    "en": "Castaways wait for help on tiny islands off Australia. Jeronimus Cornelisz has more than a hundred of them killed."
+  },
+  "time": {
+    "start": "1629-06-04",
+    "end": "1629-10"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.sea.museum/article/the-batavia-shipwreck-disaster",
+      "title": "Australian National Maritime Museum: The Batavia shipwreck disaster",
+      "locator": "Sections on the reign of terror and the rescue"
+    },
+    {
+      "url": "https://archaeology.org/issues/november-december-2022/letters-from/australia-batavia-shipwreck/",
+      "title": "Archaeology Magazine: Murder Islands",
+      "locator": "Paragraphs on Cornelisz, Hayes and the gallows"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Batavia_(1628_ship)",
+      "title": "Wikipedia (en): Batavia (1628 ship)",
+      "locator": "Shipwreck; Murders; Rescue"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [113.79, -28.49],
+      "name": {
+        "de": "Houtman-Abrolhos, Westaustralien",
+        "en": "Houtman Abrolhos, Western Australia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:dutch-east-india-company",
+        "role": "participant"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 115,
+        "high": 125
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Batavia läuft auf ein Riff. Kommandeur Pelsaert rudert mit einem Beiboot los, um Hilfe zu holen. Er braucht 33 Tage bis Java. Auf den Inseln übernimmt Cornelisz die Macht. Seine Männer töten Männer, Frauen und Kinder, eine Quelle zählt etwa 115 Ermordete, eine andere 125. Frauen werden vergewaltigt. Einige Soldaten hat Cornelisz auf eine andere Insel geschickt, angeblich um Wasser zu suchen. Sie finden tatsächlich welches. Unter Wiebbe Hayes wehren sie seine Angriffe ab und nehmen ihn gefangen. Als Pelsaert zurückkommt, werden Cornelisz und sechs Helfer gehängt. Archäologen finden noch heute Gräber der Opfer.",
+        "en": "The Batavia runs onto a reef. Commander Pelsaert rows off in a ship’s boat to fetch help. He needs 33 days to reach Java. On the islands Cornelisz takes power. His men kill men, women and children, one source counts about 115 murdered, another 125. Women are raped. Cornelisz has sent some soldiers to another island, supposedly to look for water. They really do find some. Under Wiebbe Hayes they beat off his attacks and take him prisoner. When Pelsaert returns, Cornelisz and six helpers are hanged. Archaeologists still find graves of the victims today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Beacon Island Abrolhos.jpg",
+        "caption": {
+          "de": "Beacon Island in den Houtman Abrolhos, ein Schauplatz der Morde, Foto von 2013",
+          "en": "Beacon Island in the Houtman Abrolhos, a scene of the murders, photo from 2013"
+        },
+        "credit": "Guy de la Bedoyere",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "image",
+        "commons": "The Fort - West Wallabi Island - Colour.JPG",
+        "caption": {
+          "de": "Steinmauern auf West Wallabi Island, 1629 von den Verteidigern gegen die Meuterer gebaut",
+          "en": "Stone walls on West Wallabi Island, built in 1629 by the defenders against the mutineers"
+        },
+        "credit": "Rupert Gerritsen",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

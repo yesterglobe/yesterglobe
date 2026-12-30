@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:voyage-of-the-leonidas",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Leonidas bringt Arbeiter aus Indien nach Fidschi",
+    "en": "The Leonidas brings labourers from India to Fiji"
+  },
+  "summary": {
+    "de": "Mehr als 500 Frauen und Männer fahren von Kalkutta in die Südsee. Pocken und Cholera brechen aus, 17 Menschen sterben.",
+    "en": "More than 500 women and men sail from Calcutta to the South Seas. Smallpox and cholera break out, and 17 people die."
+  },
+  "time": {
+    "start": "1879-03-03",
+    "end": "1879-05-14"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.fijitimes.com.fj/the-leonidas-fijians/",
+      "title": "The Fiji Times: The Leonidas Fijians",
+      "locator": "Whole page, after Sudesh Mishra"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:indian-labourers-in-fiji",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1879-03-03",
+          "at": [88.2, 21.9],
+          "place": "Kalkutta",
+          "sources": [
+            {
+              "url": "https://www.fijitimes.com.fj/the-leonidas-fijians/",
+              "title": "The Fiji Times: The Leonidas Fijians",
+              "locator": "Whole page, after Sudesh Mishra"
+            }
+          ]
+        },
+        {
+          "t": "1879-03-15",
+          "at": [90.0, 8.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1879-04-05",
+          "at": [98.0, -35.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1879-04-25",
+          "at": [145.5, -45.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1879-05-06",
+          "at": [170.0, -32.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1879-05-14",
+          "at": [178.86, -17.7],
+          "place": "Levuka",
+          "sources": [
+            {
+              "url": "https://www.fijitimes.com.fj/the-leonidas-fijians/",
+              "title": "The Fiji Times: The Leonidas Fijians",
+              "locator": "Whole page, after Sudesh Mishra"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:leonidas-reaches-fiji"
+      }
+    ]
+  }
+}

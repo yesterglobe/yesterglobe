@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:from-the-marquesas-to-hawaii",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Polynesier segeln von den Marquesas nach Hawaiʻi",
+    "en": "Polynesians sail from the Marquesas to Hawaiʻi"
+  },
+  "summary": {
+    "de": "Mehr als 3.200 Kilometer nach Norden, über den Äquator hinweg, ohne Kompass und ohne eine Insel am Weg.",
+    "en": "More than 3,200 kilometres to the north, across the equator, without a compass and without an island on the way."
+  },
+  "time": {
+    "start": "1200~",
+    "end": "1200~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.nps.gov/hale/learn/historyculture/early-hawaiians.htm",
+      "title": "National Park Service, Haleakalā: Early Hawaiians",
+      "locator": "Settling the Islands"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Radiocarbon_dating_in_Hawaii",
+      "title": "Wikipedia (en): Radiocarbon dating in Hawaii",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:hawaiians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1200-05",
+          "at": [-139.6, -9.4],
+          "place": "Marquesas-Inseln",
+          "sources": [
+            {
+              "url": "https://www.nps.gov/hale/learn/historyculture/early-hawaiians.htm",
+              "title": "National Park Service, Haleakalā: Early Hawaiians",
+              "locator": "Settling the Islands"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "1200-05-20",
+          "at": [-146.5, 2.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1200-06",
+          "at": [-153.0, 14.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1200-06-15",
+          "at": [-155.9, 19.0],
+          "place": "Hawaiʻi",
+          "sources": [
+            {
+              "url": "https://www.nps.gov/hale/learn/historyculture/early-hawaiians.htm",
+              "title": "National Park Service, Haleakalā: Early Hawaiians",
+              "locator": "Settling the Islands"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:hawaii-settled"
+      }
+    ]
+  }
+}

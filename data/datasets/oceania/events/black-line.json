@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:black-line",
+  "kind": "event.war",
+  "title": {
+    "de": "2.200 Mann jagen die Palawa und fangen zwei",
+    "en": "2,200 men hunt the Palawa and catch two"
+  },
+  "summary": {
+    "de": "Eine Menschenkette soll die Aborigines Tasmaniens von ihrem Land treiben. Fast alle schlüpfen hindurch.",
+    "en": "A human chain is to drive the Aboriginal people of Tasmania off their land. Almost all of them slip through."
+  },
+  "time": {
+    "start": "1830-10-07",
+    "end": "1830-11-24"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.sbs.com.au/nitv/article/the-black-line-the-story-of-the-biggest-military-campaign/q74r8erfu",
+      "title": "NITV: The Black Line",
+      "locator": "Whole page"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black_War",
+      "title": "Wikipedia (en): Black War",
+      "locator": "Introduction; Black Line, October–November 1830"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [147.9258, -43.0167],
+      "name": {
+        "de": "Tasman Peninsula, Tasmanien",
+        "en": "Tasman Peninsula, Tasmania"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:palawa",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:british-settlers-in-australia",
+        "role": "perpetrator"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "captured",
+        "best": 2
+      },
+      {
+        "measure": "killed",
+        "best": 2,
+        "note": {
+          "de": "Palawa, während der Menschenkette",
+          "en": "Palawa, during the human chain"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Seit Jahren wehren sich die Palawa gegen Siedler, die ihnen Land nehmen und Familien töten. Anführer wie Tongerlongeter und Mannalargenna kämpfen aus dem Busch heraus. Im Oktober 1830 lässt Gouverneur George Arthur Soldaten, Sträflinge und Siedler eine Kette bilden. Es sind rund 2.200 Mann, etwa jeder zehnte Einwohner der Kolonie. Sie tragen 1.000 Gewehre und 300 Paar Handschellen. Sie sollen vier Völker nach Süden auf die Tasman Peninsula treiben. Doch die Palawa kennen ihr Land. Nach sechs Wochen sind ein Junge und ein alter Mann gefangen, zwei Menschen getötet. Später werden fast alle Überlebenden auf eine Insel verbannt.",
+        "en": "For years the Palawa have resisted settlers who take their land and kill their families. Leaders such as Tongerlongeter and Mannalargenna fight from the bush. In October 1830 Governor George Arthur has soldiers, convicts and settlers form a chain. There are about 2,200 men, roughly one in ten inhabitants of the colony. They carry 1,000 guns and 300 pairs of handcuffs. They are to drive four nations south onto the Tasman Peninsula. But the Palawa know their country. After six weeks a boy and an old man have been caught and two people killed. Later almost all the survivors are banished to an island."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Portrait of Mannalargenna.jpg",
+        "caption": {
+          "de": "Mannalargenna mit einem brennenden Stock in der Hand, gemalt von Thomas Bock zwischen 1830 und 1835",
+          "en": "Mannalargenna with a burning stick in his hand, painted by Thomas Bock between 1830 and 1835"
+        },
+        "credit": "Thomas Bock, National Library of New Zealand",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

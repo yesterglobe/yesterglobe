@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:hokulea-from-maui-to-tahiti",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Hōkūleʻa fährt von Maui nach Tahiti",
+    "en": "Hōkūleʻa sails from Maui to Tahiti"
+  },
+  "summary": {
+    "de": "34 Tage lang führt Mau Piailug das Doppelkanu nach Süden, nur mit Sternen, Wellen, Wind und Vögeln.",
+    "en": "For 34 days Mau Piailug guides the double canoe to the south, only with stars, waves, wind and birds."
+  },
+  "time": {
+    "start": "1976-05-01",
+    "end": "1976-06-04"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://archive.hokulea.com/holokai/1976/ben_finney.html",
+      "title": "Polynesian Voyaging Society: 1976 Hawaiʻi to Tahiti and Back (Ben Finney)",
+      "locator": "Whole article, with the notes on the arrival"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:hawaiians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1976-05-01",
+          "at": [-156.64, 21.02],
+          "place": "Honolua Bay, Maui",
+          "sources": [
+            {
+              "url": "https://archive.hokulea.com/holokai/1976/ben_finney.html",
+              "title": "Polynesian Voyaging Society: 1976 Hawaiʻi to Tahiti and Back (Ben Finney)",
+              "locator": "Whole article, with the notes on the arrival"
+            }
+          ]
+        },
+        {
+          "t": "1976-05-12",
+          "at": [-149.5, 10.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1976-05-22",
+          "at": [-147.5, -2.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1976-06-01",
+          "at": [-148.65, -14.88],
+          "place": "Mataiva",
+          "sources": [
+            {
+              "url": "https://archive.hokulea.com/holokai/1976/ben_finney.html",
+              "title": "Polynesian Voyaging Society: 1976 Hawaiʻi to Tahiti and Back (Ben Finney)",
+              "locator": "Whole article, with the notes on the arrival"
+            }
+          ]
+        },
+        {
+          "t": "1976-06-02",
+          "at": [-148.65, -14.88]
+        },
+        {
+          "t": "1976-06-04",
+          "at": [-149.57, -17.53],
+          "place": "Papeete, Tahiti",
+          "sources": [
+            {
+              "url": "https://archive.hokulea.com/holokai/1976/ben_finney.html",
+              "title": "Polynesian Voyaging Society: 1976 Hawaiʻi to Tahiti and Back (Ben Finney)",
+              "locator": "Whole article, with the notes on the arrival"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:hokulea-sails-to-tahiti"
+      }
+    ]
+  }
+}

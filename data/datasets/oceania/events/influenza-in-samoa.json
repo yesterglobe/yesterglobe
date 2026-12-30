@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:influenza-in-samoa",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Ein Schiff bringt die Grippe nach Samoa",
+    "en": "A ship brings influenza to Samoa"
+  },
+  "summary": {
+    "de": "Die Talune darf mit Kranken an Bord in Apia anlegen. Mehr als ein Fünftel der Menschen in Westsamoa stirbt.",
+    "en": "The Talune is allowed to land at Apia with sick people on board. More than a fifth of the people of Western Samoa die."
+  },
+  "time": "1918-11-07",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://phcc.org.nz/node/1064",
+      "title": "Public Health Communication Centre: A 100 years ago today a death ship from NZ arrived in Samoa",
+      "locator": "Paragraphs 1–4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SS_Talune",
+      "title": "Wikipedia (en): SS Talune",
+      "locator": "Influenza in the Pacific"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mau_movement",
+      "title": "Wikipedia (en): Mau movement",
+      "locator": "Influenza epidemic"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-171.75, -13.833],
+      "name": {
+        "de": "Apia, Samoa",
+        "en": "Apia, Samoa"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:samoans",
+        "role": "victim"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "victims",
+        "low": 7542,
+        "best": 8500,
+        "note": {
+          "de": "7542 Tote bis Ende 1918, etwa 8500 nach der Untersuchungskommission",
+          "en": "7,542 dead by the end of 1918, about 8,500 according to the commission of inquiry"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 7. November 1918 erreicht der Dampfer Talune aus Auckland den Hafen von Apia. An Bord sind viele krank. In Fidschi stand das Schiff unter Quarantäne, doch das sagt in Apia offenbar niemand. Nach kurzer Prüfung dürfen alle an Land. Die Grippe läuft durch ganz Westsamoa, das Neuseeland seit 1914 besetzt hält. Ganze Familien sterben, auch viele Anführer. Eine Kommission zählt später etwa 8.500 Tote, 22 Prozent der Menschen. Der Verwalter Robert Logan lehnt Hilfe aus Amerikanisch-Samoa ab. Dort hält eine strenge Quarantäne die Krankheit fern, niemand stirbt an ihr. 2002 bittet Neuseelands Regierungschefin Helen Clark Samoa um Entschuldigung.",
+        "en": "On 7 November 1918 the steamer Talune from Auckland reaches the port of Apia. Many on board are ill. In Fiji the ship was under quarantine, but it seems nobody mentions this in Apia. After a short inspection everyone may go ashore. The influenza runs through all of Western Samoa, which New Zealand has occupied since 1914. Whole families die, and many leaders too. A commission later counts about 8,500 dead, 22 per cent of the people. The administrator Robert Logan turns down help from American Samoa. There a strict quarantine keeps the disease out and nobody dies of it. In 2002 New Zealand’s prime minister Helen Clark apologises to Samoa."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Talune.jpg",
+        "caption": {
+          "de": "Der Dampfer Talune im Trockendock von Port Chalmers in Neuseeland, um 1890",
+          "en": "The steamer Talune in the dry dock of Port Chalmers in New Zealand, about 1890"
+        },
+        "credit": "David Alexander De Maus",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:eruption-of-rabaul",
+  "kind": "event.disaster.eruption",
+  "title": {
+    "de": "Zwei Vulkane brechen bei Rabaul zugleich aus",
+    "en": "Two volcanoes erupt at Rabaul at the same time"
+  },
+  "summary": {
+    "de": "Der Meeresboden hebt sich, Menschen sammeln gestrandete Fische. Dann explodiert der Vulkan Vulcan. Etwa 500 Menschen sterben.",
+    "en": "The sea bed rises and people collect stranded fish. Then the volcano Vulcan explodes. About 500 people die."
+  },
+  "time": "1937-05-29",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.geo.mtu.edu/volcanoes/rabaul/rabaul.usgs.html",
+      "title": "Newhall and Dzurisin, Historical Unrest at Large Calderas of the World: Rabaul",
+      "locator": "1937"
+    },
+    {
+      "url": "https://www.usgs.gov/news/volcano-watch-papua-new-guinea-eruption-destroys-town-size-hilo",
+      "title": "U.S. Geological Survey, Volcano Watch: Papua New Guinea eruption destroys a town the size of Hilo",
+      "locator": "Section on the previous eruption"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rabaul_caldera",
+      "title": "Wikipedia (en): Rabaul caldera",
+      "locator": "Introduction, Eruptions"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [152.203, -4.271],
+      "name": {
+        "de": "Rabaul, Neubritannien",
+        "en": "Rabaul, New Britain"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:papuans",
+        "role": "victim"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 500,
+        "high": 508,
+        "note": {
+          "de": "Etwa 500 nach den Vulkanologen, 507 oder 508 nach anderen Angaben",
+          "en": "About 500 according to the volcanologists, 507 or 508 in other accounts"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am Vortag hat ein starkes Beben die Bucht von Rabaul erschüttert. Am Morgen des 29. Mai steigt die Insel Vulcan um etwa zwei Meter. Riffe tauchen auf, verschwinden und tauchen wieder auf. Am Nachmittag gehen Menschen aus dem Dorf nebenan hinaus und suchen gestrandete Fische. Da bricht der Vulkan aus. Etwa zwanzig von ihnen sollen auf den Riffen umgekommen sein. Glühende Wolken aus Gas und Asche rasen über das Land und töten insgesamt rund 500 Menschen. Auf der anderen Seite der Bucht schleudert der Tavurvur Schlamm in die Luft. Danach entsteht in Rabaul eine Warte, die die Vulkane bis heute beobachtet.",
+        "en": "The day before, a strong earthquake shook the bay of Rabaul. On the morning of 29 May the island of Vulcan rises by about two metres. Reefs appear, vanish and appear again. In the afternoon people from the village next to it go out to look for stranded fish. Then the volcano erupts. About twenty of them are said to have died on the reefs. Glowing clouds of gas and ash race over the land and kill some 500 people in all. On the other side of the bay Tavurvur hurls mud into the air. Afterwards an observatory is founded in Rabaul that watches the volcanoes to this day."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "KITLV A499 - Puimsteenvulkaan ontstaan na uitbarsting van de Karavia vulkaan bij Rabaul te Nieuw-Guinea, KITLV 377830.tiff",
+        "caption": {
+          "de": "Der neue Vulkan aus Bimsstein, der bei dem Ausbruch in der Bucht bei Rabaul entstand, 1937",
+          "en": "The new volcano of pumice that the eruption formed in the bay near Rabaul, 1937"
+        },
+        "credit": "KITLV, Leiden University Libraries",
+        "license": "CC BY 4.0"
+      }
+    ]
+  }
+}
