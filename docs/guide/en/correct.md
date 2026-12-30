@@ -55,6 +55,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 
 - **Europe from 1936 to 1992** comes from [OpenHistoricalMap](https://www.openhistoricalmap.org). It is best to improve it there, so that everyone benefits.
 - **Southeast Asia and the Pacific from 1937 to 1952** are kept by us, in `data/datasets/borders-pacific-1937/borders.geojson`. Every border there names its day and its source.
+- **The islands of the Pacific at all other times** are kept by us too. Which islands belong together and who held them from which day on is written in `data/datasets/borders-pacific-islands/import.json`, each day with its source. The outlines come from Natural Earth.
 - **Libya, Egypt and Tunisia from 1936 to 1943** are kept in the same way, in `data/datasets/borders-africa-1936/borders.geojson`.
 - **The states and territories of the United States since 1783** come from OpenHistoricalMap. A wrong outline is best corrected there. Wrong days we change here, in `data/datasets/borders-united-states/import.json`.
 - **The land of Indigenous peoples in the United States** comes from a list of 1899 that the US Forest Service publishes as a map. A people has another name today, or does not belong to a land? We change that here, in `data/datasets/lands-united-states/import.json`.

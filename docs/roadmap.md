@@ -9,8 +9,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       cauldron of Gundestrup
 - [ ] **Borders of early Europe**: the source of the borders knows Etruscans, Rome, Carthage, Scythians and Thracians, but not
       the Gauls, the Dacians, the Samnites or the peoples of Spain. Their land stays empty until Rome takes it
-- [ ] **Islands of the Pacific on the map**: the source of the borders has no outline for Samoa, Tonga, Tahiti, Nauru,
-      Kiribati, Tuvalu and the Marshall Islands, so most of them never get a colour, not even as free states
+- [ ] **Islands of the other oceans on the map**: every island group of the Pacific has its holders by day since
+      December 2026. The same import works for the Caribbean, the Indian Ocean and the Atlantic, where the
+      source of the borders lacks many small islands or gives them to one large colonial empire
 - [ ] **Borders of Africa**: before 1884 most states have no borders on the map, because no free source has drawn them.
       Since then the days of independence are exact, but the source leaves gaps: the Congo from 1885 to 1889, Western
       Sahara since 1976, the Italian part of Somalia after 1950. Whoever knows a free map can help most here
