@@ -17,6 +17,7 @@ const row = (key: string, name: string, area: number, part?: true): ActiveRow =>
   parts: new Uint32Array(),
   area,
   labels: [[0.25, 0.38, area]],
+  isles: [],
 });
 
 const union = [
@@ -54,6 +55,26 @@ describe('names of states', () => {
     expect(labels.filter((l) => l.properties.people).map((l) => l.properties.name)).toEqual([
       'Sauk',
     ]);
+  });
+
+  it('stand once over a group of islands, even if two datasets know a part of it each', () => {
+    const isles = (dataset: string, x: number): ActiveRow => {
+      const own = row('tonga', 'Tonga', 100);
+      return { ...own, entity: { ...own.entity, dataset }, isles: [[x, 0.55, 100]] };
+    };
+    const labels = stateLabels([isles('borders', 0.01), isles('others', 0.015)], 'en');
+    expect(labels).toHaveLength(1);
+    expect(labels[0]?.at[0]).toBeCloseTo(0.0125 * 360 - 180, 3);
+  });
+
+  it('stay on the large island of a state that has small ones too', () => {
+    const large = row('new-caledonia', 'New Caledonia', 16_500);
+    const small: ActiveRow = {
+      ...row('new-caledonia', 'New Caledonia', 900),
+      isles: [[0.3, 0.4, 900]],
+    };
+    const places = stateLabels([large, small], 'en').map((l) => l.at[0]);
+    expect(places[0]).toBeCloseTo(0.25 * 360 - 180, 3);
   });
 
   it('stand for the whole when somebody asks who holds the land', () => {

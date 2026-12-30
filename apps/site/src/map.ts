@@ -54,7 +54,8 @@ interface Sheet {
   beside: (circle: Circle) => boolean;
   /** The angle from the middle of the sheet. Beyond a right angle is the other side of the globe. */
   angle: (circle: Circle) => number;
-  labels: { size: number; large: number; most: number };
+  /** Whether names of islands have room on the water. The map of the world is too small for them. */
+  labels: { size: number; large: number; most: number; onWater: boolean };
 }
 
 /** Colours come from the page if it has any, and otherwise from here. */
@@ -103,7 +104,7 @@ export class Cartographer {
       far: () => false,
       beside: () => false,
       angle: () => 0,
-      labels: { size: 11.5, large: 26, most: 70 },
+      labels: { size: 11.5, large: 26, most: 70, onWater: false },
     };
     return this.#draw(sheet, t, locale, label, {});
   }
@@ -146,7 +147,7 @@ export class Cartographer {
         );
       },
       angle,
-      labels: { size: 14, large: 27, most: 24 },
+      labels: { size: 14, large: 27, most: 24, onWater: true },
     };
     return this.#draw(sheet, t, locale, label, extras);
   }
@@ -350,14 +351,15 @@ export class Cartographer {
       const seen = ([x, y]: Point) => x > 0 && y > 0 && x < width && y < height;
       const poles = seats.map((part) => project(...this.#borders.pole(part)));
       const best = poles.findIndex(seen);
+      const isles = labels.onWater && state.parts.every((p) => this.#borders.atSea(p));
       const part = seats[Math.max(0, best)];
       if (part === undefined) continue;
       // The middle of a large state may lie outside of the sheet while half of it is on it.
-      const seat = poles[best] ?? this.#middle(part, sheet, lines);
+      const seat = poles[best] ?? (isles ? null : this.#middle(part, sheet, lines));
       if (!seat) continue;
-      const [x, y] = seat;
-      const room = this.#room(part, sheet);
-      const box = (size: number): Box => {
+      const room = isles ? Number.POSITIVE_INFINITY : this.#room(part, sheet);
+      const near = isles ? seats.filter((_, i) => isBesideOf(poles[i], seat)) : [];
+      const box = (size: number, [x, y]: Point): Box => {
         const [w, h] = [name.length * size * 0.56, size * 1.25];
         return [x - w / 2, y - h / 2, x + w / 2, y + h / 2];
       };
@@ -368,11 +370,14 @@ export class Cartographer {
         b[3] < height - 4 &&
         b[2] - b[0] < room * 1.5 &&
         !others.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
-      const small = box(labels.size);
-      if (!fits(small, taken)) continue;
-      taken.push(small);
+      // On an island a name would hide it, so it stands under the group, or above it.
+      const spots = isles ? this.#shores(near, sheet, labels.size) : [seat];
+      const spot = spots.find((s) => fits(box(labels.size, s), taken));
+      if (!spot) continue;
+      const [x, y] = spot;
+      taken.push(box(labels.size, spot));
       used.add(name);
-      const large = box(labels.large);
+      const large = box(labels.large, spot);
       const stays = fits(large, takenLarge);
       if (stays) takenLarge.push(large);
       out.push(
@@ -380,6 +385,18 @@ export class Cartographer {
       );
     }
     return out.join('');
+  }
+
+  /** Where a name of this size stands free of the islands it belongs to: below them and above. */
+  #shores(parts: number[], sheet: Sheet, size: number): Point[] {
+    const points = parts.map((part) => sheet.project(...this.#borders.pole(part)));
+    const half = Math.max(...parts.map((part) => this.#room(part, sheet))) / 2;
+    const [xs, ys] = [points.map(([x]) => x), points.map(([, y]) => y)];
+    const middle = (Math.min(...xs) + Math.max(...xs)) / 2;
+    return [
+      [middle, Math.max(...ys) + half + size],
+      [middle, Math.min(...ys) - half - size],
+    ];
   }
 
   /** The spot farthest from the borders and from the edges, among those on the sheet. */
@@ -443,6 +460,10 @@ export function standalone(svg: string, style: string): string {
     .replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
     .replace('">', `"><style>${style}</style>`);
 }
+
+/** Whether two islands on the sheet are so close that one name does for both. */
+const isBesideOf = (a: Point | undefined, b: Point) =>
+  a !== undefined && Math.hypot(a[0] - b[0], a[1] - b[1]) < 90;
 
 /** Equal Earth: true to area, so that no country looks larger than it is. */
 export function equalEarth(lon: number, lat: number): Point {

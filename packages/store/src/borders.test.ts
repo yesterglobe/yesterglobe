@@ -82,6 +82,7 @@ function pack(west: { part?: true; people?: true } = {}): ArrayBuffer {
     rowParts: rows.finish(),
     partArea: Float32Array.of(100, 200),
     partPole: Int32Array.from([...grid([5, 5]), ...grid([15, 5])]),
+    partAtSea: Uint8Array.of(0, 1),
     rowEntity: Uint16Array.of(0, 1, 1),
     rowFrom: Int32Array.of(0, 0, 100),
     rowTo: Int32Array.of(100, 100, 200),
@@ -90,6 +91,10 @@ function pack(west: { part?: true; people?: true } = {}): ArrayBuffer {
 
 describe('borders', () => {
   const borders = new Borders(pack());
+
+  it('knows which land is an island in the open sea', () => {
+    expect([0, 1].map((part) => borders.atSea(part))).toEqual([false, true]);
+  });
 
   it('knows who held what at a moment, the largest first', () => {
     expect(borders.at(50).map((h) => [h.entity.key, h.area])).toEqual([

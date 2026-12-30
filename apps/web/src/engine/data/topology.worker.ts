@@ -14,6 +14,8 @@ export interface LoadedTerritories {
   partArea: Float32Array;
   /** Mercator 0..1 */
   partPole: Float32Array;
+  /** 1 for a small island in the open sea. */
+  partAtSea: Uint8Array;
   rowEntity: Uint16Array;
   rowFrom: Int32Array;
   rowTo: Int32Array;
@@ -100,6 +102,7 @@ async function load(url: string): Promise<void> {
     meta,
     partArea: pack.block<Float32Array>('partArea').slice(),
     partPole: Float32Array.from(pole, (v, i) => (i % 2 ? mercatorY(v) : mercatorX(v))),
+    partAtSea: pack.block<Uint8Array>('partAtSea').slice(),
     rowEntity: pack.block<Uint16Array>('rowEntity').slice(),
     rowFrom: pack.block<Int32Array>('rowFrom').slice(),
     rowTo: pack.block<Int32Array>('rowTo').slice(),

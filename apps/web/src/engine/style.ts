@@ -248,6 +248,8 @@ function layers(c: Colors): LayerSpecification[] {
         'text-max-width': 8,
         'text-line-height': 1.15,
         'text-padding': 4,
+        'text-anchor': ['case', ['get', 'below'], 'top', 'center'],
+        'text-offset': ['case', ['get', 'below'], ['literal', [0, 0.45]], ['literal', [0, 0]]],
         'symbol-sort-key': ['get', 'order'],
       },
       paint: {

@@ -1,5 +1,6 @@
 import { type Instant, type Locale, monthName, toCivil } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
+import { archipelagos } from './archipelago.ts';
 import type { ActiveRow, Entity } from './data/territories.ts';
 import { fromMercator } from './gl.ts';
 import type { GateLabel } from './layers/scene.ts';
@@ -22,6 +23,8 @@ export interface StateLabel {
     until: number;
     /** The name of a people, on land that a state may count as its own. */
     people: boolean;
+    /** Under a lone island, not on it. */
+    below: boolean;
   };
 }
 
@@ -43,20 +46,47 @@ export function holderOf(rows: readonly ActiveRow[], actor: string): Entity | un
 /**
  * Names of states, each about half as wide as its land. A state with parts carries its own name
  * while they are small on the screen. From the level at which half of the parts have room for
- * theirs, those take over.
+ * theirs, those take over. A state of small islands is as wide as the sea between them.
  */
 export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLabel[] {
-  const labels = rows
-    .flatMap(({ entity, labels }) => labels.map((label, part) => ({ entity, label, part })))
+  // Two datasets may know the same state, and each only some of its islands.
+  const states = Map.groupBy(rows, ({ entity }) => `${entity.key} ${entity.name.en}`);
+  const islands = new Map<Entity, ActiveRow['isles']>();
+  const lands: { entity: Entity; label: [number, number, number]; part: number }[] = [];
+  for (const own of states.values()) {
+    const [first] = own;
+    const small = own.every(({ entity, isles }) => isles.length > 0 && !entity.part);
+    if (first && small && !first.entity.people)
+      islands.set(
+        first.entity,
+        own.flatMap(({ isles }) => isles),
+      );
+    else
+      for (const { entity, labels } of own)
+        for (const [part, label] of labels.entries()) lands.push({ entity, label, part });
+  }
+  const groups = [...islands].flatMap(([entity, isles]) =>
+    archipelagos(isles)
+      .slice(0, 4)
+      .map(({ at: [x, y], width, alone }, part) => ({
+        entity,
+        label: [x, y, width ** 2] as [number, number, number],
+        part,
+        below: alone,
+        atSea: true,
+      })),
+  );
+  const labels = [...lands.map((l) => ({ ...l, below: false, atSea: false })), ...groups]
     .sort((a, b) => b.label[2] - a.label[2])
-    .map(({ entity, label: [x, y, area], part }) => {
+    .map(({ entity, label: [x, y, area], part, below, atSea }) => {
       const name = entity.name[locale] ?? entity.name.en;
       const [lon, lat] = fromMercator(x, y);
       const longest = Math.max(...name.split(/[\s-]+/).map((w) => w.length), name.length / 2.4);
       const pixels = (Math.sqrt(area) * 512) / (40075 * Math.cos((lat * Math.PI) / 180));
       const s = (pixels * 0.62) / (longest * 0.82);
       const spacing = Math.min(0.32, 0.06 + Math.sqrt(area) / 9000);
-      return { entity, at: [lon, lat] as [number, number], name, part, s, spacing, min: room(s) };
+      const at: [number, number] = [lon, lat];
+      return { entity, at, name, part, s, spacing, min: room(s), below, atSea };
     });
 
   const turns = new Map<string, number[]>();
@@ -72,7 +102,7 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
   const shown = [false, true].flatMap((people) =>
     labels.filter(({ entity }) => Boolean(entity.people) === people).slice(0, 320),
   );
-  return shown.map(({ entity, at, name, part, s, spacing, min }, order) => {
+  return shown.map(({ entity, at, name, part, s, spacing, min, below, atSea }, order) => {
     const turn = turnOf(entity);
     return {
       at,
@@ -80,13 +110,14 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
         id: `${id(entity)} ${entity.part ? `${entity.name.en} ` : ''}${part}`,
         name,
         s,
-        cap: entity.people ? 15 : entity.part ? 17 : 30,
+        cap: entity.people || atSea ? 15 : entity.part ? 17 : 30,
         spacing: entity.people ? 0.02 : spacing,
         order,
         min,
         from: entity.part && turn !== undefined ? Math.max(min - 1, turn) : min - 1,
         until: !entity.part && turn !== undefined ? turn : 99,
         people: Boolean(entity.people),
+        below,
       },
     };
   });

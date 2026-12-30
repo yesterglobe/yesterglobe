@@ -1,5 +1,6 @@
 import type { Instant } from '@atlas/chronology';
 import type { TerritoriesMeta } from '@atlas/format';
+import { fromMercator } from '../gl.ts';
 import type { FromWorker, LoadedTerritories, MeshBatch, ToWorker } from './topology.worker.ts';
 
 export type Entity = TerritoriesMeta['entities'][number];
@@ -12,6 +13,8 @@ export interface ActiveRow {
   area: number;
   /** Where to write the name: the innermost points of the largest parts, as mercator x, y and km². */
   labels: [number, number, number][];
+  /** All its land in the same form, if that is nothing but small islands in the open sea. */
+  isles: [number, number, number][];
 }
 
 /** Answers one question fast: who held what at a given moment? */
@@ -51,6 +54,19 @@ export class TerritoryModel {
     return this.#data.meta.parts;
   }
 
+  /** Small islands in the open sea: mercator x and y, number of the part, width of the island. */
+  islands(): Float32Array {
+    const { partArea, partPole, partAtSea } = this.#data;
+    const out: number[] = [];
+    partAtSea.forEach((atSea, p) => {
+      if (!atSea) return;
+      const [x = 0, y = 0] = [partPole[p * 2], partPole[p * 2 + 1]];
+      const narrow = Math.cos((fromMercator(x, y)[1] * Math.PI) / 180);
+      out.push(x, y, p, Math.sqrt(partArea[p] ?? 0) / (40_075 * narrow));
+    });
+    return Float32Array.from(out);
+  }
+
   /** Between two values of this number nothing changes on the map. */
   epoch(time: Instant): number {
     const b = this.#boundaries;
@@ -65,8 +81,8 @@ export class TerritoryModel {
 
   /** Largest first, so that enclaves and dependent territories are drawn on top; precise data last. */
   active(time: Instant): ActiveRow[] {
-    const { rowFrom, rowTo, rowEntity, rowPartStart, rowParts, partArea, partPole, meta } =
-      this.#data;
+    const { rowFrom, rowTo, rowEntity, rowPartStart, rowParts, meta } = this.#data;
+    const { partArea, partPole, partAtSea } = this.#data;
     const out: ActiveRow[] = [];
     for (let row = 0; row < meta.rows; row++) {
       if ((rowFrom[row] ?? 0) > time || (rowTo[row] ?? 0) <= time) continue;
@@ -77,15 +93,15 @@ export class TerritoryModel {
         area += partArea[p] ?? 0;
         largest = Math.max(largest, partArea[p] ?? 0);
       }
-      const labels = [...parts]
-        .filter((p) => (partArea[p] ?? 0) >= largest * 0.22)
-        .sort((a, b) => (partArea[b] ?? 0) - (partArea[a] ?? 0))
-        .slice(0, 4)
-        .map((p): [number, number, number] => [
-          partPole[p * 2] ?? 0,
-          partPole[p * 2 + 1] ?? 0,
-          partArea[p] ?? 0,
-        ]);
+      const places = [...parts].map((p): [number, number, number] => [
+        partPole[p * 2] ?? 0,
+        partPole[p * 2 + 1] ?? 0,
+        partArea[p] ?? 0,
+      ]);
+      const labels = places
+        .filter(([, , size]) => size >= largest * 0.22)
+        .sort((a, b) => b[2] - a[2])
+        .slice(0, 4);
       const entityIndex = rowEntity[row] ?? 0;
       out.push({
         row,
@@ -94,6 +110,7 @@ export class TerritoryModel {
         parts,
         area,
         labels,
+        isles: parts.every((p) => partAtSea[p]) ? places : [],
       });
     }
     return out.sort((a, b) => a.entity.priority - b.entity.priority || b.area - a.area);

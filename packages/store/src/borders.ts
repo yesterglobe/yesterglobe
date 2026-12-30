@@ -33,6 +33,7 @@ export class Borders {
   readonly #parts: Int32Array[][];
   readonly #areas: Float32Array;
   readonly #poles: Int32Array;
+  readonly #atSea: Uint8Array;
   readonly #rows: { entity: number; from: Instant; to: Instant; parts: number[] }[];
   readonly #step: number;
 
@@ -85,6 +86,7 @@ export class Borders {
     });
     this.#areas = pack.block<Float32Array>('partArea');
     this.#poles = pack.block<Int32Array>('partPole');
+    this.#atSea = pack.block<Uint8Array>('partAtSea');
   }
 
   /** Every state that held land at this moment, the largest first, without its parts. */
@@ -119,6 +121,11 @@ export class Borders {
 
   area(part: number): number {
     return this.#areas[part] ?? 0;
+  }
+
+  /** Whether this is a small island with nothing but water around it. */
+  atSea(part: number): boolean {
+    return this.#atSea[part] === 1;
   }
 
   /** Polygons with their holes, as GeoJSON has them in a MultiPolygon. */

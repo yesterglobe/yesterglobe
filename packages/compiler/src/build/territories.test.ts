@@ -140,6 +140,20 @@ describe('a state that became another one within its borders', () => {
       { entity: 'greece', polygons: [crete] },
     ]);
   });
+
+  it('loses land that the source gives to it too early', () => {
+    const early = renamed.map((r): Renamed[number] => ({
+      ...r,
+      from: '1920-01-01',
+      until: '1922-06-01',
+      bbox: [23, 34, 27, 36],
+      to: null,
+    }));
+    expect(rows(1920, 1930, early)).toMatchObject([
+      { from: fromCivil(1920), to: fromCivil(1922, 6, 1), polygons: [athens] },
+      { from: fromCivil(1922, 6, 1), to: fromCivil(1931), polygons: [athens, crete] },
+    ]);
+  });
 });
 
 describe('a dataset about a part of the world', () => {
@@ -192,6 +206,20 @@ describe('a dataset about a part of the world', () => {
     const found = applyPriorities([old, row('union', [20, 40, 30, 50])], [world, europe]);
     const during = found.find((r) => r.entity === 'old-union' && r.from >= fromCivil(1936));
     expect(during?.polygons).toEqual(shape([32, 40, 36, 42]));
+  });
+
+  it('drops no island of a dataset that names the holder of every island itself', () => {
+    const islands = { ...europe, id: 'islands', priority: 4 } as Dataset;
+    const known = {
+      ...row('kingdom', [10, 40, 12, 42]),
+      dataset: 'islands',
+      polygons: [row('', [10, 40, 12, 42]), row('', [14, 40, 14.4, 40.4])].flatMap(
+        (r) => r.polygons,
+      ),
+    };
+    const rows = [known, row('union', [10, 40, 12, 42])];
+    const held = applyPriorities(rows, [islands, europe]).filter((r) => r.entity === 'kingdom');
+    expect(held.map((r) => r.polygons.length)).toEqual([1]);
   });
 
   it('takes no land from a people, and a people takes none from a state', () => {

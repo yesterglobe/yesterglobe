@@ -122,7 +122,7 @@ layers inside its render loop:
 
 | Layer         | Reads            | Draws                                               |
 | ------------- | ---------------- | --------------------------------------------------- |
-| `territories` | territories pack | States in one pass, then borders in screen space    |
+| `territories` | territories pack | States in one pass, borders and dots for islands    |
 | `fronts`      | `advance`        | The front, its glow, earlier positions              |
 | `movements`   | `track`          | Growing ribbons with an arrow head                  |
 | `marks`       | `place`          | Events as pulses, impacts, clashes                  |
@@ -175,7 +175,8 @@ The store, the API and the search need no change, because they pass components t
 
 **A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler. A state can
 consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md). The land of a people lies
-across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
+across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md). For islands it is enough to say which ones
+belong together and who held them from which day on, see [ADR 22](adr/0022-islands-are-groups-with-days.md).
 
 **Another database**: implement `AtlasStore` (seven methods).
 
@@ -187,13 +188,16 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
 - `borders-world` knows only years, so a change shows on 1 January. Where that would tell something wrong,
   `years.json` next to it names the day, for the whole world at once or for single states. `renamed.json`
   names the day on which a state became another one within the same borders, or gives an earlier time the name
-  it had then (`until`), or puts right a name in one place only (`bbox`). `handovers.json` names the day on
+  it had then (`until`), or puts right a name in one place only (`bbox`),
+  or takes away land that the state did not hold yet (`to: null`). `handovers.json` names the day on
   which one country passed from one state to another, such as Jamaica on 6 August 1962. If the source draws the
   old owner as one large area, the country is cut out of it along its own border. So far this covers the
   Americas and Asia since 1945, Africa, Europe since 476, the Greek leagues and their wars, and single days in
   Asia before 1945. Some
   gaps and mistakes in the source are still open, such as Western Sahara since 1976 or Nagorno-Karabakh, which
   it does not change after 2020.
+- The islands of the Pacific change as groups, on the day of the first one. Before a kingdom or a power held them they have
+  no colour, although people lived there. A few atolls are missing in the coastline, such as Vostok and Rimatara.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
   high the houses were is assumed. In London in 1666 even the place of each house is, and the way of the fire between

@@ -2,7 +2,8 @@ import { readFile } from 'node:fs/promises';
 import type { LonLat } from '@atlas/format';
 import polylabel from 'polylabel';
 import { splitPolygon } from '../geo/cut.ts';
-import { type Polygon, ringArea } from '../geo/rings.ts';
+import { type Polygon, type Ring, ringArea } from '../geo/rings.ts';
+import { landsOf } from '../geo/sea.ts';
 import { download } from '../net.ts';
 
 const BASE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson';
@@ -50,6 +51,12 @@ export async function buildBasemap(): Promise<{ id: string; bytes: Uint8Array }[
       return { id: `basemap-${out}`, bytes };
     }),
   );
+}
+
+/** The outlines of all lands and islands, as fine as the map draws them. */
+export async function readLands(): Promise<Ring[]> {
+  const text = await readFile(await download(`${BASE}/ne_10m_ocean.geojson`), 'utf8');
+  return landsOf(JSON.parse(text));
 }
 
 type Nested = number[] | Nested[];
