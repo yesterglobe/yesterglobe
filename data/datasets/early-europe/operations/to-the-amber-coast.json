@@ -1,0 +1,118 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:to-the-amber-coast",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Ein Römer reist zur Bernsteinküste",
+    "en": "A Roman travels to the amber coast"
+  },
+  "summary": {
+    "de": "Von Carnuntum an der Donau geht es rund 600 römische Meilen nach Norden bis ans Meer. Der genaue Weg ist unbekannt.",
+    "en": "From Carnuntum on the Danube it is about 600 Roman miles north to the sea. The exact way is unknown."
+  },
+  "time": {
+    "start": "0060~",
+    "end": "0061~"
+  },
+  "salience": 2,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/62704.html.images",
+      "title": "Pliny the Elder, Natural History, volume 6 (Project Gutenberg)",
+      "locator": "Book 37, chapter 11 (37.45)"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:roman-empire",
+      "means": "trade",
+      "path": [
+        {
+          "t": "0060-04",
+          "at": [16.86, 48.11],
+          "place": "Carnuntum",
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/ebooks/62704.html.images",
+              "title": "Pliny the Elder, Natural History, volume 6 (Project Gutenberg)",
+              "locator": "Book 37, chapter 11 (37.45)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "0060-05",
+          "at": [17.3, 49.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0060-06",
+          "at": [18.1, 51.75],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0060-07",
+          "at": [18.9, 53.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0060-08",
+          "at": [20.0, 54.75],
+          "place": "Bernsteinküste",
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/ebooks/62704.html.images",
+              "title": "Pliny the Elder, Natural History, volume 6 (Project Gutenberg)",
+              "locator": "Book 37, chapter 11 (37.45)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Plinius nennt keinen Ort. Gemeint ist wohl die Küste am Samland.",
+            "en": "Pliny names no place. He probably means the coast of Sambia."
+          }
+        },
+        {
+          "t": "0061-05",
+          "at": [16.86, 48.11],
+          "place": "Carnuntum",
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/ebooks/62704.html.images",
+              "title": "Pliny the Elder, Natural History, volume 6 (Project Gutenberg)",
+              "locator": "Book 37, chapter 11 (37.45)"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:amber-for-nero"
+      }
+    ]
+  }
+}

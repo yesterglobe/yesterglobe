@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sentinum",
+  "kind": "event.battle",
+  "title": {
+    "de": "Vier Völker verbünden sich gegen Rom",
+    "en": "Four peoples unite against Rome"
+  },
+  "summary": {
+    "de": "Samniten, Gallier, Etrusker und Umbrer wollen Rom gemeinsam aufhalten. Bei Sentinum scheitern sie.",
+    "en": "Samnites, Gauls, Etruscans and Umbrians want to stop Rome together. At Sentinum they fail."
+  },
+  "time": "-0294",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q635839",
+    "wikipedia": {
+      "de": "Schlacht von Sentinum",
+      "en": "Battle of Sentinum"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_10",
+      "title": "Livy, From the Founding of the City, Book 10 (Wikisource)",
+      "locator": "10.27–10.30"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Sentinum",
+      "title": "Wikipedia (en): Battle of Sentinum",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.8545, 43.4158],
+      "name": {
+        "de": "Sentinum bei Sassoferrato",
+        "en": "Sentinum near Sassoferrato"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:samnites",
+        "role": "defender"
+      },
+      {
+        "actor": "people:gauls",
+        "role": "defender"
+      },
+      {
+        "actor": "people:etruscans",
+        "role": "participant"
+      },
+      {
+        "actor": "people:umbrians",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Allein ist keiner von ihnen stark genug, also tun sie sich zusammen: Samniten aus den Bergen, Gallier aus dem Norden, Etrusker und Umbrer. Doch Rom verwüstet das Land der Etrusker, und sie ziehen ab, um es zu schützen. Bei Sentinum kämpfen nur noch Samniten und Gallier. Die Gallier greifen mit Streitwagen an, und der Lärm der Räder macht die römischen Pferde scheu. Trotzdem siegt Rom. Livius nennt 25.000 tote Gegner und 8.700 tote Römer. Er warnt selbst vor älteren Autoren, die aus dem Heer der Verbündeten eine Million Mann machen. Der Bund zerfällt. Rom ist auf dem Weg, ganz Italien zu beherrschen.",
+        "en": "None of them is strong enough alone, so they join together: Samnites from the mountains, Gauls from the north, Etruscans and Umbrians. But Rome lays waste to the land of the Etruscans, and they leave to protect it. At Sentinum only Samnites and Gauls are still fighting. The Gauls attack with war chariots, and the noise of the wheels makes the Roman horses panic. Rome wins all the same. Livy gives 25,000 dead enemies and 8,700 dead Romans. He himself warns of older authors who turn the army of the allies into a million men. The alliance falls apart. Rome is on its way to ruling all of Italy."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Affresco con scena storica della necropoli dell'esquilino.jpg",
+        "caption": {
+          "de": "Römisches Wandbild aus einem Grab in Rom, 300 bis 280 v. Chr., vielleicht mit Szenen aus einem Krieg gegen die Samniten",
+          "en": "Roman wall painting from a tomb in Rome, 300 to 280 BCE, perhaps with scenes from a war against the Samnites"
+        },
+        "credit": "unknown artist",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sentinum.jpg",
+        "caption": {
+          "de": "Das Ausgrabungsgelände von Sentinum, 2015",
+          "en": "The excavation site of Sentinum, 2015"
+        },
+        "credit": "FAM1885",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

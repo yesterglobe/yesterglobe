@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:sarmatian-riders-to-britain",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Sarmatische Reiter kommen nach Britannien",
+    "en": "Sarmatian horsemen come to Britain"
+  },
+  "summary": {
+    "de": "Rom schickt 5.500 Reiter aus der Ebene an der Donau ans andere Ende des Reiches. Inschriften nennen sie in Ribchester.",
+    "en": "Rome sends 5,500 horsemen from the plain by the Danube to the other end of the empire. Inscriptions name them at Ribchester."
+  },
+  "time": {
+    "start": "0175~",
+    "end": "0176~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/files/10890/10890-h/10890-h.htm",
+      "title": "Cassius Dio, Roman History, vol. 5 (Project Gutenberg)",
+      "locator": "71.7 and 71.16"
+    },
+    {
+      "url": "https://www.roman-britain.co.uk/military/alaisar",
+      "title": "Roman Britain: Ala Primae Sarmatarum",
+      "locator": "Whole article"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:sarmatians",
+      "means": "army",
+      "path": [
+        {
+          "t": "0175-08",
+          "at": [20.3, 46.9],
+          "place": "Ebene an der Theiß",
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/files/10890/10890-h/10890-h.htm",
+              "title": "Cassius Dio, Roman History, vol. 5 (Project Gutenberg)",
+              "locator": "71.7 and 71.16"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "0175-09",
+          "at": [16.86, 48.11],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0175-10-15",
+          "at": [8.27, 50.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0175-11-15",
+          "at": [1.6, 50.73],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0175-12-01",
+          "at": [-0.1, 51.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "0176-01",
+          "at": [-2.53, 53.81],
+          "place": "Ribchester",
+          "sources": [
+            {
+              "url": "https://www.roman-britain.co.uk/military/alaisar",
+              "title": "Roman Britain: Ala Primae Sarmatarum",
+              "locator": "Whole article"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:sarmatians-in-britain"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:priscus-travels-to-attila",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Priscus reist zu Attila",
+    "en": "Priscus travels to Attila"
+  },
+  "summary": {
+    "de": "Dreizehn Tage bis Sardica, dann das zerstörte Naissus, Knochen am Fluss und Boote aus einem einzigen Baumstamm: So beschreibt er den Weg.",
+    "en": "Thirteen days to Sardica, then ruined Naissus, bones by the river and boats carved from a single tree trunk: this is how he describes the way."
+  },
+  "time": {
+    "start": "0449~",
+    "end": "0449~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+      "title": "Priscus at the court of Attila, translated by J. B. Bury",
+      "locator": "Fragment 8"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:byzantine-empire",
+      "means": "person",
+      "path": [
+        {
+          "t": "0449-06",
+          "at": [28.98, 41.01],
+          "place": "Konstantinopel",
+          "sources": [
+            {
+              "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+              "title": "Priscus at the court of Attila, translated by J. B. Bury",
+              "locator": "Fragment 8"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "0449-06-15",
+          "at": [23.32, 42.7],
+          "place": "Sardica (Sofia)",
+          "sources": [
+            {
+              "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+              "title": "Priscus at the court of Attila, translated by J. B. Bury",
+              "locator": "Fragment 8"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "0449-06-25",
+          "at": [21.9, 43.32],
+          "place": "Naissus (Niš)",
+          "sources": [
+            {
+              "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+              "title": "Priscus at the court of Attila, translated by J. B. Bury",
+              "locator": "Fragment 8"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "0449-07-05",
+          "at": [21.2, 44.72],
+          "place": "Donau",
+          "sources": [
+            {
+              "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+              "title": "Priscus at the court of Attila, translated by J. B. Bury",
+              "locator": "Fragment 8"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Wo genau er die Donau überquert, ist unbekannt.",
+            "en": "Where exactly he crosses the Danube is unknown."
+          }
+        },
+        {
+          "t": "0449-07-25",
+          "at": [20.5, 47.0],
+          "place": "Attilas Dorf",
+          "sources": [
+            {
+              "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+              "title": "Priscus at the court of Attila, translated by J. B. Bury",
+              "locator": "Fragment 8"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Wo der Ort lag, ist unbekannt.",
+            "en": "Where the place lay is unknown."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:attila-court"
+      }
+    ]
+  }
+}

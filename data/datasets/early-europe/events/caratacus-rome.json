@@ -1,0 +1,93 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:caratacus-rome",
+  "kind": "event.politics",
+  "title": {
+    "de": "Caratacus steht vor dem Kaiser",
+    "en": "Caratacus stands before the emperor"
+  },
+  "summary": {
+    "de": "Eine Königin liefert einen Anführer der Briten an Rom aus. Dort soll er sich beugen, aber er bittet nicht um Gnade.",
+    "en": "A queen hands a leader of the Britons over to Rome. There he is to bow, but he does not beg for mercy."
+  },
+  "time": "0051",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_12",
+      "title": "Tacitus, Annals, Book 12 (Wikisource)",
+      "locator": "12.33–12.39 (quotation: 12.37)"
+    },
+    {
+      "url": "https://topostext.org/work/199#3.45",
+      "title": "Tacitus, Histories (ToposText)",
+      "locator": "3.45"
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/visit/places/stanwick-iron-age-fortifications/history/",
+      "title": "English Heritage: History of Stanwick Iron Age Fortifications",
+      "locator": "Main article"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Caratacus",
+      "title": "Wikipedia (en): Caratacus",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [12.4828, 41.8931],
+      "name": {
+        "de": "Rom",
+        "en": "Rome"
+      }
+    },
+    "parties": [
+      {
+        "actor": "person:caratacus",
+        "role": "defender"
+      },
+      {
+        "actor": "person:cartimandua",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:silures",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Neun Jahre lang kämpft Caratacus gegen die Römer in Britannien, zuletzt in Wales, auch an der Seite der Silurer. Nach einer Niederlage sucht er Schutz bei Cartimandua, der Königin der Briganten. Sie hält Frieden mit Rom. In ihrem Land fanden Forscher Weinkrüge und Glas aus dem Reich. Sie lässt ihn in Ketten legen und liefert ihn aus. In Rom drängen sich die Menschen, um ihn und seine Familie zu sehen. Der Autor Tacitus lässt ihn fragen: „Wenn ihr Römer über die Welt herrschen wollt, muss dann die Welt die Sklaverei annehmen?“ Die Rede hat Tacitus wohl selbst geformt. Kaiser Claudius begnadigt ihn, seine Frau und seine Brüder. In Britannien geht der Krieg weiter.",
+        "en": "For nine years Caratacus fights the Romans in Britain, in the end in Wales, also alongside the Silures. After a defeat he seeks shelter with Cartimandua, queen of the Brigantes. She keeps peace with Rome. In her land researchers found wine jars and glass from the empire. She has him put in chains and hands him over. In Rome people crowd to see him and his family. The author Tacitus has him ask: “If you Romans choose to lord it over the world, does it follow that the world is to accept slavery?” Tacitus probably shaped the speech himself. The emperor Claudius pardons him, his wife and his brothers. In Britain the war goes on."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Caractacus-Claudius-Birrell-Fuseli.jpeg",
+        "caption": {
+          "de": "Caratacus vor Kaiser Claudius, Stich von Andrew Birrell nach Henry Fuseli, 1792",
+          "en": "Caratacus before the emperor Claudius, engraving by Andrew Birrell after Henry Fuseli, 1792"
+        },
+        "credit": "Andrew Birrell after Henry Fuseli, Library of Congress",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Iron Age coin , Silver unit of Cara (FindID 142904).jpg",
+        "caption": {
+          "de": "Silbermünze des Caratacus, etwa 1 Zentimeter groß, geprägt um 30 bis 45 n. Chr.",
+          "en": "Silver coin of Caratacus, about 1 centimetre wide, struck about 30 to 45 CE"
+        },
+        "credit": "Paula Levick, Portable Antiquities Scheme",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

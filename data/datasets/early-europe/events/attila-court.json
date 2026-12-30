@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:attila-court",
+  "kind": "event.politics",
+  "title": {
+    "de": "Ein Römer besucht Attila in seinem Holzpalast",
+    "en": "A Roman visits Attila in his wooden palace"
+  },
+  "summary": {
+    "de": "Priscus reist 449 zum mächtigsten Mann nördlich der Donau. Er beschreibt singende Mädchen, ein Festmahl und Gefangene.",
+    "en": "In 449 Priscus travels to the most powerful man north of the Danube. He describes singing girls, a banquet and captives."
+  },
+  "time": "0449",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.asu.edu/lib/jod/texts/priscus.html",
+      "title": "Priscus at the court of Attila, translated by J. B. Bury",
+      "locator": "Fragment 8"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Priscus",
+      "title": "Wikipedia (en): Priscus",
+      "locator": "Biography"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Attila",
+      "title": "Wikipedia (en): Attila",
+      "locator": "Historiography and sources"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [20.5, 47],
+      "name": {
+        "de": "Ungarische Tiefebene (genauer Ort unbekannt)",
+        "en": "Great Hungarian Plain (exact place unknown)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:huns",
+        "role": "participant"
+      },
+      {
+        "actor": "person:attila",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mädchen gehen in Reihen unter weißen Leinentüchern und singen, als Attila in sein Dorf reitet. Sein Haus ist aus glatten Brettern gebaut und von einem Holzzaun umgeben. Priscus gehört zu einer Gesandtschaft aus Konstantinopel und darf hinein. Bei Attilas Frau Kreka liegen Wollteppiche, Dienerinnen besticken Leinen. Beim Festmahl essen die Gäste von Silber, Attila von einem Holzteller. Priscus erzählt auch von Menschen, die als Beute hierherkamen. Ein gefangener Baumeister hat ein Badehaus errichtet und auf Freiheit gehofft. Nun muss er seinem Herrn beim Baden dienen. Ein griechischer Kaufmann hat sich freigekauft und lobt das neue Leben: Bei den Römern seien nur die Gesetze gut, nicht die Beamten. Vieles, was wir über Attila wissen, stammt von Priscus.",
+        "en": "Girls walk in rows under white linen cloths and sing as Attila rides into his village. His house of smooth boards stands behind a wooden fence. Priscus, part of an embassy from Constantinople, is allowed in. Around Attila’s wife Kreka lie woollen carpets, and maids embroider linen. At the banquet guests eat from silver, Attila from a wooden plate. Priscus also tells of people who came here as booty. A captive builder put up a bathhouse and hoped for freedom. Now he must serve his master there. A Greek merchant has bought his freedom and praises his new life: among the Romans only the laws are good, not the officials. Much of what we know about Attila comes from Priscus."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "MorThanFeastofAttila.jpg",
+        "caption": {
+          "de": "Das Gastmahl des Attila, Gemälde von Mór Than, 1870",
+          "en": "The banquet of Attila, painting by Mór Than, 1870"
+        },
+        "credit": "Mór Than",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

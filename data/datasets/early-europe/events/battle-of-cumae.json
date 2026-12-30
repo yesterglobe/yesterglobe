@@ -1,0 +1,77 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-cumae",
+  "kind": "event.battle.naval",
+  "title": {
+    "de": "Die Etrusker verlieren das Meer",
+    "en": "The Etruscans lose the sea"
+  },
+  "summary": {
+    "de": "Eine etruskische Flotte greift die Griechenstadt Kyme an. Schiffe aus Syrakus kommen zu Hilfe, und ein Helm erzählt davon.",
+    "en": "An Etruscan fleet attacks the Greek city of Cumae. Ships from Syracuse come to help, and a helmet tells the story."
+  },
+  "time": "-0473",
+  "salience": 2,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1892581",
+    "wikipedia": {
+      "de": "Schlacht von Kyme",
+      "en": "Battle of Cumae (474 BC)"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://topostext.org/work/134#11.51.1",
+      "title": "Diodorus Siculus, Library of History (ToposText)",
+      "locator": "11.51.1–11.51.2"
+    },
+    {
+      "url": "https://edizionicafoscari.unive.it/en/edizioni4/riviste/axon/2021/1/dedica-di-ierone-di-siracusa-a-olimpia/",
+      "title": "Enrico Chies, Dedication by Hieron of Syracuse in Olympia (Axon, 2021)",
+      "locator": "Abstract"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Cumae_(474_BC)",
+      "title": "Wikipedia (en): Battle of Cumae (474 BC)",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [14.0536, 40.8486],
+      "name": {
+        "de": "Kyme (Cumae)",
+        "en": "Cumae"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:etruscans",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:syracuse",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Etrusker gelten als Herren des Meeres vor Italiens Westküste. Nun greift ihre Flotte Kyme an, eine Stadt griechischer Siedler. Kyme bittet Hieron um Hilfe, den Herrscher von Syrakus auf Sizilien. Er schickt viele Kriegsschiffe. Auf See zerstören Syrakus und Kyme viele etruskische Schiffe. Einen erbeuteten Helm lässt Hieron in das griechische Heiligtum Olympia bringen. In die Bronze ist geritzt, dass er dem Zeus gehört. 1817 wird er dort in den Ruinen gefunden, und so können wir die Geschichte prüfen, die ein griechischer Autor erst Jahrhunderte später aufschreibt. Im Süden Italiens verlieren die Etrusker danach viel von ihrer Macht.",
+        "en": "The Etruscans are seen as masters of the sea off the west coast of Italy. Now their fleet attacks Cumae, a city of Greek settlers. Cumae asks Hieron for help, the ruler of Syracuse in Sicily. He sends many warships. At sea, Syracuse and Cumae destroy many Etruscan ships. Hieron has a captured helmet taken to the Greek sanctuary of Olympia. Words scratched into the bronze say that it belongs to Zeus. In 1817 it is found there among the ruins, and so we can check the story, which a Greek author only writes down centuries later. In the south of Italy the Etruscans lose much of their power afterwards."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Casque Hieron de Syracuse 08827.jpg",
+        "caption": {
+          "de": "Der erbeutete Helm mit der Weihinschrift des Hieron von Syrakus, heute im Britischen Museum",
+          "en": "The captured helmet with the dedication of Hieron of Syracuse, now in the British Museum"
+        },
+        "credit": "G.Garitan",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:darius-against-the-scythians",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Dareios zieht gegen die Skythen",
+    "en": "Darius marches against the Scythians"
+  },
+  "summary": {
+    "de": "Über eine Brücke aus Booten kommt das Heer nach Europa, überquert die Donau und jagt in der Steppe Reitern nach, die es nie einholt.",
+    "en": "Over a bridge of boats the army comes to Europe, crosses the Danube and chases riders on the steppe whom it cannot catch."
+  },
+  "time": {
+    "start": "-0512-06~",
+    "end": "-0512-10~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://topostext.org/work/22#4.120",
+      "title": "Herodotus, Histories (ToposText)",
+      "locator": "4.120–4.136; also 4.46"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scythian_campaign_of_Darius_I",
+      "title": "Wikipedia (en): Scythian campaign of Darius I",
+      "locator": "Introduction and The campaign"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:achaemenid-empire",
+      "means": "army",
+      "path": [
+        {
+          "t": "-0512-06",
+          "at": [29.06, 41.08],
+          "place": "Bosporus",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scythian_campaign_of_Darius_I",
+              "title": "Wikipedia (en): Scythian campaign of Darius I",
+              "locator": "Introduction and The campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-0512-07-01",
+          "at": [27.3, 41.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0512-07-20",
+          "at": [28.46, 45.27],
+          "place": "Donau",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scythian_campaign_of_Darius_I",
+              "title": "Wikipedia (en): Scythian campaign of Darius I",
+              "locator": "Introduction and The campaign"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-0512-08-05",
+          "at": [31.6, 47.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0512-08-25",
+          "at": [37.5, 47.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0512-09-05",
+          "at": [34.0, 48.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0512-09-25",
+          "at": [28.46, 45.27],
+          "place": "Donau",
+          "sources": [
+            {
+              "url": "https://topostext.org/work/22#4.120",
+              "title": "Herodotus, Histories (ToposText)",
+              "locator": "4.120–4.136; also 4.46"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-0512-10",
+          "at": [26.8, 40.2],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:darius-scythians"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:conquest-of-dacia",
+  "kind": "event.war",
+  "title": {
+    "de": "Rom erobert Dakien und entvölkert das Land",
+    "en": "Rome conquers Dacia and empties the land"
+  },
+  "summary": {
+    "de": "Nach zwei Kriegen nimmt sich König Decebalus das Leben. Unzählige Daker werden getötet oder versklavt, Siedler rücken nach.",
+    "en": "After two wars King Decebalus takes his own life. Countless Dacians are killed or enslaved, and settlers move in."
+  },
+  "time": {
+    "start": "0101",
+    "end": "0106"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q723608",
+    "wikipedia": {
+      "de": "Dakerkriege",
+      "en": "Trajan's Dacian Wars"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/files/10890/10890-h/10890-h.htm",
+      "title": "Cassius Dio, Roman History, vol. 5 (Project Gutenberg)",
+      "locator": "67.6–67.7 and 68.6–68.15"
+    },
+    {
+      "url": "https://www.tertullian.org/fathers/eutropius_breviarium_2_text.htm",
+      "title": "Eutropius, Abridgment of Roman History",
+      "locator": "8.2 and 8.6"
+    },
+    {
+      "url": "https://mek.oszk.hu/03400/03407/html/18.html",
+      "title": "History of Transylvania: The Population, Dacians and Settlers",
+      "locator": "First section"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sarmizegetusa_Regia",
+      "title": "Wikipedia (en): Sarmizegetusa Regia",
+      "locator": "Layout and Roman era"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [23.309, 45.622],
+      "name": {
+        "de": "Sarmizegetusa Regia",
+        "en": "Sarmizegetusa Regia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-empire",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:dacians",
+        "role": "defender"
+      },
+      {
+        "actor": "person:decebalus",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Hoch in den Bergen liegt Sarmizegetusa mit runden Heiligtümern, Schmieden und Wasserrohren aus Ton. Von hier aus regiert Decebalus. Er hat Rom schon einmal gezwungen, ihm Geld und Handwerker zu geben. Kaiser Trajan führt zwei Kriege gegen ihn. 106 n. Chr. ist die Hauptstadt besetzt, und Decebalus tötet sich. Sein Kopf wird nach Rom gebracht. Seinen Schatz finden die Römer unter einem Flussbett. Späte Autoren berufen sich auf Trajans Arzt und nennen 500.000 Gefangene. Die Zahl ist wohl übertrieben, das Unglück nicht: Das Land sei leer an Menschen, schreibt Eutrop, und Trajan habe Siedler aus dem ganzen Reich geholt. Funde zeigen aber, dass einige Daker blieben. In Rom feiert man an 123 Tagen Spiele. 10.000 Gladiatoren kämpfen dort, darunter vermutlich viele gefangene Daker.",
+        "en": "High in the mountains lies Sarmizegetusa, with round sanctuaries, smithies and clay water pipes. From here Decebalus rules. He has already forced Rome once to give money and craftsmen. Emperor Trajan wages two wars against him. In 106 CE the capital is occupied, and Decebalus kills himself. His head is taken to Rome. The Romans find his treasure under a river bed. Late authors rely on Trajan’s physician and speak of 500,000 captives. The number is probably exaggerated, the disaster is not: the land was drained of people, writes Eutropius, and Trajan brought settlers from the whole empire. Yet finds show that some Dacians stayed. Rome celebrates with games on 123 days. 10,000 gladiators fight there, many probably captured Dacians."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Sarmizegetusa Regia - Sanctuarul mare circular. (Zona sacra).jpg",
+        "caption": {
+          "de": "Das große runde Heiligtum von Sarmizegetusa, wie man es heute sieht",
+          "en": "The large round sanctuary of Sarmizegetusa as it looks today"
+        },
+        "credit": "Calin Jorza",
+        "license": "CC BY-SA 3.0 RO"
+      },
+      {
+        "type": "image",
+        "commons": "032 Conrad Cichorius, Die Reliefs der Traianssäule, Tafel XXXII.jpg",
+        "caption": {
+          "de": "Römer kämpfen gegen Daker, Relief der Trajanssäule von 113 n. Chr., Tafel aus einem Buch von 1896",
+          "en": "Romans fight against Dacians, relief of Trajan’s Column from 113 CE, plate from a book of 1896"
+        },
+        "credit": "Conrad Cichorius",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

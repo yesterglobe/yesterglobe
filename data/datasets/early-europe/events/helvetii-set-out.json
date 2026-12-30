@@ -1,0 +1,65 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:helvetii-set-out",
+  "kind": "event.society",
+  "title": {
+    "de": "Die Helvetier verbrennen ihre Dörfer",
+    "en": "The Helvetii burn their villages"
+  },
+  "summary": {
+    "de": "Ein ganzes Volk will nach Westen ziehen und zerstört die eigenen Häuser. Caesar hält die Menschen mit Gewalt auf.",
+    "en": "A whole people wants to move west and destroys its own homes. Caesar stops them by force."
+  },
+  "time": "-0057",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/10657/pg10657.txt",
+      "title": "Caesar, De Bello Gallico and Other Commentaries (Project Gutenberg)",
+      "locator": "Gallic War 1.2–1.29"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bibracte",
+      "title": "Wikipedia (en): Battle of Bibracte",
+      "locator": "Prelude"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.147, 46.202],
+      "name": {
+        "de": "Rhone bei Genf",
+        "en": "The Rhône near Geneva"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:helvetii",
+        "role": "victim"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "attacker"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Etwa zwölf Städte und 400 Dörfer gehen in Flammen auf, schreibt Caesar. Die Helvetier haben das Feuer selbst gelegt, damit niemand an Rückkehr denkt. Jeder nimmt Essen für drei Monate mit. Ende März 58 v. Chr. treffen sie sich an der Rhone bei Genf. Männer, Frauen, Kinder und Alte wollen in ein größeres Land. Caesar versperrt ihnen den Weg, verfolgt sie und schlägt sie bei Bibracte. Bis in die Nacht kämpfen sie zwischen ihren Wagen. In ihrem Lager, behauptet Caesar, lagen Listen mit 368.000 Namen, auch von verbündeten Völkern. Nur 110.000 Menschen kehren nach seinen Worten heim. Prüfen lässt sich das nicht. Die Überlebenden müssen ihre Dörfer wieder aufbauen.",
+        "en": "About twelve towns and 400 villages go up in flames, writes Caesar. The Helvetii lit the fire themselves, so that nobody thinks of returning. Each person carries food for three months. At the end of March 58 BCE they meet on the Rhône near Geneva. Men, women, children and old people want to reach a larger land. Caesar blocks their way, pursues them and defeats them near Bibracte. They fight between their wagons into the night. In their camp, Caesar claims, lay lists with 368,000 names, allied peoples included. Only 110,000 people return home, according to him. This cannot be checked. The survivors have to rebuild their villages."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Divico und Caesar.jpg",
+        "caption": {
+          "de": "Divico, Anführer der Helvetier, verhandelt mit Caesar, Darstellung von Karl Jauslin aus dem 19. Jahrhundert",
+          "en": "Divico, leader of the Helvetii, negotiates with Caesar, 19th-century picture by Karl Jauslin"
+        },
+        "credit": "Karl Jauslin",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

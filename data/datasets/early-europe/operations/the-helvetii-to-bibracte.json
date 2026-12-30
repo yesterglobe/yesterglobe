@@ -1,0 +1,108 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:the-helvetii-to-bibracte",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Helvetier ziehen nach Westen",
+    "en": "The Helvetii move west"
+  },
+  "summary": {
+    "de": "Mit Wagen, Kindern und Essen für drei Monate brechen sie auf. Caesar versperrt die Rhone, sie weichen über den Jura aus.",
+    "en": "They set out with wagons, children and food for three months. Caesar blocks the Rhône, and they turn aside across the Jura."
+  },
+  "time": {
+    "start": "-0057-03",
+    "end": "-0057-07~"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/10657/pg10657.txt",
+      "title": "Caesar, De Bello Gallico and Other Commentaries (Project Gutenberg)",
+      "locator": "Gallic War 1.2–1.29"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Bibracte",
+      "title": "Wikipedia (en): Battle of Bibracte",
+      "locator": "Prelude"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:helvetii",
+      "means": "person",
+      "path": [
+        {
+          "t": "-0057-03",
+          "at": [7.45, 46.95],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0057-03-28",
+          "at": [6.15, 46.2],
+          "place": "Rhone bei Genf",
+          "sources": [
+            {
+              "url": "https://www.gutenberg.org/cache/epub/10657/pg10657.txt",
+              "title": "Caesar, De Bello Gallico and Other Commentaries (Project Gutenberg)",
+              "locator": "Gallic War 1.2–1.29"
+            }
+          ]
+        },
+        {
+          "t": "-0057-04-20",
+          "at": [5.8, 46.12],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0057-06",
+          "at": [4.75, 46.0],
+          "place": "Saône",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Bibracte",
+              "title": "Wikipedia (en): Battle of Bibracte",
+              "locator": "Prelude"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Tag ist nicht bekannt.",
+            "en": "The exact day is not known."
+          }
+        },
+        {
+          "t": "-0057-06-25",
+          "at": [4.0, 46.77],
+          "place": "bei Bibracte",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Battle_of_Bibracte",
+              "title": "Wikipedia (en): Battle of Bibracte",
+              "locator": "Prelude"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der genaue Tag ist nicht bekannt.",
+            "en": "The exact day is not known."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:helvetii-set-out"
+      }
+    ]
+  }
+}

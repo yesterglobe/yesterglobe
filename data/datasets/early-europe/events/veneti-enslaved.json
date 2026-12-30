@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:veneti-enslaved",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Caesar verkauft die Veneter als Sklaven",
+    "en": "Caesar sells the Veneti as slaves"
+  },
+  "summary": {
+    "de": "Die Seefahrer der Bretagne verlieren eine Schlacht auf dem Meer. Caesar lässt ihren Rat töten und den Rest verkaufen.",
+    "en": "The seafarers of Brittany lose a battle at sea. Caesar has their council killed and the rest sold."
+  },
+  "time": "-0055",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2462109",
+    "wikipedia": {
+      "en": "Battle of Morbihan"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/10657/pg10657.txt",
+      "title": "Caesar, De Bello Gallico and Other Commentaries (Project Gutenberg)",
+      "locator": "Gallic War 3.8–3.16"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Morbihan",
+      "title": "Wikipedia (en): Battle of Morbihan",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-2.87, 47.5],
+      "name": {
+        "de": "Küste der Veneter, Bretagne",
+        "en": "Coast of the Veneti, Brittany"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:veneti-of-gaul",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Veneter an der Küste der Bretagne sind Seefahrer. Ihre Schiffe sind ganz aus Eiche, mit hohem Bug und Segeln aus Leder, und sie fahren bis Britannien. Als sie zwei Römer festhalten, um ihre Geiseln zurückzubekommen, greift Caesar an. Seine Leute binden scharfe Haken an lange Stangen und schneiden damit die Taue der Segel durch. Dann wird es windstill, und kein Schiff kann mehr fliehen. Die Veneter ergeben sich. Caesar lässt den ganzen Rat hinrichten und verkauft die übrigen Menschen in die Sklaverei. Er schreibt das selbst und nennt es eine Strafe, damit „Barbaren“ künftig die Rechte von Gesandten achten.",
+        "en": "The Veneti on the coast of Brittany are seafarers. Their ships are built wholly of oak, with high prows and sails of leather, and they sail as far as Britain. When they detain two Romans to get their hostages back, Caesar attacks. His men fix sharp hooks to long poles and use them to cut the ropes of the sails. Then the wind drops, and no ship can flee any more. The Veneti surrender. Caesar has their whole council executed and sells the other people into slavery. He writes this himself and calls it a punishment, so that “barbarians” will in future respect the rights of envoys."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Veneti coin 5th 1st century BCE.jpg",
+        "caption": {
+          "de": "Vorder- und Rückseite einer Goldmünze der Veneter, französische Nationalbibliothek in Paris",
+          "en": "Front and back of a gold coin of the Veneti, National Library of France in Paris"
+        },
+        "credit": "PHGCOM",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

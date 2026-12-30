@@ -73,6 +73,13 @@ const SOHO: Scene = {
   bearing: -28,
 };
 /** The sea the Polynesians crossed, while Hōkūleʻa follows the stars from Maui to Tahiti in 1976. */
+/** Etruscans, Celts, Thracians and Scythians beside Greeks and Romans, 400 BCE. */
+const EARLY_EUROPE: Scene = {
+  t: fromCivil(-399, 7, 1),
+  span: 2000,
+  center: [13, 47],
+  zoom: 3.9,
+};
 const OCEANIA: Scene = { t: fromCivil(1976, 5, 22), center: [-172, -12], zoom: 2.6 };
 /** The first summer of the war between Athens and Sparta, 431 BCE. There is a year 0, so it is year -430. */
 const GREECE: Scene = {
@@ -365,6 +372,11 @@ const STORIES = {
     de: ['Das antike Griechenland', 'Von den Palästen bis Platon'],
     en: ['Ancient Greece', 'From the palaces to Plato'],
   },
+  'europe-what-the-earth-kept': {
+    scene: EARLY_EUROPE,
+    de: ['Was die Erde bewahrt hat', 'Von Newgrange bis Attila'],
+    en: ['What the earth has kept', 'From Newgrange to Attila'],
+  },
   'oceania-sea-of-islands': {
     scene: OCEANIA,
     de: ['Das Meer der Inseln', 'Ozeanien, von den Lapita bis heute'],
@@ -619,6 +631,11 @@ function cards(): Map<string, Card> {
     scene: GREECE,
     title: l === 'de' ? 'Das antike Griechenland' : 'Ancient Greece',
     line: l === 'de' ? 'Athen, Sparta, Alexander' : 'Athens, Sparta, Alexander',
+  }));
+  both('topic-early-europe', (l) => ({
+    scene: EARLY_EUROPE,
+    title: l === 'de' ? 'Das frühe Europa' : 'Early Europe',
+    line: l === 'de' ? 'Steinkreise, Kelten, Skythen' : 'Stone circles, Celts, Scythians',
   }));
   both('topic-oceania', (l) => ({
     scene: OCEANIA,
