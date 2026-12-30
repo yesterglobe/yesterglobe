@@ -3,7 +3,7 @@ import { atlasLink, type Entry, type Library, tr } from '../library.ts';
 import { plain } from '../markdown.ts';
 import { type Page, shorten } from '../page.ts';
 import { correctionForm, otherLocale, TEXT } from '../text.ts';
-import { formatSpan, formatYears, toIso } from '../time.ts';
+import { formatSpan, toIso, yearsOf } from '../time.ts';
 import { citation, mapCredit } from './event.ts';
 
 const WORDS = {
@@ -52,13 +52,14 @@ export function storyPage(library: Library, entry: Entry, locale: Locale): Page 
   const path = `/${locale}/${entry.path}`;
   const steps = record.components.story?.steps ?? [];
   const title = tr(record.title, locale);
-  const years = formatYears(summary.start, summary.end, locale);
+  const years = yearsOf(time, summary, locale);
   const maps = new Map<string, () => string>();
   const body = steps.map((step, i) => {
     const span = parseSpan(step.time as SpanInput);
     const when = formatSpan(span, locale);
     // The end of a step is what it leads to, and that is what a still picture should show.
-    const moment = (span.end?.latest ?? span.start.latest) - 1;
+    const { earliest, latest } = span.end ?? span.start;
+    const moment = latest - Math.min(1, latest - earliest);
     const src = `${path}/${i + 1}.svg`;
     const caption = `${w.map}: ${tr(step.heading, locale)}, ${when}`;
     const focus = step.focus ? library.entries.get(step.focus) : undefined;
@@ -85,7 +86,7 @@ export function storyPage(library: Library, entry: Entry, locale: Locale): Page 
       quarter?.draw ??
       library.map(src, (m) => m.around(step.view.center, reach, moment, locale, caption, { at }));
     const credit = quarter
-      ? `${TEXT[locale].stroke} ${quarter.note}`
+      ? `${TEXT[locale][quarter.what === 'fire' ? 'dayByDay' : 'stroke']} ${quarter.note}`
       : mapCredit(library, moment, locale);
     if (draw) maps.set(src, draw);
     return [
@@ -162,11 +163,11 @@ export function storyList(library: Library, locale: Locale): Page {
   const w = WORDS[locale];
   const all = storiesOf(library);
   const body = all.map(({ detail, path }) => {
-    const { record, summary } = detail;
+    const { record, time, summary } = detail;
     const steps = record.components.story?.steps ?? [];
     return [
       `## [${plain(tr(record.title, locale))}](/${locale}/${path})`,
-      `**${formatYears(summary.start, summary.end, locale)}** · ${w.parts(steps.length)}`,
+      `**${yearsOf(time, summary, locale)}** · ${w.parts(steps.length)}`,
       plain(tr(record.summary, locale) || shorten(tr(steps[0]?.text, locale), 260)),
       `![${plain(tr(record.title, locale))}](/site/scene-${record.id.replace(':', '-')}.jpg)`,
       `[${t.listen}](${atlasLink(locale, { story: record.id })})`,

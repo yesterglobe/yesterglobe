@@ -9,9 +9,10 @@ import {
   toCivil,
 } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
+import type { Zone } from '../engine/passage.ts';
 
 /** Clock times are in Central European Time, unless a scene has one of its own. */
-export const ZONE_MINUTES = 60;
+const ZONE_MINUTES = 60;
 
 /** Names a moment only as precisely as anyone could follow at this pace. */
 export function resolutionFor(span: number, speed: number): Resolution {
@@ -21,27 +22,34 @@ export function resolutionFor(span: number, speed: number): Resolution {
   return 'minute';
 }
 
+/** Clocks, and with `days` also the calendar, that people had at a place. */
+export type Local = Pick<Zone, 'minutes' | 'days'>;
+export const CET: Local = { minutes: ZONE_MINUTES };
+
+/** The moment at which our clocks and calendar show what those of the place showed. */
+export const localTime = (t: Instant, resolution: Resolution, { minutes, days = 0 }: Local) =>
+  t + days + (resolution === 'minute' ? minutes / 1440 : 0);
+
 export const format = (
   t: Instant,
   resolution: Resolution,
   locale: Locale,
-  zone = ZONE_MINUTES,
-): string => formatInstant(t, resolution, locale, resolution === 'minute' ? zone : 0);
+  zone: Local = CET,
+): string => formatInstant(localTime(t, resolution, zone), resolution, locale);
 
 /** The same with short names of months, for places with little room. */
 export function short(
   t: Instant,
   resolution: Resolution,
   locale: Locale,
-  zone = ZONE_MINUTES,
+  zone: Local = CET,
 ): string {
-  const { year, month, day } = toCivil(resolution === 'minute' ? t + zone / 1440 : t);
+  const { year, month, day, hour } = toCivil(localTime(t, resolution, zone));
   if (resolution === 'year') return formatYear(year, locale);
   const text = `${monthName(month, locale, true)} ${formatYear(year, locale)}`;
   if (resolution === 'month') return text;
   const date = `${day}${locale === 'de' ? '.' : ''} ${text}`;
   if (resolution === 'day') return date;
-  const { hour } = toCivil(t + zone / 1440);
   return `${date}, ${String(hour).padStart(2, '0')}:00`;
 }
 
@@ -130,14 +138,20 @@ export function ticks(
   width: number,
   gap: number,
   locale: Locale,
-  zone = ZONE_MINUTES,
+  { minutes, days: ahead = 0 }: Local = CET,
 ): Tick[] {
+  // Round dates are those that people wrote there.
+  if (ahead !== 0)
+    return ticks(start + ahead, end + ahead, width, gap, locale, { minutes }).map((tick) => ({
+      ...tick,
+      t: tick.t - ahead,
+    }));
   const pixels = width / (end - start);
   const out: Tick[] = [];
   const first = toCivil(start);
   const last = toCivil(end);
 
-  if (pixels / 2 >= gap) return clockTicks(start, end, pixels, gap, locale, zone);
+  if (pixels / 2 >= gap) return clockTicks(start, end, pixels, gap, locale, minutes);
   const days = DAY_STEPS.find((d) => d * pixels >= gap);
   if (days !== undefined) {
     const small = pixels >= 9 ? 1 : days;

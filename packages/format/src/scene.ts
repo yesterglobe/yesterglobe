@@ -1,6 +1,16 @@
 import type { Instant } from '@atlas/chronology';
 import { z } from 'zod';
-import { claim, DateText, fileIn, type LonLat, Position, Slug, Span, Text } from './primitives.ts';
+import {
+  claim,
+  DateText,
+  fileIn,
+  type I18nText,
+  type LonLat,
+  Position,
+  Slug,
+  Span,
+  Text,
+} from './primitives.ts';
 
 /**
  * `x-scene`, an experiment: a place seen from close by, for moments that were decided in streets
@@ -12,10 +22,13 @@ import { claim, DateText, fileIn, type LonLat, Position, Slug, Span, Text } from
 export const GROUND = [
   'water',
   'garden',
+  'burnt',
   'street',
   'strip',
   'inner-wall',
   'wall',
+  'city-wall',
+  'bridge',
   'block',
 ] as const;
 
@@ -96,8 +109,50 @@ const outbreak = z.strictObject({
     .describe('A cut through the ground, drawn from what was measured when it was opened.'),
 });
 
+const fire = z.strictObject({
+  note: Text.optional().describe('Where the map comes from and what is calculated.'),
+  buildings: fileIn('json').describe('Churches and whatever else stood out, see `FireBuildings`.'),
+  houses: z
+    .strictObject({ burnt: z.int().positive(), ...claim })
+    .describe('How many burned down, as they were counted afterwards.'),
+  wind: z
+    .array(
+      z.strictObject({
+        t: DateText,
+        from: z.number().min(0).max(360).describe('Where it blew from, 90 is east.'),
+        strength: z.number().min(0).max(1).describe('From calm to a storm. An estimate.'),
+        ...claim,
+      }),
+    )
+    .min(1)
+    .describe('It carries the smoke. Each entry holds until the next one.'),
+  places: z
+    .array(
+      z.strictObject({
+        id: Slug,
+        name: Text,
+        at: Position,
+        t: DateText,
+        what: z
+          .enum(['begins', 'reached', 'stopped', 'seen'])
+          .describe(
+            'Whether the fire began, arrived or ended here then. `seen` is what somebody saw from here, it says nothing about when the ground burned.',
+          ),
+        short: Text.optional().describe(
+          'A few words for the list. Without them only the map uses it.',
+        ),
+        text: Text.optional(),
+        ...claim,
+      }),
+    )
+    .min(2)
+    .describe('Places with a time in a source. The way of the fire between them is calculated.'),
+});
+
 export const Scene = z.strictObject({
-  time: Span.describe('When the place looked like this.'),
+  time: Span.describe(
+    'When the place looked like this. If it names a calendar, all dates of the scene are written in it, and visitors read them in it too.',
+  ),
   clock: z
     .strictObject({
       minutes: z.int().describe('How far the clocks were ahead of Greenwich.'),
@@ -146,6 +201,7 @@ export const Scene = z.strictObject({
     .default([])
     .describe('Where people got through, and from what minute on.'),
   outbreak: outbreak.optional().describe('A disease that went from house to house.'),
+  fire: fire.optional().describe('A fire that went through a city.'),
   closer: z
     .number()
     .min(0)
@@ -163,8 +219,24 @@ export const GroundProperties = z.strictObject({
   to: DateText.optional().describe('Exclusive.'),
   name: z.string().optional().describe('Of a street, as it was called at the time.'),
   width: z.number().positive().optional().describe('Of a street, in metres.'),
+  burnt: z.boolean().optional().describe('Of a block, whether its houses burned down.'),
 });
 export type Ground = z.infer<typeof GroundProperties>;
+
+/** The file `buildings` of a fire. */
+export const FireBuildings = z.array(
+  z.strictObject({
+    name: Text,
+    at: Position.describe('Its middle.'),
+    what: z.enum(['church', 'cathedral', 'castle', 'hall']),
+    facing: z.number().min(0).max(360).default(90).describe('Where its choir or front looks.'),
+    length: z.number().positive().optional().describe('Metres, if somebody measured them.'),
+    width: z.number().positive().optional(),
+    burnt: z.boolean(),
+    t: DateText.optional().describe('When it caught fire, if a source says so.'),
+  }),
+);
+export type FireBuilding = z.infer<typeof FireBuildings>[number];
 
 /** The file `houses` of an outbreak: one entry for every house in which somebody fell ill. */
 export const OutbreakHouses = z.array(
@@ -204,6 +276,7 @@ export interface GroundTimes {
   from: Instant | null;
   leaves: Instant | null;
   to: Instant | null;
+  burnt?: boolean;
   name?: string;
   width?: number;
 }
@@ -233,13 +306,55 @@ export interface OutbreakFile {
   ways: Way[];
 }
 
+export interface FirePlace {
+  id: string;
+  name: I18nText;
+  at: LonLat;
+  t: Instant;
+  what: 'begins' | 'reached' | 'stopped' | 'seen';
+  /** The source knows the day or the part of a day, but no hour. */
+  vague: boolean;
+  short?: I18nText;
+  text?: I18nText;
+}
+
+/** Metres to the east and to the south of where the fire began, minutes since the scene began. */
+export interface FireFile {
+  origin: LonLat;
+  /** When each square of ground caught fire, row by row from the north-west. -1 never did. */
+  field: { west: number; north: number; step: number; columns: number; minutes: number[] };
+  /**
+   * Six numbers for each house: where its middle is, where its front looks, how wide and how deep
+   * it is, and when it caught fire. -1 for those that were spared. Lengths are decimetres.
+   */
+  houses: number[];
+  buildings: (Omit<FireBuilding, 'at' | 't'> & {
+    at: [number, number];
+    length: number;
+    width: number;
+    minute: number | null;
+  })[];
+  places: FirePlace[];
+  wind: { minute: number; from: number; strength: number }[];
+}
+
+/** What clocks and calendars showed at the place of a scene. */
+export interface SceneClock {
+  minutes: number;
+  name: I18nText;
+  /** Days that the calendar there was ahead of ours. Negative for the old one. */
+  days: number;
+}
+
 /** What the compiler makes of a scene for the browser. */
 export interface SceneFile {
   record: string;
   start: Instant;
   end: Instant;
   scene: Scene;
+  clock?: SceneClock;
   outbreak?: OutbreakFile;
+  fire?: FireFile;
   ground: {
     type: 'FeatureCollection';
     features: {

@@ -10,11 +10,13 @@ export interface Inset {
   left: number;
 }
 
-/** Clocks that went by a time of their own. */
+/** Clocks that went by a time of their own, and sometimes a calendar too. */
 export interface Zone {
   /** How far they were ahead of Greenwich. */
   minutes: number;
   name: I18nText;
+  /** Days that the calendar there was ahead of ours. */
+  days?: number;
 }
 
 /** What somebody has gone on board of. */

@@ -139,6 +139,11 @@ died. `model.ts` turns the file into shapes in metres around one well, `painter.
 day whom it hit, and which well was nearest on foot, is worked out by the compiler (`packages/compiler/src/outbreak`).
 See [ADR 19](adr/0019-an-outbreak-house-by-house.md).
 
+Or it holds a fire (`engine/fire`). The compiler works out when each piece of ground burned and lays out the houses
+(`packages/compiler/src/fire`). `model.ts` turns that into shapes, `heat.ts` adds up the light of all houses that burn
+at a moment, and `painter.ts` draws houses, flames, smoke and embers from it. If the scene has a calendar of its own, the
+interface shows it (`Local` in `ui/time.ts`). See [ADR 20](adr/0020-a-fire-between-known-hours.md).
+
 A voyage leaves the map (`engine/voyage`). It has a canvas and a camera of its own, counts in kilometres and is loaded
 with the first record that has `x-voyage`. `director.ts` decides from the time alone where the camera is, `globes.ts`
 draws Earth and Moon, `forms.ts` holds the models of the ships. What lies between the stated points is worked out by
@@ -185,7 +190,8 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
   it does not change after 2020.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
-  high the houses were is assumed.
+  high the houses were is assumed. In London in 1666 even the place of each house is, and the way of the fire between
+  about forty places is calculated.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need
   packs per region; the asset list in the manifest is made for that.

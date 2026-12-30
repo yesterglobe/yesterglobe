@@ -8,6 +8,7 @@ import {
   slugToYear,
   toIso,
   withoutClock,
+  yearsOf,
   yearToSlug,
 } from './time.ts';
 
@@ -72,6 +73,17 @@ describe('time on pages', () => {
     expect(toIso(span('-0043-03-15').start.earliest)).toBe('-0043-03-15');
   });
 
+  it('names the year that people wrote, not the one of our calendar', () => {
+    const years = (time: { start: string; end?: string; calendar?: 'julian' }) => {
+      const span = parseSpan(time);
+      const end = span.end?.latest ?? span.start.latest;
+      return yearsOf(span, { start: span.start.earliest, end }, 'en');
+    };
+    expect(years({ start: '1711-12-25', calendar: 'julian' })).toBe('1711');
+    expect(years({ start: '1666-09-01', end: '1711-12-25', calendar: 'julian' })).toBe('1666–1711');
+    expect(years({ start: '1939', end: '1945' })).toBe('1939–1945');
+    expect(years({ start: '-0043-03-15' })).toMatch(/^44\sBCE$/);
+  });
   it('counts a night at sea to the days on board, not to those in Greenwich', () => {
     expect(isoSpan(span('1912-04-14T23:40-02:58', '1912-04-15T02:20-02:58'))).toBe(
       '1912-04-14/1912-04-15',

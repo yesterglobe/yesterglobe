@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "fire:the-monument-finished",
+  "kind": "event.culture.building",
+  "title": {
+    "de": "Eine Säule erinnert an den Brand von London",
+    "en": "A column recalls the Great Fire of London"
+  },
+  "summary": {
+    "de": "Das Monument ist so hoch, wie es von ihm bis zur Bäckerei ist. 1681 kommt eine falsche Anklage darauf.",
+    "en": "The Monument is as high as its distance from the bakery. In 1681 a false accusation is added to it."
+  },
+  "time": {
+    "start": "1677",
+    "calendar": "julian"
+  },
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.themonument.info/history/introduction.html",
+      "title": "The Monument: Introduction",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://archive.org/stream/historyofmonumen00welc_1/historyofmonumen00welc_1_djvu.txt",
+      "title": "Charles Welch, History of the Monument, 1893 (archive.org)",
+      "locator": "pp. 15–20 on the design, pp. 36–41 on the added words"
+    },
+    {
+      "url": "https://archive.org/stream/sim_great-britain-public-record-papers-domestic-charles-ii_august-1666-march-1667/sim_great-britain-public-record-papers-domestic-charles-ii_august-1666-march-1667_djvu.txt",
+      "title": "Calendar of State Papers, Domestic, August 1666 to March 1667 (archive.org)",
+      "locator": "p. 175, no. 132, on what the King’s council found"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.0859, 51.5101],
+      "name": {
+        "de": "The Monument, London",
+        "en": "The Monument, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sechs Jahre dauert der Bau, dann steht nahe der Pudding Lane eine Säule von 61 Metern. Genau so weit ist es bis zu der Stelle, an der das Feuer ausbrach. Entworfen haben sie Christopher Wren und Robert Hooke. An der Spitze wollte Wren zuerst einen Phönix. Er verwirft ihn als zu teuer, aus der Ferne schwer zu verstehen und gefährlich im Wind. Nun schlagen dort Flammen aus einer Urne. 1681 lässt die Stadt Worte einmeißeln, die den Katholiken die Schuld am Brand geben. Dabei hatte schon der Rat des Königs 1666 keine Verschwörung gefunden. 1830 beschließt die Stadt, die Worte zu entfernen.",
+        "en": "Building takes six years, then a column of 61 metres stands near Pudding Lane. It is exactly as far to the place where the fire broke out. Christopher Wren and Robert Hooke designed it. At the top Wren first wanted a phoenix. He rejects it as too costly, hard to understand from a distance and dangerous in the wind. Now flames rise there from an urn. In 1681 the City has words carved that blame the Catholics for the fire. Yet the King’s council had already found no plot in 1666. In 1830 the City decides to remove the words."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "2014-08 Monument Great Fire London.jpg",
+        "caption": {
+          "de": "Die Spitze des Monuments mit der vergoldeten Urne. Foto von 2014",
+          "en": "The top of the Monument with its gilded urn. Photo of 2014"
+        },
+        "credit": "Ziko",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

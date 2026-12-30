@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { parseDate, parseSpan } from '@atlas/chronology';
+import { fromGregorian, type Instant, parseDate, parseSpan, toJulian } from '@atlas/chronology';
 import {
+  FireBuildings,
   GROUND,
   type Ground,
   GroundProperties,
@@ -10,6 +11,7 @@ import {
   Scene,
   type SceneFile,
 } from '@atlas/format';
+import { kindle } from '../fire/index.ts';
 import type { LoadedRecord } from '../load.ts';
 import { daily, seizures } from '../outbreak/days.ts';
 import { type Street, waysToWells } from '../outbreak/ways.ts';
@@ -51,7 +53,16 @@ export async function buildScene({ record, dataset }: LoadedRecord): Promise<Sce
         .sort((a, b) => GROUND.indexOf(a.properties.what) - GROUND.indexOf(b.properties.what)),
     },
   };
-  const { outbreak } = scene;
+  const calendar = typeof scene.time === 'string' ? undefined : scene.time.calendar;
+  if (scene.clock || calendar === 'julian') {
+    const { minutes, name } = scene.clock ?? { minutes: 60, name: { de: 'MEZ', en: 'CET' } };
+    file.clock = { minutes, name, days: calendar === 'julian' ? daysAhead(file.start) : 0 };
+  }
+  const { outbreak, fire } = scene;
+  if (fire) {
+    const buildings = FireBuildings.parse(await json(fire.buildings));
+    file.fire = kindle(fire, buildings, file.ground.features, file.start, calendar);
+  }
   if (!outbreak) return file;
   const houses = OutbreakHouses.parse(await json(outbreak.houses));
   const table = OutbreakStreets.parse(await json(outbreak.streets));
@@ -73,6 +84,12 @@ export async function buildScene({ record, dataset }: LoadedRecord): Promise<Sce
     ),
   };
   return file;
+}
+
+/** Days by which the old calendar was ahead of ours. It was behind, so the number is negative. */
+function daysAhead(t: Instant): number {
+  const { year, month, day } = toJulian(t);
+  return fromGregorian(year, month, day) - Math.floor(t);
 }
 
 /** Without a width nobody can say that a street is one to walk along. */

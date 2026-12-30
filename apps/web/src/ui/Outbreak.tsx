@@ -57,7 +57,7 @@ export function Outbreak({ file, cover }: { file: SceneFile; cover: CoverRef }) 
     </section>
   );
 }
-type CoverRef = (element: HTMLElement | null) => (() => void) | undefined;
+export type CoverRef = (element: HTMLElement | null) => (() => void) | undefined;
 
 /** How many fell ill and how many died on each day. The day can be chosen by hand. */
 function Days({ file }: { file: SceneFile }) {

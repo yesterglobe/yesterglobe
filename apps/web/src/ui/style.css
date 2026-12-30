@@ -713,6 +713,16 @@ label.date-above[role="alert"] {
 .outbreak .switches {
   margin: 12px 0 16px;
 }
+/* Roofs and flames would make the list hard to read. */
+.fire::before {
+  content: "";
+  position: absolute;
+  inset: -84px -110px -60px calc(var(--edge) * -1);
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(5 8 12 / 0.82) 45%, transparent);
+  mask-image: linear-gradient(#000 80%, transparent);
+  pointer-events: none;
+}
 .outbreak .switches p {
   padding: 0 0 6px 28px;
   color: var(--ink-2);
@@ -1284,9 +1294,9 @@ label.date-above[role="alert"] {
   display: flex;
   flex-direction: column;
 }
-/* The line about the stripes stands above the date, so the buttons of the story move up. */
+/* The legend stands above the date, so the buttons of the story move up. */
 [data-mode="story"]:has(.legend) .story {
-  bottom: 286px;
+  bottom: calc(269px + var(--legend, 17px));
 }
 .progress {
   display: flex;
@@ -1841,7 +1851,7 @@ dialog::backdrop {
     max-height: 46%;
   }
   [data-mode="story"]:has(.legend) .story {
-    bottom: calc(var(--axis) + 106px);
+    bottom: calc(var(--axis) + 89px + var(--legend, 17px));
   }
   .story .page p {
     font-size: 17px;

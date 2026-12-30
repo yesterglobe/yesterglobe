@@ -1,5 +1,5 @@
 import type { Instant, Locale } from '@atlas/chronology';
-import type { LonLat, SceneFile } from '@atlas/format';
+import type { Ground, LonLat, SceneFile } from '@atlas/format';
 import { clip, isBeside, type Point, path, simplify, stereographic, UNIT } from './map.ts';
 import { escapeHtml } from './markdown.ts';
 
@@ -19,7 +19,7 @@ export const QUARTER_STYLE = `
 .quarter text.street { font-size: 92px; font-weight: 500; opacity: 0.72; stroke-width: 18px; }
 `;
 
-const [WIDTH, HEIGHT] = [960, 540];
+export const [WIDTH, HEIGHT] = [960, 540];
 /** Metres. A stroke is as wide as a narrow house, and the next one stands behind it. */
 const FRONT = 4.4;
 const BEHIND = 1.7;
@@ -34,13 +34,8 @@ export interface QuarterView {
   ways?: boolean;
 }
 
-export function drawQuarter(
-  { ground, outbreak, scene }: SceneFile,
-  { centre, reach, ways = false }: QuarterView,
-  t: Instant,
-  locale: Locale,
-  label: string,
-): string {
+/** A piece of the map of a scene: where things lie on it, and what is drawn as an area. */
+export function sheetOf(ground: SceneFile['ground'], { centre, reach }: QuarterView) {
   const flat = stereographic(centre);
   // Beyond what was drawn there is only empty paper.
   const drawn = ground.features
@@ -49,7 +44,6 @@ export function drawQuarter(
   const west = drawn.reduce((a, b) => Math.min(a, b), 0);
   const east = drawn.reduce((a, b) => Math.max(a, b), 0);
   const scale = WIDTH / 2 / Math.min(reach, Math.max(0.1, Math.min(east, -west)));
-  const metre = scale / 1000;
   const place = ([lon, lat]: LonLat): Point => {
     const [x, y] = flat(lon, lat);
     return [WIDTH / 2 + x * scale, HEIGHT / 2 - y * scale];
@@ -58,8 +52,7 @@ export function drawQuarter(
   const line = (points: Point[]) => path(points.map(large), false);
   const seen = ([x, y]: Point, margin = 0) =>
     x > margin && y > margin && x < WIDTH - margin && y < HEIGHT - margin;
-
-  const shapes = (what: string) =>
+  const shapes = (what: Ground['what']) =>
     ground.features
       .flatMap(({ properties, geometry }) =>
         properties.what === what && geometry.type === 'MultiPolygon' ? geometry.coordinates : [],
@@ -69,7 +62,18 @@ export function drawQuarter(
       .filter((ring) => !isBeside(ring, WIDTH, HEIGHT))
       .map((ring) => path(clip(simplify(ring, 0.2), WIDTH, HEIGHT)))
       .join('');
+  return { metre: scale / 1000, place, large, line, seen, shapes };
+}
 
+export function drawQuarter(
+  { ground, outbreak, scene }: SceneFile,
+  view: QuarterView,
+  t: Instant,
+  locale: Locale,
+  label: string,
+): string {
+  const { metre, place, large, line, seen, shapes } = sheetOf(ground, view);
+  const { ways = false } = view;
   const wells = scene.outbreak?.wells ?? [];
   const suspect = wells.findIndex((well) => well.suspect);
   const walks = (near: boolean) => {
@@ -166,7 +170,7 @@ function streetNames(
 }
 
 /** Writes names, as long as they do not cover another one or leave the sheet. */
-class Names {
+export class Names {
   readonly #taken: [x: number, y: number, room: number][] = [];
 
   put(name: string, [x, y]: Point, angle: number, size: number, kind: string): string {

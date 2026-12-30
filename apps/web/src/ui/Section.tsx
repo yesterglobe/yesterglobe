@@ -15,7 +15,7 @@ const MARGIN = { left: 0.9, top: 1.7, right: 1.5, bottom: 0.6 };
 export function Section() {
   const atlas = useAtlas();
   const { t, tr, locale } = useLocale();
-  const file = useValue(atlas.outbreak);
+  const file = useValue(atlas.quarter);
   const { section: open } = useValue(atlas.sceneView);
   const now = useValue(atlas.time);
   const outbreak = file?.scene.outbreak;

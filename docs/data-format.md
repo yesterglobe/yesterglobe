@@ -167,6 +167,35 @@ A scene can also follow a disease from house to house:
 To correct the outbreak, correct one house or one day of a street. See
 `cholera-1854/events/broad-street-cholera-outbreak.json` and [ADR 19](adr/0019-an-outbreak-house-by-house.md).
 
+Or it follows a fire through a city:
+
+```json
+"x-scene": {
+  "time": { "start": "1666-09-01", "end": "1667-03-31", "calendar": "julian" },
+  "clock": { "minutes": 0, "name": { "en": "local time" } },
+  "ground": "ground.geojson",
+  "fire": {
+    "buildings": "buildings.json",
+    "houses": { "burnt": 13200, "sources": [] },
+    "wind": [{ "t": "1666-09-02", "from": 67, "strength": 0.9, "sources": [] }],
+    "places": [{ "id": "pudding-lane", "name": { "en": "Bakery in Pudding Lane" }, "at": [-0.085811, 51.510015],
+                 "t": "1666-09-02T01:00Z", "what": "begins", "confidence": "approximate", "sources": [] },
+               { "id": "fleet", "name": { "en": "River Fleet" }, "at": [-0.104, 51.5138],
+                 "t": "1666-09-04T14:00Z", "what": "reached", "sources": [] }]
+  }
+}
+```
+
+- `places` is what the sources say: where the fire `begins`, which places it `reached` and where it was `stopped`. The
+  compiler calculates the hours of the ground between them. `seen` is what somebody saw from there, and does not count.
+- A place with only a day counts as noon. With `short` and `text` it gets a name and a story, without them a small ring.
+- Blocks in the `ground` with `burnt` get as many houses as were counted, the others one row along the street.
+- `buildings.json` lists churches and other large buildings, where they stood and whether they burned.
+- If `time` names a calendar, every date of the scene is written in it, and visitors read it in it.
+
+To correct the fire, correct one hour. See `great-fire-1666/events/great-fire-of-london.json` and
+[ADR 20](adr/0020-a-fire-between-known-hours.md).
+
 ### A voyage
 
 The second experiment, `x-voyage`: a way that leads off the map. It lists where a ship was, according to its source, and

@@ -1,12 +1,12 @@
 import { formatYear, type Locale } from '@atlas/chronology';
-import type { CitationInput, LonLat, RecordDetail } from '@atlas/format';
+import { type CitationInput, type LonLat, type RecordDetail, Scene } from '@atlas/format';
 import { atlasLink, type Entry, type Library, tr } from '../library.ts';
 import type { MapExtras } from '../map.ts';
 import { address, plain } from '../markdown.ts';
 import { knownName, searchTitles } from '../names.ts';
 import { type Page, shorten } from '../page.ts';
 import { correctionForm, fileOnGitHub, otherLocale, TEXT } from '../text.ts';
-import { formatSpan, formatYears, isoSpan, withoutClock, yearToSlug } from '../time.ts';
+import { formatSpan, isoSpan, withoutClock, yearsOf, yearToSlug } from '../time.ts';
 import { yearsToFind } from '../years.ts';
 
 export function eventPage(library: Library, entry: Entry, locale: Locale): Page {
@@ -44,11 +44,14 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
 
   if (centre) {
     const src = `${path}/1.svg`;
-    const view = { centre, reach: 0.42 };
-    const quarter = library.quarter(src, record, view, null, locale, t.houses);
+    const { fire } = Scene.safeParse(record.components['x-scene']).data ?? {};
+    // A fire begins somewhere at the edge of what it takes.
+    const view = fire ? { centre: middle(fire.places), reach: 1.3 } : { centre, reach: 0.42 };
+    const [caption, key] = fire ? [t.burnt, t.dayByDay] : [t.houses, t.stroke];
+    const quarter = library.quarter(src, record, view, null, locale, caption);
     if (quarter) {
       maps.set(src, quarter.draw);
-      body.push(`![${plain(t.houses)}](${src} "${t.stroke} ${quarter.note}")`);
+      body.push(`![${plain(caption)}](${src} "${key} ${quarter.note}")`);
     }
   }
 
@@ -151,11 +154,11 @@ export function searchText(
 function titleOf(
   names: string[],
   time: RecordDetail['time'],
-  { start, end }: RecordDetail['summary'],
+  summary: RecordDetail['summary'],
   locale: Locale,
 ): string {
   const days = formatSpan(withoutClock(time), locale);
-  const years = formatYears(start, end, locale);
+  const years = yearsOf(time, summary, locale);
   const titles = names.flatMap((name) => [`${name} (${days})`, `${name} (${years})`]);
   return titles.find((title) => title.length <= 66) ?? titles.at(-1) ?? '';
 }
@@ -332,4 +335,13 @@ function about({ record, dataset, file, summary }: RecordDetail, locale: Locale)
     `- [${t.editFile}](${fileOnGitHub(file)})`,
     `- [${t.asJson}](/v1/records/${record.id})`,
   ].join('\n');
+}
+
+/** The middle of all places. */
+function middle(places: readonly { at: LonLat }[]): LonLat {
+  const half = (axis: 0 | 1) => {
+    const all = places.map(({ at }) => at[axis]);
+    return (Math.min(...all) + Math.max(...all)) / 2;
+  };
+  return [half(0), half(1)];
 }

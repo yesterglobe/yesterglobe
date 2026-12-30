@@ -1,4 +1,4 @@
-import { type Instant, parseDate, parseSpan } from '@atlas/chronology';
+import { type Calendar, type Instant, parseDate, parseSpan } from '@atlas/chronology';
 import { type CitationInput, type LonLat, Scene, Sinking, Voyage } from '@atlas/format';
 import { downward } from './build/sinking.ts';
 import type { Atlas, LoadedRecord } from './load.ts';
@@ -160,10 +160,11 @@ export function check(atlas: Atlas): boolean {
 }
 
 /** Nobody walks through a gate before it opens, and an outbreak has one well to ask about. */
-function ordered({ gates, crowds, outbreak }: Scene): string[] {
+function ordered({ time, gates, crowds, outbreak, fire }: Scene): string[] {
   const problems: string[] = [];
   if (outbreak && outbreak.wells.filter(({ suspect }) => suspect).length !== 1)
     problems.push('x-scene: exactly one well of an outbreak is the suspect');
+  if (fire) problems.push(...burning(fire, typeof time === 'string' ? undefined : time.calendar));
   for (const { name, checked, opened, passed } of gates) {
     const from = parseDate((checked ?? opened).t).earliest;
     if (from > parseDate(opened.t).earliest)
@@ -176,6 +177,28 @@ function ordered({ gates, crowds, outbreak }: Scene): string[] {
     if (times.some((t, i) => t < (times[i - 1] ?? t)))
       problems.push(`x-scene: a crowd goes back in time at ${counts[0]?.t}`);
   }
+  return problems;
+}
+
+/** A fire starts once, and nothing burns before that. */
+function burning({ places, wind }: NonNullable<Scene['fire']>, calendar?: Calendar): string[] {
+  const problems: string[] = [];
+  const momentOf = (t: string) => parseDate(t, calendar).latest;
+  const starts = places.filter(({ what }) => what === 'begins');
+  const [start] = starts;
+  if (!start || starts.length > 1) problems.push('x-scene: a fire begins at exactly one place');
+  for (const { id, t } of places)
+    if (start && momentOf(t) < momentOf(start.t))
+      problems.push(`x-scene: ${id} burns before the fire begins`);
+  for (const [i, { t }] of wind.entries())
+    if (momentOf(t) < momentOf(wind[i - 1]?.t ?? t))
+      problems.push(`x-scene: the wind goes back in time at ${t}`);
+  const ids = places.map(({ id }) => id);
+  for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i)))
+    problems.push(`x-scene: two places of the fire are called "${id}"`);
+  for (const { id, short, text } of places)
+    if ((short === undefined) !== (text === undefined))
+      problems.push(`x-scene: ${id} needs both a short and a long text, or none`);
   return problems;
 }
 

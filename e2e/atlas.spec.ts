@@ -517,6 +517,23 @@ test('the cholera in Soho can be followed from house to house', async ({ page })
   expect(problems).toEqual([]);
 });
 
+test('the fire of London burns by the calendar of its time', async ({ page }) => {
+  await open(page, '#t=1666-09-12T12:00Z&s=9&at=51.5110,-0.0880,14.5');
+  const fire = page.getByRole('region', { name: 'Der Brand' });
+  await expect(fire).toBeVisible({ timeout: 90_000 });
+  await expect(page.locator('.date-main')).toContainText('2. September 1666');
+  await expect(page.locator('.date')).toContainText('alter Kalender');
+  await expect(fire).toContainText('von 13.200 Häusern');
+  // A witness takes the clock along.
+  await fire.getByRole('button', { name: /Fluss Fleet/ }).click();
+  await expect(fire).toContainText('wie ein Sturzbach');
+  await expect(page.locator('.date-main')).toContainText('4. September 1666');
+  const days = fire.getByRole('button', { name: 'Karte nach Tagen' });
+  await days.click();
+  await expect(days).toHaveAttribute('aria-pressed', 'true');
+  expect(problems).toEqual([]);
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();
@@ -566,15 +583,19 @@ test.describe('on a phone', () => {
       390,
     );
   });
-  test('the line about the stripes does not cover the buttons of a story', async ({ page }) => {
-    await open(page, '#story=americas:the-way-west');
-    const legend = page.getByText('Land indigener Völker');
-    await expect(legend).toBeVisible();
-    const line = await legend.boundingBox();
-    const buttons = await page.locator('.story .actions').boundingBox();
-    if (!line || !buttons) throw new Error('The story or its line is missing');
-    expect(buttons.y + buttons.height).toBeLessThanOrEqual(line.y);
-  });
+  for (const [story, words] of [
+    ['americas:the-way-west', 'Land indigener Völker'],
+    ['fire:london-burns', 'Ein Dach je gezähltem Haus'],
+  ] as const)
+    test(`the legend does not cover the buttons of ${story}`, async ({ page }) => {
+      await open(page, `#story=${story}`);
+      const legend = page.getByText(words);
+      await expect(legend).toBeVisible({ timeout: 90_000 });
+      const line = await legend.boundingBox();
+      const buttons = await page.locator('.story .actions').boundingBox();
+      if (!line || !buttons) throw new Error('The story or its legend is missing');
+      expect(buttons.y + buttons.height).toBeLessThanOrEqual(line.y);
+    });
   test('two fingers change the time window, and the panel fits', async ({ page }) => {
     await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
     const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();

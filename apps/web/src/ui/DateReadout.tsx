@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { spanOf } from '../engine/window.ts';
 import { useAtlas, useLocale } from './context.ts';
 import { travel } from './periods.ts';
-import { format, resolutionFor, ZONE_MINUTES } from './time.ts';
+import { CET, format, localTime, resolutionFor } from './time.ts';
 
 const WEEKDAYS = {
   de: ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'],
@@ -30,7 +30,9 @@ function Readout({ onType }: { onType: Typing | undefined }) {
     return atlas.onFrame(({ now, span, speed }) => {
       const resolution = resolutionFor(span, speed);
       const zone = atlas.zone.get();
-      const local = now + (resolution === 'minute' ? (zone?.minutes ?? ZONE_MINUTES) / 1440 : 0);
+      const local = localTime(now, resolution, zone ?? CET);
+      // The days of the week are the same in every calendar.
+      const day0 = Math.floor(local - (zone?.days ?? 0));
       const civil = toCivil(local);
       const { year, month, day, hour, minute } = civil;
       // On an evening every minute counts, in a week they would only flicker.
@@ -45,7 +47,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
       } else {
         const name = monthName(month, locale);
         const y = formatYear(year, locale);
-        const weekday = WEEKDAYS[locale][(((Math.floor(local) + 3) % 7) + 7) % 7] ?? '';
+        const weekday = WEEKDAYS[locale][(((day0 + 3) % 7) + 7) % 7] ?? '';
         big =
           resolution === 'month'
             ? `${name} ${y}`
@@ -55,6 +57,7 @@ function Readout({ onType }: { onType: Typing | undefined }) {
         if (resolution !== 'month') small = weekday;
         if (resolution === 'minute')
           small += `, ${String(hour).padStart(2, '0')}:${String(minute - (minute % coarse)).padStart(2, '0')} ${zone ? tr(zone.name) : t.zone}`;
+        if (zone?.days && resolution !== 'month') small += ` · ${t.oldCalendar}`;
         if (campaign && resolution !== 'month') small += ` · ${t.day} ${campaign}`;
         if (resolution === 'month') small = atlas.eraName(locale);
       }
@@ -98,7 +101,7 @@ function DateField({ onType }: { onType: Typing }) {
   const [wrong, setWrong] = useState(false);
   const [present] = useState(() => {
     const resolution = resolutionFor(Math.max(10, spanOf(atlas.window.get())), 0);
-    return format(atlas.clock.now, resolution, locale, atlas.zone.get()?.minutes);
+    return format(atlas.clock.now, resolution, locale, atlas.zone.get() ?? undefined);
   });
   useEffect(() => field.current?.select(), []);
 

@@ -213,6 +213,24 @@ describe('checks of a scene', () => {
     expect(wells(false, false)).toContain('exactly one well');
     expect(wells(true, true)).toContain('exactly one well');
   });
+  it('wants a fire to begin once and to burn nothing before that', () => {
+    const place = { id: 'bakery', name, at, t: '1989-09-02T01:00Z', what: 'begins' };
+    const later = { ...place, id: 'bridge', t: '1989-09-02T07:30Z', what: 'reached' };
+    const fire = (...places: object[]) =>
+      errors({
+        fire: {
+          buildings: 'buildings.json',
+          houses: { burnt: 13_200 },
+          wind: [{ t: '1989-09-02', from: 67, strength: 0.9 }],
+          places,
+        },
+      });
+    expect(fire(place, later)).toBe('');
+    expect(fire(place, { ...later, what: 'begins' })).toContain('exactly one place');
+    expect(fire(place, { ...later, t: '1989-09-01' })).toContain('bridge burns before');
+    expect(fire(place, { ...later, id: 'bakery' })).toContain('two places of the fire');
+    expect(fire(place, { ...later, short: name })).toContain('both a short and a long text');
+  });
   it('names the field that is wrong', () => {
     expect(errors({ gates: [{ name, at, way }] })).toContain('x-scene.gates.0.opened');
   });

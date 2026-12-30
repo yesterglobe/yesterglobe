@@ -1,0 +1,1121 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:great-fire-of-london",
+  "kind": "event.disaster",
+  "title": {
+    "de": "London brennt vier Tage",
+    "en": "London burns for four days"
+  },
+  "summary": {
+    "de": "In einer Bäckerei bricht nachts ein Feuer aus. Am Ende sind 13.200 Häuser weg.",
+    "en": "At night a fire breaks out in a bakery. In the end 13,200 houses are gone."
+  },
+  "time": {
+    "start": "1666-09-02",
+    "end": "1666-09-06",
+    "calendar": "julian"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q164679",
+    "wikipedia": {
+      "en": "Great Fire of London",
+      "de": "Großer Brand von London"
+    }
+  },
+  "sources": [
+    {
+      "source": "middle-temple-letters-1666",
+      "locator": "Both letters, pp. 73–80"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+      "title": "Wikipedia (en): Great Fire of London",
+      "locator": "Sunday; Reaction; Introduction; Deaths and destruction"
+    },
+    {
+      "url": "https://www.pepysdiary.com/diary/1666/09/04/",
+      "title": "The Diary of Samuel Pepys: Tuesday 4 September 1666 (The Diary of Samuel Pepys)",
+      "locator": "Paragraph beginning “Sir W. Pen and I to …”"
+    },
+    {
+      "title": "The Diary of John Evelyn, vol. 2 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+      "locator": "4 September 1666, on the lead"
+    },
+    {
+      "source": "welch-monument-1893",
+      "locator": "London Gazette nos. 84 and 85, pp. 57–62; certificate of the surveyors, p. 79"
+    },
+    {
+      "title": "British Library: Robert Hubert and the Great Fire of London",
+      "url": "https://www.bl.uk/stories/blogs/posts/robert-hubert-and-the-great-fire-of-london",
+      "locator": "On the captain"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-0.085811, 51.510015],
+      "name": {
+        "de": "Pudding Lane, London",
+        "en": "Pudding Lane, London"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:england",
+        "role": "victim"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Am 2. September 1666 brennt gegen ein Uhr nachts die Bäckerei von Thomas Farriner in der Pudding Lane. Viele Häuser sind aus Holz und stehen dicht, der Sommer war trocken. Der Bürgermeister zögert, Häuser abreißen zu lassen. Der Beamte Samuel Pepys eilt zum König und vergräbt daheim seinen Parmesankäse. Vom Dach der Kathedrale St Paul’s läuft das Blei in die Straßen. Eine wütende Menge jagt Franzosen und Holländer. Ein verwirrter Uhrmacher gesteht und wird gehängt, obwohl er erst an Land kam, als es schon brannte. Danach baut man London aus Ziegel und Stein, und Christopher Wren die neue Kathedrale.",
+        "en": "On 2 September 1666, about one in the morning, Thomas Farriner’s bakery in Pudding Lane is burning. Many houses are of wood and stand close together, and the summer was dry. The mayor hesitates to have houses pulled down. The official Samuel Pepys hurries to the King and at home buries his Parmesan cheese. From the roof of St Paul’s Cathedral the lead runs into the streets. An angry crowd hunts Frenchmen and Dutchmen. A confused watchmaker confesses and is hanged, although he only came ashore when it was already burning. Afterwards London is built of brick and stone, and Christopher Wren builds the new cathedral."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Great Fire of London, with Ludgate and Old St. Paul's.JPG",
+        "caption": {
+          "de": "Der Brand, vorn das Stadttor Ludgate, dahinter die alte Kathedrale St. Paul. Gemälde um 1670",
+          "en": "The fire, with the city gate of Ludgate in front and Old St Paul’s Cathedral behind. Painting of about 1670"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Great Fire London.jpg",
+        "caption": {
+          "de": "Der Brand von einem Boot auf der Themse gesehen. Gemälde von 1675",
+          "en": "The fire seen from a boat on the Thames. Painting of 1675"
+        },
+        "credit": "Unknown",
+        "license": "Public domain"
+      }
+    ],
+    "x-scene": {
+      "time": {
+        "start": "1666-09-01",
+        "end": "1667-03-31",
+        "calendar": "julian"
+      },
+      "clock": {
+        "minutes": 0,
+        "name": {
+          "de": "Ortszeit",
+          "en": "local time"
+        }
+      },
+      "ground": "ground.geojson",
+      "closer": 3.3,
+      "landmarks": [
+        {
+          "name": {
+            "de": "London Bridge",
+            "en": "London Bridge"
+          },
+          "at": [-0.087593, 51.507704]
+        },
+        {
+          "name": {
+            "de": "Tower von London",
+            "en": "Tower of London"
+          },
+          "at": [-0.075804, 51.508168]
+        },
+        {
+          "name": {
+            "de": "Southwark",
+            "en": "Southwark"
+          },
+          "at": [-0.092006, 51.505957]
+        },
+        {
+          "name": {
+            "de": "Moorfields",
+            "en": "Moorfields"
+          },
+          "at": [-0.086905, 51.518209]
+        }
+      ],
+      "fire": {
+        "note": {
+          "de": "Straßen und Kirchen nach dem Plan von Wenzel Hollar, 1666. Zwischen den Orten, für die es Quellen gibt, ist der Weg des Feuers berechnet.",
+          "en": "Streets and churches after the map by Wenceslaus Hollar, 1666. Between the places for which there are sources, the way of the fire is calculated."
+        },
+        "buildings": "buildings.json",
+        "houses": {
+          "burnt": 13200,
+          "sources": [
+            {
+              "source": "welch-monument-1893",
+              "locator": "p. 79, certificate of the surveyors Jonas Moore and Ralph Gatrix"
+            }
+          ]
+        },
+        "wind": [
+          {
+            "t": "1666-09-02",
+            "from": 67,
+            "strength": 0.9,
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 74, first letter"
+              }
+            ]
+          },
+          {
+            "t": "1666-09-04T01:00Z",
+            "from": 101,
+            "strength": 0.9,
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              },
+              {
+                "title": "The Diary of John Evelyn, vol. 2 (Project Gutenberg)",
+                "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+                "locator": "4 September 1666"
+              }
+            ]
+          },
+          {
+            "t": "1666-09-04T23:00Z",
+            "from": 90,
+            "strength": 0.5,
+            "confidence": "disputed",
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              },
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 78, second letter"
+              },
+              {
+                "title": "Middle Temple: letter of Windham Sandys on the fire",
+                "url": "https://www.middletemple.org.uk/node/3554",
+                "locator": "Quoted letter"
+              },
+              {
+                "title": "The Diary of John Evelyn, vol. 2 (Project Gutenberg)",
+                "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+                "locator": "5 September 1666"
+              },
+              {
+                "title": "The Life of Edward Earl of Clarendon, volume 3 (archive.org)",
+                "url": "https://archive.org/stream/lifeofedwardearl03clariala/lifeofedwardearl03clariala_djvu.txt",
+                "locator": "p. 90"
+              }
+            ],
+            "note": {
+              "de": "Wann der Wind nachließ, ist umstritten: Dienstagnacht, Mittwochmittag oder erst am Nachmittag. Um 23 Uhr hieß es, er komme nun aus Süden.",
+              "en": "When the wind dropped is disputed: on Tuesday night, at noon on Wednesday or only in the afternoon. At 11 pm it was said to come from the south now."
+            }
+          },
+          {
+            "t": "1666-09-05T12:00Z",
+            "from": 45,
+            "strength": 0.25,
+            "sources": [
+              {
+                "title": "The Diary of John Evelyn, vol. 2 (Project Gutenberg)",
+                "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+                "locator": "5 September 1666"
+              },
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 65"
+              }
+            ]
+          }
+        ],
+        "places": [
+          {
+            "id": "pudding-lane",
+            "name": {
+              "de": "Bäckerei in der Pudding Lane",
+              "en": "Bakery in Pudding Lane"
+            },
+            "at": [-0.085811, 51.510015],
+            "t": "1666-09-02T01:00Z",
+            "what": "begins",
+            "short": {
+              "de": "Sonntag, gegen 1 Uhr",
+              "en": "Sunday, about 1 am"
+            },
+            "text": {
+              "de": "In einem Haufen Reisig beim Bäcker Thomas Farriner fängt es an. Höchstens zehn Häuser weiter liegt die Thames Street mit ihren Lagern. Der Brief nennt ein Uhr, die Zeitung zwei.",
+              "en": "It starts in a heap of brushwood at the baker Thomas Farriner’s. At most ten houses on lies Thames Street with its warehouses. The letter says one o’clock, the Gazette two."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 73, first letter"
+              },
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 57, London Gazette no. 84"
+              }
+            ]
+          },
+          {
+            "id": "london-bridge",
+            "name": {
+              "de": "Kopf der London Bridge",
+              "en": "Head of London Bridge"
+            },
+            "at": [-0.086945, 51.50949],
+            "t": "1666-09-02T07:30Z",
+            "what": "reached",
+            "short": {
+              "de": "Sonntag, vor 8 Uhr",
+              "en": "Sunday, before 8 am"
+            },
+            "text": {
+              "de": "Das Feuer nimmt die Kirche St Magnus und die Häuser am Nordende der Brücke. Weiter kommt es nicht: Dort klafft seit einem Brand von 1633 eine Lücke. Am Südufer brennen nur ein Stall und zwei Häuser.",
+              "en": "The fire takes the church of St Magnus and the houses at the north end of the bridge. It gets no further: a fire in 1633 has left a gap there. On the south bank only a stable and two houses burn."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 74, first letter"
+              },
+              {
+                "title": "The Diary of Samuel Pepys, 2 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/02/",
+                "locator": "Paragraph beginning “(Lord’s day). Some of our mayds”"
+              },
+              {
+                "title": "Richard Thomson, Chronicles of London Bridge (Project Gutenberg)",
+                "url": "https://www.gutenberg.org/files/47475/47475-h/47475-h.htm",
+                "locator": "p. 442, on the gap at the north end"
+              }
+            ]
+          },
+          {
+            "id": "coldharbour",
+            "name": {
+              "de": "Coldharbour",
+              "en": "Coldharbour"
+            },
+            "at": [-0.08979, 51.509692],
+            "t": "1666-09-02T10:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 74, first letter"
+              }
+            ]
+          },
+          {
+            "id": "crooked-lane",
+            "name": {
+              "de": "Crooked Lane",
+              "en": "Crooked Lane"
+            },
+            "at": [-0.086801, 51.510439],
+            "t": "1666-09-02T10:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Sonntag, 10 Uhr",
+              "en": "Sunday, 10 am"
+            },
+            "text": {
+              "de": "Ein Mann aus dem Middle Temple steigt auf ein hohes Haus und schaut. Im Norden brennt es bis zur Crooked Lane, im Westen bis Coldharbour. Sein Brief nennt für viele Orte die Stunde. Er ist die wichtigste Quelle dieser Karte.",
+              "en": "A man from the Middle Temple climbs a tall house and looks. To the north it burns as far as Crooked Lane, to the west as far as Coldharbour. His letter gives the hour for many places. It is the most important source of this map."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 74, first letter"
+              }
+            ]
+          },
+          {
+            "id": "new-fish-street",
+            "name": {
+              "de": "New Fish Street, oberes Ende",
+              "en": "New Fish Street, upper end"
+            },
+            "at": [-0.08603, 51.510991],
+            "t": "1666-09-02T16:30Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 75, first letter"
+              }
+            ],
+            "note": {
+              "de": "Um vier Uhr standen dort noch fünf Häuser.",
+              "en": "At four o’clock five houses still stood there."
+            }
+          },
+          {
+            "id": "three-cranes",
+            "name": {
+              "de": "Three Cranes",
+              "en": "Three Cranes"
+            },
+            "at": [-0.093418, 51.510128],
+            "t": "1666-09-02T20:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Sonntag, 20 Uhr",
+              "en": "Sunday, 8 pm"
+            },
+            "text": {
+              "de": "Bis hierher ist das Feuer am ersten Abend gekommen. Samuel Pepys sitzt gegenüber in einem Bierhaus und sieht einen Bogen aus Feuer, über eine Meile lang. Er schreibt: Es brachte mich zum Weinen.",
+              "en": "This is how far the fire has come on the first evening. Samuel Pepys sits in an alehouse opposite and sees an arch of fire more than a mile long. He writes: it made me weep to see it."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 75, first letter"
+              },
+              {
+                "title": "The Diary of Samuel Pepys, 2 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/02/",
+                "locator": "Paragraph beginning “Soon as dined, I and Moone away”"
+              }
+            ]
+          },
+          {
+            "id": "cannon-street",
+            "name": {
+              "de": "Cannon Street",
+              "en": "Cannon Street"
+            },
+            "at": [-0.087796, 51.511403],
+            "t": "1666-09-03T00:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "pp. 61–62"
+              }
+            ]
+          },
+          {
+            "id": "lombard-street",
+            "name": {
+              "de": "Lombard Street",
+              "en": "Lombard Street"
+            },
+            "at": [-0.087549, 51.512773],
+            "t": "1666-09-03T15:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 75, first letter"
+              }
+            ],
+            "note": {
+              "de": "Zwischen drei und fünf Uhr war die Straße schon verbrannt, die genaue Stunde nennt der Brief nicht.",
+              "en": "Between three and five the street had already burned. The letter does not give the exact hour."
+            }
+          },
+          {
+            "id": "queenhithe",
+            "name": {
+              "de": "Markt von Queenhithe",
+              "en": "Market of Queenhithe"
+            },
+            "at": [-0.096511, 51.511179],
+            "t": "1666-09-03T12:30Z",
+            "what": "reached",
+            "short": {
+              "de": "Montag, gegen 12:30 Uhr",
+              "en": "Monday, about 12:30 pm"
+            },
+            "text": {
+              "de": "Am Vormittag reißen Männer hier den Markt und Häuser ab, um dem Feuer den Weg zu nehmen. Der König sieht vom Boot aus zu. Dann springen die Flammen über zwanzig Häuser hinweg auf ein Türmchen dahinter.",
+              "en": "In the morning men pull down the market and houses here to bar the way of the fire. The King watches from his barge. Then the flames leap over twenty houses to a turret beyond."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 75, first letter"
+              }
+            ],
+            "note": {
+              "de": "Der Brief sagt nur, das Haus mit dem Türmchen stand in der Thames Street. Der Punkt ist geschätzt.",
+              "en": "The letter only says that the house with the turret stood in Thames Street. The point is an estimate."
+            }
+          },
+          {
+            "id": "billingsgate",
+            "name": {
+              "de": "Billingsgate",
+              "en": "Billingsgate"
+            },
+            "at": [-0.083789, 51.509095],
+            "t": "1666-09-03T18:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "cornhill",
+            "name": {
+              "de": "Cornhill",
+              "en": "Cornhill"
+            },
+            "at": [-0.086295, 51.513382],
+            "t": "1666-09-03T17:30Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 75, first letter"
+              },
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "p. 62"
+              }
+            ],
+            "note": {
+              "de": "Zwischen drei und fünf Uhr war das Feuer noch vierzig Yards entfernt.",
+              "en": "Between three and five the fire was still forty yards away."
+            }
+          },
+          {
+            "id": "royal-exchange",
+            "name": {
+              "de": "Königliche Börse",
+              "en": "Royal Exchange"
+            },
+            "at": [-0.087155, 51.513587],
+            "t": "1666-09-03T20:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Montag, am Abend",
+              "en": "Monday, in the evening"
+            },
+            "text": {
+              "de": "Hier handelt London mit der Welt. Der Prediger Thomas Vincent beschreibt, wie das Feuer durch die Galerien läuft und wie danach die Könige aus Stein von ihren Plätzen stürzen.",
+              "en": "This is where London trades with the world. The preacher Thomas Vincent describes how the fire runs through the galleries, and how then the kings of stone fall from their places."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "pp. 62–63"
+              }
+            ]
+          },
+          {
+            "id": "baynards-castle",
+            "name": {
+              "de": "Baynard’s Castle",
+              "en": "Baynard’s Castle"
+            },
+            "at": [-0.10002, 51.511524],
+            "t": "1666-09-03T21:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Montag, gegen 21 Uhr",
+              "en": "Monday, about 9 pm"
+            },
+            "text": {
+              "de": "Die alte Burg am Fluss hat dicke Mauern. Mindestens zehn Stunden braucht das Feuer für sie. Am Dienstag um sieben Uhr ist auch sie fast verbrannt.",
+              "en": "The old castle by the river has thick walls. The fire needs at least ten hours for it. By seven on Tuesday it too has almost burned down."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              },
+              {
+                "title": "Wikipedia (en): Great Fire of London",
+                "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+                "locator": "Monday, on the stone walls"
+              }
+            ]
+          },
+          {
+            "id": "stocks",
+            "name": {
+              "de": "The Stocks",
+              "en": "The Stocks"
+            },
+            "at": [-0.089292, 51.513183],
+            "t": "1666-09-03T21:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "mercers-chapel",
+            "name": {
+              "de": "Mercers’ Chapel",
+              "en": "Mercers’ Chapel"
+            },
+            "at": [-0.091683, 51.513738],
+            "t": "1666-09-04T05:30Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              },
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "p. 65"
+              }
+            ],
+            "note": {
+              "de": "Sobald es hell war, sagt der Brief.",
+              "en": "As soon as it was day, says the letter."
+            }
+          },
+          {
+            "id": "cheapside",
+            "name": {
+              "de": "Cheapside",
+              "en": "Cheapside"
+            },
+            "at": [-0.095732, 51.514269],
+            "t": "1666-09-04T09:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Dienstag, am Vormittag",
+              "en": "Tuesday, in the morning"
+            },
+            "text": {
+              "de": "Eine breite Straße mit teuren Läden. Aus fünf Gassen kommt das Feuer hier fast zugleich an, schreibt Vincent. In wenigen Stunden brennt alles.",
+              "en": "A wide street of expensive shops. The fire arrives here from five lanes almost at once, writes Vincent. In a few hours everything burns."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "p. 66"
+              },
+              {
+                "title": "Wikipedia (en): Great Fire of London",
+                "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+                "locator": "Tuesday"
+              }
+            ]
+          },
+          {
+            "id": "st-pauls-churchyard",
+            "name": {
+              "de": "Hof von St Paul’s",
+              "en": "St Paul’s Churchyard"
+            },
+            "at": [-0.09739, 51.513204],
+            "t": "1666-09-04T12:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "tower-street",
+            "name": {
+              "de": "Tower Street",
+              "en": "Tower Street"
+            },
+            "at": [-0.081048, 51.510097],
+            "t": "1666-09-04T16:00Z",
+            "what": "reached",
+            "confidence": "disputed",
+            "sources": [
+              {
+                "title": "The Diary of Samuel Pepys, 4 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/04/",
+                "locator": "Paragraph beginning “Sir W. Pen and I to Tower-streete”"
+              },
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "p. 65"
+              }
+            ],
+            "note": {
+              "de": "Pepys trifft das Feuer hier am Dienstagnachmittag. Vincent nennt schon die Nacht zum Dienstag, Evelyn den Montag.",
+              "en": "Pepys meets the fire here on Tuesday afternoon. Vincent already names the night before, Evelyn the Monday."
+            }
+          },
+          {
+            "id": "fleet",
+            "name": {
+              "de": "Fluss Fleet",
+              "en": "River Fleet"
+            },
+            "at": [-0.104037, 51.514108],
+            "t": "1666-09-04T14:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Dienstag, 14 Uhr",
+              "en": "Tuesday, 2 pm"
+            },
+            "text": {
+              "de": "Hier soll Schluss sein: Den ganzen Tag reißen Männer am Fluss Häuser ab. Dann stürzt das Feuer den Ludgate Hill herunter wie ein Sturzbach und springt hinüber.",
+              "en": "This is where it is meant to end: all day men pull down houses along the river. Then the fire rushes down Ludgate Hill like a torrent and leaps across."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "fleet-conduit",
+            "name": {
+              "de": "Brunnen in der Fleet Street",
+              "en": "Fleet Conduit"
+            },
+            "at": [-0.105985, 51.514147],
+            "t": "1666-09-04T17:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "kings-bench-office",
+            "name": {
+              "de": "King’s Bench Office",
+              "en": "King’s Bench Office"
+            },
+            "at": [-0.108611, 51.51291],
+            "t": "1666-09-04T18:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "title": "Middle Temple: letter of Windham Sandys on the fire",
+                "url": "https://www.middletemple.org.uk/node/3554",
+                "locator": "Quoted letter"
+              }
+            ]
+          },
+          {
+            "id": "pye-corner",
+            "name": {
+              "de": "Pye Corner",
+              "en": "Pye Corner"
+            },
+            "at": [-0.101564, 51.517021],
+            "t": "1666-09-04T18:00Z",
+            "what": "reached",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "title": "The Diary of Samuel Pepys, 4 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/04/",
+                "locator": "Paragraph beginning “This night Mrs. Turner”"
+              }
+            ]
+          },
+          {
+            "id": "st-pauls",
+            "name": {
+              "de": "Kathedrale St Paul’s",
+              "en": "St Paul’s Cathedral"
+            },
+            "at": [-0.098713, 51.513531],
+            "t": "1666-09-04T20:00Z",
+            "what": "seen",
+            "short": {
+              "de": "Dienstag, gegen 20 Uhr",
+              "en": "Tuesday, about 8 pm"
+            },
+            "text": {
+              "de": "Am Mittag brennt es ringsum, am Abend das Dach. Das Blei schmilzt und läuft die Straße hinunter. Der Schüler William Taswell steht in Westminster und kann in diesem Licht ein kleines Buch lesen.",
+              "en": "At noon it burns all around, in the evening the roof catches fire. The lead melts and runs down the street. The schoolboy William Taswell stands in Westminster and can read a small book by this light."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "taswell-autobiography",
+                "locator": "p. 12"
+              },
+              {
+                "title": "The Diary of John Evelyn, vol. 2 (Project Gutenberg)",
+                "url": "https://www.gutenberg.org/files/42081/42081-h/42081-h.htm",
+                "locator": "4 September 1666"
+              }
+            ]
+          },
+          {
+            "id": "guildhall",
+            "name": {
+              "de": "Rathaus Guildhall",
+              "en": "Guildhall"
+            },
+            "at": [-0.092008, 51.515851],
+            "t": "1666-09-04T21:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Dienstag, in der Nacht",
+              "en": "Tuesday, at night"
+            },
+            "text": {
+              "de": "Das Rathaus lodert nicht, es glüht. Vincent vermutet, das liegt am festen Eichenholz. Stundenlang leuchtet das ganze Haus wie ein Palast aus Gold.",
+              "en": "The town hall does not blaze, it glows. Vincent supposes that this is because of the solid oak. For hours the whole building shines like a palace of gold."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "pp. 67–68"
+              }
+            ]
+          },
+          {
+            "id": "tower-street-blown-up",
+            "name": {
+              "de": "Gesprengte Häuser am Tower",
+              "en": "Houses blown up by the Tower"
+            },
+            "at": [-0.079633, 51.509593],
+            "t": "1666-09-04T21:00Z",
+            "what": "seen",
+            "short": {
+              "de": "Dienstag, am Abend",
+              "en": "Tuesday, in the evening"
+            },
+            "text": {
+              "de": "Endlich nimmt man Schießpulver. Ein Fass unter jedes Haus: Es hebt sich ein, zwei Yards und fällt flach zusammen. So entstehen schnell breite Lücken, und das Feuer findet nichts mehr.",
+              "en": "At last they use gunpowder. One barrel under each house: it lifts a yard or two and falls down flat. So wide gaps are made quickly, and the fire finds nothing more."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "title": "The Diary of Samuel Pepys, 4 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/04/",
+                "locator": "Paragraph beginning “This night Mrs. Turner”"
+              },
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 77, second letter"
+              }
+            ]
+          },
+          {
+            "id": "barking-church",
+            "name": {
+              "de": "Kirche All Hallows am Tower",
+              "en": "All Hallows by the Tower"
+            },
+            "at": [-0.079042, 51.509367],
+            "t": "1666-09-05T02:00Z",
+            "what": "reached",
+            "short": {
+              "de": "Mittwoch, 2 bis 7 Uhr",
+              "en": "Wednesday, 2 am to 7 am"
+            },
+            "text": {
+              "de": "Nachts um zwei weckt Elizabeth Pepys ihren Mann: Es brennt an der Kirche unten in ihrer Straße. Männer der königlichen Werften sprengen Häuser. Am Morgen steigt Pepys auf den Turm und sieht das traurigste Bild der Verwüstung, das er je sah.",
+              "en": "At two in the night Elizabeth Pepys wakes her husband: it is burning at the church at the bottom of their lane. Men from the royal dockyards blow up houses. In the morning Pepys climbs the tower and sees the saddest sight of desolation that he ever saw."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "title": "The Diary of Samuel Pepys, 5 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/05/",
+                "locator": "Paragraph beginning “I lay down in the office again”"
+              }
+            ]
+          },
+          {
+            "id": "mark-lane",
+            "name": {
+              "de": "Mark Lane, unteres Ende",
+              "en": "Mark Lane, lower end"
+            },
+            "at": [-0.080287, 51.510048],
+            "t": "1666-09-05T05:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "title": "The Diary of Samuel Pepys, 5 September 1666",
+                "url": "https://www.pepysdiary.com/diary/1666/09/05/",
+                "locator": "Paragraph beginning “I lay down in the office again”"
+              },
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 77, first letter"
+              }
+            ]
+          },
+          {
+            "id": "temple",
+            "name": {
+              "de": "The Temple",
+              "en": "The Temple"
+            },
+            "at": [-0.109274, 51.513059],
+            "t": "1666-09-05T04:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "fetter-lane",
+            "name": {
+              "de": "Fetter Lane",
+              "en": "Fetter Lane"
+            },
+            "at": [-0.109367, 51.515704],
+            "t": "1666-09-05T04:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "holborn-bridge",
+            "name": {
+              "de": "Holborn Bridge",
+              "en": "Holborn Bridge"
+            },
+            "at": [-0.105055, 51.517113],
+            "t": "1666-09-05T04:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "shoe-lane",
+            "name": {
+              "de": "Shoe Lane, Nordende",
+              "en": "Shoe Lane, north end"
+            },
+            "at": [-0.106366, 51.516347],
+            "t": "1666-09-05T12:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              }
+            ]
+          },
+          {
+            "id": "pye-corner-stop",
+            "name": {
+              "de": "Pye Corner",
+              "en": "Pye Corner"
+            },
+            "at": [-0.101503, 51.517132],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "short": {
+              "de": "Mittwoch",
+              "en": "Wednesday"
+            },
+            "text": {
+              "de": "Hier endet das Feuer im Nordwesten. Ein Hausbesitzer bezahlt den Männern fünfzig Pfund, und sie retten sein Haus. Später steht hier die Figur eines dicken Jungen. Ihre Inschrift gibt der Völlerei die Schuld am Brand.",
+              "en": "This is where the fire ends in the north-west. One owner pays the men fifty pounds, and they save his house. Later the figure of a fat boy stands here. Its inscription blames the fire on gluttony."
+            },
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85, and p. 69 on the figure"
+              },
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 77, second letter"
+              }
+            ]
+          },
+          {
+            "id": "aldersgate",
+            "name": {
+              "de": "Aldersgate",
+              "en": "Aldersgate"
+            },
+            "at": [-0.096785, 51.516543],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              }
+            ]
+          },
+          {
+            "id": "coleman-street",
+            "name": {
+              "de": "Coleman Street",
+              "en": "Coleman Street"
+            },
+            "at": [-0.089934, 51.516985],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              }
+            ]
+          },
+          {
+            "id": "bishopsgate-street",
+            "name": {
+              "de": "Bishopsgate Street",
+              "en": "Bishopsgate Street"
+            },
+            "at": [-0.084517, 51.51428],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              }
+            ]
+          },
+          {
+            "id": "leadenhall",
+            "name": {
+              "de": "Leadenhall",
+              "en": "Leadenhall"
+            },
+            "at": [-0.084265, 51.51285],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "sources": [
+              {
+                "source": "vincent-terrible-voice-1667",
+                "locator": "p. 68"
+              },
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 67"
+              }
+            ]
+          },
+          {
+            "id": "fenchurch-street",
+            "name": {
+              "de": "Fenchurch Street",
+              "en": "Fenchurch Street"
+            },
+            "at": [-0.081286, 51.511467],
+            "t": "1666-09-05",
+            "what": "stopped",
+            "sources": [
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              }
+            ]
+          },
+          {
+            "id": "tower-dock",
+            "name": {
+              "de": "Tower Dock",
+              "en": "Tower Dock"
+            },
+            "at": [-0.078788, 51.508712],
+            "t": "1666-09-05T14:00Z",
+            "what": "stopped",
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "pp. 76–77, first letter"
+              },
+              {
+                "source": "welch-monument-1893",
+                "locator": "p. 59, London Gazette no. 85"
+              }
+            ]
+          },
+          {
+            "id": "cripplegate",
+            "name": {
+              "de": "Cripplegate",
+              "en": "Cripplegate"
+            },
+            "at": [-0.093614, 51.518125],
+            "t": "1666-09-05T20:00Z",
+            "what": "stopped",
+            "short": {
+              "de": "Mittwoch, am Abend",
+              "en": "Wednesday, in the evening"
+            },
+            "text": {
+              "de": "Am Stadttor im Norden brennt es den ganzen Tag, erst in der Nacht ist Schluss. Im Temple flackert es noch einmal auf: am Mittwoch, sagt der Brief, am Donnerstag, sagt die Zeitung.",
+              "en": "At the city gate in the north it burns all day and is put out only at night. In the Temple it flares up once more: on Wednesday, says the letter, on Thursday, says the Gazette."
+            },
+            "confidence": "approximate",
+            "sources": [
+              {
+                "source": "middle-temple-letters-1666",
+                "locator": "p. 76, first letter"
+              },
+              {
+                "source": "welch-monument-1893",
+                "locator": "pp. 59–60, London Gazette no. 85"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
