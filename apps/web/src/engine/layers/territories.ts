@@ -33,6 +33,38 @@ const FRAGMENT = `
   void main() { o_color = v_color; gl_FragDepth = v_depth; }`;
 
 /**
+ * An island in the open sea is smaller than a pixel for most of the way down to it. Until it can
+ * be seen by itself a dot stands for it, or half of the globe would belong to nobody.
+ */
+const DOTS = `
+  layout(location = 0) in vec4 a_island;
+  uniform sampler2D u_state;
+  uniform sampler2D u_order;
+  uniform float u_world;
+  uniform float u_least;
+  flat out vec4 v_color;
+  flat out float v_depth;
+  void main() {
+    int id = int(a_island.z);
+    ivec2 cell = ivec2(id % ${STATE_WIDTH}, id / ${STATE_WIDTH});
+    vec4 state = texelFetch(u_state, cell, 0);
+    v_color = vec4(state.rgb * state.a, state.a);
+    v_depth = texelFetch(u_order, cell, 0).r;
+    bool seen = state.a > 0.0 && a_island.w * u_world < u_least;
+    gl_PointSize = u_least;
+    gl_Position = seen ? projectTile(a_island.xy) : vec4(2.0, 2.0, 2.0, 1.0);
+  }`;
+const DOT = `
+  flat in vec4 v_color;
+  flat in float v_depth;
+  out vec4 o_color;
+  void main() {
+    if (length(gl_PointCoord - 0.5) > 0.5) discard;
+    o_color = v_color;
+    gl_FragDepth = v_depth;
+  }`;
+
+/**
  * The land of peoples lies as stripes over the states. They hang on the ground, not on the
  * screen, so they stay in place when the map moves. From one zoom level to the next each of them
  * splits in two. The second picture keeps them apart from the colours, in which borders are found.
@@ -145,6 +177,8 @@ export class TerritoryLayer implements Layer {
   #program: Program | null = null;
   #composite: Program | null = null;
   #stripes: Program | null = null;
+  #dots: Program | null = null;
+  #islands: { vao: WebGLVertexArrayObject; count: number } | null = null;
   #lands: Program | null = null;
   #vao: WebGLVertexArrayObject | null = null;
   #vertices: WebGLBuffer | null = null;
@@ -190,6 +224,16 @@ export class TerritoryLayer implements Layer {
     this.#composite = new Program(gl, SCREEN_VERTEX, COMPOSITE);
     this.#stripes = new Program(gl, VERTEX, STRIPES);
     this.#lands = new Program(gl, SCREEN_VERTEX, LANDS);
+    this.#dots = new Program(gl, DOTS, DOT);
+    const islands = this.#model.islands();
+    const vao = gl.createVertexArray();
+    gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, islands, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 0, 0);
+    gl.bindVertexArray(null);
+    this.#islands = { vao, count: islands.length / 4 };
     this.#indices = gl.createBuffer();
     this.#stateTexture = texture(gl, gl.TEXTURE_2D, gl.NEAREST);
     gl.texImage2D(
@@ -375,12 +419,13 @@ export class TerritoryLayer implements Layer {
     gl.bindVertexArray(null);
   }
 
-  prerender(gl: Gl, args: CustomRenderMethodInput, { zoom }: Frame): void {
+  prerender(gl: Gl, args: CustomRenderMethodInput, { zoom, ratio }: Frame): void {
     if (!this.visible || !this.#program || !this.#stripes) return;
     this.#upload(gl);
     const [states, lands] = this.#counts;
     this.#states?.open();
     this.#draw(gl, args, this.#program, 0, states);
+    this.#drawIslands(gl, args, zoom, ratio);
     this.overpaint?.(gl, args);
     if (lands > 0) {
       this.#striped?.open();
@@ -388,6 +433,22 @@ export class TerritoryLayer implements Layer {
       this.#draw(gl, args, this.#stripes, states, lands);
     }
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  }
+
+  #drawIslands(gl: Gl, args: CustomRenderMethodInput, zoom: number, ratio: number): void {
+    if (!this.#dots || !this.#islands) return;
+    gl.enable(gl.DEPTH_TEST);
+    gl.depthFunc(gl.LESS);
+    this.#dots
+      .use(args)
+      .texture('u_state', 0, gl.TEXTURE_2D, this.#stateTexture)
+      .texture('u_order', 1, gl.TEXTURE_2D, this.#orderTexture)
+      .float('u_world', 512 * 2 ** zoom * ratio)
+      .float('u_least', dotSize(zoom) * ratio);
+    gl.bindVertexArray(this.#islands.vao);
+    gl.drawArrays(gl.POINTS, 0, this.#islands.count);
+    gl.bindVertexArray(null);
+    flat(gl);
   }
 
   #draw(gl: Gl, args: CustomRenderMethodInput, program: Program, first: number, n: number): void {
@@ -428,6 +489,9 @@ export class TerritoryLayer implements Layer {
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
 }
+
+/** Pixels across. The whole globe has room for smaller ones only. */
+const dotSize = (zoom: number) => Math.max(2.4, Math.min(5.5, 1.2 + zoom));
 
 /** Something to draw on that is as large as the screen. Takes no memory before it is needed. */
 class Picture {

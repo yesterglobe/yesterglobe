@@ -29,10 +29,11 @@ import {
 } from '@atlas/format';
 import { SCHEMA } from '@atlas/store';
 import { check } from '../check.ts';
+import { openSea } from '../geo/sea.ts';
 import { type Atlas, type LoadedRecord, loadAtlas } from '../load.ts';
 import { BUILD_DIR, CACHE_DIR, DATASETS_DIR, VOICE_DIR } from '../paths.ts';
 import { takes } from '../voice/takes.ts';
-import { buildBasemap } from './basemap.ts';
+import { buildBasemap, readLands } from './basemap.ts';
 import { buildFront, chapterOf, winsBack } from './front.ts';
 import { buildScene } from './scene.ts';
 import { buildSinking } from './sinking.ts';
@@ -264,7 +265,13 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
   const hash = createHash('sha256');
   const { actors, territoryPalette } = atlas.presentation;
   hash.update(JSON.stringify([actors, territoryPalette, atlas.datasets]));
-  for (const file of ['territories.ts', 'handover.ts', 'union.ts', '../geo/rings.ts'])
+  for (const file of [
+    'territories.ts',
+    'handover.ts',
+    'union.ts',
+    '../geo/rings.ts',
+    '../geo/sea.ts',
+  ])
     hash.update(await readFile(path.join(import.meta.dirname, file)));
   // A divided state is named after its record.
   const states = atlas.records.filter(({ record }) => record.kind === 'actor.state');
@@ -300,7 +307,7 @@ async function cachedTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     >;
     return { ...rest, pack: new Uint8Array(await readFile(path.join(folder, 'pack.apk'))) };
   } catch {
-    const { pack, ...rest } = await buildTerritories(atlas);
+    const { pack, ...rest } = await buildTerritories(atlas, openSea(await readLands()));
     const slim = { ...rest, rows: rest.rows.filter((r) => own.has(r.dataset) || isStage(r, wide)) };
     await mkdir(folder, { recursive: true });
     await writeFile(path.join(folder, 'pack.apk'), pack);

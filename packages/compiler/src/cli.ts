@@ -8,6 +8,7 @@ const HELP = `atlas <command>
   schema                write JSON Schemas to data/schema (editor completion)
   import borders <id>   refresh borders-europe-1936 or borders-united-states
   import lands          refresh data/datasets/lands-united-states
+  import islands <id>   refresh the islands of a dataset, e.g. borders-pacific-islands
   import weather <id>   refresh one of data/datasets/weather-*
   import ground <id>    refresh the streets and walls of a scene, e.g. berlin-wall
   import sky <id>       refresh where Moon and Sun stood during a voyage, e.g. moon-landing
@@ -24,6 +25,10 @@ const imports: Record<string, () => Promise<string>> = {
     return (await import('./import/openhistoricalmap.ts')).importOpenHistoricalMap(dataset);
   },
   lands: async () => (await import('./import/cessions.ts')).importCessions('lands-united-states'),
+  islands: async () => {
+    if (!dataset) throw new Error('Which ones? Name a dataset, e.g. borders-pacific-islands');
+    return (await import('./import/islands.ts')).importIslands(dataset);
+  },
   weather: async () => {
     if (!dataset) throw new Error('Which one? Name a dataset, e.g. weather-1940-05');
     return (await import('./import/weather.ts')).importWeather(dataset);

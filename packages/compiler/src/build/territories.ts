@@ -72,9 +72,12 @@ export interface TerritoryBuild {
  * needs no request to move through time.
  *
  * Blocks: arcs, parts, rowParts (varint streams), partArea (km²), partPole (x, y),
- * rowEntity, rowFrom, rowTo (days).
+ * partAtSea (1 for an island in the open sea), rowEntity, rowFrom, rowTo (days).
  */
-export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
+export async function buildTerritories(
+  atlas: Atlas,
+  atSea: (place: LonLat) => boolean,
+): Promise<TerritoryBuild> {
   const rows = markParts(applyPriorities(await readRows(atlas), atlas.datasets), atlas);
   const arcs: [number, number][][] = [];
   const parts: { rings: number[][]; area: number; pole: [number, number] }[] = [];
@@ -162,6 +165,7 @@ export async function buildTerritories(atlas: Atlas): Promise<TerritoryBuild> {
     rowParts: rowStream.finish(),
     partArea: Float32Array.from(parts, (p) => p.area),
     partPole: Int32Array.from(parts.flatMap((p) => p.pole)),
+    partAtSea: Uint8Array.from(parts, (p) => Number(atSea(unsnap(p.pole)))),
     rowEntity: Uint16Array.from(
       merged,
       ({ row }) => index.get(`${row.dataset}/${row.entity}/${row.name.en}`) ?? 0,
@@ -350,7 +354,7 @@ async function readYears(folder: string): Promise<Years> {
 /**
  * The day from which a state in the source is another one, though its borders stay the same.
  * With `until` the source has the later name for an earlier time. With `bbox` the source is
- * wrong about one place only.
+ * wrong about one place only. With `to: null` it has land there that the state did not hold yet.
  */
 const Renamed = z.array(
   z.object({
@@ -358,11 +362,13 @@ const Renamed = z.array(
     from: z.string(),
     until: z.string().optional(),
     bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
-    to: z.object({
-      entity: z.string(),
-      name: z.object({ de: z.string(), en: z.string() }),
-      wikidata: z.string().optional(),
-    }),
+    to: z
+      .object({
+        entity: z.string(),
+        name: z.object({ de: z.string(), en: z.string() }),
+        wikidata: z.string().optional(),
+      })
+      .nullable(),
     because: z.string(),
     source: z.url(),
   }),
@@ -390,15 +396,21 @@ function renameOnce(row: TerritoryRow, change: Renamed[number]): TerritoryRow[] 
   };
   const polygons = row.polygons.filter(meant);
   if (to <= from || polygons.length === 0) return [row];
-  const { entity, name, wikidata } = change.to;
   const { wikidata: _, ...same } = row;
+  const heir = change.to && headOf(change.to);
   return [
     { ...row, to: from },
     { ...row, from, to, polygons: row.polygons.filter((p) => !meant(p)) },
-    { ...same, entity, name, ...(wikidata ? { wikidata } : {}), from, to, polygons },
+    ...(heir ? [{ ...same, ...heir, from, to, polygons }] : []),
     { ...row, from: to },
   ].filter((r) => r.from < r.to && r.polygons.length > 0);
 }
+
+const headOf = ({ entity, name, wikidata }: NonNullable<Renamed[number]['to']>) => ({
+  entity,
+  name,
+  ...(wikidata ? { wikidata } : {}),
+});
 
 type RowHead = Omit<TerritoryRow, 'dataset' | 'polygons'>;
 
@@ -486,6 +498,7 @@ const isIsland = (polygon: Polygon) => Math.abs(ringArea(polygon[0] ?? [])) * ST
 /** Exported for its test. */
 export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): TerritoryRow[] {
   let result = rows.filter((r) => !r.people);
+  const coarse = new Set(datasets.filter((d) => d.priority === 0).map((d) => d.id));
   for (const better of [...datasets].sort((a, b) => a.priority - b.priority)) {
     const scope = parseSpan(better.scope.time);
     const start = scope.start.earliest;
@@ -540,10 +553,11 @@ export function applyPriorities(rows: TerritoryRow[], datasets: Dataset[]): Terr
           (sum, p, i) => sum + (covered[i] === keep ? Math.abs(ringArea(p[0] ?? [])) : 0),
           0,
         );
-      const mostlyCovered = area(true) > area(false);
+      const mostlyCovered = coarse.has(row.dataset) && area(true) > area(false);
       const remaining = row.polygons.filter(
         // Small islands of a replaced state would otherwise stay behind in its old colour.
         // Cuba is none: the United States held it for years, and only the old picture knows.
+        // A dataset that is better than the coarse one names the holder of every island itself.
         (polygon, i) =>
           !covered[i] &&
           !(mostlyCovered && isIsland(polygon) && inScope(polygon[0]?.[0] ?? [0, 0])),
