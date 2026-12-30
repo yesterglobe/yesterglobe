@@ -34,6 +34,7 @@ thirty square kilometres is smaller than a pixel until one stands right above it
 - **A state of islands has its name on the sea.** Islands within 500 km of each other are one group. The name is
   as wide as the group and stands in its middle, or under the coast if the islands lie close together. Kiribati has its
   name three times, because its groups lie a thousand kilometres apart.
+  The maps on the pages to read write such a name once, below the islands or above them.
 
 ## Consequences
 

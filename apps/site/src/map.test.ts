@@ -188,6 +188,38 @@ describe('maps', () => {
     }
   });
 
+  it('writes the name of an island state on the water, not on its islands', () => {
+    const places: LonLat[] = [
+      [-172, -13.6],
+      [-171.7, -13.9],
+    ];
+    const ring = (part: number) => {
+      const [lon, lat] = places[part] ?? [0, 0];
+      return Float64Array.of(lon, lat, lon + 0.1, lat, lon, lat + 0.1, lon, lat);
+    };
+    const samoa = { key: 'samoa', name: { de: 'Samoa', en: 'Samoa' }, color: '#c96', priority: 0 };
+    const named = (atSea: boolean) => {
+      const borders = {
+        at: () => [{ entity: samoa, area: 20, parts: [0, 1] }],
+        pole: (part: number) => places[part],
+        rings: (part: number) => [Int32Array.of(part)],
+        arc: ring,
+        area: () => 10,
+        atSea: () => atSea,
+      } as unknown as Borders;
+      const maps = new Cartographer(borders, []);
+      const svg = maps.around([-168, -13.6], 1500, 0, 'en', 'A map');
+      return [...svg.matchAll(/<text x="(\d+)" y="(\d+)"[^>]*>Samoa</g)].map((m) => Number(m[2]));
+    };
+    const [y = 0, ...more] = named(true);
+    expect(more).toEqual([]);
+    // Ten units are a pixel, and the islands lie at the height of the middle, 270.
+    expect(y).toBeGreaterThan(2800);
+    expect(y).toBeLessThan(3200);
+    // On land the name has to fit between the borders.
+    expect(named(false)).toEqual([]);
+  });
+
   it('carries its own style when it stands alone', () => {
     expect(standalone('<svg class="map"><g/></svg>', '')).toContain('<style>');
   });
