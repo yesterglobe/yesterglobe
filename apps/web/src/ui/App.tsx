@@ -267,9 +267,10 @@ function Interface() {
 /** A legend can take several lines on a phone. A story keeps as far above it as it is high. */
 function clear(legend: HTMLParagraphElement) {
   const root = document.documentElement.style;
-  const observer = new ResizeObserver(() =>
-    root.setProperty('--legend', `${legend.offsetHeight}px`),
-  );
+  const tell = () => root.setProperty('--legend', `${legend.offsetHeight}px`);
+  // The first report comes a picture later, and until then the legend would lie on the buttons.
+  tell();
+  const observer = new ResizeObserver(tell);
   observer.observe(legend);
   return () => {
     observer.disconnect();
