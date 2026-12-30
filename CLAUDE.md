@@ -65,6 +65,7 @@ Generated, never edit by hand:
 | `data/datasets/borders-world/names.wikidata.json`                   | `npm run atlas -- import names`                           | `names.json` there         |
 | `data/datasets/borders-{europe-1936,united-states}/borders.geojson` | `npm run atlas -- import borders <id>`                    | `import.json` there        |
 | `data/datasets/lands-united-states/lands.geojson`                   | `npm run atlas -- import lands`                           | `import.json` there        |
+| `data/datasets/lands-early-europe/lands.geojson`                    | `npm run atlas -- import peoples lands-early-europe`      | `import.json` there        |
 | `data/datasets/borders-pacific-islands/borders.geojson`             | `npm run atlas -- import islands borders-pacific-islands` | `import.json` there        |
 | `data/datasets/berlin-wall/ground.geojson`                          | `npm run atlas -- import ground berlin-wall`              | `import.json` there        |
 | `data/datasets/moon-landing/sky.json`                               | `npm run atlas -- import sky moon-landing`                | the `x-voyage` record      |

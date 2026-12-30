@@ -9,6 +9,7 @@ const HELP = `atlas <command>
   import borders <id>   refresh borders-europe-1936 or borders-united-states
   import lands          refresh data/datasets/lands-united-states
   import islands <id>   refresh the islands of a dataset, e.g. borders-pacific-islands
+  import peoples <id>   refresh the lands of peoples from their edges, e.g. lands-early-europe
   import weather <id>   refresh one of data/datasets/weather-*
   import ground <id>    refresh the streets and walls of a scene, e.g. berlin-wall
   import sky <id>       refresh where Moon and Sun stood during a voyage, e.g. moon-landing
@@ -28,6 +29,10 @@ const imports: Record<string, () => Promise<string>> = {
   islands: async () => {
     if (!dataset) throw new Error('Which ones? Name a dataset, e.g. borders-pacific-islands');
     return (await import('./import/islands.ts')).importIslands(dataset);
+  },
+  peoples: async () => {
+    if (!dataset) throw new Error('Which ones? Name a dataset, e.g. lands-early-europe');
+    return (await import('./import/peoples.ts')).importPeoples(dataset);
   },
   weather: async () => {
     if (!dataset) throw new Error('Which one? Name a dataset, e.g. weather-1940-05');

@@ -40,7 +40,8 @@ both statements are true on the same day.
 ## Consequences
 
 - Other parts of the world can follow in the same way, for example Aboriginal land in Australia, as soon as there
-  is a source that names places and days.
+  is a source that names places and days. The peoples of Europe before Rome were the first, see
+  [ADR 23](0023-lands-as-the-ancients-describe-them.md).
 - The source knows only land that a treaty, a law or an order speaks of. No stripes do not mean that nobody lived
   there. The description of the dataset says so.
 - After 1894 the map shows less than there was: about a twelfth of the land reserved then ends too early, and

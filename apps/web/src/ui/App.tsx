@@ -305,7 +305,7 @@ function Legend() {
   if (!striped && !lit) return null;
   return (
     <p ref={clear} className={lit ? 'legend lit' : 'legend'}>
-      {lit ? t.staged : t.peopled}
+      {striped && !lit ? t.peopled[striped] : t.staged}
     </p>
   );
 }

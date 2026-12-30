@@ -79,6 +79,8 @@ export interface Happening {
 export const NEAREST = { anywhere: 10.5, scene: 15, houses: 18.4 };
 /** Seconds that the window of the timeline takes to a new place. */
 const TRAVEL = 0.4;
+/** From here on the stripes on the map are the land of those whom strangers came to rule. */
+const COLUMBUS = fromGregorian(1492, 10, 12);
 
 interface Town {
   name: string;
@@ -103,8 +105,8 @@ export class Atlas {
   readonly time: Observable<Instant>;
   readonly window: Observable<TimeWindow>;
   readonly happenings = new Observable<Happening[]>([]);
-  /** Whether land of peoples can be seen, which needs a word of explanation. */
-  readonly peopled = new Observable(false);
+  /** Whose stripes can be seen, which need a word of explanation. */
+  readonly peopled = new Observable<'early' | 'indigenous' | null>(null);
   /** Whether a scene can be seen, which needs one as well. */
   readonly staged = new Observable(false);
   /** Whether that scene shows people as lights. */
@@ -1114,14 +1116,17 @@ export class Atlas {
 
   // Labels and pointing -------------------------------------------------------
 
-  #showsPeoples(): boolean {
-    if (!this.territories.visible) return false;
+  #showsPeoples(): 'early' | 'indigenous' | null {
+    if (!this.territories.visible) return null;
     const view = this.map.getBounds();
-    return this.territories.active.some(({ entity, labels: [label] }) => {
+    const seen = this.territories.active.some(({ entity, labels: [label] }) => {
       if (!entity.people || !label) return false;
       const at: [number, number] = [label[0], label[1]];
       return this.marks.facing(at) && view.contains(fromMercator(...at));
     });
+    if (!seen) return null;
+    // Nobody is called indigenous before others came from across the sea.
+    return this.clock.now < COLUMBUS ? 'early' : 'indigenous';
   }
 
   #updateLabels(): void {

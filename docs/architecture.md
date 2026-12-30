@@ -175,7 +175,8 @@ The store, the API and the search need no change, because they pass components t
 
 **A new source of borders**: a dataset with GeoJSON in the `atlas` form, or an adapter in the compiler. A state can
 consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md). The land of a people lies
-across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md). For islands it is enough to say which ones
+across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md). Where nobody drew it, a chain of rivers, mountains
+and towns will do, as old authors describe it, see [ADR 23](adr/0023-lands-as-the-ancients-describe-them.md). For islands it is enough to say which ones
 belong together and who held them from which day on, see [ADR 22](adr/0022-islands-are-groups-with-days.md).
 
 **Another database**: implement `AtlasStore` (seven methods).
@@ -198,6 +199,9 @@ belong together and who held them from which day on, see [ADR 22](adr/0022-islan
   it does not change after 2020.
 - The islands of the Pacific change as groups, on the day of the first one. Before a kingdom or a power held them they have
   no colour, although people lived there. A few atolls are missing in the coastline, such as Vostok and Rimatara.
+- The lands of the peoples of Europe before Rome are drawn after texts. The rivers are those of today, a line between two
+  towns is only as good as the list that names them, and many of the authors wrote long after the time shown. Britain, Germania
+  and the North are still empty.
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
   high the houses were is assumed. In London in 1666 even the place of each house is, and the way of the fire between
