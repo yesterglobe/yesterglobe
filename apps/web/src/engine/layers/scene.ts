@@ -1,7 +1,8 @@
 import { type Instant, parseDate } from '@atlas/chronology';
-import type { Ground, I18nText, Scene, SceneFile } from '@atlas/format';
+import type { FireFile, Ground, I18nText, Scene, SceneFile } from '@atlas/format';
 import type { CustomRenderMethodInput, Map as MapLibre } from 'maplibre-gl';
 import { type Crowd, crowdOf, type Light, lightsAt, momentOf } from '../crowd.ts';
+import type { FirePainter } from '../fire/painter.ts';
 import { flat, Program, toMercator } from '../gl.ts';
 import type { HouseCount } from '../labels.ts';
 import type { Frame, Layer } from '../layer.ts';
@@ -196,7 +197,7 @@ export interface GateLabel {
 export interface Landmark {
   name: I18nText;
   at: [number, number];
-  tone: 'place' | 'well' | 'clue';
+  tone: 'place' | 'well' | 'clue' | 'ring';
   note?: I18nText;
 }
 
@@ -216,6 +217,8 @@ interface Stage {
   pieces: Float32Array;
   /** Draws the houses and those who fell ill in them. Comes with the first scene that has some. */
   outbreak: OutbreakPainter | null;
+  /** The same for a city that burns. */
+  fire: FirePainter | null;
 }
 
 /** What a visitor or a story can switch on in a scene. */
@@ -224,8 +227,12 @@ export interface SceneView {
   ways: boolean;
   /** The cut through the ground. */
   section: boolean;
+  /** On which day it burned where. */
+  days: boolean;
+  /** A fire without its smoke. */
+  clear: boolean;
 }
-export const NO_VIEW: SceneView = { ways: false, section: false };
+export const NO_VIEW: SceneView = { ways: false, section: false, days: false, clear: false };
 
 /** A gap in the wall, in metres to each side. Wider than it was, or nobody would see it. */
 const GAP = 75;
@@ -257,9 +264,15 @@ export class SceneLayer implements Layer {
   async add(file: SceneFile): Promise<void> {
     const stage = stageOf(file);
     this.#stages.push(stage);
-    if (!file.outbreak || !this.#gl) return;
-    const { OutbreakPainter } = await import('../outbreak/painter.ts');
-    stage.outbreak = OutbreakPainter.of(this.#gl, file);
+    if (!this.#gl) return;
+    if (file.outbreak) {
+      const { OutbreakPainter } = await import('../outbreak/painter.ts');
+      stage.outbreak = OutbreakPainter.of(this.#gl, file);
+    }
+    if (file.fire) {
+      const { FirePainter } = await import('../fire/painter.ts');
+      stage.fire = new FirePainter(this.#gl, file, file.fire);
+    }
   }
 
   /** How much of each part of the ground there is, from 0 to 1. */
@@ -305,8 +318,15 @@ export class SceneLayer implements Layer {
         const note = closed && now >= momentOf(closed.t) ? closed.note : undefined;
         return { name, at, tone: 'well', ...(note ? { note } : {}) };
       }),
-      ...(outbreak?.clues ?? []).map(({ name, at }): Landmark => ({ name, at, tone: 'clue' })),
+      ...cluesOf(stage.file).map(
+        ({ name, at, t }): Landmark => ({ name, at, tone: t === undefined ? 'clue' : 'ring' }),
+      ),
     ];
+  }
+
+  /** The building of a burning city at a place of the picture, as in `houseAt`. */
+  buildingAt(x: number, y: number, near: number): FireFile['buildings'][number] | null {
+    return (this.active?.fire && this.#stage?.fire?.buildingAt(x, y, near)) || null;
   }
 
   /** The house of an outbreak at a place of the picture, in parts of its width and height. */
@@ -367,7 +387,8 @@ export class SceneLayer implements Layer {
       this.visible && this.#stage && zoom > CLOSE
         ? lightsAt(this.#stage.crowd, now, still ? 0 : wall)
         : [];
-    const alive = zoom > HOUSES && this.#stage?.outbreak?.update(frame, this.view);
+    const painter = this.#stage?.outbreak ?? this.#stage?.fire;
+    const alive = zoom > HOUSES && painter?.update(frame, this.view);
     return alive || this.lights.length > 0;
   }
 
@@ -376,9 +397,11 @@ export class SceneLayer implements Layer {
     const [wall, gate, light] = [this.#wall, this.#gate, this.#light];
     if (!this.visible || !stage || !wall || !gate || !light || !this.#map) return;
     const { now, zoom, ratio, speed } = frame;
-    if (stage.file.outbreak) {
+    if (stage.file.outbreak || stage.file.fire) {
       const there = smooth(HOUSES, HOUSES + 1, zoom);
-      if (there > 0) stage.outbreak?.render(args, frame, there, this.#map.getPitch());
+      if (there <= 0) return;
+      stage.outbreak?.render(args, frame, there, this.#map.getPitch());
+      stage.fire?.render(args, frame, there, this.#map.getBearing());
       return;
     }
     const fade = smooth(CLOSE - 1.2, CLOSE + 0.4, zoom);
@@ -478,9 +501,11 @@ function stageOf(file: SceneFile): Stage {
         pieces.push(...a, ...b, ...life, (pieces.length * 0.0686) % 1);
     }
   }
-  const at = [...gates.map((g) => g.source), ...(file.scene.outbreak?.wells ?? [])].map(
-    (p) => p.at,
-  );
+  const at = [
+    ...gates.map((g) => g.source),
+    ...(file.scene.outbreak?.wells ?? []),
+    ...(file.fire?.places ?? []),
+  ].map((p) => p.at);
   const middle = (axis: 0 | 1) => at.reduce((sum, p) => sum + p[axis], 0) / Math.max(1, at.length);
   return {
     file,
@@ -489,7 +514,26 @@ function stageOf(file: SceneFile): Stage {
     center: [middle(0), middle(1)],
     pieces: Float32Array.from(pieces),
     outbreak: null,
+    fire: null,
   };
+}
+
+/** Places of a scene that have something to tell, and the moment they tell about. */
+export interface Clue {
+  id: string;
+  name: I18nText;
+  at: [number, number];
+  short: I18nText;
+  text: I18nText;
+  t?: Instant;
+}
+export function cluesOf(file: SceneFile | null): Clue[] {
+  return [
+    ...(file?.scene.outbreak?.clues ?? []),
+    ...(file?.fire?.places ?? []).flatMap(({ short, text, ...place }) =>
+      short && text ? [{ ...place, short, text }] : [],
+    ),
+  ];
 }
 
 /** Short pieces, so that a gap can open in the middle of a long straight wall. */

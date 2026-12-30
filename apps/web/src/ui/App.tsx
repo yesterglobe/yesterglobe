@@ -264,21 +264,49 @@ function Interface() {
   );
 }
 
+/** A legend can take several lines on a phone. A story keeps as far above it as it is high. */
+function clear(legend: HTMLParagraphElement) {
+  const root = document.documentElement.style;
+  const observer = new ResizeObserver(() =>
+    root.setProperty('--legend', `${legend.offsetHeight}px`),
+  );
+  observer.observe(legend);
+  return () => {
+    observer.disconnect();
+    root.removeProperty('--legend');
+  };
+}
+
 /** What stripes and lights on the map mean, for as long as there are any. */
 function Legend() {
   const { t } = useLocale();
-  const { peopled, staged, aboard, outbreak } = useAtlas();
+  const { peopled, lit: lights, aboard, quarter } = useAtlas();
   const striped = useValue(peopled);
-  const lit = useValue(staged);
+  const lit = useValue(lights);
   const ship = useValue(aboard);
-  const houses = useValue(outbreak);
+  const houses = useValue(quarter);
   if (ship) {
     const { legend } = ship.type === 'voyage' ? t.flight : t.sinking;
-    return <p className="legend plain">{legend}</p>;
+    return (
+      <p ref={clear} className="legend plain">
+        {legend}
+      </p>
+    );
   }
-  if (houses) return <p className="legend lit">{t.outbreak.legend}</p>;
+  if (houses) {
+    const { legend } = houses.fire ? t.fire : t.outbreak;
+    return (
+      <p ref={clear} className="legend lit">
+        {legend}
+      </p>
+    );
+  }
   if (!striped && !lit) return null;
-  return <p className={lit ? 'legend lit' : 'legend'}>{lit ? t.staged : t.peopled}</p>;
+  return (
+    <p ref={clear} className={lit ? 'legend lit' : 'legend'}>
+      {lit ? t.staged : t.peopled}
+    </p>
+  );
 }
 
 /** Decides before a story begins whether it speaks. */

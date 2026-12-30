@@ -89,6 +89,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `moon-landing`           | The way to the Moon, and the flight of Apollo 11, second by second        | Curated here, pictures: NASA   | CC BY 4.0 |
 | `titanic`                | The Titanic from Belfast to the wreck, and the night she sank             | Curated here                   | CC BY 4.0 |
 | `cholera-1854`           | The cholera in Soho in 1854, house by house, and what came of it          | Curated here                   | CC BY 4.0 |
+| `great-fire-1666`        | The Great Fire of London in 1666, hour by hour, and what came of it       | Curated here                   | CC BY 4.0 |
 | `milestones`             | Inventions, discoveries, medicine, space flight, exploration              | Curated here                   | CC BY 4.0 |
 | `weather-1939-09`        | Clouds, rain and wind, September 1939                                     | NOAA 20CRv3                    | CC BY 4.0 |
 | `weather-1940-05`        | The same for May and June 1940                                            | NOAA 20CRv3                    | CC BY 4.0 |
@@ -96,7 +97,8 @@ run it on a server: [Hosting](docs/hosting.md).
 September 1939 and the summer of 1940 are the showcase. They show how detailed the atlas can become for
 any other time. The night in which the Berlin Wall fell can be seen from close by, minute by
 minute. One can fly along with Apollo 11, from the launch pad to the Moon and back, see how the Titanic sank,
-boat by boat, and follow the cholera through Soho in 1854, house by house.
+boat by boat, follow the cholera through Soho in 1854, house by house, and watch London burn down in 1666, hour by
+hour.
 
 ![The front in the west on 26 May 1940](docs/images/front-1940.jpg)
 

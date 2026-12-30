@@ -3,7 +3,7 @@ import { type Entry, isStory, type Library, tr } from '../library.ts';
 import { plain } from '../markdown.ts';
 import { type Page, shorten } from '../page.ts';
 import { otherLocale, TEXT } from '../text.ts';
-import { formatSpan, formatYears } from '../time.ts';
+import { formatSpan, yearsOf as yearsBetween } from '../time.ts';
 
 const WORDS = {
   de: {
@@ -48,10 +48,14 @@ const eventsOf = (entries: Entry[]) =>
   );
 
 function yearsOf(entries: Entry[], locale: Locale): string {
-  const events = eventsOf(entries).map((e) => e.detail.summary);
+  const events = eventsOf(entries).toSorted(
+    (a, b) => a.detail.summary.start - b.detail.summary.start,
+  );
   // When things began, because some of them went on long after the topic is over.
-  const last = Math.max(...events.map((e) => e.start));
-  return formatYears(Math.min(...events.map((e) => e.start)), last + 0.02, locale);
+  const [first, last] = [events[0], events.at(-1)].map((e) => e?.detail);
+  if (!first || !last) return '';
+  const [start, end] = [first.summary.start, last.summary.start + 0.02];
+  return yearsBetween({ start: first.time.start, end: last.time.start }, { start, end }, locale);
 }
 
 export function topicPage(library: Library, id: string, locale: Locale): Page | null {

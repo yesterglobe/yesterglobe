@@ -1,7 +1,7 @@
 import { fromCivil, parseDate } from '@atlas/chronology';
 import type { RecordSummary } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { format, parseMoment, ticks, toIso, when, years } from './time.ts';
+import { format, type Local, parseMoment, short, ticks, toIso, when, years } from './time.ts';
 
 const iso = (text: string) => {
   const found = parseMoment(text);
@@ -74,11 +74,24 @@ describe('the scale of an evening', () => {
 
   it('shows the clock of a ship to those who are on board', () => {
     const night = parseDate('1912-04-14T22:55-02:58').earliest;
-    const ship = (zone?: number) =>
+    const ship = (zone?: Local) =>
       ticks(night, night + 2.1 / 24, 520, 96, 'de', zone).map(({ label }) => label);
-    expect(ship(-178)).toEqual(['23:00', '23:30', '15. Apr.', '00:30', '01:00']);
+    expect(ship({ minutes: -178 })).toEqual(['23:00', '23:30', '15. Apr.', '00:30', '01:00']);
     expect(ship()).not.toContain('23:00');
-    expect(format(night + 45 / 1440, 'minute', 'de', -178)).toContain('23:40');
+    expect(format(night + 45 / 1440, 'minute', 'de', { minutes: -178 })).toContain('23:40');
+  });
+
+  it('shows the calendar of a place to those who are close to it', () => {
+    const night = parseDate('1666-09-02T01:00Z', 'julian').earliest;
+    const london = { minutes: 0, days: -10 };
+    expect(format(night, 'minute', 'de', london)).toBe('2. September 1666, 01:00');
+    expect(format(night, 'day', 'en', london)).toBe('2 September 1666');
+    expect(short(night, 'day', 'de', london)).toBe('2. Sep. 1666');
+    expect(format(night, 'day', 'en')).toBe('12 September 1666');
+    const days = ticks(night - 1, night + 4, 1200, 96, 'de', london);
+    const [first] = days;
+    expect(days.map(({ label }) => label)).toContain('4. Sep.');
+    expect(first?.t).toBeGreaterThanOrEqual(night - 1);
   });
 
   it('goes back to days as soon as there are enough of them', () => {

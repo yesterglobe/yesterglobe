@@ -1,7 +1,7 @@
 import { fromCivil, type Instant, type Locale, type Resolution, toCivil } from '@atlas/chronology';
 import type { Atlas } from '../engine/atlas.ts';
 import { around, spanOf, type TimeWindow } from '../engine/window.ts';
-import { BEFORE, parseMoment, resolutionFor, short } from './time.ts';
+import { BEFORE, type Local, parseMoment, resolutionFor, short } from './time.ts';
 
 const YEAR = 365.2425;
 const MONTH = YEAR / 12;
@@ -108,12 +108,13 @@ export function edges(
   window: TimeWindow,
   extent: TimeWindow,
   locale: Locale,
+  zone?: Local,
 ): [first: string, last: string] {
   // Hours do not matter here.
   const resolution = resolutionFor(Math.max(10, spanOf(window)), 0);
   return [
-    short(Math.max(window.start, extent.start) + 0.01, resolution, locale),
-    short(Math.min(window.end, extent.end) - 0.01, resolution, locale),
+    short(Math.max(window.start, extent.start) + 0.01, resolution, locale, zone),
+    short(Math.min(window.end, extent.end) - 0.01, resolution, locale, zone),
   ];
 }
 
@@ -163,7 +164,8 @@ export function travel(atlas: Atlas, text: string): boolean {
   const { extent } = manifest;
   const moment = parseMoment(text);
   const period = moment ? null : parsePeriod(text);
-  const start = moment?.t ?? period?.start;
+  // Close to a scene people read the calendar of its time, so they write it too.
+  const start = moment ? moment.t - (atlas.zone.get()?.days ?? 0) : period?.start;
   if (start === undefined || start < extent.start || start >= extent.end) return false;
   // Noon, because at midnight nothing has happened yet on that day.
   const t = start + 0.5;

@@ -141,17 +141,20 @@ function EdgeField({ edge }: { edge: 'start' | 'end' }) {
   const atlas = useAtlas();
   const { t, locale } = useLocale();
   const window = useValue(atlas.window);
+  const zone = useValue(atlas.zone);
   const [draft, setDraft] = useState<string | null>(null);
   const [wrong, setWrong] = useState(false);
-  const [first, last] = edges(window, atlas.manifest.extent, locale);
+  const [first, last] = edges(window, atlas.manifest.extent, locale, zone ?? undefined);
 
   const commit = () => {
     if (draft === null) return;
     const { extent } = atlas.manifest;
     const moment = parseMoment(draft);
+    // Close to a scene people read the calendar of its time, so they write it too.
+    const ahead = zone?.days ?? 0;
     // Whoever writes both dates into one field gets both.
     const next = moment
-      ? { ...atlas.aim, [edge]: edge === 'start' ? moment.t : endOf(moment) }
+      ? { ...atlas.aim, [edge]: (edge === 'start' ? moment.t : endOf(moment)) - ahead }
       : parsePeriod(draft);
     if (!next || next.end <= next.start || next.start >= extent.end || next.end <= extent.start)
       return setWrong(true);

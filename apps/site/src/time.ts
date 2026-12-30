@@ -54,10 +54,25 @@ export function withoutClock({
 export function formatYears(start: Instant, end: Instant, locale: Locale): string {
   // The end is exclusive: what ends with a year must not reach into the next.
   const [first, last] = [toCivil(start).year, toCivil(end - 0.01).year];
+  if (end >= ONGOING) return `${locale === 'de' ? 'seit' : 'since'} ${formatYear(first, locale)}`;
+  return range(first, last, locale);
+}
+
+function range(first: number, last: number, locale: Locale): string {
   const [from, to] = [formatYear(first, locale), formatYear(last, locale)];
-  if (end >= ONGOING) return `${locale === 'de' ? 'seit' : 'since'} ${from}`;
   if (first === last) return from;
   return first > 0 ? `${from}–${to}` : `${from} ${locale === 'de' ? 'bis' : 'to'} ${to}`;
+}
+
+/** The same for a record. Christmas 1711 in the old calendar is not yet 1712, as it is in ours. */
+export function yearsOf(
+  time: { start: HistoricalDate; end: HistoricalDate | null },
+  { start, end }: { start: Instant; end: Instant },
+  locale: Locale,
+): string {
+  const exact = (date: HistoricalDate) => date.precision === 'day' || date.precision === 'minute';
+  if (!time.end || !exact(time.end) || end >= ONGOING) return formatYears(start, end, locale);
+  return range(time.start.civil.year, time.end.civil.year, locale);
 }
 
 /** The first day in the form that machines expect. Schema.org counts years like we do. */

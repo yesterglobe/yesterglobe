@@ -98,6 +98,18 @@ const de = {
     legend:
       'Ein Licht steht für einen Menschen, der starb. An welchem Tag er krank wurde, weiß man meist nur für die Straße. Die Höhe der Häuser ist angenommen.',
   },
+  fire: {
+    label: 'Der Brand',
+    houses: (all: string) => `von ${all} Häusern`,
+    churches: 'Kirchen',
+    time: 'Zeit',
+    days: 'Karte nach Tagen',
+    smoke: 'Rauch',
+    places: 'Orte und Zeugen',
+    legend:
+      'Ringe: Orte, für die Quellen eine Zeit nennen. Dazwischen ist das Feuer berechnet. Ein Dach je gezähltem Haus, Lage und Form angenommen.',
+  },
+  oldCalendar: 'alter Kalender',
   day: 'Tag',
   close: 'Schließen',
   sources: 'Quellen',
@@ -277,6 +289,18 @@ const en: Dictionary = {
     legend:
       'One light stands for one person who died. Who fell ill on which day is only known by street. How high the houses were is assumed.',
   },
+  fire: {
+    label: 'The fire',
+    houses: (all: string) => `of ${all} houses`,
+    churches: 'churches',
+    time: 'Time',
+    days: 'Map by days',
+    smoke: 'Smoke',
+    places: 'Places and witnesses',
+    legend:
+      'Rings: places for which sources give a time. Between them the fire is calculated. One roof per counted house, place and shape assumed.',
+  },
+  oldCalendar: 'old calendar',
   day: 'Day',
   close: 'Close',
   sources: 'Sources',

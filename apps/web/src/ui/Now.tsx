@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import { gateClock } from '../engine/labels.ts';
 import { useAtlas, useLocale, useValue } from './context.ts';
+import { Fire } from './Fire.tsx';
 import { Icon } from './icons.tsx';
 import { Outbreak } from './Outbreak.tsx';
 import { when } from './time.ts';
@@ -13,7 +14,7 @@ export function Now() {
   const selection = useValue(atlas.selection);
   const staged = useValue(atlas.staged);
   const gates = useValue(atlas.gates);
-  const outbreak = useValue(atlas.outbreak);
+  const quarter = useValue(atlas.quarter);
   const { start, end } = useValue(atlas.window);
   // The names on the map keep clear of this list, wherever it ends.
   const cover = useCallback(
@@ -32,7 +33,8 @@ export function Now() {
     },
     [atlas],
   );
-  if (outbreak) return <Outbreak file={outbreak} cover={cover} />;
+  if (quarter?.fire) return <Fire file={quarter} fire={quarter.fire} cover={cover} />;
+  if (quarter) return <Outbreak file={quarter} cover={cover} />;
   if (staged && gates.length > 0) {
     const busy = gates.filter(({ state }) => state !== 'closed');
     return (

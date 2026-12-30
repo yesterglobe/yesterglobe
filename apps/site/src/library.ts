@@ -10,6 +10,7 @@ import {
   type SceneFile,
 } from '@atlas/format';
 import { type AtlasStore, type Borders, openBorders } from '@atlas/store';
+import { drawFire } from './fire.ts';
 import { Cartographer } from './map.ts';
 import { Memory } from './memory.ts';
 import type { ShareImage } from './page.ts';
@@ -109,7 +110,7 @@ export class Library {
     };
   }
 
-  /** The houses of an outbreak, at its end if no day is given. Null if a record has none. */
+  /** The city of an outbreak or a fire, at its end if no day is given. Null if a record has none. */
   quarter(
     key: string,
     record: RecordDetail['record'],
@@ -117,15 +118,16 @@ export class Library {
     t: Instant | null,
     locale: Locale,
     label: string,
-  ): { draw: () => string; note: string } | null {
+  ): { draw: () => string; note: string; what: 'outbreak' | 'fire' } | null {
     const scene = Scene.safeParse(record.components['x-scene']).data;
     const id = `scene-${record.id.replace(':', '-')}`;
-    if (!scene?.outbreak || !this.#asset(id)) return null;
+    const told = scene?.outbreak ?? scene?.fire;
+    if (!told || !this.#asset(id)) return null;
     const draw = this.#keep(key, () => {
       const file = this.#read(id) as SceneFile;
-      return drawQuarter(file, view, t ?? file.end, locale, label);
+      return (file.fire ? drawFire : drawQuarter)(file, view, t ?? file.end, locale, label);
     });
-    return { draw, note: tr(scene.outbreak.note, locale) };
+    return { draw, note: tr(told.note, locale), what: scene?.fire ? 'fire' : 'outbreak' };
   }
 
   /** The most specific picture there is for a page. */

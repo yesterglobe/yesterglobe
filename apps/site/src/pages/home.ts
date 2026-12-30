@@ -5,7 +5,7 @@ import { atlasLink, type Library, tr } from '../library.ts';
 import { escapeHtml as e, renderMarkdown } from '../markdown.ts';
 import type { Page } from '../page.ts';
 import { correctionForm, otherLocale, REPOSITORY, TEXT } from '../text.ts';
-import { formatYears, yearToSlug } from '../time.ts';
+import { yearsOf, yearToSlug } from '../time.ts';
 
 interface Words {
   title: string;
@@ -311,7 +311,7 @@ ${yearForm(locale)}
 <ul>${stories
     .map(({ detail, path, id }) => {
       const title = e(tr(detail.record.title, locale));
-      const years = formatYears(detail.summary.start, detail.summary.end, locale);
+      const years = yearsOf(detail.time, detail.summary, locale);
       return `<li><a class="scene" href="${atlasLink(locale, { story: id })}"><img src="${scene(id)}" width="960" height="600" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><h3>${title}</h3></a><p>${years} · <a href="/${locale}/${path}">${e(w.stories.read)}</a></p></li>`;
     })
     .join('')}</ul></div>
@@ -354,7 +354,7 @@ ${yearForm(locale)}
     stories
       .map(
         (s) =>
-          `- [${tr(s.detail.record.title, locale)}](/${locale}/${s.path}), ${formatYears(s.detail.summary.start, s.detail.summary.end, locale)}`,
+          `- [${tr(s.detail.record.title, locale)}](/${locale}/${s.path}), ${yearsOf(s.detail.time, s.detail.summary, locale)}`,
       )
       .join('\n'),
     `## ${t.topics}`,

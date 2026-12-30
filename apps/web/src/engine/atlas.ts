@@ -24,6 +24,7 @@ import { MarkLayer } from './layers/marks.ts';
 import { MovementLayer } from './layers/movements.ts';
 import {
   CLOSE,
+  cluesOf,
   type GateLabel,
   HOUSES,
   NO_VIEW,
@@ -103,10 +104,12 @@ export class Atlas {
   readonly peopled = new Observable(false);
   /** Whether a scene can be seen, which needs one as well. */
   readonly staged = new Observable(false);
+  /** Whether that scene shows people as lights. */
+  readonly lit = new Observable(false);
   /** The gates of that scene, and how it stands with them. */
   readonly gates = new Observable<GateLabel[]>([]);
-  /** The scene with the houses of an outbreak, while they can be seen. */
-  readonly outbreak = new Observable<SceneFile | null>(null);
+  /** The scene with the houses of an outbreak or a fire, while they can be seen. */
+  readonly quarter = new Observable<SceneFile | null>(null);
   /** The trace in it that somebody looks at. */
   readonly clue = new Observable<string | null>(null);
   /** What is switched on in a scene. */
@@ -342,16 +345,27 @@ export class Atlas {
   /** Looks at one of the places that told something about the cause. */
   follow(id: string | null): void {
     this.clue.set(id);
-    const clue = this.outbreak.get()?.scene.outbreak?.clues.find((c) => c.id === id);
-    if (clue) this.approach(clue.at, 17);
+    const clue = cluesOf(this.quarter.get()).find((c) => c.id === id);
+    if (!clue) return;
+    if (clue.t !== undefined) {
+      this.clock.pause();
+      // A little later there is something to see.
+      this.clock.seek(clue.t + 1 / 24);
+    }
+    this.approach(clue.at, clue.t === undefined ? 17 : 15.6);
   }
 
   /** The clue whose name is written here. */
   #clueAt(x: number, y: number): string | null {
-    const clues = this.outbreak.get()?.scene.outbreak?.clues;
-    if (!clues || !this.map.getLayer('landmark')) return null;
+    const clues = cluesOf(this.quarter.get());
+    if (clues.length === 0 || !this.map.getLayer('landmark')) return null;
     const [name] = this.map.queryRenderedFeatures([x, y], { layers: ['landmark'] });
-    return clues.find((clue) => clue.name.en === name?.properties.id)?.id ?? null;
+    const named = clues.find((clue) => clue.name.en === name?.properties.id);
+    const ringed = clues.find(({ at, t }) => {
+      const ring = this.map.project(at);
+      return t !== undefined && Math.hypot(ring.x - x, ring.y - y) < 14;
+    });
+    return (named ?? ringed)?.id ?? null;
   }
 
   /** Switches something on or off in a scene. */
@@ -500,7 +514,7 @@ export class Atlas {
       zoom: view.zoom,
       pitch: view.pitch ?? 0,
       bearing: view.bearing ?? 0,
-      padding: this.#padding,
+      padding: this.#room(view.zoom),
     };
     this.#flight = { view, until: performance.now() + seconds * 1000 };
     this.#reach(view.zoom);
@@ -556,6 +570,18 @@ export class Atlas {
   /** Where the text of a story begins, or that there is none. */
   setText(top: number | null): void {
     this.#telling = top;
+    const rest = (this.#flight?.until ?? 0) - performance.now();
+    // The page has its height only when the way to its place has already begun.
+    if (this.#flight && rest > 100 && this.#room(this.#flight.view.zoom) !== this.#padding)
+      this.fly(this.#flight.view, rest / 1000);
+  }
+
+  /** On a phone the text of a story is long, and a single street must not disappear under it. */
+  #room(zoom: number) {
+    const { clientWidth: width, clientHeight: height } = this.map.getContainer();
+    const text = this.#telling;
+    if (width > 900 || text === null || zoom <= NEAREST.anywhere) return this.#padding;
+    return { ...this.#padding, top: 60, bottom: Math.max(this.#padding.bottom, height - text) };
   }
 
   /** What is free on board, between the instruments, the date and the text of a story. */
@@ -999,15 +1025,17 @@ export class Atlas {
     const { active } = this.scene;
     const { map } = this;
     this.staged.set(active !== null && map.getZoom() > CLOSE);
+    this.lit.set(this.staged.get() && (active?.scene.gates.length ?? 0) > 0);
     this.marks.staged = this.staged.get() ? (active?.record ?? null) : null;
-    const houses = active?.outbreak && map.getZoom() > HOUSES ? active : null;
-    this.outbreak.set(houses);
-    if (!this.aboard.get()) this.zone.set((this.staged.get() && active?.scene.clock) || null);
+    const close = active?.outbreak || active?.fire ? active : null;
+    const houses = map.getZoom() > HOUSES ? close : null;
+    this.quarter.set(houses);
+    if (!this.aboard.get()) this.zone.set((this.staged.get() && active?.clock) || null);
     if (!houses && !this.#awaiting()) {
       if (this.sceneView.get() !== NO_VIEW) this.sceneView.set(NO_VIEW);
       if (this.clue.get()) this.clue.set(null);
     }
-    if (active) this.#reach(active.outbreak ? NEAREST.houses : NEAREST.scene);
+    if (active) this.#reach(close ? NEAREST.houses : NEAREST.scene);
     else if (map.getMaxZoom() > NEAREST.anywhere && !this.#awaiting()) {
       // Without a scene there is nothing to see from so close by.
       if (map.getZoom() <= NEAREST.anywhere) map.setMaxZoom(NEAREST.anywhere);
@@ -1249,6 +1277,15 @@ export class Atlas {
     const house = this.scene.houseAt(x / width, y / height, 14 / width);
     if (house) {
       this.hover.set({ x, y, title: house.street, detail: houseDetail(house, locale) });
+      return;
+    }
+    const building = this.scene.buildingAt(x / width, y / height, 14 / width);
+    if (building) {
+      const { name, burnt } = building;
+      const text = burnt
+        ? { de: 'Abgebrannt', en: 'Burned down' }
+        : { de: 'Blieb stehen', en: 'Was spared' };
+      this.hover.set({ x, y, title: name[locale] ?? name.en, detail: text[locale] });
       return;
     }
     const { lng, lat } = this.map.unproject([x, y]);

@@ -6,7 +6,7 @@ import type { Frame } from '../engine/layer.ts';
 import { spanOf, type TimeWindow } from '../engine/window.ts';
 import { Navigator } from './navigator.ts';
 import { edges } from './periods.ts';
-import { resolutionFor, short, ticks, ZONE_MINUTES } from './time.ts';
+import { CET, type Local, resolutionFor, short, ticks } from './time.ts';
 
 /** Heights from the bottom up: the strip with all of history, then the scale. Events get the rest. */
 const STRIP = 32;
@@ -322,9 +322,9 @@ export class TimelineView {
     return label?.record ?? null;
   }
 
-  /** Minutes that the clocks are ahead of Greenwich. */
-  get #clock(): number {
-    return this.#atlas.zone.get()?.minutes ?? ZONE_MINUTES;
+  /** The clock and the calendar of the place that is shown. */
+  get #clock(): Local {
+    return this.#atlas.zone.get() ?? CET;
   }
   #cursor(zone: Zone, hit: boolean): string {
     if (zone === 'events') return hit ? 'pointer' : 'default';
@@ -635,7 +635,7 @@ export class TimelineView {
     top: number,
     locale: Locale,
   ): [from: number, to: number] {
-    const [first, last] = edges(window, this.#atlas.manifest.extent, locale);
+    const [first, last] = edges(window, this.#atlas.manifest.extent, locale, this.#clock);
     c.font = `600 11.5px ${FONT}`;
     c.textBaseline = 'middle';
     const y = top + (STRIP - 7) / 2 + 0.5;

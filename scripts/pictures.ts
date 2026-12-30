@@ -72,6 +72,15 @@ const SOHO: Scene = {
   pitch: 52,
   bearing: -28,
 };
+/** London on the evening of 4 September 1666 in the old calendar, when the fire has passed St Paul’s. */
+const LONDON: Scene = {
+  t: fromCivil(1666, 9, 14) + 0.78,
+  span: 6,
+  center: [-0.0998, 51.5138],
+  zoom: 16.5,
+  pitch: 58,
+  bearing: -38,
+};
 /** The sea the Polynesians crossed, while Hōkūleʻa follows the stars from Maui to Tahiti in 1976. */
 /** Etruscans, Celts, Thracians and Scythians beside Greeks and Romans, 400 BCE. */
 const EARLY_EUROPE: Scene = {
@@ -572,6 +581,11 @@ const STORIES = {
     de: ['Acht Tage zum Mond und zurück', 'Apollo 11, Juli 1969'],
     en: ['Eight days to the Moon and back', 'Apollo 11, July 1969'],
   },
+  'fire-london-burns': {
+    scene: LONDON,
+    de: ['London brennt', 'Der Große Brand, September 1666'],
+    en: ['London is burning', 'The Great Fire, September 1666'],
+  },
   'cholera-the-pump-in-broad-street': {
     scene: SOHO,
     de: ['Die Pumpe in der Broad Street', 'Cholera in London, Spätsommer 1854'],
@@ -848,6 +862,11 @@ function cards(): Map<string, Card> {
     scene: TITANIC,
     title: 'Titanic',
     line: l === 'de' ? 'Von Belfast bis zum Wrack' : 'From Belfast to the wreck',
+  }));
+  both('topic-great-fire-1666', (l) => ({
+    scene: LONDON,
+    title: l === 'de' ? 'Der Brand von London 1666' : 'The Great Fire of London, 1666',
+    line: l === 'de' ? 'Und wie die Stadt neu entstand' : 'And how the city rose again',
   }));
   both('topic-cholera-1854', (l) => ({
     scene: SOHO,

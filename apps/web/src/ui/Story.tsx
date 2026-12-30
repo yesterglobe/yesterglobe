@@ -85,7 +85,12 @@ export function Story({
     atlas.select(null);
     atlas.marks.highlight = step.focus ?? null;
     const layers = step.layers ?? [];
-    atlas.show({ ways: layers.includes('ways'), section: layers.includes('section') });
+    atlas.show({
+      ways: layers.includes('ways'),
+      section: layers.includes('section'),
+      days: layers.includes('days'),
+      clear: layers.includes('clear'),
+    });
     if (step.layers && !layers.some((name) => name in NO_VIEW)) {
       for (const name of Object.keys(atlas.layers.get()) as LayerName[])
         atlas.setLayer(name, layers.includes(name));

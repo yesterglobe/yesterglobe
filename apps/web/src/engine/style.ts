@@ -293,8 +293,20 @@ function layers(c: Colors): LayerSpecification[] {
         'text-size': ['interpolate', ['linear'], ['zoom'], 11, 11.5, 14, 15],
         'text-max-width': 8,
         'text-padding': 3,
-        'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'],
-        'text-radial-offset': 0.9,
+        // The name of a place with a ring stands beside it.
+        'text-variable-anchor-offset': [
+          'match',
+          ['get', 'tone'],
+          'ring',
+          ['literal', ['top', [0, 0.8], 'bottom', [0, -0.8], 'left', [0.9, 0], 'right', [-0.9, 0]]],
+          [
+            'literal',
+            [
+              ...['center', [0, 0], 'top', [0, 0.9], 'bottom', [0, -0.9]],
+              ...['left', [0.9, 0], 'right', [-0.9, 0]],
+            ],
+          ],
+        ],
       },
       paint: {
         'text-color': placeInk(c),
@@ -432,7 +444,7 @@ function layers(c: Colors): LayerSpecification[] {
 
 /** Wells and clues of an outbreak have the colours of what is drawn there. */
 function placeInk(c: Colors): ExpressionSpecification {
-  return ['match', ['get', 'tone'], 'well', '#8fd9ff', 'clue', '#ffe2b0', c.ink];
+  return ['match', ['get', 'tone'], 'well', '#8fd9ff', ['clue', 'ring'], '#ffe2b0', c.ink];
 }
 
 /** Streets, water and walls of a scene. Invisible until there is one, see `paintGround`. */
