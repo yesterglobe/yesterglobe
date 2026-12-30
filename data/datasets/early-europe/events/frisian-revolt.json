@@ -1,0 +1,76 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:frisian-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Friesen wehren sich gegen die Steuer",
+    "en": "The Frisians rise up against the tax"
+  },
+  "summary": {
+    "de": "Ein römischer Offizier verlangt Häute, die niemand liefern kann. Familien verlieren Vieh, Land und schließlich Frauen und Kinder.",
+    "en": "A Roman officer demands hides that nobody can deliver. Families lose their cattle, their land and finally their wives and children."
+  },
+  "time": "0028",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q2520025",
+    "wikipedia": {
+      "en": "Frisian revolt of 28 AD"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_4",
+      "title": "Tacitus, Annals, book 4 (Wikisource)",
+      "locator": "4.72 to 4.74"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Frisian_revolt_of_28_AD",
+      "title": "Wikipedia (en): Frisian revolt of 28 AD",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Velsen",
+      "title": "Wikipedia (en): Velsen",
+      "locator": "History"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [4.617, 52.467],
+      "name": {
+        "de": "Festung Flevum, wohl bei Velsen",
+        "en": "Fortress of Flevum, probably near Velsen"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:frisians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Friesen zahlen ihre Steuer in Rinderhäuten. Dann verlangt der Hauptmann Olennius Häute, so groß wie die von wilden Stieren. Ihre Kühe aber sind klein. Wer nicht liefern kann, verliert erst die Herde, dann das Land, und zuletzt müssen Frauen und Kinder in Knechtschaft. Klagen helfen nicht. Da hängen die Friesen die Soldaten auf, die die Steuer eintreiben. Olennius flieht in eine Festung am Meer. Ein großes römisches Heer rückt an, erleidet schwere Verluste und lässt seine Toten liegen. 900 Römer sterben in einem Wald, 400 weitere töten sich gegenseitig, aus Angst vor Verrat. Der Kaiser verschweigt die Verluste. Tacitus nennt als Grund des Aufstands offen die Habgier der Römer.",
+        "en": "The Frisians pay their tax in ox hides. Then the centurion Olennius demands hides as large as those of wild bulls. But their cows are small. Those who cannot deliver first lose the herd, then the land, and in the end wives and children must go into bondage. Complaints do not help. So the Frisians hang the soldiers who collect the tax. Olennius flees to a fortress by the sea. A large Roman army marches in, suffers heavy losses and leaves its dead lying. 900 Romans die in a forest, 400 more kill each other for fear of betrayal. The emperor keeps the losses secret. Tacitus openly names the greed of the Romans as the reason for the revolt."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Peter Johann Nepomuk Geiger - Taxing of the bulls skin, confistating bulls of Frisians by Romans, c. 28 AD.jpg",
+        "caption": {
+          "de": "Römische Soldaten nehmen den Friesen das Vieh, Zeichnung von Peter Johann Nepomuk Geiger, um 1871",
+          "en": "Roman soldiers take the cattle of the Frisians, drawing by Peter Johann Nepomuk Geiger, about 1871"
+        },
+        "credit": "Peter Johann Nepomuk Geiger",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

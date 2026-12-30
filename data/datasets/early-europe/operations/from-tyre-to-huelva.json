@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:from-tyre-to-huelva",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Phönizier segeln von Tyros nach Huelva",
+    "en": "Phoenicians sail from Tyre to Huelva"
+  },
+  "summary": {
+    "de": "Händler aus Tyros fahren durch das ganze Mittelmeer und hinaus auf den Atlantik. Sie suchen Metall.",
+    "en": "Traders from Tyre sail through the whole Mediterranean and out onto the Atlantic. They are looking for metal."
+  },
+  "time": {
+    "start": "-0859~",
+    "end": "-0858~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/product/B361A50780BF2606D085C3601A2C2680/core-reader",
+      "title": "Suárez-Padilla et al., The Phoenician diaspora in the westernmost Mediterranean (Antiquity, 2021)",
+      "locator": "Introduction; section “Huelva (Spain)”; Discussion"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Huelva",
+      "title": "Wikipedia (en): Huelva",
+      "locator": "History, on the first settlement"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:phoenicians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "-0859-05",
+          "at": [35.19, 33.27],
+          "place": "Tyros",
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/product/B361A50780BF2606D085C3601A2C2680/core-reader",
+              "title": "Suárez-Padilla et al., The Phoenician diaspora in the westernmost Mediterranean (Antiquity, 2021)",
+              "locator": "Introduction; section “Huelva (Spain)”; Discussion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-0859-05-20",
+          "at": [32.5, 34.4],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-06-10",
+          "at": [25.0, 34.3],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-07-01",
+          "at": [15.5, 35.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-07-15",
+          "at": [10.6, 37.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-08-05",
+          "at": [0.5, 37.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-08-20",
+          "at": [-5.4, 35.97],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-0859-09",
+          "at": [-6.95, 37.2],
+          "place": "Huelva",
+          "sources": [
+            {
+              "url": "https://www.cambridge.org/core/product/B361A50780BF2606D085C3601A2C2680/core-reader",
+              "title": "Suárez-Padilla et al., The Phoenician diaspora in the westernmost Mediterranean (Antiquity, 2021)",
+              "locator": "Introduction; section “Huelva (Spain)”; Discussion"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:phoenicians-at-huelva"
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:thusnelda-captured",
+  "kind": "event.war",
+  "title": {
+    "de": "Thusnelda fällt in römische Hand",
+    "en": "Thusnelda falls into Roman hands"
+  },
+  "summary": {
+    "de": "Die Frau des Arminius ist schwanger, als ihr eigener Vater sie den Römern überlässt. Ihr Sohn wird in Gefangenschaft geboren.",
+    "en": "The wife of Arminius is pregnant when her own father leaves her to the Romans. Her son is born in captivity."
+  },
+  "time": "0015",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_1",
+      "title": "Tacitus, Annals, book 1 (Wikisource)",
+      "locator": "1.55 to 1.59"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_2",
+      "title": "Tacitus, Annals, book 2 (Wikisource)",
+      "locator": "2.41 and 2.88"
+    },
+    {
+      "url": "https://topostext.org/work/144",
+      "title": "Strabo, Geography (ToposText)",
+      "locator": "7.1.4"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thusnelda",
+      "title": "Wikipedia (en): Thusnelda",
+      "locator": "Biography"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [9.37, 52.1],
+      "name": {
+        "de": "Land der Cherusker an der Weser (ungefähr)",
+        "en": "Land of the Cherusci on the Weser (approximate)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "person:thusnelda",
+        "role": "victim"
+      },
+      {
+        "actor": "person:arminius",
+        "role": "participant"
+      },
+      {
+        "actor": "people:cherusci",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "perpetrator"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Sie weint nicht und bittet um nichts, schreibt Tacitus, sie presst nur die Hände fest an die Brust. Ihr Mann Arminius hat sechs Jahre zuvor drei Legionen vernichtet. Ihr Vater Segestes aber hält zu Rom. Als die eigenen Leute ihn belagern, ruft er den Feldherrn Germanicus. Die Römer befreien ihn und nehmen auch seine Tochter mit. Arminius höhnt laut Tacitus, ein ganzes Heer habe eine einzige schwache Frau entführt. Am 26. Mai 17 führt man Thusnelda mit ihrem kleinen Sohn im Triumphzug durch Rom. Segestes schaut als Ehrengast zu. Arminius wird später von Verwandten getötet. Wie Thusneldas Leben endet, ist nicht überliefert.",
+        "en": "She does not weep and asks for nothing, writes Tacitus; she only clasps her hands tightly to her breast. Six years earlier her husband Arminius destroyed three legions. But her father Segestes sides with Rome. When his own people besiege him, he calls the general Germanicus. The Romans free him and take his daughter with them too. According to Tacitus, Arminius scoffs that a whole army has carried off one weak woman. On 26 May 17 Thusnelda is led through Rome in the triumph with her little son. Segestes watches as a guest of honour. Arminius is later killed by relatives. How Thusnelda’s life ends is not recorded."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Carl Theodor von Piloty Thusnelda im Triumphzug des Germanicus.jpg",
+        "caption": {
+          "de": "Thusnelda mit ihrem Sohn im Triumphzug des Germanicus, Gemälde von Karl von Piloty, 1873",
+          "en": "Thusnelda with her son in the triumph of Germanicus, painting by Karl von Piloty, 1873"
+        },
+        "credit": "Karl von Piloty, Bayerische Staatsgemäldesammlungen",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

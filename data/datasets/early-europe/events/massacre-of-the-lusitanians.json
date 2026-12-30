@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:massacre-of-the-lusitanians",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Galba lockt die Lusitaner in die Falle",
+    "en": "Galba lures the Lusitanians into a trap"
+  },
+  "summary": {
+    "de": "Ein römischer Statthalter verspricht armen Menschen Land. Dann lässt er sie entwaffnen und töten.",
+    "en": "A Roman governor promises land to poor people. Then he has them disarmed and killed."
+  },
+  "time": "-0149",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-12/",
+      "title": "Appian, The Spanish Wars (Livius.org)",
+      "locator": "6.59–6.60"
+    },
+    {
+      "url": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-13/",
+      "title": "Appian, The Spanish Wars (Livius.org)",
+      "locator": "6.61–6.62"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Servius_Sulpicius_Galba_(consul_144_BC)",
+      "title": "Wikipedia (en): Servius Sulpicius Galba (consul 144 BC)",
+      "locator": "“Hispania”"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-7.2181, 38.7689],
+      "name": {
+        "de": "Lusitanien (genauer Ort unbekannt)",
+        "en": "Lusitania (exact place unknown)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:lusitanians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "person:viriathus",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Die Lusitaner leben im Westen Iberiens. Ihre Gesandten bitten den Statthalter Galba um Frieden. Er sagt, nur die Armut habe sie zum Krieg getrieben, und verspricht ihnen gutes Land. Sie verlassen ihre Häuser und warten in drei Gruppen auf drei Ebenen. Als Freunde sollen sie die Waffen ablegen. Dann lässt Galba einen Graben um sie ziehen und schickt Soldaten hinein. So stirbt eine Gruppe nach der anderen. Appian nennt das eines Römers unwürdig. In Rom wird Galba angeklagt, zeigt dem Volk seine Kinder und wird freigesprochen. Einer der wenigen Entkommenen, Viriathus, führt bald einen jahrelangen Krieg gegen Rom.",
+        "en": "The Lusitanians live in the west of Iberia. Their envoys ask the governor Galba for peace. He says only poverty has driven them to war and promises them good land. They leave their homes and wait in three groups on three plains. As friends they are to lay down their weapons. Then Galba has a ditch dug around them and sends in soldiers. In this way one group after another dies. Appian calls this unworthy of a Roman. In Rome Galba is put on trial, shows his children to the people and is acquitted. One of the few who escape, Viriathus, soon leads a war against Rome that lasts for years."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Juramento de Viriato (c. 1798-9) - Vieira Portuense (FRESS, Inv. 1357).png",
+        "caption": {
+          "de": "Der Schwur des Viriathus, Gemälde von Vieira Portuense, um 1798 oder 1799",
+          "en": "The Oath of Viriathus, painting by Vieira Portuense, about 1798 or 1799"
+        },
+        "credit": "Vieira Portuense",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

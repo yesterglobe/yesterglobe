@@ -1,0 +1,74 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:eburones",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Caesar will die Eburonen auslöschen",
+    "en": "Caesar sets out to erase the Eburones"
+  },
+  "summary": {
+    "de": "Ambiorix hat eine römische Legion vernichtet. Dafür soll sein ganzes Volk verschwinden, schreibt Caesar.",
+    "en": "Ambiorix has destroyed a Roman legion. For this his whole people is to disappear, writes Caesar."
+  },
+  "time": "-0052",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/10657/pg10657.txt",
+      "title": "Caesar, De Bello Gallico and Other Commentaries (Project Gutenberg)",
+      "locator": "Gallic War 5.26–5.37 and 6.31–6.43"
+    },
+    {
+      "url": "https://www.livius.org/articles/people/eburones/",
+      "title": "Livius: Eburones",
+      "locator": "Main article"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Eburones",
+      "title": "Wikipedia (en): Eburones",
+      "locator": "Introduction; Genocide (53–51 BC)"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [5.9, 50.9],
+      "name": {
+        "de": "Land der Eburonen zwischen Maas und Rhein",
+        "en": "Land of the Eburones between Meuse and Rhine"
+      }
+    },
+    "parties": [
+      {
+        "actor": "state:roman-republic",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:eburones",
+        "role": "victim"
+      },
+      {
+        "actor": "person:ambiorix",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Winter zuvor lockte Ambiorix, König der Eburonen, eine Legion aus ihrem Lager und vernichtete sie. Jetzt lädt Caesar alle Nachbarn ein, das Land zwischen Maas und Rhein zu plündern. Sein Ziel schreibt er offen auf: Stamm und Name dieses Volkes sollen ausgelöscht werden. Alle Dörfer brennen. Soldaten und Tiere verbrauchen das Korn. Wer sich im Wald und im Moor versteckt, wird verhungern, erwartet Caesar. Der alte König Catuvolcus nimmt sich mit dem Gift der Eibe das Leben. Ambiorix entkommt mit vier Reitern. Danach leben in dem Gebiet wohl deutlich weniger Menschen, darauf deuten Siedlungsfunde. Überlebende gehen wohl in anderen Völkern auf.",
+        "en": "The winter before, King Ambiorix of the Eburones lured a legion out of its camp and destroyed it. Now Caesar invites all the neighbours to plunder the land between Meuse and Rhine. He writes down his aim openly: the race and name of this people are to be wiped out. All the villages burn. Soldiers and animals use up the grain. Whoever hides in forest and bog will starve, Caesar expects. The old king Catuvolcus takes his own life with the poison of the yew. Ambiorix escapes with four horsemen. Afterwards considerably fewer people probably live in the area, as finds of settlements suggest. Survivors probably merge into other peoples."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Keltische stammen Eburonen gouden stater.jpg",
+        "caption": {
+          "de": "Vorder- und Rückseite einer Goldmünze der Eburonen, rechts ein Pferd",
+          "en": "Front and back of a gold coin of the Eburones, on the right a horse"
+        },
+        "credit": "Numisantica",
+        "license": "CC BY-SA 3.0 NL"
+      }
+    ]
+  }
+}

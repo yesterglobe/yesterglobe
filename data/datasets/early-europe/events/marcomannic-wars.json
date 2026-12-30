@@ -1,0 +1,98 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:marcomannic-wars",
+  "kind": "event.war",
+  "title": {
+    "de": "Rom kämpft an der Donau gegen Markomannen und Quaden",
+    "en": "Rome fights Marcomanni and Quadi on the Danube"
+  },
+  "summary": {
+    "de": "Krieger dringen bis Italien vor. Der Kaiser führt jahrelang Krieg, und Zehntausende Verschleppte warten auf ihre Rückkehr.",
+    "en": "Warriors push as far as Italy. The emperor wages war for years, and tens of thousands of abducted people wait to return."
+  },
+  "time": {
+    "start": "0166",
+    "end": "0180"
+  },
+  "salience": 4,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q933963",
+    "wikipedia": {
+      "de": "Markomannenkriege",
+      "en": "Marcomannic Wars"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://gutenberg.org/cache/epub/10890/pg10890-images.html",
+      "title": "Cassius Dio, Roman History, volume 5 (Project Gutenberg)",
+      "locator": "Book 71, chapters 3, 11, 13 and 16"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marcomannic_Wars",
+      "title": "Wikipedia (en): Marcomannic Wars",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Carnuntum",
+      "title": "Wikipedia (en): Carnuntum",
+      "locator": "History"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [16.861, 48.113],
+      "name": {
+        "de": "Carnuntum an der Donau",
+        "en": "Carnuntum on the Danube"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:marcomanni",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:quadi",
+        "role": "attacker"
+      },
+      {
+        "actor": "people:sarmatians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Markomannen und Quaden überqueren die Donau und belagern Aquileia in Italien. Unter den Toten finden die Römer auch Frauen in Rüstung, berichtet Cassius Dio. Kaiser Marc Aurel zieht an die Grenze und lebt drei Jahre in Carnuntum. Dort schreibt er Gedanken über ein gutes Leben, während der Krieg weitergeht. Für den Frieden geben die Quaden laut Dio zuerst 13.000 Gefangene und Überläufer zurück, die sarmatischen Jazygen später 100.000. Viele andere sind da schon verkauft oder tot. Dio schreibt auch, der Kaiser habe die Jazygen ganz auslöschen wollen. 180 stirbt er. Sein Sohn schließt Frieden, doch die Ruhe an der Grenze ist vorbei.",
+        "en": "Marcomanni and Quadi cross the Danube and besiege Aquileia in Italy. Among the dead the Romans also find women in armour, reports Cassius Dio. Emperor Marcus Aurelius goes to the frontier and lives for three years in Carnuntum. There he writes thoughts about a good life while the war goes on. For peace the Quadi first give back 13,000 captives and deserters, according to Dio, and the Sarmatian Iazyges later 100,000. By then many others have been sold or are dead. Dio also writes that the emperor wanted to wipe out the Iazyges completely. In 180 he dies. His son makes peace, but the calm on the frontier is over."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "0 Relief - Monument honoraire de Marc Aurèle - La soumission des germains (1).JPG",
+        "caption": {
+          "de": "Marc Aurel zu Pferd vor Germanen, die sich unterwerfen, römisches Relief, um 176 bis 180",
+          "en": "Marcus Aurelius on horseback before Germanic people who submit, Roman relief, about 176 to 180"
+        },
+        "credit": "Jean-Pol Grandmont",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "image",
+        "commons": "Column of Marcus Aurelius - detail4.jpg",
+        "caption": {
+          "de": "Kampfszene auf der Säule des Marc Aurel in Rom",
+          "en": "Battle scene on the Column of Marcus Aurelius in Rome"
+        },
+        "credit": "Nico Kokkonen",
+        "license": "CC BY 3.0"
+      }
+    ]
+  }
+}

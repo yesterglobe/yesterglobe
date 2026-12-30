@@ -1,0 +1,94 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:batavian-revolt",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Die Bataver erheben sich, Veleda sagt den Sieg voraus",
+    "en": "The Batavians rise and Veleda foretells victory"
+  },
+  "summary": {
+    "de": "Am Niederrhein kämpfen Hilfstruppen gegen Rom, dem sie lange gedient haben. Eine Seherin in einem Turm wird zur mächtigen Frau.",
+    "en": "On the Lower Rhine auxiliaries fight against Rome, which they have long served. A seer in a tower becomes a powerful woman."
+  },
+  "time": {
+    "start": "0069",
+    "end": "0070"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q576364",
+    "wikipedia": {
+      "de": "Bataveraufstand",
+      "en": "Revolt of the Batavi"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_4",
+      "title": "Tacitus, Histories, book 4 (Wikisource)",
+      "locator": "4.14, 4.61 and 4.65"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5",
+      "title": "Tacitus, Histories, book 5 (Wikisource)",
+      "locator": "5.22 and 5.24"
+    },
+    {
+      "url": "https://www.livius.org/articles/person/veleda/",
+      "title": "Livius.org: Veleda",
+      "locator": "Main text"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Revolt_of_the_Batavi",
+      "title": "Wikipedia (en): Revolt of the Batavi",
+      "locator": "Introduction"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Vetera",
+      "title": "Wikipedia (de): Vetera",
+      "locator": "Geographische Lage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [6.47, 51.646],
+      "name": {
+        "de": "Lager Vetera bei Xanten",
+        "en": "Camp of Vetera near Xanten"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:batavi",
+        "role": "attacker"
+      },
+      {
+        "actor": "person:veleda",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rom braucht Soldaten. Bei den Batavern holen die Werber Alte und Kranke, damit die sich freikaufen, und verschleppen Jungen, um sie zu missbrauchen. So berichtet es Tacitus. Civilis, selbst Offizier in römischem Dienst, ruft nachts in einem heiligen Hain zum Aufstand. Die Lager am Rhein fallen, auch Vetera bei Xanten. Veleda aus dem Volk der Brukterer hat den Sieg vorausgesagt. Sie lebt in einem hohen Turm, niemand darf sie sehen. Ein Verwandter trägt Fragen und Antworten hin und her. Die Aufständischen schleppen für sie sogar ein erobertes Schiff die Lippe hinauf. Im Jahr 70 siegt Rom doch. Einige Jahre später ist auch Veleda in römischer Hand.",
+        "en": "Rome needs soldiers. Among the Batavians the recruiters take the old and the sick so that they buy themselves free, and drag off boys to abuse them. This is what Tacitus reports. Civilis, himself an officer in Roman service, calls for revolt at night in a sacred grove. The camps on the Rhine fall, Vetera near Xanten too. Veleda of the Bructeri people has foretold the victory. She lives in a high tower, nobody may see her. A relative carries questions and answers back and forth. The rebels even tow a captured ship up the river Lippe for her. In the year 70 Rome wins after all. Some years later Veleda is in Roman hands too."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "The Conspiracy of Claudius Civilis by Rembrandt van Rijn.jpg",
+        "caption": {
+          "de": "Die Verschwörung des Civilis, Gemälde von Rembrandt, 1661 bis 1662",
+          "en": "The conspiracy of Civilis, painting by Rembrandt, 1661 to 1662"
+        },
+        "credit": "Rembrandt",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

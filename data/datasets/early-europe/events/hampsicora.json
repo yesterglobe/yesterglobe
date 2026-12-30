@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:hampsicora",
+  "kind": "event.politics.uprising",
+  "title": {
+    "de": "Sardinien erhebt sich gegen Rom",
+    "en": "Sardinia rises against Rome"
+  },
+  "summary": {
+    "de": "Hohe Abgaben treiben die Sarden in den Aufstand. Ihr Anführer Hampsicora verliert die Schlacht und seinen Sohn.",
+    "en": "Heavy taxes drive the Sardinians to revolt. Their leader Hampsicora loses the battle and his son."
+  },
+  "time": "-0214",
+  "salience": 2,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23",
+      "title": "Livy, From the Founding of the City, Book 23 (Wikisource)",
+      "locator": "23.32 and 23.40–23.41"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hampsicora",
+      "title": "Wikipedia (en): Hampsicora",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.5081, 40.0933],
+      "name": {
+        "de": "Cornus auf Sardinien",
+        "en": "Cornus in Sardinia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:sardinians",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:carthage",
+        "role": "participant"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Rom presst Geld und Getreide aus der Insel. Während Hannibal in Italien Krieg führt, wagen die Sarden den Aufstand. Hampsicora, ein reicher Landbesitzer, bittet Karthago um Hilfe und sucht Kämpfer bei anderen Stämmen der Insel. Während er fort ist, greift sein junger Sohn Hostus zu früh an und verliert. Endlich kommt ein Heer aus Karthago. In der entscheidenden Schlacht sterben laut Livius 12.000 Menschen auf ihrer Seite, auch Hostus. Als der Vater davon erfährt, nimmt er sich in der Nacht das Leben. Die Stadt Cornus fällt nach wenigen Tagen. Die Orte der Aufständischen müssen Geiseln, Geld und Getreide abgeben.",
+        "en": "Rome squeezes money and grain out of the island. While Hannibal wages war in Italy, the Sardinians dare to rise. Hampsicora, a rich landowner, asks Carthage for help and looks for fighters among other tribes of the island. While he is away, his young son Hostus attacks too soon and loses. At last an army comes from Carthage. In the decisive battle 12,000 people die on their side, according to Livy, Hostus among them. When his father hears of it, he takes his own life in the night. The town of Cornus falls after a few days. The rebel towns must hand over hostages, money and grain."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Campu de corra (Cornus), Cuglieri (OR).jpg",
+        "caption": {
+          "de": "Landschaft bei Cornus auf Sardinien, nahe dem Ort der Schlacht, 2005",
+          "en": "Landscape near Cornus in Sardinia, close to the site of the battle, 2005"
+        },
+        "credit": "Wikimedia Commons",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

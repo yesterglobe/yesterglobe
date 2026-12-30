@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:yamnaya-to-the-danube",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Jamnaja ziehen nach Westen",
+    "en": "The Yamnaya move west"
+  },
+  "summary": {
+    "de": "Hirten mit Rindern, Schafen und Wagen ziehen über Generationen vom unteren Dnipro bis nach Bulgarien und Ungarn.",
+    "en": "Herders with cattle, sheep and wagons move over generations from the lower Dnipro to Bulgaria and Hungary."
+  },
+  "time": {
+    "start": "-3099~",
+    "end": "-2899~"
+  },
+  "salience": 3,
+  "confidence": "approximate",
+  "sources": [
+    {
+      "url": "https://www.helsinki.fi/en/news/culture/worlds-first-horse-riders",
+      "title": "University of Helsinki: The World’s First Horse Riders",
+      "locator": "Whole article"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yamnaya_culture",
+      "title": "Wikipedia (en): Yamnaya culture",
+      "locator": "Introduction and “Characteristics”"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:yamnaya",
+      "means": "person",
+      "path": [
+        {
+          "t": "-3099",
+          "at": [35.2, 47.4],
+          "place": "Steppe am unteren Dnipro",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yamnaya_culture",
+              "title": "Wikipedia (en): Yamnaya culture",
+              "locator": "Introduction and “Characteristics”"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-3049",
+          "at": [31.0, 47.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-3019",
+          "at": [28.6, 45.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-2999",
+          "at": [26.64, 42.14],
+          "place": "Malomirowo",
+          "sources": [
+            {
+              "url": "https://www.livescience.com/worlds-1st-horseback-riders-swept-across-europe-roughly-5000-years-ago",
+              "title": "Live Science: World’s 1st horseback riders swept across Europe roughly 5,000 years ago",
+              "locator": "Pictures and captions of the grave at Malomirovo"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        },
+        {
+          "t": "-2959",
+          "at": [23.6, 43.9],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-2929",
+          "at": [21.2, 44.7],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "-2899",
+          "at": [21.0, 47.0],
+          "place": "Ungarische Tiefebene",
+          "sources": [
+            {
+              "url": "https://www.helsinki.fi/en/news/culture/worlds-first-horse-riders",
+              "title": "University of Helsinki: The World’s First Horse Riders",
+              "locator": "Whole article"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Das Jahr ist nur ungefähr bekannt.",
+            "en": "The year is known only roughly."
+          }
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "europe:yamnaya-move-west"
+      }
+    ]
+  }
+}

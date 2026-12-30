@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:battle-of-strasbourg",
+  "kind": "event.battle",
+  "title": {
+    "de": "Julian besiegt die Alamannen bei Straßburg",
+    "en": "Julian defeats the Alamanni at Strasbourg"
+  },
+  "summary": {
+    "de": "Sieben Könige stehen am Rhein gegen ein kleineres römisches Heer. Am Abend ist der Fluss voller Ertrinkender.",
+    "en": "Seven kings stand on the Rhine against a smaller Roman army. In the evening the river is full of drowning men."
+  },
+  "time": "0357",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q1367199",
+    "wikipedia": {
+      "de": "Schlacht von Argentoratum",
+      "en": "Battle of Strasbourg"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/28587.html.images",
+      "title": "Ammianus Marcellinus, Roman History (Project Gutenberg, translation by C. D. Yonge)",
+      "locator": "Book 16, chapter 12; book 17, chapter 10"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Strasbourg",
+      "title": "Wikipedia (en): Battle of Strasbourg",
+      "locator": "Introduction"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [7.752, 48.574],
+      "name": {
+        "de": "Argentoratum (Straßburg)",
+        "en": "Argentoratum (Strasbourg)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:alamanni",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:roman-empire",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "König Chnodomar sitzt auf einem hohen Pferd, der Helm leuchtet wie Feuer. Seine Fußsoldaten rufen, die Fürsten sollen absteigen und mit ihnen kämpfen, statt davonzureiten. Er springt sofort herunter. Gegenüber steht Julian mit 13.000 Mann. So schildert es Ammianus, ein Bewunderer Julians. Am Ende zählen die Römer 243 eigene Tote und 6.000 tote Alamannen, viele weitere reißt der Rhein fort. Chnodomar wird gefangen genommen und stirbt später in Rom. Im Jahr darauf verbrennen Julians Truppen Dörfer jenseits des Rheins, verschleppen die Bewohner und töten alle, die sich wehren. So erzwingt er, dass die Könige verschleppte Menschen aus Gallien herausgeben.",
+        "en": "King Chnodomar sits on a tall horse, his helmet blazing like fire. His foot soldiers shout that the princes should dismount and fight beside them instead of riding away. He jumps down at once. Opposite stands Julian with 13,000 men. This is how Ammianus tells it, an admirer of Julian. In the end the Romans count 243 dead of their own and 6,000 dead Alamanni, many more are swept away by the Rhine. Chnodomar is captured and later dies in Rome. In the following year Julian’s troops burn villages beyond the Rhine, carry off the people and kill all who resist. In this way he forces the kings to give back people abducted from Gaul."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Juliancng10700866.jpg",
+        "caption": {
+          "de": "Goldmünze Julians: Ein Soldat trägt ein Siegeszeichen und zerrt einen Gefesselten mit sich, 360 bis 363",
+          "en": "Gold coin of Julian: a soldier carries a sign of victory and drags along a bound captive, 360 to 363"
+        },
+        "credit": "Classical Numismatic Group",
+        "license": "CC BY-SA 2.5"
+      }
+    ]
+  }
+}

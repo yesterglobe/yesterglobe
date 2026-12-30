@@ -1,0 +1,72 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "europe:vercellae",
+  "kind": "event.battle",
+  "title": {
+    "de": "Rom vernichtet die Kimbern bei Vercellae",
+    "en": "Rome destroys the Cimbri at Vercellae"
+  },
+  "summary": {
+    "de": "Ein ganzes Volk ist mit Wagen und Kindern unterwegs und sucht Land. In Norditalien endet der Zug in Tod und Sklaverei.",
+    "en": "A whole people is on the move with wagons and children, looking for land. In northern Italy the march ends in death and slavery."
+  },
+  "time": "-0100-07-30",
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q846491",
+    "wikipedia": {
+      "de": "Schlacht von Vercellae",
+      "en": "Battle of Vercellae"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/ebooks/674.html.images",
+      "title": "Plutarch, Life of Caius Marius (Project Gutenberg, translation revised by A. H. Clough)",
+      "locator": "Caius Marius, the battle on the plain near Vercellae (chapters 25 to 27)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Vercellae",
+      "title": "Wikipedia (en): Battle of Vercellae",
+      "locator": "Introduction and Aftermath"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [8.417, 45.317],
+      "name": {
+        "de": "Vercellae (Vercelli)",
+        "en": "Vercellae (Vercelli)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:cimbri",
+        "role": "attacker"
+      },
+      {
+        "actor": "state:roman-republic",
+        "role": "defender"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Mit den Kriegern ziehen Frauen, Kinder und Vieh. Die Kimbern haben mehrere römische Heere geschlagen, nun stehen sie in der Ebene bei Vercellae. Marius und Catulus führen nach Plutarch 52.300 Mann gegen sie und siegen. Dann beschreibt Plutarch die Wagenburg: Frauen in schwarzen Kleidern töten die Fliehenden, ihre Kinder und sich selbst. Mehr als 60.000 Menschen werden gefangen und versklavt, doppelt so viele sollen tot sein. Prüfen können wir das nicht. Plutarch stützt sich auf Berichte der Sieger, darunter den von Sulla, der dabei war. Von den Kimbern selbst ist kein Wort überliefert. In Rom feiert man Marius als dritten Gründer der Stadt.",
+        "en": "With the warriors come women, children and cattle. The Cimbri have beaten several Roman armies, and now they stand on the plain near Vercellae. According to Plutarch, Marius and Catulus lead 52,300 men against them and win. Then Plutarch describes the camp of wagons: women in black clothes kill those who flee, their children and themselves. More than 60,000 people are captured and enslaved, twice as many are said to be dead. We cannot check this. Plutarch relies on reports of the victors, among them that of Sulla, who was there. From the Cimbri themselves not a word has come down to us. In Rome Marius is celebrated as the third founder of the city."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Tiepolo Vercellae.jpg",
+        "caption": {
+          "de": "Die Schlacht bei Vercellae, Gemälde von Giovanni Battista Tiepolo, 1725 bis 1729",
+          "en": "The Battle of Vercellae, painting by Giovanni Battista Tiepolo, 1725 to 1729"
+        },
+        "credit": "Giovanni Battista Tiepolo, Metropolitan Museum of Art",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
