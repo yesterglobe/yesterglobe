@@ -4,9 +4,6 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Gaps between the topics**: every continent now has its history from the beginning until today. Early Europe still
-      lacks some well-known places and things: Avebury, Carnac, the Mold cape, La Tène, Manching and the
-      cauldron of Gundestrup
 - [ ] **Borders of early Europe**: the source of the borders knows Etruscans, Rome, Carthage, Scythians and Thracians, but not
       the Gauls, the Dacians, the Samnites or the peoples of Spain. Their land stays empty until Rome takes it
 - [ ] **Islands of the other oceans on the map**: every island group of the Pacific has its holders by day since
@@ -26,7 +23,7 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
       studied history has read them
 - [ ] **Better sources for 1940**: 63 of the 220 places on the front in the west rest on one source, ten of them on a private
       chronicle. Seven events have no picture
-- [ ] **Better sources for our own events**: since December 2026 all 4,580 name at least one source besides Wikipedia.
+- [ ] **Better sources for our own events**: since December 2026 all 4,586 name at least one source besides Wikipedia.
       Single details still rest on Wikipedia alone, and some notes compare its editions instead of citing research.
       On Rome the ancient authors are cited, modern research only here and there
 
