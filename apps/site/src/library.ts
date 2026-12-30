@@ -10,6 +10,7 @@ import {
   type SceneFile,
 } from '@atlas/format';
 import { type AtlasStore, type Borders, openBorders } from '@atlas/store';
+import { drawEruption } from './eruption.ts';
 import { drawFire } from './fire.ts';
 import { Cartographer } from './map.ts';
 import { Memory } from './memory.ts';
@@ -110,24 +111,31 @@ export class Library {
     };
   }
 
-  /** The city of an outbreak or a fire, at its end if no day is given. Null if a record has none. */
+  /**
+   * The town of an outbreak, a fire or an eruption, at its end if no day is given. Without a view it
+   * shows as much of it as makes sense. Null if a record has none.
+   */
   quarter(
     key: string,
     record: RecordDetail['record'],
-    view: QuarterView,
+    view: QuarterView | null,
     t: Instant | null,
     locale: Locale,
     label: string,
-  ): { draw: () => string; note: string; what: 'outbreak' | 'fire' } | null {
+  ): { draw: () => string; note: string; what: 'outbreak' | 'fire' | 'eruption' } | null {
     const scene = Scene.safeParse(record.components['x-scene']).data;
     const id = `scene-${record.id.replace(':', '-')}`;
-    const told = scene?.outbreak ?? scene?.fire;
+    const told = scene?.outbreak ?? scene?.fire ?? scene?.eruption;
     if (!told || !this.#asset(id)) return null;
     const draw = this.#keep(key, () => {
       const file = this.#read(id) as SceneFile;
-      return (file.fire ? drawFire : drawQuarter)(file, view, t ?? file.end, locale, label);
+      const moment = t ?? file.end;
+      if (file.eruption) return drawEruption(file, view, moment, locale, label);
+      const around = view ?? { centre: record.components.place?.at ?? [0, 0], reach: 0.42 };
+      return (file.fire ? drawFire : drawQuarter)(file, around, moment, locale, label);
     });
-    return { draw, note: tr(told.note, locale), what: scene?.fire ? 'fire' : 'outbreak' };
+    const what = scene?.eruption ? 'eruption' : scene?.fire ? 'fire' : 'outbreak';
+    return { draw, note: tr(told.note, locale), what };
   }
 
   /** The most specific picture there is for a page. */

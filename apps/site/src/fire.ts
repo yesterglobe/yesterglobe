@@ -2,7 +2,7 @@ import { type Instant, type Locale, monthName, toCivil } from '@atlas/chronology
 import type { SceneFile } from '@atlas/format';
 import { UNIT } from './map.ts';
 import { escapeHtml } from './markdown.ts';
-import { HEIGHT, Names, type QuarterView, sheetOf, WIDTH } from './quarter.ts';
+import { HEIGHT, KEY, keyRow, namesBelow, type QuarterView, sheetOf, WIDTH } from './quarter.ts';
 
 /** A city after a fire, for pages: every day on which it burned has a colour of its own. */
 export const FIRE_STYLE = `
@@ -68,15 +68,13 @@ export function drawFire(
       : `${number} ${monthName(month, locale)}`;
   };
   const key = days.map((day, i) => {
-    const y = HEIGHT - 20 - (days.length - 1 - i) * 21;
-    return `<rect class="burnt" style="--day:${DAYS[day]}" x="180" y="${(y - 7) * UNIT}" width="140" height="140"/><text class="key" x="400" y="${y * UNIT}">${date(day)}</text>`;
+    const y = keyRow(i, days.length);
+    return `<rect class="burnt" style="--day:${DAYS[day]}" x="${(KEY - 20) * UNIT}" y="${(y - 7) * UNIT}" width="140" height="140"/><text class="key" x="${KEY * UNIT}" y="${y * UNIT}">${date(day)}</text>`;
   });
-  const names = new Names();
   const known = places
     .filter(({ text }) => text)
     .map((p) => ({ name: p.name[locale] ?? p.name.en, at: place(p.at) }))
     .filter(({ at }) => seen(at, 12));
-  const written = known.map(({ name, at: [x, y] }) => names.put(name, [x, y + 15], 0, 12.5, ''));
   return [
     `<svg class="map quarter fire" viewBox="0 0 ${WIDTH * UNIT} ${HEIGHT * UNIT}" width="${WIDTH}" height="${HEIGHT}" role="img" aria-label="${escapeHtml(label)}">`,
     `<rect class="road" width="${WIDTH * UNIT}" height="${HEIGHT * UNIT}"/>`,
@@ -92,7 +90,7 @@ export function drawFire(
       const [x, y] = large(at);
       return `<circle class="place" cx="${x}" cy="${y}" r="42"/>`;
     }),
-    `<g class="names" aria-hidden="true">${written.join('')}${key.join('')}</g>`,
+    `<g class="names" aria-hidden="true">${namesBelow(known, days.map(date))}${key.join('')}</g>`,
     '</svg>',
   ].join('');
 }

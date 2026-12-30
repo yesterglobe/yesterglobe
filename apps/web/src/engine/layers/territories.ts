@@ -71,6 +71,7 @@ const COMPOSITE = `
   uniform vec2 u_pixel;
   uniform vec3 u_ink;
   uniform float u_fill;
+  uniform float u_there;
   float other(vec4 a, vec4 b) {
     return clamp(length(a.rgb - b.rgb) * 5.0 + abs(a.a - b.a) * 1.4, 0.0, 1.0);
   }
@@ -92,7 +93,7 @@ const COMPOSITE = `
     vec3 pigment = c.rgb / c.a;
     float strength = u_fill + 0.20 * wide + 0.24 * near;
     vec3 color = mix(pigment, mix(pigment, u_ink, 0.45), line * 0.8);
-    float alpha = c.a * mix(strength, 0.92, line * 0.8);
+    float alpha = c.a * mix(strength, 0.92, line * 0.8) * u_there;
     o_color = vec4(color * alpha, alpha);
   }`;
 
@@ -128,6 +129,8 @@ export class TerritoryLayer implements Layer {
   visible = true;
   ink: Rgb = [1, 1, 1];
   fill = 0.4;
+  /** Less than 1 where somebody looks from so close by that its borders are only rough lines. */
+  there = 1;
   active: ActiveRow[] = [];
   onChange: () => void = () => {};
   /** Lets a front repaint occupied land before borders are found. */
@@ -405,13 +408,15 @@ export class TerritoryLayer implements Layer {
   render(gl: Gl, _args: CustomRenderMethodInput, { ratio }: Frame): void {
     const { width, height, colors } = this.#states ?? {};
     if (!this.visible || !this.#composite || !this.#lands || !width || !height) return;
+    if (this.there <= 0) return;
     flat(gl);
     this.#composite
       .use()
       .texture('u_picture', 0, gl.TEXTURE_2D, colors?.[0] ?? null)
       .float('u_pixel', ratio / width, ratio / height)
       .float('u_ink', ...this.ink)
-      .float('u_fill', this.fill);
+      .float('u_fill', this.fill)
+      .float('u_there', this.there);
     gl.bindVertexArray(null);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     if (this.#counts[1] === 0) return;

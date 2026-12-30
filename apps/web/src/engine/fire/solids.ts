@@ -1,7 +1,7 @@
 import type { FireFile, LonLat, SceneFile } from '@atlas/format';
 
 type Point = [number, number];
-type Corner = [x: number, y: number, z: number];
+export type Corner = [x: number, y: number, z: number];
 
 /** What a face is made of decides its colour, and what the fire leaves of it. */
 export const STONE = 0;
@@ -15,7 +15,7 @@ const DECK = 4.2;
 const PIERS = 19;
 
 /** Collects faces as triangles with everything a shader needs to know about them. */
-class Mesh {
+export class Mesh {
   readonly data: number[] = [];
 
   face(corners: Corner[], material: number, hour: number, luck: number): void {
@@ -33,7 +33,7 @@ class Mesh {
 }
 
 /** A piece of a building in its own directions: along it, across it and up. */
-class Piece {
+export class Piece {
   readonly #mesh: Mesh;
   readonly #at: Point;
   readonly #along: Point;
@@ -120,6 +120,28 @@ class Piece {
       ],
       STONE,
     );
+  }
+
+  /** Faces from one line to another above or beside it. */
+  strip(a: readonly Point[], z0: number, b: readonly Point[], z1: number, material: number): void {
+    for (const [i, [s, t]] of a.entries()) {
+      const [next, over, side] = [a[i + 1], b[i], b[i + 1]];
+      if (!next || !over || !side) continue;
+      this.#face(
+        [
+          [s, t, z0],
+          [...next, z0],
+          [...side, z1],
+          [...over, z1],
+        ],
+        material,
+      );
+    }
+  }
+  /** The same all around. */
+  ring(a: readonly Point[], z0: number, b: readonly Point[], z1: number, material: number): void {
+    const closed = (line: readonly Point[]) => [...line, ...line.slice(0, 1)];
+    this.strip(closed(a), z0, closed(b), z1, material);
   }
 
   tower(s: number, t: number, side: number, z: number): void {

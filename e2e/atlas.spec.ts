@@ -534,6 +534,27 @@ test('the fire of London burns by the calendar of its time', async ({ page }) =>
   expect(problems).toEqual([]);
 });
 
+test('Pompeii disappears hour by hour, and each light is a person', async ({ page }) => {
+  await open(
+    page,
+    `#t=${encodeURIComponent('0079-08-24T17:00+00:58')}&s=9&at=40.7505,14.4885,15.4`,
+  );
+  const eruption = page.getByRole('region', { name: 'Der Ausbruch' });
+  await expect(eruption).toBeVisible({ timeout: 90_000 });
+  await expect(page.locator('.date')).toContainText('Ortszeit');
+  await expect(eruption).toContainText('0,8 m');
+  // A place takes the map along, an hour the clock.
+  await eruption.getByRole('button', { name: /Garten der Flüchtlinge/ }).click();
+  await expect(eruption).toContainText('13 Menschen');
+  await eruption.getByRole('button', { name: /Die tödliche Glutwolke/ }).click();
+  await expect(page.locator('.date')).toContainText('07:30');
+  await expect(eruption).toContainText('Die Wolke ist zusammengefallen');
+  const finds = eruption.getByRole('button', { name: 'Wo Menschen gefunden wurden' });
+  await finds.click();
+  await expect(finds).toHaveAttribute('aria-pressed', 'true');
+  expect(problems).toEqual([]);
+});
+
 test('language and projection can be changed', async ({ page }) => {
   await open(page, '#t=1939-09-05&s=40&at=52.00,20.00,3.00');
   await page.getByRole('button', { name: 'English' }).click();
@@ -586,6 +607,7 @@ test.describe('on a phone', () => {
   for (const [story, words] of [
     ['americas:the-way-west', 'Land indigener Völker'],
     ['fire:london-burns', 'Ein Dach je gezähltem Haus'],
+    ['pompeii:the-last-day', 'Ein Licht steht für einen gefundenen Menschen'],
   ] as const)
     test(`the legend does not cover the buttons of ${story}`, async ({ page }) => {
       await open(page, `#story=${story}`);

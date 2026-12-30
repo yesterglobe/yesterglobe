@@ -144,6 +144,12 @@ Or it holds a fire (`engine/fire`). The compiler works out when each piece of gr
 at a moment, and `painter.ts` draws houses, flames, smoke and embers from it. If the scene has a calendar of its own, the
 interface shows it (`Local` in `ui/time.ts`). See [ADR 20](adr/0020-a-fire-between-known-hours.md).
 
+Or it holds an eruption (`engine/eruption`). The compiler divides the blocks into houses and works out when each roof
+gave way (`packages/compiler/src/eruption`). `hours.ts` says how deep the town lies buried at a minute, `painter.ts`
+draws the town from that, and `bay.ts` the mountain with its cloud, as long as the town is too small to be seen. What
+the painters of a fire and of an eruption share is in `engine/near.ts`. See
+[ADR 21](adr/0021-a-town-buried-layer-by-layer.md).
+
 A voyage leaves the map (`engine/voyage`). It has a canvas and a camera of its own, counts in kilometres and is loaded
 with the first record that has `x-voyage`. `director.ts` decides from the time alone where the camera is, `globes.ts`
 draws Earth and Moon, `forms.ts` holds the models of the ships. What lies between the stated points is worked out by
@@ -191,7 +197,8 @@ across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md).
 - `world-events` leans towards what Wikipedia editors in Europe and North America find notable.
 - The scene in Berlin shows the streets and the water of today. The one in Soho shows those of an old map, but how
   high the houses were is assumed. In London in 1666 even the place of each house is, and the way of the fire between
-  about forty places is calculated.
+  about forty places is calculated. In Pompeii all hours are calculated from the layers of pumice and ash, and
+  researchers do not agree on them.
 - Front lines are interpolated. Between two documented places they are an estimate.
 - Everything is loaded for one planet at once. Very dense curated data for many regions will need
   packs per region; the asset list in the manifest is made for that.

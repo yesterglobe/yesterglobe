@@ -44,10 +44,12 @@ export function eventPage(library: Library, entry: Entry, locale: Locale): Page 
 
   if (centre) {
     const src = `${path}/1.svg`;
-    const { fire } = Scene.safeParse(record.components['x-scene']).data ?? {};
+    const { fire, eruption } = Scene.safeParse(record.components['x-scene']).data ?? {};
     // A fire begins somewhere at the edge of what it takes.
-    const view = fire ? { centre: middle(fire.places), reach: 1.3 } : { centre, reach: 0.42 };
-    const [caption, key] = fire ? [t.burnt, t.dayByDay] : [t.houses, t.stroke];
+    const burnt = fire && { centre: middle(fire.places), reach: 1.3 };
+    const view = eruption ? null : (burnt ?? { centre, reach: 0.42 });
+    const caption = eruption ? t.finds : fire ? t.burnt : t.houses;
+    const key = eruption ? t.eachFound : fire ? t.dayByDay : t.stroke;
     const quarter = library.quarter(src, record, view, null, locale, caption);
     if (quarter) {
       maps.set(src, quarter.draw);

@@ -196,6 +196,41 @@ Or it follows a fire through a city:
 To correct the fire, correct one hour. See `great-fire-1666/events/great-fire-of-london.json` and
 [ADR 20](adr/0020-a-fire-between-known-hours.md).
 
+Or it buries a town:
+
+```json
+"x-scene": {
+  "time": { "start": "0079-08-24", "end": "0079-08-28" },
+  "clock": { "minutes": 58, "name": { "en": "local time" } },
+  "ground": "ground.geojson",
+  "eruption": {
+    "mountain": { "name": { "en": "Vesuvius" }, "at": [14.426, 40.821] },
+    "buildings": "buildings.json",
+    "finds": "finds.json",
+    "column": [{ "t": "0079-08-24T20:00+00:58", "km": 27, "sources": [] }],
+    "layers": [{ "name": { "en": "White pumice" }, "what": "white", "depth": 1.35, "sources": [],
+                 "time": { "start": "0079-08-24T13:00+00:58", "end": "0079-08-24T20:00+00:58" } }],
+    "roofs": { "from": 0.4, "to": 0.6, "held": 0.25, "sources": [] },
+    "currents": [{ "id": "deadly-cloud", "name": { "en": "The deadly cloud" }, "at": [14.4876, 40.7537],
+                   "short": { "en": "" }, "text": { "en": "" },
+                   "t": "0079-08-25T07:30+00:58", "minutes": 15, "sources": [] }],
+    "reached": [{ "id": "herculaneum", "name": { "en": "Herculaneum" }, "at": [14.3479, 40.806],
+                  "t": "0079-08-25T01:00+00:58", "sources": [] }]
+  }
+}
+```
+
+- `layers` lie on top of each other, from below to above. Each grows evenly during its time. From them follow how deep
+  the town is buried and when each roof gives way.
+- `currents` are hot clouds that came to the town. With `stopped` one came no farther than `at`. `reached` are places
+  around the mountain. With `short` and `text` they stand in the list too.
+- `finds.json` lists people who were found together: how many, where, and whether in the `pumice` or in the ash of a
+  `current`. Each of them is a light. If a source gives a range, the lower number counts.
+- In the `ground`, `unexcavated` is what nobody has dug up yet. It stays hatched.
+
+To correct the day, correct one layer. See `pompeii-79/events/eruption-of-vesuvius.json` and
+[ADR 21](adr/0021-a-town-buried-layer-by-layer.md).
+
 ### A voyage
 
 The second experiment, `x-voyage`: a way that leads off the map. It lists where a ship was, according to its source, and

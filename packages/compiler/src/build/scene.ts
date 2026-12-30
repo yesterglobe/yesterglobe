@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fromGregorian, type Instant, parseDate, parseSpan, toJulian } from '@atlas/chronology';
 import {
+  Finds,
   FireBuildings,
   GROUND,
   type Ground,
@@ -10,7 +11,9 @@ import {
   OutbreakStreets,
   Scene,
   type SceneFile,
+  TownBuildings,
 } from '@atlas/format';
+import { bury } from '../eruption/index.ts';
 import { kindle } from '../fire/index.ts';
 import type { LoadedRecord } from '../load.ts';
 import { daily, seizures } from '../outbreak/days.ts';
@@ -58,11 +61,20 @@ export async function buildScene({ record, dataset }: LoadedRecord): Promise<Sce
     const { minutes, name } = scene.clock ?? { minutes: 60, name: { de: 'MEZ', en: 'CET' } };
     file.clock = { minutes, name, days: calendar === 'julian' ? daysAhead(file.start) : 0 };
   }
-  const { outbreak, fire } = scene;
+  const { outbreak, fire, eruption } = scene;
   if (fire) {
     const buildings = FireBuildings.parse(await json(fire.buildings));
     file.fire = kindle(fire, buildings, file.ground.features, file.start, calendar);
   }
+  if (eruption)
+    file.eruption = bury(
+      eruption,
+      TownBuildings.parse(await json(eruption.buildings)),
+      Finds.parse(await json(eruption.finds)),
+      file.ground.features,
+      file.start,
+      calendar,
+    );
   if (!outbreak) return file;
   const houses = OutbreakHouses.parse(await json(outbreak.houses));
   const table = OutbreakStreets.parse(await json(outbreak.streets));

@@ -23,6 +23,8 @@ export const GROUND = [
   'water',
   'garden',
   'burnt',
+  'unexcavated',
+  'square',
   'street',
   'strip',
   'inner-wall',
@@ -149,6 +151,82 @@ const fire = z.strictObject({
     .describe('Places with a time in a source. The way of the fire between them is calculated.'),
 });
 
+/** Something that somebody knows about a place, with the words for the list and the map. */
+const story = {
+  id: Slug,
+  name: Text,
+  at: Position,
+  short: Text.describe('A few words for the list.'),
+  text: Text,
+  ...claim,
+};
+
+const eruption = z.strictObject({
+  note: Text.optional().describe('Where the map comes from and what is calculated.'),
+  mountain: z.strictObject({ name: Text, at: Position }).describe('Where it broke out.'),
+  buildings: fileIn('json').describe('Temples and whatever else stood out, see `TownBuildings`.'),
+  finds: fileIn('json').describe('Where people were found, see `Finds`.'),
+  column: z
+    .array(
+      z.strictObject({
+        t: DateText,
+        km: z.number().min(0).describe('Above the sea.'),
+        ...claim,
+      }),
+    )
+    .min(2)
+    .describe('How high the cloud rose. Between two times it is calculated.'),
+  layers: z
+    .array(
+      z.strictObject({
+        name: Text,
+        what: z.enum(['white', 'grey', 'ash']).describe('Light pumice, dark pumice, or fine ash.'),
+        time: Span.describe('While it fell. It grows evenly in between.'),
+        depth: z.number().positive().describe('Metres in the streets of the town, once it lay.'),
+        ...claim,
+      }),
+    )
+    .min(1)
+    .describe('What covers the town, from below to above.'),
+  roofs: z
+    .strictObject({
+      from: z.number().positive(),
+      to: z.number().positive(),
+      held: z.number().min(0).max(1).default(0).describe('The share of roofs that never did.'),
+      ...claim,
+    })
+    .describe('Metres of pumice under which roofs gave way: the weakest and the strongest.'),
+  currents: z
+    .array(
+      z.strictObject({
+        ...story,
+        t: DateText.describe('When it came.'),
+        minutes: z.number().positive().describe('How long it stayed.'),
+        stopped: z
+          .boolean()
+          .default(false)
+          .describe('It came no farther than `at`. Without this it went over the whole town.'),
+      }),
+    )
+    .default([])
+    .describe('Hot clouds of gas and ash that ran down the mountain.'),
+  reached: z
+    .array(
+      z.strictObject({
+        ...story,
+        short: Text.optional().describe('Without words of its own a place is not in the list.'),
+        text: Text.optional(),
+        t: DateText,
+      }),
+    )
+    .default([])
+    .describe('Places around the mountain, and when the first hot cloud came there.'),
+  places: z
+    .array(z.strictObject(story))
+    .default([])
+    .describe('Places of the town that tell something about the day.'),
+});
+
 export const Scene = z.strictObject({
   time: Span.describe(
     'When the place looked like this. If it names a calendar, all dates of the scene are written in it, and visitors read them in it too.',
@@ -202,6 +280,7 @@ export const Scene = z.strictObject({
     .describe('Where people got through, and from what minute on.'),
   outbreak: outbreak.optional().describe('A disease that went from house to house.'),
   fire: fire.optional().describe('A fire that went through a city.'),
+  eruption: eruption.optional().describe('A volcano that buried a town.'),
   closer: z
     .number()
     .min(0)
@@ -237,6 +316,42 @@ export const FireBuildings = z.array(
   }),
 );
 export type FireBuilding = z.infer<typeof FireBuildings>[number];
+
+/** The file `buildings` of an eruption. */
+export const TownBuildings = z.array(
+  z.strictObject({
+    name: Text,
+    at: Position.describe('Its middle.'),
+    what: z
+      .enum(['temple', 'hall', 'court', 'theatre', 'arena'])
+      .describe('A court is an open place with a roofed walk around it.'),
+    facing: z
+      .number()
+      .min(0)
+      .max(360)
+      .describe('Where its front looks, 0 is north. Of an arena, one end of its longer side.'),
+    length: z.number().positive().describe('Metres from front to back.'),
+    width: z.number().positive(),
+    ...claim,
+  }),
+);
+export type TownBuilding = z.infer<typeof TownBuildings>[number];
+
+/** The file `finds` of an eruption: people who were found together. */
+export const Finds = z.array(
+  z.strictObject({
+    id: Slug,
+    name: Text.describe('Of the place.'),
+    at: Position,
+    people: z.int().positive().describe('With a range in the source, the lowest number.'),
+    layer: z
+      .enum(['pumice', 'current', 'unknown'])
+      .describe('Whether they lay in the pumice of the first day or in the ash of the second.'),
+    text: Text.optional(),
+    ...claim,
+  }),
+);
+export type Find = z.infer<typeof Finds>[number];
 
 /** The file `houses` of an outbreak: one entry for every house in which somebody fell ill. */
 export const OutbreakHouses = z.array(
@@ -338,6 +453,51 @@ export interface FireFile {
   wind: { minute: number; from: number; strength: number }[];
 }
 
+export interface EruptionPlace {
+  id: string;
+  name: I18nText;
+  at: LonLat;
+  short: I18nText;
+  text: I18nText;
+}
+
+/** Metres to the east and to the south of `origin`, minutes since the scene began. */
+export interface EruptionFile {
+  /** The middle of the town. */
+  origin: LonLat;
+  mountain: { name: I18nText; at: LonLat };
+  /** Points from the town to the mountain, one metre long. */
+  uphill: [number, number];
+  /** For each house its height, the minute in which its roof gave way or -1, and its corners. Lengths are decimetres. */
+  lots: number[][];
+  buildings: (Omit<TownBuilding, 'at' | 'sources' | 'note' | 'confidence'> & {
+    at: [number, number];
+    minute: number;
+  })[];
+  finds: (Pick<Find, 'id' | 'people' | 'layer'> & {
+    name: I18nText;
+    at: LonLat;
+    text?: I18nText;
+  })[];
+  layers: {
+    name: I18nText;
+    what: 'white' | 'grey' | 'ash';
+    from: number;
+    to: number;
+    depth: number;
+  }[];
+  currents: (EruptionPlace & {
+    minute: number;
+    minutes: number;
+    /** Metres uphill from the middle of the town where it ended, null if it went over it. */
+    stopped: number | null;
+  })[];
+  column: { minute: number; km: number }[];
+  reached: (Pick<EruptionPlace, 'id' | 'name' | 'at'> &
+    Partial<EruptionPlace> & { minute: number })[];
+  places: EruptionPlace[];
+}
+
 /** What clocks and calendars showed at the place of a scene. */
 export interface SceneClock {
   minutes: number;
@@ -355,6 +515,7 @@ export interface SceneFile {
   clock?: SceneClock;
   outbreak?: OutbreakFile;
   fire?: FireFile;
+  eruption?: EruptionFile;
   ground: {
     type: 'FeatureCollection';
     features: {

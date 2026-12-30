@@ -160,11 +160,13 @@ export function check(atlas: Atlas): boolean {
 }
 
 /** Nobody walks through a gate before it opens, and an outbreak has one well to ask about. */
-function ordered({ time, gates, crowds, outbreak, fire }: Scene): string[] {
+function ordered({ time, gates, crowds, outbreak, fire, eruption }: Scene): string[] {
   const problems: string[] = [];
   if (outbreak && outbreak.wells.filter(({ suspect }) => suspect).length !== 1)
     problems.push('x-scene: exactly one well of an outbreak is the suspect');
   if (fire) problems.push(...burning(fire, typeof time === 'string' ? undefined : time.calendar));
+  if (eruption)
+    problems.push(...burying(eruption, typeof time === 'string' ? undefined : time.calendar));
   for (const { name, checked, opened, passed } of gates) {
     const from = parseDate((checked ?? opened).t).earliest;
     if (from > parseDate(opened.t).earliest)
@@ -237,6 +239,44 @@ function requirements(atlas: Atlas, kind: string): string[] {
 }
 
 /** Finds citations at any depth, so that new components are covered without touching this file. */
+/** What fell first lies below, and a cloud of ash cannot come before the mountain breaks out. */
+function burying(
+  { column, layers, roofs, currents, reached, places }: NonNullable<Scene['eruption']>,
+  calendar?: Calendar,
+): string[] {
+  const problems: string[] = [];
+  const at = (t: string) => parseDate(t, calendar).earliest;
+  const rises = (what: string, times: readonly string[]) => {
+    for (const [i, t] of times.entries())
+      if (at(t) < at(times[i - 1] ?? t))
+        problems.push(`x-scene: ${what} goes back in time at ${t}`);
+  };
+  const begins = column[0]?.t;
+  rises(
+    'the column',
+    column.map(({ t }) => t),
+  );
+  rises(
+    'the currents',
+    currents.map(({ t }) => t),
+  );
+  let over = Number.NEGATIVE_INFINITY;
+  for (const { name, time } of layers) {
+    const { start, end } = parseSpan(time);
+    if (start.earliest < over) problems.push(`x-scene: ${name.en} falls before the layer below it`);
+    over = (end ?? start).earliest;
+  }
+  if (roofs.from > roofs.to)
+    problems.push('x-scene: the weakest roof holds more than the strongest');
+  for (const { name, t } of [...currents, ...reached])
+    if (begins && at(t) < at(begins))
+      problems.push(`x-scene: ${name.en} is reached before the mountain breaks out`);
+  const ids = [...currents, ...reached, ...places].map(({ id }) => id);
+  for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i)))
+    problems.push(`x-scene: two places of the eruption are called "${id}"`);
+  return problems;
+}
+
 function citations(value: unknown): CitationInput[] {
   if (Array.isArray(value)) return value.flatMap(citations);
   if (typeof value !== 'object' || value === null) return [];

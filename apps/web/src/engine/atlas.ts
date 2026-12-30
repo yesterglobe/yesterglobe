@@ -2,6 +2,7 @@ import { fromGregorian, type Instant, type Locale, parseSpan } from '@atlas/chro
 import type {
   AssetInfo,
   FrontMeta,
+  LonLat,
   Manifest,
   RecordDetail,
   RecordSummary,
@@ -25,11 +26,13 @@ import { MovementLayer } from './layers/movements.ts';
 import {
   CLOSE,
   cluesOf,
+  FAR,
   type GateLabel,
   HOUSES,
   NO_VIEW,
   SceneLayer,
   type SceneView,
+  smooth,
 } from './layers/scene.ts';
 import { TerritoryLayer } from './layers/territories.ts';
 import { WeatherLayer } from './layers/weather.ts';
@@ -349,10 +352,26 @@ export class Atlas {
     if (!clue) return;
     if (clue.t !== undefined) {
       this.clock.pause();
-      // A little later there is something to see.
-      this.clock.seek(clue.t + 1 / 24);
+      // A little later there is something to see. A hot cloud is over the town in minutes.
+      this.clock.seek(clue.t + (this.quarter.get()?.eruption ? 4 / 1440 : 1 / 24));
     }
-    this.approach(clue.at, clue.t === undefined ? 17 : 15.6);
+    const mountain = this.quarter.get()?.eruption?.mountain.at;
+    if (clue.far && mountain) this.#across(clue.at, mountain);
+    else this.approach(clue.at, clue.t === undefined ? 17 : 15.6);
+  }
+
+  /** Looks at a mountain and at a place below it from the other side of the water. */
+  #across([lon, lat]: LonLat, [x, y]: LonLat): void {
+    const wide = Math.hypot((x - lon) * Math.cos((y * Math.PI) / 180), y - lat);
+    this.fly(
+      {
+        center: [(x + lon) / 2, (y + lat) / 2],
+        zoom: Math.max(FAR + 0.7, this.fitZoom(Math.min(10.4, 7.9 - Math.log2(wide)))),
+        pitch: 62,
+        bearing: 20,
+      },
+      2.4,
+    );
   }
 
   /** The clue whose name is written here. */
@@ -580,7 +599,9 @@ export class Atlas {
   #room(zoom: number) {
     const { clientWidth: width, clientHeight: height } = this.map.getContainer();
     const text = this.#telling;
-    if (width > 900 || text === null || zoom <= NEAREST.anywhere) return this.#padding;
+    // Neither may a mountain that breaks out, although it is seen from further away.
+    const near = zoom > NEAREST.anywhere || this.closer(this.marks.highlight ?? undefined) > 0;
+    if (width > 900 || text === null || !near) return this.#padding;
     return { ...this.#padding, top: 60, bottom: Math.max(this.#padding.bottom, height - text) };
   }
 
@@ -1026,15 +1047,17 @@ export class Atlas {
     const { map } = this;
     this.staged.set(active !== null && map.getZoom() > CLOSE);
     this.lit.set(this.staged.get() && (active?.scene.gates.length ?? 0) > 0);
-    this.marks.staged = this.staged.get() ? (active?.record ?? null) : null;
-    const close = active?.outbreak || active?.fire ? active : null;
-    const houses = map.getZoom() > HOUSES ? close : null;
+    const close = active?.outbreak || active?.fire || active?.eruption ? active : null;
+    const houses = map.getZoom() > (active?.eruption ? FAR + 0.6 : HOUSES) ? close : null;
     this.quarter.set(houses);
-    if (!this.aboard.get()) this.zone.set((this.staged.get() && active?.clock) || null);
+    this.marks.staged = (this.staged.get() || houses) && active ? active.record : null;
+    if (!this.aboard.get()) this.zone.set(((this.staged.get() || houses) && active?.clock) || null);
     if (!houses && !this.#awaiting()) {
       if (this.sceneView.get() !== NO_VIEW) this.sceneView.set(NO_VIEW);
       if (this.clue.get()) this.clue.set(null);
     }
+    // Seen from across a bay, borders that were drawn for a continent would only be in the way.
+    this.territories.there = active?.eruption ? 1 - smooth(FAR, FAR + 0.7, map.getZoom()) : 1;
     if (active) this.#reach(close ? NEAREST.houses : NEAREST.scene);
     else if (map.getMaxZoom() > NEAREST.anywhere && !this.#awaiting()) {
       // Without a scene there is nothing to see from so close by.
@@ -1190,11 +1213,12 @@ export class Atlas {
     );
     this.#setPoints(
       'landmarks',
-      this.scene.landmarks(now).map(({ name, at, tone, note }) => ({
+      this.scene.landmarks(now).map(({ name, at, tone, above, note }) => ({
         at,
         properties: {
           id: name.en,
           tone,
+          above: above ?? false,
           name: [name, note]
             .map((text) => text?.[locale] ?? text?.en ?? '')
             .join('\n')
@@ -1286,6 +1310,22 @@ export class Atlas {
         ? { de: 'Abgebrannt', en: 'Burned down' }
         : { de: 'Blieb stehen', en: 'Was spared' };
       this.hover.set({ x, y, title: name[locale] ?? name.en, detail: text[locale] });
+      return;
+    }
+    const find = this.scene.findAt(x / width, y / height, 14 / width, this.clock.now);
+    if (find) {
+      const { name, people, text } = find;
+      const count = {
+        de: people === 1 ? 'Mensch' : 'Menschen',
+        en: people === 1 ? 'person' : 'people',
+      };
+      const title = `${name[locale] ?? name.en} · ${people} ${count[locale]}`;
+      this.hover.set({ x, y, title, detail: text?.[locale] ?? '' });
+      return;
+    }
+    const monument = this.scene.monumentAt(x / width, y / height, 14 / width);
+    if (monument) {
+      this.hover.set({ x, y, title: monument[locale] ?? monument.en, detail: '' });
       return;
     }
     const { lng, lat } = this.map.unproject([x, y]);

@@ -407,6 +407,7 @@ const NOT_OURS: Record<string, readonly Locale[]> = {
   'europe:wolf-biermann-expelled': ['de', 'en'],
   'europe:womens-march-on-versailles': ['de'],
   // The article is about the whole place, our event about one thing that was found or happened there.
+  'pompeii:scrolls-of-herculaneum-found': ['de', 'en'],
   'europe:ajvide-children': ['de', 'en'],
   'europe:almoloya-diadem': ['en'],
   'europe:avaricum': ['en'],

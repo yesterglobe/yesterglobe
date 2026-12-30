@@ -1,7 +1,8 @@
 import { type Instant, parseDate } from '@atlas/chronology';
-import type { FireFile, Ground, I18nText, Scene, SceneFile } from '@atlas/format';
+import type { EruptionFile, FireFile, Ground, I18nText, Scene, SceneFile } from '@atlas/format';
 import type { CustomRenderMethodInput, Map as MapLibre } from 'maplibre-gl';
 import { type Crowd, crowdOf, type Light, lightsAt, momentOf } from '../crowd.ts';
+import type { EruptionPainter } from '../eruption/painter.ts';
 import type { FirePainter } from '../fire/painter.ts';
 import { flat, Program, toMercator } from '../gl.ts';
 import type { HouseCount } from '../labels.ts';
@@ -14,12 +15,16 @@ type Gl = WebGL2RenderingContext;
 export const CLOSE = 10;
 /** From here on houses can. */
 export const HOUSES = 12.6;
+/** And from here on a mountain that breaks out, with its cloud. */
+export const FAR = 7.3;
 const GATES = 24;
 const PIECE = 40;
 const LIGHT = 3;
 /** Days that a wall takes to rise, and a gate to open. */
 const RISE = 1.5;
 const OPENS = 4 / 1440;
+/** And for how long the name of a hot cloud stays on the map. */
+const LINGERS = 1.5 / 24;
 
 /** What all three programs share: how bright something is, and how far away. */
 const SHARED = `
@@ -197,7 +202,9 @@ export interface GateLabel {
 export interface Landmark {
   name: I18nText;
   at: [number, number];
-  tone: 'place' | 'well' | 'clue' | 'ring';
+  tone: 'place' | 'far' | 'well' | 'clue' | 'ring';
+  /** Its name stands above it, because the next place lies just below. */
+  above?: boolean;
   note?: I18nText;
 }
 
@@ -219,6 +226,8 @@ interface Stage {
   outbreak: OutbreakPainter | null;
   /** The same for a city that burns. */
   fire: FirePainter | null;
+  /** And for a town that is buried. */
+  eruption: EruptionPainter | null;
 }
 
 /** What a visitor or a story can switch on in a scene. */
@@ -231,8 +240,16 @@ export interface SceneView {
   days: boolean;
   /** A fire without its smoke. */
   clear: boolean;
+  /** Where people were found. */
+  finds: boolean;
 }
-export const NO_VIEW: SceneView = { ways: false, section: false, days: false, clear: false };
+export const NO_VIEW: SceneView = {
+  ways: false,
+  section: false,
+  days: false,
+  clear: false,
+  finds: false,
+};
 
 /** A gap in the wall, in metres to each side. Wider than it was, or nobody would see it. */
 const GAP = 75;
@@ -246,6 +263,8 @@ export class SceneLayer implements Layer {
   active: SceneFile | null = null;
   lights: Light[] = [];
   view: SceneView = NO_VIEW;
+  /** Too far away for houses. */
+  #far = false;
 
   #gl: Gl | null = null;
   #stages: Stage[] = [];
@@ -272,6 +291,10 @@ export class SceneLayer implements Layer {
     if (file.fire) {
       const { FirePainter } = await import('../fire/painter.ts');
       stage.fire = new FirePainter(this.#gl, file, file.fire);
+    }
+    if (file.eruption) {
+      const { EruptionPainter } = await import('../eruption/painter.ts');
+      stage.eruption = new EruptionPainter(this.#gl, file, file.eruption);
     }
   }
 
@@ -310,7 +333,16 @@ export class SceneLayer implements Layer {
   landmarks(now: Instant): Landmark[] {
     const stage = this.#stage;
     if (!stage) return [];
-    const { landmarks, outbreak } = stage.file.scene;
+    const { landmarks, outbreak, eruption } = stage.file.scene;
+    if (eruption && this.#far)
+      return [eruption.mountain, ...eruption.reached].map(
+        ({ name, at }, _, all): Landmark => ({
+          name,
+          at,
+          tone: 'far',
+          above: all.some(({ at: [x, y] }) => y < at[1] && Math.hypot(x - at[0], y - at[1]) < 0.09),
+        }),
+      );
     const wells = (outbreak?.wells ?? []).filter((well) => well.suspect || this.view.ways);
     return [
       ...landmarks.map(({ name, at }): Landmark => ({ name, at, tone: 'place' })),
@@ -318,15 +350,28 @@ export class SceneLayer implements Layer {
         const note = closed && now >= momentOf(closed.t) ? closed.note : undefined;
         return { name, at, tone: 'well', ...(note ? { note } : {}) };
       }),
-      ...cluesOf(stage.file).map(
-        ({ name, at, t }): Landmark => ({ name, at, tone: t === undefined ? 'clue' : 'ring' }),
-      ),
+      ...cluesOf(stage.file)
+        // A cloud has a name on the map only while it is there.
+        .filter(({ far, t }) => !far && !(eruption && t && (now < t || now > t + LINGERS)))
+        .map(
+          ({ name, at, t }): Landmark => ({ name, at, tone: t === undefined ? 'clue' : 'ring' }),
+        ),
     ];
   }
 
   /** The building of a burning city at a place of the picture, as in `houseAt`. */
   buildingAt(x: number, y: number, near: number): FireFile['buildings'][number] | null {
     return (this.active?.fire && this.#stage?.fire?.buildingAt(x, y, near)) || null;
+  }
+
+  /** What stood in a buried town at a place of the picture. */
+  monumentAt(x: number, y: number, near: number): I18nText | null {
+    return (this.active?.eruption && this.#stage?.eruption?.at(x, y, near)) || null;
+  }
+
+  /** Who was found in a buried town at a place of the picture. */
+  findAt(x: number, y: number, near: number, now: number): EruptionFile['finds'][number] | null {
+    return (this.active?.eruption && this.#stage?.eruption?.findAt(x, y, near, now)) || null;
   }
 
   /** The house of an outbreak at a place of the picture, in parts of its width and height. */
@@ -377,7 +422,7 @@ export class SceneLayer implements Layer {
           ({ file, center: [lon, lat] }) =>
             now >= file.start &&
             now < file.end &&
-            zoom > CLOSE - 1.5 &&
+            zoom > (file.eruption ? FAR : CLOSE - 1.5) &&
             Math.abs(center.lng - lon) < 1.2 &&
             Math.abs(center.lat - lat) < 0.8,
         )) ||
@@ -387,8 +432,10 @@ export class SceneLayer implements Layer {
       this.visible && this.#stage && zoom > CLOSE
         ? lightsAt(this.#stage.crowd, now, still ? 0 : wall)
         : [];
-    const painter = this.#stage?.outbreak ?? this.#stage?.fire;
-    const alive = zoom > HOUSES && painter?.update(frame, this.view);
+    const { outbreak, fire, eruption } = this.#stage ?? {};
+    const painter = outbreak ?? fire ?? eruption;
+    this.#far = zoom <= HOUSES;
+    const alive = zoom > (eruption ? FAR : HOUSES) && painter?.update(frame, this.view);
     return alive || this.lights.length > 0;
   }
 
@@ -397,11 +444,14 @@ export class SceneLayer implements Layer {
     const [wall, gate, light] = [this.#wall, this.#gate, this.#light];
     if (!this.visible || !stage || !wall || !gate || !light || !this.#map) return;
     const { now, zoom, ratio, speed } = frame;
-    if (stage.file.outbreak || stage.file.fire) {
+    if (stage.file.outbreak || stage.file.fire || stage.file.eruption) {
       const there = smooth(HOUSES, HOUSES + 1, zoom);
+      stage.eruption?.far(args, frame);
       if (there <= 0) return;
       stage.outbreak?.render(args, frame, there, this.#map.getPitch());
       stage.fire?.render(args, frame, there, this.#map.getBearing());
+      const { lng, lat } = this.#map.getCenter();
+      stage.eruption?.render(args, frame, there, this.#map.getBearing(), [lng, lat]);
       return;
     }
     const fade = smooth(CLOSE - 1.2, CLOSE + 0.4, zoom);
@@ -473,7 +523,7 @@ export class SceneLayer implements Layer {
   }
 }
 
-const smooth = (from: number, to: number, x: number) => {
+export const smooth = (from: number, to: number, x: number) => {
   const t = Math.max(0, Math.min(1, (x - from) / (to - from)));
   return t * t * (3 - 2 * t);
 };
@@ -505,6 +555,7 @@ function stageOf(file: SceneFile): Stage {
     ...gates.map((g) => g.source),
     ...(file.scene.outbreak?.wells ?? []),
     ...(file.fire?.places ?? []),
+    ...(file.eruption ? [{ at: file.eruption.origin }] : []),
   ].map((p) => p.at);
   const middle = (axis: 0 | 1) => at.reduce((sum, p) => sum + p[axis], 0) / Math.max(1, at.length);
   return {
@@ -515,6 +566,7 @@ function stageOf(file: SceneFile): Stage {
     pieces: Float32Array.from(pieces),
     outbreak: null,
     fire: null,
+    eruption: null,
   };
 }
 
@@ -526,6 +578,8 @@ export interface Clue {
   short: I18nText;
   text: I18nText;
   t?: Instant;
+  /** It lies so far away that both it and the mountain should be in the picture. */
+  far?: boolean;
 }
 export function cluesOf(file: SceneFile | null): Clue[] {
   return [
@@ -533,7 +587,21 @@ export function cluesOf(file: SceneFile | null): Clue[] {
     ...(file?.fire?.places ?? []).flatMap(({ short, text, ...place }) =>
       short && text ? [{ ...place, short, text }] : [],
     ),
+    ...(file?.eruption ? hoursOf(file, file.eruption) : []),
+    ...(file?.eruption?.places ?? []),
   ];
+}
+
+/** What happened in the town and around the bay, one after the other. */
+function hoursOf({ start }: SceneFile, { currents, reached }: EruptionFile): Clue[] {
+  const told = ({ minute, short, text, ...rest }: EruptionFile['reached'][number], far: boolean) =>
+    short && text ? [{ ...rest, short, text, t: start + minute / 1440, far }] : [];
+  return [
+    ...currents.flatMap(({ id, name, at, short, text, minute }) =>
+      told({ id, name, at, short, text, minute }, false),
+    ),
+    ...reached.flatMap((place) => told(place, true)),
+  ].sort((a, b) => a.t - b.t);
 }
 
 /** Short pieces, so that a gap can open in the middle of a long straight wall. */

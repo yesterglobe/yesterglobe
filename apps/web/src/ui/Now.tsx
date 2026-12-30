@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import { gateClock } from '../engine/labels.ts';
 import { useAtlas, useLocale, useValue } from './context.ts';
+import { Eruption } from './Eruption.tsx';
 import { Fire } from './Fire.tsx';
 import { Icon } from './icons.tsx';
 import { Outbreak } from './Outbreak.tsx';
@@ -33,6 +34,8 @@ export function Now() {
     },
     [atlas],
   );
+  if (quarter?.eruption)
+    return <Eruption file={quarter} eruption={quarter.eruption} cover={cover} />;
   if (quarter?.fire) return <Fire file={quarter} fire={quarter.fire} cover={cover} />;
   if (quarter) return <Outbreak file={quarter} cover={cover} />;
   if (staged && gates.length > 0) {
