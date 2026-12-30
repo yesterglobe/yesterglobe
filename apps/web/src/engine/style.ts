@@ -218,6 +218,10 @@ function layers(c: Colors): LayerSpecification[] {
         'text-max-width': 9,
         'text-line-height': 1.15,
         'text-padding': 6,
+        // The large name of a state may stand in the middle of the land. Then it steps aside.
+        'text-variable-anchor': ['center', 'top', 'bottom', 'right', 'left'],
+        'text-radial-offset': 0.8,
+        'text-justify': 'auto',
         'symbol-sort-key': ['get', 'order'],
       },
       paint: {

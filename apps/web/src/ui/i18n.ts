@@ -40,7 +40,10 @@ const de = {
   dateWrong: 'Bitte ein Datum oder einen Zeitraum zwischen {from} und {to}',
   layers: 'Ebenen',
   territories: 'Staaten',
-  peopled: 'Gestreift: Land indigener Völker',
+  peopled: {
+    early: 'Gestreift: Land von Völkern, Grenzen ungefähr',
+    indigenous: 'Gestreift: Land indigener Völker',
+  },
   staged: 'Ein Licht steht für zehn Menschen, wo gezählt wurde. Straßen und Wasser wie heute.',
   zone: 'MEZ',
   playScene: 'Szene abspielen',
@@ -243,7 +246,10 @@ const en: Dictionary = {
   dateWrong: 'Please enter a date or a period between {from} and {to}',
   layers: 'Layers',
   territories: 'States',
-  peopled: 'Striped: land of Indigenous peoples',
+  peopled: {
+    early: 'Striped: land of peoples, borders approximate',
+    indigenous: 'Striped: land of Indigenous peoples',
+  },
   staged: 'One light stands for ten people, where they were counted. Streets and water as today.',
   zone: 'CET',
   playScene: 'Play the scene',

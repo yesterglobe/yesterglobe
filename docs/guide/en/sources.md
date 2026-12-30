@@ -17,13 +17,14 @@ A map always looks more certain than history is. That is why we say openly here 
 
 ## How precise the borders are
 
-| Time                                         | Precision         | Origin                                                                                                    |
-| -------------------------------------------- | ----------------- | --------------------------------------------------------------------------------------------------------- |
-| Europe, 1936 to 1992                         | to the day        | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                                    |
-| Southeast Asia and the Pacific, 1937 to 1952 | to the day        | Outlines from Cliopatria, the days from the sources in the dataset                                        |
-| Islands of the Pacific, 1668 to today        | mostly to the day | Outlines from [Natural Earth](https://www.naturalearthdata.com), the days from the sources in the dataset |
-| Libya, Egypt and Tunisia, 1936 to 1943       | to the day        | Outlines from Cliopatria and OpenHistoricalMap, the days from the sources in the dataset                  |
-| World, 3400 BCE to 2024                      | to the year       | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars                          |
+| Time                                             | Precision         | Origin                                                                                                                       |
+| ------------------------------------------------ | ----------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Europe, 1936 to 1992                             | to the day        | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                                                       |
+| Southeast Asia and the Pacific, 1937 to 1952     | to the day        | Outlines from Cliopatria, the days from the sources in the dataset                                                           |
+| Islands of the Pacific, 1668 to today            | mostly to the day | Outlines from [Natural Earth](https://www.naturalearthdata.com), the days from the sources in the dataset                    |
+| Libya, Egypt and Tunisia, 1936 to 1943           | to the day        | Outlines from Cliopatria and OpenHistoricalMap, the days from the sources in the dataset                                     |
+| Peoples of Europe before Rome, 513 BCE to 106 CE | approximate       | Rivers and coasts from [Natural Earth](https://www.naturalearthdata.com), the edges after Caesar, Strabo, Ptolemy and others |
+| World, 3400 BCE to 2024                          | to the year       | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars                                             |
 
 Four things you should know:
 

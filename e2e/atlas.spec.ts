@@ -176,6 +176,23 @@ test('the land of peoples lies across the states, and reservations last', async 
   await expect(legend).toBeHidden();
 });
 
+test('before Rome the land of peoples has its names, beside that of a state too', async ({
+  page,
+}) => {
+  await open(page, '#t=-0299-06-01&s=400&at=41.60,14.00,5.90');
+  await expect(page.getByText('Land von Völkern, Grenzen ungefähr')).toBeVisible();
+  await expect(page.getByText('Land indigener Völker')).toHaveCount(0);
+  const names = () =>
+    page.evaluate(() =>
+      (window.atlas?.map.queryRenderedFeatures({ layers: ['label-people'] }) ?? []).map(
+        (f) => `${f.properties.name}`,
+      ),
+    );
+  // The name of the Roman Republic lies on the middle of their land.
+  await expect.poll(names, { timeout: 20_000 }).toContain('Samniten');
+  await expect.poll(names).toContain('Umbrer');
+});
+
 test('a link plays a story in the language it was read in', async ({ page }) => {
   await open(page, '#lang=en&story=rome:rise-and-fall');
   await expect(page.getByRole('heading', { name: 'A few huts by the Tiber' })).toBeVisible();

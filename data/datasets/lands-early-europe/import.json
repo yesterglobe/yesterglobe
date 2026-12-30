@@ -1,0 +1,2273 @@
+{
+  "rivers": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_rivers_lake_centerlines.geojson",
+    "sha256": "bb854a900ecbd3b408df46d5e16e3e0f974ba55993f9d8b5c26e855273c0905a"
+  },
+  "sea": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_ocean.geojson",
+    "sha256": "f9696a1337c746a0f6c8c13bc60d0f230d2ef8d105198d5657726c8f8e763fc2"
+  },
+  "bbox": [-12, 34, 34, 60],
+  "toleranceDegrees": 0.01,
+  "edges": {
+    "garonne-lower": {
+      "river": ["Garonne"],
+      "source": "https://topostext.org/work/683#1.1",
+      "locator": "1.1",
+      "says": "The Garonne separates the Gauls from the Aquitani",
+      "from": [1.07, 44.12],
+      "to": [-0.58, 44.85]
+    },
+    "garonne-upper": {
+      "river": ["Garonne"],
+      "source": "https://topostext.org/work/683#1.1",
+      "locator": "1.1",
+      "says": "Aquitania starts at the Garonne and reaches to the Pyrenees",
+      "from": [0.79, 42.8],
+      "to": [1.07, 44.12]
+    },
+    "pyrenees-vascones": {
+      "line": [[-1.79, 43.38], [-1.6, 43.25], [-1.32, 43.02], [-0.75, 42.94]],
+      "source": "https://topostext.org/work/144#4.1.1",
+      "locator": "4.1.1",
+      "says": "The Aquitani live between the Garonne and the northern side of the Pyrenees. On the other side of this western end live the Vascones (Pliny 3.22)"
+    },
+    "pyrenees-west": {
+      "line": [
+        [-0.75, 42.94],
+        [-0.53, 42.8],
+        [-0.1, 42.69],
+        [0.15, 42.69],
+        [0.66, 42.65],
+        [0.8, 42.7035]
+      ],
+      "source": "https://topostext.org/work/144#4.1.1",
+      "locator": "4.1.1",
+      "says": "The Aquitani live between the Garonne and the northern side of the Pyrenees. The range parts the land of the Celts from Iberia (Strabo 3.1.3)"
+    },
+    "pyrenees-east": {
+      "line": [
+        [0.8, 42.7035],
+        [1.0, 42.78],
+        [1.45, 42.6],
+        [1.72, 42.5],
+        [2.1, 42.43],
+        [2.45, 42.42],
+        [2.86, 42.46],
+        [3.17, 42.43]
+      ],
+      "source": "https://topostext.org/work/129#3.39.3",
+      "locator": "3.39.3",
+      "says": "The Pyrenees separate the Celts from the Iberians"
+    },
+    "gironde": {
+      "sea": [[-0.56, 44.93], [-0.63, 45.1], [-0.75, 45.3], [-0.95, 45.47], [-1.25, 45.6]]
+    },
+    "biscay": {
+      "sea": [
+        [-1.25, 45.6],
+        [-1.4, 45.2],
+        [-1.45, 44.6],
+        [-1.6, 43.9],
+        [-1.75, 43.6],
+        [-1.88, 43.45]
+      ]
+    },
+    "ocean": {
+      "sea": [
+        [0.15, 49.42],
+        [-0.3, 49.5],
+        [-1.0, 49.55],
+        [-1.12, 49.8],
+        [-1.9, 49.83],
+        [-2.05, 49.7],
+        [-1.93, 49.3],
+        [-1.75, 48.95],
+        [-1.8, 48.8],
+        [-2.3, 48.85],
+        [-2.9, 49.0],
+        [-3.6, 48.95],
+        [-4.2, 48.85],
+        [-4.9, 48.72],
+        [-5.25, 48.5],
+        [-5.2, 48.1],
+        [-4.95, 47.95],
+        [-4.6, 47.7],
+        [-3.9, 47.6],
+        [-3.5, 47.4],
+        [-3.35, 47.2],
+        [-2.9, 47.1],
+        [-2.5, 46.9],
+        [-2.5, 46.6],
+        [-1.95, 46.3],
+        [-1.7, 46.1],
+        [-1.55, 45.85],
+        [-1.25, 45.6]
+      ]
+    },
+    "tarn": {
+      "river": ["Tarn"],
+      "source": "https://en.wikipedia.org/wiki/Ruteni",
+      "locator": "Geography; History",
+      "says": "The Ruteni lived north of the Tarn. Rome took a part of their land after 121 BCE",
+      "from": [1.07, 44.12],
+      "to": [3.1, 44.14]
+    },
+    "cevennes": {
+      "line": [
+        [3.1, 44.12],
+        [3.575, 44.123],
+        [3.739, 44.426],
+        [4.195, 44.911],
+        [4.573, 45.382],
+        [4.77, 45.46]
+      ],
+      "source": "https://topostext.org/work/683#7.8",
+      "locator": "7.8",
+      "says": "The Cevennes part the free Arverni from the Helvii, who belong to the Roman province"
+    },
+    "rhone-upper": {
+      "river": ["Rhône"],
+      "source": "https://topostext.org/work/683#1.10",
+      "locator": "1.10",
+      "says": "The Segusiavi are the first people outside the province, on the other side of the Rhone from the Allobroges",
+      "from": [4.77, 45.46],
+      "to": [5.9, 46.12]
+    },
+    "rhone-geneva": {
+      "river": ["Rhône", "Rhne"],
+      "source": "https://topostext.org/work/683#1.2",
+      "locator": "1.2",
+      "says": "Lake Geneva and the Rhone separate the Roman province from the Helvetii",
+      "from": [5.9, 46.12],
+      "to": [6.87, 46.4]
+    },
+    "jura": {
+      "line": [
+        [5.89, 46.12],
+        [5.939, 46.271],
+        [6.099, 46.425],
+        [6.31, 46.59],
+        [6.54, 46.85],
+        [7.059, 47.133],
+        [7.5, 47.25],
+        [7.869, 47.381],
+        [8.22, 47.6]
+      ],
+      "source": "https://topostext.org/work/683#1.2",
+      "locator": "1.2",
+      "says": "The Jura lies between the Sequani and the Helvetii"
+    },
+    "rhine-sequani": {
+      "river": ["Rhin", "Rhein"],
+      "source": "https://topostext.org/work/683#1.1",
+      "locator": "1.1",
+      "says": "On the side of the Sequani and the Helvetii the land of the Gauls touches the Rhine",
+      "from": [8.22, 47.61],
+      "to": [7.58, 48.15]
+    },
+    "sequani-north": {
+      "line": [[7.58, 48.15], [7.02, 48.04], [6.845, 47.822], [5.994, 47.919], [5.41, 47.88]],
+      "source": "https://en.wikipedia.org/wiki/Sequani",
+      "locator": "Geography",
+      "says": "The land of the Sequani reaches north to the plain of Alsace. Corre on the Saone is where Lingones, Sequani and Leuci meet"
+    },
+    "marne": {
+      "river": ["Marne"],
+      "source": "https://topostext.org/work/683#1.1",
+      "locator": "1.1",
+      "says": "The Marne and the Seine separate the Gauls from the Belgae",
+      "from": [5.41, 47.88],
+      "to": [2.41, 48.82]
+    },
+    "seine": {
+      "river": ["Seine"],
+      "source": "https://topostext.org/work/683#1.1",
+      "locator": "1.1",
+      "says": "The Marne and the Seine separate the Gauls from the Belgae",
+      "from": [2.41, 48.82],
+      "to": [0.49, 49.49]
+    },
+    "rhine-lower": {
+      "river": ["Rhin", "Rhine", "Waal", "Maas", ""],
+      "source": "https://topostext.org/work/683#4.10",
+      "locator": "4.10",
+      "says": "The Rhine runs past the Sequani, Mediomatrici, Triboci and Treveri. The Waal and the Meuse bound the island of the Batavi",
+      "from": [7.58, 48.15],
+      "to": [4.08, 51.84]
+    },
+    "channel": {
+      "sea": [
+        [3.95, 51.85],
+        [3.5, 51.75],
+        [3.2, 51.5],
+        [2.9, 51.38],
+        [2.4, 51.22],
+        [1.9, 51.12],
+        [1.4, 50.95],
+        [1.35, 50.5],
+        [1.25, 50.2],
+        [0.8, 50.08],
+        [0.2, 49.88],
+        [-0.05, 49.65],
+        [0.0, 49.45],
+        [0.25, 49.44]
+      ]
+    },
+    "gulf-of-lion": {
+      "sea": [
+        [3.25, 42.43],
+        [3.3, 42.6],
+        [3.2, 42.9],
+        [3.4, 43.1],
+        [3.75, 43.25],
+        [4.1, 43.35],
+        [4.41, 43.36]
+      ]
+    },
+    "rhone-lower": {
+      "river": ["Rhône"],
+      "source": "https://topostext.org/work/144#4.1.12",
+      "locator": "4.1.12",
+      "says": "The Volcae live beside the Rhone. The Salyes are opposite, on the other side",
+      "from": [4.4, 43.45],
+      "to": [4.77, 43.94]
+    },
+    "durance": {
+      "river": ["Durance"],
+      "source": "https://topostext.org/work/144#4.1.11",
+      "locator": "4.1.11",
+      "says": "The Salyes reach from Marseille to the Durance. Beyond it the land belongs to the Cavari",
+      "from": [4.77, 43.94],
+      "to": [6.02, 44.43]
+    },
+    "alps-gaul": {
+      "line": [
+        [6.02, 44.43],
+        [6.079, 44.559],
+        [5.722, 45.172],
+        [6.393, 45.677],
+        [6.75, 45.86],
+        [6.81, 46.39]
+      ],
+      "source": "https://topostext.org/work/144#4.6.5",
+      "locator": "4.6.4 and 4.6.5",
+      "says": "Behind the Vocontii and Allobroges the highest ridges belong to the Iconii, Tricorii and Medulli"
+    },
+    "rhine-helvetii": {
+      "river": ["Rhin", "Rhein"],
+      "source": "https://topostext.org/work/683#1.2",
+      "locator": "1.2",
+      "says": "The Rhine separates the Helvetii from the Germans",
+      "from": [8.22, 47.61],
+      "to": [9.5, 47.5]
+    },
+    "alps-helvetii": {
+      "line": [
+        [9.49, 47.48],
+        [8.817, 47.227],
+        [8.3, 47.05],
+        [7.633, 46.767],
+        [7.083, 46.583],
+        [6.93, 46.4]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Helvetii",
+      "locator": "Introduction",
+      "says": "The Helvetii held most of the Swiss Plateau, so their land ends where the Alps rise"
+    },
+    "ticino": {
+      "river": ["Ticino"],
+      "source": "https://en.wikipedia.org/wiki/Insubres",
+      "locator": "Geography",
+      "says": "The land of the Insubres lay between the Ticino and the Oglio",
+      "from": [8.62, 45.73],
+      "to": [9.21, 45.16]
+    },
+    "po-insubres": {
+      "river": ["Po"],
+      "source": "https://topostext.org/work/129#2.17.3",
+      "locator": "2.17.3",
+      "says": "The Insubres and the Cenomani live on the north bank of the Po",
+      "from": [9.2, 45.12],
+      "to": [9.63, 45.1]
+    },
+    "po-boii-insubres": {
+      "river": ["Po"],
+      "source": "https://topostext.org/work/129#2.17.6",
+      "locator": "2.17.6",
+      "says": "The Boii live on the other bank of the Po, opposite Insubres and Cenomani",
+      "from": [9.63, 45.1],
+      "to": [10.63, 44.98]
+    },
+    "po-boii-cenomani": {
+      "river": ["Po"],
+      "source": "https://topostext.org/work/129#2.17.6",
+      "locator": "2.17.6",
+      "says": "The Boii live on the other bank of the Po, opposite Insubres and Cenomani",
+      "from": [10.63, 44.98],
+      "to": [11.13, 45.05]
+    },
+    "po-boii-veneti": {
+      "river": ["Po"],
+      "source": "https://en.wikipedia.org/wiki/Adriatic_Veneti",
+      "locator": "Introduction",
+      "says": "The southern border of the Veneti follows the Po",
+      "from": [11.13, 45.05],
+      "to": [11.62, 44.89]
+    },
+    "po-veneti": {
+      "river": ["Po"],
+      "source": "https://en.wikipedia.org/wiki/Adriatic_Veneti",
+      "locator": "Introduction",
+      "says": "The southern border of the Veneti follows the Po to Adria, along a branch that no longer exists. The map takes the river of today",
+      "from": [11.62, 44.89],
+      "to": [12.53, 44.97]
+    },
+    "oglio": {
+      "line": [[9.95, 45.667], [9.867, 45.4], [10.092, 45.272], [10.38, 45.15], [10.66, 45.044]],
+      "source": "https://en.wikipedia.org/wiki/Insubres",
+      "locator": "Geography",
+      "says": "In the 3rd century BCE the border between Insubres and Cenomani probably ran along the Oglio"
+    },
+    "alps-insubres": {
+      "line": [[8.63, 45.73], [9.083, 45.817], [9.4, 45.85], [9.67, 45.7], [9.95, 45.667]],
+      "source": "https://topostext.org/work/129#2.14.6",
+      "locator": "2.14.6",
+      "says": "The plain ends at the foot of the Alps"
+    },
+    "alps-cenomani": {
+      "line": [[9.95, 45.667], [10.25, 45.62], [10.52, 45.61], [10.84, 45.59]],
+      "source": "https://en.wikipedia.org/wiki/Cenomani_(Cisalpine_Gaul)",
+      "locator": "Geography",
+      "says": "The Cenomani reach from the Po to the first foothills of the Alps around Lake Garda"
+    },
+    "adige": {
+      "river": ["Adige"],
+      "source": "https://en.wikipedia.org/wiki/Cenomani_(Cisalpine_Gaul)",
+      "locator": "Geography",
+      "says": "The Cenomani reach east to the Tartaro or perhaps the Adige, where the Veneti begin",
+      "from": [10.84, 45.59],
+      "to": [11.3, 45.2]
+    },
+    "adige-to-po": {
+      "line": [[11.3, 45.2], [11.133, 45.067]],
+      "source": "https://en.wikipedia.org/wiki/Adriatic_Veneti",
+      "locator": "Introduction",
+      "says": "The border of the Veneti runs from the Tartaro to the Po"
+    },
+    "alps-veneti": {
+      "line": [
+        [10.84, 45.59],
+        [11.36, 45.71],
+        [11.799, 45.873],
+        [12.05, 46.06],
+        [12.2, 46.2],
+        [13.133, 46.283]
+      ],
+      "source": "https://topostext.org/work/148#3.130",
+      "locator": "3.130",
+      "says": "Vicenza, Asolo and Belluno are towns of the Veneti. Feltre and Trento are Rhaetian"
+    },
+    "tagliamento": {
+      "line": [[13.133, 46.283], [12.9, 46.11], [13.0, 45.78], [13.1, 45.65]],
+      "source": "https://en.wikipedia.org/wiki/Adriatic_Veneti",
+      "locator": "Introduction",
+      "says": "In the east the Veneti reached up to the Tagliamento"
+    },
+    "adriatic-veneti": {
+      "sea": [[13.1, 45.55], [12.7, 45.42], [12.5, 45.25], [12.5, 45.05], [12.65, 44.97]]
+    },
+    "trebbia": {
+      "line": [[9.63, 45.07], [9.6, 44.9]],
+      "source": "https://en.wikipedia.org/wiki/Anares",
+      "locator": "Geography",
+      "says": "The Anares live west of the Boii. Whether they reached beyond the Trebbia is debated"
+    },
+    "boii-foot": {
+      "line": [[9.6, 44.9], [9.87, 44.8], [10.1, 44.667], [10.55, 44.57], [11.0, 44.467]],
+      "source": "https://topostext.org/work/144#5.1.4",
+      "locator": "5.1.4",
+      "says": "South of the Po the Ligurians hold the mountains and the Celts the plain"
+    },
+    "boii-apennines": {
+      "line": [[11.0, 44.467], [11.1, 44.3], [11.278, 44.094], [11.66, 43.93]],
+      "source": "https://topostext.org/work/142#5.35.3",
+      "locator": "5.35.3",
+      "says": "The Boii stayed north of the Apennines"
+    },
+    "utens-upper": {
+      "line": [[11.66, 43.93], [11.84, 44.06], [11.933, 44.183]],
+      "source": "https://topostext.org/work/142#5.35.3",
+      "locator": "5.35.3; the river: Wikipedia, Montone (river)",
+      "says": "The Senones take the land from the Utens on. The Utens is the Montone"
+    },
+    "utens-lower": {
+      "line": [[11.933, 44.183], [12.04, 44.23], [12.2, 44.4], [12.3, 44.4]],
+      "source": "https://topostext.org/work/142#5.35.3",
+      "locator": "5.35.3; the river: Wikipedia, Montone (river)",
+      "says": "The Senones hold the land from the Utens to the Aesis. The Utens is the Montone"
+    },
+    "lingones": {
+      "line": [[11.62, 44.89], [11.933, 44.183]],
+      "source": "https://topostext.org/work/129#2.17.6",
+      "locator": "2.17.6",
+      "says": "Towards the sea the Lingones live next to the Boii"
+    },
+    "adriatic-senones": {
+      "sea": [
+        [12.38, 44.4],
+        [12.5, 44.25],
+        [12.7, 44.12],
+        [12.95, 44.0],
+        [13.2, 43.87],
+        [13.45, 43.7]
+      ]
+    },
+    "aesis": {
+      "line": [[13.38, 43.64], [13.239, 43.524], [13.015, 43.448]],
+      "source": "https://topostext.org/work/142#5.35.3",
+      "locator": "5.35.3; the river: Wikipedia, Esino",
+      "says": "The Senones hold the land from the Utens to the Aesis. The Aesis is the Esino"
+    },
+    "senones-inland": {
+      "line": [
+        [13.015, 43.448],
+        [12.94, 43.467],
+        [12.817, 43.7],
+        [12.35, 43.85],
+        [12.2, 44.05],
+        [11.933, 44.183]
+      ],
+      "source": "https://topostext.org/work/134#14.113.3",
+      "locator": "14.113.3",
+      "says": "The Senones got the land by the sea, farthest from the mountains"
+    },
+    "po-upper": {
+      "river": ["Po"],
+      "source": "https://topostext.org/work/148#3.49",
+      "locator": "3.49 and 3.123",
+      "says": "The Ligurian region ends at the Po",
+      "from": [7.14, 44.7],
+      "to": [8.9, 45.06]
+    },
+    "anares": {
+      "line": [[8.9, 45.06], [8.866, 44.894], [9.13, 44.97], [9.35, 44.98], [9.6, 44.9]],
+      "source": "https://en.wikipedia.org/wiki/Anares",
+      "locator": "Geography",
+      "says": "The Anares hold the land between the Po and the Apennines. The inner valleys stay Ligurian"
+    },
+    "monviso-to-var": {
+      "line": [[7.092, 44.668], [6.899, 44.422], [6.744, 44.259]],
+      "source": "https://topostext.org/work/148#3.117",
+      "locator": "3.117",
+      "says": "The Po rises at Monte Viso in the Alps, in the land of the Ligurian Vagienni"
+    },
+    "var": {
+      "line": [[6.744, 44.259], [6.811, 43.949], [7.19, 43.85], [7.2, 43.65]],
+      "source": "https://topostext.org/work/148#3.47",
+      "locator": "3.47",
+      "says": "Liguria begins at the Var"
+    },
+    "ligurian-sea": {
+      "sea": [
+        [7.2, 43.55],
+        [7.5, 43.68],
+        [7.9, 43.75],
+        [8.25, 43.88],
+        [8.45, 44.1],
+        [8.75, 44.3],
+        [9.1, 44.22],
+        [9.5, 44.1],
+        [9.8, 43.98],
+        [10.0, 43.98]
+      ]
+    },
+    "apuan-coast": {
+      "sea": [[10.0, 43.98], [10.12, 43.88], [10.2, 43.78]]
+    },
+    "serchio": {
+      "line": [[10.27, 43.79], [10.49, 43.86], [10.41, 44.12], [10.67, 44.15]],
+      "source": "https://topostext.org/work/129#2.16.1",
+      "locator": "2.16.1",
+      "says": "By the sea the Ligurians reach as far as Pisa"
+    },
+    "panaro": {
+      "line": [[10.67, 44.15], [10.85, 44.33], [11.0, 44.467]],
+      "source": "https://topostext.org/work/142#39.2",
+      "locator": "39.2",
+      "says": "The Ligurian Friniates live on both sides of the Apennines"
+    },
+    "magra": {
+      "line": [[9.988, 44.048], [9.88, 44.3], [9.93, 44.47]],
+      "source": "https://topostext.org/work/148#3.48",
+      "locator": "3.48",
+      "says": "The Magra is the boundary of Liguria"
+    },
+    "veleiates": {
+      "line": [[9.93, 44.47], [9.87, 44.8], [9.6, 44.9]],
+      "source": "https://topostext.org/work/148#3.47",
+      "locator": "3.47",
+      "says": "The Veleiates are counted among the Ligurian peoples"
+    },
+    "sea-iberians": {
+      "sea": [
+        [3.4, 42.43],
+        [3.5, 42.25],
+        [3.4, 41.85],
+        [2.9, 41.5],
+        [2.3, 41.15],
+        [1.6, 40.95],
+        [1.05, 40.8],
+        [1.05, 40.5],
+        [0.6, 40.15],
+        [0.15, 39.75],
+        [0.0, 39.25],
+        [0.4, 38.85],
+        [0.4, 38.6],
+        [0.0, 38.3],
+        [-0.3, 38.1],
+        [-0.45, 37.75],
+        [-0.5, 37.5],
+        [-1.2, 37.35],
+        [-1.6, 37.1],
+        [-1.9, 36.7],
+        [-2.2, 36.55],
+        [-3.0, 36.55],
+        [-3.7, 36.55],
+        [-4.4, 36.45],
+        [-5.0, 36.2],
+        [-5.3, 35.98],
+        [-5.65, 35.92],
+        [-5.8, 35.98]
+      ]
+    },
+    "sea-turdetani": {
+      "sea": [[-5.8, 35.98], [-6.2, 36.1], [-6.45, 36.5], [-6.6, 36.8], [-6.9, 37.0], [-7.4, 37.05]]
+    },
+    "sea-celtici": {
+      "sea": [
+        [-9.0, 37.3],
+        [-9.05, 37.8],
+        [-9.0, 38.2],
+        [-9.35, 38.3],
+        [-9.4, 38.6],
+        [-9.15, 38.68],
+        [-9.05, 38.78],
+        [-8.95, 38.9],
+        [-8.8, 39.05]
+      ]
+    },
+    "sea-lusitanians": {
+      "sea": [
+        [-8.8, 39.05],
+        [-8.95, 38.9],
+        [-9.05, 38.78],
+        [-9.15, 38.68],
+        [-9.4, 38.6],
+        [-9.65, 38.7],
+        [-9.6, 39.1],
+        [-9.55, 39.35],
+        [-9.2, 39.7],
+        [-9.05, 40.2],
+        [-8.9, 40.7],
+        [-8.8, 41.14]
+      ]
+    },
+    "sea-callaeci": {
+      "sea": [
+        [-8.8, 41.14],
+        [-8.95, 41.6],
+        [-9.05, 42.05],
+        [-9.15, 42.5],
+        [-9.35, 42.8],
+        [-9.45, 43.05],
+        [-9.2, 43.35],
+        [-8.6, 43.5],
+        [-8.3, 43.75],
+        [-7.85, 43.9],
+        [-7.3, 43.75],
+        [-6.73, 43.7]
+      ]
+    },
+    "sea-astures": {
+      "sea": [[-6.73, 43.7], [-6.2, 43.75], [-5.8, 43.8], [-5.4, 43.7], [-5.05, 43.6]]
+    },
+    "sea-cantabri": {
+      "sea": [[-5.05, 43.6], [-4.4, 43.55], [-3.8, 43.6], [-3.4, 43.6], [-3.27, 43.5]]
+    },
+    "bastetani-turdetani": {
+      "line": [
+        [-5.8, 35.98],
+        [-5.65, 36.1],
+        [-5.5, 36.35],
+        [-5.2, 36.6],
+        [-5.0, 36.7],
+        [-4.55, 36.97],
+        [-4.2, 37.1],
+        [-4.05, 37.45],
+        [-3.88, 37.65],
+        [-3.85, 37.85]
+      ],
+      "source": "https://topostext.org/work/144#3.4.2",
+      "locator": "3.4.2",
+      "says": "A chain of mountains that begins at Calpe runs through the land of the Bastetani and parts the coast from the interior. Strabo calls the Bastetani at Calpe Iberians (3.1.7). Ptolemy lets their coast begin at Menralia west of Calpe (2.4.6)."
+    },
+    "oretani-turdetani": {
+      "line": [
+        [-3.85, 37.85],
+        [-3.75, 37.98],
+        [-3.75, 38.2],
+        [-4.1, 38.4],
+        [-4.55, 38.5],
+        [-4.75, 38.7],
+        [-4.85, 39.0],
+        [-5.0355, 39.3193]
+      ],
+      "source": "https://topostext.org/work/144#3.2.1",
+      "locator": "3.2.1",
+      "says": "In the east Turdetania ends at the Oretani and some of the Carpetani. Castulo is a town of the Oretani (3.3.2) and lies on the frontier of Baetica (Pliny 3.17). Ptolemy counts Sisapo to them too (2.6.51)."
+    },
+    "bastetani-oretani": {
+      "line": [
+        [-3.85, 37.85],
+        [-3.5, 37.83],
+        [-3.15, 37.8],
+        [-2.9, 37.87],
+        [-2.65, 38.1],
+        [-2.45, 38.45],
+        [-2.2, 38.75],
+        [-2.15, 39.05],
+        [-2.3, 39.25],
+        [-2.6058, 39.3542]
+      ],
+      "source": "https://topostext.org/work/144#3.4.12",
+      "locator": "3.4.12",
+      "says": "The Baetis rises in the mountains of Orospeda and first flows through the land of the Oretani. The Bastetani and Edetani live in Orospeda too. Ptolemy gives Libisosa and Mentesa to the Oretani, Saltiga and Acci to the Bastetani (2.6.51 and 2.6.60)."
+    },
+    "guadiana-of-the-oretani": {
+      "river": ["Guadiana", "Zncara"],
+      "from": [-2.6058, 39.3542],
+      "to": [-5.0355, 39.3193],
+      "source": "https://en.wikipedia.org/wiki/Carpetani",
+      "locator": "Introduction; Location",
+      "says": "The core of Carpetania lies between the Tagus and the Anas and reaches to the upper Anas. South of it come the Oretani (Strabo 3.3.2)."
+    },
+    "guadiana-of-the-vettones": {
+      "river": ["Guadiana"],
+      "from": [-5.0355, 39.3193],
+      "to": [-5.9503, 38.9949],
+      "source": "https://topostext.org/work/144#3.1.6",
+      "locator": "3.1.6",
+      "says": "Between the Tagus and the Anas, higher up, live Carpetani, Oretani and many Vettones. Turdetania is bounded in the north by the Anas (3.2.1)."
+    },
+    "guadiana-of-the-celtici": {
+      "river": ["Guadiana"],
+      "from": [-5.9503, 38.9949],
+      "to": [-7.4993, 37.5119],
+      "source": "https://topostext.org/work/144#3.1.6",
+      "locator": "3.1.6",
+      "says": "Tagus and Anas enclose a land that is mostly inhabited by Celts. Turdetania lies on the other side of the Anas (3.2.1)."
+    },
+    "guadiana-mouth": {
+      "river": ["Guadiana"],
+      "from": [-7.4993, 37.5119],
+      "to": [-7.41, 37.19],
+      "source": "https://topostext.org/work/144#3.2.1",
+      "locator": "3.2.1",
+      "says": "Turdetania is bounded in the west by the river Anas."
+    },
+    "hills-of-the-algarve": {
+      "line": [[-7.4993, 37.5119], [-7.85, 37.33], [-8.2, 37.3], [-8.59, 37.32], [-9.0, 37.3]],
+      "source": "https://topostext.org/work/22#2.33",
+      "locator": "2.33",
+      "says": "The Celts beyond the Pillars border on the Cynesians, who live farthest to the west. The hills behind the Algarve stand for this border. No source draws it."
+    },
+    "tagus": {
+      "river": ["Tejo", "Tajo"],
+      "from": [-8.77, 39.1],
+      "to": [-6.4364, 39.7342],
+      "source": "https://topostext.org/work/144#3.3.3",
+      "locator": "3.3.3",
+      "says": "Lusitania lies north of the Tagus, and in the south the Tagus is its border."
+    },
+    "celtici-vettones": {
+      "line": [[-6.4364, 39.7342], [-6.15, 39.5], [-6.1, 39.2], [-5.9503, 38.9949]],
+      "source": "https://topostext.org/work/209#2.5.7",
+      "locator": "2.5.6; 2.5.7",
+      "says": "Ptolemy gives Norba, Emerita and Metellinum to the Lusitani and the towns farther east to the Vettones. Strabo has Celts in the west and Vettones higher up between Tagus and Anas (3.1.6)."
+    },
+    "lusitanians-vettones": {
+      "line": [
+        [-7.0941, 41.1108],
+        [-7.0, 40.75],
+        [-7.08, 40.4],
+        [-6.85, 40.25],
+        [-6.45, 40.25],
+        [-6.3, 40.0],
+        [-6.4364, 39.7342]
+      ],
+      "source": "https://topostext.org/work/209#2.5.6",
+      "locator": "2.5.6; 2.5.7",
+      "says": "Caurium belongs to the Lusitani, Capara, Cottaiobriga and Salmantica to the Vettones farther east. The line follows the river Coa and the Sierra de Gata between these towns."
+    },
+    "douro-of-the-callaeci": {
+      "river": ["Duero"],
+      "from": [-8.65, 41.15],
+      "to": [-7.0941, 41.1108],
+      "source": "https://topostext.org/work/148#4.112",
+      "locator": "4.112",
+      "says": "The Durius divides the Gallaeci from Lusitania."
+    },
+    "douro-of-the-astures": {
+      "river": ["Duero"],
+      "from": [-7.0941, 41.1108],
+      "to": [-6.0371, 41.494],
+      "source": "https://topostext.org/work/148#4.112",
+      "locator": "4.112",
+      "says": "The Durius divides the Vettones from Asturia."
+    },
+    "douro-of-the-vaccaei": {
+      "river": ["Duero"],
+      "from": [-6.0371, 41.494],
+      "to": [-5.5989, 41.5286],
+      "source": "https://topostext.org/work/209#2.6.40",
+      "locator": "2.6.40",
+      "says": "Albocela and Sentica belong to the Vaccaei, Ocelum and Salmantica to the Vettones (2.5.7). The Durius, which flows through the land of both (Strabo 3.3.2), stands for the border."
+    },
+    "vaccaei-vettones": {
+      "line": [[-5.5989, 41.5286], [-5.35, 41.2], [-5.05, 41.0], [-4.75, 40.85], [-4.4, 40.6]],
+      "source": "https://topostext.org/work/209#2.5.7",
+      "locator": "2.5.7",
+      "says": "Salmantica and Obila are towns of the Vettones, Cauca and Albocela of the Vaccaei (2.6.40). The line runs between them."
+    },
+    "carpetani-vettones": {
+      "line": [
+        [-4.4, 40.6],
+        [-4.6, 40.35],
+        [-4.95, 40.2],
+        [-5.1, 39.9],
+        [-5.1, 39.6],
+        [-5.0355, 39.3193]
+      ],
+      "source": "https://topostext.org/work/209#2.5.7",
+      "locator": "2.5.7; 2.6.51",
+      "says": "Obila and Augustobriga belong to the Vettones, Libora and Toletum to the Carpetani."
+    },
+    "carpetani-vaccaei": {
+      "line": [[-4.15, 40.71], [-4.4, 40.6]],
+      "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-11/",
+      "locator": "6.51",
+      "says": "Lucullus crosses the Tagus and comes to Cauca, a town of the Vaccaei. He claims to help the Carpetani, whom the Vaccaei had harmed. The mountains between them stand for the border."
+    },
+    "carpetani-celtiberians-mountains": {
+      "line": [[-3.4, 41.15], [-3.58, 41.13], [-3.8, 40.95], [-4.0, 40.79], [-4.15, 40.71]],
+      "source": "https://topostext.org/work/148#3.27",
+      "locator": "3.27",
+      "says": "Segovia is a town of the Celtiberian Arevaci. Complutum and Mantua belong to the Carpetani (Ptolemy 2.6.51). The mountains between them stand for the border."
+    },
+    "carpetani-celtiberians": {
+      "line": [
+        [-2.6058, 39.3542],
+        [-2.95, 39.65],
+        [-3.0, 39.95],
+        [-2.88, 40.25],
+        [-2.88, 40.6],
+        [-3.0, 40.9],
+        [-3.4, 41.15]
+      ],
+      "source": "https://topostext.org/work/144#3.4.12",
+      "locator": "3.4.12; 3.4.13",
+      "says": "The Carpetani live west of the Celtiberians. Segobriga is the capital of Celtiberia and Toletum of Carpetania (Pliny 3.25). Ptolemy gives Caracca and Complutum to the Carpetani, Ergavica and Valeria to the Celtiberians."
+    },
+    "celtiberians-vaccaei": {
+      "line": [
+        [-4.15, 40.71],
+        [-4.3, 41.0],
+        [-4.2, 41.3],
+        [-3.95, 41.5],
+        [-3.68, 41.7],
+        [-3.65, 41.95]
+      ],
+      "source": "https://topostext.org/work/148#3.26",
+      "locator": "3.26; 3.27",
+      "says": "Clunia is the frontier of Celtiberia, and Segovia, Uxama and Termes are Celtiberian. Cauca and Pallantia belong to the Vaccaei, and so does Rauda (Ptolemy 2.6.40)."
+    },
+    "vaccaei-turmogi": {
+      "line": [
+        [-3.65, 41.95],
+        [-3.76, 42.03],
+        [-4.0, 42.08],
+        [-4.2, 42.08],
+        [-4.2, 42.25],
+        [-4.24, 42.4],
+        [-4.33, 42.59],
+        [-4.3, 42.68]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Vaccaei",
+      "locator": "Location",
+      "says": "The rivers Pisuerga and Arlanza are the frontier with the Turmodigi in the east."
+    },
+    "cantabri-vaccaei": {
+      "line": [[-4.3, 42.68], [-4.55, 42.75], [-4.84, 42.77], [-5.1314, 42.7923]],
+      "source": "https://en.wikipedia.org/wiki/Vaccaei",
+      "locator": "Location",
+      "says": "A line between the Esla and the Pisuerga is the border with the Cantabri. It follows the foot of the mountains, because Vellica and Vadinia belong to the Cantabri (Ptolemy 2.6.50)."
+    },
+    "esla": {
+      "river": ["Esla"],
+      "from": [-6.0371, 41.494],
+      "to": [-5.1314, 42.7923],
+      "source": "https://en.wikipedia.org/wiki/Vaccaei",
+      "locator": "Location",
+      "says": "The rivers Cea and Esla part the Vaccaei from the Astures. Florus lets the Astures camp at the river Astura (2.33)."
+    },
+    "astures-cantabri": {
+      "line": [
+        [-5.1314, 42.7923],
+        [-5.2, 42.95],
+        [-5.05, 43.1],
+        [-5.15, 43.35],
+        [-5.07, 43.46],
+        [-5.05, 43.6]
+      ],
+      "source": "https://topostext.org/work/144#3.4.20",
+      "locator": "3.4.20",
+      "says": "Near the town of Noega an estuary of the ocean parts the Astures from the Cantabri. Today the border is seen in the valley of the Sella (Wikipedia, Cantabria)."
+    },
+    "navia": {
+      "line": [
+        [-6.73, 43.7],
+        [-6.73, 43.54],
+        [-6.82, 43.42],
+        [-6.87, 43.22],
+        [-7.0, 42.97],
+        [-7.05, 42.7]
+      ],
+      "source": "https://topostext.org/work/148#4.111",
+      "locator": "4.111",
+      "says": "After the Paesici, who are Astures, the river Navilubio is crossed, and there the peoples of the district of Lucus begin."
+    },
+    "astures-callaeci": {
+      "line": [
+        [-7.05, 42.7],
+        [-7.2, 42.5],
+        [-7.35, 42.35],
+        [-7.2, 42.1],
+        [-7.15, 41.9],
+        [-7.1, 41.6],
+        [-7.06, 41.25],
+        [-7.07, 41.13],
+        [-7.0941, 41.1108]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Astures",
+      "locator": "Introduction; Location",
+      "says": "The Astures hold Nemetobriga near Trives and the northeast of Tras os Montes. Ptolemy too counts Nemetobriga and the Gigurri to them, and Lucus and the Bracarii to the Callaeci (2.6.22 to 2.6.30)."
+    },
+    "cantabri-east": {
+      "line": [
+        [-4.3, 42.68],
+        [-4.15, 42.6],
+        [-3.85, 42.8],
+        [-3.6, 43.0],
+        [-3.35, 43.2],
+        [-3.27, 43.35],
+        [-3.27, 43.5]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cantabria",
+      "locator": "Roman Empire",
+      "says": "The old land of the Cantabri reached to the hill fort of Pena Amaya and along the river Aguera almost to Castro Urdiales."
+    },
+    "celtiberians-berones": {
+      "line": [
+        [-3.65, 41.95],
+        [-3.3, 42.15],
+        [-2.97, 42.22],
+        [-2.53, 42.05],
+        [-2.25, 42.2],
+        [-1.9769, 42.3929]
+      ],
+      "source": "https://topostext.org/work/144#3.4.12",
+      "locator": "3.4.12",
+      "says": "North of the Celtiberians live the Berones with the town Varia on the Ebro. The mountains between Numantia and Varia stand for the border."
+    },
+    "ebro-of-the-celtiberians": {
+      "river": ["Ebro"],
+      "from": [-1.9769, 42.3929],
+      "to": [-1.1383, 41.8078],
+      "source": "https://en.wikipedia.org/wiki/Celtiberians",
+      "locator": "Introduction",
+      "says": "The Ebro clearly divides the Celtiberian lands from peoples of other languages. About 186 BCE Celtiberians fight the Romans near Calagurris on this bank (Livy 39.21)."
+    },
+    "idubeda": {
+      "line": [
+        [-1.1383, 41.8078],
+        [-1.0, 41.6],
+        [-0.95, 41.45],
+        [-1.1, 41.1],
+        [-0.9, 40.8],
+        [-0.67, 40.4],
+        [-1.0, 40.1]
+      ],
+      "source": "https://topostext.org/work/144#3.4.12",
+      "locator": "3.4.10; 3.4.12",
+      "says": "The mountains of Idubeda run beside the Ebro to the Mediterranean. Behind them Celtiberia begins, and in the east it ends at them. Polybius too sees a range between Iberia and Celtiberia, behind Saguntum (3.17)."
+    },
+    "celtiberians-south": {
+      "line": [[-1.0, 40.1], [-1.3, 39.9], [-1.65, 39.65], [-2.1, 39.45], [-2.6058, 39.3542]],
+      "source": "https://topostext.org/work/144#3.4.12",
+      "locator": "3.4.12",
+      "says": "In the south Celtiberia ends at the Oretani, Bastetani and Edetani. Valeria is a town of the Celtiberians (Ptolemy 2.6.51)."
+    },
+    "ilergetes-vascones": {
+      "line": [[-1.1383, 41.8078], [-0.98, 42.1], [-0.85, 42.5], [-0.75, 42.94]],
+      "source": "https://topostext.org/work/144#3.4.10",
+      "locator": "3.4.10",
+      "says": "The Iaccetani live at the foot of the Pyrenees down to Ilerda and Osca, towns of the Ilergetes. The Vascones with Pompelon lie beyond them."
+    },
+    "liris": {
+      "line": [
+        [13.86, 41.39],
+        [13.77, 41.41],
+        [13.67, 41.45],
+        [13.6, 41.49],
+        [13.52, 41.55],
+        [13.55, 41.62],
+        [13.57, 41.68],
+        [13.62, 41.73]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Samnite_Wars",
+      "locator": "Background",
+      "says": "Modern historians have proposed that the treaty of 354 BCE made the river Liris (Liri) the line between the spheres of influence of Rome and the Samnites"
+    },
+    "comino": {
+      "line": [[13.62, 41.73], [13.78, 41.75], [13.9, 41.76], [14.0, 41.77]],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Samnites",
+      "locator": "Paragraph on the Samnite alliance",
+      "says": "The Paeligni are the northern neighbours of the Samnite alliance. The line keeps to the ridge between the Liris and the upper Sangro"
+    },
+    "sagrus-upper": {
+      "line": [[14.0, 41.77], [14.11, 41.79], [14.2, 41.86], [14.29, 41.93], [14.35, 41.97]],
+      "source": "https://topostext.org/work/144#5.4.2",
+      "locator": "5.4.2",
+      "says": "The river Sagrus (Sangro) is the border towards the Paeligni. Strabo says it of the Frentani, farther down the river"
+    },
+    "frentani-inland": {
+      "line": [
+        [14.35, 41.97],
+        [14.47, 41.95],
+        [14.58, 41.9],
+        [14.66, 41.83],
+        [14.76, 41.74],
+        [14.84, 41.67],
+        [14.97, 41.6]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Frentani",
+      "locator": "First paragraphs",
+      "says": "No clear natural border divides them from the Samnites. The Frentani hold the lower slopes, the Samnites the high mountains"
+    },
+    "apulia-north": {
+      "line": [[14.97, 41.6], [15.0, 41.52], [15.06, 41.43]],
+      "source": "https://topostext.org/work/144#5.4.3",
+      "locator": "5.4.3",
+      "says": "Samnium lies inland and reaches as far as the Frentani and the Daunians of Apulia"
+    },
+    "apulia-middle": {
+      "line": [[15.06, 41.43], [15.12, 41.37], [15.15, 41.32]],
+      "source": "https://topostext.org/work/144#5.4.3",
+      "locator": "5.4.3",
+      "says": "Samnium lies inland and reaches as far as the Frentani and the Daunians of Apulia"
+    },
+    "apulia-south": {
+      "line": [
+        [15.15, 41.32],
+        [15.22, 41.25],
+        [15.29, 41.18],
+        [15.4, 41.13],
+        [15.5, 41.08],
+        [15.56, 41.03]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hirpini",
+      "locator": "First paragraphs; Towns and cities",
+      "says": "The Hirpini hold the mountains above the plain of Apulia. Trivicum and Aquilonia are theirs and lie near the border"
+    },
+    "aufidus-venusia": {
+      "river": ["Ofanto"],
+      "from": [15.56, 41.03],
+      "to": [15.58, 41.1],
+      "source": "https://topostext.org/work/142#9.20.9",
+      "locator": "9.20.9",
+      "says": "Forentum (Lavello), just east of here, is a town of Apulia"
+    },
+    "venusia-east": {
+      "line": [[15.58, 41.1], [15.7, 41.04], [15.78, 41.01], [15.87, 40.99], [15.87, 40.9]],
+      "source": "https://topostext.org/work/144#6.1.3",
+      "locator": "6.1.3",
+      "says": "Venusia (Venosa) is a Samnite town"
+    },
+    "vulture": {
+      "line": [[15.87, 40.9], [15.75, 40.86], [15.6, 40.86], [15.45, 40.87]],
+      "source": "https://topostext.org/work/144#6.1.3",
+      "locator": "6.1.3",
+      "says": "The Lucanians live next to the Samnites. Venusia and the towns from there towards Campania are Samnite"
+    },
+    "aufidus": {
+      "river": ["Ofanto"],
+      "from": [15.45, 40.9],
+      "to": [15.56, 41.03],
+      "source": "https://en.wikipedia.org/wiki/Hirpini",
+      "locator": "First paragraphs",
+      "says": "The south of the Hirpini is the upper valley of the Aufidus (Ofanto)"
+    },
+    "conza": {
+      "line": [[15.45, 40.87], [15.4, 40.83], [15.32, 40.81], [15.22, 40.81]],
+      "source": "https://en.wikipedia.org/wiki/Hirpini",
+      "locator": "Towns and cities",
+      "says": "Compsa near the head of the Aufidus belongs to the Hirpini and borders on Lucania"
+    },
+    "campania-south": {
+      "line": [
+        [15.22, 40.81],
+        [15.13, 40.77],
+        [15.0, 40.77],
+        [14.87, 40.8],
+        [14.76, 40.86],
+        [14.72, 40.93],
+        [14.66, 40.98]
+      ],
+      "source": "https://en.wikipedia.org/wiki/Hirpini",
+      "locator": "Towns and cities",
+      "says": "Abellinum lies on the border with Campania. The mountains are of the Hirpini, the plain is not"
+    },
+    "campania-north": {
+      "line": [
+        [14.66, 40.98],
+        [14.56, 41.0],
+        [14.47, 41.04],
+        [14.36, 41.09],
+        [14.27, 41.11],
+        [14.24, 41.16],
+        [14.19, 41.23],
+        [14.12, 41.31],
+        [14.06, 41.35]
+      ],
+      "source": "https://topostext.org/work/142#7.29.6",
+      "locator": "7.29.6",
+      "says": "The hills of Tifata stand above Capua and the plain. In 343 BCE the Samnites seize them, leave a strong force there and come down into the plain"
+    },
+    "sidicini": {
+      "line": [[14.06, 41.35], [13.96, 41.37], [13.86, 41.39]],
+      "source": "https://topostext.org/work/142#7.29.6",
+      "locator": "7.29.4 to 7.29.6",
+      "says": "The Sidicini are a people of their own. The Samnites attack them before they turn against Campania"
+    },
+    "liris-watershed": {
+      "line": [
+        [14.06, 41.35],
+        [14.0, 41.42],
+        [13.96, 41.48],
+        [13.97, 41.57],
+        [13.94, 41.69],
+        [14.0, 41.77]
+      ],
+      "source": "https://topostext.org/work/142#10.1.1",
+      "locator": "10.1.1",
+      "says": "Rome settles colonists in the valley of the Liris, at Sora. The line keeps to the ridge between the Liris and the Volturnus"
+    },
+    "volturnus-valley": {
+      "line": [
+        [14.52, 41.38],
+        [14.37, 41.45],
+        [14.2, 41.49],
+        [14.1, 41.52],
+        [13.98, 41.57],
+        [13.94, 41.69],
+        [14.0, 41.77]
+      ],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Samnites",
+      "locator": "Paragraph on the Samnite alliance",
+      "says": "After the war with Pyrrhus, Venafrum and Allifae in the valley of the Volturnus come under Roman prefects"
+    },
+    "latin-belt-north": {
+      "line": [[15.06, 41.43], [14.92, 41.42], [14.8, 41.42], [14.68, 41.39], [14.52, 41.38]],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Samnites",
+      "locator": "Paragraph on the Samnite alliance",
+      "says": "The lands of Saticula, Beneventum, the Ager Taurasinus and Luceria form a belt in Latin hands. North of it the Samnites remain"
+    },
+    "latin-belt-south": {
+      "line": [
+        [14.66, 40.98],
+        [14.75, 41.02],
+        [14.84, 41.06],
+        [14.94, 41.11],
+        [15.0, 41.21],
+        [15.05, 41.29],
+        [15.15, 41.32]
+      ],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Samnites",
+      "locator": "Paragraph on the Samnite alliance",
+      "says": "The same belt cuts the Hirpini off from the other Samnites"
+    },
+    "marrucini": {
+      "line": [[14.35, 41.97], [14.34, 42.07], [14.28, 42.2], [14.28, 42.3], [14.33, 42.41]],
+      "source": "https://en.wikipedia.org/wiki/Frentani",
+      "locator": "First paragraphs",
+      "says": "Ortona and Anxanum (Lanciano) are towns of the Frentani, so they come within a few miles of the Aternus"
+    },
+    "adriatic-frentani": {
+      "sea": [[14.4, 42.5], [14.62, 42.38], [14.9, 42.2], [15.1, 42.08], [15.38, 42.02]]
+    },
+    "frento": {
+      "line": [[15.29, 41.92], [15.22, 41.85], [15.14, 41.77], [15.06, 41.7], [14.97, 41.6]],
+      "source": "https://en.wikipedia.org/wiki/Frentani",
+      "locator": "First paragraphs; Geography; Pliny 3.103",
+      "says": "Some ancient writers count Larinum to the Frentani, whose land then reaches to the river Frento (Fortore). Pliny and most others end them at the Tifernus (Biferno). Strabo only says that the Frentani and Apulian Teanum are neighbours (5.4.2)"
+    },
+    "silarus": {
+      "line": [
+        [15.22, 40.81],
+        [15.24, 40.73],
+        [15.23, 40.65],
+        [15.12, 40.57],
+        [15.02, 40.52],
+        [14.94, 40.48]
+      ],
+      "source": "https://topostext.org/work/144#5.4.13",
+      "locator": "5.4.13",
+      "says": "The river Silaris (Sele) separates old Campania from Lucania"
+    },
+    "tyrrhenian-lucani": {
+      "sea": [
+        [14.84, 40.46],
+        [14.8, 40.2],
+        [14.95, 40.05],
+        [15.2, 39.93],
+        [15.45, 39.92],
+        [15.65, 39.82],
+        [15.72, 39.73]
+      ]
+    },
+    "isthmus": {
+      "line": [[15.81, 39.77], [15.86, 39.83], [15.95, 39.86], [16.08, 39.84], [16.22, 39.8]],
+      "source": "https://topostext.org/work/144#6.1.4",
+      "locator": "6.1.4",
+      "says": "Lucania ends at the river Laus and at the isthmus from Thurii to Cerilli. Beyond it live the Bruttians"
+    },
+    "magna-graecia": {
+      "line": [
+        [16.22, 39.8],
+        [16.33, 39.93],
+        [16.4, 40.08],
+        [16.47, 40.22],
+        [16.56, 40.36],
+        [16.66, 40.47]
+      ],
+      "source": "https://topostext.org/work/144#6.1.2",
+      "locator": "6.1.2",
+      "says": "Greeks hold the coast of the Gulf of Tarentum. The Lucanians live inland, above the gulf"
+    },
+    "bradanus": {
+      "line": [
+        [16.66, 40.47],
+        [16.55, 40.57],
+        [16.42, 40.67],
+        [16.25, 40.75],
+        [16.13, 40.84],
+        [16.0, 40.9],
+        [15.87, 40.9]
+      ],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lucania",
+      "locator": "First paragraph",
+      "says": "The river Bradanus (Bradano) is the limit in the north east"
+    },
+    "camerinum": {
+      "line": [
+        [13.01, 43.45],
+        [13.06, 43.34],
+        [13.11, 43.24],
+        [13.15, 43.15],
+        [13.16, 43.05],
+        [13.2, 42.95]
+      ],
+      "source": "https://topostext.org/work/144#5.2.10",
+      "locator": "5.2.10",
+      "says": "Camerinum is Umbrian and lies in the mountains that border on Picenum"
+    },
+    "picenum-sabines": {
+      "line": [[13.2, 42.95], [13.27, 42.82], [13.3, 42.76]],
+      "source": "https://topostext.org/work/144#5.4.2",
+      "locator": "5.4.2",
+      "says": "The Picentes hold the land between the mountains and the sea"
+    },
+    "truentus": {
+      "line": [
+        [13.3, 42.76],
+        [13.42, 42.75],
+        [13.56, 42.82],
+        [13.68, 42.87],
+        [13.8, 42.89],
+        [13.92, 42.89]
+      ],
+      "source": "https://topostext.org/work/148#3.110",
+      "locator": "3.110 and 3.111",
+      "says": "Pliny ends the district of the Praetutii at Tervium, a little north of the river Truentus (Tronto), and begins Picenum there. The river stands for the border. Asculum is the most famous town of Picenum"
+    },
+    "adriatic-picenum": {
+      "sea": [
+        [14.05, 42.89],
+        [14.0, 43.1],
+        [13.88, 43.35],
+        [13.78, 43.56],
+        [13.62, 43.72],
+        [13.45, 43.72]
+      ]
+    },
+    "tiber": {
+      "river": ["Tevere"],
+      "from": [12.07, 43.79],
+      "to": [12.46, 42.4],
+      "source": "https://topostext.org/work/144#5.2.1",
+      "locator": "5.2.1",
+      "says": "The Tiber flows between the Etruscans and Umbria, farther down between the Etruscans and the Sabines"
+    },
+    "sabines": {
+      "line": [
+        [12.46, 42.4],
+        [12.58, 42.47],
+        [12.72, 42.53],
+        [12.82, 42.62],
+        [12.9, 42.73],
+        [12.96, 42.83],
+        [13.07, 42.9],
+        [13.2, 42.95]
+      ],
+      "source": "https://topostext.org/work/148#3.114",
+      "locator": "3.107, 3.113 and 3.114",
+      "says": "Ocriculum, Narnia, Interamna and Spoletium are listed among the Umbrian towns. The Sabines have Reate and Nursia"
+    },
+    "umbria-north": {
+      "line": [[11.95, 44.17], [11.93, 43.97], [12.07, 43.79]],
+      "source": "https://topostext.org/work/148#3.114",
+      "locator": "3.114",
+      "says": "The people of Sarsina are Umbrians"
+    },
+    "pathissus": {
+      "river": ["", "Tisa"],
+      "from": [20.28, 45.14],
+      "to": [24.15, 47.91],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dacia",
+      "locator": "First paragraph",
+      "says": "The river Pathissus (Tisza) is the western border of Dacia. Ptolemy 3.8.1 gives the same line"
+    },
+    "tisza-source": {
+      "line": [[24.15, 47.91], [24.45, 47.72], [24.85, 47.61]],
+      "source": "https://topostext.org/work/209#3.8.1",
+      "locator": "3.7.1 and 3.8.1",
+      "says": "In the north west Dacia reaches as far as the Carpathians, where the Tibiscus (Tisza) comes from"
+    },
+    "carpathians": {
+      "line": [
+        [24.85, 47.61],
+        [25.2, 47.4],
+        [25.55, 47.15],
+        [25.85, 46.85],
+        [26.05, 46.57],
+        [26.35, 46.2],
+        [26.35, 45.85],
+        [26.1, 45.6],
+        [25.93, 45.52],
+        [25.57, 45.48],
+        [25.28, 45.45],
+        [24.74, 45.6],
+        [24.28, 45.57],
+        [23.9, 45.42],
+        [23.54, 45.34],
+        [23.2, 45.3],
+        [22.8, 45.28],
+        [22.55, 45.0],
+        [22.5, 44.72]
+      ],
+      "source": "https://topostext.org/work/144#7.3.12",
+      "locator": "7.3.12 and 7.3.13",
+      "says": "The Getae live towards the Black Sea and the east, the Dacians towards Germania. On the Danube they meet at the cataracts (Iron Gates). That the line in between follows the Carpathians is our reading"
+    },
+    "danube-dacians": {
+      "river": ["Danube"],
+      "from": [22.5, 44.66],
+      "to": [20.28, 45.14],
+      "source": "https://topostext.org/work/144#7.3.13",
+      "locator": "7.3.13",
+      "says": "Above the cataracts the Danube flows through the land of the Dacians"
+    },
+    "danube-boii": {
+      "river": ["Danube", "Donau"],
+      "from": [20.28, 45.14],
+      "to": [17.1, 48.14],
+      "source": "https://en.wikipedia.org/wiki/Dacia",
+      "locator": "1st century BC; the land of the Boii: Strabo 7.5.2",
+      "says": "Under Burebista the land of the Dacians reaches the middle Danube. Before that the country beyond the river Parisus belonged to the Boii and Taurisci"
+    },
+    "hercynian-forest": {
+      "line": [
+        [17.1, 48.17],
+        [17.5, 48.38],
+        [18.08, 48.33],
+        [18.6, 48.3],
+        [19.1, 48.25],
+        [19.66, 48.35],
+        [20.05, 48.42],
+        [20.6, 48.62],
+        [21.25, 48.7],
+        [21.8, 48.75],
+        [22.3, 48.63],
+        [22.85, 48.45],
+        [23.4, 48.27],
+        [23.9, 48.1],
+        [24.15, 47.95]
+      ],
+      "source": "https://topostext.org/work/683#6.25",
+      "locator": "6.25",
+      "says": "The Hercynian Forest runs along the Danube as far as the borders of the Dacians and the Anartes"
+    },
+    "danube-upper-getae": {
+      "river": ["Danube"],
+      "from": [22.5, 44.66],
+      "to": [24.46, 43.74],
+      "source": "https://topostext.org/work/144#7.3.13",
+      "locator": "7.3.13",
+      "says": "Below the cataracts the river is called Ister and flows past the land of the Getae"
+    },
+    "danube-lower-getae": {
+      "river": ["Danube", ""],
+      "from": [24.46, 43.74],
+      "to": [28.05, 45.42],
+      "source": "https://topostext.org/work/144#7.3.13",
+      "locator": "7.3.13",
+      "says": "Below the cataracts the river is called Ister and flows past the land of the Getae"
+    },
+    "danube-delta": {
+      "river": ["Danube", "Bratul Sulina", "Bratul Chillia"],
+      "from": [28.05, 45.42],
+      "to": [29.68, 45.15],
+      "source": "https://topostext.org/work/22#4.99",
+      "locator": "4.99",
+      "says": "Scythia begins at the Ister (Danube), where the river flows into the sea"
+    },
+    "pontus": {
+      "sea": [
+        [29.85, 45.1],
+        [29.75, 44.8],
+        [29.2, 44.55],
+        [28.95, 44.3],
+        [28.85, 44.0],
+        [28.8, 43.7],
+        [28.7, 43.3],
+        [28.25, 43.15],
+        [28.1, 42.95],
+        [28.05, 42.68]
+      ]
+    },
+    "haemus": {
+      "line": [
+        [27.9, 42.7],
+        [27.4, 42.8],
+        [26.95, 42.93],
+        [26.45, 42.87],
+        [25.9, 42.8],
+        [25.32, 42.75],
+        [24.92, 42.72],
+        [24.4, 42.75],
+        [23.95, 42.8],
+        [23.45, 43.0]
+      ],
+      "source": "https://topostext.org/work/52#2.96",
+      "locator": "2.96",
+      "says": "The Getae live beyond the Haemus range. Others who fight like them live south of the Danube near the Black Sea"
+    },
+    "oescus": {
+      "line": [
+        [23.45, 43.0],
+        [23.6, 43.13],
+        [23.95, 43.22],
+        [24.2, 43.35],
+        [24.4, 43.6],
+        [24.46, 43.72]
+      ],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Getae",
+      "locator": "First paragraph",
+      "says": "Their first home seems to be the right bank of the Danube, between the rivers Oescus (Iskar) and Iatrus (Yantra). So the Oescus is taken as their western edge"
+    },
+    "hierasus": {
+      "line": [
+        [28.05, 45.42],
+        [27.7, 45.52],
+        [27.38, 45.75],
+        [27.2, 46.08],
+        [27.02, 46.5],
+        [26.95, 46.9],
+        [26.73, 47.25],
+        [26.4, 47.6],
+        [26.07, 47.95],
+        [25.6, 48.0],
+        [25.2, 47.8],
+        [24.85, 47.61]
+      ],
+      "source": "https://topostext.org/work/209#3.8.2",
+      "locator": "3.8.2",
+      "says": "The river Hierasus (Siret) is the eastern border of Dacia, from the Danube at Dinogetia northwards"
+    },
+    "bugeac": {
+      "sea": [[29.85, 45.15], [29.95, 45.4], [30.1, 45.7], [30.45, 45.9], [30.62, 46.0]]
+    },
+    "tyras": {
+      "river": ["Dniester"],
+      "from": [30.45, 46.12],
+      "to": [26.5, 48.5],
+      "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dacia",
+      "locator": "First paragraph",
+      "says": "The Tyras (Dniester) is the eastern border of Dacia"
+    },
+    "tyras-bend": {
+      "line": [[26.5, 48.5], [25.9, 48.25], [25.3, 47.95], [24.85, 47.61]],
+      "source": "https://topostext.org/work/209#3.8.1",
+      "locator": "3.8.1",
+      "says": "In the north Dacia reaches from the Carpathians to the bend of the Tyras"
+    }
+  },
+  "peoples": {
+    "gauls": {
+      "de": "Gallier",
+      "en": "Gauls",
+      "wikidata": "Q273854",
+      "held": [
+        {
+          "from": "-0399",
+          "to": "-0217",
+          "ring": [
+            "ocean",
+            "-gironde",
+            "-garonne-lower",
+            "tarn",
+            "cevennes",
+            "rhone-upper",
+            "jura",
+            "rhine-sequani",
+            "sequani-north",
+            "marne",
+            "seine"
+          ],
+          "source": "https://topostext.org/work/142#5.34.1",
+          "locator": "5.34.1; year: Wikipedia, Cenomani (Cisalpine Gaul), Origins; borders: Caesar 1.1",
+          "because": "Livy tells that the Celts held a third of Gaul when some of them left for Italy. Historians date that around 400 BCE. The borders are those that Caesar wrote down later. In 218 BCE a source shows more"
+        },
+        {
+          "from": "-0217",
+          "to": "-0119",
+          "ring": [
+            "ocean",
+            "-gironde",
+            "-garonne-lower",
+            "-garonne-upper",
+            "pyrenees-east",
+            "gulf-of-lion",
+            "rhone-lower",
+            "durance",
+            "alps-gaul",
+            "-rhone-geneva",
+            "jura",
+            "rhine-sequani",
+            "sequani-north",
+            "marne",
+            "seine"
+          ],
+          "source": "https://topostext.org/work/142#21.24",
+          "locator": "21.24, 21.26 and 21.31; also Polybius 3.37.9; end: Wikipedia, Allobroges, Annexion to the Roman Republic",
+          "because": "In 218 BCE Hannibal meets Gauls from the Pyrenees to the Rhone and then the Allobroges. In 121 BCE Rome defeats Allobroges and Arverni and takes the south"
+        },
+        {
+          "from": "-0119",
+          "to": "-0049",
+          "ring": [
+            "ocean",
+            "-gironde",
+            "-garonne-lower",
+            "tarn",
+            "cevennes",
+            "rhone-upper",
+            "jura",
+            "rhine-sequani",
+            "sequani-north",
+            "marne",
+            "seine"
+          ],
+          "source": "https://topostext.org/work/683#8.46",
+          "locator": "8.46",
+          "because": "Rome keeps the south after 121 BCE. At the end of 51 BCE Caesar sees all of Gaul as conquered"
+        }
+      ]
+    },
+    "belgae": {
+      "de": "Belger",
+      "en": "Belgae",
+      "wikidata": "Q337104",
+      "held": [
+        {
+          "from": "-0249",
+          "to": "-0049",
+          "ring": ["rhine-lower", "channel", "-seine", "-marne", "-sequani-north"],
+          "source": "https://en.wikipedia.org/wiki/Belgae",
+          "locator": "Introduction; Culture; end: Caesar 8.6 to 8.23",
+          "because": "Historians see the Belgae here from the 3rd century BCE on. A new kind of sanctuary begins around 250 BCE. Caesar fights the last Belgian war in 51 BCE"
+        }
+      ]
+    },
+    "aquitani": {
+      "de": "Aquitanier",
+      "en": "Aquitani",
+      "wikidata": "Q1255605",
+      "held": [
+        {
+          "from": "-0199",
+          "to": "-0049",
+          "ring": [
+            "garonne-upper",
+            "garonne-lower",
+            "gironde",
+            "biscay",
+            "pyrenees-vascones",
+            "pyrenees-west"
+          ],
+          "source": "https://topostext.org/work/683#8.46",
+          "locator": "8.46; start: Wikipedia Aquitani, Coinage",
+          "because": "From the 3rd century BCE on the Garonne divides the coins of the Gauls from those of the south. In 51 BCE all peoples of Aquitania give hostages to Caesar"
+        }
+      ]
+    },
+    "helvetii": {
+      "de": "Helvetier",
+      "en": "Helvetii",
+      "wikidata": "Q48616",
+      "held": [
+        {
+          "from": "-0099",
+          "to": "-0049",
+          "ring": ["-jura", "rhone-geneva", "-alps-helvetii", "-rhine-helvetii"],
+          "source": "https://topostext.org/work/683#1.2",
+          "locator": "1.2, 1.5 and 1.28; start: Wikipedia, Helvetii, Earliest historical sources and settlement; end: 8.46",
+          "because": "Historians think that the Helvetii left their older home beyond the Rhine in the late 2nd century BCE. In 58 BCE they burn their villages and leave, but Caesar sends the survivors back to the same land. At the end of 51 BCE all of Gaul counts as conquered"
+        }
+      ]
+    },
+    "insubres": {
+      "de": "Insubrer",
+      "en": "Insubres",
+      "wikidata": "Q1097266",
+      "held": [
+        {
+          "from": "-0395",
+          "to": "-0192",
+          "ring": ["ticino", "po-insubres", "po-boii-insubres", "-oglio", "-alps-insubres"],
+          "source": "https://topostext.org/work/148#3.125",
+          "locator": "3.125; end: Livy 34.46 and Wikipedia, Insubres, Second Punic War and conquest",
+          "because": "Nepos names them at the fall of the town of Melpum in 396 BCE, and historians think that they were there even before. In 194 BCE they fight Rome for the last time, near Milan"
+        }
+      ]
+    },
+    "cenomani": {
+      "de": "Cenomanen",
+      "en": "Cenomani",
+      "wikidata": "Q1254768",
+      "held": [
+        {
+          "from": "-0395",
+          "to": "-0195",
+          "ring": ["oglio", "po-boii-cenomani", "-adige-to-po", "-adige", "-alps-cenomani"],
+          "source": "https://topostext.org/work/142#32.30",
+          "locator": "32.30; start: Livy 5.35.1",
+          "because": "They came with the Gauls who took the plain shortly after 400 BCE. In 197 BCE they give up at the Mincio"
+        }
+      ]
+    },
+    "boii": {
+      "de": "Boier",
+      "en": "Boii",
+      "wikidata": "Q140468114",
+      "held": [
+        {
+          "from": "-0395",
+          "to": "-0189",
+          "ring": [
+            "po-boii-insubres",
+            "po-boii-cenomani",
+            "po-boii-veneti",
+            "lingones",
+            "-utens-upper",
+            "-boii-apennines",
+            "-boii-foot",
+            "-trebbia"
+          ],
+          "source": "https://topostext.org/work/142#36.38",
+          "locator": "36.38 and 36.39; start: Pliny 3.125",
+          "because": "Nepos names the Boii at the fall of Melpum in 396 BCE. In 191 BCE they surrender and lose nearly half of their land"
+        }
+      ]
+    },
+    "senones": {
+      "de": "Senonen",
+      "en": "Senones",
+      "wikidata": "Q1048883",
+      "held": [
+        {
+          "from": "-0390",
+          "to": "-0281",
+          "ring": ["utens-lower", "adriatic-senones", "aesis", "senones-inland"],
+          "source": "https://topostext.org/work/129#2.19.9",
+          "locator": "2.19.9; start: Livy 5.35.3 and Diodorus 14.113.3; year of the end: Wikipedia, Senones, Introduction",
+          "because": "They were the last to come, shortly before they marched on Rome. In 283 BCE Rome drives them out"
+        }
+      ]
+    },
+    "veneti-of-the-adriatic": {
+      "de": "Veneter",
+      "en": "Veneti",
+      "wikidata": "Q220379",
+      "held": [
+        {
+          "from": "-0395",
+          "to": "-0173",
+          "ring": [
+            "po-boii-veneti",
+            "po-veneti",
+            "-adriatic-veneti",
+            "-tagliamento",
+            "-alps-veneti",
+            "adige",
+            "adige-to-po"
+          ],
+          "source": "https://topostext.org/work/129#2.17.3",
+          "locator": "2.17.3; end: Livy 41.27; year: Wikipedia, Adriatic Veneti, Roman period",
+          "because": "They still hold their corner of the plain when the Gauls take the rest. In 175 BCE Padua asks Rome to end its civil war"
+        }
+      ]
+    },
+    "ligurians": {
+      "de": "Ligurer",
+      "en": "Ligurians",
+      "wikidata": "Q207023",
+      "held": [
+        {
+          "from": "-0237",
+          "to": "-0178",
+          "ring": [
+            "ligurian-sea",
+            "apuan-coast",
+            "serchio",
+            "panaro",
+            "-boii-foot",
+            "-anares",
+            "-po-upper",
+            "monviso-to-var",
+            "var"
+          ],
+          "source": "https://topostext.org/work/129#2.16.1",
+          "locator": "2.16.1; start: Wikipedia, Ligures, Roman conquest; end: Livy 40.38",
+          "because": "Rome fights them for the first time in 238 BCE. In 180 BCE it deports the Apuani from the mountains north of Pisa"
+        },
+        {
+          "from": "-0178",
+          "to": "-0153",
+          "ring": [
+            "ligurian-sea",
+            "magra",
+            "veleiates",
+            "-anares",
+            "-po-upper",
+            "monviso-to-var",
+            "var"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Ligures",
+          "locator": "Roman conquest; border: Pliny 3.48",
+          "because": "In 180 BCE Rome takes most of the Apuani away. From then on the land is drawn to the Magra, which Pliny names as the border of Liguria later on. In 155 BCE Rome beats the last Apuani"
+        }
+      ]
+    },
+    "iberians": {
+      "de": "Iberer",
+      "en": "Iberians",
+      "wikidata": "Q190992",
+      "held": [
+        {
+          "from": "-0499",
+          "to": "-0193",
+          "ring": [
+            "pyrenees-west",
+            "pyrenees-east",
+            "sea-iberians",
+            "bastetani-turdetani",
+            "bastetani-oretani",
+            "-celtiberians-south",
+            "-idubeda",
+            "ilergetes-vascones"
+          ],
+          "source": "https://topostext.org/work/241#I330.10",
+          "locator": "Hesdetes; Ilaraugatai; Mastianoi; Misgetes",
+          "because": "About 500 BCE Hecataeus names Hesdetes, Ilaraugatai and Misgetes as Iberians and the Mastianoi near the Pillars of Heracles. In 195 BCE Cato subdues all of Spain north of the Ebro and has the walls of its cities pulled down (Livy 34.16 to 34.21). The south had come to Rome in the war with Hannibal."
+        }
+      ]
+    },
+    "turdetani": {
+      "de": "Turdetaner",
+      "en": "Turdetani",
+      "wikidata": "Q1353723",
+      "held": [
+        {
+          "from": "-0236",
+          "to": "-0193",
+          "ring": [
+            "sea-turdetani",
+            "-guadiana-mouth",
+            "-guadiana-of-the-celtici",
+            "-guadiana-of-the-vettones",
+            "-oretani-turdetani",
+            "-bastetani-turdetani"
+          ],
+          "source": "https://topostext.org/work/144#3.2.14",
+          "locator": "3.2.14",
+          "because": "When the Carthaginians came under Hamilcar in 237 BCE they found the people of Turdetania rich in silver. In 195 BCE the Romans beat them in battle, and Cato marches against them but cannot bring them to a battle (Livy 34.17 and 34.19). Livy tells of no surrender, but he names no later war with them."
+        }
+      ]
+    },
+    "oretani": {
+      "de": "Oretaner",
+      "en": "Oretani",
+      "wikidata": "Q928583",
+      "held": [
+        {
+          "from": "-0227",
+          "to": "-0190",
+          "ring": ["bastetani-oretani", "guadiana-of-the-oretani", "-oretani-turdetani"],
+          "source": "https://topostext.org/work/134#25.10.3",
+          "locator": "25.10.3; 25.12",
+          "because": "The king of the Orissi defeats Hamilcar about 228 BCE, and Hasdrubal takes their twelve cities. In 192 BCE the Roman Fulvius conquers towns of the Oretani and marches on to the Tagus (Livy 35.22)."
+        }
+      ]
+    },
+    "carpetani": {
+      "de": "Karpetaner",
+      "en": "Carpetani",
+      "wikidata": "Q765825",
+      "held": [
+        {
+          "from": "-0219",
+          "to": "-0177",
+          "ring": [
+            "-guadiana-of-the-oretani",
+            "carpetani-celtiberians",
+            "carpetani-celtiberians-mountains",
+            "carpetani-vaccaei",
+            "carpetani-vettones"
+          ],
+          "source": "https://topostext.org/work/129#3.14.1",
+          "locator": "3.14",
+          "because": "In 220 BCE the Carpetani attack Hannibal at the Tagus. In 192 BCE Rome takes Toletum (Livy 35.22), in 179 BCE Gracchus takes Alce and binds all tribes by treaties (Livy 40.49, Appian 6.43). From then on the Carpetani are allies of Rome (Wikipedia, Carpetani)."
+        }
+      ]
+    },
+    "celtiberians": {
+      "de": "Keltiberer",
+      "en": "Celtiberians",
+      "wikidata": "Q5011445",
+      "held": [
+        {
+          "from": "-0218",
+          "to": "-0131",
+          "ring": [
+            "-carpetani-celtiberians",
+            "-celtiberians-south",
+            "-idubeda",
+            "-ebro-of-the-celtiberians",
+            "-celtiberians-berones",
+            "-celtiberians-vaccaei",
+            "-carpetani-celtiberians-mountains"
+          ],
+          "source": "https://topostext.org/work/129#3.17.1",
+          "locator": "3.17.2",
+          "because": "Polybius names Celtiberia behind the mountains of Saguntum when Hannibal attacks that city in 219 BCE. In 133 BCE Numantia falls, and ten senators from Rome settle the affairs of the conquered land (Appian 6.98 and 6.99)."
+        }
+      ]
+    },
+    "vaccaei": {
+      "de": "Vaccäer",
+      "en": "Vaccaei",
+      "wikidata": "Q2310278",
+      "held": [
+        {
+          "from": "-0219",
+          "to": "-0070",
+          "ring": [
+            "douro-of-the-vaccaei",
+            "vaccaei-vettones",
+            "-carpetani-vaccaei",
+            "celtiberians-vaccaei",
+            "vaccaei-turmogi",
+            "cantabri-vaccaei",
+            "-esla"
+          ],
+          "source": "https://topostext.org/work/129#3.14.1",
+          "locator": "3.14.1",
+          "because": "In 220 BCE Hannibal takes two cities of the Vaccaei. Rome wages war on them from 151 BCE without holding them. When the war of Sertorius ends in 72 BCE, all cities but two surrender to Pompey (Orosius 5.23.14)."
+        }
+      ]
+    },
+    "vettones": {
+      "de": "Vettonen",
+      "en": "Vettones",
+      "wikidata": "Q924779",
+      "held": [
+        {
+          "from": "-0192",
+          "to": "-0131",
+          "ring": [
+            "guadiana-of-the-vettones",
+            "-celtici-vettones",
+            "-lusitanians-vettones",
+            "douro-of-the-astures",
+            "douro-of-the-vaccaei",
+            "vaccaei-vettones",
+            "carpetani-vettones"
+          ],
+          "source": "https://topostext.org/work/142#35.7",
+          "locator": "35.7",
+          "because": "In 193 BCE Vettones, Vaccaei and Celtiberians are beaten near Toletum. Caepio lays their fields waste in the last year of Viriathus (Appian 6.70). In 133 BCE senators from Rome order the land that Brutus and Scipio had taken (Appian 6.99)."
+        }
+      ]
+    },
+    "lusitanians": {
+      "de": "Lusitaner",
+      "en": "Lusitanians",
+      "wikidata": "Q837549",
+      "held": [
+        {
+          "from": "-0217",
+          "to": "-0135",
+          "ring": ["sea-lusitanians", "douro-of-the-callaeci", "lusitanians-vettones", "-tagus"],
+          "source": "https://topostext.org/work/142#21.43",
+          "locator": "21.43",
+          "because": "In 218 BCE Hannibal speaks to his men of the mountains of Lusitania where they had been. After the death of Viriathus Brutus conquers the towns between Tagus and Durius in 138 BCE and crosses the Durius in 137 BCE (Appian 6.71 to 6.73, Strabo 3.3.1)."
+        }
+      ]
+    },
+    "celtici": {
+      "de": "Keltiker",
+      "en": "Celtici",
+      "wikidata": "Q11916395",
+      "held": [
+        {
+          "from": "-0429",
+          "to": "-0135",
+          "ring": [
+            "sea-celtici",
+            "tagus",
+            "celtici-vettones",
+            "guadiana-of-the-celtici",
+            "hills-of-the-algarve"
+          ],
+          "source": "https://topostext.org/work/22#2.33",
+          "locator": "2.33; 4.49",
+          "because": "About 430 BCE Herodotus knows Celts beyond the Pillars, next to the Cynesians in the far west. Strabo gives their land as the one between Tagus and Anas. No ancient text we know tells of their conquest. By 137 BCE Brutus holds the Tagus with Olisipo and Rome rules on both sides of them (Strabo 3.3.1)."
+        }
+      ]
+    },
+    "callaeci": {
+      "de": "Gallaeker",
+      "en": "Callaeci",
+      "wikidata": "Q1007723",
+      "held": [
+        {
+          "from": "-0139",
+          "to": "-0023",
+          "ring": ["sea-callaeci", "navia", "astures-callaeci", "-douro-of-the-callaeci"],
+          "source": "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-15/",
+          "locator": "6.72; start: 6.70",
+          "because": "About 140 BCE Caepio lays the fields of the Callaeci waste (Appian 6.70). In 137 BCE Brutus crosses the Durius, is the first Roman to cross the Lethe and fights the Bracari. In 25 BCE (Dio 53.25) Antistius and Firmius subdue the farther parts of Gallaecia at the ocean (Orosius 6.21.6)."
+        }
+      ]
+    },
+    "astures": {
+      "de": "Asturer",
+      "en": "Astures",
+      "wikidata": "Q2003895",
+      "held": [
+        {
+          "from": "-0136",
+          "to": "-0023",
+          "ring": [
+            "sea-astures",
+            "-astures-cantabri",
+            "-esla",
+            "-douro-of-the-astures",
+            "-astures-callaeci",
+            "-navia"
+          ],
+          "source": "https://topostext.org/work/144#3.3.7",
+          "locator": "3.3.7",
+          "because": "Strabo says that the mountain peoples used boats of skin until the campaign of Brutus in 137 BCE, and he counts the Gallaeci, Astures and Cantabri among them. In 25 BCE Carisius beats the Astures and Lancia surrenders (Orosius 6.21.10, Dio 53.25)."
+        }
+      ]
+    },
+    "cantabri": {
+      "de": "Kantabrer",
+      "en": "Cantabri",
+      "wikidata": "Q855140",
+      "held": [
+        {
+          "from": "-0150",
+          "to": "-0017",
+          "ring": ["sea-cantabri", "-cantabri-east", "cantabri-vaccaei", "astures-cantabri"],
+          "source": "https://en.wikipedia.org/wiki/Cantabria",
+          "locator": "Roman Empire",
+          "because": "Cato, who died in 149 BCE, wrote that the Ebro rises in the land of the Cantabri, and in 151 BCE they fight beside the Vaccaei (Wikipedia, Cantabrian Wars). In 19 BCE Agrippa kills almost all men of military age and drives the others into the plains (Dio 54.11)."
+        }
+      ]
+    },
+    "samnites": {
+      "de": "Samniten",
+      "en": "Samnites",
+      "wikidata": "Q500272",
+      "held": [
+        {
+          "from": "-0353",
+          "to": "-0301",
+          "ring": [
+            "liris",
+            "comino",
+            "sagrus-upper",
+            "frentani-inland",
+            "apulia-north",
+            "apulia-middle",
+            "apulia-south",
+            "aufidus-venusia",
+            "venusia-east",
+            "vulture",
+            "conza",
+            "campania-south",
+            "campania-north",
+            "sidicini"
+          ],
+          "source": "https://topostext.org/work/142#7.19.3",
+          "locator": "7.19.3 and 7.19.4; end: Livy 10.1.1 and 10.1.2, and Wikipedia, Samnite Wars, Aftermath of the second war",
+          "because": "In 354 BCE they make their first treaty with Rome. In 303 BCE Rome settles 4000 colonists at Sora on the Liris, a town that the Samnites had held (Livy 10.1.1)"
+        },
+        {
+          "from": "-0301",
+          "to": "-0288",
+          "ring": [
+            "liris-watershed",
+            "sagrus-upper",
+            "frentani-inland",
+            "apulia-north",
+            "apulia-middle",
+            "apulia-south",
+            "aufidus-venusia",
+            "venusia-east",
+            "vulture",
+            "conza",
+            "campania-south",
+            "campania-north"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Samnite_Wars",
+          "locator": "Aftermath of the second war; 293 BC-290 BC; Livy, Periochae 11.5",
+          "because": "From 303 BCE the Liris valley is Roman. In 291 BCE they lose Venusia, and in 290 BCE they have to ask for peace"
+        },
+        {
+          "from": "-0288",
+          "to": "-0266",
+          "ring": [
+            "liris-watershed",
+            "sagrus-upper",
+            "frentani-inland",
+            "apulia-north",
+            "apulia-middle",
+            "apulia-south",
+            "-aufidus",
+            "conza",
+            "campania-south",
+            "campania-north"
+          ],
+          "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Samnites",
+          "locator": "Paragraph on the Samnite alliance; start: Livy, Periochae 11.5, and Wikipedia, Samnite Wars; Pyrrhus: Wikipedia, Samnites, Later history",
+          "because": "After the peace of 290 BCE Venusia is a Latin colony too. They fight on at the side of Pyrrhus. In 268 BCE Rome founds Beneventum in the middle of their land"
+        },
+        {
+          "from": "-0266",
+          "to": "-0080",
+          "ring": [
+            "sagrus-upper",
+            "frentani-inland",
+            "apulia-north",
+            "latin-belt-north",
+            "volturnus-valley"
+          ],
+          "source": "https://topostext.org/work/144#5.4.11",
+          "locator": "5.4.11; towns: Pliny 3.107; start: Encyclopaedia Britannica 1911, Samnites",
+          "because": "From 268 BCE a belt of Latin land divides them. In 82 BCE Sulla defeats them before Rome, has the prisoners killed and drives the rest out"
+        }
+      ]
+    },
+    "hirpini": {
+      "de": "Hirpiner",
+      "en": "Hirpini",
+      "wikidata": "Q1036791",
+      "held": [
+        {
+          "from": "-0266",
+          "to": "-0087",
+          "ring": ["latin-belt-south", "apulia-south", "-aufidus", "conza", "campania-south"],
+          "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hirpini",
+          "locator": "First paragraph",
+          "because": "Beneventum cuts them off from the other Samnites in 268 BCE, and from then on they are a people of their own. In 89 BCE Sulla subdues them (Appian, Civil Wars 1.51)"
+        }
+      ]
+    },
+    "frentani": {
+      "de": "Frentaner",
+      "en": "Frentani",
+      "wikidata": "Q2479252",
+      "held": [
+        {
+          "from": "-0303",
+          "to": "-0086",
+          "ring": ["marrucini", "adriatic-frentani", "frento", "-frentani-inland"],
+          "source": "https://topostext.org/work/144#5.4.2",
+          "locator": "5.4.2; start: Livy 9.45.18; end: Appian, Civil Wars 1.53",
+          "because": "In 304 BCE they make a treaty with Rome as a people of their own. They rise in the Social War and are Roman citizens by 88 BCE"
+        }
+      ]
+    },
+    "lucanians": {
+      "de": "Lukaner",
+      "en": "Lucanians",
+      "wikidata": "Q1264391",
+      "held": [
+        {
+          "from": "-0355",
+          "to": "-0085",
+          "ring": [
+            "-conza",
+            "-vulture",
+            "-bradanus",
+            "-magna-graecia",
+            "-isthmus",
+            "-tyrrhenian-lucani",
+            "-silarus"
+          ],
+          "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lucania",
+          "locator": "First paragraph and history; start: Diodorus 16.15; end: Livy, Periochae 80, and Appian, Civil Wars 1.53",
+          "because": "In 356 BCE the Bruttians in the south break away, and this land is left. Rome subdues them in 272 BCE, but they stay a people until they get citizenship in 87 BCE"
+        }
+      ]
+    },
+    "umbrians": {
+      "de": "Umbrer",
+      "en": "Umbrians",
+      "wikidata": "Q389236",
+      "held": [
+        {
+          "from": "-0389",
+          "to": "-0087",
+          "ring": ["tiber", "sabines", "-camerinum", "senones-inland", "umbria-north"],
+          "source": "https://en.wikipedia.org/wiki/Umbri",
+          "locator": "Geographical area and Roman influence; end: Livy, Periochae 74",
+          "because": "Once the Gauls hold the coast, about 390 BCE, the valleys of the Apennines are left to them. Rome has conquered them by about 260 BCE. In 89 BCE they rise once more and lose"
+        }
+      ]
+    },
+    "picentes": {
+      "de": "Picener",
+      "en": "Picentes",
+      "wikidata": "Q1754393",
+      "held": [
+        {
+          "from": "-0389",
+          "to": "-0266",
+          "ring": ["camerinum", "picenum-sabines", "truentus", "adriatic-picenum", "aesis"],
+          "source": "https://en.wikipedia.org/wiki/Picentes",
+          "locator": "Phase Picenum VI and Picentine war",
+          "because": "About 390 BCE the Senones take the land north of the Aesis. In 268 BCE Rome defeats the Picentes, takes most of their land and moves some of them to the south"
+        }
+      ]
+    },
+    "dacians": {
+      "de": "Daker",
+      "en": "Dacians",
+      "wikidata": "Q212853",
+      "held": [
+        {
+          "from": "-0108",
+          "to": "-0044",
+          "ring": ["danube-dacians", "pathissus", "tisza-source", "carpathians"],
+          "source": "https://en.wikisource.org/wiki/Stratagems/Book_2",
+          "locator": "2.4.3; year: attalus.org, 109 BCE; extent: Strabo 7.5.2",
+          "because": "About 109 BCE a Roman general fights Scordisci and Dacians, the earliest dated mention we opened. Until Burebista a river, probably the Tisza, separates them from the Boii"
+        },
+        {
+          "from": "-0044",
+          "to": "0020",
+          "ring": [
+            "danube-dacians",
+            "danube-boii",
+            "hercynian-forest",
+            "tisza-source",
+            "carpathians"
+          ],
+          "source": "https://topostext.org/work/144#7.5.2",
+          "locator": "7.5.2; year: Wikipedia, Boii (Pannonia), Boian-Tauriscan alliance; end: Pliny 4.80 and Wikipedia, Iazyges, Migration",
+          "because": "Burebista destroys the Boii and takes their land. Strabo gives no year. Some historians say about 60 BCE, most say the later 40s BCE. We take 45 BCE, the last full year before his fall. The Iazyges push the Dacians back to the Tisza, about 20 CE according to many historians"
+        },
+        {
+          "from": "0020",
+          "to": "0107",
+          "ring": ["danube-dacians", "pathissus", "tisza-source", "carpathians"],
+          "source": "https://topostext.org/work/148#4.80",
+          "locator": "4.80; start: Wikipedia, Iazyges, Migration; end: Wikipedia, Trajan’s Dacian Wars",
+          "because": "Pliny has the Iazyges in the plain and the Dacians in the mountains up to the Tisza. In 106 CE Trajan takes their capital and makes part of the land a province"
+        }
+      ]
+    },
+    "getae": {
+      "de": "Geten",
+      "en": "Getae",
+      "wikidata": "Q19012",
+      "held": [
+        {
+          "from": "-0512",
+          "to": "-0334",
+          "ring": ["danube-lower-getae", "danube-delta", "pontus", "haemus", "oescus"],
+          "source": "https://topostext.org/work/22#4.93",
+          "locator": "4.93; year: Wikipedia, Getae, Introduction; extent: Thucydides 2.96",
+          "because": "About 513 BCE Darius meets them before he reaches the Danube. In 335 BCE Alexander finds them on the other bank too"
+        },
+        {
+          "from": "-0334",
+          "to": "-0054",
+          "ring": [
+            "danube-upper-getae",
+            "-oescus",
+            "-haemus",
+            "-pontus",
+            "-danube-delta",
+            "hierasus",
+            "carpathians"
+          ],
+          "source": "https://topostext.org/work/205#1.3.2",
+          "locator": "1.3.2; extent: Strabo 7.3.2 and 7.3.13",
+          "because": "Alexander crosses the Danube against them in 335 BCE. From then on they live on both banks, until Burebista reaches for the coast about 55 BCE"
+        },
+        {
+          "from": "-0054",
+          "to": "-0042",
+          "ring": [
+            "danube-upper-getae",
+            "-oescus",
+            "-haemus",
+            "-pontus",
+            "bugeac",
+            "tyras",
+            "tyras-bend",
+            "carpathians"
+          ],
+          "source": "https://en.wikipedia.org/wiki/Burebista",
+          "locator": "Dacian kingdom, Capture of Greek cities and Death",
+          "because": "About 55 BCE Burebista takes the Greek cities on the coast and rules as far as the Tyras. He is overthrown about 44 BCE, and his empire falls apart"
+        },
+        {
+          "from": "-0042",
+          "to": "-0026",
+          "ring": [
+            "danube-upper-getae",
+            "-oescus",
+            "-haemus",
+            "-pontus",
+            "-danube-delta",
+            "hierasus",
+            "carpathians"
+          ],
+          "source": "https://topostext.org/work/144#7.3.11",
+          "locator": "7.3.11; end: Cassius Dio 51.25 and 51.26; year: Wikipedia, Zyraxes",
+          "because": "After Burebista the land breaks into four and later five parts. In 28 BCE Crassus takes the forts of the Getae south of the Danube"
+        },
+        {
+          "from": "-0026",
+          "to": "0107",
+          "ring": ["danube-upper-getae", "danube-lower-getae", "hierasus", "carpathians"],
+          "source": "https://en.wikipedia.org/wiki/Getae",
+          "locator": "Conflict with Rome; end: Wikipedia, Trajan’s Dacian Wars",
+          "because": "South of the Danube they are now under Rome and its Thracian kings, north of it they stay free. In 106 CE Trajan has conquered Dacia"
+        }
+      ]
+    }
+  },
+  "doubts": [
+    "Gauls from 400 BCE: Livy gives no borders, only the peoples and \"a third of Gaul\". The borders of 58 BCE are carried back to that time. Until 218 BCE this is the weakest land of the Gauls.",
+    "Livy dates the move to Italy around 600 BCE. Historians set it in the early 4th century BCE. Some doubt that it was one single invasion.",
+    "Strabo lets the Belgae reach to the Loire and counts the Veneti of Brittany among them (4.4.1, 4.4.3). We follow Caesar, who ends them at Seine and Marne.",
+    "Leuci, Mediomatrici and Treveri: Caesar does not list them among the Belgae, Wikipedia calls them Belgic or says that they may belong. We count them as Belgae, because Caesar lets the Gauls touch the Rhine only on the side of Sequani and Helvetii. The line from the Marne to the Rhine is weak.",
+    "Eburones, Condrusi and other Belgae were called Germans by Caesar (2.4). They are inside the land of the Belgae. So are the Triboci in Alsace, whom Caesar has among the Germans of Ariovistus (1.51) and on the left bank of the Rhine (4.10).",
+    "Before 250 BCE nothing is drawn north of the Seine. Caesar says that Gauls lived there before the Belgae came, but not when.",
+    "Burdigala lies on the left bank of the Garonne. Strabo says that its people, the Bituriges Vivisci, were Gauls (4.2.1). Most historians let them arrive only after the war of Caesar, so the Garonne stays the border.",
+    "Aquitani: Crassus had the surrender of most of them in 56 BCE (Caesar 3.27). Hirtius, who wrote book 8, says that this was only a part, and that all gave hostages in 51 BCE (8.46). We end in 51 BCE.",
+    "The Roman province: Tarn, Cevennes and Rhone are sourced, but nobody describes the border between Tolosa and the Tarn. The Allobroges also had villages north of the Rhone (Caesar 1.11), they are counted with the Gauls.",
+    "After 121 BCE the state borders of the atlas give Rome only the coast near Narbonne and Aix, and the rest of the south only from 50 BCE. Nimes, Vienne and Toulouse are empty on the map in between.",
+    "The state borders of the atlas give the coast from Perpignan to Narbonne to Greek cities until 111 BCE and the plain of the Po to the Etruscans until 384 BCE. Both overlap with the Gauls here.",
+    "The peoples of the high Alps (Ceutrones, Caturiges, Medulli) are left out. Rome took them much later, and no source gives their edges.",
+    "Salyes: Strabo calls them Celts and says that older Greeks called them Ligurians. They are left out together with the coast of Massalia. The border is the Durance. In 218 BCE Livy has the Volcae on both banks of the lower Rhone (21.26), the map gives them only the western one.",
+    "Helvetii: Caesar names three sides. The fourth, along the Alps, is only the edge of the Swiss Plateau. In the east Strabo lets them reach Lake Constance (7.1.5). The Rauraci near Basel are counted with the Gauls.",
+    "Helvetii: before 100 BCE the Swiss Plateau is empty here. Some historians give it to the Sequani for that time. In 58 BCE they left it for a time, which is not drawn.",
+    "Insubres: many historians think that they had lived there long before 400 BCE and did not come with the migration. The land may have been theirs earlier.",
+    "Insubres and Cenomani: the border on the Oglio is the opinion of historians for the 3rd century BCE. After the conquest it was the Adda. Cremona is given to both by different articles. Bergamo and Como belonged to the Orobii (Pliny 3.124).",
+    "Insubres: Polybius ends their war with the surrender of 222 BCE (2.35.1). They rose again in 218 BCE. We end with the last battles in 194 BCE. They kept their land under a treaty.",
+    "Cenomani: finds of the La Tene kind begin only in the late 4th century BCE, later than the texts say. Verona was a town of Rhaeti and Euganei for Pliny (3.130). Mantua stayed Etruscan (Pliny 3.130). They kept their land under a treaty after 197 BCE.",
+    "Boii: the edge to the Lingones near Ferrara is a guess between two places, no source draws it. The Lingones and the Anares have no usable edges and are left out. The Trebbia as western edge is debated.",
+    "Boii: they lost nearly half of their land in 191 BCE (Livy 36.39). Historians doubt that all of them were driven out.",
+    "Senones: the edge towards the Umbrians in the mountains is drawn along the foot of the Apennines. Diodorus only says that they lived farthest from the mountains. Livy and Wikipedia end them at the Esino or at Ancona. Nepos names them at the fall of Melpum in 396 BCE already (Pliny 3.125), and archaeologists doubt that they came last. Wikipedia lets their coast begin only at Rimini, not at the Montone.",
+    "Veneti: Rome never conquered them. 175 BCE is the first time that it rules on their affairs. Other possible ends are the Via Postumia in 148 BCE and the Roman citizenship in 49 BCE. The mouth of the Po has moved east since then.",
+    "Ligurians: historians say that their land was never fixed. The wide sense of the name reaches beyond the Rhone. The Taurini north of the Po were Ligurian for Strabo and are left out. Genoa was an ally of Rome from 218 BCE. Polybius lets them reach inland as far as Arezzo (2.16.1). The land here ends at the Panaro.",
+    "Ligurians after 180 BCE: the edge from the Cisa Pass to the Trebbia is weak. It is drawn so that Veleia, the town of the Veleiates, lies inside. Their district may have reached east to the Taro.",
+    "The north between the Cantabri, the Celtiberians and the Pyrenees stays empty: Vascones, Varduli, Caristi, Autrigones, Turmogi and Berones. The Vascones are first named in the winter of 77 to 76 BCE, when Rome already held the Ebro, and historians say that the texts allow no precise borders for them. For the others there are only lists of towns by Strabo, Pliny and Ptolemy and no year of conquest.",
+    "The Algarve stays empty. Herodotus, Polybius (10.7) and Appian (57) put the Cynesians or Conii there, but no source says how far north they reached, and in 153 BCE they were already subjects of Rome. The southern border of the Celtici is therefore a guess.",
+    "Iberians: only their names are attested for about 500 BCE. The extent comes from Strabo, Pliny and Ptolemy, about 500 years later. The Greeks also called the coast from the Pyrenees to the Rhone Iberian (Strabo 3.4.19). The land here ends at the Pyrenees.",
+    "Iberians: the Phoenician towns Malaca, Sexi and Abdera and Greek Emporiae lie inside the land and are not cut out. The year 195 BCE fits the land north of the Ebro. The coast south of it was already Roman after 206 BCE.",
+    "Iberians and Vascones: Ptolemy gives Iacca and Segia to the Vascones, Strabo keeps the Iaccetani apart from them. The line follows Strabo and is rough between the Ebro and the Pyrenees.",
+    "Calagurris, Graccurris and Cascantum are towns of the Vascones in Strabo and Ptolemy. Livy has Celtiberians fight there about 186 BCE, and some historians count them as Celtiberian until 76 BCE. The map follows these, others see an early growth of the Vascones.",
+    "Turdetani: the years before 237 BCE are left to Tartessos. The end is weak: Livy tells of no surrender in 195 BCE, and Rome had ruled them since the end of the war with Hannibal, for in 197 BCE they rose against a Roman governor. Another possible end is 206 BCE. Pliny (3.13 and 3.14) puts Celts south of the Anas too, in Baeturia and at Acinippo. Strabo and Ptolemy let some Turdetani live west of the Anas. The river is the edge that Strabo names as border.",
+    "Oretani and Carpetani: Ptolemy counts Laminium to the Carpetani, though it lies south of the upper Anas. The border follows the Zancara as the upper course of the Anas, but Pliny (3.6) lets the Anas rise in the district of Laminium, farther south. So the land south of the Zancara is unsure. The Olcades, whom Hannibal subdued in 221 BCE, are left out, because nobody knows where they lived.",
+    "Celtiberians: they rose again several times until the war of Sertorius, and the atlas lets the people end about 72 BCE. The land ends with Numantia. Its southern edge near Valeria is weak.",
+    "Vaccaei: Polybius gives them Hermandica (Salamanca), Ptolemy gives Salmantica to the Vettones. The map follows Ptolemy. Other possible ends are 133 BCE, 56 BCE (Dio 39.54) and 29 BCE, when they were in arms once more (Dio 51.20).",
+    "Vettones: some of them surrendered in 152 BCE and rose again at once (Appian 6.58). No text tells of their final submission. 133 BCE is the year in which Rome ordered the conquered land. Caesar fought between Tagus and Durius again in 61 BCE (Dio 37.52). Nepos lets Hamilcar fall against the Vettones, Diodorus (25.10) against the Orissi. So the land begins only in 193 BCE. Their border with the Lusitanians follows towns, not a line in a source.",
+    "Lusitanians: Strabo stops them at the Tagus and says that Rome settled some of them south of it. They raided far beyond. Mountain people near the Durius fought Caesar in 61 BCE, and the atlas lets the people end about 27 BCE.",
+    "Celtici: Herodotus does not say how large their land was. That Celts lived between Tagus and Anas is known from Strabo, who follows older authors. Wikipedia lets Crassus conquer them in 93 BCE but names no ancient author for it. Weakest land in the file, together with the Astures.",
+    "Callaeci: Appian does not say where the fields lay that Caepio wasted about 140 BCE. The first fighting with a place is that of Brutus in 137 BCE. Brutus subdued towns in the south, and Caesar Brigantium in 61 BCE (Dio 37.53). The land ends only with the last conquest in 25 BCE.",
+    "Astures: the year 137 BCE is weak. No text before Augustus gives their borders, and Strabo names Brutus only for the boats that the mountain peoples used. The first war of Rome with them that a source dates is in 29 BCE (Dio 51.20). A stricter reading would let the land begin only then. They rose again in 24 and 22 BCE (Dio 53.29 and 54.5). Their town Brigaecium probably lay just east of the Esla.",
+    "Cantabri: the atlas begins the people about 500 BCE. We found no text that names them before Cato. Ancient and modern authors differ on the eastern edge by one or two valleys.",
+    "Rome and Carthage claimed much of this land before the people were beaten. The stripes end with the conquest that a source tells, not with the first claim.",
+    "Ptolemy is read on ToposText. Its section numbers in Spain are coarser than in printed editions, so look for the name of the people.",
+    "End years in Italy: Samnites, Hirpini, Frentani, Lucanians and Umbrians are drawn until they become Roman citizens or are destroyed, because as allies they kept their land and rose again in the Social War. If the map should end with submission instead, take -0266 for the Samnites, -0270 for the Lucanians and about -0258 for the Umbrians, and leave out the Hirpini and the Frentani.",
+    "Liris: Livy and Diodorus give no terms of the treaty of 354 BCE. That it named the river is a proposal of modern historians, and they think of spheres of influence, not of a border of the people. Sora and Fregellae had been Volscian towns before the Samnites took them. The valley changed hands several times: Rome settled Fregellae in 328 BCE, Interamna in 313 BCE and Sora in 303 BCE. The last date is used here.",
+    "Pseudo-Scylax 11 and 15 gives the Samnites a piece of coast on both seas about 350 BCE. The Frentani are drawn on their own instead, and the short western coast is left out, because no source says where it begins and ends.",
+    "Samnites after 268 BCE: the belt of Latin land is attested, its exact edges are not. Strabo still counts Telesia as Samnite, and it lies in the belt. Aesernia was a Latin colony from 263 BCE and lies inside the Samnite land.",
+    "Venusia is counted as Samnite until 291 BCE (Strabo 6.1.3). Pliny lists it in Apulia.",
+    "Frentani: Strabo and Ptolemy end them at the Sangro, Pliny at the Aternus. Ortona and Lanciano lie north of the Sangro and are theirs, so the line runs between the two. In the south Pliny (3.103) and most ancient writers end them at the Tifernus (Biferno) and give Larinum to Apulia. Here Larinum is theirs, because Pliny himself calls its people Larinates surnamed Frentani (3.105), so the line is the Frento. In Livy 9.16.1 Aulius beats them in 319 BCE, and the article Frentani in Wikipedia accepts that. The article Samnite Wars has the town Ferentium instead. So the land begins with the treaty of 304 BCE.",
+    "Lucanians: the Greek town of Elea (Velia) held its own on their coast, and Paestum was a Latin colony from 273 BCE. Both lie inside the outline. Eburum, just north of the Silarus, is outside although it was Lucanian. Before 356 BCE they reached farther south.",
+    "Umbrians: the weakest land in Italy. Only the Tiber is a named border. The south follows lists of towns in Pliny and Strabo, the line towards the Senones is the edge senones-inland. Rome had colonies inside from 299 BCE. Livy's summary puts their last defeat in 89 BCE, and that year still counts. Wikipedia has them become citizens in 90 BCE.",
+    "Picentes: Ancona was a Greek town. Archaeologists find Picene culture from the Foglia to the Aterno before 390 BCE, but Pliny gives the northern coast to Umbrians and Etruscans, so nothing is drawn before the Gauls. Graves of Senones are also found south of the Aesis. In the south Strabo (5.4.2) counts the coast down to Castrum Novum and Adria to Picenum, and Pliny (3.110) begins it at the Aternus. The Praetutii between the Tronto and Adria were a people of their own that Rome conquered about 290 BCE. They are left out.",
+    "Dacians and Getae: ancient authors often use one name for both. Strabo gives the direction (east and west) and the meeting point on the Danube (the cataracts). The line along the Carpathians between them is our reading. The entry on Burebista in the atlas is set at Sarmizegetusa, which lies in the Dacian part.",
+    "Tisza: Ptolemy's Tibiscus is mostly read as the Tisza, by some as the Timis farther east. Strabo's Parisus is a corrupt name. Most read the Tisza, others the Mures.",
+    "Dacians west of the Tisza: Wikipedia (Dacia) calls their hold there tenuous. The northern edge in today's Slovakia is a rough line along the foot of the mountains. The Iazyges came between about 17 and 50 CE, 20 CE is the date most historians in Wikipedia (Iazyges, Migration) give. Its introduction says about 44 BCE.",
+    "Eastern edge: Ptolemy ends Dacia at the Siret, the Encyclopaedia Britannica of 1911 at the Dniester. The Dniester is used only for Burebista. Strabo has the empty Desert of the Getae between Danube and Dniester, and the Bastarnae lived inland from there.",
+    "Burebista also took Olbia and Apollonia, which lie outside the outline. No source we opened says how long he held them.",
+    "Getae south of the Danube: Moesians and Crobyzi lived among them, and the Greek coast towns (Histria, Tomis, Callatis, Odessus) are inside the outline. The Oescus as western edge comes from the Encyclopaedia Britannica of 1911.",
+    "106 CE: only a part of Dacia became a province. Free Dacians lived on in the north and east, and the Encyclopaedia Britannica of 1911 gives the land east of the Olt to Lower Moesia.",
+    "Positions: about 200 passes, peaks, river mouths and towns along the lines were compared with Wikipedia. Those that should lie on a line lie within 15 km of it. The points between them are set by hand. On the upper Tisza and the upper Siret nothing near enough was found to compare.",
+    "Burebista and the Boii: the year of his victory is disputed. Some say about 60 BCE, most say the later 40s BCE, some even 41 or 40 BCE, which would be after the usual date of his death.",
+    "Dacians before 109 BCE: later authors name the kings Rubobostes and Oroles, whom historians put into the 2nd century BCE. We found no borders for that time, so the land begins later."
+  ]
+}

@@ -4,8 +4,9 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 
 ## Next
 
-- [ ] **Borders of early Europe**: the source of the borders knows Etruscans, Rome, Carthage, Scythians and Thracians, but not
-      the Gauls, the Dacians, the Samnites or the peoples of Spain. Their land stays empty until Rome takes it
+- [ ] **Britain, Germania and the North before Rome**: 30 peoples from the Gauls to the Dacians have their land on the map
+      since December 2026, drawn after ancient authors. Britons, Germanic peoples, Illyrians and Thracian neighbours can follow
+      with the same import, as soon as somebody finds the passages that describe an edge
 - [ ] **Islands of the other oceans on the map**: every island group of the Pacific has its holders by day since
       December 2026. The same import works for the Caribbean, the Indian Ocean and the Atlantic, where the
       source of the borders lacks many small islands or gives them to one large colonial empire

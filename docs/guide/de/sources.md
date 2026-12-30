@@ -17,13 +17,14 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 
 ## Wie genau die Grenzen sind
 
-| Zeit                                     | Genauigkeit       | Herkunft                                                                                             |
-| ---------------------------------------- | ----------------- | ---------------------------------------------------------------------------------------------------- |
-| Europa, 1936 bis 1992                    | auf den Tag       | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                               |
-| Südostasien und Pazifik, 1937 bis 1952   | auf den Tag       | Umrisse aus Cliopatria, die Tage aus den Quellen im Datensatz                                        |
-| Inseln des Pazifiks, 1668 bis heute      | meist auf den Tag | Umrisse von [Natural Earth](https://www.naturalearthdata.com), die Tage aus den Quellen im Datensatz |
-| Libyen, Ägypten, Tunesien, 1936 bis 1943 | auf den Tag       | Umrisse aus Cliopatria und OpenHistoricalMap, die Tage aus den Quellen im Datensatz                  |
-| Welt, 3400 v. Chr. bis 2024              | auf das Jahr      | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung               |
+| Zeit                                                | Genauigkeit       | Herkunft                                                                                                                         |
+| --------------------------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Europa, 1936 bis 1992                               | auf den Tag       | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                                                           |
+| Südostasien und Pazifik, 1937 bis 1952              | auf den Tag       | Umrisse aus Cliopatria, die Tage aus den Quellen im Datensatz                                                                    |
+| Inseln des Pazifiks, 1668 bis heute                 | meist auf den Tag | Umrisse von [Natural Earth](https://www.naturalearthdata.com), die Tage aus den Quellen im Datensatz                             |
+| Libyen, Ägypten, Tunesien, 1936 bis 1943            | auf den Tag       | Umrisse aus Cliopatria und OpenHistoricalMap, die Tage aus den Quellen im Datensatz                                              |
+| Völker Europas vor Rom, 513 v. Chr. bis 106 n. Chr. | ungefähr          | Flüsse und Küsten von [Natural Earth](https://www.naturalearthdata.com), die Kanten nach Caesar, Strabon, Ptolemaios und anderen |
+| Welt, 3400 v. Chr. bis 2024                         | auf das Jahr      | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung                                           |
 
 Vier Dinge solltest du wissen:
 

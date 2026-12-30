@@ -59,6 +59,7 @@ Nobody draws fronts by hand. The atlas computes them from places and the day on 
 - **Libya, Egypt and Tunisia from 1936 to 1943** are kept in the same way, in `data/datasets/borders-africa-1936/borders.geojson`.
 - **The states and territories of the United States since 1783** come from OpenHistoricalMap. A wrong outline is best corrected there. Wrong days we change here, in `data/datasets/borders-united-states/import.json`.
 - **The land of Indigenous peoples in the United States** comes from a list of 1899 that the US Forest Service publishes as a map. A people has another name today, or does not belong to a land? We change that here, in `data/datasets/lands-united-states/import.json`.
+- **The land of the Gauls, Iberians, Samnites, Dacians and their neighbours** is described by us, edge by edge: this river, that range of mountains, a line between two towns. Every edge in `data/datasets/lands-early-europe/import.json` names the passage of an ancient or modern author. If you know a better one, change that edge, and the neighbour on the other side follows.
 - **All other times** come from [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria). Hints are welcome there too.
 - **The name of a state** is translated badly? We change that here, in `data/datasets/borders-world/names.json`.
 - **A border changes on the wrong day?** Cliopatria knows only whole years. The day from which its picture of a year holds is written in `data/datasets/borders-world/years.json`, with a reason and a source.
