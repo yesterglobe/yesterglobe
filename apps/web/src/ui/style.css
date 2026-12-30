@@ -828,6 +828,44 @@ label.date-above[role="alert"] {
   color: var(--ink-2);
   font-size: 12px;
 }
+.plot.cut {
+  height: auto;
+}
+.cut polygon.white {
+  fill: #d8d3c8;
+}
+.cut polygon.grey {
+  fill: #85847f;
+}
+.cut polygon.ash {
+  fill: #a8937a;
+}
+.cut .house {
+  fill: rgb(255 255 255 / 0.05);
+  stroke: var(--ink-2);
+  stroke-width: 1;
+}
+.cut .door {
+  fill: rgb(255 255 255 / 0.16);
+  opacity: 1;
+}
+.cut .now-deep {
+  fill: #c9c2b4;
+  opacity: 0.82;
+}
+.ends.cut {
+  /* The house next to the hours is 58 of 232 wide. */
+  position: relative;
+  width: 75%;
+  height: 1.3em;
+}
+.ends.cut span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.ends.cut span[data-first] {
+  transform: none;
+}
 @keyframes appear {
   from {
     opacity: 0;

@@ -286,18 +286,34 @@ function layers(c: Colors): LayerSpecification[] {
       id: 'landmark',
       type: 'symbol',
       source: 'landmarks',
-      minzoom: 10.8,
+      minzoom: 7.9,
       layout: {
-        'text-field': ['get', 'name'],
+        // Only what belongs to a view from far away has a name there.
+        'text-field': [
+          'step',
+          ['zoom'],
+          ['case', ['==', ['get', 'tone'], 'far'], ['get', 'name'], ''],
+          11,
+          ['get', 'name'],
+        ],
         'text-font': [`${SERIF} Italic`, SERIF],
-        'text-size': ['interpolate', ['linear'], ['zoom'], 11, 11.5, 14, 15],
+        'text-size': [
+          'interpolate',
+          ['linear'],
+          ['zoom'],
+          11,
+          ['case', ['==', ['get', 'tone'], 'far'], 15, 11.5],
+          14,
+          15,
+        ],
         'text-max-width': 8,
         'text-padding': 3,
         // The name of a place with a ring stands beside it.
         'text-variable-anchor-offset': [
-          'match',
-          ['get', 'tone'],
-          'ring',
+          'case',
+          ['==', ['get', 'above'], true],
+          ['literal', ['bottom', [0, -0.8], 'left', [0.9, 0], 'right', [-0.9, 0], 'top', [0, 0.8]]],
+          ['in', ['get', 'tone'], ['literal', ['ring', 'far']]],
           ['literal', ['top', [0, 0.8], 'bottom', [0, -0.8], 'left', [0.9, 0], 'right', [-0.9, 0]]],
           [
             'literal',

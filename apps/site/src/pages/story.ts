@@ -37,6 +37,8 @@ const WORDS = {
 
 /** From this zoom on a story looks at streets. */
 const QUARTER = 11;
+/** What the marks on such a map stand for. */
+const KEYS = { outbreak: 'stroke', fire: 'dayByDay', eruption: 'eachFound' } as const;
 
 /** How much closer the camera of a scene comes than a view can say. */
 const closerOf = (library: Library, id: string) =>
@@ -86,7 +88,7 @@ export function storyPage(library: Library, entry: Entry, locale: Locale): Page 
       quarter?.draw ??
       library.map(src, (m) => m.around(step.view.center, reach, moment, locale, caption, { at }));
     const credit = quarter
-      ? `${TEXT[locale][quarter.what === 'fire' ? 'dayByDay' : 'stroke']} ${quarter.note}`
+      ? `${TEXT[locale][KEYS[quarter.what]]} ${quarter.note}`
       : mapCredit(library, moment, locale);
     if (draw) maps.set(src, draw);
     return [

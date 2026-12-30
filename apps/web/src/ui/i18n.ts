@@ -109,6 +109,18 @@ const de = {
     legend:
       'Ringe: Orte, für die Quellen eine Zeit nennen. Dazwischen ist das Feuer berechnet. Ein Dach je gezähltem Haus, Lage und Form angenommen.',
   },
+  eruption: {
+    label: 'Der Ausbruch',
+    depth: 'Bims und Asche in den Straßen',
+    column: 'hoch steht die Wolke',
+    calm: 'Keine Wolke über dem Vesuv',
+    fallen: 'Die Wolke ist zusammengefallen',
+    finds: 'Wo Menschen gefunden wurden',
+    places: 'Glutwolken und Orte',
+    time: 'Zeit',
+    legend:
+      'Ein Licht steht für einen gefundenen Menschen. Stunden sind aus den Schichten berechnet. Blöcke nach dem Stadtplan, Häuser und Dächer angenommen.',
+  },
   oldCalendar: 'alter Kalender',
   day: 'Tag',
   close: 'Schließen',
@@ -299,6 +311,18 @@ const en: Dictionary = {
     places: 'Places and witnesses',
     legend:
       'Rings: places for which sources give a time. Between them the fire is calculated. One roof per counted house, place and shape assumed.',
+  },
+  eruption: {
+    label: 'The eruption',
+    depth: 'pumice and ash in the streets',
+    column: 'is how high the cloud stands',
+    calm: 'No cloud above Vesuvius',
+    fallen: 'The cloud has fallen in',
+    finds: 'Where people were found',
+    places: 'Hot clouds and places',
+    time: 'Time',
+    legend:
+      'One light stands for one person who was found. Hours are calculated from the layers. Blocks after the town plan, houses and roofs assumed.',
   },
   oldCalendar: 'old calendar',
   day: 'Day',

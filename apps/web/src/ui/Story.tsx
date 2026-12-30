@@ -90,6 +90,7 @@ export function Story({
       section: layers.includes('section'),
       days: layers.includes('days'),
       clear: layers.includes('clear'),
+      finds: layers.includes('finds'),
     });
     if (step.layers && !layers.some((name) => name in NO_VIEW)) {
       for (const name of Object.keys(atlas.layers.get()) as LayerName[])
@@ -98,8 +99,10 @@ export function Story({
     atlas.clock.pause();
     // Whoever is close enough to see streets also wants to see the hours.
     const flight = atlas.flies(step.focus);
-    const zoom = step.view.zoom + atlas.closer(step.focus);
-    const least = flight ? 0 : zoom > NEAREST.anywhere ? SHORTEST : 12;
+    const closer = atlas.closer(step.focus);
+    const zoom = step.view.zoom + closer;
+    // A staged scene tells hours, even where it is seen from far away.
+    const least = flight ? 0 : zoom > NEAREST.anywhere || closer > 0 ? SHORTEST : 12;
     if (flight)
       void atlas.board(step.focus as string, start, ((end - start) * 86_400) / step.seconds);
     else atlas.disembark();

@@ -196,3 +196,29 @@ export class Names {
     return `<text x="${tx}" y="${ty}"${kind ? ` class="${kind}"` : ''}${turned}>${escapeHtml(name)}</text>`;
   }
 }
+
+/** On a narrow screen the style sheet writes names in this size, and leaves out what is `minor`. */
+const NARROW = 27;
+/** Where the key of a map begins, from the left. */
+export const KEY = 35;
+
+/** Where each row of a key stands. They have room for the large letters of a narrow screen too. */
+export const keyRow = (i: number, rows: number): number => HEIGHT - 28 - (rows - 1 - i) * 28;
+
+/**
+ * Names below their places, as far as there is room. On a narrow screen there is less of it, and
+ * nothing may cover the key.
+ */
+export function namesBelow(places: { name: string; at: Point }[], key: string[]): string {
+  const [wide, narrow] = [new Names(), new Names()];
+  key.forEach((text, i) => {
+    const middle = KEY + (text.length * NARROW * 0.56) / 2;
+    narrow.put(text, [middle, keyRow(i, key.length)], 0, NARROW, '');
+  });
+  return places
+    .map(({ name, at: [x, y] }) => {
+      const kind = narrow.put(name, [x, y + 15], 0, NARROW, '') ? '' : 'minor';
+      return wide.put(name, [x, y + 15], 0, 12.5, kind);
+    })
+    .join('');
+}

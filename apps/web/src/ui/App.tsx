@@ -294,7 +294,7 @@ function Legend() {
     );
   }
   if (houses) {
-    const { legend } = houses.fire ? t.fire : t.outbreak;
+    const { legend } = houses.eruption ? t.eruption : houses.fire ? t.fire : t.outbreak;
     return (
       <p ref={clear} className="legend lit">
         {legend}
@@ -330,8 +330,11 @@ function Aloud() {
 function Tip() {
   const hover = useValue(useAtlas().hover);
   if (!hover) return null;
+  // Next to the pointer, but never beyond the edge of the window.
+  const x = `min(${hover.x}px, 100vw - 100% - 24px)`;
+  const y = `min(${hover.y}px, 100vh - 100% - 24px)`;
   return (
-    <div className="tip" style={{ transform: `translate(${hover.x}px, ${hover.y}px)` }}>
+    <div className="tip" style={{ transform: `translate(${x}, ${y})` }}>
       <b>{hover.title}</b>
       {hover.detail}
     </div>

@@ -231,6 +231,36 @@ describe('checks of a scene', () => {
     expect(fire(place, { ...later, id: 'bakery' })).toContain('two places of the fire');
     expect(fire(place, { ...later, short: name })).toContain('both a short and a long text');
   });
+  it('wants an eruption to go forward and to reach nobody before it begins', () => {
+    const told = { name, at, short: name, text: name };
+    const layer = (start: string, end: string) => ({
+      ...{ name, what: 'white', depth: 1 },
+      time: { start: `1989-09-${start}`, end: `1989-09-${end}` },
+    });
+    const good = {
+      mountain: { name, at },
+      buildings: 'buildings.json',
+      finds: 'finds.json',
+      column: [
+        { t: '1989-09-02', km: 0 },
+        { t: '1989-09-03', km: 30 },
+      ],
+      layers: [layer('02', '03'), layer('03', '04')],
+      roofs: { from: 0.4, to: 0.6 },
+      currents: [{ ...told, id: 'cloud', t: '1989-09-03', minutes: 5 }],
+      reached: [{ name, at, id: 'coast', t: '1989-09-03' }],
+      places: [{ ...told, id: 'market' }],
+    };
+    const eruption = (change: object) => errors({ eruption: { ...good, ...change } });
+    expect(eruption({})).toBe('');
+    expect(eruption({ column: good.column.toReversed() })).toContain('the column goes back');
+    expect(eruption({ layers: good.layers.toReversed() })).toContain('before the layer below');
+    expect(eruption({ roofs: { from: 0.6, to: 0.4 } })).toContain('the weakest roof');
+    expect(eruption({ reached: [{ name, at, id: 'coast', t: '1989-09-01' }] })).toContain(
+      'before the mountain breaks out',
+    );
+    expect(eruption({ places: [{ ...told, id: 'cloud' }] })).toContain('are called "cloud"');
+  });
   it('names the field that is wrong', () => {
     expect(errors({ gates: [{ name, at, way }] })).toContain('x-scene.gates.0.opened');
   });

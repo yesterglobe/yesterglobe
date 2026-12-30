@@ -1,7 +1,7 @@
 import { parseDate } from '@atlas/chronology';
 import type { LonLat, SceneFile } from '@atlas/format';
 import { describe, expect, it } from 'vitest';
-import { drawQuarter } from './quarter.ts';
+import { drawQuarter, namesBelow } from './quarter.ts';
 
 const day = (text: string) => parseDate(text).earliest;
 const pump: LonLat = [-0.1366, 51.5133];
@@ -94,5 +94,19 @@ describe('the map of a quarter', () => {
   });
   it('does not show more paper than there is a map', () => {
     expect(draw('1854-09-05', { reach: 5 })).toBe(draw('1854-09-05', { reach: 0.3 }));
+  });
+});
+
+describe('the names on a map of a town', () => {
+  it('leaves out on a narrow screen what would cover another name or the key', () => {
+    const near = [
+      { name: 'Forum Romanum', at: [400, 100] as const },
+      { name: 'Haus der Vettier', at: [420, 125] as const },
+      { name: 'Hafen', at: [400, 300] as const },
+    ].map(({ name, at: [x, y] }) => ({ name, at: [x, y] as [number, number] }));
+    const svg = namesBelow(near, []);
+    expect(svg.match(/<text/g)).toHaveLength(3);
+    expect(svg).toMatch(/class="minor">Haus der Vettier/);
+    expect(svg).not.toMatch(/class="minor">(Forum|Hafen)/);
   });
 });

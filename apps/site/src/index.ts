@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import type { Locale } from '@atlas/chronology';
 import type { AtlasStore } from '@atlas/store';
 import { type Context, Hono } from 'hono';
+import { ERUPTION_STYLE } from './eruption.ts';
 import { feeds } from './feeds.ts';
 import { FIRE_STYLE } from './fire.ts';
 import { markdownPath, renderPage, type Surroundings } from './layout.ts';
@@ -29,7 +30,7 @@ import { readYear, slugToYear, yearToSlug } from './time.ts';
 import { othersFirst } from './turns.ts';
 import { yearsToFind } from './years.ts';
 
-const STYLE = MAP_STYLE + QUARTER_STYLE + FIRE_STYLE;
+const STYLE = MAP_STYLE + QUARTER_STYLE + FIRE_STYLE + ERUPTION_STYLE;
 
 export interface SiteOptions {
   /** The repository, for the documents in it. */
