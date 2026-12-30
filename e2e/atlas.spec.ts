@@ -618,6 +618,22 @@ test.describe('on a phone', () => {
       if (!line || !buttons) throw new Error('The story or its legend is missing');
       expect(buttons.y + buttons.height).toBeLessThanOrEqual(line.y);
     });
+  test('a story keeps clear of its legend from the first moment', async ({ page }) => {
+    // A slow computer reports sizes late. Here it never does, so the first moment stays.
+    await page.addInitScript(() => {
+      const observe = ResizeObserver.prototype.observe;
+      ResizeObserver.prototype.observe = function (target, options) {
+        if (!target.classList.contains('legend')) observe.call(this, target, options);
+      };
+    });
+    await open(page, '#story=pompeii:the-last-day');
+    const legend = page.locator('.legend');
+    await expect(legend).toBeVisible({ timeout: 90_000 });
+    const line = await legend.boundingBox();
+    const buttons = await page.locator('.story .actions').boundingBox();
+    if (!line || !buttons) throw new Error('The story or its legend is missing');
+    expect(buttons.y + buttons.height).toBeLessThanOrEqual(line.y);
+  });
   test('two fingers change the time window, and the panel fits', async ({ page }) => {
     await open(page, '#t=1939-09-03&s=60&at=50.00,15.00,4.00');
     const box = await page.getByRole('slider', { name: 'Zeitleiste' }).boundingBox();
