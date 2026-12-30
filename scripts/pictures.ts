@@ -81,6 +81,24 @@ const LONDON: Scene = {
   pitch: 58,
   bearing: -38,
 };
+/** Pompeii at five in the afternoon of 24 August 79, under the falling stones. */
+const POMPEII: Scene = {
+  t: fromCivil(79, 8, 24) + 0.668,
+  span: 6,
+  center: [14.4882, 40.7502],
+  zoom: 15.6,
+  pitch: 56,
+  bearing: -20,
+};
+/** The Bay of Naples on the same afternoon, with the cloud above Vesuvius. */
+const VESUVIUS: Scene = {
+  t: fromCivil(79, 8, 24) + 0.62,
+  span: 6,
+  center: [14.36, 40.83],
+  zoom: 9.9,
+  pitch: 62,
+  bearing: 20,
+};
 /** The sea the Polynesians crossed, while Hōkūleʻa follows the stars from Maui to Tahiti in 1976. */
 /** Etruscans, Celts, Thracians and Scythians beside Greeks and Romans, 400 BCE. */
 const EARLY_EUROPE: Scene = {
@@ -581,6 +599,11 @@ const STORIES = {
     de: ['Acht Tage zum Mond und zurück', 'Apollo 11, Juli 1969'],
     en: ['Eight days to the Moon and back', 'Apollo 11, July 1969'],
   },
+  'pompeii-the-last-day': {
+    scene: POMPEII,
+    de: ['Pompejis letzter Tag', 'Der Ausbruch des Vesuvs, 79 n. Chr.'],
+    en: ['The last day of Pompeii', 'The eruption of Vesuvius, AD 79'],
+  },
   'fire-london-burns': {
     scene: LONDON,
     de: ['London brennt', 'Der Große Brand, September 1666'],
@@ -867,6 +890,11 @@ function cards(): Map<string, Card> {
     scene: LONDON,
     title: l === 'de' ? 'Der Brand von London 1666' : 'The Great Fire of London, 1666',
     line: l === 'de' ? 'Und wie die Stadt neu entstand' : 'And how the city rose again',
+  }));
+  both('topic-pompeii-79', (l) => ({
+    scene: VESUVIUS,
+    title: l === 'de' ? 'Pompeji im Jahr 79' : 'Pompeii, AD 79',
+    line: l === 'de' ? 'Und was man seitdem gefunden hat' : 'And what has been found since',
   }));
   both('topic-cholera-1854', (l) => ({
     scene: SOHO,
