@@ -72,6 +72,8 @@ const SOHO: Scene = {
   pitch: 52,
   bearing: -28,
 };
+/** The sea the Polynesians crossed, while Hōkūleʻa follows the stars from Maui to Tahiti in 1976. */
+const OCEANIA: Scene = { t: fromCivil(1976, 5, 22), center: [-172, -12], zoom: 2.6 };
 /** The first summer of the war between Athens and Sparta, 431 BCE. There is a year 0, so it is year -430. */
 const GREECE: Scene = {
   t: fromCivil(-430, 7, 1),
@@ -363,6 +365,11 @@ const STORIES = {
     de: ['Das antike Griechenland', 'Von den Palästen bis Platon'],
     en: ['Ancient Greece', 'From the palaces to Plato'],
   },
+  'oceania-sea-of-islands': {
+    scene: OCEANIA,
+    de: ['Das Meer der Inseln', 'Ozeanien, von den Lapita bis heute'],
+    en: ['A sea of islands', 'Oceania, from the Lapita to today'],
+  },
   'rome-rise-and-fall': {
     scene: ROME,
     de: ['Rom, vom Dorf zum Weltreich', '753 v. Chr. bis 476'],
@@ -612,6 +619,11 @@ function cards(): Map<string, Card> {
     scene: GREECE,
     title: l === 'de' ? 'Das antike Griechenland' : 'Ancient Greece',
     line: l === 'de' ? 'Athen, Sparta, Alexander' : 'Athens, Sparta, Alexander',
+  }));
+  both('topic-oceania', (l) => ({
+    scene: OCEANIA,
+    title: l === 'de' ? 'Die Geschichte Ozeaniens' : 'The history of Oceania',
+    line: l === 'de' ? 'Seefahrer, Kolonien, Freiheit' : 'Navigators, colonies, freedom',
   }));
   both('topic-rome', (l) => ({
     scene: ROME,

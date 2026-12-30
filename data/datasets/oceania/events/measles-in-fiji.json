@@ -1,0 +1,68 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:measles-in-fiji",
+  "kind": "event.disaster",
+  "title": {
+    "de": "Masern töten mindestens jeden Fünften in Fidschi",
+    "en": "Measles kills at least one in five in Fiji"
+  },
+  "summary": {
+    "de": "Kurz nach der Übergabe an Großbritannien bringt ein Kriegsschiff die Seuche mit. Fast alle hohen Häuptlinge sterben.",
+    "en": "Shortly after Fiji is handed to Britain, a warship brings the disease. Almost all the high chiefs die."
+  },
+  "time": {
+    "start": "1875-01",
+    "end": "1875-06"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://jmvh.org/?p=3699",
+      "title": "Journal of Military and Veterans’ Health: Pacific Island Societies Destabilised by Infectious Diseases",
+      "locator": "Fiji 1875"
+    },
+    {
+      "url": "https://api.parliament.uk/historic-hansard/lords/1875/jun/10/reported-epidemic-in-the-fiji-islands",
+      "title": "Hansard, House of Lords: Reported Epidemic in the Fiji Islands",
+      "locator": "10 June 1875"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [178.7906, -17.6881],
+      "name": {
+        "de": "Levuka, Ovalau (Fidschi)",
+        "en": "Levuka, Ovalau (Fiji)"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:fijians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "1874 übergeben die Häuptlinge Fidschi an Großbritannien. Der ranghöchste, Cakobau, reist danach nach Sydney und steckt sich dort mit Masern an. Im Januar 1875 bringt ihn das Kriegsschiff Dido zurück. Auch ein Sohn ist krank. Niemand hält das Schiff fern, viele kommen zur Begrüßung an Bord. Dann treffen sich 69 hohe Häuptlinge mit Hunderten Begleitern. Sie tragen die Krankheit auf alle Inseln. Bis Juni stirbt ein Fünftel bis ein Viertel des Volkes, dazu fast alle diese Häuptlinge. In London ist sogar von 50.000 Toten die Rede. Der Minister verbürgt die Zahl nicht, hält die Meldung aber im Kern für wahr.",
+        "en": "In 1874 the chiefs hand Fiji over to Britain. The most senior of them, Cakobau, then travels to Sydney and catches measles there. In January 1875 the warship Dido brings him back. A son is ill too. Nobody keeps the ship away, many come on board to greet them. Then 69 high chiefs meet with hundreds of companions. They carry the disease to all the islands. By June a fifth to a quarter of the people die, and with them almost all of these chiefs. In London there is even talk of 50,000 dead. The minister does not vouch for the number but believes the report is true in substance."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Portrait of Seru Epenisa Cakobau, Fiji, ca. 1875, by Francis Herbert Dufty.jpg",
+        "caption": {
+          "de": "Cakobau in Levuka, Foto um 1875",
+          "en": "Cakobau in Levuka, photo from about 1875"
+        },
+        "credit": "Francis Herbert Dufty, State Library of New South Wales",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

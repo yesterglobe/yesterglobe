@@ -1,0 +1,104 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:bligh-in-the-open-boat",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Bligh rudert und segelt nach Timor",
+    "en": "Bligh rows and sails to Timor"
+  },
+  "summary": {
+    "de": "Nach der Meuterei fährt William Bligh mit 18 Männern in einem offenen Boot rund 6.500 Kilometer weit, sieben Wochen lang.",
+    "en": "After the mutiny William Bligh travels about 6,500 kilometres with 18 men in an open boat, for seven weeks."
+  },
+  "time": {
+    "start": "1789-04-28",
+    "end": "1789-06-14"
+  },
+  "salience": 3,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+      "title": "Wikipedia: Mutiny on the Bounty",
+      "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+    },
+    {
+      "url": "https://www.gutenberg.org/cache/epub/20337/pg20337.txt",
+      "title": "William Bligh, A Narrative of the Mutiny on Board His Majesty’s Ship Bounty (Project Gutenberg)",
+      "locator": "April 1789, opening pages"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "state:great-britain",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1789-04-28",
+          "at": [-175.08, -19.8],
+          "place": "Vor Tofua",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        },
+        {
+          "t": "1789-05-06",
+          "at": [178.6, -17.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-05-14",
+          "at": [168.0, -13.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-05-28",
+          "at": [143.8, -12.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-06-04",
+          "at": [142.1, -10.6],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-06-14",
+          "at": [123.57, -10.15],
+          "place": "Kupang, Timor",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:mutiny-on-the-bounty"
+      }
+    ]
+  }
+}

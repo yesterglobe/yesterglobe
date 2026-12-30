@@ -63,6 +63,7 @@ run it on a server: [Hosting](docs/hosting.md).
 | `europe-to-1789`         | Reformation, wars of religion, science and enlightenment, 1517 to 1789    | Curated here                   | CC BY 4.0 |
 | `europe-to-1936`         | Revolutions, factories, nation states and the First World War, until 1936 | Curated here                   | CC BY 4.0 |
 | `europe-since-1945`      | From the ruins of 1945 to today: Cold War, European Union, Ukraine        | Curated here                   | CC BY 4.0 |
+| `oceania`                | Navigators, colonies, resistance and independence, from Kuk to 2024       | Curated here                   | CC BY 4.0 |
 | `ww2-1939`               | The road to war and the invasion of Poland, with sources                  | Curated here                   | CC BY 4.0 |
 | `ww2-1940`               | Norway and the war in the west, from the Phoney War to Vichy              | Curated here                   | CC BY 4.0 |
 | `ww2-battle-of-britain`  | The air war over Britain, from the Channel to the end of the Blitz        | Curated here                   | CC BY 4.0 |

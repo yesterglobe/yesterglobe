@@ -1,0 +1,80 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:banabans-on-rabi",
+  "kind": "event.politics",
+  "title": {
+    "de": "Die Banaber werden auf eine fremde Insel gebracht",
+    "en": "The Banabans are taken to a strange island"
+  },
+  "summary": {
+    "de": "Ihre Insel soll weiter Dünger liefern. Darum bringt ein Schiff der Phosphatgesellschaft 1.003 Menschen nach Rabi in Fidschi.",
+    "en": "Their island is to go on supplying fertiliser. So a ship of the phosphate company takes 1,003 people to Rabi in Fiji."
+  },
+  "time": "1945-12-15",
+  "salience": 3,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://journals.openedition.org/jso/7100",
+      "title": "Julia B. Edwards, Phosphate mining and the relocation of the Banabans to northern Fiji in 1945 (Journal de la Société des Océanistes)",
+      "locator": "Paragraphs 24–41, Table 1"
+    },
+    {
+      "url": "https://www.brookings.edu/articles/relocation-across-borders-a-prescient-warning-in-the-pacific",
+      "title": "Brookings: Relocation Across Borders, a Prescient Warning in the Pacific",
+      "locator": "Section on Rabi"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rabi_Island",
+      "title": "Wikipedia (en): Rabi Island",
+      "locator": "History"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-180, -16.5],
+      "name": {
+        "de": "Rabi, Fidschi",
+        "en": "Rabi, Fiji"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:banabans",
+        "role": "victim"
+      },
+      {
+        "actor": "state:united-kingdom",
+        "role": "participant"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "displaced",
+        "best": 1003,
+        "note": {
+          "de": "703 Banaber und 300 Gilbertesen",
+          "en": "703 Banabans and 300 Gilbertese"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Im Krieg haben die Japaner die Menschen von Banaba in Lager auf andere Inseln verschleppt. Ein Drittel ist gestorben. Nun sammeln die Briten die Überlebenden und sagen ihnen: Zurück könnt ihr nicht. Auf Banaba liegt noch viel Phosphat. Am Abend des 15. Dezember 1945 steigen 1.003 Menschen auf Rabi aus der Triona, darunter 369 Kinder. 703 sind Banaber, die anderen Gilbertesen. Es ist die Zeit der Wirbelstürme. Am Strand warten Zelte und Vorräte für zwei Monate. Bezahlt wurde Rabi mit dem Geld aus ihrem eigenen Phosphat. 1947 stimmen sie geheim ab und bleiben. Im selben Jahr geht der Abbau auf Banaba weiter.",
+        "en": "In the war the Japanese carried the people of Banaba off to camps on other islands. A third died. Now the British gather the survivors and tell them: you cannot go back. There is still much phosphate on Banaba. On the evening of 15 December 1945, 1,003 people leave the ship Triona on Rabi, 369 children among them. 703 are Banabans, the others Gilbertese. It is the season of hurricanes. On the beach there are tents and rations for two months. Rabi was paid for with the money from their own phosphate. In 1947 they hold a secret ballot and stay. In the same year the mining on Banaba goes on."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Aerial view of Ocean Island (Banaba), Gilbert Islands (Kiribati).jpg",
+        "caption": {
+          "de": "Die Insel Banaba aus der Luft, 1945",
+          "en": "The island of Banaba from the air, 1945"
+        },
+        "credit": "Royal Australian Air Force",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

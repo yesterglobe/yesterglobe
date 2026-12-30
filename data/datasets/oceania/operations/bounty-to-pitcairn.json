@@ -1,0 +1,168 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:bounty-to-pitcairn",
+  "kind": "operation.movement",
+  "title": {
+    "de": "Die Bounty sucht ein Versteck",
+    "en": "The Bounty looks for a hiding place"
+  },
+  "summary": {
+    "de": "Meuterer und verschleppte Menschen aus Tahiti landen nach Monaten auf Pitcairn. Dort verbrennen sie das Schiff.",
+    "en": "Mutineers and abducted people from Tahiti land on Pitcairn after months. There they burn the ship."
+  },
+  "time": {
+    "start": "1789-04-28",
+    "end": "1790-01-15"
+  },
+  "salience": 2,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+      "title": "Wikipedia: Mutiny on the Bounty",
+      "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+    }
+  ],
+  "components": {
+    "track": {
+      "actor": "people:tahitians",
+      "means": "naval",
+      "path": [
+        {
+          "t": "1789-04-28",
+          "at": [-175.08, -19.8],
+          "place": "Vor Tofua",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        },
+        {
+          "t": "1789-05-28",
+          "at": [-149.5, -23.38],
+          "place": "Tubuai",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        },
+        {
+          "t": "1789-05-31",
+          "at": [-149.5, -23.38]
+        },
+        {
+          "t": "1789-06-06",
+          "at": [-149.5, -17.45],
+          "place": "Tahiti",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-06-16",
+          "at": [-149.5, -17.45],
+          "place": "Tahiti",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        },
+        {
+          "t": "1789-06-23",
+          "at": [-149.5, -23.38],
+          "place": "Tubuai",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-09-15",
+          "at": [-149.5, -23.38]
+        },
+        {
+          "t": "1789-09-22",
+          "at": [-149.5, -17.45],
+          "place": "Tahiti",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        },
+        {
+          "t": "1789-10-15",
+          "at": [-160.0, -21.5],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-11-10",
+          "at": [-174.0, -21.8],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1789-12-15",
+          "at": [-150.0, -29.0],
+          "confidence": "approximate",
+          "note": {
+            "de": "Der Weg zwischen den genannten Orten ist geschätzt.",
+            "en": "The way between the named places is estimated."
+          }
+        },
+        {
+          "t": "1790-01-15",
+          "at": [-130.1, -25.07],
+          "place": "Pitcairn",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+              "title": "Wikipedia: Mutiny on the Bounty",
+              "locator": "Mutineers divided; Pitcairn; Bligh’s open-boat voyage"
+            }
+          ]
+        }
+      ]
+    },
+    "relations": [
+      {
+        "type": "part-of",
+        "to": "oceania:mutiny-on-the-bounty"
+      }
+    ]
+  }
+}

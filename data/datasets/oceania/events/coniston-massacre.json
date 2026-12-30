@@ -1,0 +1,96 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:coniston-massacre",
+  "kind": "event.atrocity",
+  "title": {
+    "de": "Polizei und Siedler töten Warlpiri bei Coniston",
+    "en": "Police and settlers kill Warlpiri at Coniston"
+  },
+  "summary": {
+    "de": "Nach dem Tod eines Fallenstellers reitet ein Trupp wochenlang durch die Wüste und erschießt Männer, Frauen und Kinder.",
+    "en": "After the death of a trapper, a party rides through the desert for weeks and shoots men, women and children."
+  },
+  "time": {
+    "start": "1928-08-15",
+    "end": "1928-10-18"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q653857",
+    "wikipedia": {
+      "en": "Coniston massacre",
+      "de": "Coniston-Massaker"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=708",
+      "title": "Colonial Frontier Massacres in Australia: Yurrkuru and other places",
+      "locator": "Narrative"
+    },
+    {
+      "url": "https://www.sbs.com.au/news/article/remembering-the-coniston-massacre/ogbadsrhr",
+      "title": "SBS News: Remembering the Coniston Massacre",
+      "locator": "Whole article"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coniston_massacre",
+      "title": "Wikipedia (en): Coniston massacre",
+      "locator": "Introduction; Massacre"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [132.271, -21.981],
+      "name": {
+        "de": "Yurrkuru bei Coniston, Zentralaustralien",
+        "en": "Yurrkuru near Coniston, Central Australia"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:aboriginal-australians",
+        "role": "victim"
+      },
+      {
+        "actor": "people:british-settlers-in-australia",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "state:australia",
+        "role": "perpetrator"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 31,
+        "best": 90,
+        "high": 300,
+        "note": {
+          "de": "31 nach der amtlichen Untersuchung, 90 nach einer neueren Studie, bis zu 300 nach Akten, Funden und mündlicher Überlieferung",
+          "en": "31 according to the official inquiry, 90 in a recent study, up to 300 according to records, remains and oral history"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Es ist das fünfte Jahr der Dürre. An der Wasserstelle Yurrkuru lagern Warlpiri, Anmatyerr und Kaytetye. Dort nimmt der Fallensteller Fred Brooks eine Frau von Kamalyarrpa zu sich, den die Weißen Bullfrog nennen. Kamalyarrpa und andere töten ihn. Nun zieht der Polizist George Murray mit Bewaffneten los. An mindestens sechs Orten schießen sie Männer, Frauen und Kinder nieder. Mädchen verstecken sich noch Jahre später tagsüber unter Sand. Die amtliche Untersuchung zählt 31 Tote und nennt es Notwehr. Eine neuere Studie schätzt 90, andere Auswertungen kommen auf 70 bis 300. Niemand wird bestraft.",
+        "en": "It is the fifth year of drought. Warlpiri, Anmatyerr and Kaytetye people are camping at the waterhole Yurrkuru. There the trapper Fred Brooks takes a wife of Kamalyarrpa, whom the whites call Bullfrog. Kamalyarrpa and others kill him. Now the policeman George Murray sets out with armed men. In at least six places they shoot down men, women and children. Years later girls still hide under sand during the day. The official inquiry counts 31 dead and calls it self-defence. A recent study estimates 90, other analyses arrive at 70 to 300. Nobody is punished."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Laden vehicle near Coniston Station, c. 1935.jpeg",
+        "caption": {
+          "de": "Landschaft bei der Station Coniston mit einem beladenen Auto, um 1935",
+          "en": "Country near Coniston Station with a laden vehicle, about 1935"
+        },
+        "credit": "Walter Henry Mengersen, State Library of South Australia",
+        "license": "Public domain"
+      }
+    ]
+  }
+}

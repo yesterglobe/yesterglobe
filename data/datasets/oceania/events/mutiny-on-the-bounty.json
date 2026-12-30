@@ -1,0 +1,95 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:mutiny-on-the-bounty",
+  "kind": "event",
+  "title": {
+    "de": "Meuterei auf der Bounty, Leid auf den Inseln",
+    "en": "Mutiny on the Bounty, misery on the islands"
+  },
+  "summary": {
+    "de": "Fletcher Christian setzt seinen Kapitän aus. Auf der Suche nach einem Versteck töten die Meuterer Inselbewohner und entführen Frauen aus Tahiti.",
+    "en": "Fletcher Christian casts his captain adrift. Looking for a hiding place, the mutineers kill islanders and abduct women from Tahiti."
+  },
+  "time": {
+    "start": "1789-04-28",
+    "end": "1790-01-23"
+  },
+  "salience": 3,
+  "confidence": "documented",
+  "links": {
+    "wikidata": "Q749811",
+    "wikipedia": {
+      "en": "Mutiny on the Bounty"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/20337/pg20337.txt",
+      "title": "William Bligh, A Narrative of the Mutiny on Board His Majesty’s Ship Bounty (Project Gutenberg)",
+      "locator": "April 1789, opening pages"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+      "title": "Wikipedia (en): Mutiny on the Bounty",
+      "locator": "Introduction; Mutineers divided; Pitcairn"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tofua",
+      "title": "Wikipedia (en): Tofua",
+      "locator": "Passage on the mutiny and Bligh’s voyage"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [-175.08, -19.75],
+      "name": {
+        "de": "Vor Tofua, Tonga",
+        "en": "Off Tofua, Tonga"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:tahitians",
+        "role": "victim"
+      }
+    ],
+    "metrics": [
+      {
+        "measure": "killed",
+        "low": 66,
+        "note": {
+          "de": "Bewohner von Tubuai in einer einzigen Schlacht",
+          "en": "People of Tubuai in a single battle"
+        }
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Vor Sonnenaufgang wird William Bligh in seiner Kabine gefesselt. Die Meuterer setzen ihn mit 18 Getreuen in ein offenes Boot. Nach Wochen auf See erreicht es Timor. An Bord der Bounty bleiben gut tausend Brotfruchtpflanzen. Christian will sich auf der Insel Tubuai niederlassen, doch die Bewohner wollen ihn nicht. In einer Schlacht sterben 66 von ihnen. Dann lädt er in Tahiti Menschen zu einem Fest an Bord und kappt das Ankertau. Mit neun Meuterern fahren 14 Frauen und sechs Männer aus Polynesien nach Pitcairn, viele gegen ihren Willen. Dort wird das Schiff verbrannt. Ihre Nachkommen leben noch heute auf der Insel.",
+        "en": "Before sunrise William Bligh is tied up in his cabin. The mutineers put him in an open boat with 18 loyal men. After weeks at sea it reaches Timor. A good thousand breadfruit plants stay on board the Bounty. Christian wants to settle on the island of Tubuai, but its people do not want him. In a battle 66 of them die. Then in Tahiti he invites people to a party on board and cuts the anchor rope. With nine mutineers, 14 women and six men from Polynesia sail to Pitcairn, many against their will. There the ship is burned. Their descendants still live on the island today."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "Mutiny HMS Bounty.jpg",
+        "caption": {
+          "de": "Die Meuterer setzen William Bligh und seine Männer in einem Boot aus, Druck von Robert Dodd aus dem Jahr 1790",
+          "en": "The mutineers set William Bligh and his men adrift in a boat, print by Robert Dodd from 1790"
+        },
+        "credit": "Robert Dodd, State Library of New South Wales",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Bounty bay.jpg",
+        "caption": {
+          "de": "Bounty Bay auf der Insel Pitcairn, Foto von 2000",
+          "en": "Bounty Bay on the island of Pitcairn, photo from 2000"
+        },
+        "credit": "Makemake",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+}

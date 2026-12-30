@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../schema/record.schema.json",
+  "id": "oceania:first-fleet-sydney-cove",
+  "kind": "event.politics.annexation",
+  "title": {
+    "de": "Elf Schiffe kommen, um zu bleiben",
+    "en": "Eleven ships come to stay"
+  },
+  "summary": {
+    "de": "Großbritannien schickt Sträflinge nach Australien. Auf dem Land der Gadigal fällen Fremde Bäume.",
+    "en": "Britain sends convicts to Australia. Strangers cut down trees on the land of the Gadigal."
+  },
+  "time": "1788-01-26",
+  "salience": 4,
+  "confidence": "documented",
+  "sources": [
+    {
+      "url": "https://www.gutenberg.org/cache/epub/3535/pg3535.txt",
+      "title": "Watkin Tench, A Narrative of the Expedition to Botany-Bay (Project Gutenberg)",
+      "locator": "Chapters on taking possession of Port Jackson and of the settlement"
+    },
+    {
+      "url": "https://www.ryde.nsw.gov.au/Finding-Bennelong/Strangers",
+      "title": "City of Ryde, Finding Bennelong: Strangers",
+      "locator": "Research"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/First_Fleet",
+      "title": "Wikipedia (en): First Fleet",
+      "locator": "Introduction; History"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aboriginal_Tent_Embassy",
+      "title": "Wikipedia (en): Aboriginal Tent Embassy",
+      "locator": "Significance and commentary, passage on 1788"
+    }
+  ],
+  "components": {
+    "place": {
+      "at": [151.21, -33.86],
+      "name": {
+        "de": "Sydney Cove, Land der Gadigal",
+        "en": "Sydney Cove, Gadigal land"
+      }
+    },
+    "parties": [
+      {
+        "actor": "people:aboriginal-australians",
+        "role": "victim"
+      },
+      {
+        "actor": "state:great-britain",
+        "role": "perpetrator"
+      },
+      {
+        "actor": "people:british-settlers-in-australia",
+        "role": "participant"
+      }
+    ],
+    "narrative": {
+      "body": {
+        "de": "Schiff um Schiff gleitet in den Hafen. Am bewaldeten Ufer sind immer wieder Menschen der Eora zu sehen. In einer kleinen Bucht mit einem Bach gehen die Fremden an Land, auf dem Gebiet der Gadigal. Männer fällen Bäume, bauen eine Schmiede auf und schleppen Steine. Rund 1.400 Menschen sind mit der Ersten Flotte gekommen, viele davon Sträflinge. Gouverneur Arthur Phillip soll freundlich zu den Bewohnern sein. Einen Vertrag mit ihnen schließen die Briten nicht. Am 7. Februar wird die Kolonie feierlich ausgerufen. Bald wird klar, dass die Fremden nicht wieder gehen und Nahrung und Land für sich nehmen.",
+        "en": "Ship after ship glides into the harbour. On the wooded shore Eora people are seen again and again. In a small cove with a stream the strangers go ashore, on the land of the Gadigal. Men fell trees, set up a forge and drag stones. About 1,400 people have come with the First Fleet, many of them convicts. Governor Arthur Phillip is told to be friendly to the inhabitants. The British make no treaty with them. On 7 February the colony is formally proclaimed. Soon it becomes clear that the strangers will not leave again and are taking food and land for themselves."
+      }
+    },
+    "media": [
+      {
+        "type": "image",
+        "commons": "First Fleet entering Sydney 1788 Bradley.jpg",
+        "caption": {
+          "de": "Die Erste Flotte läuft im Januar 1788 in den Hafen ein, gezeichnet von William Bradley, um 1802",
+          "en": "The First Fleet enters the harbour in January 1788, drawn by William Bradley, about 1802"
+        },
+        "credit": "William Bradley, State Library of New South Wales",
+        "license": "Public domain"
+      },
+      {
+        "type": "image",
+        "commons": "Sydney Cove, Port Jackson in the County of Cumberland - F. F. delineavit, 1789.jpg",
+        "caption": {
+          "de": "Plan der Siedlung in Sydney Cove im April 1788, gedruckt 1789",
+          "en": "Plan of the settlement at Sydney Cove in April 1788, printed in 1789"
+        },
+        "credit": "National Library of Australia",
+        "license": "Public domain"
+      }
+    ]
+  }
+}
