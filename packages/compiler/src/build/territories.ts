@@ -354,24 +354,27 @@ async function readYears(folder: string): Promise<Years> {
 /**
  * The day from which a state in the source is another one, though its borders stay the same.
  * With `until` the source has the later name for an earlier time. With `bbox` the source is
- * wrong about one place only. With `to: null` it has land there that the state did not hold yet.
+ * wrong about one place only. With `to: null` it has land there that the state did not hold yet,
+ * and without a `name` no state held it at all.
  */
 const Renamed = z.array(
-  z.object({
-    name: z.string().describe('The name in the source.'),
-    from: z.string(),
-    until: z.string().optional(),
-    bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
-    to: z
-      .object({
-        entity: z.string(),
-        name: z.object({ de: z.string(), en: z.string() }),
-        wikidata: z.string().optional(),
-      })
-      .nullable(),
-    because: z.string(),
-    source: z.url(),
-  }),
+  z
+    .object({
+      name: z.string().optional().describe('The name in the source.'),
+      from: z.string(),
+      until: z.string().optional(),
+      bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
+      to: z
+        .object({
+          entity: z.string(),
+          name: z.object({ de: z.string(), en: z.string() }),
+          wikidata: z.string().optional(),
+        })
+        .nullable(),
+      because: z.string(),
+      source: z.url(),
+    })
+    .refine(({ name, bbox, to }) => name || (bbox && !to), 'Only a place can be without a state'),
 );
 export type Renamed = z.infer<typeof Renamed>;
 
@@ -381,12 +384,12 @@ async function readRenamed(folder: string): Promise<Renamed> {
 }
 
 export function rename(row: TerritoryRow, renamed: Renamed): TerritoryRow[] {
-  const known = renamed.filter(({ name }) => name === row.name.en);
+  const known = renamed.filter(({ name = row.name.en }) => name === row.name.en);
   return known.reduce((all, change) => all.flatMap((r) => renameOnce(r, change)), [row]);
 }
 
 function renameOnce(row: TerritoryRow, change: Renamed[number]): TerritoryRow[] {
-  if (row.name.en !== change.name) return [row];
+  if (row.name.en !== (change.name ?? row.name.en)) return [row];
   const from = Math.max(row.from, parseDate(change.from).earliest);
   const to = Math.min(row.to, change.until ? parseDate(change.until).earliest : row.to);
   const { bbox } = change;

@@ -22,6 +22,7 @@ A map always looks more certain than history is. That is why we say openly here 
 | Europe, 1936 to 1992                             | to the day        | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                                                       |
 | Southeast Asia and the Pacific, 1937 to 1952     | to the day        | Outlines from Cliopatria, the days from the sources in the dataset                                                           |
 | Islands of the Pacific, 1668 to today            | mostly to the day | Outlines from [Natural Earth](https://www.naturalearthdata.com), the days from the sources in the dataset                    |
+| Islands of the other oceans, 200 BCE to today    | mostly to the day | Outlines from [Natural Earth](https://www.naturalearthdata.com), the days from the sources in the dataset                    |
 | Libya, Egypt and Tunisia, 1936 to 1943           | to the day        | Outlines from Cliopatria and OpenHistoricalMap, the days from the sources in the dataset                                     |
 | Peoples of Europe before Rome, 513 BCE to 106 CE | approximate       | Rivers and coasts from [Natural Earth](https://www.naturalearthdata.com), the edges after Caesar, Strabo, Ptolemy and others |
 | World, 3400 BCE to 2024                          | to the year       | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), a database of scholars                                             |
@@ -29,7 +30,7 @@ A map always looks more certain than history is. That is why we say openly here 
 Four things you should know:
 
 - **Old borders are reconstructions.** An empire of the Bronze Age rarely had a line where it ended. The map shows roughly how far its power reached.
-- **Empty does not mean uninhabited.** Where there is no area, the dataset knows no state. People lived there all the same. The islands of the Pacific stay empty until a kingdom or a colonial power is documented.
+- **Empty does not mean uninhabited.** Where there is no area, the dataset knows no state. People lived there all the same. The islands of the oceans stay empty until a people, a kingdom or a colonial power is documented.
 - **Colonies are combined.** Cliopatria for example has "French Africa" as one unit.
 - **Since 2025 the map stands still.** Cliopatria ends with the year 2024. After that the atlas shows the last borders it knows.
 

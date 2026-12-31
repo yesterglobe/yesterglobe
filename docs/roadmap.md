@@ -7,9 +7,6 @@ What could come next, roughly in order. Bigger ideas have their own plan. Take s
 - [ ] **Britain, Germania and the North before Rome**: 30 peoples from the Gauls to the Dacians have their land on the map
       since December 2026, drawn after ancient authors. Britons, Germanic peoples, Illyrians and Thracian neighbours can follow
       with the same import, as soon as somebody finds the passages that describe an edge
-- [ ] **Islands of the other oceans on the map**: every island group of the Pacific has its holders by day since
-      December 2026. The same import works for the Caribbean, the Indian Ocean and the Atlantic, where the
-      source of the borders lacks many small islands or gives them to one large colonial empire
 - [ ] **Borders of Africa**: before 1884 most states have no borders on the map, because no free source has drawn them.
       Since then the days of independence are exact, but the source leaves gaps: the Congo from 1885 to 1889, Western
       Sahara since 1976, the Italian part of Somalia after 1950. Whoever knows a free map can help most here

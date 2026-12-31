@@ -193,6 +193,20 @@ test('before Rome the land of peoples has its names, beside that of a state too'
   await expect.poll(names).toContain('Umbrer');
 });
 
+test('islands of the Caribbean name the people or the power that held them', async ({ page }) => {
+  await open(page, '#t=1640-06-01&s=9000&at=14.50,-61.50,5.60');
+  const names = (layer: string) => () =>
+    page.evaluate(
+      (id) =>
+        (window.atlas?.map.queryRenderedFeatures({ layers: [id] }) ?? []).map(
+          (f) => `${f.properties.name}`,
+        ),
+      layer,
+    );
+  await expect.poll(names('label-people'), { timeout: 20_000 }).toContain('Kalinago');
+  await expect.poll(names('label-state')).toContain('Guadeloupe (französisch)');
+});
+
 test('a link plays a story in the language it was read in', async ({ page }) => {
   await open(page, '#lang=en&story=rome:rise-and-fall');
   await expect(page.getByRole('heading', { name: 'A few huts by the Tiber' })).toBeVisible();

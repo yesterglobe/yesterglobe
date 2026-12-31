@@ -22,6 +22,7 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 | Europa, 1936 bis 1992                               | auf den Tag       | [OpenHistoricalMap](https://www.openhistoricalmap.org)                                                                           |
 | Südostasien und Pazifik, 1937 bis 1952              | auf den Tag       | Umrisse aus Cliopatria, die Tage aus den Quellen im Datensatz                                                                    |
 | Inseln des Pazifiks, 1668 bis heute                 | meist auf den Tag | Umrisse von [Natural Earth](https://www.naturalearthdata.com), die Tage aus den Quellen im Datensatz                             |
+| Inseln der anderen Meere, 200 v. Chr. bis heute     | meist auf den Tag | Umrisse von [Natural Earth](https://www.naturalearthdata.com), die Tage aus den Quellen im Datensatz                             |
 | Libyen, Ägypten, Tunesien, 1936 bis 1943            | auf den Tag       | Umrisse aus Cliopatria und OpenHistoricalMap, die Tage aus den Quellen im Datensatz                                              |
 | Völker Europas vor Rom, 513 v. Chr. bis 106 n. Chr. | ungefähr          | Flüsse und Küsten von [Natural Earth](https://www.naturalearthdata.com), die Kanten nach Caesar, Strabon, Ptolemaios und anderen |
 | Welt, 3400 v. Chr. bis 2024                         | auf das Jahr      | [Cliopatria](https://doi.org/10.1038/s41597-025-04516-9), eine Datenbank der Forschung                                           |
@@ -29,7 +30,7 @@ Eine Karte sieht immer sicherer aus, als die Geschichte ist. Darum sagen wir hie
 Vier Dinge solltest du wissen:
 
 - **Alte Grenzen sind Rekonstruktionen.** Ein Reich der Bronzezeit hatte selten eine Linie, an der es endete. Die Karte zeigt, wie weit seine Macht ungefähr reichte.
-- **Leer heißt nicht unbewohnt.** Wo keine Fläche ist, kennt der Datensatz keinen Staat. Menschen lebten dort trotzdem. Die Inseln des Pazifiks bleiben leer, bis ein Königreich oder eine Kolonialmacht belegt ist.
+- **Leer heißt nicht unbewohnt.** Wo keine Fläche ist, kennt der Datensatz keinen Staat. Menschen lebten dort trotzdem. Die Inseln der Meere bleiben leer, bis ein Volk, ein Königreich oder eine Kolonialmacht belegt ist.
 - **Kolonien sind zusammengefasst.** Cliopatria nennt zum Beispiel „Französisch-Afrika“ als eine Einheit.
 - **Seit 2025 steht die Karte still.** Cliopatria endet mit dem Jahr 2024. Danach zeigt der Atlas die letzten Grenzen, die er kennt.
 

@@ -40,7 +40,8 @@ thirty square kilometres is smaller than a pixel until one stands right above it
 
 - To correct a day, change one line of `import.json` and run the import. Nobody has to draw.
 - The same import works for other seas: the Caribbean, the Indian Ocean, the Atlantic. The dots and names appear
-  there already, for the islands the coarse source knows.
+  there already, for the islands the coarse source knows. `borders-ocean-islands` followed in December 2026. It also has
+  peoples as holders, and islands that two shared, such as Saint Kitts.
 - A few atolls are missing in the coastline itself, such as Vostok, Rimatara and Anuta.
 - Within a group all islands change on one day, even if a ship took a week to raise its flag on each. The note says so.
 - Most days come from Wikipedia and were compared with other sources. The dataset names the page and the section.

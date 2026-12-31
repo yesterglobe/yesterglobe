@@ -177,7 +177,7 @@ The store, the API and the search need no change, because they pass components t
 consist of parts with names of their own, see [ADR 13](adr/0013-states-made-of-parts.md). The land of a people lies
 across the states, see [ADR 14](adr/0014-land-of-peoples-across-states.md). Where nobody drew it, a chain of rivers, mountains
 and towns will do, as old authors describe it, see [ADR 23](adr/0023-lands-as-the-ancients-describe-them.md). For islands it is enough to say which ones
-belong together and who held them from which day on, see [ADR 22](adr/0022-islands-are-groups-with-days.md).
+belong together and who held them from which day on. If two shared one island, `within` draws the line, see [ADR 22](adr/0022-islands-are-groups-with-days.md).
 
 **Another database**: implement `AtlasStore` (seven methods).
 
@@ -190,15 +190,17 @@ belong together and who held them from which day on, see [ADR 22](adr/0022-islan
   `years.json` next to it names the day, for the whole world at once or for single states. `renamed.json`
   names the day on which a state became another one within the same borders, or gives an earlier time the name
   it had then (`until`), or puts right a name in one place only (`bbox`),
-  or takes away land that the state did not hold yet (`to: null`). `handovers.json` names the day on
+  or takes away land that the state did not hold yet (`to: null`). Such a rule without a `name` empties the place
+  for every state, where another dataset knows better or nobody held it. `handovers.json` names the day on
   which one country passed from one state to another, such as Jamaica on 6 August 1962. If the source draws the
   old owner as one large area, the country is cut out of it along its own border. So far this covers the
   Americas and Asia since 1945, Africa, Europe since 476, the Greek leagues and their wars, and single days in
   Asia before 1945. Some
   gaps and mistakes in the source are still open, such as Western Sahara since 1976 or Nagorno-Karabakh, which
   it does not change after 2020.
-- The islands of the Pacific change as groups, on the day of the first one. Before a kingdom or a power held them they have
-  no colour, although people lived there. A few atolls are missing in the coastline, such as Vostok and Rimatara.
+- The islands of the oceans change as groups, on the day of the first one. Before a people, a kingdom or a power is
+  documented there they have no colour, although people lived on many of them. A few atolls are missing in the
+  coastline, such as Vostok and Rimatara.
 - The lands of the peoples of Europe before Rome are drawn after texts. The rivers are those of today, a line between two
   towns is only as good as the list that names them, and many of the authors wrote long after the time shown. Britain, Germania
   and the North are still empty.
