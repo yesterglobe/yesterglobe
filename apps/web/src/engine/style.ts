@@ -219,8 +219,19 @@ function layers(c: Colors): LayerSpecification[] {
         'text-line-height': 1.15,
         'text-padding': 6,
         // The large name of a state may stand in the middle of the land. Then it steps aside.
-        'text-variable-anchor': ['center', 'top', 'bottom', 'right', 'left'],
-        'text-radial-offset': 0.8,
+        // On a small island it would hide the land itself.
+        'text-variable-anchor-offset': [
+          'case',
+          ['get', 'below'],
+          ['literal', ['top', [0, 0.45], 'right', [-0.8, 0], 'left', [0.8, 0]]],
+          [
+            'literal',
+            [
+              ...['center', [0, 0], 'top', [0, 0.8], 'bottom', [0, -0.8]],
+              ...['right', [-0.8, 0], 'left', [0.8, 0]],
+            ],
+          ],
+        ],
         'text-justify': 'auto',
         'symbol-sort-key': ['get', 'order'],
       },

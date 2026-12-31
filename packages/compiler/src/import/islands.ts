@@ -2,8 +2,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parseDate } from '@atlas/chronology';
 import type { LonLat, Territory } from '@atlas/format';
+import { type Geom, intersection } from 'polyclip-ts';
 import { z } from 'zod';
-import { type Box, bounds, type Ring } from '../geo/rings.ts';
+import { type Box, bounds, type Polygon, type Ring } from '../geo/rings.ts';
 import { landsOf } from '../geo/sea.ts';
 import { download } from '../net.ts';
 import { DATASETS_DIR } from '../paths.ts';
@@ -30,6 +31,11 @@ const Config = z.strictObject({
     z.strictObject({
       /** West, south, east, north. An island belongs to the group if its middle lies in one of them. */
       boxes: z.array(z.tuple([z.number(), z.number(), z.number(), z.number()])).min(1),
+      /** Only the land inside this line, for an island that two share. */
+      within: z
+        .array(z.tuple([z.number(), z.number()]))
+        .min(3)
+        .optional(),
       held: z
         .array(
           z.strictObject({
@@ -70,37 +76,46 @@ export function drawIslands(
 ): { features: Feature[]; report: string } {
   const placed = lands.map((ring) => ({ ring, middle: middleOf(bounds(ring)) }));
   const owners = new Map<Ring, string>();
+  const shared = new Set<Ring>();
   const used = new Set<string>();
-  const features = Object.entries(islands).flatMap(([group, { boxes, held }]): Feature[] => {
-    const own = placed.filter(({ middle }) => boxes.some((box) => within(middle, box)));
-    const empty = boxes.find((box) => !placed.some(({ middle }) => within(middle, box)));
-    if (empty) throw new Error(`${group}: there is no island in ${empty.join(', ')}`);
-    for (const { ring, middle } of own) {
-      const other = owners.get(ring);
-      if (other) throw new Error(`${middle.join(', ')} belongs to ${other} and to ${group}`);
-      owners.set(ring, group);
-    }
-    const coordinates = own.map(({ ring }) => [ring.map(rounded)]);
-    return held.flatMap(({ from, by, source }, i): Feature[] => {
-      const to = held[i + 1]?.from ?? null;
-      if (to && parseDate(to).earliest <= parseDate(from).earliest)
-        throw new Error(`${group}: ${to} does not come after ${from}`);
-      if (by === null) return [];
-      const holder = holders[by];
-      if (!holder) throw new Error(`${group}: nobody is called ${by}`);
-      used.add(by);
-      const { de, en, wikidata, entity = by } = holder;
-      const properties: Territory = {
-        entity,
-        name: { de, en },
-        from,
-        to,
-        ...(wikidata ? { wikidata } : {}),
-        source,
-      };
-      return [{ type: 'Feature', properties, geometry: { type: 'MultiPolygon', coordinates } }];
-    });
-  });
+  const features = Object.entries(islands).flatMap(
+    ([group, { boxes, within: line, held }]): Feature[] => {
+      const own = placed.filter(({ middle }) => boxes.some((box) => within(middle, box)));
+      const empty = boxes.find((box) => !placed.some(({ middle }) => within(middle, box)));
+      if (empty) throw new Error(`${group}: there is no island in ${empty.join(', ')}`);
+      for (const { ring, middle } of own) {
+        const other = owners.get(ring);
+        if (other && !(line && shared.has(ring)))
+          throw new Error(`${middle.join(', ')} belongs to ${other} and to ${group}`);
+        owners.set(ring, group);
+        if (line) shared.add(ring);
+      }
+      const whole = own.map(({ ring }): Polygon => [ring]);
+      const coordinates = (
+        line ? (intersection([[...line, line[0]]] as Geom, whole as Geom) as Polygon[]) : whole
+      ).map((polygon) => polygon.map((ring) => ring.map(rounded)));
+      if (coordinates.length === 0) throw new Error(`${group}: nothing of it lies within its line`);
+      return held.flatMap(({ from, by, source }, i): Feature[] => {
+        const to = held[i + 1]?.from ?? null;
+        if (to && parseDate(to).earliest <= parseDate(from).earliest)
+          throw new Error(`${group}: ${to} does not come after ${from}`);
+        if (by === null) return [];
+        const holder = holders[by];
+        if (!holder) throw new Error(`${group}: nobody is called ${by}`);
+        used.add(by);
+        const { de, en, wikidata, entity = by } = holder;
+        const properties: Territory = {
+          entity,
+          name: { de, en },
+          from,
+          to,
+          ...(wikidata ? { wikidata } : {}),
+          source,
+        };
+        return [{ type: 'Feature', properties, geometry: { type: 'MultiPolygon', coordinates } }];
+      });
+    },
+  );
   const idle = Object.keys(holders).filter((key) => !used.has(key));
   if (idle.length > 0) throw new Error(`Never held anything: ${idle.join(', ')}`);
   return {

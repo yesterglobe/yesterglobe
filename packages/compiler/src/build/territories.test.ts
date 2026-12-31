@@ -154,6 +154,23 @@ describe('a state that became another one within its borders', () => {
       { from: fromCivil(1922, 6, 1), to: fromCivil(1931), polygons: [athens, crete] },
     ]);
   });
+
+  it('leaves a place to nobody, whatever name the source has there', () => {
+    const nobody: Renamed = [
+      {
+        from: '1920-01-01',
+        until: '1935-01-01',
+        bbox: [23, 34, 27, 36],
+        to: null,
+        because: 'Nobody lived there.',
+        source: 'https://example.org',
+      },
+    ];
+    expect(rows(1920, 1930, [...renamed, ...nobody])).toMatchObject([
+      { entity: 'kingdom-of-greece', polygons: [athens] },
+      { entity: 'greece', polygons: [athens] },
+    ]);
+  });
 });
 
 describe('a dataset about a part of the world', () => {

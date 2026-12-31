@@ -67,6 +67,17 @@ describe('names of states', () => {
     expect(labels[0]?.at[0]).toBeCloseTo(0.0125 * 360 - 180, 3);
   });
 
+  it('stand on the sea between the islands of a people as well', () => {
+    const isle = (y: number): ActiveRow => {
+      const own = row('people:kalinago', 'Kalinago', 750);
+      return { ...own, entity: { ...own.entity, people: true }, isles: [[0.33, y, 750]] };
+    };
+    const [between, ...more] = stateLabels([isle(0.45), isle(0.46)], 'en');
+    expect(more).toEqual([]);
+    expect(between?.properties).toMatchObject({ people: true, below: false });
+    expect(stateLabels([isle(0.45)], 'en')[0]?.properties.below).toBe(true);
+  });
+
   it('stay on the large island of a state that has small ones too', () => {
     const large = row('new-caledonia', 'New Caledonia', 16_500);
     const small: ActiveRow = {

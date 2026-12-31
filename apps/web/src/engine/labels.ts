@@ -46,7 +46,7 @@ export function holderOf(rows: readonly ActiveRow[], actor: string): Entity | un
 /**
  * Names of states, each about half as wide as its land. A state with parts carries its own name
  * while they are small on the screen. From the level at which half of the parts have room for
- * theirs, those take over. A state of small islands is as wide as the sea between them.
+ * theirs, those take over. A state of small islands is as wide as the sea between them, and so is a people.
  */
 export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLabel[] {
   // Two datasets may know the same state, and each only some of its islands.
@@ -56,7 +56,7 @@ export function stateLabels(rows: readonly ActiveRow[], locale: Locale): StateLa
   for (const own of states.values()) {
     const [first] = own;
     const small = own.every(({ entity, isles }) => isles.length > 0 && !entity.part);
-    if (first && small && !first.entity.people)
+    if (first && small)
       islands.set(
         first.entity,
         own.flatMap(({ isles }) => isles),
